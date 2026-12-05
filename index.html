@@ -1,0 +1,2180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KFZ-Elektronik Trainer</title>
+<meta name="description" content="Lern-PWA KFZ-Elektronik: Funktion, Aufbau, Fehler, interaktives Schaltungslabor mit Multimeter und Trainingsfälle.">
+<meta name="theme-color" content="#0b1016">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="KFZ-Trainer">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<style>
+:root{
+  --bg:#0b1016; --flaeche:#131b24; --flaeche2:#1a2430; --rand:#2a3746; --text:#e6edf3; --text2:#9fb0c0;
+  --akzent:#f5b301; --akzent2:#ffd25a; --steuer:#4fb3ff; --last:#ff8a3d; --strom:#ffd84a;
+  --ok:#3fbf6f; --fehler:#ff5d5d; --warn:#ffb020; --radius:10px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  padding-bottom:env(safe-area-inset-bottom)}
+a{color:var(--akzent2)}
+:focus-visible{outline:3px solid var(--akzent);outline-offset:2px}
+header.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;
+  padding:.6rem 1rem;padding-top:calc(.6rem + env(safe-area-inset-top));background:#0e151d;border-bottom:1px solid var(--rand)}
+header.top h1{font-size:1.05rem;margin:0;flex:1 1 auto}
+header.top h1 a{color:var(--text);text-decoration:none}
+header.top nav{display:flex;gap:.9rem;font-size:.95rem}
+header.top nav a{text-decoration:none;color:var(--text2)}
+header.top nav a:hover{color:var(--text)}
+main{max-width:980px;margin:0 auto;padding:1rem;outline:none}
+h2{font-size:1.35rem;margin:.3rem 0 .8rem}
+h3{font-size:1.05rem;margin:1.4rem 0 .5rem;color:var(--akzent2)}
+.klein{font-size:.85rem;color:var(--text2)}
+.brot{font-size:.85rem;color:var(--text2)}
+.intro{background:var(--flaeche);border:1px solid var(--rand);border-radius:var(--radius);padding:1rem}
+.intro h2{margin-top:0}
+.karten{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:.7rem}
+.karte{display:flex;flex-direction:column;gap:.2rem;padding:.9rem 1rem;background:var(--flaeche);border:1px solid var(--rand);
+  border-radius:var(--radius);color:var(--text);text-decoration:none;min-height:64px}
+.karte:hover{border-color:var(--akzent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.5rem .9rem;border-radius:8px;
+  border:1px solid var(--akzent);background:var(--akzent);color:#111;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn.sekundaer{background:transparent;color:var(--text);border-color:var(--rand)}
+.btn.klein{min-height:36px;padding:.3rem .7rem;font-size:.9rem}
+.btn[aria-pressed="false"]{background:transparent;color:var(--text);border-color:var(--rand)}
+.btn[aria-pressed="true"]{background:var(--akzent);color:#111;box-shadow:inset 0 0 0 2px #111}
+.btn:disabled{opacity:.5;cursor:default}
+.knopfreihe{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0}
+.tabs{display:flex;gap:.3rem;overflow-x:auto;border-bottom:1px solid var(--rand);margin-bottom:1rem}
+.tabs a{padding:.6rem .9rem;color:var(--text2);text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--text);border-bottom-color:var(--akzent)}
+.text p,.text li,.text dd{max-width:70ch}
+.text dt{font-weight:700;margin-top:.8rem;color:var(--akzent2)}
+.text dd{margin-left:0}
+.hinweis{border-left:3px solid var(--warn);padding:.4rem .8rem;background:rgba(255,176,32,.08);font-size:.92rem}
+.badge{background:var(--flaeche2);border:1px solid var(--rand);border-radius:99px;padding:0 .6rem;font-size:.78rem}
+/* Labor */
+.labor{display:flex;flex-direction:column;gap:.6rem}
+.lab-leiste{display:flex;flex-wrap:wrap;gap:.5rem}
+.seg{display:inline-flex;border:1px solid var(--rand);border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.seg button{min-height:42px;padding:.35rem .8rem;background:var(--flaeche);color:var(--text);border:0;border-right:1px solid var(--rand);font:inherit;cursor:pointer}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--akzent);color:#111;font-weight:600}
+.lab-svg-wrap{background:#081018;border:1px solid var(--rand);border-radius:var(--radius);overflow:hidden}
+.lab-svg{display:block;width:100%;height:auto;max-height:70vh;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.lab-svg .draht,.lab-svg .sym line,.lab-svg .sym path,.lab-svg .sym rect,.lab-svg .sym circle,.lab-svg .masse-sym line{stroke:#c9d4df;stroke-width:2;fill:none;stroke-linecap:round}
+.lab-svg .sym .sym-bg{fill:#081018}
+.lab-svg .sym .dick{stroke-width:5}
+.lab-svg .sym .kontakt{fill:#c9d4df}
+.lab-svg .sym .rot,.lab-svg .masse-sym.rot line{stroke:var(--fehler)}
+.lab-svg .sym-txt{fill:#c9d4df;font:700 13px system-ui,sans-serif;stroke:none}
+.lab-svg .el.kreis-steuer .draht,.lab-svg .el.kreis-steuer .sym line,.lab-svg .el.kreis-steuer .sym rect{stroke:#8fcfff}
+.lab-svg .el.kreis-last .draht,.lab-svg .el.kreis-last .sym line,.lab-svg .el.kreis-last .sym rect,.lab-svg .el.kreis-last .sym circle{stroke:#ffb98a}
+.lab-svg .treffer{stroke:transparent;stroke-width:22;fill:none;pointer-events:stroke;cursor:pointer}
+.lab-svg circle.treffer{fill:transparent;stroke:none;pointer-events:all}
+.lab-svg .el.gewaehlt .draht{stroke:var(--akzent);stroke-width:3.5}
+.lab-svg .el.hat-fehler .draht{stroke-dasharray:5 3}
+.gen-schema line,.gen-schema path,.gen-schema rect{stroke:#c9d4df;stroke-width:2;fill:none;stroke-linecap:round}
+.gen-schema .d-dreieck{fill:#081018}
+.gen-schema .gen-punkt{fill:#c9d4df}
+.gen-schema .leitet line,.gen-schema .leitet path,.gen-schema .leitet rect,.gen-schema line.leitet{stroke:var(--strom)}
+.gen-schema .gen-d.leitet .d-dreieck{fill:var(--strom)}
+.gen-schema .rot line,.gen-schema .rot path,.gen-schema .rot rect{stroke:var(--fehler);stroke-dasharray:5 3}
+.gen-schema .rot .bruch{stroke-dasharray:none;stroke-width:3}
+.gen-osz .gen-kurve{fill:none;stroke-width:2}
+.gen-osz .gen-aus{stroke:var(--strom);stroke-width:2.5}
+.gen-osz .gen-achse{stroke:#5d6b78;stroke-width:1}
+.gen-osz .gen-raster{stroke:#2a3642;stroke-width:1;stroke-dasharray:3 4}
+.gen-osz .gen-cursor{stroke:#fff;stroke-width:1;opacity:.6}
+.kl{white-space:nowrap;vertical-align:top}
+.lab-svg .rotor{pointer-events:none}
+.lab-svg .rotor-bogen{fill:none;stroke:var(--strom);stroke-width:2;stroke-dasharray:6 4}
+.lab-svg .rotor-pfeil{fill:var(--strom);stroke:none}
+.lab-svg .lbl{fill:var(--text2);font:11px system-ui,sans-serif}
+.lab-svg .pol{fill:var(--text);font:700 13px system-ui,sans-serif}
+.lab-svg .kn-pkt{fill:#c9d4df}
+.lab-svg .kn-txt{fill:var(--akzent2);font:600 10.5px system-ui,sans-serif;paint-order:stroke;stroke:#081018;stroke-width:3px}
+.lab-svg .punkte circle{fill:var(--strom)}
+.lab-svg .punkte.kreis-steuer circle,.lab-svg .punkte.kreis-steuer .pfeil{fill:var(--steuer)}
+.lab-svg .punkte.kreis-last circle,.lab-svg .punkte.kreis-last .pfeil{fill:var(--last)}
+.lab-svg .pfeil{fill:var(--strom)}
+.lab-svg .ebene-punkte{pointer-events:none}
+.lab-svg .fehler-mark circle{fill:var(--fehler)}
+.lab-svg .fehler-mark text{fill:#fff;font:700 10px system-ui,sans-serif}
+.lab-svg .kurz{stroke:var(--fehler);stroke-width:2;stroke-dasharray:4 3}
+.lab-svg .kurz-txt{fill:var(--fehler);font:700 11px system-ui,sans-serif}
+.lab-svg .sonde circle{fill:none;stroke-width:3}
+.lab-svg .sonde-rot circle{stroke:#ff4545}
+.lab-svg .sonde-schwarz circle{stroke:#f0f0f0;stroke-dasharray:3 2}
+.lab-svg .sonde text{font:700 10px system-ui,sans-serif;fill:var(--text);paint-order:stroke;stroke:#081018;stroke-width:3px}
+.lab-svg .sonde-rot text{fill:#ff7070}
+.lab-svg .ebene-sonden,.lab-svg .ebene-info{pointer-events:none}
+.lab-legende{display:flex;flex-wrap:wrap;gap:.3rem 1rem;font-size:.82rem;color:var(--text2);align-items:center}
+.pkt{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.3rem;vertical-align:middle}
+.pkt-allg{background:var(--strom)}.pkt-steuer{background:var(--steuer)}.pkt-last{background:var(--last)}
+.lab-optionen{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center}
+.lab-optionen label{display:inline-flex;align-items:center;gap:.4rem;min-height:40px}
+.lab-optionen input{width:20px;height:20px}
+.lab-panel{background:var(--flaeche);border:1px solid var(--rand);border-radius:var(--radius);padding:.8rem}
+.feld{display:flex;flex-direction:column;gap:.2rem;font-size:.88rem;color:var(--text2);margin:.4rem 0;flex:1 1 200px}
+select{min-height:42px;background:var(--flaeche2);color:var(--text);border:1px solid var(--rand);border-radius:8px;padding:.3rem .5rem;font:inherit;max-width:100%}
+.zwei{display:flex;flex-wrap:wrap;gap:.6rem}
+.rot-txt{color:#ff7070}
+.mm-anzeige{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;background:#c8d6b9;color:#16210f;border-radius:8px;
+  padding:.5rem .9rem;margin-bottom:.6rem;font-family:"DejaVu Sans Mono",ui-monospace,monospace;border:3px solid #3a4652}
+.mm-anzeige.warn{background:#e9c7a6}
+.mm-wert{font-size:2rem;font-weight:700;letter-spacing:.02em}
+.mm-art{font-size:1.1rem;font-weight:700}
+.mm-info{font-size:.88rem;color:var(--text2)}
+.mm-info.warn{color:var(--warn)}
+.fehler-box{border:1px dashed var(--fehler);border-radius:8px;padding:.5rem .8rem;margin-top:.4rem}
+.lab-werte summary{cursor:pointer;color:var(--text2);min-height:40px;display:flex;align-items:center}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;padding:.35rem .5rem;border-bottom:1px solid var(--rand)}
+td:not(:first-child){font-variant-numeric:tabular-nums}
+.symptom{background:var(--flaeche);border-left:4px solid var(--akzent);padding:.6rem .9rem;border-radius:4px}
+.antwort{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;margin:.8rem 0}
+.rueck{border-radius:var(--radius);padding:.6rem 1rem;margin-top:.5rem}
+.rueck.ok{background:rgba(63,191,111,.12);border:1px solid var(--ok)}
+.rueck.falsch{background:rgba(255,93,93,.1);border:1px solid var(--fehler)}
+/* Fachwerte */
+.fakt{background:var(--flaeche);border:1px solid var(--rand);border-radius:8px;padding:.5rem .8rem;margin:.4rem 0}
+.fakt-kopf{display:flex;flex-wrap:wrap;gap:.3rem .8rem;align-items:baseline}
+.fakt-t{flex:1 1 260px}
+.fakt-v{font-weight:700;color:var(--akzent2);font-variant-numeric:tabular-nums}
+.fakt-n{margin:.3rem 0 0;font-size:.85rem;color:var(--warn)}
+.fakt-q{margin:.3rem 0 0;font-size:.78rem;color:var(--text2);word-break:break-word}
+.st{display:inline-block;border-radius:99px;padding:0 .55rem;font-size:.75rem;font-weight:700;border:1px solid}
+.st-belegt{color:var(--ok);border-color:var(--ok)}
+.st-nominal{color:var(--steuer);border-color:var(--steuer)}
+.st-herstellerabhaengig{color:var(--last);border-color:var(--last)}
+.st-sekundaer{color:var(--warn);border-color:var(--warn)}
+.st-TODO-PRUEFEN{color:#fff;background:var(--fehler);border-color:var(--fehler)}
+.legende{font-size:.85rem;line-height:1.9}
+#toast{position:fixed;left:50%;bottom:calc(1rem + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:20;max-width:min(92vw,560px);
+  background:#22303e;border:1px solid var(--akzent);color:var(--text);padding:.6rem 1rem;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.5)}
+#updateBanner{display:flex;gap:.8rem;align-items:center;justify-content:center;padding:.5rem 1rem;background:#1d2a12;border-bottom:1px solid var(--ok)}
+#updateBanner[hidden],#toast[hidden]{display:none}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f4f6f8;--flaeche:#fff;--flaeche2:#eef2f6;--rand:#cfd8e1;--text:#14202c;--text2:#4a5a6a;--akzent2:#8a5a00}
+  header.top{background:#fff}
+  .lab-svg-wrap{background:#0b1218}
+}
+@media print{header.top,#updateBanner,.lab-leiste,.lab-optionen{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1><a href="#/">KFZ-Elektronik Trainer</a></h1>
+  <nav aria-label="Hauptnavigation"><a href="#/">Themen</a><a href="#/fakten">Fachwerte</a><a href="#/fortschritt">Fortschritt</a></nav>
+</header>
+<div id="updateBanner" hidden role="status">Neue Version verfügbar. <button type="button" class="btn klein" id="btnUpdate">Aktualisieren</button></div>
+<main id="app" tabindex="-1"><noscript>Diese App benötigt JavaScript.</noscript></main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script id="kern">
+"use strict";
+/* =====================================================================
+   KERN des KFZ-Elektronik-Trainers – DOM-frei.
+   Enthält FACTS (zentrale Fachwerte mit Quellen), die Schaltungs-Engine
+   (Netzliste -> Knotenspannungen/Ströme) und die Netzlisten.
+   Wird in index.html eingebettet (<script id="kern">) und von
+   tools/test-engine.mjs in Node geprüft.
+   ===================================================================== */
+(function (root) {
+
+function deepFreeze(o) {
+  Object.keys(o).forEach(function (k) { var v = o[k]; if (v && typeof v === "object") deepFreeze(v); });
+  return Object.freeze(o);
+}
+
+/* ---------------------------------------------------------------------
+   FACTS – alle Fachwerte der App. Jeder Eintrag:
+     v  Wert, u Einheit, t Bezeichnung,
+     s  Status:  "belegt"            – per Websuche bestätigt (Quelle in q)
+                 "nominal"           – Nennwert; am Fahrzeug messen (transceiverabhängig)
+                 "herstellerabhaengig"
+                 "sekundaer"         – nur Sekundärquellen gefunden, Normtext nicht eingesehen
+                 "TODO-PRUEFEN"      – offen, nicht raten
+     q  Quelle(n), n Hinweis.
+   Geprüft per Websuche am 05.12.2026. Texte in der App beziehen Zahlen
+   ausschließlich von hier (Funktion fv) oder kennzeichnen sie als Rechenbeispiel.
+   --------------------------------------------------------------------- */
+var Q = {
+  r100: "UN-Regelung Nr. 100 (UN R100) Rev. 3 – Text: https://www.mlit.go.jp/jidosha/un/UN_R100.pdf ; EU-Amtsblatt: https://eur-lex.europa.eu/eli/reg/2021/2190/oj",
+  hioki: "Hioki, Equipotential Bonding Test of EV (nach ECE R100): https://www.hioki.com/in-en/learning/applications/detail/id_n1265994",
+  entladung: "Miba, Zwischenkreiskondensator entladen: https://www.miba.com/de/produktbereiche/leistungselektronik/zwischenkreiskondensator-dc-link-entladen ; EBG Resistors: https://www.ebg-resistors.com/de/entladewiderstand-kondensator",
+  ove: "Schulungsanbieter zur OVE R 19:2024-12-01: https://www.hvtechnik.at/images/pdf/hv2.pdf ; https://www.wifi-ooe.at/kurs/7745-hv-2-spannungsfreischaltung-fuer-arbeiten-an-kfz-mit-hochvoltantrieben ; Originaltext: https://shop.ove.at",
+  canHs: "CiA, CAN HS transmission: https://www.can-cia.org/can-knowledge/can-hs-transmission ; NI CAN Physical Layer and Termination Guide: https://www.ni.com/en/support/documentation/supplemental/09/can-physical-layer-and-termination-guide.html",
+  vw66: "SEAT-Reparaturleitfaden (Datenbus prüfen, Anpassungswiderstand 66 Ω im Motorsteuergerät): https://workshop-manuals.com/seat/leon-mk2/ ; Audi S6 BBD, CAN-Bus: https://manuals.autorepairshq.com/Audi/2004/",
+  canXl: "CiA, CAN XL: https://www.can-cia.org/can-knowledge/can-xl ; CiA CAN FD (bis 64 Byte, bis 8 Mbit/s mit SIC): https://www.can-cia.org ; NXP TJA1464 (SIC, bis 8 Mbit/s): https://www.nxp.com/products/TJA1464",
+  lin: "CSS Electronics, LIN Bus Explained: https://www.csselectronics.com/pages/lin-bus-protocol-intro-basics ; TI E2E (1 kΩ Master / 30 kΩ Slave): https://e2e.ti.com/support/interface-group/interface/f/interface-forum/767445 ; Microchip LIN: https://developerhelp.microchip.com/xwiki/bin/view/applications/lin/lin-physical-layer/",
+  flexray: "Vector E-Learning FlexRay Physical Layer: https://elearning.vector.com/mod/page/view.php?id=390 ; NI FlexRay Overview: https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/flexray-automotive-communication-bus-overview.html",
+  flexrayPraxis: "Snap-on, FlexRay Networks: https://snapon.com/EN/US/Diagnostics/News-Center/FlexRay-Networks ; BMW F48 Unterlage: https://www.manualslib.com/manual/1933744/Bmw-F48.html?page=15",
+  din72552: "DIN 72552-2:2014-07 (Normtext nicht eingesehen), Sekundärquelle Wikipedia „Klemmenbezeichnung“: https://de.wikipedia.org/wiki/Klemmenbezeichnung",
+  relaisPraxis: "Übliche Kfz-Relaisbeschriftung 30/87/87a: https://kfz-dietrich.com/blog/klemme-30-klemme-87-bordnetz-grundlagen/ ; https://hc-cargo.com (Terminal Designations Relay)",
+  hellaGen: "Hella Tech World / Technische Information Generator-Fehlersuche: https://www.hella.com/tibi/ti/de/electrics/ti_d_electrics_generator_fehlersuche1.pdf",
+  hellaPruef: "Hella, Checking the alternator: https://www.hella.com/techworld/uk/Technical/Car-electronics-and-electrics/Starting-and-charging-system/Checking-the-alternator-41623",
+  genRegler: "Mein Autolexikon, Generatorregler: https://www.mein-autolexikon.de/lexikon/elektrik/generatorregler.pdf",
+  linRegler: "Infineon LIN-Generatorregler TLE8880 (Sollwert 10,6–16 V, Betrieb ohne Kommunikation mit hinterlegten Parametern): https://www.infineon.com/cms/de/product/automotive-system-ic/alternator-regulator/tle8880tn2/",
+  lichtmaschine: "Lichtmaschine (Gleichrichter, Regler): https://dewiki.de/Lexikon/Lichtmaschine ; Klauenpolläufer mit Erregerwicklung und Schleifringen: https://patents.google.com/patent/DE9314983U1/de",
+  ripple: "Snap-on, Alternator Ripple Test: https://snapon.com/Diagnostics/US/KB/Alternator-Ripple-Test.htm ; MOTOR, Alternator Ripple Effect: https://www.motor.com/magazine-summary/alternator-ripple-effect/",
+  starter: "Starter-Aufbau (Magnetschalter, Motor, Einspurgetriebe, Dauermagnete, Planetengetriebe) und Reihenschluss-Verhalten: https://de.scribd.com/document/813919792/Starter ; https://patents.google.com/patent/AT134895B/de ; Hella Starter-Fehlersuche: https://www.hella.com/tibi/ti/de/electrics/ti_d_electrics_starter_fehlersuche1.pdf",
+  bldc: "kfz-dietrich, BLDC-Motoren im Fahrzeug: https://kfz-dietrich.com/blog/bldc-motor-fahrzeug-werkstatt/ ; Rutronik, Small Electrical Drives: https://www.rutronik.com/article/small-electrical-drives-in-the-vehicle-improving-convenience-on-the-path-towards-autonomous-driving",
+  schritt: "Schrittmotoren in Kfz-Instrumenten (Forum, Sekundärquelle): https://www.mikrocontroller.net/topic/507333",
+  emaschine: "ingenieur.de, PSM, ASM oder Reluktanzmotor: https://www.ingenieur.de/technik/fachbereiche/verkehr/pmsm-asm-oder-reluktanzmotor-welcher-e-antrieb-hat-die-nase-vorn/",
+  asm: "Universität Rostock, Asynchronmaschinen: https://www.iee.uni-rostock.de/storages/uni-rostock/Alle_IEF/IEE/Teil_3_Asynchronmaschinen.pdf",
+  fluke: "Fluke 83V/87V Spezifikation, Eingangsimpedanz V DC 10 MΩ (< 100 pF): https://my.fluke.com/en-us/article/KA-04308",
+  iacs: "International Annealed Copper Standard, 100 % IACS = 58 MS/m bei 20 °C: https://en.wikipedia.org/wiki/International_Annealed_Copper_Standard"
+};
+
+var FACTS = deepFreeze({
+  meta: { stand: "Dezember 2026", geprueft: "2026-12-05" },
+
+  hv: {
+    dcUnten:  { v: 60,   u: "V",   t: "Hochvolt DC: größer als",            s: "belegt", q: Q.r100 },   // UN R100: > 60 V
+    dcOben:   { v: 1500, u: "V",   t: "Hochvolt DC: bis einschließlich",    s: "belegt", q: Q.r100 },   // UN R100: ≤ 1500 V DC
+    acUnten:  { v: 30,   u: "V",   t: "Hochvolt AC (Effektivwert): größer als", s: "belegt", q: Q.r100 }, // UN R100: > 30 V AC eff.
+    acOben:   { v: 1000, u: "V",   t: "Hochvolt AC (Effektivwert): bis einschließlich", s: "belegt", q: Q.r100 }, // ≤ 1000 V AC eff.
+    isoDc:    { v: 100,  u: "Ω/V", t: "Isolationswiderstand mindestens (DC-Kreis)", s: "belegt", q: Q.r100,
+                n: "Gilt, wenn DC- und AC-Kreise galvanisch getrennt sind. Bei verbundenen Kreisen gilt 500 Ω/V, außer die AC-Kreise sind zusätzlich geschützt." },
+    isoAc:    { v: 500,  u: "Ω/V", t: "Isolationswiderstand mindestens (AC-Kreis)", s: "belegt", q: Q.r100 },
+    paMax:    { v: 0.1,  u: "Ω",   t: "Potenzialausgleich: Widerstand kleiner als", s: "belegt", q: Q.r100 + " ; " + Q.hioki },
+    paStrom:  { v: 0.2,  u: "A",   t: "Potenzialausgleich: Prüfstrom mindestens",  s: "belegt", q: Q.r100 + " ; " + Q.hioki },
+    entladeU: { v: 60,   u: "V",   t: "Zwischenkreis aktiv entladen auf unter",    s: "sekundaer", q: Q.entladung,
+                n: "Nur über Herstellerangaben belegt; der zugrunde liegende Normtext (z. B. ISO 6469-3, LV 123, FMVSS) wurde nicht eingesehen." },
+    entladeT: { v: 5,    u: "s",   t: "Zwischenkreis: Entladezeit höchstens",      s: "sekundaer", q: Q.entladung },
+    schuetzReihenfolge: { text: "Schaltreihenfolge der HV-Schütze und Vorladeschwellen", s: "herstellerabhaengig",
+                q: "Herstellervorgabe des jeweiligen Fahrzeugs", n: "Immer nach Herstellerunterlage – keine allgemeingültigen Werte." }
+  },
+
+  ove: {
+    richtlinie: { text: "OVE-Richtlinie R 19", s: "belegt", q: Q.ove },
+    ausgabe:    { text: "2024-12-01", s: "belegt", q: Q.ove, n: "Ersetzt laut Schulungsanbietern die Ausgabe 2021-06-01." },
+    stufen: [
+      { id: "HV-0", text: "Sensibilisierung", s: "belegt", q: Q.ove },
+      { id: "HV-1", text: "TODO-PRUEFEN: Wortlaut aus dem Originaltext übernehmen", s: "TODO-PRUEFEN", q: Q.ove,
+        n: "Schulungsanbieter beschreiben HV-1 (Ausgabe 2021) als allgemeine Systemkenntnis und Arbeiten an spannungsfrei geschalteten Systemen – Sekundärquelle." },
+      { id: "HV-A", text: "TODO-PRUEFEN: laut Schulungsanbietern neu in der Ausgabe 2024 (Erweiterung zu HV-1 für das Bewegen von HV-Fahrzeugen)", s: "TODO-PRUEFEN", q: Q.ove },
+      { id: "HV-2", text: "Arbeiten am HV-System inklusive Freischalten; keine Arbeiten unter Spannung", s: "belegt", q: Q.ove },
+      { id: "HV-3", text: "TODO-PRUEFEN: genaue Stufenbeschreibung aus dem Originaltext übernehmen", s: "TODO-PRUEFEN", q: Q.ove,
+        n: "Schulungsanbieter nennen Arbeiten unter Spannung bzw. an beschädigten HV-Systemen – Sekundärquelle." }
+    ]
+  },
+
+  can: {
+    hs: {
+      rezessiv: { v: 2.5, u: "V", t: "High-Speed-CAN rezessiv: CAN-High und CAN-Low", s: "nominal", q: Q.canHs,
+                  n: "TODO-PRUEFEN: Pegel gegen Masse sind transceiverabhängig – typisch, am Fahrzeug messen." },
+      domHigh:  { v: 3.5, u: "V", t: "High-Speed-CAN dominant: CAN-High", s: "nominal", q: Q.canHs,
+                  n: "TODO-PRUEFEN: typisch, am Fahrzeug messen." },
+      domLow:   { v: 1.5, u: "V", t: "High-Speed-CAN dominant: CAN-Low", s: "nominal", q: Q.canHs,
+                  n: "TODO-PRUEFEN: typisch, am Fahrzeug messen." },
+      diff:     { v: 2,   u: "V", t: "High-Speed-CAN dominant: Differenzspannung", s: "nominal", q: Q.canHs },
+      abschluss:     { v: 120, u: "Ω", t: "Abschlusswiderstand je Busende (2 Stück)", s: "belegt", q: Q.canHs },
+      messGesamt:    { v: 60,  u: "Ω", t: "Messwert zwischen CAN-High und CAN-Low (spannungsfrei), in Ordnung", s: "belegt", q: Q.canHs },
+      messEinFehlt:  { v: 120, u: "Ω", t: "Messwert: ein Abschluss fehlt", s: "belegt", q: Q.canHs },
+      messKurz:      { text: "ca. 0 Ω", t: "Messwert: Kurzschluss CAN-High/CAN-Low", s: "belegt", q: Q.canHs },
+      vwZentral:     { v: 66,  u: "Ω", t: "VW-Konzern, ältere Plattformen: zentraler Abschluss im Motorsteuergerät (ca.)", s: "herstellerabhaengig", q: Q.vw66 }
+    },
+    klassisch: { bytes: { v: 8,    u: "Byte",   t: "CAN klassisch: Nutzdaten bis", s: "belegt", q: Q.canXl },
+                 rate:  { v: 1,    u: "Mbit/s", t: "CAN klassisch: Datenrate bis", s: "belegt", q: Q.canHs } },
+    fd:        { bytes: { v: 64,   u: "Byte",   t: "CAN FD: Nutzdaten bis", s: "belegt", q: Q.canXl },
+                 rate:  { v: 8,    u: "Mbit/s", t: "CAN FD: Datenrate bis (Datenphase, mit SIC-Transceivern)", s: "belegt", q: Q.canXl } },
+    xl:        { bytes: { v: 2048, u: "Byte",   t: "CAN XL: Nutzdaten bis", s: "belegt", q: Q.canXl },
+                 rate:  { v: 20,   u: "Mbit/s", t: "CAN XL: Datenrate bis (mit SIC-XL-Transceivern)", s: "belegt", q: Q.canXl } }
+  },
+
+  lin: {
+    master:     { v: 1,  u: "",       t: "LIN: Master je Bus", s: "belegt", q: Q.lin },
+    teilnehmer: { v: 16, u: "",       t: "LIN: Teilnehmer höchstens (inkl. Master)", s: "belegt", q: Q.lin },
+    rateMin:    { v: 1,  u: "kbit/s", t: "LIN: Datenrate ab", s: "belegt", q: Q.lin },
+    rateMax:    { v: 20, u: "kbit/s", t: "LIN: Datenrate bis", s: "belegt", q: Q.lin },
+    pullMaster: { v: 1,  u: "kΩ",     t: "LIN: Pull-up im Master", s: "belegt", q: Q.lin },
+    pullSlave:  { v: 30, u: "kΩ",     t: "LIN: Pull-up im Slave", s: "belegt", q: Q.lin,
+                  n: "Neuere Transceiver integrieren teils andere Werte (z. B. TI: 45 kΩ) – Datenblatt beachten." },
+    breakBits:  { v: 13, u: "Bit",    t: "LIN-Kopf: Break dominant mindestens", s: "belegt", q: Q.lin },
+    kopf:       { text: "Break, Sync, Identifier", t: "LIN-Kopf (Header)", s: "belegt", q: Q.lin },
+    leitung:    { text: "Eindraht", t: "LIN-Leitung", s: "belegt", q: Q.lin }
+  },
+
+  flexray: {
+    rate:       { v: 10,  u: "Mbit/s", t: "FlexRay: Datenrate je Kanal bis", s: "belegt", q: Q.flexray },
+    leitungen:  { text: "Bus-Plus (BP) / Bus-Minus (BM)", t: "FlexRay: Leitungen", s: "belegt", q: Q.flexray },
+    ruhe:       { v: 2.5, u: "V", t: "FlexRay Ruhepegel BP und BM", s: "belegt", q: Q.flexray },
+    datenHoch:  { v: 3.5, u: "V", t: "FlexRay Daten: hoher Pegel (gegensinnig BP/BM), Nennwert", s: "nominal", q: Q.flexray,
+                  n: "Am Fahrzeug werden auch kleinere Hübe gemessen, z. B. 3,1 V / 1,9 V (Snap-on, BMW F48) – am Fahrzeug messen." },
+    datenTief:  { v: 1.5, u: "V", t: "FlexRay Daten: tiefer Pegel (gegensinnig BP/BM), Nennwert", s: "nominal", q: Q.flexray + " ; " + Q.flexrayPraxis },
+    abschlussMin: { v: 80,  u: "Ω", t: "FlexRay Abschlusswiderstand ab", s: "belegt", q: Q.flexray },
+    abschlussMax: { v: 110, u: "Ω", t: "FlexRay Abschlusswiderstand bis", s: "belegt", q: Q.flexray },
+    segmente:   { text: "statisches und dynamisches Segment", t: "FlexRay Kommunikationszyklus", s: "belegt", q: Q.flexray }
+  },
+
+  /* Klemmenbezeichnungen nach DIN 72552-2 (Ausgabe 2014-07). Normtext nicht eingesehen –
+     Bedeutungen aus Sekundärquelle (Wikipedia „Klemmenbezeichnung“), daher Status "sekundaer".
+     g = Gruppe für die Tabelle. Herstellerspezifisches ist eigens gekennzeichnet. */
+  klemmen: {
+    k30:  { text: "Kl. 30",  g: "Versorgung", t: "Plusleitung direkt von der Batterie (Dauerplus)", s: "sekundaer", q: Q.din72552 },
+    k30a: { text: "Kl. 30a", g: "Versorgung", t: "Plusleitung von der 2. Batterie (Batterieumschaltung 12/24 V)", s: "sekundaer", q: Q.din72552 },
+    k31:  { text: "Kl. 31",  g: "Versorgung", t: "Minusleitung direkt von der Batterie bzw. Fahrzeugmasse", s: "sekundaer", q: Q.din72552 },
+    k31b: { text: "Kl. 31b", g: "Versorgung", t: "Über Schalter oder Relais geschaltete Masse", s: "sekundaer", q: Q.din72552 },
+    k15:  { text: "Kl. 15",  g: "Versorgung", t: "Geschaltetes Plus vom Zündstartschalter (Zündung ein)", s: "sekundaer", q: Q.din72552 },
+    k15a: { text: "Kl. 15a", g: "Versorgung", t: "Ausgang am Vorwiderstand zu Zündspule und Starter (ältere Zündanlagen)", s: "sekundaer", q: Q.din72552 },
+    k75:  { text: "Kl. 75",  g: "Versorgung", t: "Autoradio, Zigarettenanzünder", s: "sekundaer", q: Q.din72552 },
+    kX:   { text: "Kl. X",   g: "Versorgung", t: "Zündungsplus, das beim Anlassen zur Entlastung der Batterie abgeschaltet wird (herstellerspezifisch, nicht DIN 72552)", s: "herstellerabhaengig", q: Q.din72552 },
+    k1:   { text: "Kl. 1",   g: "Zündung (ältere Anlagen)", t: "Zündspule zum Unterbrecherkontakt bzw. Zündsteuergerät", s: "sekundaer", q: Q.din72552 },
+    k4:   { text: "Kl. 4",   g: "Zündung (ältere Anlagen)", t: "Hochspannung von der Zündspule zum Zündverteiler", s: "sekundaer", q: Q.din72552 },
+    k50:  { text: "Kl. 50",  g: "Start", t: "Startsignal zum Starter (Magnetschalter)", s: "sekundaer", q: Q.din72552 },
+    kBp:  { text: "B+",      g: "Generator", t: "Batterieplus am Drehstromgenerator", s: "sekundaer", q: Q.din72552 },
+    kBm:  { text: "B−",      g: "Generator", t: "Batterieminus am Drehstromgenerator", s: "sekundaer", q: Q.din72552 },
+    kDp:  { text: "D+",      g: "Generator", t: "Dynamo-Plus (Anschluss Ladekontrollleuchte/Vorerregung bei Generatoren mit D+)", s: "sekundaer", q: Q.din72552 + " ; " + Q.hellaGen },
+    kDm:  { text: "D−",      g: "Generator", t: "Dynamo-Minus", s: "sekundaer", q: Q.din72552 },
+    kDF:  { text: "DF",      g: "Generator", t: "Dynamofeld (Erregerwicklung) am Generatorregler", s: "sekundaer", q: Q.din72552 },
+    k61:  { text: "Kl. 61",  g: "Generator", t: "Verbindung Gleichrichter/Regler, reglerseitiger Anschluss der Ladekontrollleuchte", s: "sekundaer", q: Q.din72552 },
+    kW:   { text: "W",       g: "Generator", t: "Drehzahlsignal am Drehstromgenerator", s: "sekundaer", q: Q.din72552, n: "Ob W in DIN 72552 genormt ist, sagt die Quelle nicht ausdrücklich." },
+    k54:  { text: "Kl. 54",  g: "Beleuchtung", t: "Bremslicht", s: "sekundaer", q: Q.din72552 },
+    k56:  { text: "Kl. 56",  g: "Beleuchtung", t: "Scheinwerferlicht (Eingang Umschaltung)", s: "sekundaer", q: Q.din72552 },
+    k56a: { text: "Kl. 56a", g: "Beleuchtung", t: "Fernlicht und Fernlicht-Kontrollleuchte", s: "sekundaer", q: Q.din72552 },
+    k56b: { text: "Kl. 56b", g: "Beleuchtung", t: "Abblendlicht", s: "sekundaer", q: Q.din72552 },
+    k57a: { text: "Kl. 57a", g: "Beleuchtung", t: "Parklicht", s: "sekundaer", q: Q.din72552 },
+    k58:  { text: "Kl. 58",  g: "Beleuchtung", t: "Begrenzungs-, Schluss-, Kennzeichen- und Instrumentenleuchten", s: "sekundaer", q: Q.din72552 },
+    k49:  { text: "Kl. 49",  g: "Blinker", t: "Eingang Blinkgeber", s: "sekundaer", q: Q.din72552 },
+    k49a: { text: "Kl. 49a", g: "Blinker", t: "Ausgang Blinkgeber", s: "sekundaer", q: Q.din72552 },
+    kC:   { text: "C",       g: "Blinker", t: "Kontrollleuchte Fahrtrichtungsanzeiger", s: "sekundaer", q: Q.din72552 },
+    kL:   { text: "L",       g: "Blinker", t: "Blinker links", s: "sekundaer", q: Q.din72552 },
+    kR:   { text: "R",       g: "Blinker", t: "Blinker rechts", s: "sekundaer", q: Q.din72552 },
+    k53:  { text: "Kl. 53",  g: "Wischer", t: "Wischermotor, Eingang Plus", s: "sekundaer", q: Q.din72552 },
+    k53a: { text: "Kl. 53a", g: "Wischer", t: "Wischer-Endabstellung Plus", s: "sekundaer", q: Q.din72552 },
+    k85:  { text: "Kl. 85",  g: "Relais (DIN 72552-2)", t: "Relaisspule Minus (Ausgang Steuerstromkreis)", s: "sekundaer", q: Q.din72552 },
+    k86:  { text: "Kl. 86",  g: "Relais (DIN 72552-2)", t: "Relaisspule Plus (Eingang Steuerstromkreis)", s: "sekundaer", q: Q.din72552 },
+    k87d: { text: "Kl. 87",  g: "Relais (DIN 72552-2)", t: "Eingang Arbeitsstromkreis (Öffner und Wechsler) laut Norm", s: "sekundaer", q: Q.din72552 },
+    k87ad:{ text: "Kl. 87a", g: "Relais (DIN 72552-2)", t: "Ausgang Arbeitsstromkreis (Öffner) laut Norm", s: "sekundaer", q: Q.din72552 },
+    k88:  { text: "Kl. 88",  g: "Relais (DIN 72552-2)", t: "Eingang Arbeitsstromkreis (Schließer) laut Norm", s: "sekundaer", q: Q.din72552 },
+    k30r: { text: "Kl. 30 (Relais)", g: "Relais (übliche Beschriftung)", t: "Kontakteingang", s: "herstellerabhaengig", q: Q.relaisPraxis,
+            n: "Gängige Kfz-Kleinrelais sind mit 30/87/87a beschriftet. Das weicht von den Bedeutungen in DIN 72552-2 ab – Aufdruck und Stromlaufplan des Herstellers gelten." },
+    k87:  { text: "Kl. 87",  g: "Relais (übliche Beschriftung)", t: "Ausgang Schließer: mit 30 verbunden, wenn das Relais angezogen hat", s: "herstellerabhaengig", q: Q.relaisPraxis },
+    k87a: { text: "Kl. 87a", g: "Relais (übliche Beschriftung)", t: "Ausgang Öffner: mit 30 verbunden, wenn das Relais abgefallen ist", s: "herstellerabhaengig", q: Q.relaisPraxis }
+  },
+
+  generator: {
+    regelspannung: { text: "ca. 14 bis 15 V, je nach Fahrzeughersteller", t: "Regelspannung Pkw-Generator (konventioneller Regler)", s: "sekundaer", q: Q.genRegler,
+                     n: "Temperaturabhängige Regelung möglich. Immer Herstellerwert verwenden." },
+    linSoll:       { text: "10,6 V bis 16 V (Beispiel: Infineon-LIN-Regler)", t: "Sollspannung per LIN vom Motor-/Energiemanagement-Steuergerät vorgebbar", s: "belegt", q: Q.linRegler,
+                     n: "Bei geregelten Generatoren kann die Ladespannung deshalb im Betrieb deutlich schwanken – das ist nicht automatisch ein Fehler." },
+    linNotlauf:    { text: "Regler arbeitet mit hinterlegten Parametern weiter", t: "LIN-Regler ohne Kommunikation", s: "belegt", q: Q.linRegler },
+    vorerregung:   { text: "Ladekontrollleuchte leuchtet, solange die Vorerregung aktiv ist", t: "Vorerregung und Ladekontrolle", s: "belegt", q: Q.hellaGen,
+                     n: "Erlöschen zeigt die Selbsterregung an, beweist aber nicht, dass geladen wird – Ladespannung messen." },
+    rueckstrom:    { text: "Plusdioden sperren den Rückstrom, wenn die Generatorspannung unter die Batteriespannung fällt", t: "Gleichrichter (B6-Brücke, sechs Dioden)", s: "belegt", q: Q.lichtmaschine },
+    plusdiodeKurz: { text: "Batterie bzw. B+ sofort abklemmen, Generator instand setzen oder ersetzen", t: "Kurzschluss einer Plusdiode", s: "belegt", q: Q.hellaPruef },
+    rippleDiode:   { text: "fehlende Kuppe im Welligkeitsbild (AC-gekoppelt an B+)", t: "Unterbrochene Gleichrichterdiode im Oszillogramm", s: "belegt", q: Q.ripple,
+                     n: "Mit unterbrochener Diode kann der Generator noch einen Großteil seiner Leistung abgeben – die Ladespannung allein schließt den Fehler nicht aus." },
+    rippleGrenze:  { text: "Quellen widersprechen sich – Herstellerangabe verwenden", t: "Grenzwert für die Welligkeit", s: "herstellerabhaengig", q: Q.ripple }
+  },
+
+  motor: {
+    reihenschluss: { text: "sehr hohe Drehzahl im Leerlauf", t: "Reihenschlussmotor (klassischer Starter) unbelastet", s: "sekundaer", q: Q.starter },
+    starterAufbau: { text: "Magnetschalter, Elektromotor, Einspurgetriebe; teils Dauermagnete und Planetengetriebe (Vorgelege)", t: "Aufbau Starter", s: "sekundaer", q: Q.starter },
+    magnetschalter:{ text: "spurt das Ritzel ein und schließt über die Kontaktbrücke den Hauptstrom", t: "Magnetschalter des Starters", s: "sekundaer", q: Q.starter },
+    bldc:          { text: "Kühler- und Innenraumgebläse, Kühlmittelpumpen, Kraftstoff- und Vakuumpumpen", t: "Einsatz bürstenloser Gleichstrommotoren (BLDC)", s: "belegt", q: Q.bldc },
+    schritt:       { text: "Position nur über die Ansteuerung bekannt (Referenzlauf/Nullstellung)", t: "Schrittmotor", s: "sekundaer", q: Q.schritt },
+    emaschinen:    { text: "permanenterregte Synchronmaschine (PSM) und Asynchronmaschine (ASM)", t: "Häufigste Antriebsmaschinen in Elektrofahrzeugen", s: "belegt", q: Q.emaschine },
+    asmSchlupf:    { text: "Läufer dreht im Motorbetrieb langsamer als das Drehfeld (Schlupf)", t: "Asynchronmaschine", s: "belegt", q: Q.asm },
+    smSynchron:    { text: "Läufer dreht synchron mit dem Drehfeld", t: "Synchronmaschine", s: "belegt", q: Q.asm }
+  },
+  messgeraet: {
+    riV: { v: 10, u: "MΩ", t: "Eingangswiderstand Digitalmultimeter, V DC (typisch)", s: "belegt", q: Q.fluke,
+           n: "Modellannahme der App für das virtuelle Multimeter; andere Geräte siehe Datenblatt." }
+  },
+
+  physik: {
+    leitwertCu: { v: 58, u: "MS/m", t: "Leitfähigkeit Kupfer (100 % IACS, 20 °C)", s: "belegt", q: Q.iacs,
+                  n: "Daraus spezifischer Widerstand ρ = 1/58 Ω·mm²/m ≈ 0,01724 Ω·mm²/m." }
+  }
+});
+
+/* ---------- Zugriff und deutsche Zahlformatierung ---------- */
+function fact(pfad) {
+  var f = pfad.split(".").reduce(function (o, k) { return o == null ? undefined : o[k]; }, FACTS);
+  if (!f || (f.v === undefined && f.text === undefined)) throw new Error("FACTS: unbekannter Eintrag " + pfad);
+  return f;
+}
+function zahl(v, stellen) {
+  if (v === null || v === undefined || !isFinite(v)) return "–";
+  var s = stellen === undefined ? String(+v.toPrecision(12)) : v.toFixed(stellen);
+  var neg = s.charAt(0) === "-"; if (neg) s = s.slice(1);
+  var teile = s.split("."), ganz = teile[0];
+  if (ganz.length > 4) ganz = ganz.replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+  return (neg ? "−" : "") + ganz + (teile[1] ? "," + teile[1] : "");
+}
+/** Fachwert als Text, z. B. fv("can.hs.rezessiv") -> "2,5 V" */
+function fv(pfad) {
+  var f = fact(pfad);
+  if (f.v === undefined) return f.text;
+  return zahl(f.v) + (f.u ? " " + f.u : "");
+}
+
+/* =====================================================================
+   SCHALTUNGS-ENGINE
+   Gleichstrom-Arbeitspunkt per Knotenpotenzialverfahren (Nodal Analysis).
+   Jedes Element wird als Zweig  I_ab = g·(Va − Vb) + src  modelliert
+   (Leitwert + Stromquelle, Norton-Ersatz). Nichtlineare/zustandsbehaftete
+   Elemente (Diode, Relais, Sicherung) werden iterativ bis zur
+   Konsistenz gelöst. Stromrichtung: I > 0 heißt Strom von Anschluss a
+   nach b durch das Element (technische Stromrichtung).
+   ===================================================================== */
+
+/* Modellannahmen der Simulation (keine Fachwerte, sondern Rechengrößen) */
+var MODELL = deepFreeze({
+  rKontakt: 0.002,      // Ω   geschlossener Schalter/Relaiskontakt (Modellannahme)
+  rSicherung: 0.005,    // Ω   intakte Sicherung (Modellannahme)
+  rKurzschluss: 0.002,  // Ω   satter Kurzschluss (Modellannahme)
+  gAus: 1e-12,          // S   offener Kontakt / Unterbrechung
+  gMin: 1e-12,          // S   numerische Stütze je Knoten gegen Masse
+  diodeUf: 0.7,         // V   Durchlassspannung Si-Diode (Rechenbeispiel)
+  diodeRon: 0.05,       // Ω   Bahnwiderstand Diode (Rechenbeispiel)
+  sicherungFaktor: 2,   // Sicherung löst im Modell ab 2 × Nennstrom aus (real: zeitabhängige Kennlinie)
+  rMessV: FACTS.messgeraet.riV.v * 1e6,  // Ω  Eingangswiderstand virtuelles Multimeter
+  pruefstromOhm: 1e-3,  // A   Prüfstrom des virtuellen Ohmmeters (Modellannahme)
+  ohmOL: 40e6,          // Ω   Anzeige „OL“ oberhalb (Messbereichsende, Modellannahme)
+  rhoCu: 1 / FACTS.physik.leitwertCu.v,  // Ω·mm²/m
+  verbunden: 1e-6,      // S   ab diesem Leitwert gilt ein Zweig als leitende Verbindung
+  maxIter: 60
+});
+
+var FEHLER = deepFreeze({
+  unterbrechung: { name: "Unterbrechung" },
+  uebergang:     { name: "Übergangswiderstand" },
+  masseschluss:  { name: "Kurzschluss nach Masse" },
+  plusschluss:   { name: "Kurzschluss nach Plus" }
+});
+var ALLE_FEHLER = ["unterbrechung", "uebergang", "masseschluss", "plusschluss"];
+
+/* Bauteiltypen: Anzeigename, Anschlussnamen (a, b), erlaubte Fehler */
+var TYPEN = deepFreeze({
+  batterie:       { name: "Batterie",        pins: ["−", "+"], fehler: ["unterbrechung", "uebergang"] },
+  widerstand:     { name: "Widerstand",      pins: ["1", "2"], fehler: ALLE_FEHLER },
+  lampe:          { name: "Glühlampe",       pins: ["1", "2"], fehler: ALLE_FEHLER },
+  motor:          { name: "Motor",           pins: ["1", "2"], fehler: ALLE_FEHLER },
+  schalter:       { name: "Schalter",        pins: ["1", "2"], fehler: ALLE_FEHLER },
+  sicherung:      { name: "Sicherung",       pins: ["1", "2"], fehler: ALLE_FEHLER },
+  diode:          { name: "Diode",           pins: ["Anode", "Kathode"], fehler: ALLE_FEHLER },
+  relais_spule:   { name: "Relaisspule",     pins: ["86", "85"], fehler: ALLE_FEHLER },
+  relais_kontakt: { name: "Relaiskontakt",   pins: ["30", "87"], fehler: ALLE_FEHLER },
+  leitung:        { name: "Leitung",         pins: ["1", "2"], fehler: ALLE_FEHLER }
+});
+
+/** Anschlussnamen eines Elements (Relais-Öffner: 30/87a) */
+function pinNamen(e) {
+  if (e.typ === "relais_kontakt" && e.art === "oeffner") return ["30", "87a"];
+  return TYPEN[e.typ].pins;
+}
+
+/** Alle Elemente (Bauteile + Leitungen) einer Netzliste, Leitungen mit typ "leitung" */
+function elemente(net) {
+  var w = (net.leitungen || []).map(function (l) {
+    var e = {}; Object.keys(l).forEach(function (k) { e[k] = l[k]; }); e.typ = "leitung"; return e;
+  });
+  return (net.bauteile || []).concat(w);
+}
+function elementById(net, id) {
+  var es = elemente(net);
+  for (var i = 0; i < es.length; i++) if (es[i].id === id) return es[i];
+  return null;
+}
+function knotenById(net, id) {
+  for (var i = 0; i < net.knoten.length; i++) if (net.knoten[i].id === id) return net.knoten[i];
+  return null;
+}
+/** Widerstand einer Leitung: R direkt oder aus Länge l (m) und Querschnitt q (mm²) */
+function leitungR(e) {
+  if (typeof e.R === "number") return e.R;
+  return MODELL.rhoCu * e.l / e.q;
+}
+function lampeR(e) { return e.Un * e.Un / e.Pn; }   // Nennbetrieb, R = U²/P (heißer Faden)
+
+/** Strukturprüfung einer Netzliste – liefert Liste von Fehlermeldungen */
+function pruefeNetz(net) {
+  var err = [], ids = {}, kn = {};
+  if (!net || !Array.isArray(net.knoten) || !Array.isArray(net.bauteile)) return ["Netzliste unvollständig"];
+  net.knoten.forEach(function (k) {
+    if (kn[k.id]) err.push("Knoten doppelt: " + k.id);
+    kn[k.id] = k;
+    if (typeof k.x !== "number" || typeof k.y !== "number") err.push("Knoten ohne Koordinaten: " + k.id);
+  });
+  if (!net.knoten.some(function (k) { return k.masse; })) err.push("Kein Masseknoten (masse: true)");
+  if (net.plus && !kn[net.plus]) err.push("plus verweist auf unbekannten Knoten: " + net.plus);
+  elemente(net).forEach(function (e) {
+    if (ids[e.id]) err.push("Element-ID doppelt: " + e.id);
+    ids[e.id] = e;
+    if (!TYPEN[e.typ]) err.push(e.id + ": unbekannter Typ " + e.typ);
+    if (!kn[e.a]) err.push(e.id + ": Anschluss a auf unbekanntem Knoten " + e.a);
+    if (!kn[e.b]) err.push(e.id + ": Anschluss b auf unbekanntem Knoten " + e.b);
+    if (e.a === e.b) err.push(e.id + ": a und b identisch");
+    var num = function (n) { if (!(typeof e[n] === "number" && e[n] > 0)) err.push(e.id + ": " + n + " fehlt oder ≤ 0"); };
+    switch (e.typ) {
+      case "batterie": num("U"); num("Ri"); break;
+      case "widerstand": case "motor": case "relais_spule": num("R"); break;
+      case "lampe": num("Un"); num("Pn"); break;
+      case "sicherung": num("In"); break;
+      case "leitung": if (typeof e.R !== "number") { num("l"); num("q"); } break;
+    }
+    if (e.typ === "relais_spule") { num("Uan"); num("Uab"); if (e.Uab >= e.Uan) err.push(e.id + ": Uab muss kleiner als Uan sein"); }
+    if (e.typ === "relais_kontakt" && !(ids[e.spule] || (net.bauteile || []).some(function (b) { return b.id === e.spule && b.typ === "relais_spule"; })))
+      err.push(e.id + ": Spule " + e.spule + " fehlt");
+    if (e.typ === "relais_kontakt" && e.art !== "schliesser" && e.art !== "oeffner") err.push(e.id + ": art muss schliesser oder oeffner sein");
+    (e.via || []).forEach(function (p) { if (!Array.isArray(p) || p.length !== 2) err.push(e.id + ": via-Punkt ungültig"); });
+  });
+  (net.bedienung || []).forEach(function (bd) {
+    if (!Array.isArray(bd.stellungen) || !bd.stellungen.length) { err.push("Bedienung " + bd.id + ": keine Stellungen"); return; }
+    if (!(bd.start >= 0 && bd.start < bd.stellungen.length)) err.push("Bedienung " + bd.id + ": start ungültig");
+    bd.stellungen.forEach(function (st) {
+      Object.keys(st.schalter || {}).forEach(function (sid) {
+        var e = ids[sid];
+        if (!e || e.typ !== "schalter") err.push("Bedienung " + bd.id + ": " + sid + " ist kein Schalter");
+      });
+    });
+  });
+  (net.faelle || []).forEach(function (f) {
+    (f.fehler || []).forEach(function (fe) { pruefeFehler(net, fe, err, "Fall " + f.id); });
+    if (!ids[f.loesung]) err.push("Fall " + f.id + ": Lösung " + f.loesung + " unbekannt");
+    if (f.stellung) Object.keys(f.stellung).forEach(function (bid) {
+      if (!(net.bedienung || []).some(function (b) { return b.id === bid; })) err.push("Fall " + f.id + ": Bedienung " + bid + " unbekannt");
+    });
+  });
+  return err;
+}
+
+/** Schalter, die zu einer Bedienung (z. B. Zündanlassschalter) gehören */
+function bedienteSchalter(net) {
+  var m = {};
+  (net.bedienung || []).forEach(function (bd) { bd.stellungen.forEach(function (st) { Object.keys(st.schalter || {}).forEach(function (sid) { m[sid] = bd.id; }); }); });
+  return m;
+}
+/** Stellung einer Bedienung setzen (setzt alle zugehörigen Schalter) */
+function setzeStellung(net, z, bid, idx) {
+  var bd = (net.bedienung || []).filter(function (b) { return b.id === bid; })[0];
+  if (!bd || !bd.stellungen[idx]) throw new Error("Stellung unbekannt: " + bid + "/" + idx);
+  z.stellung[bid] = idx;
+  var st = bd.stellungen[idx].schalter || {};
+  Object.keys(st).forEach(function (sid) { z.schalter[sid] = !!st[sid]; });
+}
+function pruefeFehler(net, fe, err, wo) {
+  var e = elementById(net, fe.element);
+  if (!e) { err.push(wo + ": Element " + fe.element + " unbekannt"); return; }
+  if (TYPEN[e.typ].fehler.indexOf(fe.typ) < 0) err.push(wo + ": Fehler " + fe.typ + " an " + e.typ + " nicht erlaubt");
+  if ((fe.typ === "masseschluss" || fe.typ === "plusschluss" || fe.typ === "uebergang") && fe.pin !== "a" && fe.pin !== "b") err.push(wo + ": pin a/b fehlt");
+  if (fe.typ === "uebergang" && !(fe.R > 0)) err.push(wo + ": R für Übergangswiderstand fehlt");
+  if (fe.typ === "plusschluss" && !net.plus) err.push(wo + ": Netz ohne plus-Knoten");
+}
+
+/** Anfangszustand einer Schaltung (Bedienzustand + eingebaute Fehler) */
+function neuerZustand(net) {
+  var z = { schalter: {}, fehler: {}, sicherungDefekt: {}, relaisAn: {}, diodeAn: {}, batterieAb: false, stellung: {} };
+  (net.bauteile || []).forEach(function (e) {
+    if (e.typ === "schalter") z.schalter[e.id] = !!e.zu;
+  });
+  (net.bedienung || []).forEach(function (bd) { setzeStellung(net, z, bd.id, bd.start); });
+  return z;
+}
+function kopie(o) { return JSON.parse(JSON.stringify(o)); }
+
+/* ---------- lineares Gleichungssystem (Gauß mit Spaltenpivot) ---------- */
+function loeseLGS(A, b) {
+  var n = b.length, i, j, k;
+  for (k = 0; k < n; k++) {
+    var p = k, max = Math.abs(A[k][k]);
+    for (i = k + 1; i < n; i++) if (Math.abs(A[i][k]) > max) { max = Math.abs(A[i][k]); p = i; }
+    if (max === 0) throw new Error("Gleichungssystem singulär");
+    if (p !== k) { var t = A[k]; A[k] = A[p]; A[p] = t; var tb = b[k]; b[k] = b[p]; b[p] = tb; }
+    for (i = k + 1; i < n; i++) {
+      var f = A[i][k] / A[k][k];
+      if (f === 0) continue;
+      for (j = k; j < n; j++) A[i][j] -= f * A[k][j];
+      b[i] -= f * b[k];
+    }
+  }
+  var x = new Array(n);
+  for (i = n - 1; i >= 0; i--) {
+    var s = b[i];
+    for (j = i + 1; j < n; j++) s -= A[i][j] * x[j];
+    x[i] = s / A[i][i];
+  }
+  return x;
+}
+
+/** Zweigmodell eines Elements im aktuellen Zustand: {g, src} mit I_ab = g·(Va−Vb) + src */
+function zweig(e, z, ohmModus) {
+  var M = MODELL;
+  switch (e.typ) {
+    case "batterie":
+      if (ohmModus || z.batterieAb) return { g: M.gAus, src: 0 };
+      return { g: 1 / e.Ri, src: e.U / e.Ri };
+    case "widerstand": case "motor": case "relais_spule": return { g: 1 / e.R, src: 0 };
+    case "lampe": return { g: 1 / lampeR(e), src: 0 };
+    case "leitung": return { g: 1 / leitungR(e), src: 0 };
+    case "schalter": return { g: z.schalter[e.id] ? 1 / M.rKontakt : M.gAus, src: 0 };
+    case "sicherung": return { g: z.sicherungDefekt[e.id] ? M.gAus : 1 / (e.R || M.rSicherung), src: 0 };
+    case "relais_kontakt":
+      var an = !!z.relaisAn[e.spule];
+      var zu = e.art === "schliesser" ? an : !an;
+      return { g: zu ? 1 / M.rKontakt : M.gAus, src: 0 };
+    case "diode":
+      if (z.diodeAn[e.id]) return { g: 1 / M.diodeRon, src: -(e.Uf || M.diodeUf) / M.diodeRon };
+      return { g: M.gAus, src: 0 };
+  }
+  throw new Error("Typ ohne Modell: " + e.typ);
+}
+
+/**
+ * Löst die Schaltung.
+ * opts.messV  = [rot, schwarz]  – Multimeter (Innenwiderstand) zwischen zwei Knoten
+ * opts.ohm    = [rot, schwarz]  – Ohmmeter: Batterien entfernt, Prüfstrom eingespeist
+ * Rückgabe: { V: {knoten: Volt}, I: {element: Ampere}, U: {element: Va−Vb}, schwebend: {knoten:true},
+ *             zustand, iterationen, konvergiert, ereignisse: [Text] }
+ * Der übergebene Zustand z wird für Sicherungen/Relais/Dioden fortgeschrieben
+ * (außer im Mess-Modus, dort wird auf einer Kopie gerechnet).
+ */
+function loese(net, zIn, opts) {
+  opts = opts || {};
+  var ohm = !!opts.ohm;
+  var z = (opts.messV || ohm) ? kopie(zIn) : zIn;
+  var es = elemente(net), M = MODELL;
+  var masse = {}; net.knoten.forEach(function (k) { if (k.masse) masse[k.id] = true; });
+
+  // Knotenindex (Masseknoten = Referenz −1), Zusatzknoten für Übergangswiderstände
+  var idx = {}, n = 0;
+  net.knoten.forEach(function (k) { idx[k.id] = masse[k.id] ? -1 : n++; });
+  var innen = {};
+  es.forEach(function (e) {
+    var f = z.fehler[e.id];
+    if (f && f.typ === "uebergang") { innen[e.id] = n++; }
+  });
+
+  var ereignisse = [], it, x = null, konvergiert = false;
+  for (it = 1; it <= M.maxIter; it++) {
+    var A = [], b = [], i;
+    for (i = 0; i < n; i++) { A.push(new Array(n).fill(0)); b.push(0); A[i][i] += M.gMin; }
+    var stampG = function (p, q, g) {
+      if (p >= 0) A[p][p] += g;
+      if (q >= 0) A[q][q] += g;
+      if (p >= 0 && q >= 0) { A[p][q] -= g; A[q][p] -= g; }
+    };
+    var stampSrc = function (p, q, src) { if (p >= 0) b[p] -= src; if (q >= 0) b[q] += src; };
+    var anschluss = {};
+    es.forEach(function (e) {
+      var pa = idx[e.a], pb = idx[e.b], f = z.fehler[e.id];
+      if (f && f.typ === "uebergang") {
+        var k = innen[e.id];
+        if (f.pin === "a") { stampG(pa, k, 1 / f.R); pa = k; } else { stampG(pb, k, 1 / f.R); pb = k; }
+      }
+      anschluss[e.id] = [pa, pb];
+      var m = (f && f.typ === "unterbrechung") ? { g: M.gAus, src: 0 } : zweig(e, z, ohm);
+      stampG(pa, pb, m.g); stampSrc(pa, pb, m.src);
+      if (f && (f.typ === "masseschluss" || f.typ === "plusschluss")) {
+        var pin = f.pin === "a" ? idx[e.a] : idx[e.b];
+        var ziel = f.typ === "masseschluss" ? -1 : idx[net.plus];
+        stampG(pin, ziel, 1 / M.rKurzschluss);
+      }
+    });
+    if (opts.messV) stampG(idx[opts.messV[0]], idx[opts.messV[1]], 1 / M.rMessV);
+    if (ohm) stampSrc(idx[opts.ohm[1]], idx[opts.ohm[0]], M.pruefstromOhm); // speist Prüfstrom in „rot“ ein
+
+    x = n ? loeseLGS(A, b) : [];
+    var Vi = function (p) { return p < 0 ? 0 : x[p]; };
+
+    // Zustände prüfen
+    var geaendert = false;
+    es.forEach(function (e) {
+      var pa = anschluss[e.id][0], pb = anschluss[e.id][1];
+      var u = Vi(pa) - Vi(pb), f = z.fehler[e.id];
+      if (f && f.typ === "unterbrechung") return;
+      var m = zweig(e, z, ohm), I = m.g * u + m.src;
+      if (e.typ === "diode") {
+        var uf = e.Uf || M.diodeUf;
+        if (z.diodeAn[e.id] && I < 0) { z.diodeAn[e.id] = false; geaendert = true; }
+        else if (!z.diodeAn[e.id] && u > uf) { z.diodeAn[e.id] = true; geaendert = true; }
+      } else if (e.typ === "relais_spule") {
+        var ua = Math.abs(u);
+        if (!z.relaisAn[e.id] && ua >= e.Uan) { z.relaisAn[e.id] = true; geaendert = true; ereignisse.push(e.id + " zieht an"); }
+        else if (z.relaisAn[e.id] && ua < e.Uab) { z.relaisAn[e.id] = false; geaendert = true; ereignisse.push(e.id + " fällt ab"); }
+      } else if (e.typ === "sicherung" && !ohm && !z.sicherungDefekt[e.id] && Math.abs(I) > M.sicherungFaktor * e.In) {
+        z.sicherungDefekt[e.id] = true; geaendert = true; ereignisse.push(e.id + " hat ausgelöst");
+      }
+    });
+    if (!geaendert) { konvergiert = true; break; }
+  }
+
+  // Ergebnisse
+  var V = {}, I = {}, U = {};
+  var Vx = function (p) { return p < 0 ? 0 : x[p]; };
+  net.knoten.forEach(function (k) { V[k.id] = Vx(idx[k.id]); });
+  es.forEach(function (e) {
+    var f = z.fehler[e.id], pa = idx[e.a], pb = idx[e.b];
+    if (f && f.typ === "uebergang") { if (f.pin === "a") pa = innen[e.id]; else pb = innen[e.id]; }
+    var u = Vx(pa) - Vx(pb);
+    var m = (f && f.typ === "unterbrechung") ? { g: M.gAus, src: 0 } : zweig(e, z, ohm);
+    I[e.id] = m.g * u + m.src;
+    U[e.id] = V[e.a] - V[e.b];
+  });
+  // Fehlerströme (Kurzschluss nach Masse/Plus) für Anzeige
+  var kurz = {};
+  es.forEach(function (e) {
+    var f = z.fehler[e.id];
+    if (f && (f.typ === "masseschluss" || f.typ === "plusschluss")) {
+      var vp = V[f.pin === "a" ? e.a : e.b], vz = f.typ === "masseschluss" ? 0 : V[net.plus];
+      kurz[e.id] = (vp - vz) / M.rKurzschluss;
+    }
+  });
+
+  return { V: V, I: I, U: U, kurz: kurz, schwebend: schwebendeKnoten(net, z, ohm), zustand: z,
+           iterationen: it, konvergiert: konvergiert, ereignisse: ereignisse };
+}
+
+/** Knoten ohne leitende Verbindung zur Masse (Messwert dort nur durch das Messgerät bestimmt) */
+function schwebendeKnoten(net, z, ohm) {
+  var eltern = {};
+  var find = function (a) { while (eltern[a] !== a) { eltern[a] = eltern[eltern[a]]; a = eltern[a]; } return a; };
+  var union = function (a, b) { eltern[find(a)] = find(b); };
+  net.knoten.forEach(function (k) { eltern[k.id] = k.id; });
+  var GND = "#masse"; eltern[GND] = GND;
+  net.knoten.forEach(function (k) { if (k.masse) union(k.id, GND); });
+  elemente(net).forEach(function (e) {
+    var f = z.fehler[e.id];
+    if (f && (f.typ === "masseschluss" || f.typ === "plusschluss")) {
+      union(f.pin === "a" ? e.a : e.b, f.typ === "masseschluss" ? GND : net.plus);
+    }
+    if (f && f.typ === "unterbrechung") return;
+    var g = zweig(e, z, ohm).g;
+    if (e.typ === "batterie" && !ohm && !z.batterieAb) g = 1;   // Quelle verbindet ihre Pole
+    if (g >= MODELL.verbunden) union(e.a, e.b);
+  });
+  var s = {};
+  net.knoten.forEach(function (k) { if (find(k.id) !== find(GND)) s[k.id] = true; });
+  return s;
+}
+
+/* ---------- Virtuelles Multimeter ---------- */
+/** Spannung zwischen rot und schwarz (mit Innenwiderstand des Messgeräts) */
+function messeU(net, z, rot, schwarz) {
+  var r = loese(net, z, { messV: [rot, schwarz] });
+  var schwebend = !!(r.schwebend[rot] || r.schwebend[schwarz]);
+  return { wert: r.V[rot] - r.V[schwarz], schwebend: schwebend };
+}
+/** Widerstand zwischen rot und schwarz – nur spannungsfrei (Batterie abgeklemmt) */
+function messeR(net, z, rot, schwarz) {
+  if (!z.batterieAb) return { gesperrt: true, grund: "Widerstand nur im spannungsfreien Zustand messen – Batterie abklemmen." };
+  if (rot === schwarz) return { wert: 0, OL: false };
+  var r = loese(net, z, { ohm: [rot, schwarz] });
+  var R = (r.V[rot] - r.V[schwarz]) / MODELL.pruefstromOhm;
+  if (!isFinite(R) || R > MODELL.ohmOL || R < 0) return { wert: null, OL: true };
+  return { wert: R, OL: false };
+}
+/** Strom durch ein Element (Messgerät in Reihe, Leitung dafür aufgetrennt gedacht) */
+function messeI(net, z, elementId) {
+  var r = loese(net, kopie(z));
+  return { wert: r.I[elementId] };
+}
+
+/* ---------- Anzeigeformat wie am Messgerät ---------- */
+function formatU(v) {
+  var a = Math.abs(v);
+  if (a < 0.00005) return zahl(0, 1) + " mV";
+  if (a < 1) return zahl(v * 1000, a < 0.1 ? 1 : 0) + " mV";
+  return zahl(v, a < 10 ? 3 : 2) + " V";
+}
+function formatI(i) {
+  var a = Math.abs(i);
+  if (a < 5e-7) return zahl(0, 2) + " A";
+  if (a < 0.001) return zahl(i * 1e6, 0) + " µA";
+  if (a < 1) return zahl(i * 1000, a < 0.1 ? 1 : 0) + " mA";
+  return zahl(i, a < 10 ? 2 : (a < 100 ? 1 : 0)) + " A";
+}
+function formatR(r) {
+  if (r === null || r === undefined) return "OL";
+  if (r < 1) return zahl(r * 1000, 0) + " mΩ";
+  if (r < 1000) return zahl(r, r < 10 ? 2 : 1) + " Ω";
+  if (r < 1e6) return zahl(r / 1000, 2) + " kΩ";
+  return zahl(r / 1e6, 2) + " MΩ";
+}
+
+/* =====================================================================
+   NETZLISTEN
+   Struktur:
+   {
+     id, titel, werte: "rechenbeispiel",   // alle Bauteilwerte sind Rechenbeispiele
+     ansicht: { w, h },                      // SVG-Koordinatensystem
+     plus: "<Knoten-ID>",                    // Ziel für „Kurzschluss nach Plus“ (Kl. 30)
+     knoten:   [ { id, x, y, label?, masse? } ],
+     bauteile: [ { id, typ, a, b, label?, kreis?, ...Werte } ],
+     leitungen:[ { id, a, b, l (m), q (mm²) | R (Ω), via?: [[x,y],...], label?, kreis? } ],
+     faelle:   [ { id, titel, symptom, fehler: [ {element, typ, pin?, R?} ], loesung: elementId, erklaerung } ]
+   }
+   Anschluss a/b: Batterie a = Minus, b = Plus; Diode a = Anode, b = Kathode;
+   Relaisspule a = 86, b = 85; Relaiskontakt a = 30, b = 87.
+   kreis: "steuer" | "last" färbt die Stromanimation (Steuer- und Laststrom getrennt).
+   ===================================================================== */
+var NETZE = deepFreeze({
+  grundstromkreis: {
+    id: "grundstromkreis",
+    titel: "Grundstromkreis mit Sicherung, Schalter und Lampe",
+    werte: "rechenbeispiel",
+    ansicht: { w: 380, h: 250 },
+    plus: "P",
+    knoten: [
+      { id: "M",  x: 50,  y: 215, label: "Batterie − (Kl. 31)", masse: true },
+      { id: "P",  x: 50,  y: 40,  label: "Kl. 30" },
+      { id: "N1", x: 150, y: 40,  label: "Sicherung Ausgang" },
+      { id: "N2", x: 250, y: 40,  label: "Schalter Ausgang" },
+      { id: "N3", x: 320, y: 90,  label: "Lampe Pin 1" },
+      { id: "N4", x: 320, y: 170, label: "Lampe Pin 2" },
+      { id: "K",  x: 320, y: 215, label: "Karosserie" }
+    ],
+    bauteile: [
+      { id: "G1", typ: "batterie",  a: "M",  b: "P",  U: 12.6, Ri: 0.02, label: "G1 12,6 V" },
+      { id: "F1", typ: "sicherung", a: "P",  b: "N1", In: 10, label: "F1 10 A" },
+      { id: "S1", typ: "schalter",  a: "N1", b: "N2", zu: true, label: "S1" },
+      { id: "H1", typ: "lampe",     a: "N3", b: "N4", Un: 12, Pn: 21, label: "H1 21 W" }
+    ],
+    leitungen: [
+      { id: "L1", a: "N2", b: "N3", l: 2,   q: 1,  via: [[320, 40]], label: "L1 Zuleitung" },
+      { id: "L2", a: "N4", b: "K",  l: 0.5, q: 1,  label: "L2 Masse" },
+      { id: "L3", a: "K",  b: "M",  l: 0.4, q: 25, label: "L3 Masseband" }
+    ],
+    faelle: [
+      { id: "gsk-1", titel: "Lampe bleibt dunkel",
+        symptom: "Schalter S1 ist eingeschaltet, die Lampe H1 leuchtet nicht. Die Sicherung F1 ist in Ordnung.",
+        fehler: [ { element: "L2", typ: "unterbrechung" } ], loesung: "L2",
+        erklaerung: "Die Masseleitung L2 ist unterbrochen. Gegen Masse gemessen liegen an beiden Lampenanschlüssen fast Batteriespannung an, über der Lampe selbst fällt kaum Spannung ab. Die volle Spannung steht über der Unterbrechungsstelle an." },
+      { id: "gsk-2", titel: "Lampe leuchtet schwach",
+        symptom: "Die Lampe H1 leuchtet deutlich schwächer als normal.",
+        fehler: [ { element: "L1", typ: "uebergang", pin: "b", R: 3 } ], loesung: "L1",
+        erklaerung: "Übergangswiderstand am lampenseitigen Ende der Zuleitung L1 (z. B. korrodierter Stecker). Unter Last zeigt die Spannungsfallmessung über L1 einen deutlich erhöhten Wert; der Strom im Kreis ist geringer, die Lampe bekommt weniger Spannung." }
+    ]
+  },
+
+  relais: {
+    id: "relais",
+    titel: "Relais: Steuerstromkreis und Laststromkreis",
+    werte: "rechenbeispiel",
+    ansicht: { w: 400, h: 260 },
+    plus: "P",
+    knoten: [
+      { id: "M",  x: 40,  y: 225, label: "Batterie − (Kl. 31)", masse: true },
+      { id: "P",  x: 40,  y: 40,  label: "Kl. 30" },
+      { id: "J",  x: 100, y: 40,  label: "Verteiler" },
+      { id: "A",  x: 180, y: 40,  label: "Relais Kl. 30" },
+      { id: "B",  x: 270, y: 40,  label: "Relais Kl. 87" },
+      { id: "C",  x: 350, y: 90,  label: "Motor Pin 1" },
+      { id: "D",  x: 350, y: 175, label: "Motor Pin 2" },
+      { id: "E",  x: 350, y: 225, label: "Masse Last" },
+      { id: "Q",  x: 100, y: 115, label: "Schalter Eingang" },
+      { id: "R",  x: 190, y: 115, label: "Relais Kl. 86" },
+      { id: "T",  x: 190, y: 185, label: "Relais Kl. 85" },
+      { id: "G",  x: 190, y: 225, label: "Masse Steuerung" }
+    ],
+    bauteile: [
+      { id: "G1", typ: "batterie",  a: "M", b: "P", U: 12.6, Ri: 0.02, label: "G1 12,6 V" },
+      { id: "F2", typ: "sicherung", a: "J", b: "A", In: 15, label: "F2 15 A", kreis: "last" },
+      { id: "K1K", typ: "relais_kontakt", a: "A", b: "B", spule: "K1S", art: "schliesser", label: "K1 30/87", kreis: "last" },
+      { id: "M1", typ: "motor",     a: "C", b: "D", R: 1.2, label: "M1 Lüfter", kreis: "last" },
+      { id: "F1", typ: "sicherung", a: "J", b: "Q", In: 5, label: "F1 5 A", kreis: "steuer" },
+      { id: "S1", typ: "schalter",  a: "Q", b: "R", zu: false, label: "S1", kreis: "steuer" },
+      { id: "K1S", typ: "relais_spule", a: "R", b: "T", R: 80, Uan: 7, Uab: 3, label: "K1 86/85", kreis: "steuer" }
+    ],
+    leitungen: [
+      { id: "L0", a: "P", b: "J", l: 0.3, q: 4 },
+      { id: "L1", a: "B", b: "C", l: 1.5, q: 2.5, via: [[350, 40]], label: "L1 Motorleitung", kreis: "last" },
+      { id: "L2", a: "D", b: "E", l: 0.5, q: 2.5, label: "L2 Masse Motor", kreis: "last" },
+      { id: "L3", a: "E", b: "G", l: 0.5, q: 2.5, kreis: "last" },
+      { id: "L4", a: "T", b: "G", l: 0.5, q: 0.5, label: "L4", kreis: "steuer" },
+      { id: "L5", a: "G", b: "M", l: 0.4, q: 25, label: "Masseband" }
+    ],
+    faelle: [
+      { id: "rel-1", titel: "Lüfter läuft nicht",
+        symptom: "Schalter S1 ist eingeschaltet, der Lüfter M1 läuft nicht. Beide Sicherungen sind in Ordnung.",
+        fehler: [ { element: "L4", typ: "unterbrechung" } ], loesung: "L4",
+        erklaerung: "Die Masseleitung der Relaisspule (L4, Kl. 85) ist unterbrochen. An Kl. 86 und an Kl. 85 liegt gegen Masse Batteriespannung an, über der Spule fällt keine Spannung ab – das Relais zieht nicht an, der Laststromkreis bleibt offen." }
+    ]
+  },
+
+  /* Zündanlassschalter mit Kl. 15, Kl. X (herstellerspezifisch) und Kl. 50 zum Starter.
+     Die obere Leitung ist die Kl.-30-Schiene. Magnetschalter vereinfacht mit einer Wicklung
+     (real: Einzugs- und Haltewicklung). Werte: Rechenbeispiele. */
+  zuendschloss: {
+    id: "zuendschloss",
+    titel: "Zündanlassschalter: Kl. 30, 15, X und 50 mit Starter",
+    werte: "rechenbeispiel",
+    ansicht: { w: 550, h: 310 },
+    plus: "P",
+    knoten: [
+      { id: "M",   x: 80,  y: 290, label: "Batterie − (Kl. 31)", masse: true },
+      { id: "P",   x: 80,  y: 30,  label: "Kl. 30 Batterie +" },
+      { id: "Z1",  x: 160, y: 30,  label: "Zündanlassschalter Kl. 30" },
+      { id: "Z2",  x: 260, y: 30,  label: "Kl.-30-Schiene" },
+      { id: "Z3",  x: 350, y: 30,  label: "Kl.-30-Schiene" },
+      { id: "Z4",  x: 480, y: 30,  label: "Magnetschalter Kl. 30" },
+      { id: "K15", x: 160, y: 100, label: "Kl. 15" },
+      { id: "KX",  x: 260, y: 100, label: "Kl. X" },
+      { id: "K50", x: 350, y: 100, label: "Kl. 50 am Schalter" },
+      { id: "A15", x: 160, y: 165, label: "Steuergerät Plus" },
+      { id: "B15", x: 160, y: 235, label: "Steuergerät Masse" },
+      { id: "M15", x: 160, y: 265, masse: true },
+      { id: "AX",  x: 260, y: 165, label: "Gebläse Plus" },
+      { id: "BX",  x: 260, y: 235, label: "Gebläse Masse" },
+      { id: "MX",  x: 260, y: 265, masse: true },
+      { id: "C50", x: 350, y: 145, label: "Kl. 50 am Magnetschalter" },
+      { id: "V50", x: 350, y: 215, label: "Magnetschalter Masse" },
+      { id: "M50", x: 350, y: 250, masse: true },
+      { id: "SM",  x: 480, y: 140, label: "Starter Plus" },
+      { id: "SG",  x: 480, y: 225, label: "Starter Masse (Motorblock)" },
+      { id: "MM",  x: 480, y: 275, label: "Batterie − über Masseband", masse: true }
+    ],
+    bauteile: [
+      { id: "G1",  typ: "batterie",  a: "M",   b: "P",   U: 12.6, Ri: 0.02, label: "G1 12,6 V" },
+      { id: "S15", typ: "schalter",  a: "Z1",  b: "K15", label: "Kontakt 15" },
+      { id: "SX",  typ: "schalter",  a: "Z2",  b: "KX",  label: "Kontakt X" },
+      { id: "S50", typ: "schalter",  a: "Z3",  b: "K50", label: "Kontakt 50", kreis: "steuer" },
+      { id: "F15", typ: "sicherung", a: "K15", b: "A15", In: 10, label: "F15 10 A" },
+      { id: "R15", typ: "widerstand", a: "A15", b: "B15", R: 12, label: "Steuergerät" },
+      { id: "FX",  typ: "sicherung", a: "KX",  b: "AX",  In: 15, label: "FX 15 A" },
+      { id: "MX1", typ: "motor",     a: "AX",  b: "BX",  R: 1.2, label: "Gebläse" },
+      { id: "K50S", typ: "relais_spule", a: "C50", b: "V50", R: 1, Uan: 7, Uab: 3, label: "Magnetschalter", kreis: "steuer" },
+      { id: "KB",  typ: "relais_kontakt", a: "Z4", b: "SM", spule: "K50S", art: "schliesser", label: "Kontaktbrücke", kreis: "last" },
+      { id: "MS",  typ: "motor",     a: "SM",  b: "SG",  R: 0.06, label: "Starter", kreis: "last" }
+    ],
+    leitungen: [
+      { id: "L30a", a: "P",  b: "Z1", l: 0.3, q: 25, label: "Kl. 30" },
+      { id: "L30b", a: "Z1", b: "Z2", l: 0.3, q: 25 },
+      { id: "L30c", a: "Z2", b: "Z3", l: 0.3, q: 25 },
+      { id: "L30d", a: "Z3", b: "Z4", l: 0.3, q: 25 },
+      { id: "L15M", a: "B15", b: "M15", l: 0.5, q: 1 },
+      { id: "LXM",  a: "BX",  b: "MX",  l: 0.5, q: 2.5 },
+      { id: "L50",  a: "K50", b: "C50", l: 2, q: 1.5, label: "L50", kreis: "steuer" },
+      { id: "L50M", a: "V50", b: "M50", l: 0.3, q: 1.5, kreis: "steuer" },
+      { id: "LMB",  a: "SG",  b: "MM",  l: 0.5, q: 25, label: "Masseband", kreis: "last" }
+    ],
+    bedienung: [
+      { id: "zas", name: "Zündanlassschalter", start: 0, stellungen: [
+        { name: "0 Aus",          schalter: { S15: false, SX: false, S50: false } },
+        { name: "Zündung ein",    schalter: { S15: true,  SX: true,  S50: false } },
+        { name: "Start",          schalter: { S15: true,  SX: false, S50: true } }
+      ] }
+    ],
+    faelle: [
+      { id: "kl-1", titel: "Starter dreht nicht, kein Klicken",
+        symptom: "In Stellung „Start“ dreht der Starter nicht, der Magnetschalter klickt nicht. Bei „Zündung ein“ funktioniert alles.",
+        stellung: { zas: 2 },
+        fehler: [ { element: "L50", typ: "unterbrechung" } ], loesung: "L50",
+        erklaerung: "Die Startleitung (Kl. 50) zwischen Zündanlassschalter und Magnetschalter ist unterbrochen. Am Schalterausgang Kl. 50 liegt gegen Masse Batteriespannung an, am Magnetschalter Kl. 50 keine – die volle Spannung steht über der Unterbrechung." },
+      { id: "kl-2", titel: "Starter dreht zu langsam",
+        symptom: "Der Starter dreht in Stellung „Start“ deutlich zu langsam. Die Batterie ist geladen.",
+        stellung: { zas: 2 },
+        fehler: [ { element: "LMB", typ: "uebergang", pin: "b", R: 0.05 } ], loesung: "LMB",
+        erklaerung: "Übergangswiderstand am Masseband zwischen Motorblock und Batterie-Minus. Beim Starten fließt ein sehr großer Strom; schon ein kleiner Übergangswiderstand erzeugt dort einen großen Spannungsfall, der dem Starter fehlt. Spannungsfall auf der Masseseite unter Last messen (Starter Masse gegen Batterie −)." }
+    ]
+  },
+
+  /* Fensterheber mit Wendeschaltung aus zwei Relais mit Wechselkontakt:
+     Ruhestellung beide Motoranschlüsse über 87a an Masse, ein angezogenes Relais legt
+     seinen Motoranschluss über 87 an Plus. Wechselkontakt = Schließer (30/87) + Öffner (30/87a). */
+  fensterheber: {
+    id: "fensterheber",
+    titel: "Fensterheber: Drehrichtungsumkehr mit zwei Relais",
+    werte: "rechenbeispiel",
+    ansicht: { w: 500, h: 310 },
+    plus: "P",
+    knoten: [
+      { id: "M",   x: 80,  y: 290, label: "Batterie − (Kl. 31)", masse: true },
+      { id: "P",   x: 80,  y: 30,  label: "Kl. 30" },
+      { id: "T",   x: 150, y: 30,  label: "Verteiler" },
+      { id: "R1",  x: 290, y: 30,  label: "K1 Kl. 87" },
+      { id: "R2",  x: 450, y: 30,  label: "K2 Kl. 87" },
+      { id: "A1",  x: 290, y: 150, label: "Motor Pin 1 / K1 Kl. 30" },
+      { id: "A2",  x: 450, y: 150, label: "Motor Pin 2 / K2 Kl. 30" },
+      { id: "G1",  x: 290, y: 225, label: "K1 Kl. 87a" },
+      { id: "G2",  x: 450, y: 225, label: "K2 Kl. 87a" },
+      { id: "GK",  x: 370, y: 262, label: "Masse Kontakte" },
+      { id: "MK",  x: 370, y: 288, masse: true },
+      { id: "Q",   x: 150, y: 95,  label: "Taster Eingang" },
+      { id: "U1",  x: 220, y: 95,  label: "K1 Kl. 86" },
+      { id: "V1",  x: 220, y: 165, label: "K1 Kl. 85" },
+      { id: "MK1", x: 220, y: 195, masse: true },
+      { id: "U2",  x: 150, y: 170, label: "K2 Kl. 86" },
+      { id: "V2",  x: 150, y: 240, label: "K2 Kl. 85" },
+      { id: "MK2", x: 150, y: 268, masse: true }
+    ],
+    bauteile: [
+      { id: "GB",  typ: "batterie",  a: "M",  b: "P",  U: 12.6, Ri: 0.02, label: "G1 12,6 V" },
+      { id: "F1",  typ: "sicherung", a: "T",  b: "R1", In: 20, label: "F1 20 A", kreis: "last" },
+      { id: "F2",  typ: "sicherung", a: "T",  b: "Q",  In: 5,  label: "F2 5 A", kreis: "steuer" },
+      { id: "S1",  typ: "schalter",  a: "Q",  b: "U1", label: "S1 Auf", kreis: "steuer" },
+      { id: "S2",  typ: "schalter",  a: "Q",  b: "U2", label: "S2 Ab", kreis: "steuer" },
+      { id: "K1S", typ: "relais_spule", a: "U1", b: "V1", R: 80, Uan: 7, Uab: 3, label: "K1", kreis: "steuer" },
+      { id: "K2S", typ: "relais_spule", a: "U2", b: "V2", R: 80, Uan: 7, Uab: 3, label: "K2", kreis: "steuer" },
+      { id: "K1A", typ: "relais_kontakt", a: "A1", b: "R1", spule: "K1S", art: "schliesser", label: "K1 30/87", kreis: "last" },
+      { id: "K1B", typ: "relais_kontakt", a: "A1", b: "G1", spule: "K1S", art: "oeffner",    label: "K1 30/87a", kreis: "last" },
+      { id: "K2A", typ: "relais_kontakt", a: "A2", b: "R2", spule: "K2S", art: "schliesser", label: "K2 30/87", kreis: "last" },
+      { id: "K2B", typ: "relais_kontakt", a: "A2", b: "G2", spule: "K2S", art: "oeffner",    label: "K2 30/87a", kreis: "last" },
+      { id: "M1",  typ: "motor",     a: "A1", b: "A2", R: 1.5, label: "M1 Fensterheber", kreis: "last" }
+    ],
+    leitungen: [
+      { id: "L0",  a: "P",  b: "T",  l: 0.5, q: 4 },
+      { id: "LR",  a: "R1", b: "R2", l: 0.2, q: 2.5, kreis: "last" },
+      { id: "LG1", a: "G1", b: "GK", l: 0.2, q: 2.5, via: [[290, 262]], kreis: "last" },
+      { id: "LG2", a: "G2", b: "GK", l: 0.2, q: 2.5, via: [[450, 262]], kreis: "last" },
+      { id: "LGM", a: "GK", b: "MK", l: 0.5, q: 2.5, label: "LGM Masse", kreis: "last" },
+      { id: "LM1", a: "V1", b: "MK1", l: 0.3, q: 0.5, kreis: "steuer" },
+      { id: "LM2", a: "V2", b: "MK2", l: 0.3, q: 0.5, kreis: "steuer" }
+    ],
+    bedienung: [
+      { id: "taster", name: "Fensterheber-Taster", start: 1, stellungen: [
+        { name: "Ab",  schalter: { S1: false, S2: true } },
+        { name: "Aus", schalter: { S1: false, S2: false } },
+        { name: "Auf", schalter: { S1: true,  S2: false } }
+      ] }
+    ],
+    faelle: [
+      { id: "fh-1", titel: "Fenster fährt nur ab",
+        symptom: "Taster „Ab“: Das Fenster fährt nach unten. Taster „Auf“: keine Bewegung, kein Relaisklicken.",
+        stellung: { taster: 2 },
+        fehler: [ { element: "K1S", typ: "unterbrechung" } ], loesung: "K1S",
+        erklaerung: "Die Spule von Relais K1 ist unterbrochen. Bei „Auf“ liegt an Kl. 86 und Kl. 85 von K1 gegen Masse Batteriespannung an, über der Spule fällt keine Spannung ab. Spannungsfrei gemessen zeigt die Spule OL statt ihres Wicklungswiderstands." },
+      { id: "fh-2", titel: "Fenster fährt in keine Richtung",
+        symptom: "Bei „Auf“ und bei „Ab“ klicken die Relais hörbar, das Fenster bewegt sich aber in keine Richtung.",
+        stellung: { taster: 2 },
+        fehler: [ { element: "LGM", typ: "unterbrechung" } ], loesung: "LGM",
+        erklaerung: "Die gemeinsame Masseleitung der beiden Öffnerkontakte (87a) ist unterbrochen. Das angezogene Relais legt Plus an den Motor, der andere Motoranschluss findet über 87a aber keine Masse. Beide Motoranschlüsse liegen gegen Masse auf Plus, über dem Motor fällt keine Spannung ab." }
+    ]
+  }
+});
+
+/* =====================================================================
+   GENERATOR: idealer B6-Gleichrichter (Rechenmodell für die Animation)
+   Phasenspannungen u_k = Û·sin(θ − k·120°), k = U, V, W (normiert, Û = 1).
+   Ausgang ohne Batterie und Last, ideale Dioden: B+ = größte Phasenspannung
+   über eine intakte Plusdiode, B− = kleinste über eine intakte Minusdiode.
+   Unterbrochene Wicklung: Phase fällt für beide Dioden aus.
+   ===================================================================== */
+var PHASEN = ["U", "V", "W"];
+var GEN_FEHLER = deepFreeze([
+  { id: "ok",  name: "kein Fehler", kategorie: "ok" },
+  { id: "pU",  name: "Plusdiode U unterbrochen",  kategorie: "diode", plus: 0 },
+  { id: "pV",  name: "Plusdiode V unterbrochen",  kategorie: "diode", plus: 1 },
+  { id: "pW",  name: "Plusdiode W unterbrochen",  kategorie: "diode", plus: 2 },
+  { id: "mU",  name: "Minusdiode U unterbrochen", kategorie: "diode", minus: 0 },
+  { id: "mV",  name: "Minusdiode V unterbrochen", kategorie: "diode", minus: 1 },
+  { id: "mW",  name: "Minusdiode W unterbrochen", kategorie: "diode", minus: 2 },
+  { id: "wU",  name: "Wicklung U unterbrochen",   kategorie: "phase", phase: 0 },
+  { id: "wV",  name: "Wicklung V unterbrochen",   kategorie: "phase", phase: 1 },
+  { id: "wW",  name: "Wicklung W unterbrochen",   kategorie: "phase", phase: 2 }
+]);
+function genFehler(id) { for (var i = 0; i < GEN_FEHLER.length; i++) if (GEN_FEHLER[i].id === id) return GEN_FEHLER[i]; throw new Error("Generatorfehler unbekannt: " + id); }
+function phasenspannung(k, theta) { return Math.sin(theta - k * 2 * Math.PI / 3); }
+/** Zustand des Gleichrichters bei Winkel θ: Ausgang (in Û), leitende Plus-/Minusdiode (Index oder −1) */
+function gleichrichter(theta, fehlerId) {
+  var f = genFehler(fehlerId || "ok"), plus = -1, minus = -1, vmax = -Infinity, vmin = Infinity;
+  for (var k = 0; k < 3; k++) {
+    if (f.phase === k) continue;
+    var u = phasenspannung(k, theta);
+    if (f.plus !== k && u > vmax) { vmax = u; plus = k; }
+    if (f.minus !== k && u < vmin) { vmin = u; minus = k; }
+  }
+  var aus = (plus >= 0 && minus >= 0) ? Math.max(0, vmax - vmin) : 0;
+  if (aus === 0) { plus = -1; minus = -1; }
+  return { aus: aus, plus: plus, minus: minus };
+}
+/** Kennwerte über eine Periode (numerisch): Mittelwert, Minimum, Maximum (in Û) */
+function gleichrichterKennwerte(fehlerId, n) {
+  n = n || 3600; var sum = 0, min = Infinity, max = -Infinity;
+  for (var i = 0; i < n; i++) {
+    var a = gleichrichter(2 * Math.PI * i / n, fehlerId).aus;
+    sum += a; if (a < min) min = a; if (a > max) max = a;
+  }
+  return { mittel: sum / n, min: min, max: max };
+}
+var GEN_FAELLE = deepFreeze([
+  { id: "gen-1", titel: "Oszillogramm 1: Ladebilanz negativ", symptom: "Die Batterie wird auf Langstrecke nicht voll. Oszillogramm des Gleichrichterausgangs:", fehler: "pV" },
+  { id: "gen-2", titel: "Oszillogramm 2: Routineprüfung", symptom: "Routineprüfung des Generators bei der Inspektion. Oszillogramm des Gleichrichterausgangs:", fehler: "ok" },
+  { id: "gen-3", titel: "Oszillogramm 3: Generatorleistung zu gering", symptom: "Bei vielen Verbrauchern sinkt die Bordnetzspannung stark ab. Oszillogramm des Gleichrichterausgangs:", fehler: "wW" },
+  { id: "gen-4", titel: "Oszillogramm 4: Batterie schwach", symptom: "Die Batterie ist morgens öfter schwach, die Ladekontrollleuchte bleibt aus. Oszillogramm des Gleichrichterausgangs:", fehler: "mU" }
+]);
+var GEN_KATEGORIEN = deepFreeze([
+  { id: "ok", name: "Gleichrichter und Wicklungen in Ordnung" },
+  { id: "diode", name: "Eine Gleichrichterdiode unterbrochen" },
+  { id: "phase", name: "Eine Ständerwicklung (Phase) unterbrochen" }
+]);
+
+var KERN = {
+  FACTS: FACTS, fact: fact, fv: fv, zahl: zahl, Q: Q,
+  MODELL: MODELL, FEHLER: FEHLER, TYPEN: TYPEN,
+  NETZE: NETZE, elemente: elemente, elementById: elementById, knotenById: knotenById,
+  leitungR: leitungR, lampeR: lampeR, pruefeNetz: pruefeNetz, pruefeFehler: pruefeFehler,
+  neuerZustand: neuerZustand, kopie: kopie, loese: loese, loeseLGS: loeseLGS,
+  messeU: messeU, messeR: messeR, messeI: messeI,
+  formatU: formatU, formatI: formatI, formatR: formatR,
+  pinNamen: pinNamen, bedienteSchalter: bedienteSchalter, setzeStellung: setzeStellung,
+  PHASEN: PHASEN, GEN_FEHLER: GEN_FEHLER, genFehler: genFehler, phasenspannung: phasenspannung,
+  gleichrichter: gleichrichter, gleichrichterKennwerte: gleichrichterKennwerte, GEN_FAELLE: GEN_FAELLE, GEN_KATEGORIEN: GEN_KATEGORIEN
+};
+root.KERN = KERN;
+})(typeof window !== "undefined" ? window : globalThis);
+</script>
+<script id="ui">
+"use strict";
+/* =====================================================================
+   OBERFLÄCHE: Routing, Themen, Schaltungslabor (SVG + Animation +
+   Multimeter + Fehlereinbau), Fortschritt (localStorage, Export/Import),
+   PWA (Service Worker, Installation, Update-Hinweis).
+   ===================================================================== */
+(function () {
+var K = window.KERN, F = K.FACTS, fv = K.fv;
+var SVGNS = "http://www.w3.org/2000/svg";
+
+function $(s, r) { return (r || document).querySelector(s); }
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
+}
+var toastTimer = null;
+function toast(text) {
+  var t = $("#toast"); t.textContent = text; t.hidden = false;
+  clearTimeout(toastTimer); toastTimer = setTimeout(function () { t.hidden = true; }, 4500);
+}
+var reduziert = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------------- Fortschritt (localStorage, immer mit try/catch) ---------------- */
+var SPEICHER_KEY = "kfz-elektronik-trainer.v1";
+function leer() {
+  return { app: "kfz-elektronik-trainer", version: 1, faelle: {}, themen: {},
+           einstellungen: { stromrichtung: "technisch", potenziale: false } };
+}
+function normalisiere(d) {
+  var n = leer();
+  if (!d || typeof d !== "object" || d.app !== "kfz-elektronik-trainer") throw new Error("Keine Fortschrittsdatei dieser App.");
+  if (d.version !== 1) throw new Error("Unbekannte Dateiversion: " + d.version);
+  var zahl = function (v) { return (typeof v === "number" && isFinite(v) && v >= 0) ? Math.floor(v) : 0; };
+  Object.keys(d.faelle || {}).forEach(function (id) {
+    var f = d.faelle[id]; if (!f || typeof f !== "object" || !/^[\w-]{1,40}$/.test(id)) return;
+    n.faelle[id] = { richtig: zahl(f.richtig), falsch: zahl(f.falsch),
+                     zuletzt: typeof f.zuletzt === "string" ? f.zuletzt.slice(0, 30) : null,
+                     letztesErgebnis: f.letztesErgebnis === true ? true : (f.letztesErgebnis === false ? false : null) };
+  });
+  Object.keys(d.themen || {}).forEach(function (id) {
+    var t = d.themen[id]; if (!t || typeof t !== "object" || !/^[\w-]{1,40}$/.test(id)) return;
+    n.themen[id] = { gelesen: Array.isArray(t.gelesen) ? t.gelesen.filter(function (x) { return ["funktion", "aufbau", "fehler", "animation"].indexOf(x) >= 0; }) : [] };
+  });
+  var e = d.einstellungen || {};
+  if (e.stromrichtung === "elektronen") n.einstellungen.stromrichtung = "elektronen";
+  n.einstellungen.potenziale = e.potenziale === true;
+  return n;
+}
+function laden() {
+  try {
+    var s = localStorage.getItem(SPEICHER_KEY);
+    return s ? normalisiere(JSON.parse(s)) : leer();
+  } catch (e) { return leer(); }
+}
+var P = laden();
+function speichern() {
+  try { localStorage.setItem(SPEICHER_KEY, JSON.stringify(P)); return true; }
+  catch (e) { toast("Fortschritt konnte nicht gespeichert werden (Speicher voll oder vom Browser gesperrt)."); return false; }
+}
+function markiereGelesen(themaId, teil) {
+  var t = P.themen[themaId] || (P.themen[themaId] = { gelesen: [] });
+  if (t.gelesen.indexOf(teil) < 0) { t.gelesen.push(teil); speichern(); }
+}
+function exportieren() {
+  var daten = JSON.stringify(Object.assign({ exportiert: new Date().toISOString() }, P), null, 2);
+  var blob = new Blob([daten], { type: "application/json" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "kfz-elektronik-trainer-fortschritt-" + new Date().toISOString().slice(0, 10) + ".json";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+}
+function importieren(datei, fertig) {
+  if (!datei) return;
+  if (datei.size > 1024 * 1024) { toast("Datei zu groß (max. 1 MB)."); return; }
+  var r = new FileReader();
+  r.onload = function () {
+    try {
+      var neu = normalisiere(JSON.parse(r.result));
+      if (!confirm("Aktuellen Fortschritt durch die importierte Datei ersetzen?")) return;
+      P = neu; speichern(); toast("Fortschritt importiert."); fertig && fertig();
+    } catch (e) { toast("Import fehlgeschlagen: " + e.message); }
+  };
+  r.onerror = function () { toast("Datei konnte nicht gelesen werden."); };
+  r.readAsText(datei);
+}
+
+/* ---------------- Themen (Funktion · Aufbau · Fehler · Animation · Training) ---------------- */
+var rho = K.zahl(1 / F.physik.leitwertCu.v, 5);
+var THEMEN = [
+  {
+    id: "grundstromkreis", titel: "Grundstromkreis", gebiet: "Grundlagen", netz: "grundstromkreis",
+    funktion:
+      "<p>Ein Verbraucher arbeitet nur in einem <b>geschlossenen Stromkreis</b>: von Batterie-Plus (" + fv("klemmen.k30") + ") über Sicherung, Schalter und Zuleitung zum Verbraucher und über Masseleitung, Karosserie und Masseband zurück zum Batterie-Minus (" + fv("klemmen.k31") + ").</p>" +
+      "<p>Im unverzweigten Kreis fließt durch alle Teile <b>derselbe Strom</b>: I = U / R<sub>gesamt</sub>. Die Spannung teilt sich auf alle Widerstände auf (Maschenregel): Die Summe aller Teilspannungen ist gleich der Klemmenspannung der Batterie. Sind Leitungen und Kontakte in Ordnung, fällt fast die gesamte Spannung am Verbraucher ab.</p>" +
+      "<p>Die Batterie hat einen Innenwiderstand. Je größer der Strom, desto stärker sinkt ihre Klemmenspannung.</p>",
+    aufbau:
+      "<ul>" +
+      "<li><b>Batterie G1</b> – Spannungsquelle. Pluspol an " + fv("klemmen.k30") + ", Minuspol an Masse (" + fv("klemmen.k31") + ").</li>" +
+      "<li><b>Sicherung F1</b> – schützt die <i>Leitung</i> vor Überlast und Kurzschluss; sie sitzt deshalb möglichst nah an der Spannungsquelle.</li>" +
+      "<li><b>Schalter S1</b> – öffnet und schließt den Kreis, hier auf der Plusseite.</li>" +
+      "<li><b>Leitungen L1–L3</b> – Widerstand R = ρ · l / A: Eine längere oder dünnere Leitung hat mehr Widerstand. Kupfer: ρ ≈ " + rho + " Ω·mm²/m.</li>" +
+      "<li><b>Verbraucher H1</b> – wandelt elektrische Energie um (hier in Licht und Wärme).</li>" +
+      "<li><b>Masse</b> – Rückleitung über Masseleitung, Karosserie und Masseband zum Batterie-Minus.</li>" +
+      "</ul>" +
+      "<p class='hinweis'>Vereinfachung im Labor: Die Glühlampe wird als fester Widerstand im Nennbetrieb gerechnet (R = U²/P). Eine kalte Glühlampe hat einen deutlich kleineren Widerstand, der Einschaltstrom ist daher höher.</p>",
+    fehler:
+      "<dl>" +
+      "<dt>Unterbrechung</dt><dd>Kein Strom, der Verbraucher arbeitet nicht. Über der Unterbrechungsstelle steht fast die volle Batteriespannung an. Alle Punkte zwischen Plus und Unterbrechung haben Pluspotenzial, alle Punkte dahinter Massepotenzial.</dd>" +
+      "<dt>Übergangswiderstand</dt><dd>Zusätzlicher Widerstand in Reihe, z. B. ein korrodierter Stecker. Der Strom sinkt, an der Fehlerstelle entsteht ein Spannungsfall, der Verbraucher arbeitet schwach. Nachweis durch Spannungsfallmessung <b>unter Last</b> – ohne Strom fällt am Übergangswiderstand keine Spannung ab.</dd>" +
+      "<dt>Kurzschluss nach Masse</dt><dd>Zwischen Sicherung und Verbraucher: Es fließt ein sehr hoher Strom, die Sicherung löst aus. Danach steht die volle Spannung über der Sicherung an.</dd>" +
+      "<dt>Kurzschluss nach Plus</dt><dd>Auf der Plusseite hinter dem Schalter: Der Verbraucher arbeitet unabhängig vom Schalter und ohne Absicherung durch F1. Auf der Masseseite des Verbrauchers: Der Verbraucher ist weitgehend überbrückt, über die Masseleitung fließt ein sehr hoher Strom, den die Sicherung dieses Kreises nicht erfasst; die Batteriespannung bricht ein.</dd>" +
+      "</dl>" +
+      "<p><b>Widerstand nur spannungsfrei messen.</b> Im Labor dazu „Batterie abgeklemmt“ einschalten.</p>"
+  },
+  {
+    id: "relais", titel: "Relaisschaltung", gebiet: "Grundlagen", netz: "relais",
+    funktion:
+      "<p>Ein Relais ist ein elektromagnetisch betätigter Schalter. Ein kleiner <b>Steuerstrom</b> durch die Spule (" + fv("klemmen.k86") + " → " + fv("klemmen.k85") + ") erzeugt ein Magnetfeld, das den Anker anzieht und den Kontakt " + fv("klemmen.k30r") + " → " + fv("klemmen.k87") + " schließt. Über diesen Kontakt fließt der große <b>Laststrom</b> zum Verbraucher.</p>" +
+      "<p>So kann ein kleiner Schalter oder ein Steuergerät einen Verbraucher mit hohem Strom schalten, und die Laststromleitungen können kurz bleiben.</p>" +
+      "<p>Die Spule zieht erst ab der <b>Ansprechspannung</b> an und fällt erst unterhalb der kleineren <b>Abfallspannung</b> wieder ab. Die Werte stehen im Datenblatt des Relais; im Labor sind sie Rechenbeispiele.</p>",
+    aufbau:
+      "<ul>" +
+      "<li><b>Steuerstromkreis</b> (blau animiert): Sicherung F1 → Schalter S1 → Spule " + fv("klemmen.k86") + "/" + fv("klemmen.k85") + " → Leitung L4 → Masse.</li>" +
+      "<li><b>Laststromkreis</b> (orange animiert): Sicherung F2 → Kontakt " + fv("klemmen.k30r") + "/" + fv("klemmen.k87") + " → Motorleitung L1 → Lüftermotor M1 → Masse.</li>" +
+      "<li>Klemmen: " + fv("klemmen.k85") + " = " + F.klemmen.k85.t + ", " + fv("klemmen.k86") + " = " + F.klemmen.k86.t + ", " + fv("klemmen.k87") + " = " + F.klemmen.k87.t + ", " + fv("klemmen.k87a") + " = " + F.klemmen.k87a.t + ".</li>" +
+      "<li>Achtung: DIN 72552-2 ordnet 87, 87a und 88 anders zu als die übliche Relaisbeschriftung. Maßgeblich sind der Aufdruck auf dem Relais und der Stromlaufplan des Herstellers (siehe Thema Klemmenbezeichnungen).</li>" +
+      "</ul>" +
+      "<p class='hinweis'>Vereinfachung im Labor: Der Motor wird als fester Ersatzwiderstand gerechnet (ohne Gegenspannung und Anlaufstrom). Die Engine berechnet den eingeschwungenen Zustand; die Induktionsspannung beim Abschalten der Spule wird hier nicht simuliert.</p>",
+    fehler:
+      "<dl>" +
+      "<dt>Relais zieht nicht an</dt><dd>Spule unterbrochen, Spulenmasse (" + fv("klemmen.k85") + ") fehlt oder Steuerplus fehlt. Prüfen: Spannung zwischen " + fv("klemmen.k86") + " und " + fv("klemmen.k85") + " bei eingeschaltetem S1, danach jeweils gegen Masse.</dd>" +
+      "<dt>Übergangswiderstand im Steuerkreis</dt><dd>Die Spule bekommt zu wenig Spannung. Liegt sie unter der Ansprechspannung, zieht das Relais nicht an; unter der Abfallspannung fällt es ab.</dd>" +
+      "<dt>Verbrannter Kontakt</dt><dd>Übergangswiderstand am Kontakt " + fv("klemmen.k30r") + "/" + fv("klemmen.k87") + ": Der Verbraucher arbeitet schwach. Nachweis durch Spannungsfallmessung über dem Kontakt unter Last.</dd>" +
+      "<dt>Kontakt klebt</dt><dd>Der Verbraucher läuft auch bei ausgeschaltetem Schalter. Im Labor näherungsweise als Kurzschluss nach Plus an " + fv("klemmen.k87") + " nachstellbar (dabei ohne Absicherung durch F2).</dd>" +
+      "</dl>"
+  },
+  {
+    id: "klemmen", titel: "Klemmenbezeichnungen", gebiet: "Grundlagen", netz: "zuendschloss",
+    funktion:
+      "<p>Klemmenbezeichnungen kennzeichnen Anschlüsse an Geräten und Leitungsenden nach ihrer <b>Funktion</b>. Wer sie kennt, findet sich in jedem Stromlaufplan zurecht und weiß sofort, ob an einem Anschluss Dauerplus, Zündungsplus, Masse oder ein Steuersignal anliegen muss.</p>" +
+      "<p>In Deutschland sind sie in der Normreihe <b>DIN 72552</b> festgelegt (Teil 2: Bedeutungen). Hersteller verwenden zusätzlich eigene Bezeichnungen, z. B. " + fv("klemmen.kX") + " – " + F.klemmen.kX.t + ".</p>" +
+      "<p>Das Wichtigste für die Fehlersuche: " + fv("klemmen.k30") + " = " + F.klemmen.k30.t + ", " + fv("klemmen.k15") + " = " + F.klemmen.k15.t + ", " + fv("klemmen.k31") + " = " + F.klemmen.k31.t + ", " + fv("klemmen.k50") + " = " + F.klemmen.k50.t + ".</p>" +
+      "<p class='hinweis'>Die Bedeutungen stammen aus einer Sekundärquelle zur DIN 72552-2; der Normtext wurde nicht eingesehen. Im Zweifel gilt der Stromlaufplan des Herstellers.</p>",
+    aufbau: function () { return klemmenTabelle(); },
+    fehler:
+      "<dl>" +
+      "<dt>Verbraucher an " + fv("klemmen.k30") + " statt an " + fv("klemmen.k15") + "</dt><dd>Er bleibt auch bei ausgeschalteter Zündung versorgt und kann die Batterie über Nacht entladen (Ruhestrom).</dd>" +
+      "<dt>Schlechte Masse (" + fv("klemmen.k31") + ")</dt><dd>Übergangswiderstand im Masseweg: Unter Last entsteht dort ein Spannungsfall, der dem Verbraucher fehlt. Besonders deutlich beim Starten wegen des sehr großen Stroms. Nachweis: Spannungsfallmessung auf der Masseseite unter Last.</dd>" +
+      "<dt>Starter dreht nicht</dt><dd>Kommt beim Starten an " + fv("klemmen.k50") + " des Magnetschalters Spannung an? Fehlt sie dort, aber nicht am Schalterausgang, ist die Startleitung unterbrochen. Liegt sie an und der Starter dreht trotzdem nicht, Hauptstromkreis (" + fv("klemmen.k30") + ", Kontaktbrücke, Masse) unter Last prüfen.</dd>" +
+      "<dt>Gebläse geht beim Starten aus</dt><dd>Bei Verbrauchern an " + fv("klemmen.kX") + " ist das gewollt: Sie werden beim Anlassen zur Entlastung der Batterie abgeschaltet.</dd>" +
+      "<dt>Relais falsch gesteckt oder verwechselt</dt><dd>Die Relaisbeschriftung 30/87/87a weicht von der Norm ab. Immer nach Aufdruck und Stromlaufplan prüfen.</dd>" +
+      "</dl>"
+  },
+  {
+    id: "elektromotoren", titel: "Elektromotoren", gebiet: "Motoren und Generator", netz: "fensterheber",
+    funktion:
+      "<p>Ein Elektromotor wandelt elektrische in mechanische Energie um. Ein stromdurchflossener Leiter im Magnetfeld erfährt eine Kraft; aus Magnetfeld und Strom entsteht das Drehmoment.</p>" +
+      "<p>Beim <b>Gleichstrommotor mit Bürsten</b> polt der <b>Kommutator</b> mit den Kohlebürsten den Strom im Anker (Läufer) passend zur Stellung um, so dreht der Läufer weiter. Der drehende Anker erzeugt eine <b>Gegenspannung</b>: Im Stillstand ist der Strom am größten, mit steigender Drehzahl sinkt er. Ein blockierter Motor zieht deshalb dauerhaft hohen Strom.</p>" +
+      "<p><b>Drehrichtung:</b> Beim permanenterregten Gleichstrommotor kehrt Umpolen der Anschlüsse die Drehrichtung um – das nutzt die Fensterheber-Schaltung im Labor. Beim Reihenschlussmotor nicht: Dort werden Feld und Anker gemeinsam umgepolt, die Drehrichtung bleibt.</p>" +
+      "<p><b>Drehstrommaschinen</b> (Elektroantrieb) haben im Ständer eine Drehstromwicklung. Ein Wechselrichter erzeugt daraus ein Drehfeld, dem der Läufer folgt: " + F.motor.smSynchron.t + ": " + fv("motor.smSynchron") + ". " + F.motor.asmSchlupf.t + ": " + fv("motor.asmSchlupf") + ".</p>",
+    aufbau:
+      "<table class='tab'><thead><tr><th>Bauart</th><th>Aufbau und Verhalten</th><th>Einsatz im Fahrzeug</th></tr></thead><tbody>" +
+      "<tr><td><b>Permanenterregter Gleichstrommotor</b></td><td>Dauermagnete im Ständer, Anker mit Kommutator und Kohlebürsten. Drehzahl über Spannung bzw. PWM, Drehrichtung durch Umpolen.</td><td>Stellmotoren wie Fensterheber, Wischer, Sitzverstellung; auch moderne Starter (mit Planetengetriebe).</td></tr>" +
+      "<tr><td><b>Reihenschlussmotor</b></td><td>Erregerwicklung in Reihe zum Anker. Sehr hohes Anzugsmoment, Drehzahl stark lastabhängig – unbelastet: " + fv("motor.reihenschluss") + ".</td><td>Klassischer Starter.</td></tr>" +
+      "<tr><td><b>Bürstenloser Gleichstrommotor (BLDC)</b></td><td>Dauermagnete im Läufer, Wicklung im Ständer. Eine Elektronik schaltet die Ströme passend zur Läuferstellung um (elektronisch kommutiert) – kein Bürstenverschleiß.</td><td>" + fv("motor.bldc") + ".</td></tr>" +
+      "<tr><td><b>Schrittmotor</b></td><td>Dreht je Ansteuerimpuls um einen festen Schritt. " + fv("motor.schritt") + ".</td><td>Zeigerinstrumente, Stellantriebe.</td></tr>" +
+      "<tr><td><b>Permanenterregte Synchronmaschine (PSM)</b></td><td>Dauermagnete im Läufer, Drehstromwicklung im Ständer, Speisung über Wechselrichter aus der Hochvoltbatterie. Läufer dreht synchron zum Drehfeld.</td><td>Antrieb von Elektro- und Hybridfahrzeugen.</td></tr>" +
+      "<tr><td><b>Asynchronmaschine (ASM)</b></td><td>Kurzschlussläufer mit Leiterstäben, keine Magnete. Läufer dreht mit Schlupf langsamer als das Drehfeld.</td><td>Antrieb von Elektrofahrzeugen.</td></tr>" +
+      "</tbody></table>" +
+      "<p>" + F.motor.emaschinen.t + ": " + fv("motor.emaschinen") + ".</p>" +
+      "<p><b>Starter:</b> " + fv("motor.starterAufbau") + ". Der Magnetschalter " + fv("motor.magnetschalter") + ".</p>" +
+      "<p class='hinweis'>Elektrische Antriebsmaschinen von Hybrid- und Elektrofahrzeugen sind Hochvoltkomponenten: Arbeiten daran nur mit entsprechender HV-Qualifikation und nach Herstellervorgabe.</p>",
+    fehler:
+      "<dl>" +
+      "<dt>Motor läuft nicht</dt><dd>Zuerst die Spannung <b>direkt am Motor unter Last</b> messen. Fehlt sie, liegt der Fehler in Ansteuerung, Sicherung, Relais oder Masse. Liegt sie an und der Motor steht: Motor oder Mechanik prüfen.</dd>" +
+      "<dt>Kohlebürsten verschlissen, Kommutator verschmutzt</dt><dd>Aussetzer, Motor bleibt an bestimmten Stellen stehen und läuft nach einem Klopfen wieder an.</dd>" +
+      "<dt>Wicklungsunterbrechung</dt><dd>Kein Strom; spannungsfrei gemessen zeigt die Wicklung OL.</dd>" +
+      "<dt>Windungsschluss, Schwergängigkeit, Lagerschaden</dt><dd>Erhöhte Stromaufnahme, Erwärmung, langsamer Lauf. Bei BLDC-Pumpen oft Ablagerungen im Kühlkreislauf – Tausch allein löst das Problem dann nicht.</dd>" +
+      "<dt>Fensterheber fährt nur in eine Richtung</dt><dd>Die Ansteuerung der anderen Richtung prüfen (Taster, Relais, Spule, Masse). Die gemeinsamen Teile funktionieren ja.</dd>" +
+      "<dt>Starter klickt, dreht aber nicht</dt><dd>Magnetschalter zieht an, der Hauptstrom fehlt: Kontaktbrücke, Hauptstromleitung und Masse unter Last auf Spannungsfall prüfen, Batterie prüfen.</dd>" +
+      "<dt>Schrittmotor-Anzeige falsch</dt><dd>Schrittverlust: Die Ansteuerung kennt die Position nicht mehr. Referenzlauf bzw. Grundeinstellung nach Herstellervorgabe.</dd>" +
+      "</dl>"
+  },
+  {
+    id: "generator", titel: "Generator (Drehstromgenerator)", gebiet: "Motoren und Generator", animation: "generator",
+    funktion:
+      "<p>Der Generator (Lichtmaschine) versorgt bei laufendem Motor das Bordnetz und lädt die Batterie. Ein drehendes Magnetfeld im Läufer induziert in den drei Ständerwicklungen drei Wechselspannungen, die um 120° gegeneinander versetzt sind (<b>Drehstrom</b>).</p>" +
+      "<p>Der <b>Gleichrichter</b> aus sechs Dioden in Brückenschaltung (B6) macht daraus Gleichspannung und nutzt dabei beide Halbwellen. " + fv("generator.rueckstrom") + ".</p>" +
+      "<p>Der <b>Regler</b> hält die Spannung trotz wechselnder Drehzahl und Last konstant, indem er den <b>Erregerstrom</b> durch die Läuferwicklung verändert. " + F.generator.regelspannung.t + ": " + fv("generator.regelspannung") + ". Bei Generatoren mit LIN-Regler gibt das Motor- bzw. Energiemanagement-Steuergerät die Sollspannung vor (" + fv("generator.linSoll") + ").</p>" +
+      "<p><b>Ladekontrollleuchte:</b> " + fv("generator.vorerregung") + ". " + F.generator.vorerregung.n + "</p>",
+    aufbau:
+      "<ul>" +
+      "<li><b>Klauenpolläufer</b> mit Erregerwicklung zwischen zwei Klauenpolhälften; Stromzufuhr über Schleifringe und Kohlebürsten.</li>" +
+      "<li><b>Ständer</b> mit Drehstromwicklung (drei Wicklungen U, V, W).</li>" +
+      "<li><b>Gleichrichter</b>: drei Plusdioden (Phase → " + fv("klemmen.kBp") + ") und drei Minusdioden (" + fv("klemmen.kBm") + " → Phase).</li>" +
+      "<li><b>Regler</b>: steuert den Erregerstrom (" + fv("klemmen.kDF") + "); konventionell oder mit LIN-Schnittstelle.</li>" +
+      "<li><b>Klemmen</b>: " + ["kBp", "kBm", "kDp", "kDF", "k61", "kW"].map(function (k) { return fv("klemmen." + k) + " – " + F.klemmen[k].t; }).join("; ") + ".</li>" +
+      "</ul>" +
+      "<p class='hinweis'>Animation: idealisierter Gleichrichter ohne Batterie und Last (Rechenmodell). Spannungen in Vielfachen des Scheitelwerts Û einer Phasenspannung, keine Fahrzeugwerte.</p>",
+    fehler:
+      "<dl>" +
+      "<dt>Diode unterbrochen</dt><dd>Im Welligkeitsbild: " + fv("generator.rippleDiode") + ". " + F.generator.rippleDiode.n + "</dd>" +
+      "<dt>Plusdiode kurzgeschlossen</dt><dd>Die Batterie entlädt sich über den Generator. " + fv("generator.plusdiodeKurz") + ".</dd>" +
+      "<dt>Wicklung unterbrochen</dt><dd>Eine Phase fällt aus, die Leistung sinkt deutlich. Im Rechenmodell der Animation brechen je Periode zwei Kuppen ein statt einer wie bei einer unterbrochenen Diode.</dd>" +
+      "<dt>Kohlebürsten oder Schleifringe verschlissen, Regler defekt</dt><dd>Keine oder falsche Erregung: Unterladung oder Überspannung. Ladespannung an der Batterie und an " + fv("klemmen.kBp") + " unter Last messen und mit dem Herstellerwert vergleichen.</dd>" +
+      "<dt>Antriebsriemen rutscht oder ist gerissen</dt><dd>Keine oder schwankende Ladung, oft mit Geräusch.</dd>" +
+      "<dt>Ladeleitung mit Übergangswiderstand</dt><dd>Spannungsfall zwischen " + fv("klemmen.kBp") + " und Batterie-Plus unter Last.</dd>" +
+      "<dt>LIN-Kommunikation gestört</dt><dd>" + fv("generator.linNotlauf") + "; die Ladespannung entspricht dann nicht mehr der Vorgabe des Energiemanagements. Fehlerspeicher auslesen.</dd>" +
+      "<dt>Grenzwert Welligkeit</dt><dd>" + fv("generator.rippleGrenze") + ".</dd>" +
+      "</dl>"
+  }
+];
+function klemmenTabelle() {
+  var gruppen = {}, h = "";
+  Object.keys(F.klemmen).forEach(function (k) { var f = F.klemmen[k]; (gruppen[f.g] = gruppen[f.g] || []).push(f); });
+  Object.keys(gruppen).forEach(function (g) {
+    h += "<h3>" + esc(g) + "</h3><table class='tab'><tbody>";
+    gruppen[g].forEach(function (f) {
+      h += "<tr><td class='kl'><b>" + esc(f.text) + "</b></td><td>" + esc(f.t) + (f.n ? "<br><span class='klein'>" + esc(f.n) + "</span>" : "") + "</td></tr>";
+    });
+    h += "</tbody></table>";
+  });
+  return h + "<p class='klein'>Quelle: " + quelleHTML(K.Q.din72552) + "</p>";
+}
+/** Trainingsfälle eines Themas (Schaltungsfälle oder Generator-Oszillogramme) */
+function faelleVon(t) {
+  if (t.animation === "generator") return K.GEN_FAELLE;
+  return K.NETZE[t.netz].faelle || [];
+}
+function themaById(id) { for (var i = 0; i < THEMEN.length; i++) if (THEMEN[i].id === id) return THEMEN[i]; return null; }
+function alleFaelle() {
+  var r = [];
+  THEMEN.forEach(function (t) { faelleVon(t).forEach(function (f) { r.push({ thema: t, fall: f }); }); });
+  return r;
+}
+
+/* =====================================================================
+   SCHALTUNGSLABOR
+   ===================================================================== */
+function Labor(host, net, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null;
+  var z = K.neuerZustand(net);
+  var verdeckt = !!fall;
+  if (fall) fall.fehler.forEach(function (fe) { z.fehler[fe.element] = { typ: fe.typ, pin: fe.pin, R: fe.R }; });
+  if (fall && fall.stellung) Object.keys(fall.stellung).forEach(function (bid) { K.setzeStellung(net, z, bid, fall.stellung[bid]); });
+  var bedient = K.bedienteSchalter(net);
+  var drehwinkel = {};
+  var modus = "bedienen";
+  var mm = { art: "U", rot: null, schwarz: null, naechste: "rot", element: null };
+  var fehlerWahl = null;
+  var r = null, phase = {}, raf = null, letzteZeit = 0;
+  var es = K.elemente(net);
+  var ansicht = net.ansicht;
+
+  host.innerHTML =
+    "<div class='labor'>" +
+    "<div class='lab-leiste'>" +
+      "<div class='seg' role='group' aria-label='Modus'>" +
+        "<button type='button' data-modus='bedienen'>Bedienen</button>" +
+        "<button type='button' data-modus='messen'>Messen</button>" +
+        (fall ? "" : "<button type='button' data-modus='fehler'>Fehler einbauen</button>") +
+      "</div>" +
+      "<div class='seg' role='group' aria-label='Stromrichtung'>" +
+        "<button type='button' data-richtung='technisch' title='Technische Stromrichtung'>+ → −</button>" +
+        "<button type='button' data-richtung='elektronen' title='Elektronenfluss'>− → + e⁻</button>" +
+      "</div>" +
+    "</div>" +
+    "<div class='lab-svg-wrap'><svg class='lab-svg' viewBox='0 0 " + ansicht.w + " " + ansicht.h + "' role='img' aria-label='" + esc(net.titel) + "'></svg></div>" +
+    "<div class='lab-legende'><span><i class='pkt pkt-allg'></i>Strom</span>" +
+      (es.some(function (e) { return e.kreis; }) ? "<span><i class='pkt pkt-steuer'></i>Steuerstrom</span><span><i class='pkt pkt-last'></i>Laststrom</span>" : "") +
+      "<span class='richtung-text'></span><span>Tempo wächst mit der Stromstärke (logarithmisch).</span>" +
+      "<span class='badge'>Werte: Rechenbeispiel</span></div>" +
+    "<div class='lab-optionen'>" +
+      "<label><input type='checkbox' class='opt-batt'> Batterie abgeklemmt</label>" +
+      "<label><input type='checkbox' class='opt-pot'> Potenziale anzeigen</label>" +
+      "<button type='button' class='btn klein opt-sich' hidden>Sicherungen erneuern</button>" +
+    "</div>" +
+    "<div class='lab-panel'></div>" +
+    (fall ? "" : "<details class='lab-werte'><summary>Alle Spannungen und Ströme</summary><div class='werte-tab'></div></details>") +
+    "</div>";
+
+  var svg = $(".lab-svg", host), panel = $(".lab-panel", host);
+
+  /* ---------- Geometrie ---------- */
+  function pos(id) { var k = K.knotenById(net, id); return { x: k.x, y: k.y }; }
+  function punkte(e) {
+    var p = [pos(e.a)];
+    (e.via || []).forEach(function (v) { p.push({ x: v[0], y: v[1] }); });
+    p.push(pos(e.b)); return p;
+  }
+  function laenge(pts) { var L = 0; for (var i = 1; i < pts.length; i++) L += Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y); return L; }
+  function punktBei(pts, s) {
+    for (var i = 1; i < pts.length; i++) {
+      var d = Math.hypot(pts[i].x - pts[i - 1].x, pts[i].y - pts[i - 1].y);
+      if (s <= d || i === pts.length - 1) { var t = d ? Math.min(1, s / d) : 0; return { x: pts[i - 1].x + (pts[i].x - pts[i - 1].x) * t, y: pts[i - 1].y + (pts[i].y - pts[i - 1].y) * t }; }
+      s -= d;
+    }
+    return pts[pts.length - 1];
+  }
+  function mitteRichtung(e) {
+    var pts = punkte(e), L = laenge(pts), m = punktBei(pts, L / 2), m2 = punktBei(pts, Math.min(L, L / 2 + 1));
+    var m1 = punktBei(pts, Math.max(0, L / 2 - 1));
+    var dx = m2.x - m1.x, dy = m2.y - m1.y, d = Math.hypot(dx, dy) || 1;
+    return { m: m, d: { x: dx / d, y: dy / d }, n: { x: dy / d, y: -dx / d } };
+  }
+
+  /* ---------- Schaltzeichen (lokal: Achse x, Mitte 0, Anschlüsse bei ±20) ---------- */
+  function symbol(e) {
+    var bg = "class='sym-bg'";
+    switch (e.typ) {
+      case "widerstand":
+        return "<line x1='-20' y1='0' x2='-15' y2='0'/><line x1='15' y1='0' x2='20' y2='0'/><rect x='-15' y='-6' width='30' height='12' " + bg + "/>";
+      case "lampe":
+        return "<line x1='-20' y1='0' x2='-11' y2='0'/><line x1='11' y1='0' x2='20' y2='0'/><circle r='11' " + bg + "/><line x1='-7.8' y1='-7.8' x2='7.8' y2='7.8'/><line x1='-7.8' y1='7.8' x2='7.8' y2='-7.8'/>";
+      case "motor":
+        return "<line x1='-20' y1='0' x2='-13' y2='0'/><line x1='13' y1='0' x2='20' y2='0'/><circle r='13' " + bg + "/>";
+      case "batterie":
+        return "<line x1='-20' y1='0' x2='-4' y2='0'/><line x1='4' y1='0' x2='20' y2='0'/><line class='dick' x1='-4' y1='-7' x2='-4' y2='7'/><line x1='4' y1='-14' x2='4' y2='14'/>";
+      case "sicherung":
+        var def = z.sicherungDefekt[e.id];
+        return "<line x1='-20' y1='0' x2='-14' y2='0'/><line x1='14' y1='0' x2='20' y2='0'/><rect x='-14' y='-6' width='28' height='12' " + bg + "/>" +
+          (def ? "<line x1='-14' y1='0' x2='-3' y2='0'/><line x1='3' y1='0' x2='14' y2='0'/><path class='rot' d='M-7,-9 L7,9 M-7,9 L7,-9'/>" : "<line x1='-14' y1='0' x2='14' y2='0'/>");
+      case "schalter":
+      case "relais_kontakt":
+        var zu = e.typ === "schalter" ? z.schalter[e.id] : ((e.art === "schliesser") === !!z.relaisAn[e.spule]);
+        return "<line x1='-20' y1='0' x2='-14' y2='0'/><line x1='14' y1='0' x2='20' y2='0'/><circle class='kontakt' cx='-14' cy='0' r='2'/><circle class='kontakt' cx='14' cy='0' r='2'/>" +
+          (zu ? "<line x1='-14' y1='0' x2='14' y2='-2'/>" : "<line x1='-14' y1='0' x2='12' y2='-12'/>");
+      case "diode":
+        return "<line x1='-20' y1='0' x2='-8' y2='0'/><line x1='8' y1='0' x2='20' y2='0'/><path " + bg + " d='M-8,-8 L-8,8 L8,0 Z'/><line x1='8' y1='-8' x2='8' y2='8'/>";
+      case "relais_spule":
+        return "<line x1='-20' y1='0' x2='-14' y2='0'/><line x1='14' y1='0' x2='20' y2='0'/><rect x='-14' y='-8' width='28' height='16' " + bg + "/><line x1='-14' y1='8' x2='14' y2='-8'/>";
+    }
+    return "";
+  }
+  function masseSymbol(x, y) {
+    return "<g class='masse-sym'><line x1='" + x + "' y1='" + y + "' x2='" + x + "' y2='" + (y + 8) + "'/>" +
+      "<line x1='" + (x - 9) + "' y1='" + (y + 8) + "' x2='" + (x + 9) + "' y2='" + (y + 8) + "'/>" +
+      "<line x1='" + (x - 6) + "' y1='" + (y + 11) + "' x2='" + (x + 6) + "' y2='" + (y + 11) + "'/>" +
+      "<line x1='" + (x - 3) + "' y1='" + (y + 14) + "' x2='" + (x + 3) + "' y2='" + (y + 14) + "'/></g>";
+  }
+  function fehlerKurz(t) { return { unterbrechung: "U", uebergang: "Ü", masseschluss: "M", plusschluss: "P" }[t]; }
+
+  /* ---------- Zeichnen (statische Ebene, bei jeder Zustandsänderung) ---------- */
+  function zeichne() {
+    var s = [], dyn = [], dreh = [];
+    s.push("<g class='ebene-leitungen'>");
+    es.forEach(function (e) {
+      var pts = punkte(e), kreis = e.kreis ? " kreis-" + e.kreis : "";
+      var pfad = pts.map(function (p) { return p.x + "," + p.y; }).join(" ");
+      var f = !verdeckt && z.fehler[e.id];
+      s.push("<g class='el" + kreis + (f ? " hat-fehler" : "") + (fehlerWahl === e.id ? " gewaehlt" : "") + "' data-element='" + esc(e.id) + "'>");
+      s.push("<polyline class='treffer' points='" + pfad + "'/>");
+      if (e.typ === "leitung") {
+        s.push("<polyline class='draht' points='" + pfad + "'/>");
+      } else {
+        var md = mitteRichtung(e), m = md.m, d = md.d;
+        var a = pts[0], b = pts[pts.length - 1];
+        s.push("<line class='draht' x1='" + a.x + "' y1='" + a.y + "' x2='" + (m.x - d.x * 20) + "' y2='" + (m.y - d.y * 20) + "'/>");
+        s.push("<line class='draht' x1='" + (m.x + d.x * 20) + "' y1='" + (m.y + d.y * 20) + "' x2='" + b.x + "' y2='" + b.y + "'/>");
+        var w = Math.atan2(d.y, d.x) * 180 / Math.PI;
+        s.push("<g class='sym' transform='translate(" + m.x + "," + m.y + ") rotate(" + w + ")'>" + symbol(e) + "</g>");
+        if (e.typ === "motor") {
+          s.push("<text class='sym-txt' x='" + m.x + "' y='" + (m.y + 4.5) + "' text-anchor='middle'>M</text>");
+          dreh.push("<g class='rotor' data-rotor='" + esc(e.id) + "' transform='translate(" + m.x + "," + m.y + ")'><g class='rotor-in'>" +
+            "<path class='rotor-bogen' d='M17,0 A17,17 0 1,1 0,-17'/><path class='rotor-pfeil' d='M6,-17 L-1,-22 L-1,-12 Z'/></g></g>");
+        }
+      }
+      var labelSeite = 1;   // +1: Beschriftung auf Normalenseite n, −1: gegenüber
+      if (e.label) {
+        var md2 = mitteRichtung(e), nn = md2.n, abst = e.typ === "leitung" ? 9 : 22;
+        var lx = md2.m.x + nn.x * abst, ly = md2.m.y + nn.y * abst + 4;
+        var anchor = nn.x > 0.5 ? "start" : (nn.x < -0.5 ? "end" : "middle");
+        var tw = e.label.length * 6;   // grobe Textbreite bei 11 px – Beschriftung bei Platzmangel auf die andere Seite
+        if ((anchor === "end" && lx - tw < 2) || (anchor === "start" && lx + tw > ansicht.w - 2) || (anchor === "middle" && ly < 12)) {
+          lx = md2.m.x - nn.x * abst; ly = md2.m.y - nn.y * abst + 4;
+          anchor = anchor === "end" ? "start" : (anchor === "start" ? "end" : "middle");
+          labelSeite = -1;
+        }
+        s.push("<text class='lbl' x='" + lx + "' y='" + ly + "' text-anchor='" + anchor + "'>" + esc(e.label) + "</text>");
+      }
+      if (e.typ === "batterie") {
+        var mb = mitteRichtung(e), n = mb.n, d0 = mb.d, sp = -labelSeite * 14;
+        s.push("<text class='pol' x='" + (mb.m.x + d0.x * 10 + n.x * sp) + "' y='" + (mb.m.y + d0.y * 10 + n.y * sp + 4) + "' text-anchor='middle'>+</text>");
+        s.push("<text class='pol' x='" + (mb.m.x - d0.x * 10 + n.x * sp) + "' y='" + (mb.m.y - d0.y * 10 + n.y * sp + 4) + "' text-anchor='middle'>−</text>");
+      }
+      if (f) {
+        var md3 = mitteRichtung(e), q = md3.n;
+        var bx = md3.m.x - q.x * 16, by = md3.m.y - q.y * 16;
+        s.push("<g class='fehler-mark'><circle cx='" + bx + "' cy='" + by + "' r='7'/><text x='" + bx + "' y='" + (by + 3.5) + "' text-anchor='middle'>" + fehlerKurz(f.typ) + "</text></g>");
+        if (f.typ === "masseschluss" || f.typ === "plusschluss") {
+          var pp = pos(f.pin === "a" ? e.a : e.b);
+          var zx = pp.x - q.x * 26, zy = pp.y - q.y * 26;
+          s.push("<line class='kurz' x1='" + pp.x + "' y1='" + pp.y + "' x2='" + zx + "' y2='" + zy + "'/>");
+          s.push(f.typ === "masseschluss" ? "<g class='kurz-ziel'>" + masseSymbol(zx, zy).replace("masse-sym", "masse-sym rot") + "</g>"
+                                          : "<text class='kurz-txt' x='" + zx + "' y='" + (zy - 4) + "' text-anchor='middle'>+30</text>");
+        }
+      }
+      s.push("</g>");
+      dyn.push("<g class='punkte" + kreis + "' data-dyn='" + esc(e.id) + "'></g>");
+    });
+    s.push("</g>");
+    s.push("<g class='ebene-punkte'>" + dyn.join("") + dreh.join("") + "</g>");
+    s.push("<g class='ebene-knoten'>");
+    net.knoten.forEach(function (k) {
+      if (k.masse) s.push(masseSymbol(k.x, k.y));
+      s.push("<g class='kn' data-knoten='" + esc(k.id) + "'><circle class='treffer' cx='" + k.x + "' cy='" + k.y + "' r='14'/><circle class='kn-pkt' cx='" + k.x + "' cy='" + k.y + "' r='3.5'/></g>");
+    });
+    s.push("</g><g class='ebene-info'></g><g class='ebene-sonden'></g>");
+    svg.innerHTML = s.join("");
+    zeichneInfo();
+  }
+
+  /* Potenziale, Knotennamen und Messspitzen (ändern sich ohne Neuaufbau) */
+  function zeichneInfo() {
+    var s = [], zeigePot = P.einstellungen.potenziale && !z.batterieAb;
+    if (modus === "messen" || zeigePot) {
+      net.knoten.forEach(function (k) {
+        var t = modus === "messen" ? k.id : "";
+        if (zeigePot) t += (t ? " " : "") + (r.schwebend[k.id] ? "schwebend" : K.formatU(r.V[k.id]));
+        if (t) s.push("<text class='kn-txt' x='" + (k.x + 6) + "' y='" + (k.y - 7) + "'>" + esc(t) + "</text>");
+      });
+    }
+    $(".ebene-info", svg).innerHTML = s.join("");
+    var p = [];
+    if (modus === "messen" && mm.art !== "I") {
+      [["rot", mm.rot], ["schwarz", mm.schwarz]].forEach(function (x) {
+        if (!x[1]) return; var q = pos(x[1]);
+        p.push("<g class='sonde sonde-" + x[0] + "'><circle cx='" + q.x + "' cy='" + q.y + "' r='8'/><text x='" + q.x + "' y='" + (q.y + 20) + "' text-anchor='middle'>" + (x[0] === "rot" ? "V/Ω" : "COM") + "</text></g>");
+      });
+    }
+    if (modus === "messen" && mm.art === "I" && mm.element) {
+      var md = mitteRichtung(K.elementById(net, mm.element));
+      p.push("<g class='sonde sonde-rot'><circle cx='" + md.m.x + "' cy='" + md.m.y + "' r='16'/></g>");
+    }
+    $(".ebene-sonden", svg).innerHTML = p.join("");
+  }
+
+  /* ---------- Stromfluss-Animation ---------- */
+  var ABSTAND = 16;
+  function tempo(I) { return 10 + 25 * Math.log10(1 + Math.abs(I) / 0.01); }   // px/s, logarithmisch
+  function animiere(t) {
+    var dt = letzteZeit ? Math.min(0.1, (t - letzteZeit) / 1000) : 0;
+    letzteZeit = t;
+    var elektronen = P.einstellungen.stromrichtung === "elektronen";
+    es.forEach(function (e) {
+      var g = svg.querySelector("[data-dyn='" + e.id + "']"); if (!g) return;
+      var I = r.I[e.id];
+      if (!(Math.abs(I) > 5e-4)) { if (g.childNodes.length) g.innerHTML = ""; return; }
+      var pts = punkte(e), L = laenge(pts), anz = Math.max(1, Math.floor(L / ABSTAND));
+      var richt = (I > 0 ? 1 : -1) * (elektronen ? -1 : 1);
+      if (g.childNodes.length !== anz + (reduziert ? 1 : 0)) {
+        var h = ""; for (var i = 0; i < anz; i++) h += "<circle r='2.6'/>";
+        if (reduziert) h += "<path class='pfeil'/>";
+        g.innerHTML = h;
+      }
+      var ph = phase[e.id] || 0;
+      if (!reduziert) ph = ((ph + richt * tempo(I) * dt) % ABSTAND + ABSTAND) % ABSTAND;
+      phase[e.id] = ph;
+      var schritt = L / anz;
+      for (var j = 0; j < anz; j++) {
+        var s = ((ph / ABSTAND) * schritt + j * schritt) % L;
+        var q = punktBei(pts, s), c = g.childNodes[j];
+        c.setAttribute("cx", q.x.toFixed(1)); c.setAttribute("cy", q.y.toFixed(1));
+      }
+      if (reduziert) {
+        var md = mitteRichtung(e), d = md.d, n = md.n, k = richt, m = md.m;
+        var tip = { x: m.x + d.x * 6 * k, y: m.y + d.y * 6 * k };
+        var b1 = { x: m.x - d.x * 4 * k + n.x * 5, y: m.y - d.y * 4 * k + n.y * 5 };
+        var b2 = { x: m.x - d.x * 4 * k - n.x * 5, y: m.y - d.y * 4 * k - n.y * 5 };
+        g.lastChild.setAttribute("d", "M" + tip.x + "," + tip.y + " L" + b1.x + "," + b1.y + " L" + b2.x + "," + b2.y + " Z");
+      }
+    });
+    // Drehrichtung der Motoren: Bogenpfeil dreht mit, Spiegelung bei Gegenlauf
+    svg.querySelectorAll("[data-rotor]").forEach(function (g) {
+      var id = g.dataset.rotor, I = r.I[id], inn = g.firstChild;
+      if (Math.abs(I) < 0.01) { g.style.display = "none"; return; }
+      g.style.display = "";
+      var w = drehwinkel[id] || 0;
+      if (!reduziert) w = (w + (I > 0 ? 1 : -1) * tempo(I) * 3 * dt) % 360;
+      drehwinkel[id] = w;
+      inn.setAttribute("transform", "rotate(" + w.toFixed(1) + ")" + (I < 0 ? " scale(-1,1)" : ""));
+    });
+    raf = reduziert ? null : requestAnimationFrame(animiere);
+  }
+
+  /* ---------- Rechnen und Aktualisieren ---------- */
+  function rechne() {
+    r = K.loese(net, z);
+    r.ereignisse.forEach(function (t) { if (/ausgelöst/.test(t)) toast("Sicherung " + t.replace(" hat ausgelöst", "") + " hat ausgelöst."); });
+    if (!r.konvergiert) toast("Hinweis: Die Schaltung hat keinen stabilen Zustand gefunden (z. B. schwingendes Relais).");
+    zeichne();
+    aktualisierePanel();
+    $(".opt-sich", host).hidden = !Object.keys(z.sicherungDefekt).some(function (k) { return z.sicherungDefekt[k]; });
+    if (reduziert) animiere(0);
+    var wt = $(".werte-tab", host);
+    if (wt) wt.innerHTML = werteTabelle();
+  }
+  function werteTabelle() {
+    var h = "<table><thead><tr><th>Element</th><th>Spannung a→b</th><th>Strom a→b</th></tr></thead><tbody>";
+    es.forEach(function (e) {
+      h += "<tr><td>" + esc(e.label || e.id) + "</td><td>" + K.formatU(r.U[e.id]) + "</td><td>" + K.formatI(r.I[e.id]) + "</td></tr>";
+    });
+    return h + "</tbody></table><p class='klein'>Positiver Strom: technische Stromrichtung von Anschluss a nach b. Werte sind Rechenbeispiele.</p>";
+  }
+  function knotenName(id) { var k = K.knotenById(net, id); return k ? (k.id + (k.label ? " – " + k.label : "")) : "–"; }
+  function elementName(e) { return (e.label || e.id) + " (" + K.TYPEN[e.typ].name + ")"; }
+
+  function knotenOptionen(sel) {
+    return "<option value=''>– wählen –</option>" + net.knoten.map(function (k) {
+      return "<option value='" + esc(k.id) + "'" + (sel === k.id ? " selected" : "") + ">" + esc(knotenName(k.id)) + "</option>";
+    }).join("");
+  }
+  function elementOptionen(sel, filter) {
+    return "<option value=''>– wählen –</option>" + es.filter(filter || function () { return true; }).map(function (e) {
+      return "<option value='" + esc(e.id) + "'" + (sel === e.id ? " selected" : "") + ">" + esc(elementName(e)) + "</option>";
+    }).join("");
+  }
+
+  function messwert() {
+    if (mm.art === "U") {
+      if (!mm.rot || !mm.schwarz) return { text: "– – –", info: "Zwei Messpunkte antippen: zuerst rot (V/Ω), dann schwarz (COM)." };
+      var u = K.messeU(net, z, mm.rot, mm.schwarz);
+      return { text: K.formatU(u.wert), info: u.schwebend ? "Mindestens ein Messpunkt hat keine leitende Verbindung (schwebend) – die Anzeige wird nur vom Innenwiderstand des Messgeräts bestimmt." : "" };
+    }
+    if (mm.art === "R") {
+      if (!mm.rot || !mm.schwarz) return { text: "– – –", info: "Zwei Messpunkte antippen. Nur spannungsfrei messen." };
+      var w = K.messeR(net, z, mm.rot, mm.schwarz);
+      if (w.gesperrt) return { text: "– – –", info: w.grund, warn: true };
+      return { text: w.OL ? "OL" : K.formatR(w.wert), info: w.OL ? "OL = Messbereich überschritten (kein Durchgang)." : "Ohmmeter mit kleinem Prüfstrom – Dioden zeigen in Durchlassrichtung einen Wert, in Sperrrichtung OL." };
+    }
+    if (!mm.element) return { text: "– – –", info: "Bauteil oder Leitung antippen: Das Amperemeter wird dort in Reihe eingeschleift." };
+    var i = K.messeI(net, z, mm.element);
+    return { text: K.formatI(i.wert), info: "Messgerät in Reihe. Positiv = technische Stromrichtung von Anschluss a nach b." };
+  }
+
+  function aktualisierePanel() {
+    // Leiste
+    host.querySelectorAll("[data-modus]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.modus === modus)); });
+    host.querySelectorAll("[data-richtung]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.richtung === P.einstellungen.stromrichtung)); });
+    $(".richtung-text", host).textContent = P.einstellungen.stromrichtung === "elektronen"
+      ? "Elektronenfluss: von − nach +" : "Technische Stromrichtung: von + nach −";
+    $(".opt-batt", host).checked = z.batterieAb;
+    $(".opt-pot", host).checked = P.einstellungen.potenziale;
+    var h = "";
+    if (modus !== "fehler") {
+      (net.bedienung || []).forEach(function (bd) {
+        h += "<div class='bedienung'><span class='klein'>" + esc(bd.name) + ":</span> <div class='seg' role='group' aria-label='" + esc(bd.name) + "'>" +
+          bd.stellungen.map(function (st, i) {
+            return "<button type='button' data-bedienung='" + esc(bd.id) + "' data-stellung='" + i + "' aria-pressed='" + (z.stellung[bd.id] === i) + "'>" + esc(st.name) + "</button>";
+          }).join("") + "</div></div>";
+      });
+      var schalter = es.filter(function (e) { return e.typ === "schalter" && !bedient[e.id]; });
+      if (schalter.length) {
+        h += "<div class='knopfreihe schalterreihe'>";
+        schalter.forEach(function (e) {
+          h += "<button type='button' class='btn' data-schalter='" + esc(e.id) + "' aria-pressed='" + z.schalter[e.id] + "'>" + esc(e.label || e.id) + ": " + (z.schalter[e.id] ? "EIN" : "AUS") + "</button>";
+        });
+        h += "</div>";
+      }
+      var motoren = es.filter(function (e) { return e.typ === "motor"; });
+      if (motoren.length) {
+        h += "<p class='klein motorstatus'>" + motoren.map(function (e) {
+          var I = r.I[e.id];
+          return esc(e.label || e.id) + ": " + (Math.abs(I) < 0.01 ? "steht" : (I > 0 ? "dreht im Uhrzeigersinn" : "dreht gegen den Uhrzeigersinn"));
+        }).join(" · ") + " <span>(Festlegung der App: Strom von Anschluss 1 nach 2 = Uhrzeigersinn)</span></p>";
+      }
+    }
+    if (modus === "bedienen") {
+      h += "<p class='klein'>" + (net.bedienung ? "Stellung oben wählen." : "Schalter antippen (in der Zeichnung oder oben).") + " Für Messungen auf „Messen“ wechseln, für eigene Fehler auf „Fehler einbauen“.</p>";
+    } else if (modus === "messen") {
+      var w = messwert();
+      h += "<div class='mm'>" +
+        "<div class='mm-anzeige" + (w.warn ? " warn" : "") + "' aria-live='polite'><span class='mm-wert'>" + esc(w.text) + "</span><span class='mm-art'>" + { U: "V⎓", R: "Ω", I: "A⎓" }[mm.art] + "</span></div>" +
+        "<div class='seg' role='group' aria-label='Messart'>" +
+          "<button type='button' data-art='U' aria-pressed='" + (mm.art === "U") + "'>Spannung V⎓</button>" +
+          "<button type='button' data-art='R' aria-pressed='" + (mm.art === "R") + "'>Widerstand Ω</button>" +
+          "<button type='button' data-art='I' aria-pressed='" + (mm.art === "I") + "'>Strom A</button>" +
+        "</div>";
+      if (mm.art === "I") {
+        h += "<label class='feld'>Amperemeter in Reihe zu <select data-wahl='element'>" + elementOptionen(mm.element) + "</select></label>";
+      } else {
+        h += "<div class='zwei'><label class='feld'><span class='rot-txt'>Rot (V/Ω)</span><select data-wahl='rot'>" + knotenOptionen(mm.rot) + "</select></label>" +
+             "<label class='feld'><span>Schwarz (COM)</span><select data-wahl='schwarz'>" + knotenOptionen(mm.schwarz) + "</select></label></div>" +
+             "<div class='knopfreihe'><button type='button' class='btn klein' data-aktion='tauschen'>Messspitzen tauschen</button>" +
+             "<button type='button' class='btn klein' data-aktion='loesen'>Messspitzen lösen</button></div>" +
+             "<p class='klein'>Nächster Tipp setzt: <b>" + (mm.naechste === "rot" ? "rote" : "schwarze") + " Messspitze</b>. Innenwiderstand des Multimeters: " + fv("messgeraet.riV") + ".</p>";
+      }
+      if (w.info) h += "<p class='mm-info" + (w.warn ? " warn" : "") + "'>" + esc(w.info) + "</p>";
+      h += "</div>";
+    } else if (modus === "fehler") {
+      h += "<p class='klein'>Bauteil oder Leitung antippen oder auswählen, dann Fehler einbauen.</p>" +
+           "<label class='feld'>Element <select data-wahl='fehler'>" + elementOptionen(fehlerWahl) + "</select></label>";
+      if (fehlerWahl) {
+        var e = K.elementById(net, fehlerWahl), typ = K.TYPEN[e.typ], pins = K.pinNamen(e), akt = z.fehler[e.id];
+        h += "<div class='fehler-box'><p><b>" + esc(elementName(e)) + "</b>" + (akt ? " – aktiv: " + esc(K.FEHLER[akt.typ].name) + (akt.pin ? " an Anschluss " + esc(pins[akt.pin === "a" ? 0 : 1]) : "") + (akt.R ? ", " + K.formatR(akt.R) : "") : "") + "</p>";
+        h += "<div class='zwei'><label class='feld'>Anschluss <select data-wahl='pin'><option value='a'>" + esc(pins[0]) + " (a)</option><option value='b'>" + esc(pins[1]) + " (b)</option></select></label>" +
+             "<label class='feld'>Übergangswiderstand (Beispielwert) <select data-wahl='rue'>" +
+             [0.1, 0.5, 1, 3, 10, 100].map(function (v) { return "<option value='" + v + "'" + (v === 1 ? " selected" : "") + ">" + K.formatR(v) + "</option>"; }).join("") +
+             "</select></label></div><div class='knopfreihe'>";
+        typ.fehler.forEach(function (t) {
+          if (t === "plusschluss" && !net.plus) return;
+          h += "<button type='button' class='btn' data-fehler='" + t + "'>" + esc(K.FEHLER[t].name) + "</button>";
+        });
+        h += (akt ? "<button type='button' class='btn sekundaer' data-aktion='fehler-weg'>Fehler entfernen</button>" : "") + "</div></div>";
+      }
+      var aktiv = Object.keys(z.fehler);
+      if (aktiv.length) {
+        h += "<p class='klein'>Eingebaute Fehler: " + aktiv.map(function (id) { return esc(id) + " (" + esc(K.FEHLER[z.fehler[id].typ].name) + ")"; }).join(", ") +
+             " <button type='button' class='btn klein sekundaer' data-aktion='alle-weg'>Alle entfernen</button></p>";
+      }
+    }
+    panel.innerHTML = h;
+  }
+
+  /* ---------- Bedienung ---------- */
+  function tippeKnoten(id) {
+    if (modus !== "messen" || mm.art === "I") return;
+    mm[mm.naechste] = id;
+    mm.naechste = mm.naechste === "rot" ? "schwarz" : "rot";
+    zeichneInfo(); aktualisierePanel();
+  }
+  function tippeElement(id) {
+    var e = K.elementById(net, id);
+    if (e.typ === "schalter" && bedient[id] && modus !== "fehler" && !(modus === "messen" && mm.art === "I")) {
+      toast(esc(e.label || e.id) + " gehört zum " + (net.bedienung.filter(function (b) { return b.id === bedient[id]; })[0].name) + " – Stellung unten wählen.");
+    }
+    else if (e.typ === "schalter" && (modus === "bedienen" || (modus === "messen" && mm.art !== "I"))) { z.schalter[id] = !z.schalter[id]; rechne(); }
+    else if (modus === "messen" && mm.art === "I") { mm.element = id; zeichneInfo(); aktualisierePanel(); }
+    else if (modus === "fehler") { fehlerWahl = id; zeichne(); aktualisierePanel(); }
+  }
+  svg.addEventListener("click", function (ev) {
+    var kn = ev.target.closest("[data-knoten]");
+    if (kn && modus === "messen" && mm.art !== "I") { tippeKnoten(kn.dataset.knoten); return; }
+    var el = ev.target.closest("[data-element]");
+    if (el) tippeElement(el.dataset.element);
+  });
+  host.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button"); if (!b || !host.contains(b)) return;
+    if (b.dataset.modus) { modus = b.dataset.modus; fehlerWahl = null; zeichne(); aktualisierePanel(); }
+    else if (b.dataset.richtung) { P.einstellungen.stromrichtung = b.dataset.richtung; speichern(); aktualisierePanel(); if (reduziert) animiere(0); }
+    else if (b.dataset.schalter) { z.schalter[b.dataset.schalter] = !z.schalter[b.dataset.schalter]; rechne(); }
+    else if (b.dataset.bedienung) { K.setzeStellung(net, z, b.dataset.bedienung, +b.dataset.stellung); rechne(); }
+    else if (b.dataset.art) { mm.art = b.dataset.art; zeichneInfo(); aktualisierePanel(); }
+    else if (b.dataset.fehler) {
+      var pin = $("[data-wahl='pin']", host).value, rw = parseFloat($("[data-wahl='rue']", host).value);
+      var fe = { typ: b.dataset.fehler };
+      if (fe.typ !== "unterbrechung") fe.pin = pin;
+      if (fe.typ === "uebergang") fe.R = rw;
+      var err = []; K.pruefeFehler(net, { element: fehlerWahl, typ: fe.typ, pin: fe.pin, R: fe.R }, err, "Fehler");
+      if (err.length) { toast(err.join("; ")); return; }
+      z.fehler[fehlerWahl] = fe; rechne();
+    }
+    else if (b.dataset.aktion === "fehler-weg") { delete z.fehler[fehlerWahl]; rechne(); }
+    else if (b.dataset.aktion === "alle-weg") { z.fehler = {}; rechne(); }
+    else if (b.dataset.aktion === "tauschen") { var t = mm.rot; mm.rot = mm.schwarz; mm.schwarz = t; zeichneInfo(); aktualisierePanel(); }
+    else if (b.dataset.aktion === "loesen") { mm.rot = mm.schwarz = null; mm.naechste = "rot"; zeichneInfo(); aktualisierePanel(); }
+    else if (b.classList.contains("opt-sich")) { z.sicherungDefekt = {}; rechne(); }
+  });
+  host.addEventListener("change", function (ev) {
+    var t = ev.target;
+    if (t.classList.contains("opt-batt")) { z.batterieAb = t.checked; rechne(); }
+    else if (t.classList.contains("opt-pot")) { P.einstellungen.potenziale = t.checked; speichern(); zeichneInfo(); }
+    else if (t.dataset.wahl === "rot" || t.dataset.wahl === "schwarz") { mm[t.dataset.wahl] = t.value || null; zeichneInfo(); aktualisierePanel(); }
+    else if (t.dataset.wahl === "element") { mm.element = t.value || null; zeichneInfo(); aktualisierePanel(); }
+    else if (t.dataset.wahl === "fehler") { fehlerWahl = t.value || null; zeichne(); aktualisierePanel(); }
+  });
+
+  rechne();
+  if (!reduziert) raf = requestAnimationFrame(animiere);
+
+  return {
+    zerstoeren: function () { if (raf) cancelAnimationFrame(raf); raf = null; },
+    aufdecken: function () { verdeckt = false; zeichne(); },
+    zustand: function () { return z; }
+  };
+}
+
+/* =====================================================================
+   SEITEN
+   ===================================================================== */
+var app = $("#app");
+/* =====================================================================
+   GENERATOR-LABOR: Sternschaltung + B6-Gleichrichter + Oszillogramm
+   Rechenmodell aus dem Kern (K.gleichrichter), Werte in Vielfachen von Û.
+   opt.fall: nur Oszillogramm, Fehler verdeckt bis aufdecken().
+   ===================================================================== */
+function GeneratorLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall;
+  var fehlerId = fall ? fall.fehler : "ok";
+  var theta = 0, tempo = 0.25, pause = reduziert, raf = null, letzte = 0;
+  var FARBEN = ["#ff7a7a", "#7ddc7d", "#7ab8ff"];
+  var X0 = 44, X1 = 430, PER = 2;                 // Zeitachse: 2 Perioden
+  var xVon = function (th) { return X0 + (X1 - X0) * th / (PER * 2 * Math.PI); };
+
+  var h = "<div class='labor gen'>";
+  if (!fall) {
+    h += "<div class='lab-leiste'>" +
+      "<label class='feld'>Fehler einbauen <select data-gen='fehler'>" + K.GEN_FEHLER.map(function (f) {
+        return "<option value='" + f.id + "'>" + esc(f.name) + "</option>"; }).join("") + "</select></label>" +
+      "<label class='feld'>Tempo der Animation <input type='range' data-gen='tempo' min='0.05' max='1' step='0.05' value='" + tempo + "'></label>" +
+      "<button type='button' class='btn sekundaer' data-gen='pause'>" + (pause ? "Weiter" : "Pause") + "</button></div>" +
+      "<div class='lab-svg-wrap'><svg class='lab-svg gen-schema' viewBox='0 0 440 230' role='img' aria-label='Ständerwicklungen in Sternschaltung und B6-Gleichrichter'></svg></div>" +
+      "<p class='klein gen-status' aria-live='off'></p>";
+  } else {
+    h += "<div class='lab-leiste'><button type='button' class='btn sekundaer' data-gen='pause'>" + (pause ? "Weiter" : "Pause") + "</button></div>";
+  }
+  h += "<div class='lab-svg-wrap'><svg class='lab-svg gen-osz' viewBox='0 0 440 " + (fall ? 130 : 240) + "' role='img' aria-label='Oszillogramm'></svg></div>" +
+    (fall ? "" : "<p class='klein gen-kenn'></p>") + "</div>";
+  host.innerHTML = h;
+  var schema = $(".gen-schema", host), osz = $(".gen-osz", host);
+
+  /* --- Schaltplan (statisch je Fehler, Hervorhebung pro Frame) --- */
+  var YK = [60, 115, 170], XM = 320, XBm = 250, XBp = 390;
+  function diode(x1, y, cls, id) {   // waagrecht, Anode links, Durchlass nach rechts
+    var x2 = x1 === XBm ? XM : XBp, xm = (x1 + x2) / 2;
+    return "<g class='gen-d " + cls + "' data-d='" + id + "'><line x1='" + x1 + "' y1='" + y + "' x2='" + x2 + "' y2='" + y + "'/>" +
+      "<path class='d-dreieck' d='M" + (xm - 9) + "," + (y - 9) + " L" + (xm + 7) + "," + y + " L" + (xm - 9) + "," + (y + 9) + " Z'/>" +
+      "<line x1='" + (xm + 7) + "' y1='" + (y - 9) + "' x2='" + (xm + 7) + "' y2='" + (y + 9) + "'/></g>";
+  }
+  function zeichneSchema() {
+    if (!schema) return;
+    var f = K.genFehler(fehlerId), s = [];
+    s.push("<line class='gen-draht' x1='40' y1='" + YK[0] + "' x2='40' y2='" + YK[2] + "'/><circle class='gen-punkt' cx='40' cy='115' r='3'/>" +
+      "<text class='lbl' x='6' y='" + (YK[2] + 22) + "'>Sternpunkt</text>");
+    for (var k = 0; k < 3; k++) {
+      var y = YK[k], rot = !verdeckt && f.phase === k ? " rot" : "", hop = k > 0;
+      var yt = y - 22;
+      s.push("<g class='gen-w" + rot + "' data-w='" + k + "'><line x1='40' y1='" + y + "' x2='58' y2='" + y + "'/>" +
+        "<rect x='58' y='" + (y - 8) + "' width='46' height='16' rx='2'/>" +
+        (rot ? "<line class='bruch' x1='76' y1='" + (y - 12) + "' x2='86' y2='" + (y + 12) + "'/>" : "") +
+        "<path d='M104," + y + " H200 V" + yt + (hop ? " H" + (XBm - 6) + " A6,6 0 0,1 " + (XBm + 6) + "," + yt : "") + " H" + XM + " V" + y + "'/></g>" +
+        "<text class='pol' x='" + 72 + "' y='" + (y - 12) + "' style='fill:" + FARBEN[k] + "'>" + K.PHASEN[k] + "</text>" +
+        "<circle class='gen-punkt' cx='" + XM + "' cy='" + y + "' r='3'/>");
+      s.push(diode(XBm, y, (!verdeckt && f.minus === k ? "rot" : ""), "m" + k));
+      s.push(diode(XM, y, (!verdeckt && f.plus === k ? "rot" : ""), "p" + k));
+    }
+    s.push("<line class='gen-draht gen-bm' x1='" + XBm + "' y1='" + YK[0] + "' x2='" + XBm + "' y2='212'/>" +
+      "<line class='gen-draht gen-bp' x1='" + XBp + "' y1='18' x2='" + XBp + "' y2='" + YK[2] + "'/>" +
+      "<text class='pol' x='" + (XBm + 8) + "' y='222'>B−</text><text class='pol' x='" + (XBp - 30) + "' y='14'>B+</text>" +
+      "<text class='lbl' x='" + (XBm + 4) + "' y='" + (YK[0] - 30) + "'>Minusdioden</text><text class='lbl' x='" + (XM + 4) + "' y='" + (YK[2] + 30) + "'>Plusdioden</text>");
+    schema.innerHTML = s.join("");
+  }
+
+  /* --- Oszillogramm --- */
+  function pfad(fn, y0, skala) {
+    var p = [], n = 240;
+    for (var i = 0; i <= n; i++) { var th = PER * 2 * Math.PI * i / n; p.push((i ? "L" : "M") + xVon(th).toFixed(1) + "," + (y0 - fn(th) * skala).toFixed(1)); }
+    return p.join("");
+  }
+  function zeichneOsz() {
+    var s = [], oben = fall ? null : { y0: 60, sk: 36 }, unten = { y0: fall ? 112 : 222, sk: 52 };
+    if (oben) {
+      s.push("<text class='lbl' x='4' y='14'>Phasenspannungen (Û = 1)</text>" +
+        "<line class='gen-achse' x1='" + X0 + "' y1='60' x2='" + X1 + "' y2='60'/>" +
+        "<text class='lbl' x='4' y='" + (60 - 36 + 4) + "'>+Û</text><text class='lbl' x='4' y='" + (60 + 36 + 4) + "'>−Û</text>");
+      for (var k = 0; k < 3; k++) {
+        (function (k) {
+          var aus = K.genFehler(fehlerId).phase === k && !verdeckt;
+          s.push("<path class='gen-kurve' style='stroke:" + FARBEN[k] + "' " + (aus ? "stroke-dasharray='4 4' opacity='.5'" : "") + " d='" + pfad(function (th) { return K.phasenspannung(k, th); }, 60, 36) + "'/>");
+        })(k);
+      }
+    }
+    var yt = unten.y0 - 2 * unten.sk;
+    s.push("<text class='lbl' x='4' y='" + (yt - 6) + "'>Gleichrichterausgang B+ gegen B− (Rechenmodell, ohne Batterie)</text>" +
+      "<line class='gen-achse' x1='" + X0 + "' y1='" + unten.y0 + "' x2='" + X1 + "' y2='" + unten.y0 + "'/>" +
+      [0, 1, 2].map(function (v) { return "<text class='lbl' x='4' y='" + (unten.y0 - v * unten.sk + 4) + "'>" + v + " Û</text>" +
+        (v ? "<line class='gen-raster' x1='" + X0 + "' y1='" + (unten.y0 - v * unten.sk) + "' x2='" + X1 + "' y2='" + (unten.y0 - v * unten.sk) + "'/>" : ""); }).join("") +
+      "<path class='gen-kurve gen-aus' d='" + pfad(function (th) { return K.gleichrichter(th, fehlerId).aus; }, unten.y0, unten.sk) + "'/>" +
+      "<line class='gen-cursor' x1='0' y1='" + (oben ? 18 : yt) + "' x2='0' y2='" + unten.y0 + "'/>");
+    osz.innerHTML = s.join("");
+    var kenn = $(".gen-kenn", host);
+    if (kenn) {
+      var kw = K.gleichrichterKennwerte(fehlerId);
+      kenn.textContent = "Rechenwerte des Modells: Mittelwert " + K.zahl(kw.mittel, 2) + " Û, Minimum " + K.zahl(kw.min, 2) + " Û, Maximum " + K.zahl(kw.max, 2) +
+        " Û. Fehlerfrei schwankt der Ausgang nur zwischen 1,5 Û und √3 Û ≈ 1,73 Û (sechs Kuppen je Periode).";
+    }
+  }
+
+  /* --- pro Frame: Cursor, leitende Dioden, Statuszeile --- */
+  function aktualisiere() {
+    var th = theta % (PER * 2 * Math.PI), g = K.gleichrichter(th, fehlerId), x = xVon(th).toFixed(1);
+    var c = $(".gen-cursor", osz); if (c) { c.setAttribute("x1", x); c.setAttribute("x2", x); }
+    if (!schema) return;
+    schema.querySelectorAll("[data-d]").forEach(function (d) {
+      var id = d.dataset.d, an = (id[0] === "p" ? g.plus : g.minus) === +id[1];
+      d.classList.toggle("leitet", an);
+    });
+    schema.querySelectorAll("[data-w]").forEach(function (w) { var k = +w.dataset.w; w.classList.toggle("leitet", k === g.plus || k === g.minus); });
+    schema.querySelectorAll(".gen-bm,.gen-bp").forEach(function (l) { l.classList.toggle("leitet", g.aus > 0); });
+    var st = $(".gen-status", host);
+    if (st) st.textContent = g.aus > 0
+      ? "Jetzt leiten Plusdiode " + K.PHASEN[g.plus] + " und Minusdiode " + K.PHASEN[g.minus] + ": Ausgang = u(" + K.PHASEN[g.plus] + ") − u(" + K.PHASEN[g.minus] + ") = " + K.zahl(g.aus, 2) + " Û."
+      : "Jetzt leitet kein Diodenpaar: Ausgang 0.";
+  }
+  function animiere(t) {
+    var dt = letzte ? Math.min(0.1, (t - letzte) / 1000) : 0; letzte = t;
+    if (!pause) theta += 2 * Math.PI * tempo * dt;
+    aktualisiere();
+    raf = pause ? null : requestAnimationFrame(animiere);
+  }
+  function starte() { if (!raf && !pause) { letzte = 0; raf = requestAnimationFrame(animiere); } }
+
+  host.addEventListener("change", function (ev) {
+    var el = ev.target;
+    if (el.dataset.gen === "fehler") { fehlerId = el.value; zeichneSchema(); zeichneOsz(); aktualisiere(); }
+  });
+  host.addEventListener("input", function (ev) { if (ev.target.dataset.gen === "tempo") tempo = +ev.target.value; });
+  host.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-gen=pause]"); if (!b) return;
+    pause = !pause; b.textContent = pause ? "Weiter" : "Pause"; starte();
+  });
+  zeichneSchema(); zeichneOsz(); aktualisiere(); starte();
+  return {
+    zerstoeren: function () { if (raf) cancelAnimationFrame(raf); raf = null; pause = true; },
+    aufdecken: function () { verdeckt = false; zeichneOsz(); aktualisiere(); }
+  };
+}
+
+var aktivesLabor = null;
+function aufraeumen() { if (aktivesLabor) { aktivesLabor.zerstoeren(); aktivesLabor = null; } }
+function setzeTitel(t) { document.title = t ? t + " – KFZ-Elektronik Trainer" : "KFZ-Elektronik Trainer"; }
+
+function seiteStart() {
+  setzeTitel("");
+  var gebiete = {};
+  THEMEN.forEach(function (t) { (gebiete[t.gebiet] = gebiete[t.gebiet] || []).push(t); });
+  var h = "<section class='intro'><h2>Lernen mit Funktion, Aufbau, Fehler – und echter Messung</h2>" +
+    "<p>Jedes Thema erklärt <b>Funktion</b>, <b>Aufbau</b> und typische <b>Fehler</b>. Im <b>Schaltungslabor</b> rechnet die App Spannungen und Ströme aus der Schaltung, zeigt den Stromfluss und lässt dich mit dem virtuellen Multimeter messen. In den <b>Trainingsfällen</b> ist ein Fehler versteckt – finde ihn durch Messen.</p>" +
+    "<button type='button' class='btn' id="+"'btnInstall' hidden>App installieren</button></section>";
+  Object.keys(gebiete).forEach(function (g) {
+    h += "<h3>" + esc(g) + "</h3><ul class='karten'>";
+    gebiete[g].forEach(function (t) {
+      var gel = (P.themen[t.id] || { gelesen: [] }).gelesen.length;
+      var fa = faelleVon(t), gel2 = fa.filter(function (f) { return P.faelle[f.id] && P.faelle[f.id].richtig > 0; }).length;
+      h += "<li><a class='karte' href='#/thema/" + t.id + "'><b>" + esc(t.titel) + "</b><span class='klein'>" + gel + "/4 Teile angesehen · " + gel2 + "/" + fa.length + " Fälle gelöst</span></a></li>";
+    });
+    h += "</ul>";
+  });
+  h += "<h3>Werkzeuge</h3><ul class='karten'>" +
+    "<li><a class='karte' href='#/fakten'><b>Fachwerte & Quellen</b><span class='klein'>Alle Zahlenwerte zentral, mit Quelle und Prüfstatus</span></a></li>" +
+    "<li><a class='karte' href='#/fortschritt'><b>Fortschritt</b><span class='klein'>Auswertung, Export und Import</span></a></li></ul>";
+  app.innerHTML = h;
+  zeigeInstallKnopf();
+}
+
+var TEILE = [["funktion", "Funktion"], ["aufbau", "Aufbau"], ["fehler", "Fehler"], ["animation", "Animation"], ["training", "Training"]];
+function seiteThema(id, teil) {
+  var t = themaById(id); if (!t) return seiteNichtGefunden();
+  teil = teil || "funktion";
+  setzeTitel(t.titel);
+  var net = t.netz ? K.NETZE[t.netz] : null;
+  var h = "<nav class='brot'><a href='#/'>Themen</a> › " + esc(t.titel) + "</nav><h2>" + esc(t.titel) + "</h2>" +
+    "<div class='tabs' role='tablist'>" + TEILE.map(function (x) {
+      return "<a role='tab' href='#/thema/" + t.id + "/" + x[0] + "' aria-selected='" + (x[0] === teil) + "'>" + x[1] + "</a>";
+    }).join("") + "</div><div class='tabinhalt'></div>";
+  app.innerHTML = h;
+  var inhalt = $(".tabinhalt", app);
+  if (teil === "animation" && t.animation === "generator") {
+    inhalt.innerHTML = "<p class='klein'>Drehstrom und B6-Gleichrichter – idealisiertes Rechenmodell ohne Batterie und Last. Werte in Vielfachen des Scheitelwerts Û einer Phasenspannung. Leitende Dioden und Wicklungen leuchten gelb.</p><div class='labor-host'></div>";
+    aktivesLabor = GeneratorLabor($(".labor-host", inhalt));
+    markiereGelesen(t.id, "animation");
+  } else if (teil === "animation") {
+    inhalt.innerHTML = "<p class='klein'>" + esc(net.titel) + " – Gleichstrom, eingeschwungener Zustand. Alle Bauteilwerte sind Rechenbeispiele.</p><div class='labor-host'></div>";
+    aktivesLabor = Labor($(".labor-host", inhalt), net);
+    markiereGelesen(t.id, "animation");
+  } else if (teil === "training") {
+    var fa = faelleVon(t);
+    inhalt.innerHTML = fa.length ? "<ul class='karten'>" + fa.map(function (f) {
+      var p = P.faelle[f.id];
+      return "<li><a class='karte' href='#/fall/" + f.id + "'><b>" + esc(f.titel) + "</b><span class='klein'>" +
+        (p ? p.richtig + "× richtig, " + p.falsch + "× falsch" : "noch nicht bearbeitet") + "</span></a></li>";
+    }).join("") + "</ul>" : "<p>Für dieses Thema gibt es noch keine Trainingsfälle.</p>";
+  } else {
+    inhalt.innerHTML = "<article class='text'>" + (typeof t[teil] === "function" ? t[teil]() : t[teil]) + "</article>";
+    markiereGelesen(t.id, teil);
+  }
+}
+
+function findeFall(id) {
+  var all = alleFaelle();
+  for (var i = 0; i < all.length; i++) if (all[i].fall.id === id) return all[i];
+  return null;
+}
+function seiteFall(id) {
+  var x = findeFall(id); if (!x) return seiteNichtGefunden();
+  var t = x.thema, f = x.fall;
+  if (t.animation === "generator") return seiteGenFall(t, f);
+  var net = K.NETZE[t.netz];
+  setzeTitel("Fall: " + f.titel);
+  app.innerHTML = "<nav class='brot'><a href='#/'>Themen</a> › <a href='#/thema/" + t.id + "/training'>" + esc(t.titel) + "</a> › Fall</nav>" +
+    "<h2>Trainingsfall: " + esc(f.titel) + "</h2><p class='symptom'><b>Kundenbeanstandung:</b> " + esc(f.symptom) + "</p>" +
+    "<p class='klein'>Miss mit dem Multimeter (Modus „Messen“) und finde das fehlerhafte Element. Die Messwerte berechnet die App aus der Schaltung.</p>" +
+    "<div class='labor-host'></div>" +
+    "<div class='antwort'><label class='feld'>Fehlerhaftes Element <select id='antwort'><option value=''>– wählen –</option>" +
+    K.elemente(net).map(function (e) { return "<option value='" + esc(e.id) + "'>" + esc((e.label || e.id) + " (" + K.TYPEN[e.typ].name + ")") + "</option>"; }).join("") +
+    "</select></label><button type='button' class='btn' id='pruefen'>Antwort prüfen</button></div><div id='rueck' aria-live='polite'></div>";
+  aktivesLabor = Labor($(".labor-host", app), net, { fall: f });
+  $("#pruefen").addEventListener("click", function () {
+    var a = $("#antwort").value;
+    if (!a) { toast("Bitte ein Element wählen."); return; }
+    var ok = a === f.loesung;
+    var p = P.faelle[f.id] || (P.faelle[f.id] = { richtig: 0, falsch: 0, zuletzt: null, letztesErgebnis: null });
+    if (ok) p.richtig++; else p.falsch++;
+    p.zuletzt = new Date().toISOString(); p.letztesErgebnis = ok; speichern();
+    aktivesLabor.aufdecken();
+    var loes = K.elementById(net, f.loesung);
+    $("#rueck").innerHTML = "<div class='rueck " + (ok ? "ok" : "falsch") + "'><p><b>" + (ok ? "Richtig!" : "Nicht ganz.") + "</b> Fehlerhaft ist " + esc((loes.label || loes.id)) + ".</p><p>" + esc(f.erklaerung) + "</p>" +
+      "<p><a class='btn' href='#/fall/" + f.id + "?neu=" + Date.now() + "'>Fall neu starten</a> <a class='btn sekundaer' href='#/thema/" + t.id + "/training'>Zur Fallübersicht</a></p></div>";
+    $("#pruefen").disabled = true;
+  });
+}
+
+/** Generator-Fall: nur Oszillogramm, Antwort nach Fehlerkategorie */
+var GEN_ERKLAERUNG = {
+  ok: "Sechs gleichmäßige Kuppen je Periode, der Ausgang schwankt nur zwischen 1,5 Û und √3 Û. Gleichrichter und Wicklungen sind in Ordnung.",
+  diode: "Einmal je Periode fehlt eine der sechs Kuppen, weil eine Diode nicht leitet; dort bricht der Ausgang ein. Praxis-Musterbild: " + fv("generator.rippleDiode") + ".",
+  phase: "Die unterbrochene Wicklung fehlt beiden Dioden ihrer Phase. Übrig bleibt die gleichgerichtete Spannung zwischen den zwei anderen Phasen: Im Rechenmodell bricht der Ausgang je Periode zweimal bis auf 0 ein."
+};
+function seiteGenFall(t, f) {
+  setzeTitel("Fall: " + f.titel);
+  app.innerHTML = "<nav class='brot'><a href='#/'>Themen</a> › <a href='#/thema/" + t.id + "/training'>" + esc(t.titel) + "</a> › Fall</nav>" +
+    "<h2>Trainingsfall: " + esc(f.titel) + "</h2><p class='symptom'><b>Kundenbeanstandung:</b> " + esc(f.symptom) + "</p>" +
+    "<div class='labor-host'></div>" +
+    "<p class='klein'>Rechenmodell ohne Batterie. Im Fahrzeug glättet die Batterie stark; dort wird die Restwelligkeit an " + fv("klemmen.kBp") + " mit AC-Kopplung gemessen, die Amplituden sind viel kleiner.</p>" +
+    "<div class='antwort'><label class='feld'>Befund <select id='antwort'><option value=''>– wählen –</option>" +
+    K.GEN_KATEGORIEN.map(function (k) { return "<option value='" + k.id + "'>" + esc(k.name) + "</option>"; }).join("") +
+    "</select></label><button type='button' class='btn' id='pruefen'>Antwort prüfen</button></div><div id='rueck' aria-live='polite'></div>";
+  aktivesLabor = GeneratorLabor($(".labor-host", app), { fall: f });
+  $("#pruefen").addEventListener("click", function () {
+    var a = $("#antwort").value;
+    if (!a) { toast("Bitte einen Befund wählen."); return; }
+    var fe = K.genFehler(f.fehler), ok = a === fe.kategorie;
+    var p = P.faelle[f.id] || (P.faelle[f.id] = { richtig: 0, falsch: 0, zuletzt: null, letztesErgebnis: null });
+    if (ok) p.richtig++; else p.falsch++;
+    p.zuletzt = new Date().toISOString(); p.letztesErgebnis = ok; speichern();
+    aktivesLabor.aufdecken();
+    $("#rueck").innerHTML = "<div class='rueck " + (ok ? "ok" : "falsch") + "'><p><b>" + (ok ? "Richtig!" : "Nicht ganz.") + "</b> Eingebaut war: " + esc(fe.name) + ".</p><p>" + esc(GEN_ERKLAERUNG[fe.kategorie]) + "</p>" +
+      "<p>Im Animations-Tab kannst du jeden Fehler einbauen und sehen, welche Dioden wann leiten.</p>" +
+      "<p><a class='btn' href='#/fall/" + f.id + "?neu=" + Date.now() + "'>Fall neu starten</a> <a class='btn sekundaer' href='#/thema/" + t.id + "/animation'>Zur Animation</a></p></div>";
+    $("#pruefen").disabled = true;
+  });
+}
+
+var STATUS_TXT = {
+  belegt: ["belegt", "Per Websuche bestätigt, Quelle angegeben"],
+  nominal: ["Nennwert", "Nennwert – am Fahrzeug messen, transceiverabhängig"],
+  herstellerabhaengig: ["herstellerabhängig", "Gilt nur nach Herstellerangabe"],
+  sekundaer: ["Sekundärquelle", "Nur über Sekundärquellen belegt, Normtext nicht eingesehen"],
+  "TODO-PRUEFEN": ["TODO-PRÜFEN", "Offen – nicht raten, aus dem Originaltext übernehmen"]
+};
+function quelleHTML(q) {
+  return esc(q).replace(/https?:\/\/[^\s;]+/g, function (u) { return "<a href='" + u + "' target='_blank' rel='noopener noreferrer'>" + u + "</a>"; });
+}
+function seiteFakten() {
+  setzeTitel("Fachwerte & Quellen");
+  var GRUPPEN = [["hv", "Hochvolt (UN R100)"], ["ove", "Österreich: OVE-Richtlinie R 19"], ["can", "CAN"], ["lin", "LIN"], ["flexray", "FlexRay"],
+                 ["klemmen", "Klemmenbezeichnungen (DIN 72552)"], ["generator", "Generator"], ["motor", "Elektromotoren"], ["messgeraet", "Messgerät"], ["physik", "Physik"]];
+  var h = "<nav class='brot'><a href='#/'>Themen</a> › Fachwerte</nav><h2>Fachwerte & Quellen</h2>" +
+    "<p>Stand: " + esc(F.meta.stand) + ", geprüft am " + esc(F.meta.geprueft) + ". Alle Zahlenwerte der App kommen aus dieser Tabelle oder sind als Rechenbeispiel gekennzeichnet.</p>" +
+    "<p class='legende'>" + Object.keys(STATUS_TXT).map(function (k) { return "<span class='st st-" + k + "'>" + STATUS_TXT[k][0] + "</span> " + esc(STATUS_TXT[k][1]); }).join("<br>") + "</p>";
+  var zeile = function (f, titel) {
+    var wert = f.v !== undefined ? K.zahl(f.v) + (f.u ? " " + f.u : "") : f.text;
+    return "<div class='fakt'><div class='fakt-kopf'><span class='fakt-t'>" + esc(titel || f.t || "") + "</span><span class='fakt-v'>" + esc(wert) + "</span>" +
+      "<span class='st st-" + f.s + "'>" + STATUS_TXT[f.s][0] + "</span></div>" +
+      (f.n ? "<p class='fakt-n'>" + esc(f.n) + "</p>" : "") + "<p class='fakt-q'>Quelle: " + quelleHTML(f.q) + "</p></div>";
+  };
+  GRUPPEN.forEach(function (g) {
+    h += "<h3>" + esc(g[1]) + "</h3>";
+    (function walk(o, titel) {
+      if (Array.isArray(o)) { o.forEach(function (x) { h += zeile(x, x.id); }); return; }
+      if (o && (o.v !== undefined || o.text !== undefined)) { h += zeile(o, o.t || titel); return; }
+      Object.keys(o).forEach(function (k) { walk(o[k], k); });
+    })(F[g[0]], g[1]);
+  });
+  h += "<h3>Rechengrößen der Simulation (keine Fachwerte)</h3><table class='tab'><tbody>" +
+    [["Geschlossener Kontakt", K.formatR(K.MODELL.rKontakt)], ["Intakte Sicherung", K.formatR(K.MODELL.rSicherung)], ["Satter Kurzschluss", K.formatR(K.MODELL.rKurzschluss)],
+     ["Si-Diode Durchlassspannung (Rechenbeispiel)", K.formatU(K.MODELL.diodeUf)], ["Auslösung Sicherung im Modell", "ab " + K.MODELL.sicherungFaktor + " × Nennstrom (real: zeitabhängige Kennlinie)"],
+     ["Prüfstrom Ohmmeter", K.formatI(K.MODELL.pruefstromOhm)], ["Anzeige OL ab", K.formatR(K.MODELL.ohmOL)]]
+    .map(function (x) { return "<tr><td>" + esc(x[0]) + "</td><td>" + esc(x[1]) + "</td></tr>"; }).join("") + "</tbody></table>";
+  app.innerHTML = h;
+}
+
+function seiteFortschritt() {
+  setzeTitel("Fortschritt");
+  var h = "<nav class='brot'><a href='#/'>Themen</a> › Fortschritt</nav><h2>Fortschritt</h2><table class='tab'><thead><tr><th>Thema</th><th>Teile angesehen</th><th>Fälle richtig/falsch</th></tr></thead><tbody>";
+  THEMEN.forEach(function (t) {
+    var gel = (P.themen[t.id] || { gelesen: [] }).gelesen.length, ri = 0, fa = 0;
+    faelleVon(t).forEach(function (f) { var p = P.faelle[f.id]; if (p) { ri += p.richtig; fa += p.falsch; } });
+    h += "<tr><td>" + esc(t.titel) + "</td><td>" + gel + "/4</td><td>" + ri + " / " + fa + "</td></tr>";
+  });
+  h += "</tbody></table><p class='klein'>Der Fortschritt wird nur auf diesem Gerät im Browser gespeichert. Sichere ihn per Export, z. B. vor einem Gerätewechsel.</p>" +
+    "<div class='knopfreihe'><button type='button' class='btn' id='exp'>Exportieren (JSON)</button>" +
+    "<label class='btn sekundaer'>Importieren (JSON)<input type='file' id='imp' accept='application/json,.json' hidden></label>" +
+    "<button type='button' class='btn sekundaer' id='reset'>Fortschritt löschen</button></div>";
+  app.innerHTML = h;
+  $("#exp").addEventListener("click", exportieren);
+  $("#imp").addEventListener("change", function (e) { importieren(e.target.files[0], seiteFortschritt); e.target.value = ""; });
+  $("#reset").addEventListener("click", function () {
+    if (confirm("Gesamten Fortschritt auf diesem Gerät löschen?")) { var e = P.einstellungen; P = leer(); P.einstellungen = e; speichern(); seiteFortschritt(); }
+  });
+}
+function seiteNichtGefunden() { setzeTitel("Nicht gefunden"); app.innerHTML = "<h2>Seite nicht gefunden</h2><p><a href='#/'>Zur Startseite</a></p>"; }
+
+function route() {
+  aufraeumen();
+  $("#toast").hidden = true;
+  var hsh = location.hash.replace(/^#\/?/, "").split("?")[0], teile = hsh.split("/").filter(Boolean);
+  if (!teile.length) seiteStart();
+  else if (teile[0] === "thema") seiteThema(teile[1], teile[2]);
+  else if (teile[0] === "fall") seiteFall(teile[1]);
+  else if (teile[0] === "fakten") seiteFakten();
+  else if (teile[0] === "fortschritt") seiteFortschritt();
+  else seiteNichtGefunden();
+  window.scrollTo(0, 0);
+  app.focus({ preventScroll: true });
+}
+window.addEventListener("hashchange", route);
+
+/* ---------------- PWA: Installation und Updates ---------------- */
+var installEvent = null;
+window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); installEvent = e; zeigeInstallKnopf(); });
+function zeigeInstallKnopf() {
+  var b = $("#btnInstall"); if (!b) return;
+  b.hidden = !installEvent;
+  b.onclick = function () { if (!installEvent) return; installEvent.prompt(); installEvent.userChoice.finally(function () { installEvent = null; b.hidden = true; }); };
+}
+if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").then(function (reg) {
+      var zeige = function (w) {
+        var bn = $("#updateBanner"); bn.hidden = false;
+        $("#btnUpdate").onclick = function () { $("#btnUpdate").disabled = true; w.postMessage({ type: "SKIP_WAITING" }); };
+      };
+      if (reg.waiting && navigator.serviceWorker.controller) zeige(reg.waiting);
+      reg.addEventListener("updatefound", function () {
+        var w = reg.installing; if (!w) return;
+        w.addEventListener("statechange", function () { if (w.state === "installed" && navigator.serviceWorker.controller) zeige(w); });
+      });
+    }).catch(function () { /* ohne Service Worker läuft die App online weiter */ });
+    var neuGeladen = false;
+    navigator.serviceWorker.addEventListener("controllerchange", function () { if (neuGeladen) return; neuGeladen = true; location.reload(); });
+  });
+}
+
+// Selbsttest der Netzlisten beim Start (Konsole)
+Object.keys(K.NETZE).forEach(function (id) { var e = K.pruefeNetz(K.NETZE[id]); if (e.length) console.error("Netzliste " + id + ": " + e.join("; ")); });
+window.TRAINER = { THEMEN: THEMEN, Labor: Labor, normalisiere: normalisiere };
+route();
+})();
+</script>
+</body>
+</html>

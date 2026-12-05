@@ -1,0 +1,18 @@
+# Cloudflare Pages – HTTP-Header für den KFZ-Elektronik Trainer
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# App-Shell und Service Worker immer frisch prüfen (Updates kommen sofort an)
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=3600
+/icons/*
+  Cache-Control: public, max-age=604800

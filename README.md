@@ -266,6 +266,21 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   sind als Rechenbeispiel gekennzeichnet. Jede Messaussage der Netzfälle ist mit dem Rechenmodell nachgerechnet.
 - Der Rauchtest prüft, dass kein Thema unter 6 Fälle fällt.
 
+## Unabhängige Prüfung (Rat: Fachinhalt, Code, Didaktik)
+
+- **Fachinhalt:** H7-Rechnung nach UN R37 Blatt H7/3 korrigiert (55 W gelten bei 12 V, bei 13,2 V höchstens 58 W).
+  Die R48-Neigungstabelle ist eine Typgenehmigungsvorschrift; in der Werkstatt gilt die am Fahrzeug angegebene
+  Ausgangsneigung. Weitere Korrekturen: Kurzschluss nicht über den Warmwiderstand einer Lampe prüfen, Anhänger-Spannung
+  ohne Last beweist keine Belastbarkeit, Blinker-Funktionskontrolle nur vorne/hinten (R48 6.5.8).
+- **Didaktik:** Auswahlantworten erscheinen als Auswahlknöpfe in gemischter Reihenfolge (auf dem Handy lesbar, die
+  Position verrät nichts). Antworttexte so umformuliert, dass die richtige nicht an ihrer Länge erkennbar ist; ein Test
+  sichert das. Titel, die die Lösung verrieten, sind neutral. Verständnisfragen stehen vor den Labor-Fällen.
+- **Code:** Scheinwerfer-Fall bei 0,8–1,0 m zeigt beide Wertepaare, Blinkerlabor in Sekunden mit Textalternative,
+  Tastaturfokus im Anhängerlabor, breite Schaltpläne seitlich verschiebbar, Messwerte der neuen Netzfälle im Test.
+- **Offene Vorschläge** (nächste Pakete): Rechenaufgaben mit freier Zahleneingabe statt Auswahl, je falscher Antwort
+  eine eigene Rückmeldung, Aufgaben „Prüfschritte ordnen“, „Wo misst du als Nächstes?“, Messprotokoll auswerten,
+  Messgerät richtig anschließen, Schaltplan lesen ohne Labor, Umbau planen, LED/Xenon.
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON

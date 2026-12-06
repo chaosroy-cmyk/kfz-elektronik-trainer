@@ -1188,5 +1188,14 @@ test("Verständnisfragen und alle Fälle: Format, Lösung, eindeutige IDs", () =
     }
   }
   for (const t of ["blinker", "scheinwerfer", "anhaenger"]) assert.ok(K.SIGNAL_FAELLE[t].length >= 6, t + ": mindestens 6 Fälle");
+  // Rat (Didaktik): Die richtige Antwort darf nicht an ihrer Länge erkennbar sein.
+  const auswahl = [...Object.values(K.VERSTAENDNIS), ...Object.values(K.SIGNAL_FAELLE)].flat();
+  let laengste = 0;
+  for (const f of auswahl) {
+    const L = f.antworten.find(x => x.id === f.loesung).text.length, D = Math.max(...f.antworten.filter(x => x.id !== f.loesung).map(x => x.text.length));
+    assert.ok(L <= 1.1 * D, f.id + ": Lösung deutlich länger als jede falsche Antwort (" + L + " zu " + D + ")");
+    if (L > D) laengste++;
+  }
+  assert.ok(laengste / auswahl.length <= 0.35, "Lösung zu oft die längste Antwort: " + laengste + " von " + auswahl.length);
   assert.ok(K.NETZE.beleuchtung.faelle.length + K.VERSTAENDNIS.beleuchtung.length >= 6);
 });

@@ -22,12 +22,16 @@ Cloudflare Pages ausgeliefert. Die Oberfläche ist deutsch.
 | Lade- und Startsystem | Generator (Drehstrom, B6-Gleichrichter, Regler, LIN) | Sternschaltung und B6-Brücke mit leitenden Dioden und Oszillogramm | 4 (Oszillogramm deuten) |
 | Lade- und Startsystem | Ladesystem | Schaltungslabor mit Ladekontrollleuchte, B+ und Masse | 3 |
 | Lade- und Startsystem | Startsystem | Schaltungslabor mit Magnetschalter und Hauptstromkreis | 3 |
+| Bussysteme | CAN-Bus: Rahmen und Arbitrierung | Arbitrierung zweier Sender Bit für Bit, Datenrahmen mit CRC-15 und Bitstuffing, Widerstandsmessung; eigene Oszi-Referenzbilder | 4 |
+| Bussysteme | LIN-Bus | Kopf (Break, Sync, PID) und Antwort (Daten, Prüfsumme) als Pegelverlauf, Fehler einbaubar; eigene Oszi-Referenzbilder | 4 |
+| Bussysteme | FlexRay | Kommunikationszyklus mit statischem und dynamischem Segment (Minislots), Symbolfenster, NIT; Pegel BP/BM | 2 |
+| Bussysteme | CAN FD, CAN XL und Automotive Ethernet | DLC-Codierung, Nutzdaten und Datenraten im Vergleich, Topologie Punkt-zu-Punkt / Multidrop | 3 |
 
 ## Dateien
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor- und PWM-Modelle (ohne DOM), `<script id="ui">` die Oberfläche |
+| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor-, PWM- und Busmodelle (ohne DOM), `<script id="ui">` die Oberfläche |
 | `manifest.webmanifest` | PWA-Manifest |
 | `sw.js` | Service Worker: Precache; Navigation network-first, alles andere cache-first; Update erst nach Bestätigung durch den Nutzer |
 | `icons/` | SVG-Quellen sowie PNGs (192, 512, maskable, apple-touch) |
@@ -111,6 +115,19 @@ Alle Zahlen dieser Modelle sind Rechenbeispiele. Belegte Fachaussagen stehen in 
 - **Ladesystem**: Generator als geregelte Quelle 14,4 V, ohne Selbsterregung. **Startsystem**: Starter als Ersatzwiderstand ohne Gegen-EMK
   (Blockierstrom, daher obere Abschätzung).
 
+## Busmodelle Paket 4
+
+- **CAN**: Datenrahmen im Standardformat bitgenau (SOF, 11-Bit-Identifier, RTR, IDE, r0, DLC, Daten, CRC-15, Delimiter,
+  ACK, EOF). Die CRC wird mit dem Schieberegister nach Bosch CAN 2.0 berechnet (Polynom 0x4599). Der Test prüft sie gegen
+  den Prüfwert 0x059E für „123456789“ und gegen eine unabhängige Polynomdivision. Bitstuffing gilt von SOF bis Ende CRC.
+  Die Arbitrierung ist ein Wired-AND zweier gestopfter Bitströme. Die Pegel sind Nennwerte (`FACTS.can.hs`).
+- **LIN**: Break mit 13 Bit, Delimiter, Sync 0x55, PID mit Paritätsbits, Daten und Prüfsumme (klassisch/erweitert,
+  IDs 60–63 immer klassisch). Byte-Felder mit Start- und Stoppbit, niederwertigstes Bit zuerst. Pegel schematisch 12 V / 0 V.
+  Testwerte: PID(0x3C) = 0x3C, PID(0x3D) = 0x7D.
+- **FlexRay**: Zyklus schematisch und nicht maßstäblich. Das dynamische Segment vergibt Minislots nach Frame-ID; eine Sendung,
+  die nicht mehr hineinpasst, wartet auf den nächsten Zyklus.
+- **Eigene Oszi-Bilder**: Sie werden in IndexedDB gespeichert, nur auf dem Gerät und nicht im JSON-Export.
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
@@ -119,12 +136,15 @@ Alle Zahlen dieser Modelle sind Rechenbeispiele. Belegte Fachaussagen stehen in 
 - [x] Klemmenbezeichnungen, Elektromotoren, Generator (Erweiterung)
 - [x] **Paket 3** Module mit der Engine: Reihen-/Parallelschaltung, Diode und Freilaufdiode, Sensoren (NTC, Hall,
       induktiv, Lambdasonde), Aktoren mit PWM, Lade- und Startsystem; neue Fehlerart Kurzschluss
-- [ ] Paket 4–6 sowie die Übernahme der bestehenden Module und der 14 Trainingsfälle aus der bisherigen
+- [x] **Paket 4** Bussysteme: CAN-Botschaft Bit für Bit mit Arbitrierung zweier Sender, LIN-Kopf und Antwort,
+      FlexRay-Zeitschlitze, Modul CAN FD / CAN XL / Automotive Ethernet, Upload eigener Oszi-Referenzbilder
+- [ ] Paket 5–6 sowie die Übernahme der bestehenden Module und der 14 Trainingsfälle aus der bisherigen
       Trainer-`index.html`; diese Datei lag noch nicht vor
 
 ## Offene Punkte (TODO-PRUEFEN)
 
-- CAN-High/CAN-Low gegen Masse: als „typisch, am Fahrzeug messen“ markiert. Der Upload eigener Oszi-Bilder kommt mit Paket 4.
+- CAN-High/CAN-Low gegen Masse: als „typisch, am Fahrzeug messen“ markiert. Eigene Oszi-Bilder lassen sich seit Paket 4
+  im CAN- und LIN-Thema als Referenz speichern.
 - OVE R 19:2024: Wortlaut von HV-1, HV-A und HV-3 aus dem Originaltext übernehmen.
 - Reihenfolge der HV-Schütze und Vorladeschwellen: herstellerabhängig.
 - Generator: Grenzwert der Restwelligkeit herstellerabhängig.

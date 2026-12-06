@@ -532,3 +532,126 @@ test("Signalfälle: Lösung unter den Antworten, eindeutige IDs, Fehler im Model
   const p1 = K.SIGNAL_FAELLE.pwm.find(f => f.id === "pwm-1");
   nah(K.pwmKennwerte(p1.setup.D, p1.setup.art, p1.fehler).mittelMess / K.PWM.Ub, 0.75, 1e-9);
 });
+
+/* ---------------- Paket 4: Bussysteme ---------------- */
+// Arrays aus dem vm-Kontext haben einen fremden Prototyp → für deepEqual über JSON kopieren
+const gleich = (ist, soll, msg) => assert.deepEqual(JSON.parse(JSON.stringify(ist)), JSON.parse(JSON.stringify(soll)), msg);
+// unabhängige Gegenrechnung: CRC als Polynomdivision über GF(2) (Bits · x^15 mod g(x))
+function crcPolydivision(bits) {
+  const g = [1, 1, 0, 0, 0, 1, 0, 1, 1, 0, 0, 1, 1, 0, 0, 1];   // x^15+x^14+x^10+x^8+x^7+x^4+x^3+1
+  const r = bits.concat(new Array(15).fill(0));
+  for (let i = 0; i < bits.length; i++) if (r[i]) for (let j = 0; j < 16; j++) r[i + j] ^= g[j];
+  return r.slice(-15).reduce((a, b) => a * 2 + b, 0);
+}
+test("CAN CRC-15: Prüfwert 0x059E für „123456789“ und Gegenrechnung per Polynomdivision", () => {
+  const bits = [..."123456789"].flatMap(c => K.bitsVon(c.charCodeAt(0), 8));
+  assert.equal(K.canCrc15(bits), 0x059e);
+  for (let n = 0; n < 200; n++) {
+    const zuf = Array.from({ length: 19 + (n % 64) }, (_, i) => ((i * 7 + n * 13) % 5) < 2 ? 1 : 0);
+    assert.equal(K.canCrc15(zuf), crcPolydivision(zuf));
+  }
+});
+test("CAN-Rahmen: Feldlängen, Bitstuffing, feste Felder ohne Stuffing", () => {
+  for (const [id, daten] of [[0x000, []], [0x7ff, [0xff, 0xff]], [0x123, [0x11, 0x22, 0x33]], [0x555, [0, 0, 0, 0, 0, 0, 0, 0]], [0x0f0, [0xaa]]]) {
+    const r = K.canRahmen(id, daten), roh = r.roh;
+    assert.equal(roh.length, 1 + 11 + 3 + 4 + 8 * daten.length + 15, "ungestopfte Länge");
+    assert.equal(r.bits.length, roh.length + r.stuffBits + 3 + 7, "gestopfte Länge");
+    assert.ok(K.canLaengsteFolge(r.bits) <= 5, "nie 6 gleiche Bits");
+    // Entstopfen ergibt wieder die Originalbits
+    const ent = r.bits.filter(x => !x.stuff && ["crcDel", "ack", "ackDel", "eof"].indexOf(x.feld) < 0).map(x => x.b);
+    gleich(ent, roh.map(x => x.b));
+    assert.equal(r.bits[0].b, 0, "SOF dominant");
+    gleich(r.bits.slice(-7).map(x => x.b), [1, 1, 1, 1, 1, 1, 1], "EOF 7 rezessiv");
+    assert.equal(r.bits.find(x => x.feld === "ack").b, 0, "ACK von Empfängern dominant");
+    assert.equal(r.crc, crcPolydivision(roh.slice(0, roh.length - 15).map(x => x.b)));
+  }
+  assert.equal(K.canRahmen(0x123, [], { ohneAck: true }).bits.find(x => x.feld === "ack").b, 1);
+  // 0x000: SOF + 11 × 0 → Stuff-Bit nach dem 5. dominanten Bit
+  const z = K.canRahmen(0, []);
+  assert.equal(z.bits[5].stuff, true); assert.equal(z.bits[5].b, 1);
+  assert.throws(() => K.canRahmen(0x800, [])); assert.throws(() => K.canRahmen(1, new Array(9).fill(0)));
+});
+test("CAN-Arbitrierung: kleinster Identifier gewinnt, Verlust im Arbitrierungsfeld", () => {
+  let n = 0;
+  for (let a = 0; a < 0x800; a += 97) for (let b = 5; b < 0x800; b += 131) {
+    if (a === b) continue;
+    const r = K.canArbitrierung({ id: a, daten: [1] }, { id: b, daten: [2, 3] });
+    assert.equal(r.gewinner, a < b ? "A" : "B", a + "/" + b);
+    assert.ok(r.feld === "id", "Verlust im Identifier");
+    const sieger = a < b ? r.rahmenA : r.rahmenB;
+    gleich(r.bus, sieger.bits.map(x => x.b), "Sieger sendet ungestört");
+    n++;
+  }
+  assert.ok(n > 200);
+  assert.throws(() => K.canArbitrierung({ id: 5 }, { id: 5 }));
+  const p = K.canPegel(0), q = K.canPegel(1);
+  nah(p.h - p.l, K.FACTS.can.hs.diff.v, 1e-9, "dominant 2 V Differenz"); nah(q.h - q.l, 0, 1e-9, "rezessiv 0 V");
+});
+test("CAN: Widerstand 60/120/0 Ω, DLC-Tabellen", () => {
+  assert.equal(K.canBusR(null), 60); assert.equal(K.canBusR("abschluss"), 120); assert.equal(K.canBusR("kurz"), 0);
+  assert.equal(K.canBusR(null), K.FACTS.can.hs.messGesamt.v); assert.equal(K.canBusR("abschluss"), K.FACTS.can.hs.messEinFehlt.v);
+  gleich([9, 10, 11, 12, 13, 14, 15].map(K.canFdBytes), [12, 16, 20, 24, 32, 48, 64]);
+  assert.equal(K.canFdBytes(15), K.FACTS.can.fd.bytes.v);
+  assert.equal(K.canKlassikBytes(13), 8); assert.equal(K.canKlassikBytes(5), 5);
+});
+test("LIN: PID-Parität (0x3C → 0x3C, 0x3D → 0x7D), Prüfsumme mit Übertrag", () => {
+  assert.equal(K.linPid(0x3c), 0x3c); assert.equal(K.linPid(0x3d), 0x7d);
+  for (let id = 0; id < 64; id++) {
+    const p = K.linPid(id), b = i => (p >> i) & 1;
+    assert.equal(p & 0x3f, id);
+    assert.equal(b(6), b(0) ^ b(1) ^ b(2) ^ b(4)); assert.equal(b(7), 1 - (b(1) ^ b(3) ^ b(4) ^ b(5)));
+  }
+  assert.throws(() => K.linPid(64));
+  assert.equal(K.linPruefsumme([0x01], 0, false), 0xfe);
+  assert.equal(K.linPruefsumme([0xff, 0x01], 0, false), 0xfe, "Übertrag wird addiert");
+  // Probe: Summe aller Bytes inkl. Prüfsumme (mit Übertrag) = 0xFF
+  const d = [0x4a, 0x55, 0x93, 0xe5], pid = K.linPid(0x21), cs = K.linPruefsumme(d, pid, true);
+  let s = pid; for (const x of d.concat(cs)) { s += x; if (s >= 256) s -= 255; }
+  assert.equal(s, 0xff);
+});
+test("LIN-Rahmen: Kopf vom Master, Antwort vom Slave, Fehlerbilder", () => {
+  const r = K.linRahmen(0x21, [0x10, 0x20]);
+  const teile = [...new Set(r.bits.map(x => x.teil))];
+  gleich(teile, ["ruhe", "break", "delimiter", "sync", "pid", "daten1", "daten2", "pruefsumme"]);
+  assert.equal(r.bits.filter(x => x.teil === "break").length, K.FACTS.lin.breakBits.v);
+  assert.ok(r.bits.filter(x => x.teil === "break").every(x => x.b === 0));
+  gleich(r.bits.filter(x => x.teil === "sync").map(x => x.b), [0, 1, 0, 1, 0, 1, 0, 1, 0, 1], "0x55 mit Start/Stopp, LSB zuerst");
+  assert.ok(r.bits.filter(x => x.von === "master").every(x => /break|delimiter|sync|pid/.test(x.teil)));
+  assert.equal(K.linRahmen(0x3c, [1], {}).erweitert, false, "ID 60 klassisch");
+  assert.ok(K.linRahmen(0x21, [1], { fehler: "masse" }).bits.every(x => x.b === 0));
+  assert.ok(K.linRahmen(0x21, [1], { fehler: "stumm" }).bits.every(x => x.b === 1));
+  const sl = K.linRahmen(0x21, [1], { fehler: "slave" });
+  assert.ok(sl.bits.filter(x => x.von === "slave").every(x => x.b === 1) && sl.bits.some(x => x.b === 0));
+  assert.equal(K.linPegel(1), K.LIN_MODELL.Urez); assert.equal(K.linPegel(0), K.LIN_MODELL.Udom);
+});
+test("FlexRay dynamisches Segment: Minislots, Priorität nach Frame-ID, Warten", () => {
+  const M = K.FR_MODELL, start = M.statisch.length + 1;
+  const r = K.flexrayDynamisch(M.dynamisch, M.minislots, start);
+  // 7 belegt 0–6, 8 leer → 7, 9 belegt 7–12, 10, 11 leer → 14, 12 braucht 8: 14 + 8 = 22 ≤ 24 passt
+  gleich(r.belegt.map(b => [b.id, b.von, b.bis]), [[7, 0, 6], [9, 7, 12], [12, 14, 22]]);
+  gleich(r.wartet, []);
+  const eng = K.flexrayDynamisch(M.dynamisch, 18, start);
+  gleich(eng.belegt.map(b => b.id), [7, 9]); gleich(eng.wartet, [12], "höchste ID wartet");
+  const alle = M.dynamisch.concat([{ id: 8, laenge: 4 }]);
+  gleich(K.flexrayDynamisch(alle, M.minislots, start).wartet, [12], "zusätzliche Botschaft verdrängt niedrige Priorität");
+});
+test("Bus-Fälle passen zu den Modellen", () => {
+  const SF = K.SIGNAL_FAELLE;
+  for (const f of SF.can.filter(x => x.setup.ansicht === "widerstand")) {
+    const R = K.canBusR(f.fehler);
+    assert.equal(f.loesung, R === 60 ? "ok" : R === 120 ? "abschluss" : "kurz", f.id);
+  }
+  const c3 = SF.can.find(f => f.id === "can-3");
+  assert.equal(K.canArbitrierung({ id: c3.setup.a }, { id: c3.setup.b }).gewinner, c3.loesung);
+  const c4 = SF.can.find(f => f.id === "can-4");
+  assert.equal(K.canRahmen(c4.setup.id, c4.setup.daten, { ohneAck: c4.setup.ohneAck }).bits.find(x => x.feld === "ack").b, 1);
+  for (const f of SF.lin) {
+    assert.equal(f.loesung, f.fehler || "ok", f.id);
+    assert.ok(K.linRahmen(f.setup.id, f.setup.daten, { fehler: f.fehler }).bits.length > 30);
+  }
+  const fr2 = SF.flexray.find(f => f.id === "fr-2"), M = K.FR_MODELL;
+  const w = M.dynamisch.concat(fr2.setup.extra ? [{ id: 8, laenge: 4 }] : []);
+  gleich(K.flexrayDynamisch(w, fr2.setup.minislots, M.statisch.length + 1).wartet, [12], "fr-2: ID 12 wartet");
+  assert.equal(SF.busvergleich.find(f => f.id === "bv-1").loesung, String(K.canFdBytes(13)));
+  assert.equal(SF.busvergleich.find(f => f.id === "bv-2").loesung, String(K.canKlassikBytes(13)));
+});

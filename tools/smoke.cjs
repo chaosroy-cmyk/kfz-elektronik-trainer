@@ -180,6 +180,47 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/^149 A$/.test(await txt(".mm-wert")), "Starterstrom beim Starten 149 A (Rechenbeispiel)");
     await shot("startsystem.png");
 
+    // Paket 4: Bussysteme
+    await p.goto(base + "index.html#/thema/can/animation"); await p.waitForSelector("[data-tat='bit']");
+    for (let i = 0; i < 3; i++) await p.click("[data-tat='bit']");
+    pruefe(/Sender A sendet rezessiv, liest aber dominant/.test(await txt(".can-log")), "CAN-Arbitrierung: 0x2A0 verliert bei Bit 2 gegen 0x1F4");
+    await p.fill("[data-can='a']", "0x100"); await p.dispatchEvent("[data-can='a']", "change");
+    await p.click("[data-tat='ende']");
+    pruefe(/Sender A sendet allein weiter/.test(await txt(".can-log")), "Kleinerer Identifier 0x100 gewinnt");
+    await p.click("[data-ansicht='rahmen']"); await p.waitForSelector(".can-werte");
+    pruefe(/CRC 0x3EC9 .* 3 Stuff-Bits .* 63 Bits/.test(await txt(".can-werte")), "CAN-Rahmen 0x1A0 [12 34]: CRC, Stuff-Bits, Länge");
+    await p.click("[data-ansicht='widerstand']"); await p.waitForSelector(".can-werte");
+    pruefe(/60,0 Ω/.test(await txt(".can-werte")), "CAN-Widerstand intakt 60 Ω");
+    await p.selectOption("[data-can='rfehler']", "abschluss");
+    pruefe(/120,0 Ω/.test(await txt(".can-werte")), "Ein Abschluss fehlt: 120 Ω");
+    await p.setInputFiles("[data-ob='datei']", path.join(ROOT, "icons", "icon-192.png"));
+    await p.fill("[data-ob='notiz']", "Rauchtest-Bild"); await p.click("[data-ob='speichern']");
+    await p.waitForSelector(".bild-liste img", { timeout: 5000 });
+    pruefe(/Rauchtest-Bild/.test(await txt(".bild-liste")), "Eigenes Oszi-Referenzbild gespeichert (IndexedDB)");
+    p.once("dialog", d => d.accept()); await p.click("[data-weg]");
+    await p.waitForFunction(() => !document.querySelector(".bild-liste img"));
+    pruefe(true, "Referenzbild gelöscht");
+    await p.goto(base + "index.html#/thema/lin/animation"); await p.waitForSelector(".lin-werte");
+    pruefe(/PID 0x61 .* Prüfsumme 0x8E/.test(await txt(".lin-werte")), "LIN ID 0x21: PID 0x61, Prüfsumme 0x8E");
+    await p.fill("[data-lin='id']", "60"); await p.dispatchEvent("[data-lin='id']", "change");
+    pruefe(/PID 0x3C .*klassisch/.test(await txt(".lin-werte")), "LIN ID 60: PID 0x3C, klassische Prüfsumme");
+    await p.goto(base + "index.html#/thema/flexray/animation"); await p.waitForSelector(".fr-text");
+    await p.check("[data-frid='8']"); await p.fill("[data-fr='ms']", "20"); await p.dispatchEvent("[data-fr='ms']", "input");
+    pruefe(/wartet auf den nächsten Zyklus: ID 12/.test(await txt(".fr-text")), "FlexRay: ID 12 wartet bei 20 Minislots");
+    await p.goto(base + "index.html#/thema/busvergleich/animation"); await p.waitForSelector(".bv-dlc");
+    pruefe(/CAN klassisch: 8 Byte · CAN FD: 32 Byte/.test(await txt(".bv-dlc")), "DLC 13: klassisch 8 Byte, FD 32 Byte");
+    await p.goto(base + "index.html#/fall/can-3"); await p.waitForSelector("#antwort");
+    pruefe(!(await p.$(".can-welle svg")), "Arbitrierungsfall: Busverlauf vor der Antwort verdeckt");
+    await p.selectOption("#antwort", "B"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && !!(await p.$(".can-welle svg")), "Fall can-3 gelöst, Verlauf aufgedeckt");
+    await p.goto(base + "index.html#/fall/lin-3"); await p.waitForSelector("#antwort");
+    await p.selectOption("#antwort", "slave"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")), "Fall lin-3 gelöst");
+    await p.goto(base + "index.html#/fall/bv-1"); await p.waitForSelector("#antwort");
+    await p.selectOption("#antwort", "32"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")), "Fall bv-1 (ohne Labor) gelöst");
+    await shot("bus.png");
+
     await p.goto(base + "index.html#/fall/gsk-1"); await p.waitForSelector(".lab-svg .el");
     pruefe((await p.$$(".fehler-mark")).length === 0, "Fehler im Trainingsfall verdeckt");
     await p.selectOption("#antwort", "L2"); await p.click("#pruefen");

@@ -96,6 +96,26 @@ h3{font-size:1.05rem;margin:1.4rem 0 .5rem;color:var(--akzent2)}
 .lab-svg .rotor-bogen{fill:none;stroke:var(--strom);stroke-width:2;stroke-dasharray:6 4}
 .lab-svg .rotor-pfeil{fill:var(--strom);stroke:none}
 .zusatz-host{margin-top:1.2rem}
+.bit-wrap{overflow-x:auto;background:#081018;border:1px solid var(--rand);border-radius:var(--radius)}
+.bit-wrap .lab-svg{max-height:none}
+.lab-svg .band{stroke:#081018;stroke-width:1}
+.lab-svg .band-a{fill:#26384a}.lab-svg .band-b{fill:#1d4a6b}.lab-svg .band-c{fill:#4a3d1d}.lab-svg .band-d{fill:#2c4a2c}.lab-svg .band-e{fill:#6b2d4a}
+.lab-svg .band-master{fill:#1d4a6b}.lab-svg .band-slave{fill:#5a3d1a}
+.lab-svg .band-txt{fill:#e6edf3;font:600 10px system-ui,sans-serif}
+.lab-svg .stuff-mark{fill:var(--fehler)}.lab-svg .verlust-mark{fill:#fff}
+.lab-svg .bit-cursor{fill:rgba(255,255,255,.08)}
+.lab-svg .spur-h{stroke:var(--last);stroke-width:2.2}.lab-svg .spur-l{stroke:var(--steuer);stroke-width:2.2}
+.lab-svg .spur-x,.lab-svg .spur-bus{stroke:var(--strom);stroke-width:2.2}.lab-svg .spur-a{stroke:#ff9dd2;stroke-width:2}.lab-svg .spur-b{stroke:#8ff0c4;stroke-width:2}
+.lab-svg .spur-a-txt{fill:#ff9dd2}.lab-svg .spur-b-txt{fill:#8ff0c4}.lab-svg .spur-bus-txt{fill:var(--strom)}
+.lab-svg .sg-box{fill:#131b24;stroke:#5d6b78}.lab-svg .r-sym{fill:#081018;stroke:#c9d4df;stroke-width:2}
+.lab-svg .mm-box{fill:#1a2430;stroke:var(--akzent);stroke-width:2}.lab-svg .mm-txt{fill:var(--akzent2);font:700 14px system-ui,sans-serif}
+.lab-svg .fr-stat{fill:#1d4a6b}.lab-svg .fr-dyn{fill:#2c6b3a}.lab-svg .fr-dynbg{fill:none;stroke:#3a4a5a}.lab-svg .fr-sym{fill:#3a3a4a}.lab-svg .fr-nit{fill:#4a2d2d}
+.lab-svg .bv-balken{fill:var(--akzent)}
+.can-log p{margin:.2rem 0}.ungueltig{outline:2px solid var(--fehler)}
+.fr-wahl{border:1px solid var(--rand);border-radius:8px;display:flex;flex-direction:column;gap:.3rem;padding:.5rem .8rem}
+.leg{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle}.leg-master{background:#1d4a6b}.leg-slave{background:#5a3d1a}
+.bild-liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:.7rem}.bild-liste figure{margin:0}.bild-liste img{width:100%;border-radius:8px;border:1px solid var(--rand)}
+.feld input[type=text],.feld input[type=number]{min-height:42px;background:var(--flaeche2);color:var(--text);border:1px solid var(--rand);border-radius:8px;padding:.3rem .5rem;font:inherit}
 .labor h3{margin:.2rem 0}
 .zwei-sp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:.5rem;align-items:start}
 @media(max-width:520px){.zwei-sp{grid-template-columns:minmax(0,1fr)}.zwei-sp .lab-svg-wrap:first-child{max-width:160px;margin:0 auto}}
@@ -249,12 +269,21 @@ var Q = {
   pwm: "TU Berlin Projektlabor, Handout Pulsweitenmodulation (Mittelwert = Tastgrad × Spannung): https://service.projektlabor.tu-berlin.de/projekte/telelaser/ref/Handout_Pulsweitenmodulation_Liebig_2008_04_30.pdf ; Fluke, Tastgrad: https://fluke.com/de-de/mehr-erfahren/blog/elektrik/was-versteht-man-unter-dem-begriff-tastgrad",
   pwmKfz: "kfz-dietrich, PWM-Aktor und Endstufe diagnostizieren: https://kfz-dietrich.com/blog/fahrzeugelektronik-pwm-aktor-endstufe-diagnose/",
   teSpule: "TE Connectivity, Relaisspulenbeschaltung bei DC-Relais: https://www.te.com/de/products/relays-and-contactors/relays/intersection/relay-coil-suppression-dc-relays.html",
+  canRahmen: "Vector E-Learning, CAN-Datenrahmen: https://elearning.vector.com/mod/page/view.php?id=345 ; NI, CAN Frames: https://www.ni.com/docs/en-US/bundle/ni-xnet/page/can-frames.html ; TI SLOA101B: https://www.ti.com/document-viewer/lit/html/SLOA101B/arbitration-sloa1017577",
+  canStuff: "NI, Stuff Error (Komplementärbit nach fünf gleichen Bits, sechs gleiche Bits = Stuff-Fehler): https://www.ni.com/docs/en-US/bundle/ni-xnet/page/stuff-error.html ; Altium, CAN-Grundlagen: https://resources.altium.com/de/p/controller-area-network-bus-the-protocol",
+  canArb: "NI, CAN Identifiers and Message Priority: https://www.ni.com/docs/en-US/bundle/ni-embedded-can-for-rio/page/can-identifiers-and-message-priority.html ; HMS, What is CAN arbitration: https://www.hms-networks.com/tech-blog/blogpost/hms-blog/2024/06/18/what-is-can-arbitration-and-how-does-this-work",
+  canFd: "CiA, CAN FD – the basic idea: https://can-cia.org/can-knowledge/can-fd-the-basic-idea ; Microchip, DLC Encoding: https://onlinedocs.microchip.com/oxy/GUID-D6315DA4-4399-4D39-80F4-F1F66A173640-en-US-2/GUID-A706C28E-8EC4-4CB2-AC6F-D2F0B6233CE5.html ; NI, Understanding CAN FD: https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/understanding-can-with-flexible-data-rate--can-fd-.html ; ST AN5348: https://www.st.com/resource/en/application_note/an5348-introduction-to-fdcan-peripherals-for-stm32-product-classes-stmicroelectronics.pdf",
+  linDll: "Microchip, LIN Data Link Layer: https://developerhelp.microchip.com/xwiki/bin/view/applications/lin/data-link-layer/ ; Microchip, Protected Identifier Field: https://onlinedocs.microchip.com/oxy/GUID-84570A8E-125A-4027-9491-9B22A292E347-en-US-5/GUID-C7A7402F-004F-4CA1-BAF0-BC5ECDD34E3A.html ; Microchip, LIN Bus Communication: https://onlinedocs.microchip.com/oxy/GUID-FA73463A-EB90-493D-A558-196E2EA36553-en-US-1/GUID-E40384CE-AADE-42A4-B529-F5522A91CAF8.html ; NI, Introduction to LIN: https://www.ni.com/en/shop/seamlessly-connect-to-third-party-devices-and-supervisory-system/introduction-to-the-local-interconnect-network-lin-bus.html",
+  linPraxis: "kfz-dietrich, LIN-Bus in der Werkstatt: https://kfz-dietrich.com/blog/lin-bus-komfortelektronik-werkstatt/ ; Snap-on, LIN Initialization: https://www.snapon.com/EN/US/Diagnostics/News-Center/Technical-Focus-Archive/LIN-Initialization",
+  flexrayRahmen: "CMU, FlexRay (Koopman): https://users.ece.cmu.edu/~koopman/lectures/ece649/23_flexray.pdf ; EP1355456A1 FlexRay communication protocol: https://patents.google.com/patent/EP1355456 ; Vector E-Learning FlexRay: https://elearning.vector.com/mod/page/view.php?id=394 ; HPI, FlexRay: https://osm.hpi.de/eos/2011/Slides2011/06.3_flexray.pdf",
+  eth: "TI, IEEE 802.3bw/802.3bp: https://ti.com/lit/pdf/sszt730 ; NXP TJA1101B (100BASE-T1, Vollduplex): https://nxp.com/docs/en/data-sheet/TJA1101B.pdf ; IEEE 802.24, Single Pair Ethernet: https://mentor.ieee.org/802.24/dcn/21/24-21-0020-00-0000-single-pair-ethernet-for-the-wired-world.pdf ; IEEE 802.3bp Clause 97 (Vollduplex über ein Adernpaar): https://www.ieee802.org/3/bp/public/mar15/regev_3bp_01_0315.pdf",
+  t1s: "UNH-IOL, 10BASE-T1S/L: https://www.iol.unh.edu/news/2024/06/27/10base-t1s-l-connects-sensors-cars-and-buildings ; TI SBAA743 (bis 16 Teilnehmer im Segment, PLCA mind. 8): https://www.ti.com/lit/pdf/sbaa743",
   fluke: "Fluke 83V/87V Spezifikation, Eingangsimpedanz V DC 10 MΩ (< 100 pF): https://my.fluke.com/en-us/article/KA-04308",
   iacs: "International Annealed Copper Standard, 100 % IACS = 58 MS/m bei 20 °C: https://en.wikipedia.org/wiki/International_Annealed_Copper_Standard"
 };
 
 var FACTS = deepFreeze({
-  meta: { stand: "Dezember 2026", geprueft: "2026-12-05" },
+  meta: { stand: "Dezember 2026", geprueft: "2026-12-06" },
 
   hv: {
     dcUnten:  { v: 60,   u: "V",   t: "Hochvolt DC: größer als",            s: "belegt", q: Q.r100 },   // UN R100: > 60 V
@@ -306,6 +335,31 @@ var FACTS = deepFreeze({
                  rate:  { v: 1,    u: "Mbit/s", t: "CAN klassisch: Datenrate bis", s: "belegt", q: Q.canHs } },
     fd:        { bytes: { v: 64,   u: "Byte",   t: "CAN FD: Nutzdaten bis", s: "belegt", q: Q.canXl },
                  rate:  { v: 8,    u: "Mbit/s", t: "CAN FD: Datenrate bis (Datenphase, mit SIC-Transceivern)", s: "belegt", q: Q.canXl } },
+    rahmen: {
+      logik:   { text: "logisch 0 = dominant, logisch 1 = rezessiv; dominant überschreibt rezessiv", t: "CAN: Buspegel und Logik", s: "belegt", q: Q.canArb },
+      sof:     { text: "1 dominantes Bit", t: "Start of Frame (SOF)", s: "belegt", q: Q.canRahmen },
+      id:      { text: "11 Bit (Standardformat), 29 Bit (erweitertes Format)", t: "Identifier", s: "belegt", q: Q.canRahmen + " ; " + Q.canArb },
+      idMsb:   { text: "höchstwertiges Bit zuerst", t: "Reihenfolge der Identifier-Bits", s: "belegt", q: Q.canArb },
+      steuer:  { text: "RTR, IDE (dominant = Standardformat), r0, DLC mit 4 Bit", t: "Steuerbits", s: "belegt", q: Q.canRahmen },
+      daten:   { text: "0 bis 8 Byte", t: "Datenfeld (CAN klassisch)", s: "belegt", q: Q.canRahmen },
+      crc:     { text: "15 Bit CRC-Folge plus 1 rezessives Delimiter-Bit", t: "CRC-Feld", s: "belegt", q: Q.canRahmen,
+                 n: "Polynom x^15 + x^14 + x^10 + x^8 + x^7 + x^4 + x^3 + 1 (hexadezimal 4599)." },
+      ack:     { text: "Sender sendet rezessiv, jeder Empfänger mit korrekt empfangenem Rahmen überschreibt dominant; danach 1 rezessives Delimiter-Bit", t: "ACK-Slot", s: "belegt", q: Q.canRahmen },
+      eof:     { v: 7, u: "Bit", t: "End of Frame: rezessive Bits", s: "belegt", q: Q.canRahmen },
+      stuffing:{ text: "nach 5 gleichen Bits ein Bit mit umgekehrtem Wert, von SOF bis Ende CRC-Folge", t: "Bitstuffing", s: "belegt", q: Q.canStuff + " ; " + Q.canRahmen },
+      stuffFehler: { text: "6 gleiche Bits hintereinander", t: "Stuff-Fehler", s: "belegt", q: Q.canStuff },
+      arbitrierung: { text: "bitweise während des Identifiers: Wer rezessiv sendet und dominant liest, hört auf und wird Empfänger; der kleinste Identifier gewinnt ohne Datenverlust", t: "Arbitrierung", s: "belegt", q: Q.canArb }
+    },
+    fdRahmen: {
+      dlc:    { text: "DLC 0–8 = 0–8 Byte; 9 = 12, 10 = 16, 11 = 20, 12 = 24, 13 = 32, 14 = 48, 15 = 64 Byte", t: "CAN FD: DLC-Codierung", s: "belegt", q: Q.canFd,
+              n: "Klassisches CAN wertet DLC 9–15 als 8 Byte." },
+      fdf:    { text: "FDF rezessiv = CAN-FD-Rahmen, dominant = klassischer Rahmen", t: "CAN FD: FDF-Bit", s: "belegt", q: Q.canFd },
+      brs:    { text: "BRS rezessiv: Datenphase mit höherer Bitrate", t: "CAN FD: BRS-Bit (Bitratenumschaltung)", s: "belegt", q: Q.canFd },
+      esi:    { text: "dominant = Sender fehleraktiv, rezessiv = fehlerpassiv", t: "CAN FD: ESI-Bit", s: "belegt", q: Q.canFd },
+      remote: { text: "keine Remote-Rahmen; das RRS-Bit an Stelle von RTR ist immer dominant", t: "CAN FD: Remote-Rahmen", s: "belegt", q: Q.canFd },
+      crc:    { text: "CRC-17 bis 16 Byte, CRC-21 darüber", t: "CAN FD: CRC-Länge", s: "belegt", q: Q.canFd,
+                n: "Eine ST-Applikationsschrift nennt die Grenze abweichend bei 20 Byte." }
+    },
     xl:        { bytes: { v: 2048, u: "Byte",   t: "CAN XL: Nutzdaten bis", s: "belegt", q: Q.canXl },
                  rate:  { v: 20,   u: "Mbit/s", t: "CAN XL: Datenrate bis (mit SIC-XL-Transceivern)", s: "belegt", q: Q.canXl } }
   },
@@ -320,7 +374,19 @@ var FACTS = deepFreeze({
                   n: "Neuere Transceiver integrieren teils andere Werte (z. B. TI: 45 kΩ) – Datenblatt beachten." },
     breakBits:  { v: 13, u: "Bit",    t: "LIN-Kopf: Break dominant mindestens", s: "belegt", q: Q.lin },
     kopf:       { text: "Break, Sync, Identifier", t: "LIN-Kopf (Header)", s: "belegt", q: Q.lin },
-    leitung:    { text: "Eindraht", t: "LIN-Leitung", s: "belegt", q: Q.lin }
+    leitung:    { text: "Eindraht", t: "LIN-Leitung", s: "belegt", q: Q.lin },
+    breakDelim: { text: "mindestens 1 rezessives Bit", t: "LIN-Kopf: Break-Delimiter", s: "belegt", q: Q.linDll },
+    sync:       { text: "0x55", t: "LIN-Kopf: Sync-Byte", s: "belegt", q: Q.linDll },
+    pid:        { text: "6 Bit Identifier plus 2 Paritätsbits: P0 = ID0 ⊕ ID1 ⊕ ID2 ⊕ ID4, P1 = ¬(ID1 ⊕ ID3 ⊕ ID4 ⊕ ID5)", t: "LIN: geschützter Identifier (PID)", s: "belegt", q: Q.linDll },
+    byte:       { text: "Startbit (dominant), 8 Datenbits mit dem niederwertigsten Bit zuerst, Stoppbit (rezessiv)", t: "LIN: Byte-Feld", s: "belegt", q: Q.linDll },
+    antwort:    { text: "Datenbytes und Prüfsumme; der Kopf kommt vom Master", t: "LIN: Antwort (Response)", s: "belegt", q: Q.linDll },
+    pruefsumme: { text: "invertierte 8-Bit-Summe mit Übertrag; klassisch nur über die Daten, erweitert (LIN 2.x) über PID und Daten; IDs 60–63 immer klassisch", t: "LIN: Prüfsumme", s: "belegt", q: Q.linDll },
+    pegelRez:   { text: "etwa Bordnetzspannung", t: "LIN rezessiv (logisch 1)", s: "belegt", q: Q.linPraxis },
+    pegelDom:   { text: "nahe Masse", t: "LIN dominant (logisch 0)", s: "belegt", q: Q.linPraxis,
+                  n: "Am Fahrzeug oft etwa 1 V statt 0 V (Snap-on, kfz-dietrich)." },
+    dauerMasse: { text: "Pegel dauerhaft auf Masse: Kurzschluss nach Masse", t: "LIN-Fehlerbild", s: "belegt", q: Q.linPraxis },
+    dauerHoch:  { text: "Pegel dauerhaft hoch: Leitung unterbrochen oder Master sendet nicht", t: "LIN-Fehlerbild", s: "belegt", q: Q.linPraxis },
+    erstVersorgung: { text: "erst Versorgung und Masse des Steuergeräts prüfen, dann das Signal", t: "LIN: Messreihenfolge", s: "belegt", q: Q.linPraxis }
   },
 
   flexray: {
@@ -332,7 +398,27 @@ var FACTS = deepFreeze({
     datenTief:  { v: 1.5, u: "V", t: "FlexRay Daten: tiefer Pegel (gegensinnig BP/BM), Nennwert", s: "nominal", q: Q.flexray + " ; " + Q.flexrayPraxis },
     abschlussMin: { v: 80,  u: "Ω", t: "FlexRay Abschlusswiderstand ab", s: "belegt", q: Q.flexray },
     abschlussMax: { v: 110, u: "Ω", t: "FlexRay Abschlusswiderstand bis", s: "belegt", q: Q.flexray },
-    segmente:   { text: "statisches und dynamisches Segment", t: "FlexRay Kommunikationszyklus", s: "belegt", q: Q.flexray }
+    segmente:   { text: "statisches und dynamisches Segment", t: "FlexRay Kommunikationszyklus", s: "belegt", q: Q.flexray },
+    zyklus:     { text: "statisches Segment, dynamisches Segment, Symbolfenster, Network Idle Time (NIT); Pflicht sind nur statisches Segment und NIT", t: "FlexRay: Aufbau des Zyklus", s: "belegt", q: Q.flexrayRahmen },
+    statisch:   { text: "feste Zeitschlitze gleicher Länge, jeder Schlitz fest einem Rahmen zugeordnet", t: "FlexRay: statisches Segment", s: "belegt", q: Q.flexrayRahmen },
+    dynamisch:  { text: "Minislots; ungenutzte IDs verbrauchen je einen Minislot, niedrige Priorität kann warten müssen", t: "FlexRay: dynamisches Segment", s: "belegt", q: Q.flexrayRahmen },
+    nit:        { text: "keine Daten, Synchronisation der Uhren", t: "FlexRay: Network Idle Time", s: "belegt", q: Q.flexrayRahmen },
+    kopf:       { text: "5 Byte: Frame-ID 11 Bit, Payload-Länge 7 Bit (in 2-Byte-Worten), Header-CRC 11 Bit, Zykluszähler 6 Bit", t: "FlexRay: Rahmenkopf", s: "belegt", q: Q.flexrayRahmen },
+    zyklen:     { text: "0 bis 63", t: "FlexRay: Zykluszähler", s: "belegt", q: Q.flexrayRahmen },
+    nutzdaten:  { v: 254, u: "Byte", t: "FlexRay: Nutzdaten bis", s: "belegt", q: Q.flexrayRahmen },
+    rahmenCrc:  { v: 24, u: "Bit", t: "FlexRay: Rahmen-CRC im Trailer", s: "belegt", q: Q.flexrayRahmen }
+  },
+
+  eth: {
+    t1_100:  { text: "IEEE 802.3bw, 100 Mbit/s, ein ungeschirmtes verdrilltes Adernpaar, Punkt-zu-Punkt, Vollduplex, bis 15 m", t: "100BASE-T1 (früher BroadR-Reach)", s: "belegt", q: Q.eth },
+    t1_1000: { text: "IEEE 802.3bp, 1 Gbit/s je Richtung, Vollduplex über ein Adernpaar", t: "1000BASE-T1", s: "belegt", q: Q.eth },
+    t1s:     { text: "IEEE 802.3cg, 10 Mbit/s, Multidrop: mehrere Teilnehmer an einem Adernpaar, Segment bis 25 m", t: "10BASE-T1S", s: "belegt", q: Q.t1s },
+    t1sTeilnehmer: { text: "mindestens 8 je Segment, je nach PHY bis 16", t: "10BASE-T1S: Teilnehmer", s: "herstellerabhaengig", q: Q.t1s,
+                     n: "Quellen nennen 8 bzw. 16 Teilnehmer – Datenblatt beachten." },
+    rate100:  { v: 100,  u: "Mbit/s", t: "100BASE-T1: Datenrate", s: "belegt", q: Q.eth },
+    rate1000: { v: 1000, u: "Mbit/s", t: "1000BASE-T1: Datenrate", s: "belegt", q: Q.eth },
+    rateT1s:  { v: 10,   u: "Mbit/s", t: "10BASE-T1S: Datenrate", s: "belegt", q: Q.t1s },
+    plca:    { text: "PLCA: Teilnehmer senden reihum, ohne Kollisionen; Knoten 0 startet mit einem Beacon", t: "10BASE-T1S: PLCA (optional)", s: "belegt", q: Q.t1s }
   },
 
   /* Klemmenbezeichnungen nach DIN 72552-2 (Ausgabe 2014-07). Normtext nicht eingesehen –
@@ -1520,6 +1606,153 @@ function pwmKennwerte(D, art, fehler) {
   return { mittelMess: mittelMess, uAktor: uAktor, iMittel: uAktor / PWM.R, pMittel: Deff * PWM.Ub * PWM.Ub / PWM.R };
 }
 
+/* =====================================================================
+   BUSSYSTEME (Paket 4) – bitgenaue Protokollmodelle, ohne DOM
+   CAN: Datenrahmen im Standardformat (11-Bit-Identifier). Logisch 0 = dominant,
+   1 = rezessiv (FACTS.can.rahmen.logik). Alle Felder werden mit dem höchstwertigen
+   Bit zuerst gesendet (für den Identifier belegt: FACTS.can.rahmen.idMsb; für DLC,
+   Daten und CRC nach ISO 11898-1, Normtext nicht eingesehen).
+   CRC-15: Schieberegister nach Bosch CAN 2.0, Polynom 0x4599 (FACTS.can.rahmen.crc),
+   über die ungestopften Bits von SOF bis Ende Datenfeld.
+   Bitstuffing: nach 5 gleichen Bits ein Komplementärbit, SOF bis Ende CRC-Folge;
+   das Stuff-Bit zählt bereits zur nächsten Folge (FACTS.can.rahmen.stuffing).
+   ===================================================================== */
+function bitsVon(wert, n) { var b = []; for (var i = n - 1; i >= 0; i--) b.push((wert >> i) & 1); return b; }
+function canCrc15(bits) {
+  var crc = 0;
+  for (var i = 0; i < bits.length; i++) {
+    var nxt = bits[i] ^ ((crc >> 14) & 1);
+    crc = (crc << 1) & 0x7fff;
+    if (nxt) crc ^= 0x4599;
+  }
+  return crc;
+}
+var CAN_FELDER = deepFreeze({ sof: "SOF", id: "Identifier", rtr: "RTR", ide: "IDE", r0: "r0", dlc: "DLC", daten: "Daten",
+  crc: "CRC", crcDel: "CRC-Delimiter", ack: "ACK-Slot", ackDel: "ACK-Delimiter", eof: "EOF" });
+/** Gestopfte Bitfolge (Buspegel) eines Datenrahmens; opt.ohneAck: kein Empfänger bestätigt */
+function canRahmen(id, daten, opt) {
+  opt = opt || {}; daten = daten || [];
+  if (!(id >= 0 && id <= 0x7ff && id === Math.floor(id))) throw new Error("Identifier 0…0x7FF erwartet");
+  if (daten.length > 8) throw new Error("CAN klassisch: höchstens 8 Datenbytes");
+  var roh = [];
+  var feld = function (name, bits) { bits.forEach(function (b) { roh.push({ b: b, feld: name }); }); };
+  feld("sof", [0]); feld("id", bitsVon(id, 11)); feld("rtr", [0]); feld("ide", [0]); feld("r0", [0]);
+  feld("dlc", bitsVon(daten.length, 4));
+  daten.forEach(function (d) { feld("daten", bitsVon(d & 0xff, 8)); });
+  var crc = canCrc15(roh.map(function (x) { return x.b; }));
+  feld("crc", bitsVon(crc, 15));
+  var bits = [], lauf = 0, letzter = -1, stuff = 0;
+  roh.forEach(function (x) {
+    bits.push({ b: x.b, feld: x.feld, stuff: false });
+    if (x.b === letzter) lauf++; else { letzter = x.b; lauf = 1; }
+    if (lauf === 5) { var s = 1 - x.b; bits.push({ b: s, feld: x.feld, stuff: true }); stuff++; letzter = s; lauf = 1; }
+  });
+  bits.push({ b: 1, feld: "crcDel", stuff: false });
+  bits.push({ b: opt.ohneAck ? 1 : 0, feld: "ack", stuff: false });
+  bits.push({ b: 1, feld: "ackDel", stuff: false });
+  for (var i = 0; i < 7; i++) bits.push({ b: 1, feld: "eof", stuff: false });
+  return { id: id, daten: daten.slice(), crc: crc, roh: roh, bits: bits, stuffBits: stuff };
+}
+/** Längste Folge gleicher Bits im gestopften Bereich (SOF bis CRC) – höchstens 5, sonst Stuff-Fehler */
+function canLaengsteFolge(bits) {
+  var max = 0, lauf = 0, letzter = -1;
+  bits.forEach(function (x) {
+    if (x.feld === "crcDel" || x.feld === "ack" || x.feld === "ackDel" || x.feld === "eof") return;
+    if (x.b === letzter) lauf++; else { letzter = x.b; lauf = 1; }
+    if (lauf > max) max = lauf;
+  });
+  return max;
+}
+/** Zwei Sender starten gleichzeitig: bitweise Arbitrierung (Wired-AND, dominant gewinnt) */
+function canArbitrierung(a, b) {
+  if (a.id === b.id) throw new Error("Zwei Sender dürfen nicht denselben Identifier verwenden");
+  var fa = canRahmen(a.id, a.daten), fb = canRahmen(b.id, b.daten);
+  var n = Math.max(fa.bits.length, fb.bits.length), aktivA = true, aktivB = true, verlorenBei = null, gewinner = null, bus = [];
+  for (var i = 0; i < n; i++) {
+    var ba = aktivA && i < fa.bits.length ? fa.bits[i].b : 1, bb = aktivB && i < fb.bits.length ? fb.bits[i].b : 1;
+    var bit = ba & bb;
+    bus.push(bit);
+    if (aktivA && aktivB && ba !== bb) {
+      if (ba === 1) { aktivA = false; gewinner = "B"; } else { aktivB = false; gewinner = "A"; }
+      verlorenBei = i;
+    }
+  }
+  var g = gewinner === "A" ? fa : fb;
+  return { gewinner: gewinner, verlorenBei: verlorenBei, feld: g.bits[verlorenBei].feld, rahmenA: fa, rahmenB: fb, bus: g.bits.map(function (x) { return x.b; }) };
+}
+/** Buspegel High-Speed-CAN (Nennwerte, FACTS.can.hs) */
+function canPegel(bit) { return bit ? { h: FACTS.can.hs.rezessiv.v, l: FACTS.can.hs.rezessiv.v } : { h: FACTS.can.hs.domHigh.v, l: FACTS.can.hs.domLow.v }; }
+/** Widerstand CAN-High/CAN-Low bei abgeklemmter Batterie: zwei Abschlüsse parallel (FACTS.can.hs) */
+function canBusR(fehler) {
+  var R = FACTS.can.hs.abschluss.v;
+  if (fehler === "kurz") return 0;
+  if (fehler === "abschluss") return R;
+  return R * R / (R + R);
+}
+var CAN_FD_DLC = deepFreeze([0, 1, 2, 3, 4, 5, 6, 7, 8, 12, 16, 20, 24, 32, 48, 64]);   // FACTS.can.fdRahmen.dlc
+function canFdBytes(dlc) { return CAN_FD_DLC[dlc]; }
+function canKlassikBytes(dlc) { return Math.min(dlc, 8); }
+
+/* LIN: Kopf vom Master (Break ≥ 13 Bit dominant, Delimiter, Sync 0x55, PID), Antwort vom
+   Slave (Daten, Prüfsumme). Byte-Feld: Start 0, 8 Bit LSB zuerst, Stopp 1 (FACTS.lin).
+   Pegel schematisch: rezessiv 12 V, dominant 0 V (Rechenbeispiel, real oft ≈ 1 V). */
+var LIN_MODELL = deepFreeze({ Urez: 12, Udom: 0, ruheBits: 4 });
+function linPid(id) {
+  if (!(id >= 0 && id <= 63 && id === Math.floor(id))) throw new Error("LIN-Identifier 0…63 erwartet");
+  var b = function (i) { return (id >> i) & 1; };
+  var p0 = b(0) ^ b(1) ^ b(2) ^ b(4), p1 = 1 - (b(1) ^ b(3) ^ b(4) ^ b(5));
+  return id | (p0 << 6) | (p1 << 7);
+}
+function linPruefsumme(daten, pid, erweitert) {
+  var s = erweitert ? pid : 0;
+  daten.forEach(function (d) { s += d & 0xff; if (s >= 256) s -= 255; });
+  return (~s) & 0xff;
+}
+function linByteBits(byte) { var b = [0]; for (var i = 0; i < 8; i++) b.push((byte >> i) & 1); b.push(1); return b; }
+/** Bitfolge eines LIN-Rahmens; fehler: null | "slave" (keine Antwort) | "masse" | "stumm" */
+function linRahmen(id, daten, opt) {
+  opt = opt || {}; daten = daten || [];
+  var pid = linPid(id), erweitert = opt.erweitert !== false && id < 60;
+  var cs = linPruefsumme(daten, pid, erweitert), bits = [];
+  var teil = function (name, von, arr) { arr.forEach(function (b) { bits.push({ b: b, teil: name, von: von }); }); };
+  var i;
+  for (i = 0; i < LIN_MODELL.ruheBits; i++) bits.push({ b: 1, teil: "ruhe", von: null });
+  var brk = []; for (i = 0; i < FACTS.lin.breakBits.v; i++) brk.push(0);
+  teil("break", "master", brk); teil("delimiter", "master", [1]);
+  teil("sync", "master", linByteBits(0x55)); teil("pid", "master", linByteBits(pid));
+  daten.forEach(function (d, k) { teil("daten" + (k + 1), "slave", linByteBits(d)); });
+  teil("pruefsumme", "slave", linByteBits(cs));
+  for (i = 0; i < LIN_MODELL.ruheBits; i++) bits.push({ b: 1, teil: "ruhe", von: null });
+  var f = opt.fehler;
+  if (f === "masse") bits = bits.map(function (x) { return { b: 0, teil: x.teil, von: x.von }; });
+  else if (f === "stumm") bits = bits.map(function (x) { return { b: 1, teil: x.teil, von: x.von }; });
+  else if (f === "slave") bits = bits.map(function (x) { return x.von === "slave" ? { b: 1, teil: x.teil, von: x.von } : x; });
+  return { id: id, pid: pid, pruefsumme: cs, erweitert: erweitert, bits: bits };
+}
+function linPegel(bit) { return bit ? LIN_MODELL.Urez : LIN_MODELL.Udom; }
+
+/* FlexRay: schematischer Zyklus (Längen relativ, nicht maßstäblich – Rechenbeispiel).
+   Statisches Segment: feste Schlitze je Frame-ID. Dynamisches Segment: Minislot-Zähler,
+   eine ID ohne Sendung verbraucht einen Minislot, eine Sendung belegt mehrere; passt sie
+   nicht mehr hinein, wartet sie auf den nächsten Zyklus (FACTS.flexray.dynamisch). */
+var FR_MODELL = deepFreeze({
+  statisch: [ { id: 1, sg: "Steuergerät A" }, { id: 2, sg: "Steuergerät B" }, { id: 3, sg: "Steuergerät C" },
+              { id: 4, sg: "Steuergerät D" }, { id: 5, sg: "Steuergerät E" }, { id: 6, sg: "Steuergerät F" } ],
+  slotLaenge: 4, minislots: 24, symbol: 2, nit: 3,
+  dynamisch: [ { id: 7, laenge: 6, sg: "Steuergerät B" }, { id: 9, laenge: 5, sg: "Steuergerät D" }, { id: 12, laenge: 8, sg: "Steuergerät A" } ]
+});
+function flexrayDynamisch(wuensche, minislots, startId) {
+  var offen = wuensche.slice().sort(function (a, b) { return a.id - b.id; }), belegt = [], ms = 0, id = startId;
+  var maxId = offen.length ? offen[offen.length - 1].id : startId;
+  while (ms < minislots && id <= maxId) {
+    var w = null; for (var k = 0; k < offen.length; k++) if (offen[k].id === id) w = offen[k];
+    if (w && ms + w.laenge <= minislots) { belegt.push({ id: id, von: ms, bis: ms + w.laenge, sg: w.sg }); ms += w.laenge; offen.splice(offen.indexOf(w), 1); }
+    else ms += 1;
+    id++;
+  }
+  return { belegt: belegt, wartet: offen.map(function (w) { return w.id; }), leer: minislots - ms };
+}
+
 /* Signalfälle (Sensoren, PWM): Antwort nach Befund, Messwerte aus den Modellen oben */
 var SIGNAL_FAELLE = deepFreeze({
   sensoren: [
@@ -1560,6 +1793,79 @@ var SIGNAL_FAELLE = deepFreeze({
       antworten: [ { id: "endstufe", text: "Aktor hat Plus, Masse wird nicht geschaltet (Endstufe oder Leitung zum Steuergerät)" }, { id: "plus", text: "Plusversorgung fehlt oder Aktor unterbrochen" }, { id: "ok", text: "in Ordnung" } ],
       loesung: "plus",
       erklaerung: "An der Steuerleitung liegt nie Spannung an, auch nicht in den Aus-Phasen. Über den Aktor kommt also kein Plus: Versorgung (Sicherung, Kl. 15) oder Aktorwicklung unterbrochen." }
+  ],
+  can: [
+    { id: "can-1", titel: "Widerstandsmessung am CAN-Bus (1)", setup: { ansicht: "widerstand" }, fehler: "abschluss",
+      symptom: "Mehrere Steuergeräte melden Kommunikationsfehler. Batterie abgeklemmt, gemessen zwischen CAN-High und CAN-Low:",
+      antworten: [ { id: "ok", text: "in Ordnung: beide Abschlusswiderstände wirksam" }, { id: "abschluss", text: "ein Abschlusswiderstand fehlt oder die Leitung zu einem Busende ist unterbrochen" }, { id: "kurz", text: "Kurzschluss zwischen CAN-High und CAN-Low" } ],
+      loesung: "abschluss",
+      erklaerung: "120 Ω heißt: Es wirkt nur noch ein Abschlusswiderstand. Intakt liegen die zwei 120-Ω-Abschlüsse an den Busenden parallel, das ergibt 60 Ω. Als Nächstes an den Busenden messen, um den fehlenden Abschluss bzw. die Unterbrechung einzugrenzen." },
+    { id: "can-2", titel: "Widerstandsmessung am CAN-Bus (2)", setup: { ansicht: "widerstand" }, fehler: "kurz",
+      symptom: "Kein Steuergerät am Antriebs-CAN ist erreichbar. Batterie abgeklemmt, gemessen zwischen CAN-High und CAN-Low:",
+      antworten: [ { id: "ok", text: "in Ordnung: beide Abschlusswiderstände wirksam" }, { id: "abschluss", text: "ein Abschlusswiderstand fehlt oder die Leitung zu einem Busende ist unterbrochen" }, { id: "kurz", text: "Kurzschluss zwischen CAN-High und CAN-Low" } ],
+      loesung: "kurz",
+      erklaerung: "Fast 0 Ω zwischen den beiden Leitungen: CAN-High und CAN-Low sind kurzgeschlossen (z. B. gequetschter Kabelstrang). Durch Abstecken einzelner Steuergeräte bzw. Trennen von Leitungsabschnitten den Fehlerort eingrenzen." },
+    { id: "can-3", titel: "Wer darf senden?", setup: { ansicht: "arbitrierung", a: 0x2A0, b: 0x1F4 }, fehler: null,
+      symptom: "Steuergerät A (Identifier 0x2A0) und Steuergerät B (Identifier 0x1F4) beginnen im selben Moment zu senden. Was passiert?",
+      antworten: [ { id: "A", text: "A gewinnt, B wird Empfänger" }, { id: "B", text: "B gewinnt, A wird Empfänger" }, { id: "beide", text: "Beide Rahmen werden zerstört" } ],
+      loesung: "B",
+      erklaerung: "Arbitrierung: Beide senden den Identifier Bit für Bit, höchstwertiges Bit zuerst. Beim ersten unterschiedlichen Bit sendet A rezessiv (1) und liest dominant (0) – A hört auf und wird Empfänger. Der kleinere Identifier hat Vorrang; B sendet ohne Datenverlust weiter." },
+    { id: "can-4", titel: "Rahmen ohne Bestätigung", setup: { ansicht: "rahmen", id: 0x1A0, daten: [0x12, 0x34], ohneAck: true }, fehler: null,
+      symptom: "Ein Steuergerät ist allein mit dem Messgerät am Prüfstand angeschlossen. Am Ende jedes Rahmens zeigt die Aufzeichnung:",
+      antworten: [ { id: "ack", text: "Kein Empfänger hat den Rahmen bestätigt (ACK-Slot rezessiv)" }, { id: "stuff", text: "Stuff-Fehler: sechs gleiche Bits" }, { id: "ok", text: "Rahmen vollständig bestätigt" } ],
+      loesung: "ack",
+      erklaerung: "Im ACK-Slot sendet der Sender rezessiv; jeder Empfänger, der den Rahmen korrekt empfangen hat, überschreibt das Bit dominant. Bleibt der Slot rezessiv, hat niemand bestätigt – hier logisch, weil kein zweites Steuergerät am Bus hängt." }
+  ],
+  lin: [
+    { id: "lin-1", titel: "Fensterheber-Schalter ohne Funktion (1)", setup: { id: 0x21, daten: [0x10, 0x00] }, fehler: "masse",
+      symptom: "Versorgung und Masse am Steuergerät sind in Ordnung. Oszilloskop an der LIN-Leitung gegen Masse:",
+      antworten: [ { id: "ok", text: "Signal in Ordnung" }, { id: "masse", text: "Kurzschluss der LIN-Leitung nach Masse" }, { id: "stumm", text: "Leitung unterbrochen oder Master sendet nicht" }, { id: "slave", text: "Master fragt, Slave antwortet nicht" } ],
+      loesung: "masse",
+      erklaerung: "Die Leitung liegt dauerhaft auf Masse, es gibt keinen einzigen rezessiven Pegel. Typisch für einen Kurzschluss nach Masse; Leitungsabschnitte bzw. Teilnehmer nacheinander abstecken." },
+    { id: "lin-2", titel: "Fensterheber-Schalter ohne Funktion (2)", setup: { id: 0x21, daten: [0x10, 0x00] }, fehler: "stumm",
+      symptom: "Versorgung und Masse am Steuergerät sind in Ordnung. Oszilloskop an der LIN-Leitung gegen Masse:",
+      antworten: [ { id: "ok", text: "Signal in Ordnung" }, { id: "masse", text: "Kurzschluss der LIN-Leitung nach Masse" }, { id: "stumm", text: "Leitung unterbrochen oder Master sendet nicht" }, { id: "slave", text: "Master fragt, Slave antwortet nicht" } ],
+      loesung: "stumm",
+      erklaerung: "Der Pegel steht dauerhaft auf Bordnetzspannung: Es kommt kein Kopf (kein langer dominanter Break). Entweder sendet der Master nicht, oder die Messstelle ist vom Master getrennt (Leitung unterbrochen)." },
+    { id: "lin-3", titel: "Spiegelverstellung ohne Funktion", setup: { id: 0x21, daten: [0x10, 0x00] }, fehler: "slave",
+      symptom: "Gemessen an der LIN-Leitung am Stecker des Spiegel-Slaves gegen Masse:",
+      antworten: [ { id: "ok", text: "Signal in Ordnung" }, { id: "masse", text: "Kurzschluss der LIN-Leitung nach Masse" }, { id: "stumm", text: "Leitung unterbrochen oder Master sendet nicht" }, { id: "slave", text: "Master fragt, Slave antwortet nicht" } ],
+      loesung: "slave",
+      erklaerung: "Der Kopf ist da (Break, Sync, PID), danach bleibt die Leitung rezessiv: Die Antwort fehlt. Den Kopf sendet der Master, die Antwort der angesprochene Slave. Also am Slave Versorgung und Masse prüfen, dann den Slave selbst." },
+    { id: "lin-4", titel: "LIN-Signal prüfen", setup: { id: 0x21, daten: [0x10, 0x00] }, fehler: null,
+      symptom: "Gemessen an der LIN-Leitung gegen Masse:",
+      antworten: [ { id: "ok", text: "Signal in Ordnung" }, { id: "masse", text: "Kurzschluss der LIN-Leitung nach Masse" }, { id: "stumm", text: "Leitung unterbrochen oder Master sendet nicht" }, { id: "slave", text: "Master fragt, Slave antwortet nicht" } ],
+      loesung: "ok",
+      erklaerung: "Langer dominanter Break, danach Sync, PID und die Antwort mit Daten und Prüfsumme. Rezessiv etwa Bordnetzspannung, dominant nahe Masse – so soll es aussehen." }
+  ],
+  flexray: [
+    { id: "fr-1", titel: "Garantierter Sendezeitpunkt", setup: {}, fehler: null,
+      symptom: "Eine Botschaft für eine Regelung muss in jedem Zyklus zum selben Zeitpunkt gesendet werden. In welchen Teil des Zyklus gehört sie?",
+      antworten: [ { id: "statisch", text: "statisches Segment" }, { id: "dynamisch", text: "dynamisches Segment" }, { id: "nit", text: "Network Idle Time" } ],
+      loesung: "statisch",
+      erklaerung: "Im statischen Segment hat jede Botschaft ihren festen Zeitschlitz. Im dynamischen Segment hängt der Sendezeitpunkt davon ab, wer vorher gesendet hat; in der Network Idle Time werden keine Daten übertragen." },
+    { id: "fr-2", titel: "Botschaft kommt verspätet", setup: { extra: true, minislots: 20 }, fehler: null,
+      symptom: "Im dynamischen Segment wollen in diesem Zyklus mehrere Steuergeräte senden. Die Botschaft mit Frame-ID 12 erscheint erst im nächsten Zyklus. Warum?",
+      antworten: [ { id: "minislots", text: "Die Minislots waren aufgebraucht; die höhere Frame-ID (niedrigere Priorität) wartet" }, { id: "defekt", text: "Das Steuergerät ist defekt" }, { id: "statisch", text: "Das statische Segment war voll" } ],
+      loesung: "minislots",
+      erklaerung: "Im dynamischen Segment senden die Botschaften der Reihe nach ihrer Frame-ID. Jede Sendung belegt mehrere Minislots; reicht der Rest nicht mehr, wartet die Botschaft auf den nächsten Zyklus. Das ist normales Verhalten, kein Fehler." }
+  ],
+  busvergleich: [
+    { id: "bv-1", titel: "DLC bei CAN FD", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein CAN-FD-Rahmen hat den DLC 13. Wie viele Datenbytes enthält er?",
+      antworten: [ { id: "13", text: "13 Byte" }, { id: "32", text: "32 Byte" }, { id: "8", text: "8 Byte" } ],
+      loesung: "32",
+      erklaerung: "Bei CAN FD gilt DLC 0–8 wie bei CAN klassisch; ab 9 ist die Zuordnung nicht mehr linear: 9 = 12, 10 = 16, 11 = 20, 12 = 24, 13 = 32, 14 = 48, 15 = 64 Byte." },
+    { id: "bv-2", titel: "DLC bei CAN klassisch", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein klassischer CAN-Rahmen (kein FD) trägt den DLC 13. Wie viele Datenbytes enthält er?",
+      antworten: [ { id: "13", text: "13 Byte" }, { id: "32", text: "32 Byte" }, { id: "8", text: "8 Byte" } ],
+      loesung: "8",
+      erklaerung: "CAN klassisch überträgt höchstens 8 Byte; die DLC-Werte 9 bis 15 bedeuten dort ebenfalls 8 Byte." },
+    { id: "bv-3", titel: "Ethernet-Variante wählen", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Mehrere einfache Sensoren sollen über ein einziges Adernpaar per Ethernet angebunden werden. Welche Variante ist dafür vorgesehen?",
+      antworten: [ { id: "t1s", text: "10BASE-T1S" }, { id: "t1", text: "100BASE-T1" }, { id: "t1000", text: "1000BASE-T1" } ],
+      loesung: "t1s",
+      erklaerung: "10BASE-T1S (IEEE 802.3cg) erlaubt Multidrop: mehrere Teilnehmer an einem Adernpaar. 100BASE-T1 verbindet genau zwei Teilnehmer (Punkt-zu-Punkt); auch 1000BASE-T1 arbeitet im Vollduplex zwischen zwei Teilnehmern." }
   ]
 });
 
@@ -1576,7 +1882,11 @@ var KERN = {
   gleichrichter: gleichrichter, gleichrichterKennwerte: gleichrichterKennwerte, GEN_FAELLE: GEN_FAELLE, GEN_KATEGORIEN: GEN_KATEGORIEN,
   FREILAUF: FREILAUF, freilauf: freilauf, freilaufAbfall: freilaufAbfall,
   SENSOR: SENSOR, ntcR: ntcR, ntcU: ntcU, radPosition: radPosition, induktivU: induktivU, hallU: hallU, lambdaU: lambdaU, lambdaIp: lambdaIp,
-  PWM: PWM, pwmEin: pwmEin, pwmMesspunkt: pwmMesspunkt, pwmKennwerte: pwmKennwerte, SIGNAL_FAELLE: SIGNAL_FAELLE, zweigF: zweigF
+  PWM: PWM, pwmEin: pwmEin, pwmMesspunkt: pwmMesspunkt, pwmKennwerte: pwmKennwerte, SIGNAL_FAELLE: SIGNAL_FAELLE, zweigF: zweigF,
+  bitsVon: bitsVon, canCrc15: canCrc15, CAN_FELDER: CAN_FELDER, canRahmen: canRahmen, canLaengsteFolge: canLaengsteFolge, canArbitrierung: canArbitrierung,
+  canPegel: canPegel, canBusR: canBusR, CAN_FD_DLC: CAN_FD_DLC, canFdBytes: canFdBytes, canKlassikBytes: canKlassikBytes,
+  LIN_MODELL: LIN_MODELL, linPid: linPid, linPruefsumme: linPruefsumme, linByteBits: linByteBits, linRahmen: linRahmen, linPegel: linPegel,
+  FR_MODELL: FR_MODELL, flexrayDynamisch: flexrayDynamisch
 };
 root.KERN = KERN;
 })(typeof window !== "undefined" ? window : globalThis);
@@ -1898,13 +2208,87 @@ var THEMEN = [
       "<dt>Messregel</dt><dd>" + fv("motor.spannungsfall") + ". Immer am Batteriepol selbst ansetzen, nicht an der Klemme, sonst bleibt ein Fehler an der Polklemme unentdeckt.</dd>" +
       "<dt>Magnetschalter klickt, Starter dreht nicht</dt><dd>Kontaktbrücke abgebrannt oder Hauptstrom unterbrochen.</dd>" +
       "<dt>Kein Klicken</dt><dd>Steuerstromkreis Kl. 50 prüfen (siehe Thema Klemmenbezeichnungen).</dd></dl>"
+  },
+  {
+    id: "can", titel: "CAN-Bus: Rahmen und Arbitrierung", gebiet: "Bussysteme", animation: "can", osziBilder: true,
+    funktion:
+      "<p>Über den CAN-Bus tauschen Steuergeräte Botschaften aus. Jede Botschaft trägt einen <b>Identifier</b>; er legt ihre Priorität fest. Alle Teilnehmer hören jede Botschaft und entscheiden selbst, ob sie sie brauchen.</p>" +
+      "<p>" + F.can.rahmen.logik.t + ": " + fv("can.rahmen.logik") + ". Darauf beruht die <b>Arbitrierung</b>: " + fv("can.rahmen.arbitrierung") + ".</p>" +
+      "<p>" + F.can.klassisch.rate.t + " " + fv("can.klassisch.rate") + ", " + F.can.klassisch.bytes.t.replace("CAN klassisch: ", "") + " " + fv("can.klassisch.bytes") + " je Rahmen.</p>",
+    aufbau:
+      "<h3>Datenrahmen (Standardformat)</h3><ul>" +
+      ["sof", "id", "steuer", "daten", "crc", "ack", "eof"].map(function (k) { var f = F.can.rahmen[k]; return "<li><b>" + esc(f.t) + "</b>: " + fv("can.rahmen." + k) + (f.n ? " <span class='klein'>" + esc(f.n) + "</span>" : "") + "</li>"; }).join("") + "</ul>" +
+      "<p><b>" + F.can.rahmen.stuffing.t + "</b>: " + fv("can.rahmen.stuffing") + ". So bekommen die Empfänger genug Flanken zum Synchronisieren. " + F.can.rahmen.idMsb.t + ": " + fv("can.rahmen.idMsb") + ".</p>" +
+      "<h3>Leitungen und Pegel (High-Speed-CAN)</h3><ul>" +
+      "<li>Zwei verdrillte Leitungen CAN-High und CAN-Low, an beiden Busenden je ein Abschluss von " + fv("can.hs.abschluss") + ".</li>" +
+      "<li>Rezessiv: beide Leitungen " + fv("can.hs.rezessiv") + "; dominant: CAN-High " + fv("can.hs.domHigh") + ", CAN-Low " + fv("can.hs.domLow") + ", Differenz " + fv("can.hs.diff") + ".</li></ul>" +
+      "<p class='hinweis'>" + esc(F.can.hs.rezessiv.n) + " Eigene Messbilder kannst du im Animations-Tab als Referenz speichern.</p>",
+    fehler:
+      "<dl><dt>Widerstandsmessung (Batterie abgeklemmt, zwischen CAN-High und CAN-Low)</dt><dd>" + fv("can.hs.messGesamt") + ": in Ordnung. " + fv("can.hs.messEinFehlt") + ": " + F.can.hs.messEinFehlt.t.replace("Messwert: ", "") + ". " + fv("can.hs.messKurz") + ": " + F.can.hs.messKurz.t.replace("Messwert: ", "") + ".</dd>" +
+      "<dt>Ausnahme</dt><dd>" + F.can.hs.vwZentral.t + ": " + fv("can.hs.vwZentral") + " – Herstellerunterlage beachten.</dd>" +
+      "<dt>Stuff-Fehler</dt><dd>" + fv("can.rahmen.stuffFehler") + " im gestopften Bereich sind nicht erlaubt; der Empfänger erkennt einen Fehler.</dd>" +
+      "<dt>ACK-Slot bleibt rezessiv</dt><dd>Kein Empfänger hat den Rahmen bestätigt, z. B. weil der Sender allein am Bus hängt.</dd>" +
+      "<dt>Pegel gegen Masse</dt><dd>" + esc(F.can.hs.rezessiv.n) + "</dd></dl>"
+  },
+  {
+    id: "lin", titel: "LIN-Bus", gebiet: "Bussysteme", animation: "lin", osziBilder: true,
+    funktion:
+      "<p>LIN ist ein einfacher, langsamer Bus, z. B. für Komfortelektronik und Generatorregler. " + F.lin.leitung.t + ": " + fv("lin.leitung") + ", " + fv("lin.master") + " Master, höchstens " + fv("lin.teilnehmer") + " Teilnehmer, " + fv("lin.rateMin") + " bis " + fv("lin.rateMax") + ".</p>" +
+      "<p>Der <b>Master</b> bestimmt, wer wann sendet: Er schickt den <b>Kopf</b> mit dem Identifier. Der angesprochene <b>Slave</b> sendet die <b>Antwort</b>. " + F.lin.antwort.t + ": " + fv("lin.antwort") + ".</p>",
+    aufbau:
+      "<ul><li><b>Break</b>: " + fv("lin.breakBits") + " dominant (mindestens), danach " + F.lin.breakDelim.t.replace("LIN-Kopf: ", "") + ": " + fv("lin.breakDelim") + ".</li>" +
+      "<li><b>Sync</b>: " + fv("lin.sync") + " – abwechselnd 0 und 1, daran stellen die Slaves ihre Bitzeit ein.</li>" +
+      "<li><b>PID</b>: " + fv("lin.pid") + ".</li>" +
+      "<li><b>" + F.lin.byte.t + "</b>: " + fv("lin.byte") + ".</li>" +
+      "<li><b>" + F.lin.pruefsumme.t + "</b>: " + fv("lin.pruefsumme") + ".</li>" +
+      "<li>Pegel: rezessiv " + fv("lin.pegelRez") + ", dominant " + fv("lin.pegelDom") + ". " + esc(F.lin.pegelDom.n) + "</li>" +
+      "<li>Pull-up-Widerstände: " + F.lin.pullMaster.t.replace("LIN: ", "") + " " + fv("lin.pullMaster") + ", " + F.lin.pullSlave.t.replace("LIN: ", "") + " " + fv("lin.pullSlave") + ". <span class='klein'>" + esc(F.lin.pullSlave.n) + "</span></li></ul>",
+    fehler:
+      "<dl><dt>Messreihenfolge</dt><dd>" + fv("lin.erstVersorgung") + ".</dd>" +
+      "<dt>Pegel dauerhaft auf Masse</dt><dd>" + fv("lin.dauerMasse") + ".</dd>" +
+      "<dt>Pegel dauerhaft hoch</dt><dd>" + fv("lin.dauerHoch") + ".</dd>" +
+      "<dt>Kopf ja, Antwort nein</dt><dd>Der Master fragt, der Slave antwortet nicht: Versorgung und Masse am Slave, Leitung zum Slave, dann den Slave prüfen.</dd></dl>"
+  },
+  {
+    id: "flexray", titel: "FlexRay", gebiet: "Bussysteme", animation: "flexray",
+    funktion:
+      "<p>FlexRay ist zeitgesteuert: Wer wann senden darf, steht vorher fest. " + F.flexray.rate.t + " " + fv("flexray.rate") + ".</p>" +
+      "<p>" + F.flexray.zyklus.t + ": " + fv("flexray.zyklus") + ". " + F.flexray.zyklen.t + ": " + fv("flexray.zyklen") + ".</p>" +
+      "<ul><li><b>Statisches Segment</b>: " + fv("flexray.statisch") + ". Der Sendezeitpunkt ist garantiert.</li>" +
+      "<li><b>Dynamisches Segment</b>: " + fv("flexray.dynamisch") + ". Kleinere Frame-ID = höhere Priorität.</li>" +
+      "<li><b>Network Idle Time</b>: " + fv("flexray.nit") + ".</li></ul>",
+    aufbau:
+      "<ul><li>" + F.flexray.leitungen.t + ": " + fv("flexray.leitungen") + ".</li>" +
+      "<li>" + F.flexray.ruhe.t + ": " + fv("flexray.ruhe") + "; Daten gegensinnig " + fv("flexray.datenHoch") + " / " + fv("flexray.datenTief") + " (Nennwerte). <span class='klein'>" + esc(F.flexray.datenHoch.n) + "</span></li>" +
+      "<li>Abschlusswiderstand " + fv("flexray.abschlussMin") + " bis " + fv("flexray.abschlussMax") + ".</li>" +
+      "<li>" + F.flexray.kopf.t + ": " + fv("flexray.kopf") + "; " + F.flexray.nutzdaten.t + " " + fv("flexray.nutzdaten") + "; " + F.flexray.rahmenCrc.t + ": " + fv("flexray.rahmenCrc") + ".</li></ul>",
+    fehler:
+      "<dl><dt>Pegel messen</dt><dd>Am Fahrzeug weichen die Hübe oft von den Nennwerten ab. " + esc(F.flexray.datenHoch.n) + "</dd>" +
+      "<dt>Widerstand messen</dt><dd>Die Abschlusswiderstände (" + fv("flexray.abschlussMin") + " bis " + fv("flexray.abschlussMax") + ") sitzen an den Leitungsenden. Welcher Messwert sich zwischen BP und BM ergibt, hängt von der Topologie ab – nur nach Herstellerunterlage beurteilen.</dd>" +
+      "<dt>Botschaft im dynamischen Segment kommt später</dt><dd>Kein Fehler: Reichen die Minislots nicht, wartet eine Botschaft mit höherer Frame-ID auf den nächsten Zyklus.</dd></dl>"
+  },
+  {
+    id: "busvergleich", titel: "CAN FD, CAN XL und Automotive Ethernet", gebiet: "Bussysteme", animation: "busvergleich",
+    funktion:
+      "<p>Mehr Steuergeräte, Kameras und Software-Updates brauchen mehr Daten. Darum gibt es Weiterentwicklungen von CAN und Ethernet im Fahrzeug.</p><ul>" +
+      "<li><b>CAN FD</b>: " + F.can.fd.bytes.t.replace("CAN FD: ", "") + " " + fv("can.fd.bytes") + ", " + F.can.fd.rate.t.replace("CAN FD: ", "") + " " + fv("can.fd.rate") + ". " + F.can.fdRahmen.brs.t + ": " + fv("can.fdRahmen.brs") + ".</li>" +
+      "<li><b>CAN XL</b>: " + F.can.xl.bytes.t.replace("CAN XL: ", "") + " " + fv("can.xl.bytes") + ", " + F.can.xl.rate.t.replace("CAN XL: ", "") + " " + fv("can.xl.rate") + ".</li>" +
+      "<li><b>Automotive Ethernet</b>: " + F.eth.t1_100.t + " – " + fv("eth.t1_100") + "; " + F.eth.t1_1000.t + " – " + fv("eth.t1_1000") + "; " + F.eth.t1s.t + " – " + fv("eth.t1s") + ".</li></ul>",
+    aufbau:
+      "<h3>CAN FD</h3><ul>" + ["fdf", "brs", "esi", "remote", "dlc", "crc"].map(function (k) { var f = F.can.fdRahmen[k]; return "<li><b>" + esc(f.t.replace("CAN FD: ", "")) + "</b>: " + fv("can.fdRahmen." + k) + (f.n ? " <span class='klein'>" + esc(f.n) + "</span>" : "") + "</li>"; }).join("") + "</ul>" +
+      "<h3>10BASE-T1S</h3><ul><li>" + F.eth.t1sTeilnehmer.t + ": " + fv("eth.t1sTeilnehmer") + ". <span class='klein'>" + esc(F.eth.t1sTeilnehmer.n) + "</span></li><li>" + F.eth.plca.t + ": " + fv("eth.plca") + ".</li></ul>",
+    fehler:
+      "<dl><dt>DLC falsch gedeutet</dt><dd>Bei CAN FD bedeuten DLC 9–15 nicht 9–15 Byte: " + fv("can.fdRahmen.dlc") + ". " + esc(F.can.fdRahmen.dlc.n) + "</dd>" +
+      "<dt>Datenrate verwechselt</dt><dd>Die hohe Datenrate von CAN FD gilt nur in der Datenphase (BRS rezessiv); die Arbitrierung läuft mit der normalen Bitrate.</dd>" +
+      "<dt>Topologie verwechselt</dt><dd>100BASE-T1 verbindet genau zwei Teilnehmer; nur 10BASE-T1S erlaubt mehrere Teilnehmer an einem Adernpaar.</dd></dl>"
   }
 
 ];
 // Reihenfolge der Themen und Gebiete in der App
 (function () {
   var ORDNUNG = ["grundstromkreis", "reihenparallel", "diode", "relais", "klemmen",
-                 "sensoren", "pwm", "elektromotoren", "generator", "ladesystem", "startsystem"];
+                 "sensoren", "pwm", "elektromotoren", "generator", "ladesystem", "startsystem",
+                 "can", "lin", "flexray", "busvergleich"];
   THEMEN.sort(function (a, b) { return ORDNUNG.indexOf(a.id) - ORDNUNG.indexOf(b.id); });
 })();
 function klemmenTabelle() {
@@ -2777,6 +3161,435 @@ function PwmLabor(host, opt) {
   return { zerstoeren: function () {}, aufdecken: function () {} };
 }
 
+/* =====================================================================
+   BUS-LABORE (Paket 4): CAN, LIN, FlexRay, Vergleich CAN FD/XL/Ethernet
+   bitWelle zeichnet eine Bitfolge als Pegelverlauf mit Feldbändern.
+   ===================================================================== */
+function bandSchluessel(b) { return b ? b.name + "|" + (b.cls || "") : ""; }
+function bitWelle(o) {
+  var n = o.n, px = o.px || 7, L = 48, R = 10, T = o.baender ? 34 : 18, B = 22, h = o.h || 180;
+  var w = Math.max(o.minW || 440, L + R + n * px);
+  var X = function (i) { return L + i * px; };
+  var Y = function (v) { return h - B - (h - T - B) * (v - o.y[0]) / (o.y[1] - o.y[0]); };
+  var s = ["<text class='lbl' x='4' y='12'>" + esc(o.titel || "") + "</text>"];
+  (o.ty || []).forEach(function (v) {
+    s.push("<line class='gen-raster' x1='" + L + "' y1='" + Y(v) + "' x2='" + (w - R) + "' y2='" + Y(v) + "'/><text class='lbl' x='" + (L - 4) + "' y='" + (Y(v) + 4) + "' text-anchor='end'>" + esc(o.fy ? o.fy(v) : String(v)) + "</text>");
+  });
+  if (o.baender) {
+    var start = 0;
+    for (var i = 1; i <= n; i++) {
+      if (i === n || bandSchluessel(o.baender(i)) !== bandSchluessel(o.baender(start))) {
+        var b = o.baender(start);
+        if (b && b.name !== null) {
+          var bw = (i - start) * px;
+          s.push("<rect class='band " + (b.cls || "") + "' x='" + X(start) + "' y='16' width='" + bw + "' height='14'/>");
+          if (b.name && bw >= b.name.length * 5.4) s.push("<text class='band-txt' x='" + (X(start) + bw / 2) + "' y='26.5' text-anchor='middle'>" + esc(b.name) + "</text>");
+        }
+        start = i;
+      }
+    }
+  }
+  (o.marken || []).forEach(function (m) { s.push("<rect class='" + m.cls + "' x='" + X(m.i) + "' y='" + (h - B + 3) + "' width='" + px + "' height='5'/>"); });
+  var bis = o.bis === undefined ? n : o.bis;
+  o.spuren.forEach(function (sp) {
+    var d = "", vorher = null;
+    for (var i = 0; i < bis; i++) {
+      var v = sp.fn(i);
+      if (v === null) { vorher = null; continue; }
+      var y = Y(v).toFixed(1);
+      d += (vorher === null ? "M" + X(i) + "," + y : "V" + y) + "H" + X(i + 1);
+      vorher = v;
+    }
+    if (d) s.push("<path class='gen-kurve " + sp.cls + "' d='" + d + "'/>");
+    if (sp.name) s.push("<text class='lbl " + sp.cls + "-txt' x='" + (L + 2) + "' y='" + (Y(sp.nameY !== undefined ? sp.nameY : o.y[1]) - 3) + "'>" + esc(sp.name) + "</text>");
+  });
+  if (o.cursor !== undefined && o.cursor !== null) s.push("<rect class='bit-cursor' x='" + X(o.cursor) + "' y='" + T + "' width='" + px + "' height='" + (h - T - B) + "'/>");
+  (o.tx || []).forEach(function (i) { s.push("<text class='lbl' x='" + X(i) + "' y='" + (h - 4) + "' text-anchor='middle'>" + i + "</text>"); });
+  s.push("<line class='gen-achse' x1='" + L + "' y1='" + (h - B) + "' x2='" + (w - R) + "' y2='" + (h - B) + "'/>");
+  return "<div class='bit-wrap'><svg class='lab-svg' viewBox='0 0 " + w + " " + h + "' style='min-width:" + Math.min(w, 1400) + "px' role='img' aria-label='" + esc(o.titel || "Bitfolge") + "'>" + s.join("") + "</svg></div>";
+}
+function hex(v, stellen) { var t = v.toString(16).toUpperCase(); while (t.length < (stellen || 2)) t = "0" + t; return "0x" + t; }
+function bin(v, n) { var t = v.toString(2); while (t.length < n) t = "0" + t; return t; }
+function liesHex(t, max) { var v = parseInt(String(t).trim().replace(/^0x/i, ""), 16); return isFinite(v) && v >= 0 && v <= max ? v : null; }
+function liesBytes(t, max) {
+  var teile = String(t).trim().split(/[\s,;]+/).filter(Boolean);
+  if (teile.length > max) return null;
+  var r = teile.map(function (x) { return liesHex(x, 255); });
+  return r.some(function (x) { return x === null; }) ? null : r;
+}
+function tickListe(n, schritt) { var r = []; for (var i = 0; i <= n; i += schritt) r.push(i); return r; }
+var CAN_BAND_CLS = { sof: "band-a", id: "band-b", rtr: "band-a", ide: "band-a", r0: "band-a", dlc: "band-c", daten: "band-d", crc: "band-c", crcDel: "band-a", ack: "band-e", ackDel: "band-a", eof: "band-b" };
+var CAN_BAND_KURZ = { sof: "S", id: "Identifier", rtr: "R", ide: "I", r0: "r", dlc: "DLC", daten: "Daten", crc: "CRC", crcDel: "", ack: "A", ackDel: "", eof: "EOF" };
+
+/* ---------- CAN ---------- */
+function CanLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall, timer = null;
+  var st = { ansicht: "arbitrierung", a: 0x2A0, b: 0x1F4, id: 0x1A0, daten: [0x12, 0x34], ohneAck: false, rFehler: "", schritt: 0 };
+  if (fall) {
+    Object.keys(fall.setup).forEach(function (k) { st[k] = fall.setup[k]; });
+    if (st.ansicht === "widerstand") st.rFehler = fall.fehler || "";
+  }
+  function stopp() { if (timer) { clearInterval(timer); timer = null; } }
+  function aufbau() {
+    stopp();
+    var h = "<div class='labor'>";
+    if (!fall) h += "<div class='seg' role='group' aria-label='Ansicht'>" + [["arbitrierung", "Arbitrierung"], ["rahmen", "Rahmen Bit für Bit"], ["widerstand", "Widerstandsmessung"]].map(function (x) {
+      return "<button type='button' data-ansicht='" + x[0] + "' aria-pressed='" + (st.ansicht === x[0]) + "'>" + x[1] + "</button>"; }).join("") + "</div>";
+    if (st.ansicht === "arbitrierung") {
+      if (!fall) h += "<div class='lab-leiste'><label class='feld'>Identifier Sender A (hex, 000–7FF)<input type='text' data-can='a' value='" + hex(st.a, 3) + "' inputmode='text' autocomplete='off'></label>" +
+        "<label class='feld'>Identifier Sender B (hex)<input type='text' data-can='b' value='" + hex(st.b, 3) + "' autocomplete='off'></label></div>" +
+        "<div class='lab-leiste'><button type='button' class='btn klein' data-tat='neu'>Von vorn</button><button type='button' class='btn klein' data-tat='bit'>Ein Bit weiter</button><button type='button' class='btn klein' data-tat='spiel'>Abspielen</button><button type='button' class='btn klein sekundaer' data-tat='ende'>Ganzer Rahmen</button></div>";
+      h += "<p class='can-ids'></p><div class='can-log' aria-live='polite'></div><div class='can-welle'></div><div class='can-pegel'></div>";
+    } else if (st.ansicht === "rahmen") {
+      if (!fall) h += "<div class='lab-leiste'><label class='feld'>Identifier (hex, 000–7FF)<input type='text' data-can='id' value='" + hex(st.id, 3) + "' autocomplete='off'></label>" +
+        "<label class='feld'>Datenbytes (hex, 0–8 Stück)<input type='text' data-can='daten' value='" + st.daten.map(function (d) { return hex(d).slice(2); }).join(" ") + "' autocomplete='off'></label>" +
+        "<label class='feld'><span><input type='checkbox' data-can='ack'" + (st.ohneAck ? "" : " checked") + "> Ein Empfänger bestätigt (ACK)</span></label></div>";
+      h += "<div class='can-welle'></div><div class='can-werte' aria-live='polite'></div>";
+    } else {
+      if (!fall) h += "<div class='lab-leiste'><label class='feld'>Fehler einbauen <select data-can='rfehler'><option value=''>kein Fehler</option><option value='abschluss'>Abschlusswiderstand in SG 2 fehlt</option><option value='kurz'>Kurzschluss CAN-High/CAN-Low</option></select></label></div>";
+      h += "<div class='lab-svg-wrap'><svg class='lab-svg can-r' viewBox='0 0 520 220' role='img' aria-label='CAN-Bus mit Abschlusswiderständen und Ohmmeter'></svg></div><p class='can-werte' aria-live='polite'></p>";
+    }
+    h += "</div>";
+    host.innerHTML = h;
+    if (st.ansicht === "widerstand" && !fall) $("[data-can='rfehler']", host).value = st.rFehler;
+    zeichne();
+  }
+  function zeichne() {
+    if (st.ansicht === "arbitrierung") return zeichneArb();
+    if (st.ansicht === "rahmen") return zeichneRahmen();
+    zeichneR();
+  }
+  function zeichneArb() {
+    var r = K.canArbitrierung({ id: st.a, daten: [0x01] }, { id: st.b, daten: [0x02] });
+    var gesamt = r.bus.length;
+    var bis = verdeckt ? 0 : Math.min(st.schritt, gesamt);
+    $(".can-ids", host).innerHTML = "Sender A: <b>" + hex(st.a, 3) + "</b> = " + bin(st.a, 11) + " · Sender B: <b>" + hex(st.b, 3) + "</b> = " + bin(st.b, 11) +
+      " <span class='klein'>(Identifier binär, höchstwertiges Bit zuerst; 0 = dominant)</span>";
+    var fa = r.rahmenA.bits, fb = r.rahmenB.bits, va = r.gewinner === "A", vl = r.verlorenBei;
+    var zeigeBis = bis;
+    var spA = function (i) { if (r.gewinner === "B" && i > vl) return null; return i < fa.length ? 6 + 1.6 * fa[i].b : null; };
+    var spB = function (i) { if (r.gewinner === "A" && i > vl) return null; return i < fb.length ? 3 + 1.6 * fb[i].b : null; };
+    var spBus = function (i) { return 1.6 * r.bus[i]; };
+    var n = gesamt;
+    $(".can-welle", host).innerHTML = verdeckt ? "<p class='klein'>Der Busverlauf wird nach deiner Antwort gezeigt.</p>" : bitWelle({
+      n: n, px: 12, h: 190, y: [-0.5, 8.4], titel: "Logische Pegel (oben 1 = rezessiv, unten 0 = dominant)", bis: zeigeBis, cursor: zeigeBis > 0 ? zeigeBis - 1 : null,
+      baender: function (i) { var b = (va ? fa : fb)[i]; return b ? { name: CAN_BAND_KURZ[b.feld], cls: CAN_BAND_CLS[b.feld] } : null; },
+      marken: (va ? fa : fb).slice(0, n).map(function (x, i) { return x.stuff ? { i: i, cls: "stuff-mark" } : null; }).filter(Boolean).concat(zeigeBis > vl ? [{ i: vl, cls: "verlust-mark" }] : []),
+      spuren: [{ fn: spA, cls: "spur-a", name: "Sender A", nameY: 7.6 }, { fn: spB, cls: "spur-b", name: "Sender B", nameY: 4.6 }, { fn: spBus, cls: "spur-bus", name: "Bus", nameY: 1.6 }],
+      tx: tickListe(n, 5)
+    });
+    $(".can-pegel", host).innerHTML = verdeckt ? "" : bitWelle({
+      n: n, px: 12, h: 150, y: [0.5, 4.5], ty: [1.5, 2.5, 3.5], fy: function (v) { return K.zahl(v, 1) + " V"; }, titel: "CAN-High und CAN-Low (Nennwerte, am Fahrzeug messen)", bis: zeigeBis,
+      spuren: [{ fn: function (i) { return K.canPegel(r.bus[i]).h; }, cls: "spur-h" }, { fn: function (i) { return K.canPegel(r.bus[i]).l; }, cls: "spur-l" }]
+    });
+    var log = $(".can-log", host);
+    if (verdeckt) { log.innerHTML = ""; return; }
+    if (zeigeBis === 0) { log.innerHTML = "<p>Beide Sender warten auf einen freien Bus und beginnen gleichzeitig mit dem SOF-Bit. Tippe auf „Ein Bit weiter“.</p>"; return; }
+    var i = zeigeBis - 1, x = (va ? fa : fb)[i];
+    var txt = "Bit " + i + " (" + K.CAN_FELDER[x.feld] + (x.stuff ? ", Stuff-Bit" : "") + "): Bus " + (r.bus[i] ? "rezessiv (1)" : "dominant (0)") + ". ";
+    if (i < vl) txt += "A und B senden dasselbe.";
+    else if (i === vl) txt += "<b>Sender " + (va ? "B" : "A") + " sendet rezessiv, liest aber dominant – er verliert die Arbitrierung und wird Empfänger.</b>";
+    else txt += "Sender " + r.gewinner + " sendet allein weiter; " + (va ? "B" : "A") + " hört zu.";
+    log.innerHTML = "<p>" + txt + "</p>";
+  }
+  function zeichneRahmen() {
+    var r = K.canRahmen(st.id, st.daten, { ohneAck: st.ohneAck }), n = r.bits.length;
+    $(".can-welle", host).innerHTML = bitWelle({
+      n: n, px: 8, h: 170, y: [0.5, 4.5], ty: [1.5, 2.5, 3.5], fy: function (v) { return K.zahl(v, 1) + " V"; }, titel: "Datenrahmen auf dem Bus: CAN-High und CAN-Low (Nennwerte)",
+      baender: function (i) { var b = r.bits[i]; return { name: CAN_BAND_KURZ[b.feld], cls: CAN_BAND_CLS[b.feld] }; },
+      marken: r.bits.map(function (x, i) { return x.stuff ? { i: i, cls: "stuff-mark" } : null; }).filter(Boolean),
+      spuren: [{ fn: function (i) { return K.canPegel(r.bits[i].b).h; }, cls: "spur-h" }, { fn: function (i) { return K.canPegel(r.bits[i].b).l; }, cls: "spur-l" }],
+      tx: tickListe(n, 10)
+    });
+    var ack = r.bits.filter(function (x) { return x.feld === "ack"; })[0].b;
+    $(".can-werte", host).innerHTML = "<p>Identifier " + hex(st.id, 3) + ", DLC " + st.daten.length + ", CRC " + hex(r.crc, 4) + " · " + r.roh.length + " Bits von SOF bis CRC, davon " + r.stuffBits + " Stuff-Bits eingefügt (rot markiert) · Rahmen gesamt " + n + " Bits</p>" +
+      (fall ? "" : "<p class='klein'>Bei 500 kbit/s (Rechenbeispiel) dauert dieser Rahmen " + K.zahl(n / 500e3 * 1e6, 0) + " µs (" + n + " Bits · 2 µs je Bit). ACK-Slot: " + (ack ? "rezessiv – niemand hat bestätigt" : "dominant – mindestens ein Empfänger hat bestätigt") + ".</p>") +
+      "<p class='klein'>Felder: S = SOF, R = RTR, I = IDE, r = r0, A = ACK-Slot; die Delimiter sind nicht beschriftet.</p>";
+  }
+  function zeichneR() {
+    var f = st.rFehler || null, R = K.canBusR(f), zeig = !verdeckt;
+    var rot = function (on) { return on && zeig ? " style='stroke:var(--fehler)'" : ""; };
+    var s = "<line class='draht' x1='60' y1='60' x2='460' y2='60'/><line class='draht' x1='60' y1='150' x2='460' y2='150'/>" +
+      "<text class='lbl' x='470' y='64'>CAN-High</text><text class='lbl' x='470' y='154'>CAN-Low</text>" +
+      "<rect class='sg-box' x='20' y='35' width='60' height='140' rx='6'/><text class='lbl' x='50' y='195' text-anchor='middle'>SG 1</text>" +
+      "<rect class='sg-box' x='380' y='35' width='60' height='140' rx='6'/><text class='lbl' x='410' y='195' text-anchor='middle'>SG 2</text>" +
+      "<line class='draht' x1='50' y1='60' x2='50' y2='85'/><rect class='r-sym' x='42' y='85' width='16' height='40'/><line class='draht' x1='50' y1='125' x2='50' y2='150'/><text class='lbl' x='62' y='110'>120 Ω</text>" +
+      (f === "abschluss" && zeig ? "<text class='lbl' x='410' y='110' text-anchor='middle' style='fill:var(--fehler)'>fehlt</text>" :
+        "<line class='draht' x1='410' y1='60' x2='410' y2='85'/><rect class='r-sym' x='402' y='85' width='16' height='40'/><line class='draht' x1='410' y1='125' x2='410' y2='150'/><text class='lbl' x='370' y='110' text-anchor='end'>120 Ω</text>") +
+      (f === "kurz" && zeig ? "<line class='draht' x1='300' y1='60' x2='300' y2='150'" + rot(true) + "/><text class='lbl' x='306' y='110' style='fill:var(--fehler)'>Kurzschluss</text>" : "") +
+      "<line class='draht' x1='200' y1='60' x2='200' y2='85'/><line class='draht' x1='200' y1='150' x2='200' y2='125'/><rect class='mm-box' x='160' y='85' width='80' height='40' rx='6'/>" +
+      "<text class='mm-txt' x='200' y='111' text-anchor='middle'>" + (R < 1 ? esc(K.FACTS.can.hs.messKurz.text) : esc(K.formatR(R))) + "</text>";
+    $(".can-r", host).innerHTML = s;
+    $(".can-werte", host).innerHTML = "Ohmmeter zwischen CAN-High und CAN-Low, Batterie abgeklemmt: <b>" + (R < 1 ? esc(K.FACTS.can.hs.messKurz.text) : esc(K.formatR(R))) + "</b>" +
+      (verdeckt ? "" : "<br><span class='klein'>Sollwert " + fv("can.hs.messGesamt") + " (zwei Abschlüsse " + fv("can.hs.abschluss") + " parallel); " + fv("can.hs.messEinFehlt") + " = ein Abschluss fehlt; " + fv("can.hs.messKurz") + " = Kurzschluss. " + F.can.hs.vwZentral.t + ": " + fv("can.hs.vwZentral") + ".</span>");
+  }
+  function lies(el) {
+    var k = el.dataset.can;
+    if (k === "a" || k === "b" || k === "id") {
+      var v = liesHex(el.value, 0x7ff);
+      el.classList.toggle("ungueltig", v === null);
+      if (v === null) return;
+      if ((k === "a" && v === st.b) || (k === "b" && v === st.a)) { el.classList.add("ungueltig"); toast("Zwei Sender dürfen nicht denselben Identifier benutzen."); return; }
+      st[k] = v; st.schritt = 0; stopp(); zeichne();
+    } else if (k === "daten") {
+      var d = liesBytes(el.value, 8); el.classList.toggle("ungueltig", d === null);
+      if (d) { st.daten = d; zeichne(); }
+    } else if (k === "ack") { st.ohneAck = !el.checked; zeichne(); }
+    else if (k === "rfehler") { st.rFehler = el.value; zeichne(); }
+  }
+  host.addEventListener("change", function (ev) { if (ev.target.dataset.can) lies(ev.target); });
+  host.addEventListener("click", function (ev) {
+    var a = ev.target.closest("[data-ansicht]");
+    if (a) { st.ansicht = a.dataset.ansicht; st.schritt = 0; aufbau(); return; }
+    var t = ev.target.closest("[data-tat]"); if (!t) return;
+    var r = K.canArbitrierung({ id: st.a, daten: [1] }, { id: st.b, daten: [2] }), max = r.bus.length;
+    if (t.dataset.tat === "neu") { stopp(); st.schritt = 0; }
+    else if (t.dataset.tat === "bit") { stopp(); st.schritt = Math.min(max, st.schritt + 1); }
+    else if (t.dataset.tat === "ende") { stopp(); st.schritt = max; }
+    else if (t.dataset.tat === "spiel") {
+      if (timer) { stopp(); t.textContent = "Abspielen"; return; }
+      if (st.schritt >= max) st.schritt = 0;
+      t.textContent = "Pause";
+      timer = setInterval(function () { st.schritt++; if (st.schritt >= max) { stopp(); t.textContent = "Abspielen"; } zeichne(); }, 220);
+    }
+    zeichne();
+  });
+  aufbau();
+  return {
+    zerstoeren: stopp,
+    aufdecken: function () { verdeckt = false; if (st.ansicht === "arbitrierung") st.schritt = 9999; zeichne(); }
+  };
+}
+
+/* ---------- LIN ---------- */
+var LIN_TEIL_NAMEN = { ruhe: null, "break": "Break", delimiter: "", sync: "Sync 0x55", pid: "PID", pruefsumme: "Prüfsumme" };
+function LinLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall;
+  var st = { id: 0x21, daten: [0x10, 0x00], erweitert: true, fehler: "" };
+  if (fall) { st.id = fall.setup.id; st.daten = fall.setup.daten.slice(); st.fehler = fall.fehler || ""; }
+  var h = "<div class='labor'>";
+  if (!fall) h += "<div class='lab-leiste'><label class='feld'>Identifier (0–63)<input type='number' data-lin='id' min='0' max='63' value='" + st.id + "'></label>" +
+    "<label class='feld'>Datenbytes der Antwort (hex, 1–8)<input type='text' data-lin='daten' value='10 00' autocomplete='off'></label>" +
+    "<label class='feld'>Prüfsumme <select data-lin='cs'><option value='1'>erweitert (LIN 2.x)</option><option value='0'>klassisch (LIN 1.x)</option></select></label>" +
+    "<label class='feld'>Fehler einbauen <select data-lin='fehler'><option value=''>kein Fehler</option><option value='slave'>Slave antwortet nicht</option><option value='masse'>Kurzschluss nach Masse</option><option value='stumm'>Master sendet nicht / Leitung unterbrochen</option></select></label></div>";
+  h += "<div class='lin-welle'></div><div class='lin-werte' aria-live='polite'></div></div>";
+  host.innerHTML = h;
+  function zeichne() {
+    var r = K.linRahmen(st.id, st.daten, { erweitert: st.erweitert, fehler: st.fehler || null }), n = r.bits.length;
+    $(".lin-welle", host).innerHTML = bitWelle({
+      n: n, px: 6, h: 180, y: [-1, 14], ty: [0, 6, 12], fy: function (v) { return v + " V"; },
+      titel: "LIN-Leitung gegen Masse (schematisch: rezessiv " + K.LIN_MODELL.Urez + " V, dominant " + K.LIN_MODELL.Udom + " V)",
+      baender: verdeckt ? null : function (i) { var b = r.bits[i], nm = /^daten/.test(b.teil) ? "D" + b.teil.slice(5) : LIN_TEIL_NAMEN[b.teil];
+        return nm === null ? { name: null } : { name: nm, cls: b.von === "slave" ? "band-slave" : "band-master" }; },
+      spuren: [{ fn: function (i) { return K.linPegel(r.bits[i].b); }, cls: "spur-x" }],
+      tx: tickListe(n, 10)
+    });
+    var p = r.pid;
+    $(".lin-werte", host).innerHTML = verdeckt ? "<p class='klein'>Zeitachse in Bitzeiten. Felder und Werte werden nach deiner Antwort gezeigt.</p>" :
+      "<p><span class='leg leg-master'></span> Kopf vom Master · <span class='leg leg-slave'></span> Antwort vom Slave</p>" +
+      "<p>Identifier " + st.id + " (" + hex(st.id) + ") → PID <b>" + hex(p) + "</b> = P1 " + ((p >> 7) & 1) + ", P0 " + ((p >> 6) & 1) + ", ID " + bin(st.id, 6) +
+      " · Prüfsumme <b>" + hex(r.pruefsumme) + "</b> (" + (r.erweitert ? "erweitert: PID + Daten" : "klassisch: nur Daten") + ")" + (st.id >= 60 ? " – IDs 60–63 immer klassisch" : "") + "</p>" +
+      "<p class='klein'>Jedes Byte: Startbit (dominant), 8 Datenbits mit dem niederwertigsten Bit zuerst, Stoppbit (rezessiv). " + esc(F.lin.pegelDom.n) + "</p>";
+  }
+  host.addEventListener("change", function (ev) {
+    var k = ev.target.dataset.lin; if (!k) return;
+    if (k === "id") { var v = +ev.target.value; var ok = v >= 0 && v <= 63 && v === Math.floor(v); ev.target.classList.toggle("ungueltig", !ok); if (ok) st.id = v; }
+    if (k === "daten") { var d = liesBytes(ev.target.value, 8); var ok2 = d && d.length > 0; ev.target.classList.toggle("ungueltig", !ok2); if (ok2) st.daten = d; }
+    if (k === "cs") st.erweitert = ev.target.value === "1";
+    if (k === "fehler") st.fehler = ev.target.value;
+    zeichne();
+  });
+  zeichne();
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; zeichne(); } };
+}
+
+/* ---------- FlexRay ---------- */
+function FlexrayLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, M = K.FR_MODELL, verdeckt = !!fall;
+  var st = { zyklus: 0, aktiv: { 7: true, 9: true, 12: true }, extra: false, minislots: M.minislots };
+  if (fall) { if (fall.setup.extra) st.extra = true; if (fall.setup.minislots) st.minislots = fall.setup.minislots; }
+  var EXTRA = { id: 8, laenge: 4, sg: "Steuergerät C" };
+  var h = "<div class='labor'>";
+  if (!fall) h += "<div class='lab-leiste'><button type='button' class='btn klein' data-fr='weiter'>Nächster Zyklus</button>" +
+    "<label class='feld'>Länge des dynamischen Segments: <b data-anz='ms'>" + st.minislots + " Minislots</b><input type='range' data-fr='ms' min='12' max='30' step='1' value='" + st.minislots + "'></label></div>" +
+    "<fieldset class='fr-wahl'><legend class='klein'>Sendewünsche im dynamischen Segment</legend>" +
+    M.dynamisch.concat([EXTRA]).map(function (w) { return "<label><input type='checkbox' data-frid='" + w.id + "'" + ((w.id === 8 ? st.extra : st.aktiv[w.id]) ? " checked" : "") + "> Frame-ID " + w.id + " (" + w.sg + ", " + w.laenge + " Minislots)</label>"; }).join("") + "</fieldset>";
+  h += diagrammHost("fr-zyklus", 640, 150, "FlexRay-Kommunikationszyklus") + "<p class='fr-text' aria-live='polite'></p>" + diagrammHost("fr-pegel", 440, 160, "Pegel Bus-Plus und Bus-Minus") +
+    "<p class='klein'>Zykluslängen schematisch, nicht maßstäblich (Rechenbeispiel). " + esc(F.flexray.datenHoch.n) + "</p></div>";
+  host.innerHTML = h;
+  function zeichne() {
+    var wuensche = M.dynamisch.filter(function (w) { return st.aktiv[w.id]; }).concat(st.extra ? [EXTRA] : []);
+    var start = M.statisch.length + 1, dyn = K.flexrayDynamisch(wuensche, st.minislots, start);
+    var einheiten = M.statisch.length * M.slotLaenge + st.minislots + M.symbol + M.nit, L = 10, W = 620, sk = W / einheiten, y0 = 50, hh = 60;
+    var s = ["<text class='lbl' x='10' y='14'>Zyklus " + st.zyklus + " (Zykluszähler " + esc(F.flexray.zyklen.text) + ")</text>"];
+    var x = L;
+    s.push("<text class='lbl' x='" + x + "' y='" + (y0 - 8) + "'>statisches Segment</text>");
+    M.statisch.forEach(function (sl) {
+      s.push("<rect class='fr-stat' x='" + x + "' y='" + y0 + "' width='" + (M.slotLaenge * sk - 2) + "' height='" + hh + "'/><text class='band-txt' x='" + (x + M.slotLaenge * sk / 2) + "' y='" + (y0 + 26) + "' text-anchor='middle'>ID " + sl.id + "</text><text class='band-txt' x='" + (x + M.slotLaenge * sk / 2) + "' y='" + (y0 + 42) + "' text-anchor='middle'>" + esc(sl.sg.slice(-1)) + "</text>");
+      x += M.slotLaenge * sk;
+    });
+    var xd = x;
+    s.push("<text class='lbl' x='" + xd + "' y='" + (y0 - 8) + "'>dynamisches Segment</text>");
+    for (var m = 0; m <= st.minislots; m++) s.push("<line class='gen-raster' x1='" + (xd + m * sk) + "' y1='" + (y0 + hh) + "' x2='" + (xd + m * sk) + "' y2='" + (y0 + hh + 8) + "'/>");
+    s.push("<rect class='fr-dynbg' x='" + xd + "' y='" + y0 + "' width='" + (st.minislots * sk) + "' height='" + hh + "'/>");
+    dyn.belegt.forEach(function (b) {
+      s.push("<rect class='fr-dyn' x='" + (xd + b.von * sk) + "' y='" + y0 + "' width='" + ((b.bis - b.von) * sk - 2) + "' height='" + hh + "'/><text class='band-txt' x='" + (xd + (b.von + b.bis) / 2 * sk) + "' y='" + (y0 + 34) + "' text-anchor='middle'>ID " + b.id + "</text>");
+    });
+    x = xd + st.minislots * sk;
+    s.push("<rect class='fr-sym' x='" + x + "' y='" + y0 + "' width='" + (M.symbol * sk - 2) + "' height='" + hh + "'/>");
+    s.push("<rect class='fr-nit' x='" + (x + M.symbol * sk) + "' y='" + y0 + "' width='" + (M.nit * sk) + "' height='" + hh + "'/><text class='band-txt' x='" + (x + (M.symbol + M.nit / 2) * sk) + "' y='" + (y0 + 34) + "' text-anchor='middle'>NIT</text>");
+    s.push("<text class='lbl' x='" + (x + M.symbol * sk / 2) + "' y='" + (y0 + hh + 20) + "' text-anchor='middle'>Symbol</text>");
+    s.push("<text class='lbl' x='" + xd + "' y='" + (y0 + hh + 20) + "'>Minislots (Striche)</text>");
+    $(".fr-zyklus", host).innerHTML = s.join("");
+    $(".fr-text", host).innerHTML = "Gesendet im dynamischen Segment: " + (dyn.belegt.length ? dyn.belegt.map(function (b) { return "ID " + b.id; }).join(", ") : "nichts") +
+      (verdeckt ? "." : (dyn.wartet.length ? " · <b>wartet auf den nächsten Zyklus: ID " + dyn.wartet.join(", ") + "</b> (Minislots reichen nicht)" : "") + ". Leere IDs verbrauchen je einen Minislot.");
+    var d = Diagramm({ w: 440, h: 160, x: [0, 16], y: [0, 5], ty: [1.5, 2.5, 3.5], fy: function (v) { return K.zahl(v, 1) + " V"; }, tx: [], titel: "Bus-Plus (orange) und Bus-Minus (blau), Nennwerte" });
+    var muster = [null, null, null, 1, 0, 1, 1, 0, 0, 1, 0, 1, null, null, null, null];
+    var bp = [], bm = [];
+    muster.forEach(function (b, i) {
+      var vp = b === null ? F.flexray.ruhe.v : (b ? F.flexray.datenHoch.v : F.flexray.datenTief.v), vm = b === null ? F.flexray.ruhe.v : (b ? F.flexray.datenTief.v : F.flexray.datenHoch.v);
+      bp.push([i, vp], [i + 1, vp]); bm.push([i, vm], [i + 1, vm]);
+    });
+    d.punkte(bp, "spur-h"); d.punkte(bm, "spur-l");
+    d.roh("<text class='lbl' x='" + d.X(0.2) + "' y='" + (d.Y(2.5) - 6) + "'>Ruhe</text><text class='lbl' x='" + d.X(5) + "' y='" + (d.Y(4.2)) + "'>Daten (gegensinnig)</text>");
+    $(".fr-pegel", host).innerHTML = d.svg();
+  }
+  host.addEventListener("change", function (ev) {
+    var id = ev.target.dataset.frid;
+    if (id) { if (+id === 8) st.extra = ev.target.checked; else st.aktiv[id] = ev.target.checked; zeichne(); }
+  });
+  host.addEventListener("input", function (ev) {
+    if (ev.target.dataset.fr === "ms") { st.minislots = +ev.target.value; $("[data-anz='ms']", host).textContent = st.minislots + " Minislots"; zeichne(); }
+  });
+  host.addEventListener("click", function (ev) { if (ev.target.closest("[data-fr='weiter']")) { st.zyklus = (st.zyklus + 1) % 64; zeichne(); } });
+  zeichne();
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; zeichne(); } };
+}
+
+/* ---------- Vergleich CAN FD / CAN XL / Ethernet ---------- */
+function BusVergleichLabor(host) {
+  var st = { dlc: 13 };
+  host.innerHTML = "<div class='labor'><h3>DLC-Codierung</h3><div class='lab-leiste'><label class='feld'>DLC: <b data-anz='dlc'>13</b><input type='range' data-bv='dlc' min='0' max='15' step='1' value='13'></label></div><p class='bv-dlc' aria-live='polite'></p>" +
+    "<h3>Nutzdaten je Rahmen (logarithmische Skala)</h3>" + diagrammHost("bv-bytes", 480, 150, "Nutzdaten je Rahmen im Vergleich") +
+    "<h3>Datenrate (logarithmische Skala)</h3>" + diagrammHost("bv-rate", 480, 250, "Datenraten im Vergleich") +
+    "<h3>Topologie Automotive Ethernet</h3>" + diagrammHost("bv-topo", 480, 170, "Punkt-zu-Punkt und Multidrop") + "</div>";
+  function balken(cls, zeilen, max, einheit) {
+    var L = 150, W = 480 - L - 70, s = [], y = 12;
+    zeilen.forEach(function (z) {
+      var b = W * Math.log10(1 + z.v) / Math.log10(1 + max);
+      s.push("<text class='lbl' x='" + (L - 6) + "' y='" + (y + 12) + "' text-anchor='end'>" + esc(z.name) + "</text><rect class='bv-balken' x='" + L + "' y='" + y + "' width='" + Math.max(2, b) + "' height='16' rx='3'/>" +
+             "<text class='lbl' x='" + (L + b + 6) + "' y='" + (y + 12) + "'>" + esc(z.txt) + "</text>");
+      y += 26;
+    });
+    $("." + cls, host).innerHTML = s.join("");
+  }
+  function zeichne() {
+    $(".bv-dlc", host).innerHTML = "CAN klassisch: <b>" + K.canKlassikBytes(st.dlc) + " Byte</b> · CAN FD: <b>" + K.canFdBytes(st.dlc) + " Byte</b>" + (st.dlc > 8 ? " <span class='klein'>(ab DLC 9 nicht mehr linear; " + esc(F.can.fdRahmen.dlc.n) + ")</span>" : "");
+  }
+  balken("bv-bytes", [
+    { name: "CAN klassisch", v: F.can.klassisch.bytes.v, txt: fv("can.klassisch.bytes") },
+    { name: "CAN FD", v: F.can.fd.bytes.v, txt: fv("can.fd.bytes") },
+    { name: "FlexRay", v: F.flexray.nutzdaten.v, txt: fv("flexray.nutzdaten") },
+    { name: "CAN XL", v: F.can.xl.bytes.v, txt: fv("can.xl.bytes") }
+  ], F.can.xl.bytes.v);
+  balken("bv-rate", [
+    { name: "LIN", v: F.lin.rateMax.v, txt: "bis " + fv("lin.rateMax") },
+    { name: "CAN klassisch", v: F.can.klassisch.rate.v * 1000, txt: "bis " + fv("can.klassisch.rate") },
+    { name: "CAN FD (Daten)", v: F.can.fd.rate.v * 1000, txt: "bis " + fv("can.fd.rate") },
+    { name: "FlexRay", v: F.flexray.rate.v * 1000, txt: "bis " + fv("flexray.rate") },
+    { name: "10BASE-T1S", v: F.eth.rateT1s.v * 1000, txt: fv("eth.rateT1s") },
+    { name: "CAN XL (Daten)", v: F.can.xl.rate.v * 1000, txt: "bis " + fv("can.xl.rate") },
+    { name: "100BASE-T1", v: F.eth.rate100.v * 1000, txt: fv("eth.rate100") },
+    { name: "1000BASE-T1", v: F.eth.rate1000.v * 1000, txt: fv("eth.rate1000") }
+  ], F.eth.rate1000.v * 1000);
+  var sg = function (x, y, t) { return "<rect class='sg-box' x='" + (x - 30) + "' y='" + (y - 16) + "' width='60' height='32' rx='6'/><text class='lbl' x='" + x + "' y='" + (y + 4) + "' text-anchor='middle'>" + t + "</text>"; };
+  $(".bv-topo", host).innerHTML = "<text class='lbl' x='10' y='16'>100BASE-T1 / 1000BASE-T1: genau zwei Teilnehmer je Adernpaar</text>" +
+    "<line class='draht' x1='90' y1='46' x2='250' y2='46'/>" + sg(60, 46, "SG") + sg(280, 46, "SG") +
+    "<text class='lbl' x='10' y='96'>10BASE-T1S: mehrere Teilnehmer an einem Adernpaar (Multidrop)</text>" +
+    "<line class='draht' x1='40' y1='130' x2='440' y2='130'/>" + [80, 180, 280, 380].map(function (x) { return "<line class='draht' x1='" + x + "' y1='130' x2='" + x + "' y2='146'/>" + sg(x, 156, "SG"); }).join("");
+  host.addEventListener("input", function (ev) { if (ev.target.dataset.bv === "dlc") { st.dlc = +ev.target.value; $("[data-anz='dlc']", host).textContent = st.dlc; zeichne(); } });
+  zeichne();
+  return { zerstoeren: function () {}, aufdecken: function () {} };
+}
+
+/* ---------- Eigene Oszi-Referenzbilder (IndexedDB, nur auf diesem Gerät) ---------- */
+var OsziDB = (function () {
+  var dbp = null;
+  function db() {
+    if (!dbp) dbp = new Promise(function (res, rej) {
+      if (!window.indexedDB) { rej(new Error("IndexedDB nicht verfügbar")); return; }
+      var r = indexedDB.open("kfz-trainer-bilder", 1);
+      r.onupgradeneeded = function () { r.result.createObjectStore("bilder", { keyPath: "id", autoIncrement: true }).createIndex("thema", "thema"); };
+      r.onsuccess = function () { res(r.result); };
+      r.onerror = function () { rej(r.error); };
+    });
+    return dbp;
+  }
+  function tx(modus, fn) {
+    return db().then(function (d) {
+      return new Promise(function (res, rej) {
+        var t = d.transaction("bilder", modus), req = fn(t.objectStore("bilder"));
+        t.oncomplete = function () { res(req ? req.result : undefined); };
+        t.onerror = function () { rej(t.error); }; t.onabort = function () { rej(t.error); };
+      });
+    });
+  }
+  return {
+    liste: function (thema) { return tx("readonly", function (s) { return s.index("thema").getAll(thema); }); },
+    neu: function (o) { return tx("readwrite", function (s) { return s.add(o); }); },
+    weg: function (id) { return tx("readwrite", function (s) { return s.delete(id); }); }
+  };
+})();
+var OSZI_BEISPIEL = {
+  can: "z. B. CAN-High und CAN-Low gegen Masse. Die Pegel gegen Masse sind transceiverabhängig – deine eigenen Bilder sind deshalb die beste Referenz.",
+  lin: "z. B. die LIN-Leitung gegen Masse mit Kopf und Antwort. Der dominante Pegel liegt am Fahrzeug oft nicht genau bei 0 V."
+};
+function OsziBilder(host, thema) {
+  var urls = [];
+  host.innerHTML = "<div class='labor'><h3>Eigene Referenzbilder (Oszilloskop)</h3>" +
+    "<p class='klein'>Speichere eigene Messbilder vom Fahrzeug als Referenz, " + esc(OSZI_BEISPIEL[thema] || "") + " Die Bilder bleiben nur auf diesem Gerät (nicht im JSON-Export).</p>" +
+    "<div class='lab-leiste'><label class='feld'>Bild<input type='file' accept='image/*' data-ob='datei'></label><label class='feld'>Notiz (Fahrzeug, Messpunkt, Einstellung)<input type='text' data-ob='notiz' maxlength='200' autocomplete='off'></label></div>" +
+    "<p><button type='button' class='btn klein' data-ob='speichern'>Bild speichern</button></p><div class='bild-liste' aria-live='polite'></div></div>";
+  function freigeben() { urls.forEach(function (u) { URL.revokeObjectURL(u); }); urls = []; }
+  function laden() {
+    OsziDB.liste(thema).then(function (liste) {
+      freigeben();
+      $(".bild-liste", host).innerHTML = liste.length ? liste.map(function (b) {
+        var u = URL.createObjectURL(b.blob); urls.push(u);
+        return "<figure><img src='" + u + "' alt='" + esc(b.notiz || b.name) + "'><figcaption class='klein'>" + esc(b.notiz || b.name) + "<br>" + esc(new Date(b.datum).toLocaleDateString("de-AT")) +
+          " <button type='button' class='btn klein sekundaer' data-weg='" + b.id + "'>Löschen</button></figcaption></figure>"; }).join("") : "<p class='klein'>Noch keine eigenen Bilder gespeichert.</p>";
+    }).catch(function (e) { $(".bild-liste", host).innerHTML = "<p class='klein'>Bildspeicher nicht verfügbar: " + esc(e.message || String(e)) + "</p>"; });
+  }
+  host.addEventListener("click", function (ev) {
+    if (ev.target.closest("[data-ob='speichern']")) {
+      var f = $("[data-ob='datei']", host).files[0];
+      if (!f) { toast("Bitte zuerst ein Bild wählen."); return; }
+      if (!/^image\//.test(f.type)) { toast("Nur Bilddateien."); return; }
+      if (f.size > 8 * 1024 * 1024) { toast("Bild zu groß (höchstens 8 MB)."); return; }
+      OsziDB.neu({ thema: thema, name: f.name, notiz: $("[data-ob='notiz']", host).value.trim(), datum: new Date().toISOString(), blob: f })
+        .then(function () { $("[data-ob='datei']", host).value = ""; $("[data-ob='notiz']", host).value = ""; toast("Bild gespeichert."); laden(); })
+        .catch(function (e) { toast("Speichern fehlgeschlagen: " + (e && e.message || e)); });
+      return;
+    }
+    var w = ev.target.closest("[data-weg]");
+    if (w && confirm("Dieses Bild löschen?")) OsziDB.weg(+w.dataset.weg).then(laden);
+  });
+  laden();
+  return { zerstoeren: freigeben };
+}
+var LABORE = { sensoren: SensorLabor, pwm: PwmLabor, can: CanLabor, lin: LinLabor, flexray: FlexrayLabor, busvergleich: BusVergleichLabor };
+var LABOR_INTRO = {
+  sensoren: "Sensorsignale und Kennlinien – schematische Rechenmodelle, Werte sind Rechenbeispiele.",
+  pwm: "PWM-Ansteuerung eines Aktors – Rechenmodell mit ohmscher Last.",
+  can: "CAN-Datenrahmen bitgenau: Identifier, Steuerbits, Daten, CRC-15 und Bitstuffing werden wirklich berechnet. Pegel sind Nennwerte.",
+  lin: "LIN-Rahmen bitgenau mit PID-Paritätsbits und Prüfsumme; Spannungspegel schematisch.",
+  flexray: "FlexRay-Kommunikationszyklus schematisch: statisches Segment, dynamisches Segment mit Minislots, Symbolfenster, NIT.",
+  busvergleich: "CAN klassisch, CAN FD, CAN XL, FlexRay und Automotive Ethernet im Vergleich – alle Zahlen aus den Fachwerten."
+};
+
 /** Signalfall (Sensoren, PWM): Messbild deuten, Befund wählen */
 function seiteSignalFall(t, f) {
   setzeTitel("Fall: " + f.titel);
@@ -2785,7 +3598,7 @@ function seiteSignalFall(t, f) {
     "<div class='antwort'><label class='feld'>Deine Diagnose <select id='antwort'><option value=''>– wählen –</option>" +
     f.antworten.map(function (a) { return "<option value='" + esc(a.id) + "'>" + esc(a.text) + "</option>"; }).join("") +
     "</select></label><button type='button' class='btn' id='pruefen'>Antwort prüfen</button></div><div id='rueck' aria-live='polite'></div>";
-  aktivesLabor = (t.animation === "pwm" ? PwmLabor : SensorLabor)($(".labor-host", app), { fall: f });
+  aktivesLabor = f.setup && f.setup.ohneLabor ? { zerstoeren: function () {}, aufdecken: function () {} } : LABORE[t.animation]($(".labor-host", app), { fall: f });
   $("#pruefen").addEventListener("click", function () {
     var a = $("#antwort").value;
     if (!a) { toast("Bitte eine Diagnose wählen."); return; }
@@ -2843,9 +3656,13 @@ function seiteThema(id, teil) {
     inhalt.innerHTML = "<p class='klein'>Drehstrom und B6-Gleichrichter – idealisiertes Rechenmodell ohne Batterie und Last. Werte in Vielfachen des Scheitelwerts Û einer Phasenspannung. Leitende Dioden und Wicklungen leuchten gelb.</p><div class='labor-host'></div>";
     aktivesLabor = GeneratorLabor($(".labor-host", inhalt));
     markiereGelesen(t.id, "animation");
-  } else if (teil === "animation" && (t.animation === "sensoren" || t.animation === "pwm")) {
-    inhalt.innerHTML = "<p class='klein'>" + (t.animation === "pwm" ? "PWM-Ansteuerung eines Aktors – Rechenmodell mit ohmscher Last." : "Sensorsignale und Kennlinien – schematische Rechenmodelle, Werte sind Rechenbeispiele.") + "</p><div class='labor-host'></div>";
-    aktivesLabor = (t.animation === "pwm" ? PwmLabor : SensorLabor)($(".labor-host", inhalt));
+  } else if (teil === "animation" && LABORE[t.animation]) {
+    inhalt.innerHTML = "<p class='klein'>" + esc(LABOR_INTRO[t.animation]) + "</p><div class='labor-host'></div>" + (t.osziBilder ? "<div class='zusatz-host'></div>" : "");
+    var labA = LABORE[t.animation]($(".labor-host", inhalt));
+    if (t.osziBilder) {
+      var ob = OsziBilder($(".zusatz-host", inhalt), t.id);
+      aktivesLabor = { zerstoeren: function () { labA.zerstoeren(); ob.zerstoeren(); } };
+    } else aktivesLabor = labA;
     markiereGelesen(t.id, "animation");
   } else if (teil === "animation") {
     inhalt.innerHTML = "<p class='klein'>" + esc(net.titel) + " – Gleichstrom, eingeschwungener Zustand. Alle Bauteilwerte sind Rechenbeispiele.</p><div class='labor-host'></div>" +
@@ -2947,7 +3764,7 @@ function quelleHTML(q) {
 }
 function seiteFakten() {
   setzeTitel("Fachwerte & Quellen");
-  var GRUPPEN = [["hv", "Hochvolt (UN R100)"], ["ove", "Österreich: OVE-Richtlinie R 19"], ["can", "CAN"], ["lin", "LIN"], ["flexray", "FlexRay"],
+  var GRUPPEN = [["hv", "Hochvolt (UN R100)"], ["ove", "Österreich: OVE-Richtlinie R 19"], ["can", "CAN"], ["lin", "LIN"], ["flexray", "FlexRay"], ["eth", "Automotive Ethernet"],
                  ["klemmen", "Klemmenbezeichnungen (DIN 72552)"], ["generator", "Generator"], ["motor", "Elektromotoren, Starter"], ["sensor", "Sensoren"], ["aktor", "Aktoren (PWM)"], ["diode", "Diode und Freilaufdiode"], ["messgeraet", "Messgerät"], ["physik", "Physik"]];
   var h = "<nav class='brot'><a href='#/'>Themen</a> › Fachwerte</nav><h2>Fachwerte & Quellen</h2>" +
     "<p>Stand: " + esc(F.meta.stand) + ", geprüft am " + esc(F.meta.geprueft) + ". Alle Zahlenwerte der App kommen aus dieser Tabelle oder sind als Rechenbeispiel gekennzeichnet.</p>" +

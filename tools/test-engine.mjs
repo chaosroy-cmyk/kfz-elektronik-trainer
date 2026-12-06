@@ -1074,3 +1074,98 @@ test("Meisterprüfung: Bereiche, Module und Fachwerte vollständig", () => {
   assert.equal(K.meisterBereichVon("can").id, "elektronik"); assert.equal(K.meisterBereichVon("hv-isolation").id, "elektrik"); assert.equal(K.meisterBereichVon("gibtsnicht"), null);
   assert.throws(() => { "use strict"; K.MEISTER_BEREICHE[0].themen.push("x"); });
 });
+
+/* ---------------- Paket 9: Beleuchtung, Blinker, Scheinwerfer, Anhängersteckdose ---------------- */
+const fall9 = id => Object.values(K.SIGNAL_FAELLE).flat().concat(Object.values(K.VERSTAENDNIS).flat()).find(f => f.id === id);
+test("Blinker: Frequenz 60–120 pro Minute, Ansprechzeiten 1 s / 1,5 s (UN R48 6.5.9)", () => {
+  const L = K.FACTS.licht;
+  assert.equal(L.blinkFrequenz.min, 60); assert.equal(L.blinkFrequenz.max, 120); assert.equal(L.blinkZeiten.ein, 1); assert.equal(L.blinkZeiten.aus, 1.5);
+  nah(K.blinkBewertung(0.8).proMin, 75, 1e-9);
+  assert.ok(K.blinkBewertung(1.0).frequenzOk && K.blinkBewertung(0.5).frequenzOk, "Grenzen 60 und 120 zulässig");
+  assert.ok(!K.blinkBewertung(1.05).frequenzOk && !K.blinkBewertung(0.45).frequenzOk);
+  assert.equal(K.blinkBewertung(0.8, null, null).einOk, null, "nicht bewertet = null, nicht false");
+  const c = { periode: 0.8, verzug: 0.2 };
+  assert.ok(!K.blinkHell(c, 0.1) && K.blinkHell(c, 0.25) && !K.blinkHell(c, 0.65) && K.blinkHell(c, 1.05));
+  nah(K.blinkErstesAus(c), 0.6, 1e-9);
+});
+test("Blinker-Fälle passen zum Modell", () => {
+  const b = id => { const s = fall9(id).setup; return K.blinkBewertung(s.periode, s.verzug, K.blinkErstesAus(s)); };
+  let r = b("bl-1"); assert.ok(r.frequenzOk && r.einOk && r.ausOk); nah(r.proMin, 75, 1e-9);
+  r = b("bl-2"); nah(r.proMin, 150, 1e-9); assert.ok(!r.frequenzOk); assert.deepEqual(Array.from(fall9("bl-2").setup.dunkel), ["HL"]);
+  nah(60 / (fall9("bl-2").setup.periode * K.LICHT_MODELL.ausfallFaktor), 75, 1e-9, "doppelte Frequenz gegenüber der intakten Seite");
+  r = b("bl-3"); assert.ok(!r.frequenzOk && r.proMin < 60); nah(r.proMin, 48, 1e-9);
+  r = b("bl-4"); assert.ok(r.frequenzOk && r.einOk === false && r.ausOk === false);
+  r = b("bl-6"); assert.ok(r.frequenzOk && r.einOk && r.ausOk); assert.equal(fall9("bl-6").setup.seite, "warn");
+  const s7 = fall9("bl-7").setup; r = b("bl-7"); assert.ok(r.frequenzOk && r.einOk && r.ausOk, "nur die Synchronität ist falsch");
+  nah(s7.versatz.HL, s7.periode / 2, 1e-9, "hinten genau gegenphasig");
+});
+test("Scheinwerfer: Neigung aus Absenkung, Bereiche je Anbauhöhe (UN R48 6.2.6.1)", () => {
+  nah(K.neigungAusAbsenkung(12, 10), -1.2, 1e-12); nah(K.absenkungAusNeigung(-1.5, 10), 15, 1e-12);
+  const N = K.FACTS.licht.neigung;
+  assert.equal(K.neigungBereich(0.79), N[0]); assert.equal(K.neigungBereich(0.8), N[1]); assert.equal(K.neigungBereich(1.0), N[1]); assert.equal(K.neigungBereich(1.01), N[2]);
+  for (const b of N) for (const v of b.varianten) {
+    assert.ok(v.grenz[0] > v.grenz[1] && v.grund[0] > v.grund[1], b.id + ": obere Grenze zuerst");
+    assert.ok(v.grund[0] <= v.grenz[0] && v.grund[1] >= v.grenz[1], b.id + ": Grundeinstellung innerhalb der Grenzwerte");
+  }
+  assert.equal(K.neigungBewertung(0.65, -0.5).urteil, "grenz", "Grenzwert selbst zulässig");
+  assert.equal(K.neigungBewertung(0.65, -0.4).urteil, "zuHoch"); assert.equal(K.neigungBewertung(0.65, -2.6).urteil, "zuTief");
+  assert.equal(K.neigungBewertung(1.2, -1.5).urteil, "grund");
+});
+test("Scheinwerfer-Fälle passen zum Modell", () => {
+  for (const f of K.SIGNAL_FAELLE.scheinwerfer) {
+    if (f.setup.ohneLabor) continue;
+    const u = K.neigungBewertung(f.setup.h, K.neigungAusAbsenkung(f.setup.cm, K.LICHT_MODELL.abstand), 0).urteil;
+    if (f.id === "sw-6") { assert.equal(u, "grenz"); assert.equal(K.neigungBewertung(f.setup.h, -0.8, 1).urteil, "zuHoch", "zweites Wertepaar"); continue; }
+    assert.equal(u, f.loesung, f.id);
+  }
+  nah(55 / 13.2, 4.1667, 1e-3, "H7 bei Prüfspannung");
+  assert.ok(Math.abs(55 / 12 - 4.6) < 0.05, "Distraktor mit 12 V");
+});
+test("Anhängersteckdose: Belegung, Massen, Messwerte und Fälle", () => {
+  const P = K.FACTS.anhaenger.pins, U = K.LICHT_MODELL.ub;
+  assert.equal(P.length, 13); P.forEach((p, i) => assert.equal(p.pin, i + 1));
+  gleich(P.filter(p => p.art === "masse").map(p => p.pin), [3, 11, 13]);
+  for (const f of K.ANH_FUNKTIONEN) for (const p of f.pins) assert.ok(["licht", "plus"].includes(P[p - 1].art), f.id + ": Pin " + p);
+  assert.equal(K.anhMassePin(9), 13); assert.equal(K.anhMassePin(10), 11); assert.equal(K.anhMassePin(6), 3);
+  const m = (id, bezug) => { const s = fall9(id).setup; return K.anhMessung(Array.from(s.aktiv), s.fehler, bezug); };
+  let r = m("an-1", "pin"); assert.equal(r[4], U); assert.equal(r[1], 0);
+  r = m("an-2", "pin"); assert.equal(r[6], 0); assert.equal(r[9], U);
+  r = m("an-3", "pin"); assert.equal(r[1], null); assert.equal(r[5], null); assert.equal(r[9], U, "Pin 9 hat eigene Masse");
+  r = m("an-3", "fahrzeug"); assert.equal(r[1], U); assert.equal(r[7], U);
+  r = m("an-4", "pin"); assert.equal(r[10], null); r = m("an-4", "fahrzeug"); assert.equal(r[10], U);
+  r = m("an-6", "pin"); assert.equal(r[7], U); assert.equal(r[5], U);
+  r = m("an-7", "pin"); assert.deepEqual(Object.keys(r).filter(k => r[k] !== 0).map(Number), [9]);
+  assert.ok(!(12 in r) && !(3 in r), "Massepins und Pin 12 liefern keinen Spannungswert");
+});
+test("Beleuchtung: Netzfälle zeigen das beschriebene Fehlerbild", () => {
+  const N = K.NETZE.beleuchtung, f = id => K.loese(N, fallZustand(N, fallVon(N, id)));
+  const zn = K.neuerZustand(N); K.setzeStellung(N, zn, "lenk", 1); const n = K.loese(N, zn);
+  for (const l of ["E1", "E2", "E3", "E4", "H1"]) assert.ok(n.U[l] > 11, "normal: " + l + " leuchtet");
+  const za = K.neuerZustand(N); K.setzeStellung(N, za, "licht", 0); K.setzeStellung(N, za, "lenk", 1);
+  assert.ok(K.loese(N, za).I.E3 < 1e-3, "Fernlicht nur mit Lichtschalter (6.1.7.1)");
+  let r = f("bel-1"); assert.ok(r.U.E2 < 0.1 && r.U.E1 > 11 && r.V.A2 < 0.1 && r.V.B2 > 11);
+  r = f("bel-2"); assert.ok(r.V.E1M > 2 && r.U.E1 < r.U.E2 - 2, "Spannungsfall an der Masse");
+  r = f("bel-3"); assert.ok(r.V.R86 > 11 && r.V.R85 > 11 && r.U.E3 < 0.1 && r.U.H1 < 0.1);
+  r = f("bel-4"); assert.ok(r.I.E4 < 1e-3 && r.U.H1 > 11 && r.U.E3 > 11 && r.V.A4L > 11 && r.V.E4M < 0.1);
+  r = f("bel-5"); assert.ok(["E1", "E2", "E3", "E4"].every(l => r.U[l] < 0.1) && r.V.J > 12);
+  r = f("bel-6"); assert.ok(r.U.E3 > 11 && r.U.H1 > 11 && Math.abs(r.V.R86 - r.V.R85) < 0.01);
+  const z7 = fallZustand(N, fallVon(N, "bel-7")); r = K.loese(N, z7); assert.ok(z7.sicherungDefekt.F1 && r.U.E1 < 0.1 && r.U.E2 > 11);
+});
+test("Verständnisfragen und alle Fälle: Format, Lösung, eindeutige IDs", () => {
+  const ids = new Set(), add = id => { assert.ok(!ids.has(id), "doppelt: " + id); ids.add(id); };
+  Object.values(K.NETZE).forEach(n => (n.faelle || []).forEach(f => add(f.id)));
+  Object.values(K.SIGNAL_FAELLE).flat().forEach(f => add(f.id));
+  K.GEN_FAELLE.forEach(f => add(f.id));
+  for (const [thema, liste] of Object.entries(K.VERSTAENDNIS)) {
+    assert.ok(K.NETZE[thema] || K.SIGNAL_FAELLE[thema] || thema === "generator", "Thema unbekannt: " + thema);
+    for (const f of liste) {
+      add(f.id);
+      assert.ok(f.setup.ohneLabor && f.fehler === null, f.id + ": ohne Labor");
+      assert.ok(f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung fehlt in Antworten");
+      assert.equal(new Set(f.antworten.map(a => a.id)).size, f.antworten.length, f.id);
+      assert.ok(f.titel && f.symptom && f.erklaerung.length > 40, f.id);
+    }
+  }
+  for (const t of ["blinker", "scheinwerfer", "anhaenger"]) assert.ok(K.SIGNAL_FAELLE[t].length >= 6, t + ": mindestens 6 Fälle");
+  assert.ok(K.NETZE.beleuchtung.faelle.length + K.VERSTAENDNIS.beleuchtung.length >= 6);
+});

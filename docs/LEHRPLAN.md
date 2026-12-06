@@ -30,7 +30,7 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ geplant (Paket in Klammern)
 | Grundkenntnisse der berufsspezifischen Elektrik und Elektronik | Grundstromkreis, Reihen-/Parallelschaltung, Diode, Relais | ✅ |
 | | Kondensator, Spule/Induktion, Transistor/MOSFET (NPN, PNP, N- und P-Kanal, Low-/High-Side), Z-Diode/LED | ✅ (P8) |
 | Lesen von Schaltplänen und Anschlussplänen | Klemmenbezeichnungen | 🟡 |
-| | Schaltplan lesen (Symbole, Strompfade, Stromlaufplan nach Strompfaden) | ⬜ (P9, von P8 verschoben) |
+| | Schaltplan lesen (Symbole, Strompfade, Stromlaufplan nach Strompfaden) | 🟡 (P9: Stromlaufplan in aufgelöster Darstellung am Beispiel Beleuchtung ✅; Schaltzeichen nach Norm offen, Normtext nicht eingesehen) |
 | Messen berufsspezifischer Größen mit elektrischen und elektronischen Mess- und Prüfgeräten | Multimeter in allen Netzlisten-Laboren, Oszillogramme bei Sensoren, Generator und Bussen | 🟡 |
 | | Ruhestrommessung, Spannungsfallmessung | ✅ (P7) |
 | | Oszilloskop-Grundlagen (Zeitbasis, Trigger, Kopplung, Tastkopf) | ✅ (P8) |
@@ -39,7 +39,7 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ geplant (Paket in Klammern)
 | | Starterbatterie (Ruhespannung, Ladezustand, Batteriesensor) | ✅ (P7) |
 | Verbraucher, Bordnetz | Startsystem, Elektromotoren | ✅ |
 | | Leitungen (Querschnitt, Spannungsfall), Sicherungen | ✅ (P7) |
-| Beleuchtung, Leuchtmittel | Halogen/Xenon/LED, Scheinwerfereinstellung, Leuchtweitenregelung, Blinker, Anhängersteckdose | ⬜ (P9) |
+| Beleuchtung, Leuchtmittel | Halogen/Xenon/LED, Scheinwerfereinstellung, Leuchtweitenregelung, Blinker, Anhängersteckdose | 🟡 (P9: Scheinwerfereinstellung, Leuchtweitenregelung, Blinker, Anhängersteckdose, Halogen-Datenblatt ✅; Xenon und LED-Scheinwerfer offen) |
 | Zündanlagen | Zündspule, Zündzeitpunkt, Zündoszillogramm | ⬜ (P10) |
 | Kraftstoff-, Gemischaufbereitungs-, Einspritz- und Abgasanlagen (elektrischer Teil) | Sensoren (NTC, Hall, Induktivgeber, Lambdasonde), PWM-Aktoren | 🟡 |
 | | Einspritzventile, Luftmasse/Saugrohrdruck, Klopfsensor, E-Gas, Glühanlage | ⬜ (P10) |
@@ -78,7 +78,7 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ geplant (Paket in Klammern)
 |---|---|
 | Kraftfahrzeugtechnik – Kraftfahrzeugelektrik und -elektronik, Diagnose | Themen, Trainingsfälle, Prüfungsmodus |
 | Angewandte Mathematik – Berechnungen zu elektrischen und elektronischen Schaltungen | Netzlisten-Labore rechnen U, I, R, P; Rechentraining mit eigener Eingabe ✅ (P8) |
-| Fachzeichnen – elektrische Schaltskizze | ⬜ Schaltplan lesen (P9) |
+| Fachzeichnen – elektrische Schaltskizze | 🟡 Schaltplan lesen (P9 ✅); selbst zeichnen und Schaltzeichen nach Norm offen |
 
 ## Pakete
 
@@ -90,7 +90,7 @@ Cache-Version.
 |---|---|---|
 | P7 ✅ | Starterbatterie, Ruhestrommessung, Spannungsfallmessung, Leitungen und Sicherungen | Bordnetz und Messen |
 | P8 ✅ | Kondensator, Spule, Transistor/MOSFET, Z-Diode/LED, Oszilloskop-Grundlagen, Rechentraining | Grundlagen |
-| P9 | Schaltplan lesen (Schaltzeichen, Stromlaufplan in aufgelöster Darstellung) am Beispiel Beleuchtung; Leuchtmittel, Scheinwerfer und Leuchtweitenregelung, Blinker, Anhängersteckdose | Grundlagen / Beleuchtung |
+| P9 ✅ | Schaltplan lesen (Schaltzeichen, Stromlaufplan in aufgelöster Darstellung) am Beispiel Beleuchtung; Leuchtmittel, Scheinwerfer und Leuchtweitenregelung, Blinker, Anhängersteckdose | Grundlagen / Beleuchtung |
 | P10 | Zündanlage, Einspritzventile, Motorsensoren, E-Gas, Glühanlage, OBD und Fehlerspeicher | Motormanagement |
 | P11 | Raddrehzahlsensoren ABS/ESP, Airbag, Reifendruckkontrolle, EPS, elektrische Parkbremse, Fahrerassistenz | Sicherheitselektronik |
 | P12 | Zentralverriegelung, Einklemmschutz, Klima/Heizung, Sitzheizung, Wegfahrsperre/DWA, Infotainment, Gateway | Komfort- und Systemelektronik |

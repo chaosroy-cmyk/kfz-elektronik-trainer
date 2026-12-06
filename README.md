@@ -239,7 +239,24 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   Kopplung und Tastkopffaktor). AC-Kopplung zieht den Mittelwert ab (ohne Einschwingen). Tastkopf teilt durch 1 oder 10,
   das Oszilloskop multipliziert mit dem eingestellten Faktor; ohne Trigger läuft das Bild durch.
 - **Rechentraining**: neun Aufgabentypen, mit Startwert reproduzierbar (`rechenAufgabe(typ, seed)`), Toleranz 2 %.
-- **Schaltplan lesen** ist auf Paket 9 verschoben (siehe Lehrplan-Abgleich).
+- **Schaltplan lesen** folgt in Paket 9 (unten).
+
+## Beleuchtung und Signale Paket 9 (Rechenbeispiele, schematisch)
+
+- **Schaltplan lesen: Beleuchtung**: Netzliste in aufgelöster Darstellung mit Lichtschalter (Kl. 30 → 56), Abblendlicht an
+  Kl. 56b, Fernlicht über Relais (Spule hinter dem Lichtschalter, Laststrom direkt von Kl. 30, Kl. 56a) und
+  Einschaltkontrollleuchte. Lampen 12 V/55 W, Sicherungen 10 A (Rechenbeispiele). 7 Messfälle, 6 Verständnisfragen.
+  Schaltzeichen-Normen und Kennbuchstaben (DIN EN IEC 81346) wurden nicht eingesehen, deshalb gibt es keine Tabelle dazu.
+- **Blinker**: Zeitdiagramm mit Hellphase = halbe Periode (Modellannahme). Bewertung nach UN-Regelung Nr. 48 Abs. 6.5.9:
+  90 ± 30 Perioden pro Minute, Aufleuchten ≤ 1 s, erstes Erlöschen ≤ 1,5 s, synchron je Seite (6.5.7). Ausfallanzeige
+  durch doppelte Frequenz als häufige Ausführung (HELLA, Sekundärquelle).
+- **Scheinwerfer**: Neigung = −Absenkung / Abstand (1 cm je m = 1 %), Grenzwerte und Grundeinstellung je Anbauhöhe nach
+  UN R48 Abs. 6.2.6.1.2. Für 0,8 m ≤ h ≤ 1,0 m (Anhang 6 Abs. 1.3.2) sind beide Wertepaare des Herstellers wählbar.
+  Leuchtmittel-Beispiel H7 aus dem OSRAM-Datenblatt (55 W bei 13,2 V Prüfspannung), 2000-lm-Grenze nach 6.2.9.
+- **Anhängersteckdose**: Belegung 13-polig nach ISO 11446 (Sekundärquelle Wikipedia, Normtext nicht eingesehen).
+  Messung mit hochohmigem Messgerät gegen den zugehörigen Massepin oder gegen Fahrzeugmasse; ist der Massepin offen,
+  zeigt das Labor „kein definierter Wert“ statt einer erfundenen Zahl. Wann Pin 10 geschaltet ist, legt der Hersteller fest.
+- **Verständnisfragen**: Fälle mit Antwortliste lassen sich jetzt auch an Netz- und Generatorthemen hängen (`VERSTAENDNIS`).
 
 ## Stand der Arbeitspakete
 
@@ -257,9 +274,11 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - [x] **Paket 6** Lernsystem: Lernkartei (Spaced Repetition), Prüfungsmodus mit Zeitlimit, Auswertung nach Themengebiet
 - [x] **Paket 7** Bordnetz und Messen: Starterbatterie, Ruhestrommessung, Spannungsfallmessung, Leitungen und Sicherungen
 - [x] **Paket 8** Grundlagen: Kondensator, Spule, Transistor/MOSFET, LED/Z-Diode, Oszilloskop-Grundlagen, Rechentraining
+- [x] **Paket 9** Beleuchtung und Signale: Schaltplan lesen am Beispiel Beleuchtung, Blinker, Scheinwerfereinstellung und
+      Leuchtweite, Anhängersteckdose; Verständnisfragen auch für Netzthemen
 - [x] **Paket M0** Umbau zur Meister-App: Gliederung nach den 8 Qualifikationsbereichen, Seite „Meister“ mit Modulen,
       Anrechnung und Notenrechner nach § 19
-- [ ] **Pakete 9–13 und M1–M8** Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
+- [ ] **Pakete 10–13 und M1–M8** Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
       (die frühere Trainer-`index.html` mit 14 Fällen ist nicht mehr vorhanden; die Inhalte entstehen neu)
 
 ## Offene Punkte (TODO-PRUEFEN)
@@ -270,5 +289,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   „Hochvolt: Freischalten“ (Aufbau) mit sichtbarem TODO-PRÜFEN.
 - Reihenfolge der HV-Schütze und Vorladeschwellen: herstellerabhängig.
 - Generator: Grenzwert der Restwelligkeit herstellerabhängig.
+- Anhängersteckdose Pin 12: Die Sekundärquelle nennt Anhängererkennung, vor 2012 so vergeben; ältere Fahrzeuge können
+  ihn anders nutzen. Normtext ISO 11446-1:2012 prüfen.
 
 Deploy: siehe [DEPLOY.md](DEPLOY.md).

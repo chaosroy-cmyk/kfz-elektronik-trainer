@@ -71,7 +71,7 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ fehlt
 | 7 KFZ-Elektronik | eCall, Schnittstellen und PIN-Belegung von Steuergeräten, OBD-Diagnose, Protokolle, Telematik, Komfortsysteme (Keyless, Klima …), Codierung, ADAS (ABS, ESP, Airbag, Spurwechsel …) | 🟡 Bussysteme, Sensoren/Aktoren ✅; OBD, Komfort, ADAS ⬜ |
 | 8 Sicherheit, Gesundheit, Umwelt | ASchG, Unfallverhütung, AUVA, Arbeitsplatzevaluierung, Betriebsmittel (HV, Klimagase, Gas), betriebsanlagenrechtliche Maßnahmen (z. B. Feuerlöscher, Fluchtwege), AWG, Altfahrzeugverordnung, Ölabscheider, Altstoffe | ⬜ |
 | Modul 3 Rechnen/Kalkulation | Angewandte Mathematik, Fachkalkulation, Schadenskalkulation | 🟡 Rechentraining Elektrik ✅; Kalkulation ⬜ |
-| Modul 3 Zeichnen | Schaltpläne, Planskizzen für Umbauten | ⬜ (P9 Schaltplan lesen) |
+| Modul 3 Zeichnen | Schaltpläne, Planskizzen für Umbauten | 🟡 Schaltplan lesen (P9) ✅; Zeichnen und Planskizzen ⬜ |
 | Modul 2 Fachgespräch | Mündliche Prüfung mit 10–18 Lernergebnissen | ⬜ |
 
 **Fazit:** Die App deckt heute vor allem Bereich 5 und Teile von 7 ab. Für die Meisterprüfung fehlen die mechanischen
@@ -85,7 +85,7 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 | Paket | Inhalt | Prüfungsbezug |
 |---|---|---|
 | M0 ✅ | Umbau: Gliederung nach den 8 Bereichen und Modulen, Seite „Meister“ mit Anrechnung, Notenrechner nach § 19 | alle |
-| P9 | Schaltplan lesen am Beispiel Beleuchtung | Modul 3 Zeichnen, Bereich 5 |
+| P9 ✅ | Schaltplan lesen am Beispiel Beleuchtung, Blinker, Scheinwerfer, Anhängersteckdose | Modul 3 Zeichnen, Bereich 5 |
 | M1 | Service und Inspektion, Kostenvoranschlag, Fach- und Schadenskalkulation, Versicherung | Bereich 1, Modul 3 |
 | M2 | Fahrwerk: Bremsen, Lenkung und Geometrie, Reifen/Felgen/RDKS, § 57a | Bereiche 4 und 6 |
 | M3 | Antriebsstrang: Kupplung, Getriebe, Antriebswellen, Differenzial | Bereich 4 |

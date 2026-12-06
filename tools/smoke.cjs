@@ -493,11 +493,81 @@ server.listen(0, "127.0.0.1", async () => {
       }
     }
     await p.setViewportSize({ width: 400, height: 860 });
+    // Paket 9: Beleuchtung und Signale
+    const P9 = { beleuchtung: "Schaltplan lesen", blinker: "Blinker", scheinwerfer: "Scheinwerfer", anhaenger: "Anhängersteckdose" };
+    for (const id of Object.keys(P9)) for (const teil of ["funktion", "aufbau", "fehler"]) {
+      await p.goto(base + "index.html#/thema/" + id + "/" + teil);
+      await p.waitForFunction(t => document.querySelector(".brot") && document.querySelector(".brot").textContent.includes(t), P9[id]);
+      pruefe(!/undefined|NaN/.test(await txt("main")), "Paket 9: " + id + "/" + teil + " ohne undefined/NaN");
+    }
+    await p.goto(base + "index.html#/thema/beleuchtung/training"); await p.waitForSelector(".karten");
+    pruefe((await p.$$(".tabinhalt .karte")).length === 13, "Beleuchtung: 7 Messfälle und 6 Verständnisfragen");
+    await p.goto(base + "index.html#/thema/beleuchtung/animation"); await p.waitForSelector("main .labor svg");
+    pruefe(/Lichtschalter/.test(await txt("main")) && /Lenkstockschalter/.test(await txt("main")), "Beleuchtung: Labor mit Licht- und Lenkstockschalter");
+    await shot("beleuchtung.png");
+    await p.goto(base + "index.html#/fall/lv-1"); await p.waitForSelector("#antwort");
+    pruefe(!(await p.$(".labor-host .labor")) && /Kl\. 56b/.test(await txt("#antwort")), "Verständnisfrage im Netzthema: ohne Labor, eigene Antworten");
+    await p.selectOption("#antwort", "56b"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && /Zur Fallübersicht/.test(await txt("#rueck")), "Verständnisfrage gelöst");
+    await p.goto(base + "index.html#/fall/bel-7"); await p.waitForSelector("main .labor svg");
+    pruefe(/Fehlerhaftes Element/.test(await txt(".antwort")), "Messfall Beleuchtung bleibt Netzfall");
+    // Blinker
+    await p.goto(base + "index.html#/thema/blinker/animation"); await p.waitForSelector(".bl-diagramm rect.bl-hell");
+    pruefe(/75 Perioden pro Minute/.test(await txt(".bl-befund")) && (await p.$$(".bl-diagramm rect.bl-hell")).length > 10, "Blinker: 0,8 s → 75 pro Minute, Zeitdiagramm");
+    await p.click("[data-bl='ausfall']");
+    pruefe(/150 Perioden pro Minute/.test(await txt(".bl-befund")) && /dunkel/.test(await txt(".bl-diagramm")), "Blinker: Lampenausfall verdoppelt die Frequenz");
+    await p.click("[data-bl='ausfall']"); await p.click("[data-bl='versatz']");
+    pruefe(/nicht synchron/.test(await txt(".bl-befund")), "Blinker: versetzte Leuchte wird erkannt");
+    await shot("blinker.png");
+    await p.goto(base + "index.html#/fall/bl-4"); await p.waitForSelector(".bl-diagramm rect.bl-hell");
+    pruefe(!/Perioden pro Minute/.test(await txt(".bl-befund")), "Blinker-Fall: Bewertung verdeckt");
+    await p.selectOption("#antwort", "spaet"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && /1,2 s/.test(await txt(".bl-befund")), "Blinker-Fall gelöst, Ansprechzeit aufgedeckt");
+    // Scheinwerfer
+    await p.goto(base + "index.html#/thema/scheinwerfer/animation"); await p.waitForSelector(".sw-befund b");
+    pruefe(/−1,2 %/.test(await txt(".sw-befund")) && /Grundeinstellung/.test(await txt(".sw-befund")) && !!(await p.$(".sw-grund")), "Scheinwerfer: 12 cm auf 10 m = −1,2 %, Grundeinstellung");
+    await setzeRange("[data-sw='cm']", 3);
+    pruefe(/zu hoch/.test(await txt(".sw-befund")), "Scheinwerfer: 3 cm ist zu hoch");
+    await setzeRange("[data-sw='h']", 0.9);
+    pruefe(await p.$eval(".sw-var", e => !e.hidden), "Scheinwerfer: Herstellervariante bei 0,8–1,0 m wählbar");
+    await shot("scheinwerfer.png");
+    await p.goto(base + "index.html#/fall/sw-3"); await p.waitForSelector(".sw-befund p");
+    pruefe(!/%/.test(await txt(".sw-befund")) && !(await p.$(".sw-grund")), "Scheinwerfer-Fall: Neigung und Grenzwerte verdeckt");
+    await p.selectOption("#antwort", "grenz"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && /−2,2 %/.test(await txt(".sw-befund")), "Scheinwerfer-Fall gelöst, Neigung aufgedeckt");
+    // Anhängersteckdose
+    await p.goto(base + "index.html#/thema/anhaenger/animation"); await p.waitForSelector(".an-dose [data-pin]");
+    await p.click(".an-dose [data-pin='7']");
+    pruefe(/gegen Pin 3: 12,6/.test(await txt(".an-anzeige")), "Anhänger: Pin 7 bei Standlicht 12,6 V gegen Pin 3");
+    await p.click(".an-dose [data-pin='3']");
+    pruefe(/Massepin/.test(await txt(".an-anzeige")) && (await p.$$(".an-tab tbody tr")).length === 13, "Anhänger: Massepin und Belegungstabelle");
+    await shot("anhaenger.png");
+    await p.goto(base + "index.html#/fall/an-3"); await p.waitForSelector(".an-dose [data-pin]");
+    await p.click(".an-dose [data-pin='1']");
+    pruefe(/kein definierter Wert/.test(await txt(".an-anzeige")), "Anhänger-Fall: Masse offen → kein definierter Wert gegen Pin 3");
+    await p.click("[data-anb='fahrzeug']"); await p.click(".an-dose [data-pin='1']");
+    pruefe(/Fahrzeugmasse: 12,6/.test(await txt(".an-anzeige")), "Anhänger-Fall: gegen Fahrzeugmasse normal");
+    await p.selectOption("#antwort", "masse"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")), "Anhänger-Fall gelöst");
+    await p.goto(base + "index.html#/"); await p.waitForSelector(".karten");
+    pruefe(/Beleuchtung und Signale/.test(await txt("main")), "Startseite zeigt das Gebiet Beleuchtung und Signale");
+    await p.goto(base + "index.html#/fakten"); await p.waitForSelector(".fakt");
+    pruefe(/Beleuchtung und Lichtsignale \(UN R48\)/.test(await txt("main")) && /Anhängersteckdose 13-polig/.test(await txt("main")) && /Stromlaufplan/.test(await txt("main")), "Fachwerte-Seite zeigt Paket-9-Gruppen");
+    for (const w of [360, 390]) {
+      await p.setViewportSize({ width: w, height: 800 });
+      for (const r of ["thema/beleuchtung/animation", "thema/blinker/animation", "thema/scheinwerfer/animation", "thema/anhaenger/animation", "thema/beleuchtung/funktion", "thema/anhaenger/funktion", "thema/scheinwerfer/funktion", "fall/lv-2"]) {
+        await p.goto(base + "index.html#/" + r); await p.waitForSelector("main h2");
+        const sw = await p.evaluate(() => document.documentElement.scrollWidth);
+        pruefe(sw <= w, "Breite " + w + " px ohne Querscrollen: " + r + " (" + sw + ")");
+      }
+    }
+    await p.setViewportSize({ width: 400, height: 860 });
     // Paket 6: Lernsystem
     const loesung = id => p.evaluate(id => {
       const K = window.KERN;
       for (const n of Object.values(K.NETZE)) for (const f of (n.faelle || [])) if (f.id === id) return f.loesung;
       for (const l of Object.values(K.SIGNAL_FAELLE)) for (const f of l) if (f.id === id) return f.loesung;
+      for (const l of Object.values(K.VERSTAENDNIS)) for (const f of l) if (f.id === id) return f.loesung;
       const g = K.GEN_FAELLE.find(f => f.id === id); return g ? K.genFehler(g.fehler).kategorie : null;
     }, id);
     const falscheWahl = async () => {
@@ -541,7 +611,7 @@ server.listen(0, "127.0.0.1", async () => {
     const gaTabs = await p.$$(".ga-tab");
     const bZeilen = await gaTabs[0].$$("tbody tr"), lZeilen = await gaTabs[1].$$("tbody tr"), bTxt = await gaTabs[0].textContent(), lTxt = await gaTabs[1].textContent();
     pruefe(bZeilen.length === 8 && /5\. KFZ-Elektrik/.test(bTxt) && /noch keine Inhalte – geplant in Paket M1/.test(bTxt) && !/Ohne Zuordnung/.test(bTxt), "Auswertung nach den 8 Qualifikationsbereichen (leere sichtbar)");
-    pruefe(lZeilen.length === 7 && /KFZ-Elektronik: Bussysteme/.test(lTxt) && /KFZ-Elektrik: Hochvolt/.test(lTxt), "Auswertung nach 7 Lerngebieten");
+    pruefe(lZeilen.length === 8 && /KFZ-Elektronik: Bussysteme/.test(lTxt) && /KFZ-Elektrik: Hochvolt/.test(lTxt) && /KFZ-Elektrik: Beleuchtung und Signale/.test(lTxt), "Auswertung nach 8 Lerngebieten");
     pruefe(/Prüfungen/.test(await txt("main")) && /1 \/ 10/.test(await txt("main")), "Prüfungsverlauf auf der Fortschrittsseite");
     await shot("lernen-fortschritt.png");
     const norm = await p.evaluate(() => {

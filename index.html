@@ -86,15 +86,25 @@ h3{font-size:1.05rem;margin:1.4rem 0 .5rem;color:var(--akzent2)}
 .gen-schema .gen-d.leitet .d-dreieck{fill:var(--strom)}
 .gen-schema .rot line,.gen-schema .rot path,.gen-schema .rot rect{stroke:var(--fehler);stroke-dasharray:5 3}
 .gen-schema .rot .bruch{stroke-dasharray:none;stroke-width:3}
-.gen-osz .gen-kurve{fill:none;stroke-width:2}
-.gen-osz .gen-aus{stroke:var(--strom);stroke-width:2.5}
-.gen-osz .gen-achse{stroke:#5d6b78;stroke-width:1}
-.gen-osz .gen-raster{stroke:#2a3642;stroke-width:1;stroke-dasharray:3 4}
-.gen-osz .gen-cursor{stroke:#fff;stroke-width:1;opacity:.6}
+.lab-svg .gen-kurve{fill:none;stroke-width:2}
+.lab-svg .gen-aus{stroke:var(--strom);stroke-width:2.5}
+.lab-svg .gen-achse{stroke:#5d6b78;stroke-width:1}
+.lab-svg .gen-raster{stroke:#2a3642;stroke-width:1;stroke-dasharray:3 4}
+.lab-svg .gen-cursor{stroke:#fff;stroke-width:1;opacity:.6}
 .kl{white-space:nowrap;vertical-align:top}
 .lab-svg .rotor{pointer-events:none}
 .lab-svg .rotor-bogen{fill:none;stroke:var(--strom);stroke-width:2;stroke-dasharray:6 4}
 .lab-svg .rotor-pfeil{fill:var(--strom);stroke:none}
+.zusatz-host{margin-top:1.2rem}
+.labor h3{margin:.2rem 0}
+.zwei-sp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:.5rem;align-items:start}
+@media(max-width:520px){.zwei-sp{grid-template-columns:minmax(0,1fr)}.zwei-sp .lab-svg-wrap:first-child{max-width:160px;margin:0 auto}}
+.sen-scheibe{fill:#1a2632;stroke:#5d6b78;stroke-width:1.5}
+.sen-zahn{stroke:#c9d4df;stroke-width:3}
+.sen-geber{fill:var(--akzent);stroke:none}
+.sen-mess{fill:var(--steuer);stroke:#fff;stroke-width:1.5}
+.sen-wert{font-size:1.02rem;margin:.2rem 0}
+.pwm-lampe{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--strom);vertical-align:middle;box-shadow:0 0 10px var(--strom)}
 .lab-svg .lbl{fill:var(--text2);font:11px system-ui,sans-serif}
 .lab-svg .pol{fill:var(--text);font:700 13px system-ui,sans-serif}
 .lab-svg .kn-pkt{fill:#c9d4df}
@@ -228,6 +238,17 @@ var Q = {
   schritt: "Schrittmotoren in Kfz-Instrumenten (Forum, Sekundärquelle): https://www.mikrocontroller.net/topic/507333",
   emaschine: "ingenieur.de, PSM, ASM oder Reluktanzmotor: https://www.ingenieur.de/technik/fachbereiche/verkehr/pmsm-asm-oder-reluktanzmotor-welcher-e-antrieb-hat-die-nase-vorn/",
   asm: "Universität Rostock, Asynchronmaschinen: https://www.iee.uni-rostock.de/storages/uni-rostock/Alle_IEF/IEE/Teil_3_Asynchronmaschinen.pdf",
+  hellaNtc: "Hella Tech World, Checking the coolant temperature sensor: https://www.hella.com/techworld/uk/technical/sensors-and-actuators/test-coolant-temperature-sensor/",
+  hellaKw: "Hella Tech World, Crankshaft sensor: https://www.hella.com/techworld/uk/technical/sensors-and-actuators/crankshaft-sensor/ ; ältere Hella-TI (800–1200 Ω): https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_kurbelwellensensor1.pdf",
+  boschKw: "Bosch, Produktdatenblatt Kurbelwellen-Drehzahlsensor (Geberrad 60−2 Zähne): https://www.bosch-mobility.com/media/global/solutions/commercial-vehicles/powertrain-solutions/natural-gas/crankshaft-speed-sensor/produktdatenblatt_kurbelwellen-drehzahlsensor.pdf",
+  induktiv: "MOTORTECH Datenblatt Magnetic Pickup (Signal abhängig von Umfangsgeschwindigkeit, Zahnform und Abstand): https://www.motortech.de/fileadmin/user_upload/MOTORTECH-Technical-Data-Sheet-Magnetic-Pickup-66.60.001-5818-L-01.13.063-2024-A-DE.pdf",
+  hall: "Snap-on, Magneto-Resistive Sensor Technology (Stillstandserkennung aktiver Sensoren): https://www1.snapon.com/EN/US/Diagnostics/News-Center/Magneto-Resistive-Sensor-Technology",
+  lambdaLex: "Mein Autolexikon, Sprungsonde: https://www.mein-autolexikon.de/abgasanlage/sprungsonde.pdf",
+  boschLambda: "Bosch-Tipps „Lambdasonden richtig beurteilen und behandeln“ (LSF-4.2: 450 mV; Pumpstrom nur über OBD messbar): https://www.boschaftermarket.com/xrm/media/images/country_specific/de/news_downloads/23_8_bosch_sensoren/tipps_lambdasonden_beurteilen_und_behandeln.pdf ; Bosch Motorsport, Data Sheet LSU 4.9 (Pumpstrom fett negativ, 0 mA bei λ ≈ 1): https://www.bosch-motorsport.com/products/sensors/lambda/lambda-sensor-lsu-4-9/",
+  lambdaTemp: "Betriebstemperatur Sprungsonde, widersprüchliche Sekundärquellen (350 °C bzw. 500–800 °C): https://www.mein-autolexikon.de/lexikon/abgasanlage/lambdasonde.pdf ; https://kfz-dietrich.com/blog/lambdasonde-sprung-breitband-werkstatt-diagnose-tausch/",
+  pwm: "TU Berlin Projektlabor, Handout Pulsweitenmodulation (Mittelwert = Tastgrad × Spannung): https://service.projektlabor.tu-berlin.de/projekte/telelaser/ref/Handout_Pulsweitenmodulation_Liebig_2008_04_30.pdf ; Fluke, Tastgrad: https://fluke.com/de-de/mehr-erfahren/blog/elektrik/was-versteht-man-unter-dem-begriff-tastgrad",
+  pwmKfz: "kfz-dietrich, PWM-Aktor und Endstufe diagnostizieren: https://kfz-dietrich.com/blog/fahrzeugelektronik-pwm-aktor-endstufe-diagnose/",
+  teSpule: "TE Connectivity, Relaisspulenbeschaltung bei DC-Relais: https://www.te.com/de/products/relays-and-contactors/relays/intersection/relay-coil-suppression-dc-relays.html",
   fluke: "Fluke 83V/87V Spezifikation, Eingangsimpedanz V DC 10 MΩ (< 100 pF): https://my.fluke.com/en-us/article/KA-04308",
   iacs: "International Annealed Copper Standard, 100 % IACS = 58 MS/m bei 20 °C: https://en.wikipedia.org/wiki/International_Annealed_Copper_Standard"
 };
@@ -379,12 +400,52 @@ var FACTS = deepFreeze({
     reihenschluss: { text: "sehr hohe Drehzahl im Leerlauf", t: "Reihenschlussmotor (klassischer Starter) unbelastet", s: "sekundaer", q: Q.starter },
     starterAufbau: { text: "Magnetschalter, Elektromotor, Einspurgetriebe; teils Dauermagnete und Planetengetriebe (Vorgelege)", t: "Aufbau Starter", s: "sekundaer", q: Q.starter },
     magnetschalter:{ text: "spurt das Ritzel ein und schließt über die Kontaktbrücke den Hauptstrom", t: "Magnetschalter des Starters", s: "sekundaer", q: Q.starter },
+    spannungsfall: { text: "unter Last messen (beim Starten bzw. Laden), getrennt für Plus- und Masseseite; Grenzwerte nach Herstellerangabe", t: "Spannungsfallmessung im Start- und Ladestromkreis", s: "herstellerabhaengig", q: Q.starter + " ; " + Q.hellaPruef },
     bldc:          { text: "Kühler- und Innenraumgebläse, Kühlmittelpumpen, Kraftstoff- und Vakuumpumpen", t: "Einsatz bürstenloser Gleichstrommotoren (BLDC)", s: "belegt", q: Q.bldc },
     schritt:       { text: "Position nur über die Ansteuerung bekannt (Referenzlauf/Nullstellung)", t: "Schrittmotor", s: "sekundaer", q: Q.schritt },
     emaschinen:    { text: "permanenterregte Synchronmaschine (PSM) und Asynchronmaschine (ASM)", t: "Häufigste Antriebsmaschinen in Elektrofahrzeugen", s: "belegt", q: Q.emaschine },
     asmSchlupf:    { text: "Läufer dreht im Motorbetrieb langsamer als das Drehfeld (Schlupf)", t: "Asynchronmaschine", s: "belegt", q: Q.asm },
     smSynchron:    { text: "Läufer dreht synchron mit dem Drehfeld", t: "Synchronmaschine", s: "belegt", q: Q.asm }
   },
+  sensor: {
+    ntc:          { text: "Widerstand sinkt mit steigender Temperatur; kalt = hohe Spannung am Sensor", t: "NTC-Temperatursensor (Kühlmittel)", s: "belegt", q: Q.hellaNtc,
+                    n: "Das Steuergerät wertet die Spannung am Sensor aus (Spannungsteiler mit Widerstand im Steuergerät)." },
+    ntcR25:       { text: "2,0 bis 6 kΩ je nach Hersteller", t: "Kühlmitteltemperatursensor bei 25 °C", s: "herstellerabhaengig", q: Q.hellaNtc, n: "Sollwerte des Fahrzeugherstellers beachten." },
+    ntcR80:       { text: "ca. 300 Ω", t: "Kühlmitteltemperatursensor bei 80 °C", s: "herstellerabhaengig", q: Q.hellaNtc },
+    ntcU:         { text: "ca. 5 V", t: "Versorgungsspannung am abgezogenen Sensorstecker (Zündung ein)", s: "belegt", q: Q.hellaNtc },
+    ntcSymptom:   { text: "erhöhte Leerlaufdrehzahl, höherer Verbrauch, schlechtes Startverhalten", t: "Folgen eines falschen Temperatursignals", s: "belegt", q: Q.hellaNtc },
+    induktiv:     { text: "Sinussignal (Wechselspannung) ausreichender Stärke", t: "Induktiver Drehzahlgeber am Oszilloskop", s: "belegt", q: Q.hellaKw,
+                    n: "Zweipoliger Stecker: meist Induktivgeber. Bei drei Polen ist keine sichere Aussage möglich." },
+    induktivR:    { text: "200 bis 1000 Ω je nach Sollwert (ältere Hella-Unterlage: 800 bis 1200 Ω)", t: "Innenwiderstand induktiver Drehzahlgeber", s: "herstellerabhaengig", q: Q.hellaKw },
+    induktivAmp:  { text: "Signal hängt von der Umfangsgeschwindigkeit, der Zahnform und dem Abstand zum Geberrad ab", t: "Induktivgeber: Einflüsse auf das Signal", s: "belegt", q: Q.induktiv,
+                    n: "Ohne Bewegung entsteht keine Spannung (Induktion)." },
+    geberrad:     { text: "60 − 2 Zähne", t: "Geberrad Kurbelwelle (Beispiel Bosch)", s: "belegt", q: Q.boschKw,
+                    n: "Die Lücke der zwei fehlenden Zähne dient dem Steuergerät als Bezugsmarke für die Kurbelwellenstellung." },
+    hall:         { text: "drehzahlabhängiges Rechtecksignal; Versorgungsspannung und Signal prüfen", t: "Hallgeber am Oszilloskop", s: "belegt", q: Q.hellaKw },
+    hallOhm:      { text: "Kein Ohmmeter verwenden: Die Prüfspannung kann einen Hallgeber zerstören", t: "Hallgeber prüfen", s: "belegt", q: Q.hellaKw,
+                    n: "Solange die Bauart nicht sicher geklärt ist, gar nicht mit dem Ohmmeter prüfen." },
+    hallStill:    { text: "erkennt auch Stillstand und sehr kleine Drehzahlen", t: "Aktive Sensoren (Hall/magnetoresistiv)", s: "sekundaer", q: Q.hall,
+                    n: "Grund: Gemessen wird das Magnetfeld selbst, nicht seine Änderung." },
+    lambdaSprung: { text: "mager ca. 0,1 V, fett ca. 0,9 V, Sprung bei λ = 1", t: "Sprungsonde (Zirkondioxid): Sondenspannung", s: "sekundaer", q: Q.lambdaLex },
+    lambdaRef:    { text: "450 mV (Bosch LSF-4.2), 550 mV (LSF-Xfour)", t: "Sprungsonde: Bezugsspannung bei λ = 1", s: "belegt", q: Q.boschLambda },
+    lambdaPump:   { text: "Pumpstrom bei λ = 1 null, bei fettem Gemisch negativ, bei magerem positiv", t: "Breitbandsonde: Pumpstrom", s: "belegt", q: Q.boschLambda },
+    lambdaObd:    { text: "Pumpstrom nur über die On-Board-Diagnose (Tester) messbar, nicht direkt an der Sonde", t: "Breitbandsonde prüfen", s: "belegt", q: Q.boschLambda },
+    lambdaTemp:   { text: "braucht Betriebstemperatur, deshalb beheizt; Temperaturangaben der Quellen weichen ab", t: "Lambdasonde: Betriebstemperatur", s: "herstellerabhaengig", q: Q.lambdaTemp }
+  },
+
+  aktor: {
+    pwmMittel:    { text: "Mittelwert der Spannung an der Last = Versorgungsspannung × Tastverhältnis", t: "PWM: Mittelwert", s: "belegt", q: Q.pwm },
+    pwmMessen:    { text: "Multimeter zeigt nur einen Mittelwert; Tastverhältnis, Frequenz und Flanken zeigt erst das Oszilloskop", t: "PWM messen", s: "sekundaer", q: Q.pwmKfz,
+                    n: "Zwei völlig verschiedene Ansteuerungen können am Multimeter gleich aussehen." },
+    pwmSoll:      { text: "gemessenes Tastverhältnis mit dem Sollwert aus den Live-Daten vergleichen; weicht es ab, eher Endstufe oder Beschaltung", t: "PWM-Aktor: Diagnose", s: "sekundaer", q: Q.pwmKfz }
+  },
+
+  diode: {
+    abschaltspannung: { text: "1.000 bis 1.500 V (Beispiel eines 12-V-Relais ohne Beschaltung)", t: "Induktionsspannung beim Abschalten einer Relaisspule", s: "belegt", q: Q.teSpule,
+                        n: "Die Höhe hängt von Spule und Abschaltgeschwindigkeit ab (U = L · di/dt)." },
+    freilauf:     { text: "begrenzt die Abschaltspannung, verzögert aber das Abfallen des Relaisankers", t: "Freilaufdiode parallel zur Spule", s: "belegt", q: Q.teSpule }
+  },
+
   messgeraet: {
     riV: { v: 10, u: "MΩ", t: "Eingangswiderstand Digitalmultimeter, V DC (typisch)", s: "belegt", q: Q.fluke,
            n: "Modellannahme der App für das virtuelle Multimeter; andere Geräte siehe Datenblatt." }
@@ -449,20 +510,22 @@ var FEHLER = deepFreeze({
   unterbrechung: { name: "Unterbrechung" },
   uebergang:     { name: "Übergangswiderstand" },
   masseschluss:  { name: "Kurzschluss nach Masse" },
-  plusschluss:   { name: "Kurzschluss nach Plus" }
+  plusschluss:   { name: "Kurzschluss nach Plus" },
+  kurzschluss:   { name: "Bauteil kurzgeschlossen" }   // überbrückt, z. B. Diode durchlegiert, Windungsschluss (Grenzfall)
 });
 var ALLE_FEHLER = ["unterbrechung", "uebergang", "masseschluss", "plusschluss"];
+var MIT_KURZ = ALLE_FEHLER.concat(["kurzschluss"]);
 
 /* Bauteiltypen: Anzeigename, Anschlussnamen (a, b), erlaubte Fehler */
 var TYPEN = deepFreeze({
   batterie:       { name: "Batterie",        pins: ["−", "+"], fehler: ["unterbrechung", "uebergang"] },
-  widerstand:     { name: "Widerstand",      pins: ["1", "2"], fehler: ALLE_FEHLER },
-  lampe:          { name: "Glühlampe",       pins: ["1", "2"], fehler: ALLE_FEHLER },
-  motor:          { name: "Motor",           pins: ["1", "2"], fehler: ALLE_FEHLER },
+  widerstand:     { name: "Widerstand",      pins: ["1", "2"], fehler: MIT_KURZ },
+  lampe:          { name: "Glühlampe",       pins: ["1", "2"], fehler: MIT_KURZ },
+  motor:          { name: "Motor",           pins: ["1", "2"], fehler: MIT_KURZ },
   schalter:       { name: "Schalter",        pins: ["1", "2"], fehler: ALLE_FEHLER },
   sicherung:      { name: "Sicherung",       pins: ["1", "2"], fehler: ALLE_FEHLER },
-  diode:          { name: "Diode",           pins: ["Anode", "Kathode"], fehler: ALLE_FEHLER },
-  relais_spule:   { name: "Relaisspule",     pins: ["86", "85"], fehler: ALLE_FEHLER },
+  diode:          { name: "Diode",           pins: ["Anode", "Kathode"], fehler: MIT_KURZ },
+  relais_spule:   { name: "Relaisspule",     pins: ["86", "85"], fehler: MIT_KURZ },
   relais_kontakt: { name: "Relaiskontakt",   pins: ["30", "87"], fehler: ALLE_FEHLER },
   leitung:        { name: "Leitung",         pins: ["1", "2"], fehler: ALLE_FEHLER }
 });
@@ -629,6 +692,14 @@ function zweig(e, z, ohmModus) {
   throw new Error("Typ ohne Modell: " + e.typ);
 }
 
+/** Zweigmodell inklusive Bauteilfehler Unterbrechung / Kurzschluss (überbrückt) */
+function zweigF(e, z, ohmModus) {
+  var f = z.fehler[e.id];
+  if (f && f.typ === "unterbrechung") return { g: MODELL.gAus, src: 0 };
+  if (f && f.typ === "kurzschluss") return { g: 1 / MODELL.rKurzschluss, src: 0 };
+  return zweig(e, z, ohmModus);
+}
+
 /**
  * Löst die Schaltung.
  * opts.messV  = [rot, schwarz]  – Multimeter (Innenwiderstand) zwischen zwei Knoten
@@ -672,7 +743,7 @@ function loese(net, zIn, opts) {
         if (f.pin === "a") { stampG(pa, k, 1 / f.R); pa = k; } else { stampG(pb, k, 1 / f.R); pb = k; }
       }
       anschluss[e.id] = [pa, pb];
-      var m = (f && f.typ === "unterbrechung") ? { g: M.gAus, src: 0 } : zweig(e, z, ohm);
+      var m = zweigF(e, z, ohm);
       stampG(pa, pb, m.g); stampSrc(pa, pb, m.src);
       if (f && (f.typ === "masseschluss" || f.typ === "plusschluss")) {
         var pin = f.pin === "a" ? idx[e.a] : idx[e.b];
@@ -692,8 +763,9 @@ function loese(net, zIn, opts) {
       var pa = anschluss[e.id][0], pb = anschluss[e.id][1];
       var u = Vi(pa) - Vi(pb), f = z.fehler[e.id];
       if (f && f.typ === "unterbrechung") return;
-      var m = zweig(e, z, ohm), I = m.g * u + m.src;
+      var m = zweigF(e, z, ohm), I = m.g * u + m.src;
       if (e.typ === "diode") {
+        if (f && f.typ === "kurzschluss") return;
         var uf = e.Uf || M.diodeUf;
         if (z.diodeAn[e.id] && I < 0) { z.diodeAn[e.id] = false; geaendert = true; }
         else if (!z.diodeAn[e.id] && u > uf) { z.diodeAn[e.id] = true; geaendert = true; }
@@ -716,7 +788,7 @@ function loese(net, zIn, opts) {
     var f = z.fehler[e.id], pa = idx[e.a], pb = idx[e.b];
     if (f && f.typ === "uebergang") { if (f.pin === "a") pa = innen[e.id]; else pb = innen[e.id]; }
     var u = Vx(pa) - Vx(pb);
-    var m = (f && f.typ === "unterbrechung") ? { g: M.gAus, src: 0 } : zweig(e, z, ohm);
+    var m = zweigF(e, z, ohm);
     I[e.id] = m.g * u + m.src;
     U[e.id] = V[e.a] - V[e.b];
   });
@@ -748,7 +820,7 @@ function schwebendeKnoten(net, z, ohm) {
       union(f.pin === "a" ? e.a : e.b, f.typ === "masseschluss" ? GND : net.plus);
     }
     if (f && f.typ === "unterbrechung") return;
-    var g = zweig(e, z, ohm).g;
+    var g = zweigF(e, z, ohm).g;
     if (e.typ === "batterie" && !ohm && !z.batterieAb) g = 1;   // Quelle verbindet ihre Pole
     if (g >= MODELL.verbunden) union(e.a, e.b);
   });
@@ -1049,7 +1121,254 @@ var NETZE = deepFreeze({
         fehler: [ { element: "LGM", typ: "unterbrechung" } ], loesung: "LGM",
         erklaerung: "Die gemeinsame Masseleitung der beiden Öffnerkontakte (87a) ist unterbrochen. Das angezogene Relais legt Plus an den Motor, der andere Motoranschluss findet über 87a aber keine Masse. Beide Motoranschlüsse liegen gegen Masse auf Plus, über dem Motor fällt keine Spannung ab." }
     ]
+  },
+
+  reihenparallel: {
+    id: "reihenparallel",
+    titel: "Zwei Glühlampen in Reihe oder parallel",
+    werte: "rechenbeispiel",
+    ansicht: { w: 480, h: 280 },
+    plus: "P",
+    knoten: [
+      { id: "M",  x: 50,  y: 250, label: "Batterie − (Kl. 31)", masse: true },
+      { id: "P",  x: 50,  y: 95,  label: "Kl. 30" },
+      { id: "A",  x: 130, y: 95,  label: "Sicherung Ausgang" },
+      { id: "T1", x: 130, y: 35 },
+      { id: "T2", x: 390, y: 35 },
+      { id: "B",  x: 250, y: 95,  label: "H1 Pin 2" },
+      { id: "C",  x: 390, y: 95,  label: "H2 Pin 1" },
+      { id: "D",  x: 390, y: 200, label: "H2 Pin 2" },
+      { id: "K2", x: 390, y: 250, masse: true },
+      { id: "E",  x: 250, y: 200, label: "Schalter SP2 unten" },
+      { id: "K1", x: 250, y: 250, masse: true }
+    ],
+    bauteile: [
+      { id: "G1",  typ: "batterie",  a: "M", b: "P",  U: 12.6, Ri: 0.02, label: "G1 12,6 V" },
+      { id: "F1",  typ: "sicherung", a: "P", b: "A",  In: 10, label: "F1 10 A" },
+      { id: "H1",  typ: "lampe",     a: "A", b: "B",  Un: 12, Pn: 21, label: "H1 21 W" },
+      { id: "SR",  typ: "schalter",  a: "B", b: "C",  label: "SR Reihe" },
+      { id: "H2",  typ: "lampe",     a: "C", b: "D",  Un: 12, Pn: 21, label: "H2 21 W" },
+      { id: "SP1", typ: "schalter",  a: "T1", b: "T2", label: "SP1 Parallel" },
+      { id: "SP2", typ: "schalter",  a: "B", b: "E",  label: "SP2 Parallel" }
+    ],
+    leitungen: [
+      { id: "LA",  a: "A", b: "T1", l: 0.2, q: 1.5 },
+      { id: "LC",  a: "T2", b: "C", l: 0.2, q: 1.5 },
+      { id: "LM2", a: "D", b: "K2", l: 0.5, q: 1, label: "LM2 Masse H2" },
+      { id: "LM1", a: "E", b: "K1", l: 0.5, q: 1, label: "LM1 Masse H1" }
+    ],
+    bedienung: [
+      { id: "art", name: "Schaltung", start: 1, stellungen: [
+        { name: "Aus",      schalter: { SR: false, SP1: false, SP2: false } },
+        { name: "Reihe",    schalter: { SR: true,  SP1: false, SP2: false } },
+        { name: "Parallel", schalter: { SR: false, SP1: true,  SP2: true } }
+      ] }
+    ],
+    faelle: [
+      { id: "rp-1", titel: "Reihenschaltung: beide Lampen dunkel",
+        symptom: "Schaltung „Reihe“: Beide Lampen bleiben dunkel. Die Sicherung F1 ist in Ordnung.",
+        stellung: { art: 1 },
+        fehler: [ { element: "H2", typ: "unterbrechung" } ], loesung: "H2",
+        erklaerung: "Der Glühfaden von H2 ist unterbrochen. In der Reihenschaltung gibt es nur einen Stromweg, deshalb fließt nirgends Strom. An der Unterbrechung steht fast die volle Batteriespannung an: Über H2 misst du rund 12,6 V, über H1 fast 0 V." },
+      { id: "rp-2", titel: "Parallelschaltung: eine Lampe schwach",
+        symptom: "Schaltung „Parallel“: H1 leuchtet normal, H2 deutlich schwächer.",
+        stellung: { art: 2 },
+        fehler: [ { element: "LM2", typ: "uebergang", pin: "b", R: 3 } ], loesung: "LM2",
+        erklaerung: "Übergangswiderstand in der Masseleitung LM2 von H2 (z. B. korrodierter Massepunkt). In der Parallelschaltung hat jede Lampe ihren eigenen Zweig: H1 bleibt unbeeinflusst. Die Spannungsfallmessung über LM2 zeigt unter Last einen deutlich erhöhten Wert." },
+      { id: "rp-3", titel: "Reihenschaltung: eine Lampe dunkel, die andere hell",
+        symptom: "Schaltung „Reihe“: H1 bleibt dunkel, H2 leuchtet heller als sonst in der Reihenschaltung.",
+        stellung: { art: 1 },
+        fehler: [ { element: "H1", typ: "kurzschluss" } ], loesung: "H1",
+        erklaerung: "H1 ist überbrückt (Kurzschluss im Bauteil oder in der Fassung). Über H1 fällt keine Spannung mehr ab, die ganze Batteriespannung liegt an H2. Der Strom steigt, weil nur noch ein Lampenwiderstand im Kreis ist." }
+    ]
+  },
+
+  diode: {
+    id: "diode",
+    titel: "Diode in Durchlass- und Sperrrichtung, Relaisspule mit Freilaufdiode",
+    werte: "rechenbeispiel",
+    ansicht: { w: 590, h: 290 },
+    plus: "P",
+    knoten: [
+      { id: "M",   x: 40,  y: 260, label: "Batterie − (Kl. 31)", masse: true },
+      { id: "P",   x: 40,  y: 40,  label: "Kl. 30" },
+      { id: "A",   x: 110, y: 40,  label: "Sicherung Ausgang" },
+      { id: "N",   x: 175, y: 40,  label: "Schalter Ausgang" },
+      { id: "X1",  x: 175, y: 115, label: "D1 Kathode" },
+      { id: "Y1",  x: 175, y: 200, label: "H1 Pin 2" },
+      { id: "M1",  x: 175, y: 260, masse: true },
+      { id: "N2",  x: 305, y: 40,  label: "D2 Kathode" },
+      { id: "X2",  x: 305, y: 115, label: "D2 Anode" },
+      { id: "Y2",  x: 305, y: 200, label: "H2 Pin 2" },
+      { id: "M2",  x: 305, y: 260, masse: true },
+      { id: "N3",  x: 415, y: 40,  label: "K1 Kl. 86" },
+      { id: "R3",  x: 415, y: 200, label: "K1 Kl. 85" },
+      { id: "M3",  x: 415, y: 260, masse: true },
+      { id: "N3b", x: 515, y: 40 },
+      { id: "R3b", x: 515, y: 200 }
+    ],
+    bauteile: [
+      { id: "G1", typ: "batterie",  a: "M",  b: "P",  U: 12.6, Ri: 0.02, label: "G1 12,6 V" },
+      { id: "F1", typ: "sicherung", a: "P",  b: "A",  In: 5, label: "F1 5 A" },
+      { id: "S1", typ: "schalter",  a: "A",  b: "N",  label: "S1" },
+      { id: "D1", typ: "diode",     a: "N",  b: "X1", label: "D1" },
+      { id: "H1", typ: "lampe",     a: "X1", b: "Y1", Un: 12, Pn: 5, label: "H1 5 W" },
+      { id: "D2", typ: "diode",     a: "X2", b: "N2", label: "D2" },
+      { id: "H2", typ: "lampe",     a: "X2", b: "Y2", Un: 12, Pn: 5, label: "H2 5 W" },
+      { id: "K1S", typ: "relais_spule", a: "N3", b: "R3", R: 80, Uan: 7, Uab: 3, label: "K1", kreis: "steuer" },
+      { id: "D3", typ: "diode",     a: "R3b", b: "N3b", label: "D3", kreis: "steuer" }
+    ],
+    leitungen: [
+      { id: "LN2", a: "N",  b: "N2",  l: 0.3, q: 0.75 },
+      { id: "LN3", a: "N2", b: "N3",  l: 0.3, q: 0.75 },
+      { id: "LM1", a: "Y1", b: "M1",  l: 0.5, q: 0.75, label: "LM1" },
+      { id: "LM2", a: "Y2", b: "M2",  l: 0.5, q: 0.75 },
+      { id: "LM3", a: "R3", b: "M3",  l: 0.5, q: 0.5, label: "LM3", kreis: "steuer" },
+      { id: "LD3a", a: "N3", b: "N3b", l: 0.05, q: 0.5, kreis: "steuer" },
+      { id: "LD3b", a: "R3", b: "R3b", l: 0.05, q: 0.5, kreis: "steuer" }
+    ],
+    faelle: [
+      { id: "di-1", titel: "Sicherung löst beim Einschalten aus",
+        symptom: "Sobald S1 eingeschaltet wird, löst F1 aus. Das Relais K1 zieht nicht an.",
+        fehler: [ { element: "D3", typ: "kurzschluss" } ], loesung: "D3",
+        erklaerung: "Die Freilaufdiode D3 ist durchlegiert (Kurzschluss). Sie liegt parallel zur Relaisspule und schließt damit Kl. 86 direkt mit Masse kurz. Spannungsfrei gemessen zeigt D3 in beiden Richtungen fast 0 Ω; eine intakte Diode sperrt in einer Richtung." },
+      { id: "di-2", titel: "Lampe H1 bleibt dunkel",
+        symptom: "S1 ist eingeschaltet, das Relais zieht an, H1 bleibt aber dunkel.",
+        fehler: [ { element: "D1", typ: "unterbrechung" } ], loesung: "D1",
+        erklaerung: "Die Diode D1 ist unterbrochen. An ihrer Anode misst du gegen Masse Batteriespannung, an ihrer Kathode 0 V. Über einer intakten, leitenden Siliziumdiode fallen dagegen nur rund 0,7 V ab (Rechenbeispiel)." }
+    ]
+  },
+
+  ladesystem: {
+    id: "ladesystem",
+    titel: "Ladesystem: Generator, Batterie, Ladekontrollleuchte und Verbraucher",
+    werte: "rechenbeispiel",
+    ansicht: { w: 600, h: 300 },
+    plus: "P",
+    knoten: [
+      { id: "M",   x: 60,  y: 270, label: "Batterie − (Kl. 31)", masse: true },
+      { id: "P",   x: 60,  y: 40,  label: "Batterie + (Kl. 30)" },
+      { id: "J",   x: 150, y: 40,  label: "Verteiler Kl. 30" },
+      { id: "J15", x: 250, y: 40,  label: "Abzweig Kl. 15" },
+      { id: "BP",  x: 540, y: 40,  label: "Generator B+" },
+      { id: "GB",  x: 540, y: 120, label: "Generator intern" },
+      { id: "GM",  x: 540, y: 240, label: "Generatorgehäuse (B−)" },
+      { id: "MG",  x: 540, y: 275, label: "Motorblock/Karosserie", masse: true },
+      { id: "DG",  x: 430, y: 120, label: "Erregerdioden" },
+      { id: "DP",  x: 430, y: 170, label: "Generator D+" },
+      { id: "RE2", x: 430, y: 240, label: "Erregerwicklung Masse" },
+      { id: "K15", x: 250, y: 100, label: "Kl. 15" },
+      { id: "LL",  x: 250, y: 170, label: "Ladekontrollleuchte Ausgang" },
+      { id: "V1",  x: 150, y: 120, label: "Schalter Verbraucher Ausgang" },
+      { id: "V2",  x: 150, y: 225, label: "Verbraucher Masse" },
+      { id: "MV",  x: 150, y: 270, masse: true }
+    ],
+    bauteile: [
+      { id: "G1",  typ: "batterie",  a: "M",  b: "P",  U: 12.6, Ri: 0.08, label: "G1 12,6 V" },
+      { id: "GEN", typ: "batterie",  a: "GM", b: "GB", U: 14.4, Ri: 0.01, label: "Generator", kreis: "last" },
+      { id: "SMB", typ: "schalter",  a: "GB", b: "BP", label: "Motor läuft (B+)", kreis: "last" },
+      { id: "SMD", typ: "schalter",  a: "GB", b: "DG", label: "Motor läuft (D+)" },
+      { id: "S15", typ: "schalter",  a: "J15", b: "K15", label: "Kontakt 15" },
+      { id: "H1",  typ: "lampe",     a: "K15", b: "LL", Un: 12, Pn: 2, label: "Ladekontrollleuchte 2 W" },
+      { id: "RE",  typ: "widerstand", a: "DP", b: "RE2", R: 4, label: "Erregerwicklung" },
+      { id: "SV",  typ: "schalter",  a: "J",  b: "V1", label: "Licht" },
+      { id: "RV",  typ: "widerstand", a: "V1", b: "V2", R: 1.2, label: "Verbraucher" }
+    ],
+    leitungen: [
+      { id: "LP",  a: "P",  b: "J",  l: 0.3, q: 16 },
+      { id: "LJ",  a: "J",  b: "J15", l: 0.2, q: 16 },
+      { id: "LB",  a: "J15", b: "BP", l: 1.5, q: 16, label: "LB Ladeleitung B+", kreis: "last" },
+      { id: "LD",  a: "LL", b: "DP", l: 1.5, q: 0.5, label: "LD Leitung D+" },
+      { id: "LDG", a: "DG", b: "DP", l: 0.05, q: 1.5 },
+      { id: "LRE", a: "RE2", b: "GM", l: 0.05, q: 1.5 },
+      { id: "LGM", a: "GM", b: "MG", l: 0.5, q: 16, label: "LGM Masse", kreis: "last" },
+      { id: "LVM", a: "V2", b: "MV", l: 0.5, q: 1.5 }
+    ],
+    bedienung: [
+      { id: "zm", name: "Zündung / Motor", start: 0, stellungen: [
+        { name: "Aus",          schalter: { S15: false, SMB: false, SMD: false } },
+        { name: "Zündung ein",  schalter: { S15: true,  SMB: false, SMD: false } },
+        { name: "Motor läuft",  schalter: { S15: true,  SMB: true,  SMD: true } }
+      ] }
+    ],
+    faelle: [
+      { id: "la-1", titel: "Batterie wird nicht voll",
+        symptom: "Motor läuft. Am Generator B+ steht eine normale Ladespannung an, an der Batterie liegt die Spannung deutlich niedriger.",
+        stellung: { zm: 2 },
+        fehler: [ { element: "LB", typ: "uebergang", pin: "b", R: 0.1 } ], loesung: "LB",
+        erklaerung: "Übergangswiderstand an der Ladeleitung LB (z. B. lose oder korrodierte Mutter an B+). Unter Ladestrom fällt über LB rund 1 V ab. Darum Spannungsfall zwischen B+ und Batterie-Plus immer mit laufendem Motor und Last messen." },
+      { id: "la-2", titel: "Ladespannung zu gering, B+ und Batterie gleich",
+        symptom: "Motor läuft. Zwischen Generator B+ und Batterie-Plus ist kaum ein Spannungsfall messbar, die Ladespannung ist trotzdem zu gering.",
+        stellung: { zm: 2 },
+        fehler: [ { element: "LGM", typ: "uebergang", pin: "b", R: 0.1 } ], loesung: "LGM",
+        erklaerung: "Übergangswiderstand an der Masseverbindung des Generators (LGM). Der Generator regelt gegen sein eigenes Gehäuse; der Spannungsfall auf der Masseseite fehlt der Batterie. Deshalb immer auch die Masseseite messen: Generatorgehäuse gegen Batterie-Minus unter Last." },
+      { id: "la-3", titel: "Ladekontrollleuchte bleibt dunkel",
+        symptom: "Zündung ein, Motor steht: Die Ladekontrollleuchte leuchtet nicht.",
+        stellung: { zm: 1 },
+        fehler: [ { element: "H1", typ: "unterbrechung" } ], loesung: "H1",
+        erklaerung: "Die Ladekontrollleuchte ist durchgebrannt. Bei Generatoren mit konventionellem Regler fließt über sie der Vorerregerstrom; fehlt er, erregt sich der Generator unter Umständen nicht selbst. Diese Selbsterregung bildet das Rechenmodell nicht nach." }
+    ]
+  },
+
+  startsystem: {
+    id: "startsystem",
+    titel: "Startsystem: Hauptstromkreis des Starters",
+    werte: "rechenbeispiel",
+    ansicht: { w: 520, h: 300 },
+    plus: "P",
+    knoten: [
+      { id: "M",   x: 60,  y: 270, label: "Batterie − (Kl. 31)", masse: true },
+      { id: "P",   x: 60,  y: 40,  label: "Batterie + (Polklemme)" },
+      { id: "Z",   x: 180, y: 40,  label: "Kl. 30 Abzweig" },
+      { id: "S30", x: 440, y: 40,  label: "Starter Kl. 30" },
+      { id: "SM",  x: 440, y: 145, label: "Starter Plus (nach Kontaktbrücke)" },
+      { id: "SG",  x: 440, y: 230, label: "Starter Masse (Motorblock)" },
+      { id: "KAR", x: 250, y: 270, label: "Karosserie" },
+      { id: "K50", x: 180, y: 110, label: "Kl. 50 am Schalter" },
+      { id: "C50", x: 320, y: 110, label: "Kl. 50 am Magnetschalter" },
+      { id: "V50", x: 320, y: 200, label: "Magnetschalter Masse" },
+      { id: "M50", x: 320, y: 240, masse: true }
+    ],
+    bauteile: [
+      { id: "G1",  typ: "batterie",  a: "M",   b: "P",   U: 12.6, Ri: 0.02, label: "G1 12,6 V" },
+      { id: "S50", typ: "schalter",  a: "Z",   b: "K50", label: "Kontakt 50", kreis: "steuer" },
+      { id: "K50S", typ: "relais_spule", a: "C50", b: "V50", R: 1, Uan: 7, Uab: 3, label: "Magnetschalter", kreis: "steuer" },
+      { id: "KB",  typ: "relais_kontakt", a: "S30", b: "SM", spule: "K50S", art: "schliesser", label: "Kontaktbrücke", kreis: "last" },
+      { id: "MS",  typ: "motor",     a: "SM",  b: "SG",  R: 0.06, label: "Starter", kreis: "last" }
+    ],
+    leitungen: [
+      { id: "L30",  a: "P",   b: "Z",   l: 0.3, q: 35, label: "L30 Batteriekabel", kreis: "last" },
+      { id: "L30S", a: "Z",   b: "S30", l: 0.9, q: 35, label: "Starterkabel", kreis: "last" },
+      { id: "L50",  a: "K50", b: "C50", l: 2, q: 1.5, label: "L50", kreis: "steuer" },
+      { id: "L50M", a: "V50", b: "M50", l: 0.3, q: 1.5, kreis: "steuer" },
+      { id: "LMB",  a: "SG",  b: "KAR", l: 0.5, q: 25, via: [[440, 270]], label: "LMB Masseband Motor", kreis: "last" },
+      { id: "LBM",  a: "KAR", b: "M",   l: 0.4, q: 35, label: "LBM Batterie-Masse", kreis: "last" }
+    ],
+    bedienung: [
+      { id: "zas", name: "Zündanlassschalter", start: 0, stellungen: [
+        { name: "Aus",   schalter: { S50: false } },
+        { name: "Start", schalter: { S50: true } }
+      ] }
+    ],
+    faelle: [
+      { id: "st-1", titel: "Starter dreht zu langsam (1)",
+        symptom: "Beim Starten dreht der Starter deutlich zu langsam. Die Batterie ist geladen.",
+        stellung: { zas: 1 },
+        fehler: [ { element: "LMB", typ: "uebergang", pin: "a", R: 0.03 } ], loesung: "LMB",
+        erklaerung: "Übergangswiderstand am Masseband zwischen Motor und Karosserie. Beim Starten fällt dort ein großer Teil der Spannung ab, der Starterstrom sinkt. Spannungsfall unter Last messen: Motorblock gegen Batterie-Minus." },
+      { id: "st-2", titel: "Starter dreht zu langsam (2)",
+        symptom: "Beim Starten dreht der Starter zu langsam; der Magnetschalter klickt normal.",
+        stellung: { zas: 1 },
+        fehler: [ { element: "KB", typ: "uebergang", pin: "b", R: 0.05 } ], loesung: "KB",
+        erklaerung: "Die Kontaktbrücke im Magnetschalter ist abgebrannt (Übergangswiderstand). Zwischen Starter Kl. 30 und dem Anschluss nach der Kontaktbrücke misst du beim Starten einen hohen Spannungsfall, obwohl an Kl. 30 noch fast Batteriespannung ansteht." },
+      { id: "st-3", titel: "Starter dreht zu langsam (3)",
+        symptom: "Beim Starten dreht der Starter zu langsam, die Polklemme wird warm.",
+        stellung: { zas: 1 },
+        fehler: [ { element: "L30", typ: "uebergang", pin: "a", R: 0.05 } ], loesung: "L30",
+        erklaerung: "Übergangswiderstand an der Plus-Polklemme (Kabel L30). Messe den Spannungsfall vom Batteriepol (nicht von der Klemme) bis Starter Kl. 30. Am Batteriepol selbst liegt dagegen noch eine hohe Spannung an." }
+    ]
   }
+
 });
 
 /* =====================================================================
@@ -1108,6 +1427,142 @@ var GEN_KATEGORIEN = deepFreeze([
   { id: "phase", name: "Eine Ständerwicklung (Phase) unterbrochen" }
 ]);
 
+/* =====================================================================
+   FREILAUFDIODE: Abschalten einer Relaisspule (Rechenmodell, RL-Kreis)
+   Spule R, L an Kl. 86 (Schalter nach Plus) und Kl. 85 (Masse).
+   Ohne Diode: Der Spulenstrom kann nur über Rp weiterfließen (Ersatz für
+   Streukapazität/Funkenstrecke, Modellannahme) → u86 = −i·Rp, τ = L/(R+Rp).
+   Mit Diode (Kathode an 86): u86 = −Uf, solange Strom fließt; τ = L/R.
+   Mechanische Ankerzeiten sind nicht modelliert.
+   ===================================================================== */
+var FREILAUF = deepFreeze({ U: 12, R: 80, L: 0.1, Rp: 8000, Uab: 3 });   // alles Rechenbeispiele
+function freilauf(t, mitDiode, p) {
+  p = p || FREILAUF;
+  var I0 = p.U / p.R, uf = MODELL.diodeUf;
+  if (t < 0) return { i: I0, u86: p.U };
+  if (mitDiode) {
+    var tau = p.L / p.R, a = I0 + uf / p.R, i = a * Math.exp(-t / tau) - uf / p.R;
+    return i > 0 ? { i: i, u86: -uf } : { i: 0, u86: 0 };
+  }
+  var tau2 = p.L / (p.R + p.Rp), i2 = I0 * Math.exp(-t / tau2);
+  return { i: i2, u86: -i2 * p.Rp };
+}
+/** Zeit vom Öffnen des Schalters bis der Spulenstrom die Abfallschwelle Uab/R unterschreitet (nur elektrisch) */
+function freilaufAbfall(mitDiode, p) {
+  p = p || FREILAUF;
+  var I0 = p.U / p.R, Iab = p.Uab / p.R, uf = MODELL.diodeUf;
+  if (mitDiode) return (p.L / p.R) * Math.log((I0 + uf / p.R) / (Iab + uf / p.R));
+  return (p.L / (p.R + p.Rp)) * Math.log(I0 / Iab);
+}
+
+/* =====================================================================
+   SENSOREN (Rechenmodelle, Kennwerte = Rechenbeispiele)
+   NTC: R(T) = R25·exp(B·(1/T − 1/298,15 K)); R25 und B so gewählt, dass
+   R(25 °C) im Hella-Bereich 2–6 kΩ liegt und R(80 °C) ≈ 300 Ω (FACTS.sensor).
+   Spannungsteiler im Steuergerät: 5 V über Rv auf den Sensor (FACTS.sensor.ntcU).
+   ===================================================================== */
+var SENSOR = deepFreeze({
+  ntc: { R25: 2500, B: 3950, Uref: 5, Rv: 2500 },
+  rad: { teilung: 60, fehlend: 2 },                  // Geberrad 60−2 (FACTS.sensor.geberrad)
+  induktiv: { kAmp: 0.005, spaltRef: 0.5 },          // Û = kAmp·n·(spaltRef/Spalt) in V, Rechenbeispiel
+  hall: { high: 5, low: 0 },                         // Signalpegel Rechenbeispiel, real je nach Sensor/Steuergerät
+  lambda: { kIp: 3.7 }                               // schematische Pumpstromkennlinie Ip = kIp·(1 − 1/λ) in mA
+});
+function ntcR(T) { var p = SENSOR.ntc; return p.R25 * Math.exp(p.B * (1 / (T + 273.15) - 1 / 298.15)); }
+function ntcU(T, fehler) {
+  var p = SENSOR.ntc;
+  if (fehler === "unterbrechung") return p.Uref;       // Pull-up zieht die Leitung auf Referenzspannung
+  if (fehler === "masseschluss") return 0;
+  var R = ntcR(T); return p.Uref * R / (R + p.Rv);
+}
+/** Position am Geberrad: Zahnteilung k (0…59) und Bruchteil innerhalb der Teilung; Lücke = letzte zwei Teilungen */
+function radPosition(theta) {
+  var t = SENSOR.rad.teilung, x = ((theta / (2 * Math.PI)) % 1 + 1) % 1 * t, k = Math.floor(x);
+  return { k: k, frac: x - k, luecke: k >= t - SENSOR.rad.fehlend };
+}
+/** Induktivgeber: schematisches Sinussignal je Zahn, in der Lücke 0; Amplitude ∝ Drehzahl, kleiner bei großem Luftspalt */
+function induktivU(theta, n, spalt, fehler) {
+  if (fehler === "unterbrechung" || n <= 0) return 0;
+  var p = radPosition(theta), amp = SENSOR.induktiv.kAmp * n * (SENSOR.induktiv.spaltRef / (spalt || SENSOR.induktiv.spaltRef));
+  return p.luecke ? 0 : amp * Math.sin(2 * Math.PI * p.frac);
+}
+/** Hallgeber: Rechteck, Zahn vor dem Sensor = High (Rechenbeispiel); ohne Versorgung kein Signal */
+function hallU(theta, fehler) {
+  if (fehler === "versorgung") return SENSOR.hall.low;
+  var p = radPosition(theta);
+  return (!p.luecke && p.frac < 0.5) ? SENSOR.hall.high : SENSOR.hall.low;
+}
+/** Sprungsonde: schematische Kennlinie, fett ≈ 0,9 V, mager ≈ 0,1 V (FACTS.sensor.lambdaSprung);
+    so verschoben, dass bei λ = 1 die Bosch-Bezugsspannung 450 mV der LSF-4.2 anliegt (FACTS.sensor.lambdaRef) */
+function lambdaU(l) { return 0.1 + 0.8 / (1 + Math.exp((l - 0.99799) / 0.008)); }
+/** Breitbandsonde: schematischer Pumpstrom in mA, 0 bei λ = 1, fett negativ (FACTS.sensor.lambdaPump) */
+function lambdaIp(l) { return SENSOR.lambda.kIp * (1 - 1 / l); }
+
+/* =====================================================================
+   PWM-AKTOR (ohmsche Last, Rechenbeispiel)
+   masseseitig: Steuergerät schaltet die Masse; Messpunkt Steuerleitung
+   (Aktor-Minus) liegt bei „aus“ auf Ub, bei „ein“ auf ≈ 0 V.
+   plusseitig: Messpunkt Aktor-Plus, „ein“ = Ub.
+   Fehler: endstufe (schaltet nie), plus (Aktor ohne Plus bzw. unterbrochen).
+   ===================================================================== */
+var PWM = deepFreeze({ Ub: 12.6, R: 6, f: 100 });
+function pwmEin(phase, D) { return ((phase % 1) + 1) % 1 < D; }
+function pwmMesspunkt(phase, D, art, fehler) {
+  var ein = fehler === "endstufe" ? false : pwmEin(phase, D);
+  if (fehler === "plus") return 0;
+  if (art === "masse") return ein ? 0 : PWM.Ub;
+  return ein ? PWM.Ub : 0;
+}
+function pwmKennwerte(D, art, fehler) {
+  var Deff = fehler ? 0 : D;
+  var mittelMess = fehler === "endstufe" ? (art === "masse" ? PWM.Ub : 0) : fehler === "plus" ? 0 : (art === "masse" ? PWM.Ub * (1 - D) : PWM.Ub * D);
+  var uAktor = PWM.Ub * Deff;
+  return { mittelMess: mittelMess, uAktor: uAktor, iMittel: uAktor / PWM.R, pMittel: Deff * PWM.Ub * PWM.Ub / PWM.R };
+}
+
+/* Signalfälle (Sensoren, PWM): Antwort nach Befund, Messwerte aus den Modellen oben */
+var SIGNAL_FAELLE = deepFreeze({
+  sensoren: [
+    { id: "sen-1", titel: "Temperaturanzeige bleibt kalt", sensor: "ntc", setup: { T: 90 }, fehler: "unterbrechung",
+      symptom: "Motor betriebswarm (ca. 90 °C laut Thermometer am Kühler). Am Signal des Kühlmitteltemperatursensors misst du bei gestecktem Sensor:",
+      antworten: [ { id: "ok", text: "Signal plausibel" }, { id: "unterbrechung", text: "Unterbrechung im Sensor oder in der Leitung" }, { id: "masseschluss", text: "Kurzschluss nach Masse" } ],
+      loesung: "unterbrechung",
+      erklaerung: "Das Signal steht auf der Referenzspannung des Steuergeräts. Ohne Sensorstrom fällt am Widerstand im Steuergerät nichts ab: typisches Bild einer Unterbrechung. Bei 90 °C müsste die Spannung niedrig sein." },
+    { id: "sen-2", titel: "Kaltstart: Signal prüfen", sensor: "ntc", setup: { T: 20 }, fehler: "ok",
+      symptom: "Fahrzeug stand über Nacht bei ca. 20 °C. Am Signal des Kühlmitteltemperatursensors misst du:",
+      antworten: [ { id: "ok", text: "Signal plausibel" }, { id: "unterbrechung", text: "Unterbrechung im Sensor oder in der Leitung" }, { id: "masseschluss", text: "Kurzschluss nach Masse" } ],
+      loesung: "ok",
+      erklaerung: "Die Spannung liegt zwischen 0 V und der Referenzspannung und passt im Rechenmodell zu 20 °C. Kalt = hoher Widerstand = höhere Spannung." },
+    { id: "sen-3", titel: "Motor springt schlecht an", sensor: "induktiv", setup: { n: 200, spalt: 1.5 }, fehler: "ok",
+      symptom: "Beim Anlassen (ca. 200 1/min) zeigt das Oszilloskop am Kurbelwellensensor (Induktivgeber) im Vergleich zum Referenzsignal mit 0,5 mm Luftspalt dieses Signal:",
+      antworten: [ { id: "ok", text: "Signal wie Referenz" }, { id: "schwach", text: "Signal zu schwach, z. B. Luftspalt zu groß oder Geberrad verschmutzt" }, { id: "kein", text: "kein Signal" } ],
+      loesung: "schwach",
+      erklaerung: "Die Lücke ist erkennbar, die Amplitude aber deutlich kleiner als beim Referenzsignal. Beim Induktivgeber hängt die Amplitude von Drehzahl und Abstand zum Geberrad ab; bei niedriger Anlassdrehzahl reicht ein schwaches Signal dem Steuergerät eventuell nicht." },
+    { id: "sen-4", titel: "Kein Drehzahlsignal", sensor: "hall", setup: { n: 200 }, fehler: "versorgung",
+      symptom: "Beim Anlassen zeigt das Oszilloskop am Signal des Hallgebers:",
+      antworten: [ { id: "ok", text: "Signal in Ordnung" }, { id: "versorgung", text: "kein Signal: Versorgung und Masse des Sensors prüfen" }, { id: "schwach", text: "Signal zu schwach" } ],
+      loesung: "versorgung",
+      erklaerung: "Ein Hallgeber braucht eine Versorgungsspannung. Ohne sie gibt es kein Rechtecksignal. Prüfe zuerst Versorgung und Masse am Stecker, nicht mit dem Ohmmeter am Sensor." }
+  ],
+  pwm: [
+    { id: "pwm-1", titel: "Tastverhältnis bestimmen", setup: { D: 0.25, art: "masse" }, fehler: null,
+      symptom: "Ein masseseitig angesteuerter Aktor. Gemessen an der Steuerleitung (Aktor-Minus) gegen Masse:",
+      antworten: [ { id: "25", text: "Der Aktor ist 25 % der Zeit eingeschaltet" }, { id: "75", text: "Der Aktor ist 75 % der Zeit eingeschaltet" } ],
+      loesung: "25",
+      erklaerung: "Bei masseseitiger Ansteuerung bedeutet 0 V an der Steuerleitung „eingeschaltet“: Das Steuergerät legt dann Masse an. Das Multimeter zeigt den Mittelwert Ub·(1 − Tastverhältnis), hier also 75 % der Bordnetzspannung. Daraus auf 75 % Einschaltdauer zu schließen, ist der typische Messfehler." },
+    { id: "pwm-2", titel: "Aktor arbeitet nicht (1)", setup: { D: 0.5, art: "masse" }, fehler: "endstufe",
+      symptom: "Sollwert laut Live-Daten: 50 %. Masseseitig angesteuerter Aktor, gemessen an der Steuerleitung gegen Masse:",
+      antworten: [ { id: "endstufe", text: "Aktor hat Plus, Masse wird nicht geschaltet (Endstufe oder Leitung zum Steuergerät)" }, { id: "plus", text: "Plusversorgung fehlt oder Aktor unterbrochen" }, { id: "ok", text: "in Ordnung" } ],
+      loesung: "endstufe",
+      erklaerung: "An der Steuerleitung steht dauerhaft Bordnetzspannung: Plus kommt über den Aktor an, aber das Steuergerät schaltet nie nach Masse. Ursache: Endstufe oder Leitung zwischen Aktor und Steuergerät." },
+    { id: "pwm-3", titel: "Aktor arbeitet nicht (2)", setup: { D: 0.5, art: "masse" }, fehler: "plus",
+      symptom: "Sollwert laut Live-Daten: 50 %. Masseseitig angesteuerter Aktor, gemessen an der Steuerleitung gegen Masse:",
+      antworten: [ { id: "endstufe", text: "Aktor hat Plus, Masse wird nicht geschaltet (Endstufe oder Leitung zum Steuergerät)" }, { id: "plus", text: "Plusversorgung fehlt oder Aktor unterbrochen" }, { id: "ok", text: "in Ordnung" } ],
+      loesung: "plus",
+      erklaerung: "An der Steuerleitung liegt nie Spannung an, auch nicht in den Aus-Phasen. Über den Aktor kommt also kein Plus: Versorgung (Sicherung, Kl. 15) oder Aktorwicklung unterbrochen." }
+  ]
+});
+
 var KERN = {
   FACTS: FACTS, fact: fact, fv: fv, zahl: zahl, Q: Q,
   MODELL: MODELL, FEHLER: FEHLER, TYPEN: TYPEN,
@@ -1118,7 +1573,10 @@ var KERN = {
   formatU: formatU, formatI: formatI, formatR: formatR,
   pinNamen: pinNamen, bedienteSchalter: bedienteSchalter, setzeStellung: setzeStellung,
   PHASEN: PHASEN, GEN_FEHLER: GEN_FEHLER, genFehler: genFehler, phasenspannung: phasenspannung,
-  gleichrichter: gleichrichter, gleichrichterKennwerte: gleichrichterKennwerte, GEN_FAELLE: GEN_FAELLE, GEN_KATEGORIEN: GEN_KATEGORIEN
+  gleichrichter: gleichrichter, gleichrichterKennwerte: gleichrichterKennwerte, GEN_FAELLE: GEN_FAELLE, GEN_KATEGORIEN: GEN_KATEGORIEN,
+  FREILAUF: FREILAUF, freilauf: freilauf, freilaufAbfall: freilaufAbfall,
+  SENSOR: SENSOR, ntcR: ntcR, ntcU: ntcU, radPosition: radPosition, induktivU: induktivU, hallU: hallU, lambdaU: lambdaU, lambdaIp: lambdaIp,
+  PWM: PWM, pwmEin: pwmEin, pwmMesspunkt: pwmMesspunkt, pwmKennwerte: pwmKennwerte, SIGNAL_FAELLE: SIGNAL_FAELLE, zweigF: zweigF
 };
 root.KERN = KERN;
 })(typeof window !== "undefined" ? window : globalThis);
@@ -1278,7 +1736,7 @@ var THEMEN = [
       "</dl>"
   },
   {
-    id: "elektromotoren", titel: "Elektromotoren", gebiet: "Motoren und Generator", netz: "fensterheber",
+    id: "elektromotoren", titel: "Elektromotoren", gebiet: "Sensoren und Aktoren", netz: "fensterheber",
     funktion:
       "<p>Ein Elektromotor wandelt elektrische in mechanische Energie um. Ein stromdurchflossener Leiter im Magnetfeld erfährt eine Kraft; aus Magnetfeld und Strom entsteht das Drehmoment.</p>" +
       "<p>Beim <b>Gleichstrommotor mit Bürsten</b> polt der <b>Kommutator</b> mit den Kohlebürsten den Strom im Anker (Läufer) passend zur Stellung um, so dreht der Läufer weiter. Der drehende Anker erzeugt eine <b>Gegenspannung</b>: Im Stillstand ist der Strom am größten, mit steigender Drehzahl sinkt er. Ein blockierter Motor zieht deshalb dauerhaft hohen Strom.</p>" +
@@ -1308,7 +1766,7 @@ var THEMEN = [
       "</dl>"
   },
   {
-    id: "generator", titel: "Generator (Drehstromgenerator)", gebiet: "Motoren und Generator", animation: "generator",
+    id: "generator", titel: "Generator (Drehstromgenerator)", gebiet: "Lade- und Startsystem", animation: "generator",
     funktion:
       "<p>Der Generator (Lichtmaschine) versorgt bei laufendem Motor das Bordnetz und lädt die Batterie. Ein drehendes Magnetfeld im Läufer induziert in den drei Ständerwicklungen drei Wechselspannungen, die um 120° gegeneinander versetzt sind (<b>Drehstrom</b>).</p>" +
       "<p>Der <b>Gleichrichter</b> aus sechs Dioden in Brückenschaltung (B6) macht daraus Gleichspannung und nutzt dabei beide Halbwellen. " + fv("generator.rueckstrom") + ".</p>" +
@@ -1334,8 +1792,121 @@ var THEMEN = [
       "<dt>LIN-Kommunikation gestört</dt><dd>" + fv("generator.linNotlauf") + "; die Ladespannung entspricht dann nicht mehr der Vorgabe des Energiemanagements. Fehlerspeicher auslesen.</dd>" +
       "<dt>Grenzwert Welligkeit</dt><dd>" + fv("generator.rippleGrenze") + ".</dd>" +
       "</dl>"
+  }  ,
+  {
+    id: "reihenparallel", titel: "Reihen- und Parallelschaltung", gebiet: "Grundlagen", netz: "reihenparallel",
+    funktion:
+      "<p>In der <b>Reihenschaltung</b> fließt durch alle Verbraucher derselbe Strom. Die Batteriespannung teilt sich auf die Verbraucher auf: U = U₁ + U₂. Ist ein Verbraucher unterbrochen, ist der ganze Stromkreis unterbrochen.</p>" +
+      "<p>In der <b>Parallelschaltung</b> liegt an jedem Zweig dieselbe Spannung, die Zweigströme addieren sich: I = I₁ + I₂. Jeder Zweig arbeitet unabhängig von den anderen. Im Bordnetz sind die Verbraucher deshalb fast immer parallel geschaltet.</p>" +
+      "<p>Ersatzwiderstand: Reihe R = R₁ + R₂, parallel 1/R = 1/R₁ + 1/R₂ (bei zwei gleichen Widerständen: die Hälfte).</p>",
+    aufbau:
+      "<ul><li>Zwei Glühlampen 12 V / 21 W (Rechenbeispiel), Widerstand im Modell konstant R = U²/P ≈ 6,86 Ω. Eine echte Glühlampe hat im kalten Zustand einen deutlich kleineren Widerstand.</li>" +
+      "<li>Umschaltung im Labor: <b>Reihe</b> = nur SR geschlossen; <b>Parallel</b> = SP1 und SP2 geschlossen, SR offen.</li>" +
+      "<li>Spannung wird parallel zum Bauteil gemessen, Strom in Reihe (Kreis auftrennen).</li></ul>" +
+      "<p class='hinweis'>Rechenbeispiel Reihe: I = 12,6 V / (2 · 6,86 Ω) ≈ 0,92 A, an jeder Lampe rund 6,3 V. Parallel: je Lampe rund 1,8 A, zusammen rund 3,7 A.</p>",
+    fehler:
+      "<dl><dt>Unterbrechung in der Reihenschaltung</dt><dd>Alle Verbraucher sind aus. An der Unterbrechungsstelle misst du fast die volle Batteriespannung, über den intakten Verbrauchern fast 0 V.</dd>" +
+      "<dt>Unterbrechung in der Parallelschaltung</dt><dd>Nur der betroffene Zweig fällt aus, die anderen arbeiten normal.</dd>" +
+      "<dt>Übergangswiderstand</dt><dd>Wirkt wie ein zusätzlicher Widerstand in Reihe: weniger Strom, Verbraucher arbeitet schwächer. Nachweis durch Spannungsfallmessung unter Last.</dd>" +
+      "<dt>Kurzschluss eines Verbrauchers</dt><dd>In Reihe: Der andere Verbraucher bekommt die ganze Spannung, der Strom steigt. Parallel: Kurzschluss des ganzen Zweigs, die Sicherung löst aus.</dd></dl>"
+  },
+  {
+    id: "diode", titel: "Diode und Freilaufdiode", gebiet: "Grundlagen", netz: "diode", zusatz: "freilauf",
+    funktion:
+      "<p>Eine Diode lässt Strom nur in einer Richtung durch: in technischer Stromrichtung von der Anode zur Kathode (<b>Durchlassrichtung</b>). In <b>Sperrrichtung</b> fließt praktisch kein Strom. Über einer leitenden Siliziumdiode fallen im Rechenmodell " + K.zahl(K.MODELL.diodeUf) + " V ab (Rechenbeispiel).</p>" +
+      "<p>Einsatz im Fahrzeug: Gleichrichter im Generator, Entkopplung von Stromkreisen, Verpolschutz und als <b>Freilaufdiode</b>.</p>" +
+      "<p><b>Freilaufdiode:</b> Wird eine Spule (Relais, Magnetventil, Motor) abgeschaltet, will ihr Strom weiterfließen. Ohne Schutz entsteht eine hohe Induktionsspannung: " + fv("diode.abschaltspannung") + ". Sie gefährdet Schalter und Transistoren im Steuergerät. Eine Diode parallel zur Spule übernimmt den Strom: " + fv("diode.freilauf") + ".</p>",
+    aufbau:
+      "<ul><li>Schaltzeichen: Das Dreieck zeigt in Durchlassrichtung, der Strich ist die Kathode. Am Bauteil ist die Kathode meist mit einem Ring markiert.</li>" +
+      "<li>Freilaufdiode: Kathode an der Plusseite der Spule (Kl. 86), Anode an Kl. 85. Im Betrieb sperrt sie.</li>" +
+      "<li>Relais mit eingebauter Diode haben eine feste Polung. Falsch angeschlossen leitet die Diode und wirkt wie ein Kurzschluss parallel zur Spule.</li>" +
+      "<li>Labor: D1 in Durchlassrichtung vor H1, D2 in Sperrrichtung vor H2, Relaisspule K1 mit Freilaufdiode D3. Unter dem Schaltplan zeigt ein zweites Rechenmodell den Abschaltvorgang.</li></ul>",
+    fehler:
+      "<dl><dt>Diode unterbrochen</dt><dd>Kein Strom in beiden Richtungen; an der Anode Spannung, an der Kathode keine.</dd>" +
+      "<dt>Diode durchlegiert (Kurzschluss)</dt><dd>Leitet in beiden Richtungen. Als Freilaufdiode schließt sie die Spule kurz: Sicherung oder Endstufe wird überlastet.</dd>" +
+      "<dt>Prüfen</dt><dd>Spannungsfrei mit dem Diodentest des Multimeters: In Durchlassrichtung wird die Durchlassspannung angezeigt, in Sperrrichtung „OL“. Liegt die Diode parallel zu einer Spule, misst du die Spule mit; dann eine Seite der Diode abklemmen.</dd>" +
+      "<dt>Freilaufdiode fehlt oder unterbrochen</dt><dd>Im Gleichstrombetrieb unauffällig. Beim Abschalten entstehen Spannungsspitzen, die Kontakte oder Endstufen auf Dauer schädigen können.</dd></dl>"
+  },
+  {
+    id: "sensoren", titel: "Sensoren: NTC, Hall, induktiv, Lambdasonde", gebiet: "Sensoren und Aktoren", animation: "sensoren",
+    funktion:
+      "<p>Sensoren wandeln physikalische Größen in elektrische Signale für das Steuergerät.</p>" +
+      "<ul><li><b>NTC-Temperatursensor:</b> " + fv("sensor.ntc") + ". " + F.sensor.ntc.n + "</li>" +
+      "<li><b>Induktiver Drehzahlgeber</b> (passiv, ohne Versorgung): Ein Dauermagnet und eine Spule sitzen vor einem Geberrad. Jeder vorbeilaufende Zahn ändert das Magnetfeld und induziert eine Wechselspannung. " + fv("sensor.induktivAmp") + ". " + F.sensor.induktivAmp.n + "</li>" +
+      "<li><b>Hallgeber</b> (aktiv, braucht Versorgungsspannung): liefert ein Rechtecksignal. Er " + fv("sensor.hallStill") + ". " + F.sensor.hallStill.n + "</li>" +
+      "<li><b>Lambdasonde:</b> misst den Restsauerstoff im Abgas. Sprungsonde: " + fv("sensor.lambdaSprung") + "; " + F.sensor.lambdaRef.t + ": " + fv("sensor.lambdaRef") + ". Breitbandsonde: " + fv("sensor.lambdaPump") + ". " + F.sensor.lambdaTemp.t + ": " + fv("sensor.lambdaTemp") + ".</li></ul>",
+    aufbau:
+      "<table class='tab'><thead><tr><th>Sensor</th><th>Anschlüsse und Signal</th></tr></thead><tbody>" +
+      "<tr><td>NTC</td><td>Zwei Anschlüsse; Spannungsteiler mit Widerstand im Steuergerät. " + F.sensor.ntcU.t + ": " + fv("sensor.ntcU") + ".</td></tr>" +
+      "<tr><td>Induktivgeber</td><td>" + F.sensor.induktiv.n + " Signal: Sinus, Frequenz und Amplitude wachsen mit der Drehzahl.</td></tr>" +
+      "<tr><td>Hallgeber</td><td>Versorgung, Masse, Signal. Signal: Rechteck mit festen Pegeln, Frequenz wächst mit der Drehzahl.</td></tr>" +
+      "<tr><td>Lambdasonde</td><td>Signalleitungen und Heizung; Sprungsonde: Spannungssignal, Breitbandsonde: Pumpstrom, vom Steuergerät ausgewertet.</td></tr>" +
+      "</tbody></table>" +
+      "<p>" + F.sensor.geberrad.t + ": " + fv("sensor.geberrad") + ". " + F.sensor.geberrad.n + "</p>" +
+      "<p class='hinweis'>Animation: Kennlinien und Signale sind schematische Rechenmodelle. NTC mit R25 = 2,5 kΩ und B = 3950 K, Vorwiderstand 2,5 kΩ an 5 V; Signalpegel und Amplituden der Drehzahlgeber sind Rechenbeispiele, keine Herstellerwerte.</p>",
+    fehler:
+      "<dl><dt>NTC: Unterbrechung</dt><dd>Das Signal steht auf der Referenzspannung des Steuergeräts – es sieht aus wie „extrem kalt“.</dd>" +
+      "<dt>NTC: Kurzschluss nach Masse</dt><dd>Signal 0 V – es sieht aus wie „extrem heiß“.</dd>" +
+      "<dt>NTC: falscher Wert</dt><dd>" + F.sensor.ntcSymptom.t + ": " + fv("sensor.ntcSymptom") + ". Sollwerte: " + fv("sensor.ntcR25") + " bei 25 °C, " + fv("sensor.ntcR80") + " bei 80 °C (" + F.sensor.ntcR25.n + ")</dd>" +
+      "<dt>Induktivgeber</dt><dd>" + F.sensor.induktivR.t + ": " + fv("sensor.induktivR") + ". Am Oszilloskop: " + fv("sensor.induktiv") + ". Zu schwaches Signal: Luftspalt, Verschmutzung, beschädigtes Geberrad.</dd>" +
+      "<dt>Hallgeber</dt><dd>" + fv("sensor.hallOhm") + ". " + F.sensor.hallOhm.n + " Am Oszilloskop: " + fv("sensor.hall") + ".</dd>" +
+      "<dt>Lambdasonde</dt><dd>" + fv("sensor.lambdaObd") + ". Heizung und Leitungen prüfen; Sollwerte nach Herstellerangabe.</dd></dl>"
+  },
+  {
+    id: "pwm", titel: "Aktoren mit PWM-Ansteuerung", gebiet: "Sensoren und Aktoren", animation: "pwm",
+    funktion:
+      "<p>Steuergeräte steuern viele Aktoren (Stellmotoren, Ventile, Gebläse, Lampen) mit <b>Pulsweitenmodulation</b>: Die Endstufe schaltet mit fester Frequenz ein und aus. Das <b>Tastverhältnis</b> ist die Einschaltdauer geteilt durch die Periodendauer.</p>" +
+      "<p>" + fv("aktor.pwmMittel") + ". Weil der Transistor nur ganz ein oder ganz aus ist, bleibt seine Verlustleistung gering.</p>",
+    aufbau:
+      "<ul><li><b>Masseseitig</b> angesteuert: Der Aktor hat Dauerplus, das Steuergerät schaltet die Masse. An der Steuerleitung (Aktor-Minus) misst du gegen Masse 0 V, wenn der Aktor <i>eingeschaltet</i> ist, und Bordnetzspannung, wenn er aus ist.</li>" +
+      "<li><b>Plusseitig</b> angesteuert: Der Aktor hat Dauermasse, das Steuergerät schaltet Plus. Am Aktor-Plus bedeutet Bordnetzspannung „ein“.</li></ul>" +
+      "<p class='hinweis'>Animation: ohmsche Last " + K.zahl(K.PWM.R) + " Ω an " + K.zahl(K.PWM.Ub) + " V, " + K.zahl(K.PWM.f) + " Hz (Rechenbeispiele). Induktive Aktoren glätten den Strom; das ist nicht nachgebildet.</p>",
+    fehler:
+      "<dl><dt>Falsch gemessen</dt><dd>" + fv("aktor.pwmMessen") + ". " + F.aktor.pwmMessen.n + " Masseseitig zeigt das Multimeter an der Steuerleitung Ub · (1 − Tastverhältnis).</dd>" +
+      "<dt>Soll-Ist-Vergleich</dt><dd>" + fv("aktor.pwmSoll") + ".</dd>" +
+      "<dt>Steuerleitung dauerhaft auf Bordnetzspannung (masseseitig)</dt><dd>Plus kommt über den Aktor an, die Masse wird nie geschaltet: Endstufe oder Leitung zum Steuergerät.</dd>" +
+      "<dt>Steuerleitung dauerhaft 0 V (masseseitig)</dt><dd>Kein Plus über den Aktor: Versorgung oder Aktorwicklung unterbrochen.</dd></dl>"
+  },
+  {
+    id: "ladesystem", titel: "Ladesystem", gebiet: "Lade- und Startsystem", netz: "ladesystem",
+    funktion:
+      "<p>Bei laufendem Motor versorgt der Generator das Bordnetz und lädt die Batterie. Steht der Motor, versorgt die Batterie alle Verbraucher. " + F.generator.regelspannung.t + ": " + fv("generator.regelspannung") + ". Bei LIN-Reglern: " + fv("generator.linSoll") + ".</p>" +
+      "<p><b>Ladekontrollleuchte</b> zwischen Kl. 15 und D+: " + fv("generator.vorerregung") + ". " + F.generator.vorerregung.n + "</p>",
+    aufbau:
+      "<ul><li>Generator " + fv("klemmen.kBp") + " über die Ladeleitung zur Batterie; Generatorgehäuse über Masseband an Motor und Karosserie.</li>" +
+      "<li>Ladekontrollleuchte von Kl. 15 nach " + fv("klemmen.kDp") + "; bei stehendem Motor fließt ihr Strom über die Erregerwicklung.</li>" +
+      "<li>Verbraucher parallel zur Batterie.</li></ul>" +
+      "<p class='hinweis'>Rechenmodell: Generator als geregelte Spannungsquelle 14,4 V mit 0,01 Ω, Batterie 12,6 V mit 0,08 Ω (teilentladen), Erregerwicklung 4 Ω, Verbraucher 1,2 Ω – alles Rechenbeispiele. Der Regler und die Selbsterregung sind nicht nachgebildet; der Generator liefert, sobald „Motor läuft“ gewählt ist.</p>",
+    fehler:
+      "<dl><dt>Übergangswiderstand in der Ladeleitung</dt><dd>Spannungsfall zwischen B+ und Batterie-Plus; die Batterie wird nicht voll.</dd>" +
+      "<dt>Übergangswiderstand an der Generatormasse</dt><dd>Spannungsfall zwischen Generatorgehäuse und Batterie-Minus. B+ und Batterie-Plus zeigen dann fast gleiche Spannung.</dd>" +
+      "<dt>Spannungsfall messen</dt><dd>" + F.motor.spannungsfall.t + ": " + fv("motor.spannungsfall") + ".</dd>" +
+      "<dt>Ladekontrollleuchte defekt</dt><dd>Bei konventionellem Regler fehlt die Vorerregung. Fehler im Generator selbst: siehe Thema Generator.</dd></dl>"
+  },
+  {
+    id: "startsystem", titel: "Startsystem", gebiet: "Lade- und Startsystem", netz: "startsystem",
+    funktion:
+      "<p>Der Starter dreht den Verbrennungsmotor an. " + F.motor.magnetschalter.t + ": " + fv("motor.magnetschalter") + ". Angesteuert wird er über " + fv("klemmen.k50") + ".</p>" +
+      "<p>Beim Starten fließt ein sehr hoher Strom; die Batteriespannung bricht deutlich ein. Schon kleine Übergangswiderstände im Hauptstromkreis kosten deshalb viel Starterleistung.</p>",
+    aufbau:
+      "<ul><li>" + F.motor.starterAufbau.t + ": " + fv("motor.starterAufbau") + ".</li>" +
+      "<li>Hauptstromkreis: Batterie-Plus → Batteriekabel → Starter Kl. 30 → Kontaktbrücke → Motor → Motorblock → Masseband → Karosserie → Batterie-Minus.</li>" +
+      "<li>Steuerstromkreis: Zündanlassschalter Kl. 50 → Magnetschalter → Masse.</li></ul>" +
+      "<p class='hinweis'>Rechenmodell: Starter als Ersatzwiderstand 0,06 Ω, Batterie 12,6 V mit 0,02 Ω (Rechenbeispiele). Ein echter Starter erzeugt beim Drehen eine Gegenspannung; sein Strom sinkt deshalb mit steigender Drehzahl.</p>",
+    fehler:
+      "<dl><dt>Starter dreht zu langsam</dt><dd>Batterie prüfen, dann Spannungsfall unter Last: Plusseite (Batteriepol bis Starter Kl. 30 und über die Kontaktbrücke) und Masseseite (Motorblock bis Batteriepol Minus).</dd>" +
+      "<dt>Messregel</dt><dd>" + fv("motor.spannungsfall") + ". Immer am Batteriepol selbst ansetzen, nicht an der Klemme, sonst bleibt ein Fehler an der Polklemme unentdeckt.</dd>" +
+      "<dt>Magnetschalter klickt, Starter dreht nicht</dt><dd>Kontaktbrücke abgebrannt oder Hauptstrom unterbrochen.</dd>" +
+      "<dt>Kein Klicken</dt><dd>Steuerstromkreis Kl. 50 prüfen (siehe Thema Klemmenbezeichnungen).</dd></dl>"
   }
+
 ];
+// Reihenfolge der Themen und Gebiete in der App
+(function () {
+  var ORDNUNG = ["grundstromkreis", "reihenparallel", "diode", "relais", "klemmen",
+                 "sensoren", "pwm", "elektromotoren", "generator", "ladesystem", "startsystem"];
+  THEMEN.sort(function (a, b) { return ORDNUNG.indexOf(a.id) - ORDNUNG.indexOf(b.id); });
+})();
 function klemmenTabelle() {
   var gruppen = {}, h = "";
   Object.keys(F.klemmen).forEach(function (k) { var f = F.klemmen[k]; (gruppen[f.g] = gruppen[f.g] || []).push(f); });
@@ -1351,6 +1922,7 @@ function klemmenTabelle() {
 /** Trainingsfälle eines Themas (Schaltungsfälle oder Generator-Oszillogramme) */
 function faelleVon(t) {
   if (t.animation === "generator") return K.GEN_FAELLE;
+  if (K.SIGNAL_FAELLE[t.id]) return K.SIGNAL_FAELLE[t.id];
   return K.NETZE[t.netz].faelle || [];
 }
 function themaById(id) { for (var i = 0; i < THEMEN.length; i++) if (THEMEN[i].id === id) return THEMEN[i]; return null; }
@@ -1465,7 +2037,7 @@ function Labor(host, net, opt) {
       "<line x1='" + (x - 6) + "' y1='" + (y + 11) + "' x2='" + (x + 6) + "' y2='" + (y + 11) + "'/>" +
       "<line x1='" + (x - 3) + "' y1='" + (y + 14) + "' x2='" + (x + 3) + "' y2='" + (y + 14) + "'/></g>";
   }
-  function fehlerKurz(t) { return { unterbrechung: "U", uebergang: "Ü", masseschluss: "M", plusschluss: "P" }[t]; }
+  function fehlerKurz(t) { return { unterbrechung: "U", uebergang: "Ü", masseschluss: "M", plusschluss: "P", kurzschluss: "K" }[t]; }
 
   /* ---------- Zeichnen (statische Ebene, bei jeder Zustandsänderung) ---------- */
   function zeichne() {
@@ -1771,7 +2343,7 @@ function Labor(host, net, opt) {
     else if (b.dataset.fehler) {
       var pin = $("[data-wahl='pin']", host).value, rw = parseFloat($("[data-wahl='rue']", host).value);
       var fe = { typ: b.dataset.fehler };
-      if (fe.typ !== "unterbrechung") fe.pin = pin;
+      if (fe.typ !== "unterbrechung" && fe.typ !== "kurzschluss") fe.pin = pin;
       if (fe.typ === "uebergang") fe.R = rw;
       var err = []; K.pruefeFehler(net, { element: fehlerWahl, typ: fe.typ, pin: fe.pin, R: fe.R }, err, "Fehler");
       if (err.length) { toast(err.join("; ")); return; }
@@ -1944,6 +2516,290 @@ function GeneratorLabor(host, opt) {
   };
 }
 
+/* =====================================================================
+   Diagramm-Hilfe: Achsen, Raster, Kurven (SVG-String)
+   d = { w, h, x: [min, max], y: [min, max], tx: [Ticks], ty: [Ticks], fx, fy (Beschriftung), titel }
+   ===================================================================== */
+function Diagramm(d) {
+  var L = 52, R = 10, T = 20, B = 24, w = d.w || 440, h = d.h || 190;
+  var X = function (v) { return L + (w - L - R) * (v - d.x[0]) / (d.x[1] - d.x[0]); };
+  var Y = function (v) { return h - B - (h - T - B) * (v - d.y[0]) / (d.y[1] - d.y[0]); };
+  var klemme = function (v) { return Math.max(T - 4, Math.min(h - B + 4, v)); };
+  var s = ["<text class='lbl' x='4' y='13'>" + esc(d.titel || "") + "</text>"];
+  (d.ty || []).forEach(function (v) {
+    s.push("<line class='gen-raster' x1='" + L + "' y1='" + Y(v) + "' x2='" + (w - R) + "' y2='" + Y(v) + "'/><text class='lbl' x='" + (L - 4) + "' y='" + (Y(v) + 4) + "' text-anchor='end'>" + esc(d.fy ? d.fy(v) : String(v)) + "</text>");
+  });
+  (d.tx || []).forEach(function (v) {
+    var anker = X(v) > w - R - 20 ? "end" : "middle";
+    s.push("<text class='lbl' x='" + X(v) + "' y='" + (h - 8) + "' text-anchor='" + anker + "'>" + esc(d.fx ? d.fx(v) : String(v)) + "</text>");
+  });
+  s.push("<line class='gen-achse' x1='" + L + "' y1='" + (h - B) + "' x2='" + (w - R) + "' y2='" + (h - B) + "'/><line class='gen-achse' x1='" + L + "' y1='" + T + "' x2='" + L + "' y2='" + (h - B) + "'/>");
+  return {
+    X: X, Y: Y, w: w, h: h, T: T, B: B, L: L, R: R,
+    kurve: function (fn, n, cls, extra) {
+      var p = [];
+      for (var i = 0; i <= n; i++) { var v = d.x[0] + (d.x[1] - d.x[0]) * i / n, y = fn(v); p.push((i ? "L" : "M") + X(v).toFixed(1) + "," + klemme(Y(y)).toFixed(1)); }
+      s.push("<path class='gen-kurve " + (cls || "") + "' " + (extra || "") + " d='" + p.join("") + "'/>");
+    },
+    punkte: function (pts, cls, extra) {
+      s.push("<path class='gen-kurve " + (cls || "") + "' " + (extra || "") + " d='" + pts.map(function (q, i) { return (i ? "L" : "M") + X(q[0]).toFixed(1) + "," + klemme(Y(q[1])).toFixed(1); }).join("") + "'/>");
+    },
+    roh: function (t) { s.push(t); },
+    svg: function () { return s.join(""); }
+  };
+}
+function diagrammHost(cls, w, h, label) {
+  return "<div class='lab-svg-wrap'><svg class='lab-svg " + cls + "' viewBox='0 0 " + w + " " + h + "' role='img' aria-label='" + esc(label) + "'></svg></div>";
+}
+
+/* =====================================================================
+   FREILAUF-LABOR: Abschaltvorgang einer Relaisspule mit/ohne Freilaufdiode
+   ===================================================================== */
+function FreilaufLabor(host) {
+  var mit = false, p = K.FREILAUF;
+  host.innerHTML = "<div class='labor'><h3>Abschalten der Relaisspule (zweites Rechenmodell)</h3>" +
+    "<div class='seg' role='group' aria-label='Freilaufdiode'><button type='button' data-fl='0' aria-pressed='true'>ohne Freilaufdiode</button><button type='button' data-fl='1' aria-pressed='false'>mit Freilaufdiode</button></div>" +
+    diagrammHost("fl-i", 440, 180, "Spulenstrom über der Zeit") + diagrammHost("fl-u", 440, 180, "Spannung an Kl. 86 über der Zeit") +
+    "<p class='klein fl-text' aria-live='polite'></p>" +
+    "<p class='klein'>Rechenbeispiel: Spule " + K.zahl(p.R) + " Ω, " + K.zahl(p.L * 1000) + " mH an " + K.zahl(p.U) + " V; Abfallschwelle " + K.zahl(p.Uab) + " V. Ohne Diode fließt der Strom im Modell über einen Ersatzwiderstand von " + K.zahl(p.Rp / 1000) + " kΩ weiter (steht für Streukapazität und Funkenstrecke). Die Spitzenhöhe hängt deshalb vom Modell ab; real nennt TE als Beispiel " + fv("diode.abschaltspannung") + ". Mechanische Ankerzeiten sind nicht modelliert.</p></div>";
+  function zeichne() {
+    var t0 = -0.5e-3, t1 = 3e-3, ms = function (v) { return K.zahl(v * 1000, 1) + " ms"; };
+    var tab = K.freilaufAbfall(mit), I0 = p.U / p.R, Iab = p.Uab / p.R;
+    var di = Diagramm({ w: 440, h: 180, x: [t0, t1], y: [0, 0.18], tx: [0, 1e-3, 2e-3, 3e-3], ty: [0, 0.05, 0.1, 0.15], fx: ms, fy: function (v) { return K.zahl(v * 1000, 0) + " mA"; }, titel: "Spulenstrom i" });
+    var fn = function (t) { return K.freilauf(t, mit).i; };
+    var pts = [[t0, I0], [0, I0]];
+    for (var k = 0; k <= 800; k++) { var t = t1 * Math.pow(k / 800, 2); pts.push([t, fn(t)]); }
+    di.punkte(pts, "gen-aus");
+    di.roh("<line class='gen-cursor' x1='" + di.X(0) + "' y1='" + di.T + "' x2='" + di.X(0) + "' y2='" + (di.h - di.B) + "'/><text class='lbl' x='" + (di.X(0) + 4) + "' y='" + (di.T + 10) + "'>Schalter öffnet</text>" +
+      "<line class='gen-raster' style='stroke:var(--fehler)' x1='" + di.L + "' y1='" + di.Y(Iab) + "' x2='" + (di.w - di.R) + "' y2='" + di.Y(Iab) + "'/><text class='lbl' x='" + (di.w - 12) + "' y='" + (di.Y(Iab) - 4) + "' text-anchor='end'>Abfallschwelle</text>");
+    $(".fl-i", host).innerHTML = di.svg();
+    var uMin = mit ? -2 : -1300, uMax = mit ? 14 : 100;
+    var du = Diagramm({ w: 440, h: 180, x: [t0, t1], y: [uMin, uMax], tx: [0, 1e-3, 2e-3, 3e-3], ty: mit ? [0, 6, 12] : [-1200, -600, 0], fx: ms, fy: function (v) { return K.zahl(v, 0) + " V"; }, titel: "Spannung Kl. 86 gegen Masse" });
+    var pu = [[t0, p.U], [-1e-9, p.U]];
+    for (var j = 0; j <= 800; j++) { var tt = t1 * Math.pow(j / 800, 2); pu.push([tt, K.freilauf(tt, mit).u86]); }
+    du.punkte(pu, "gen-aus");
+    $(".fl-u", host).innerHTML = du.svg();
+    var spitze = K.freilauf(0, mit).u86;
+    $(".fl-text", host).textContent = (mit
+      ? "Mit Freilaufdiode: Kl. 86 geht nur auf " + K.formatU(spitze) + " (Durchlassspannung der Diode). Der Strom klingt langsam ab; die Abfallschwelle wird nach ca. " + K.zahl(tab * 1000, 2) + " ms erreicht – das Relais fällt später ab."
+      : "Ohne Freilaufdiode: Kl. 86 springt im Modell auf " + K.zahl(spitze, 0) + " V. Am geöffneten Schalter liegen damit über " + K.zahl(p.U - spitze, 0) + " V an. Der Strom bricht nach ca. " + K.zahl(tab * 1e6, 0) + " µs unter die Abfallschwelle.");
+  }
+  host.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-fl]"); if (!b) return;
+    mit = b.dataset.fl === "1";
+    host.querySelectorAll("[data-fl]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+    zeichne();
+  });
+  zeichne();
+  return { zerstoeren: function () {} };
+}
+
+/* =====================================================================
+   SENSOR-LABOR: NTC, Induktivgeber, Hallgeber, Lambdasonde
+   opt.fall: Sensor und Einstellungen fest, Fehler verdeckt
+   ===================================================================== */
+var SENSOR_NAMEN = { ntc: "NTC-Temperatursensor", induktiv: "Induktivgeber", hall: "Hallgeber", lambda: "Lambdasonde" };
+function SensorLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall;
+  var st = { sensor: fall ? fall.sensor : "ntc", T: 20, n: 800, spalt: 0.5, lambda: 1, fehler: { ntc: "ok", induktiv: "ok", hall: "ok" } };
+  if (fall) { Object.keys(fall.setup).forEach(function (k) { st[k] = fall.setup[k]; }); st.fehler[fall.sensor] = fall.fehler; }
+  var winkel = 0, raf = null, letzte = 0;
+  var FEHLERWAHL = { ntc: [["ok", "kein Fehler"], ["unterbrechung", "Unterbrechung"], ["masseschluss", "Kurzschluss nach Masse"]],
+                     induktiv: [["ok", "kein Fehler"], ["unterbrechung", "Leitung unterbrochen"]],
+                     hall: [["ok", "kein Fehler"], ["versorgung", "Versorgung fehlt"]] };
+
+  function aufbau() {
+    var h = "<div class='labor'>";
+    if (!fall) h += "<div class='seg' role='group' aria-label='Sensor'>" + Object.keys(SENSOR_NAMEN).map(function (k) {
+      return "<button type='button' data-sensor='" + k + "' aria-pressed='" + (st.sensor === k) + "'>" + SENSOR_NAMEN[k] + "</button>"; }).join("") + "</div>";
+    var s = st.sensor;
+    if (!fall) {
+      h += "<div class='lab-leiste'>";
+      if (s === "ntc") h += regler("T", "Kühlmitteltemperatur", -30, 120, 5, st.T, " °C");
+      if (s === "induktiv" || s === "hall") h += regler("n", "Drehzahl", 0, 3000, 50, st.n, " 1/min");
+      if (s === "induktiv") h += regler("spalt", "Luftspalt (Rechenbeispiel)", 0.5, 2, 0.1, st.spalt, " mm");
+      if (s === "lambda") h += regler("lambda", "Luftzahl λ", 0.7, 1.3, 0.01, st.lambda, "");
+      if (FEHLERWAHL[s]) h += "<label class='feld'>Fehler einbauen <select data-sfehler>" + FEHLERWAHL[s].map(function (f) {
+        return "<option value='" + f[0] + "'" + (st.fehler[s] === f[0] ? " selected" : "") + ">" + f[1] + "</option>"; }).join("") + "</select></label>";
+      h += "</div>";
+    }
+    if (s === "induktiv" || s === "hall") h += "<div class='zwei-sp'>" + diagrammHost("sen-rad", 200, 200, "Geberrad 60 − 2 mit Sensor") + diagrammHost("sen-osz", 440, 200, "Oszillogramm des Sensorsignals") + "</div>";
+    else if (s === "lambda") h += diagrammHost("sen-l1", 440, 180, "Kennlinie Sprungsonde") + diagrammHost("sen-l2", 440, 180, "Kennlinie Breitbandsonde");
+    else h += diagrammHost("sen-osz", 440, 200, "Kennlinie NTC im Spannungsteiler");
+    h += "<p class='sen-wert' aria-live='polite'></p><p class='klein sen-info'></p></div>";
+    host.innerHTML = h;
+    zeichne();
+  }
+  function regler(k, name, min, max, step, v, einheit) {
+    return "<label class='feld'>" + esc(name) + ": <b data-anz='" + k + "'>" + K.zahl(v, step < 1 ? (step < 0.1 ? 2 : 1) : 0) + esc(einheit) + "</b>" +
+      "<input type='range' data-regler='" + k + "' min='" + min + "' max='" + max + "' step='" + step + "' value='" + v + "'></label>";
+  }
+  function zeichne() {
+    var s = st.sensor, wert = $(".sen-wert", host), info = $(".sen-info", host);
+    if (s === "ntc") {
+      var f = st.fehler.ntc, u = K.ntcU(st.T, f);
+      var d = Diagramm({ w: 440, h: 200, x: [-30, 120], y: [0, 5.5], tx: [-30, 0, 30, 60, 90, 120], ty: [0, 1, 2, 3, 4, 5], fx: function (v) { return v + " °C"; }, fy: function (v) { return v + " V"; },
+                         titel: "Signalspannung über der Temperatur (Sollkennlinie, Rechenmodell)" });
+      d.kurve(function (T) { return K.ntcU(T, "ok"); }, 150, "gen-aus");
+      d.roh("<line class='gen-cursor' x1='" + d.X(st.T) + "' y1='" + d.T + "' x2='" + d.X(st.T) + "' y2='" + (d.h - d.B) + "'/>" +
+            "<circle cx='" + d.X(st.T) + "' cy='" + d.Y(u) + "' r='6' class='sen-mess'/>");
+      $(".sen-osz", host).innerHTML = d.svg();
+      wert.innerHTML = "Messwert Signal gegen Masse: <b>" + K.formatU(u) + "</b>" + (verdeckt ? "" : " · Sensorwiderstand: " + (f === "ok" ? K.formatR(K.ntcR(st.T)) : f === "unterbrechung" ? "OL" : "≈ 0 Ω"));
+      info.textContent = "Punkt = gemessene Spannung bei der eingestellten Temperatur, Linie = Sollkennlinie. " + F.sensor.ntcU.t + ": " + F.sensor.ntcU.text + ".";
+    } else if (s === "lambda") {
+      var d1 = Diagramm({ w: 440, h: 180, x: [0.7, 1.3], y: [0, 1], tx: [0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3], ty: [0, 0.45, 0.9], fx: function (v) { return K.zahl(v, 1); }, fy: function (v) { return K.zahl(v, 2) + " V"; },
+                          titel: "Sprungsonde: Sondenspannung über λ (schematisch)" });
+      d1.kurve(K.lambdaU, 240, "gen-aus");
+      d1.roh("<circle cx='" + d1.X(st.lambda) + "' cy='" + d1.Y(K.lambdaU(st.lambda)) + "' r='6' class='sen-mess'/>");
+      $(".sen-l1", host).innerHTML = d1.svg();
+      var d2 = Diagramm({ w: 440, h: 180, x: [0.7, 1.3], y: [-1.8, 1.2], tx: [0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3], ty: [-1.5, -1, -0.5, 0, 0.5, 1], fx: function (v) { return K.zahl(v, 1); }, fy: function (v) { return K.zahl(v, 1) + " mA"; },
+                          titel: "Breitbandsonde: Pumpstrom über λ (schematisch)" });
+      d2.kurve(K.lambdaIp, 120, "gen-aus");
+      d2.roh("<circle cx='" + d2.X(st.lambda) + "' cy='" + d2.Y(K.lambdaIp(st.lambda)) + "' r='6' class='sen-mess'/>");
+      $(".sen-l2", host).innerHTML = d2.svg();
+      var art = st.lambda < 0.995 ? "fett (Luftmangel)" : st.lambda > 1.005 ? "mager (Luftüberschuss)" : "stöchiometrisch (λ = 1)";
+      wert.innerHTML = "λ = " + K.zahl(st.lambda, 2) + " – " + art + ": Sprungsonde " + K.formatU(K.lambdaU(st.lambda)) + ", Breitbandsonde Pumpstrom " + K.zahl(K.lambdaIp(st.lambda), 2) + " mA";
+      info.textContent = "Kennlinien schematisch (Rechenmodell); belegt sind: " + F.sensor.lambdaSprung.text + "; " + F.sensor.lambdaRef.t + " " + F.sensor.lambdaRef.text + "; " + F.sensor.lambdaPump.text + ".";
+    } else {
+      zeichneOsz();
+    }
+  }
+  function signal(th, n, f, spalt) { return st.sensor === "hall" ? K.hallU(th, f) : K.induktivU(th, n, spalt, f); }
+  function zeichneOsz() {
+    var s = st.sensor, f = st.fehler[s], n = st.n;
+    var yr = s === "hall" ? [-0.5, 6] : [-16, 16];
+    var tU = n > 0 ? 60 / n : 0;
+    var d = Diagramm({ w: 440, h: 200, x: [0, 1], y: yr, tx: [0, 0.5, 1], ty: s === "hall" ? [0, 5] : [-15, 0, 15],
+                       fx: function (v) { return n > 0 ? K.zahl(v * tU * 1000, 0) + " ms" : (v ? "" : "Stillstand"); }, fy: function (v) { return v + " V"; },
+                       titel: "Signal über eine Umdrehung" + (n > 0 ? " (" + K.zahl(tU * 1000, 0) + " ms)" : "") });
+    var TH = function (x) { return (x + 0.5) * 2 * Math.PI; };   // halbe Umdrehung versetzt: Lücke in der Bildmitte
+    if (fall && s === "induktiv") d.kurve(function (x) { return K.induktivU(TH(x), n, K.SENSOR.induktiv.spaltRef, "ok"); }, 1200, "", "stroke='#8a98a6' stroke-dasharray='3 3'");
+    if (n > 0) d.kurve(function (x) { return signal(TH(x), n, f, st.spalt); }, 1200, "gen-aus");
+    else { var v0 = signal(winkel, 0, f, st.spalt); d.punkte([[0, v0], [1, v0]], "gen-aus"); }
+    d.roh("<line class='gen-cursor sen-cursor' x1='0' y1='" + d.T + "' x2='0' y2='" + (d.h - d.B) + "'/>");
+    $(".sen-osz", host).innerHTML = d.svg();
+    $(".sen-osz", host).dataset.l = d.L; $(".sen-osz", host).dataset.r = d.w - d.R;
+    var wert = $(".sen-wert", host), info = $(".sen-info", host);
+    if (s === "induktiv") {
+      var amp = (f === "ok" && n > 0) ? K.SENSOR.induktiv.kAmp * n * K.SENSOR.induktiv.spaltRef / st.spalt : 0;
+      wert.innerHTML = "Zahnfrequenz: <b>" + K.zahl(n * K.SENSOR.rad.teilung / 60, 0) + " Hz</b> · Scheitelwert: <b>" + K.zahl(amp, 1) + " V</b> (Rechenbeispiel)";
+      info.textContent = fall ? "Gestrichelt: Referenzsignal bei gleicher Drehzahl und 0,5 mm Luftspalt (Rechenbeispiel)." : "Die Lücke (2 fehlende Zähne) ist die Bezugsmarke. Amplitude und Frequenz steigen mit der Drehzahl; ein größerer Luftspalt verkleinert die Amplitude. Bei Stillstand: keine Spannung.";
+    } else {
+      wert.innerHTML = "Zahnfrequenz: <b>" + K.zahl(n * K.SENSOR.rad.teilung / 60, 0) + " Hz</b> · Pegel: " + (f === "ok" ? K.zahl(K.SENSOR.hall.low) + " V / " + K.zahl(K.SENSOR.hall.high) + " V (Rechenbeispiel)" : "kein Wechsel");
+      info.textContent = "Rechtecksignal mit festen Pegeln, unabhängig von der Drehzahl. Auch bei Stillstand liegt je nach Zahnstellung ein fester Pegel an. " + F.sensor.hallOhm.text + ".";
+    }
+    zeichneRad();
+  }
+  function zeichneRad() {
+    var svg = $(".sen-rad", host); if (!svg) return;
+    var cx = 100, cy = 112, r = 70, t = K.SENSOR.rad.teilung, s = [];
+    s.push("<g class='sen-radg' transform='rotate(" + (-winkel * 180 / Math.PI).toFixed(2) + " " + cx + " " + cy + ")'>");
+    s.push("<circle cx='" + cx + "' cy='" + cy + "' r='" + (r - 6) + "' class='sen-scheibe'/>");
+    for (var k = 0; k < t - K.SENSOR.rad.fehlend; k++) {
+      var a = (k + 0.25) / t * 2 * Math.PI - Math.PI / 2;   // Zahn mittig in der ersten Hälfte der Teilung
+      s.push("<line class='sen-zahn' x1='" + (cx + (r - 6) * Math.cos(a)).toFixed(1) + "' y1='" + (cy + (r - 6) * Math.sin(a)).toFixed(1) + "' x2='" + (cx + r * Math.cos(a)).toFixed(1) + "' y2='" + (cy + r * Math.sin(a)).toFixed(1) + "'/>");
+    }
+    s.push("</g><rect class='sen-geber' x='" + (cx - 7) + "' y='" + (cy - r - 26) + "' width='14' height='18' rx='2'/>" +
+           "<text class='lbl' x='" + (cx + 12) + "' y='" + (cy - r - 12) + "'>Sensor</text><text class='lbl' x='4' y='196'>Geberrad 60 − 2</text>");
+    svg.innerHTML = s.join("");
+  }
+  function animiere(t) {
+    var dt = letzte ? Math.min(0.1, (t - letzte) / 1000) : 0; letzte = t;
+    var s = st.sensor;
+    if ((s === "induktiv" || s === "hall") && st.n > 0) {
+      winkel = (winkel + 2 * Math.PI * (st.n / 60) * 0.02 * dt) % (2 * Math.PI);   // Darstellung 50-fach verlangsamt
+      var g = $(".sen-radg", host); if (g) g.setAttribute("transform", "rotate(" + (-winkel * 180 / Math.PI).toFixed(2) + " 100 112)");
+      var osz = $(".sen-osz", host), c = $(".sen-cursor", host);
+      if (c && osz) { var L = +osz.dataset.l, R = +osz.dataset.r, x = (L + (R - L) * (((winkel / (2 * Math.PI)) + 0.5) % 1)).toFixed(1); c.setAttribute("x1", x); c.setAttribute("x2", x); }
+    }
+    raf = requestAnimationFrame(animiere);
+  }
+  host.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-sensor]"); if (!b) return;
+    st.sensor = b.dataset.sensor; aufbau();
+  });
+  host.addEventListener("input", function (ev) {
+    var k = ev.target.dataset.regler; if (!k) return;
+    st[k] = +ev.target.value;
+    var a = $("[data-anz='" + k + "']", host), stp = +ev.target.step;
+    if (a) a.textContent = K.zahl(st[k], stp < 1 ? (stp < 0.1 ? 2 : 1) : 0) + ({ T: " °C", n: " 1/min", spalt: " mm", lambda: "" })[k];
+    zeichne();
+  });
+  host.addEventListener("change", function (ev) { if (ev.target.hasAttribute("data-sfehler")) { st.fehler[st.sensor] = ev.target.value; zeichne(); } });
+  aufbau();
+  if (!reduziert) raf = requestAnimationFrame(animiere);
+  return {
+    zerstoeren: function () { if (raf) cancelAnimationFrame(raf); raf = null; },
+    aufdecken: function () { verdeckt = false; zeichne(); }
+  };
+}
+
+/* =====================================================================
+   PWM-LABOR: Tastverhältnis, masse-/plusseitige Ansteuerung, Messpunkt
+   ===================================================================== */
+function PwmLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null;
+  var st = fall ? { D: fall.setup.D, art: fall.setup.art, fehler: fall.fehler } : { D: 0.25, art: "masse", fehler: null };
+  var h = "<div class='labor'>";
+  if (!fall) h += "<div class='lab-leiste'><label class='feld'>Tastverhältnis (Einschaltdauer): <b data-anz='D'>" + Math.round(st.D * 100) + " %</b><input type='range' data-pwm='D' min='0' max='100' step='5' value='" + st.D * 100 + "'></label>" +
+    "<div class='seg' role='group' aria-label='Ansteuerung'><button type='button' data-art='masse' aria-pressed='true'>masseseitig</button><button type='button' data-art='plus' aria-pressed='false'>plusseitig</button></div>" +
+    "<label class='feld'>Fehler einbauen <select data-pwm='fehler'><option value=''>kein Fehler</option><option value='endstufe'>Endstufe schaltet nicht</option><option value='plus'>Aktor ohne Plus / unterbrochen</option></select></label></div>";
+  h += diagrammHost("pwm-osz", 440, 190, "Oszillogramm am Messpunkt") + "<div class='pwm-werte' aria-live='polite'></div></div>";
+  host.innerHTML = h;
+  function zeichne() {
+    var per = 1 / K.PWM.f, kw = K.pwmKennwerte(st.D, st.art, st.fehler);
+    var d = Diagramm({ w: 440, h: 190, x: [0, 3], y: [-1, 14], tx: [0, 1, 2, 3], ty: [0, 6, 12], fx: function (v) { return K.zahl(v * per * 1000, 0) + " ms"; }, fy: function (v) { return v + " V"; },
+                       titel: "Messpunkt " + (st.art === "masse" ? "Steuerleitung (Aktor-Minus)" : "Aktor-Plus") + " gegen Masse" });
+    var pts = [];
+    for (var i = 0; i <= 3 * 400; i++) { var x = i / 400; pts.push([x, K.pwmMesspunkt(x - 1e-9, st.D, st.art, st.fehler)]); }
+    d.punkte(pts, "gen-aus");
+    d.roh("<line class='gen-raster' style='stroke:var(--steuer);stroke-dasharray:6 4' x1='" + d.L + "' y1='" + d.Y(kw.mittelMess) + "' x2='" + (d.w - d.R) + "' y2='" + d.Y(kw.mittelMess) + "'/>" +
+          "<text class='lbl' x='" + (d.w - 120) + "' y='" + (d.Y(kw.mittelMess) - 4) + "' style='fill:var(--steuer)'>Mittelwert</text>");
+    $(".pwm-osz", host).innerHTML = d.svg();
+    var hell = Math.min(1, kw.pMittel / (K.PWM.Ub * K.PWM.Ub / K.PWM.R));
+    $(".pwm-werte", host).innerHTML = "<p>Multimeter (V DC) am Messpunkt: <b>" + K.formatU(kw.mittelMess) + "</b></p>" +
+      (fall ? "" : "<p>Mittelwert der Spannung am Aktor: " + K.formatU(kw.uAktor) + " · mittlerer Strom " + K.formatI(kw.iMittel) + " · mittlere Leistung " + K.zahl(kw.pMittel, 1) + " W (Rechenbeispiel)</p>" +
+      "<p class='klein'><span class='pwm-lampe' style='opacity:" + (0.15 + 0.85 * hell).toFixed(2) + "'></span> Lampe als Aktor (" + K.zahl(K.PWM.R) + " Ω)</p>") +
+      "<p class='klein'>" + (st.art === "masse" ? "Masseseitig: 0 V am Messpunkt = Aktor eingeschaltet." : "Plusseitig: Bordnetzspannung am Messpunkt = Aktor eingeschaltet.") + "</p>";
+  }
+  host.addEventListener("input", function (ev) {
+    if (ev.target.dataset.pwm !== "D") return;
+    st.D = +ev.target.value / 100; $("[data-anz='D']", host).textContent = Math.round(st.D * 100) + " %"; zeichne();
+  });
+  host.addEventListener("change", function (ev) { if (ev.target.dataset.pwm === "fehler") { st.fehler = ev.target.value || null; zeichne(); } });
+  host.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-art]"); if (!b) return;
+    st.art = b.dataset.art; host.querySelectorAll("[data-art]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); zeichne();
+  });
+  zeichne();
+  return { zerstoeren: function () {}, aufdecken: function () {} };
+}
+
+/** Signalfall (Sensoren, PWM): Messbild deuten, Befund wählen */
+function seiteSignalFall(t, f) {
+  setzeTitel("Fall: " + f.titel);
+  app.innerHTML = "<nav class='brot'><a href='#/'>Themen</a> › <a href='#/thema/" + t.id + "/training'>" + esc(t.titel) + "</a> › Fall</nav>" +
+    "<h2>Trainingsfall: " + esc(f.titel) + "</h2><p class='symptom'><b>Befund:</b> " + esc(f.symptom) + "</p><div class='labor-host'></div>" +
+    "<div class='antwort'><label class='feld'>Deine Diagnose <select id='antwort'><option value=''>– wählen –</option>" +
+    f.antworten.map(function (a) { return "<option value='" + esc(a.id) + "'>" + esc(a.text) + "</option>"; }).join("") +
+    "</select></label><button type='button' class='btn' id='pruefen'>Antwort prüfen</button></div><div id='rueck' aria-live='polite'></div>";
+  aktivesLabor = (t.animation === "pwm" ? PwmLabor : SensorLabor)($(".labor-host", app), { fall: f });
+  $("#pruefen").addEventListener("click", function () {
+    var a = $("#antwort").value;
+    if (!a) { toast("Bitte eine Diagnose wählen."); return; }
+    var ok = a === f.loesung, richtig = f.antworten.filter(function (x) { return x.id === f.loesung; })[0];
+    var p = P.faelle[f.id] || (P.faelle[f.id] = { richtig: 0, falsch: 0, zuletzt: null, letztesErgebnis: null });
+    if (ok) p.richtig++; else p.falsch++;
+    p.zuletzt = new Date().toISOString(); p.letztesErgebnis = ok; speichern();
+    aktivesLabor.aufdecken();
+    $("#rueck").innerHTML = "<div class='rueck " + (ok ? "ok" : "falsch") + "'><p><b>" + (ok ? "Richtig!" : "Nicht ganz.") + "</b> Richtig ist: " + esc(richtig.text) + ".</p><p>" + esc(f.erklaerung) + "</p>" +
+      "<p><a class='btn' href='#/fall/" + f.id + "?neu=" + Date.now() + "'>Fall neu starten</a> <a class='btn sekundaer' href='#/thema/" + t.id + "/animation'>Zur Animation</a></p></div>";
+    $("#pruefen").disabled = true;
+  });
+}
+
 var aktivesLabor = null;
 function aufraeumen() { if (aktivesLabor) { aktivesLabor.zerstoeren(); aktivesLabor = null; } }
 function setzeTitel(t) { document.title = t ? t + " – KFZ-Elektronik Trainer" : "KFZ-Elektronik Trainer"; }
@@ -1987,9 +2843,18 @@ function seiteThema(id, teil) {
     inhalt.innerHTML = "<p class='klein'>Drehstrom und B6-Gleichrichter – idealisiertes Rechenmodell ohne Batterie und Last. Werte in Vielfachen des Scheitelwerts Û einer Phasenspannung. Leitende Dioden und Wicklungen leuchten gelb.</p><div class='labor-host'></div>";
     aktivesLabor = GeneratorLabor($(".labor-host", inhalt));
     markiereGelesen(t.id, "animation");
+  } else if (teil === "animation" && (t.animation === "sensoren" || t.animation === "pwm")) {
+    inhalt.innerHTML = "<p class='klein'>" + (t.animation === "pwm" ? "PWM-Ansteuerung eines Aktors – Rechenmodell mit ohmscher Last." : "Sensorsignale und Kennlinien – schematische Rechenmodelle, Werte sind Rechenbeispiele.") + "</p><div class='labor-host'></div>";
+    aktivesLabor = (t.animation === "pwm" ? PwmLabor : SensorLabor)($(".labor-host", inhalt));
+    markiereGelesen(t.id, "animation");
   } else if (teil === "animation") {
-    inhalt.innerHTML = "<p class='klein'>" + esc(net.titel) + " – Gleichstrom, eingeschwungener Zustand. Alle Bauteilwerte sind Rechenbeispiele.</p><div class='labor-host'></div>";
-    aktivesLabor = Labor($(".labor-host", inhalt), net);
+    inhalt.innerHTML = "<p class='klein'>" + esc(net.titel) + " – Gleichstrom, eingeschwungener Zustand. Alle Bauteilwerte sind Rechenbeispiele.</p><div class='labor-host'></div>" +
+      (t.zusatz === "freilauf" ? "<div class='zusatz-host'></div>" : "");
+    var lab = Labor($(".labor-host", inhalt), net);
+    if (t.zusatz === "freilauf") {
+      var zus = FreilaufLabor($(".zusatz-host", inhalt));
+      aktivesLabor = { zerstoeren: function () { lab.zerstoeren(); zus.zerstoeren(); } };
+    } else aktivesLabor = lab;
     markiereGelesen(t.id, "animation");
   } else if (teil === "training") {
     var fa = faelleVon(t);
@@ -2013,6 +2878,7 @@ function seiteFall(id) {
   var x = findeFall(id); if (!x) return seiteNichtGefunden();
   var t = x.thema, f = x.fall;
   if (t.animation === "generator") return seiteGenFall(t, f);
+  if (K.SIGNAL_FAELLE[t.id]) return seiteSignalFall(t, f);
   var net = K.NETZE[t.netz];
   setzeTitel("Fall: " + f.titel);
   app.innerHTML = "<nav class='brot'><a href='#/'>Themen</a> › <a href='#/thema/" + t.id + "/training'>" + esc(t.titel) + "</a> › Fall</nav>" +
@@ -2082,7 +2948,7 @@ function quelleHTML(q) {
 function seiteFakten() {
   setzeTitel("Fachwerte & Quellen");
   var GRUPPEN = [["hv", "Hochvolt (UN R100)"], ["ove", "Österreich: OVE-Richtlinie R 19"], ["can", "CAN"], ["lin", "LIN"], ["flexray", "FlexRay"],
-                 ["klemmen", "Klemmenbezeichnungen (DIN 72552)"], ["generator", "Generator"], ["motor", "Elektromotoren"], ["messgeraet", "Messgerät"], ["physik", "Physik"]];
+                 ["klemmen", "Klemmenbezeichnungen (DIN 72552)"], ["generator", "Generator"], ["motor", "Elektromotoren, Starter"], ["sensor", "Sensoren"], ["aktor", "Aktoren (PWM)"], ["diode", "Diode und Freilaufdiode"], ["messgeraet", "Messgerät"], ["physik", "Physik"]];
   var h = "<nav class='brot'><a href='#/'>Themen</a> › Fachwerte</nav><h2>Fachwerte & Quellen</h2>" +
     "<p>Stand: " + esc(F.meta.stand) + ", geprüft am " + esc(F.meta.geprueft) + ". Alle Zahlenwerte der App kommen aus dieser Tabelle oder sind als Rechenbeispiel gekennzeichnet.</p>" +
     "<p class='legende'>" + Object.keys(STATUS_TXT).map(function (k) { return "<span class='st st-" + k + "'>" + STATUS_TXT[k][0] + "</span> " + esc(STATUS_TXT[k][1]); }).join("<br>") + "</p>";

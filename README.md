@@ -12,21 +12,27 @@ Cloudflare Pages ausgeliefert. Die Oberfläche ist deutsch.
 | Gebiet | Thema | Animation | Trainingsfälle |
 |---|---|---|---|
 | Grundlagen | Grundstromkreis | Schaltungslabor | 2 |
+| Grundlagen | Reihen- und Parallelschaltung | Schaltungslabor, Umschalter Reihe/Parallel | 3 |
+| Grundlagen | Diode und Freilaufdiode | Schaltungslabor (Durchlass/Sperr, Relais mit Freilaufdiode) und Abschaltvorgang mit/ohne Diode | 2 |
 | Grundlagen | Relais | Schaltungslabor (Steuer- und Laststrom getrennt) | 1 |
 | Grundlagen | Klemmenbezeichnungen (DIN 72552 und Praxis) | Zündanlassschalter mit Kl. 30/15/X/50 und Starter | 2 |
-| Motoren und Generator | Elektromotoren (Reihenschluss-, Permanentmagnet-, Schritt-, BLDC-, Asynchron- und Synchronmotor) | Fensterheber mit Drehrichtungsumkehr über zwei Relais | 2 |
-| Motoren und Generator | Generator (Drehstrom, B6-Gleichrichter, Regler, LIN) | Sternschaltung und B6-Brücke mit leitenden Dioden und Oszillogramm | 4 (Oszillogramm deuten) |
+| Sensoren und Aktoren | Sensoren (NTC, Induktivgeber, Hallgeber, Lambdasonde) | Kennlinien, Geberrad 60 − 2 mit Oszillogramm | 4 (Signal deuten) |
+| Sensoren und Aktoren | Aktoren mit PWM | Tastverhältnis, Messpunkt masse-/plusseitig, Multimeter-Mittelwert | 3 (Signal deuten) |
+| Sensoren und Aktoren | Elektromotoren (Reihenschluss-, Permanentmagnet-, Schritt-, BLDC-, Asynchron- und Synchronmotor) | Fensterheber mit Drehrichtungsumkehr über zwei Relais | 2 |
+| Lade- und Startsystem | Generator (Drehstrom, B6-Gleichrichter, Regler, LIN) | Sternschaltung und B6-Brücke mit leitenden Dioden und Oszillogramm | 4 (Oszillogramm deuten) |
+| Lade- und Startsystem | Ladesystem | Schaltungslabor mit Ladekontrollleuchte, B+ und Masse | 3 |
+| Lade- und Startsystem | Startsystem | Schaltungslabor mit Magnetschalter und Hauptstromkreis | 3 |
 
 ## Dateien
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten und Generator-Modell (ohne DOM), `<script id="ui">` die Oberfläche |
+| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor- und PWM-Modelle (ohne DOM), `<script id="ui">` die Oberfläche |
 | `manifest.webmanifest` | PWA-Manifest |
 | `sw.js` | Service Worker: Precache; Navigation network-first, alles andere cache-first; Update erst nach Bestätigung durch den Nutzer |
 | `icons/` | SVG-Quellen sowie PNGs (192, 512, maskable, apple-touch) |
 | `_headers` | Cache- und Sicherheits-Header für Cloudflare Pages |
-| `tools/test-engine.mjs` | `node --test tools/test-engine.mjs` prüft FACTS, Netzlisten, Engine und Generator-Modell gegen Handrechnung |
+| `tools/test-engine.mjs` | `node --test tools/test-engine.mjs` prüft FACTS, Netzlisten, Fälle, Engine und alle Rechenmodelle gegen Handrechnung |
 | `tools/smoke.cjs` | `node tools/smoke.cjs [--shots <ordner>]` ist der Browser-Rauchtest (Playwright) und prüft auch den Offline-Start |
 
 Nach jeder Änderung an einer gecachten Datei `CACHE` in `sw.js` hochzählen.
@@ -73,7 +79,8 @@ Kl. X ist herstellerabhängig.
   Uhrzeigersinn), `schalter`, `sicherung`, `diode`, `relais_spule`, `relais_kontakt` (schliesser/oeffner) und `leitung`.
 - `bedienung` fasst mehrere Schalter zu einem Bedienelement mit festen Stellungen zusammen. Diese Schalter
   lassen sich nicht einzeln schalten. Ein Fall kann mit `stellung` eine Stellung vorgeben.
-- Fehler je Element: `unterbrechung`, `uebergang` (pin, R), `masseschluss` (pin), `plusschluss` (pin).
+- Fehler je Element: `unterbrechung`, `uebergang` (pin, R), `masseschluss` (pin), `plusschluss` (pin); bei Widerstand,
+  Lampe, Motor, Diode und Relaisspule zusätzlich `kurzschluss` (Bauteil überbrückt, z. B. durchlegierte Diode).
 - Lösung: Knotenpotenzialverfahren; Dioden, Relais und Sicherungen werden iterativ gelöst. Gerechnet wird
   Gleichstrom im eingeschwungenen Zustand.
 - Multimeter: Spannung mit 10 MΩ Innenwiderstand; Widerstand nur bei abgeklemmter Batterie; Strom in Reihe zum Element.
@@ -87,13 +94,32 @@ Kontrollwerte im Test: Minimum 1,5 Û, Maximum √3 Û, Mittelwert 3√3/π Û. 
 1 Einbruch je Periode, eine unterbrochene Wicklung 2.
 Grenzwerte für die Welligkeit nennt die App nicht, weil sich die Quellen widersprechen (`generator.rippleGrenze`, herstellerabhängig).
 
+## Rechenmodelle Paket 3 (Rechenbeispiele, schematisch)
+
+Alle Zahlen dieser Modelle sind Rechenbeispiele. Belegte Fachaussagen stehen in `FACTS.sensor`, `FACTS.aktor` und `FACTS.diode`.
+
+- **Freilauf**: Spule 12 V, 80 Ω, 0,1 H. Ohne Diode klingt der Strom über einen angenommenen Parallelwiderstand von 8 kΩ
+  (Isolation, Schaltstrecke) ab: Spitze −I0·Rp = −1200 V. Das liegt im Bereich 1.000–1.500 V nach TE. Mit Diode bleibt
+  die Spannung bei −0,7 V und das Relais fällt später ab (1,54 ms statt 17 µs, nur elektrisch).
+- **NTC**: B-Modell mit R25 = 2,5 kΩ und B = 3950 K, also R(80 °C) ≈ 300 Ω. Spannungsteiler 5 V über 2,5 kΩ.
+  Unterbrechung → Referenzspannung, Masseschluss → 0 V.
+- **Geberrad 60 − 2**: Induktivgeber als Sinus je Zahn. Die Amplitude wächst mit der Drehzahl und fällt bei
+  größerem Luftspalt; in der Lücke zeigt das Modell 0 V (schematisch). Hallgeber als Rechteck 0/5 V.
+- **Lambdasonde**: Sprungsonde als Kennlinie 0,1…0,9 V mit 450 mV bei λ = 1 (Bosch LSF-4.2). Breitbandsonde:
+  Pumpstrom 3,7·(1 − 1/λ) mA, also 0 bei λ = 1, fett negativ, mager positiv. Nach Bosch ist er nur über OBD messbar.
+- **PWM**: ohmscher Aktor, 12,6 V, 6 Ω. Mittelwert Ub·D. An der masseseitigen Steuerleitung zeigt das Multimeter Ub·(1 − D).
+- **Ladesystem**: Generator als geregelte Quelle 14,4 V, ohne Selbsterregung. **Startsystem**: Starter als Ersatzwiderstand ohne Gegen-EMK
+  (Blockierstrom, daher obere Abschätzung).
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
 - [x] **Paket 2** Engine: Netzliste → SVG → Spannungen und Ströme → Animation; Umschalter technische Stromrichtung /
       Elektronenfluss; Tempo folgt der Stromstärke; vier Fehlerarten je Element; Multimeter (V/Ω/A)
 - [x] Klemmenbezeichnungen, Elektromotoren, Generator (Erweiterung)
-- [ ] Paket 3–6 sowie die Übernahme der bestehenden Module und der 14 Trainingsfälle aus der bisherigen
+- [x] **Paket 3** Module mit der Engine: Reihen-/Parallelschaltung, Diode und Freilaufdiode, Sensoren (NTC, Hall,
+      induktiv, Lambdasonde), Aktoren mit PWM, Lade- und Startsystem; neue Fehlerart Kurzschluss
+- [ ] Paket 4–6 sowie die Übernahme der bestehenden Module und der 14 Trainingsfälle aus der bisherigen
       Trainer-`index.html`; diese Datei lag noch nicht vor
 
 ## Offene Punkte (TODO-PRUEFEN)

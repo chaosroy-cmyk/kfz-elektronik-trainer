@@ -34,6 +34,7 @@ server.listen(0, "127.0.0.1", async () => {
   const p = await ctx.newPage();
   p.on("pageerror", e => fehler.push("Laufzeitfehler: " + e.message));
   p.on("console", m => { if (m.type() === "error") fehler.push("Konsole: " + m.text()); });
+  const txt = async sel => (await p.textContent(sel)).replace(/\u00a0/g, " ");
   const shot = async n => { if (SHOTS) await p.screenshot({ path: path.join(SHOTS, n), fullPage: true }); };
   try {
     await p.goto(base + "index.html", { waitUntil: "networkidle" });
@@ -119,6 +120,65 @@ server.listen(0, "127.0.0.1", async () => {
     await p.selectOption("#antwort", "diode"); await p.click("#pruefen");
     const rg = await p.textContent("#rueck");
     pruefe(/Richtig/.test(rg) && /Plusdiode V/.test(rg), "Generator-Fall gelöst, Fehler aufgedeckt");
+
+    // Paket 3: Reihe/Parallel
+    await p.goto(base + "index.html#/thema/reihenparallel/animation"); await p.waitForSelector(".lab-svg .el");
+    await p.click("[data-modus=messen]"); await p.click("[data-art=I]"); await p.selectOption("[data-wahl=element]", "H1");
+    const iReihe = await txt(".mm-wert");
+    await p.click("[data-modus=bedienen]"); await p.click("[data-bedienung=art][data-stellung='2']");
+    await p.click("[data-modus=messen]"); await p.click("[data-art=I]"); await p.selectOption("[data-wahl=element]", "H1");
+    const iPar = await txt(".mm-wert");
+    pruefe(iReihe === "916 mA" && iPar === "1,82 A", "Reihe/Parallel: Lampenstrom 916 mA bzw. 1,82 A (" + iReihe + " / " + iPar + ")");
+    await shot("reihenparallel.png");
+
+    // Diode mit Freilauf-Labor
+    await p.goto(base + "index.html#/thema/diode/animation"); await p.waitForSelector(".lab-svg .el"); await p.waitForSelector(".fl-u path");
+    pruefe(/springt im Modell auf −1200 V/.test(await txt(".fl-text")), "Freilauf: ohne Diode Spitze −1200 V (Modell)");
+    await p.click("[data-fl='1']");
+    pruefe(/−700 mV/.test(await txt(".fl-text")) && /1,54 ms/.test(await txt(".fl-text")), "Freilauf: mit Diode −0,7 V, Abfall nach 1,54 ms");
+    await shot("diode.png");
+    await p.goto(base + "index.html#/fall/di-1"); await p.waitForSelector(".lab-svg .el");
+    await p.click("[data-schalter=S1]");
+    pruefe(/F1 hat ausgelöst/.test(await txt("#toast")), "Fall di-1: durchlegierte Freilaufdiode löst F1 aus");
+    await p.selectOption("#antwort", "D3"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")), "Fall di-1 gelöst");
+
+    // Sensoren
+    await p.goto(base + "index.html#/thema/sensoren/animation"); await p.waitForSelector(".sen-osz path");
+    pruefe(/2,781 V/.test(await txt(".sen-wert")), "NTC bei 20 °C: 2,781 V (Rechenmodell)");
+    await p.click("[data-sensor=induktiv]"); await p.waitForSelector(".sen-rad line");
+    pruefe((await p.$$(".sen-rad .sen-zahn")).length === 58, "Geberrad mit 58 Zähnen (60 − 2)");
+    pruefe(/800 Hz/.test(await txt(".sen-wert")), "Induktivgeber 800 1/min: Zahnfrequenz 800 Hz");
+    await shot("sensor-induktiv.png");
+    await p.click("[data-sensor=lambda]"); await p.waitForSelector(".sen-l2 path");
+    pruefe(/450 mV/.test(await txt(".sen-wert")) && /0,00 mA/.test(await txt(".sen-wert")), "Lambda 1: Sprungsonde 450 mV, Pumpstrom 0 mA");
+    await p.goto(base + "index.html#/fall/sen-1"); await p.waitForSelector(".sen-osz path");
+    pruefe(/5,000 V/.test(await txt(".sen-wert")), "Fall sen-1: Signal auf Referenzspannung 5 V");
+    await p.selectOption("#antwort", "unterbrechung"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")), "Fall sen-1 gelöst");
+
+    // PWM
+    await p.goto(base + "index.html#/thema/pwm/animation"); await p.waitForSelector(".pwm-osz path");
+    pruefe(/9,450 V/.test(await txt(".pwm-werte")) && /3,150 V/.test(await txt(".pwm-werte")), "PWM masseseitig 25 %: Messpunkt 9,45 V, Aktor 3,15 V");
+    await p.click("[data-art=plus]");
+    pruefe(/Multimeter \(V DC\) am Messpunkt: 3,150 V/.test(await txt(".pwm-werte")), "PWM plusseitig 25 %: Messpunkt 3,15 V");
+    await shot("pwm.png");
+    await p.goto(base + "index.html#/fall/pwm-1"); await p.waitForSelector(".pwm-osz path");
+    await p.selectOption("#antwort", "25"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")), "Fall pwm-1 gelöst");
+
+    // Lade- und Startsystem
+    await p.goto(base + "index.html#/thema/ladesystem/animation"); await p.waitForSelector(".lab-svg .el");
+    await p.click("[data-bedienung=zm][data-stellung='1']"); await p.waitForTimeout(200);
+    await p.click("[data-modus=messen]"); await p.click("[data-art=I]"); await p.selectOption("[data-wahl=element]", "H1");
+    const iLL = await txt(".mm-wert");
+    pruefe(/^1\d\d mA$/.test(iLL), "Ladekontrollleuchte bei Zündung ein leuchtet (" + iLL + ")");
+    await shot("ladesystem.png");
+    await p.goto(base + "index.html#/thema/startsystem/animation"); await p.waitForSelector(".lab-svg .el");
+    await p.click("[data-bedienung=zas][data-stellung='1']"); await p.waitForTimeout(300);
+    await p.click("[data-modus=messen]"); await p.click("[data-art=I]"); await p.selectOption("[data-wahl=element]", "MS");
+    pruefe(/^149 A$/.test(await txt(".mm-wert")), "Starterstrom beim Starten 149 A (Rechenbeispiel)");
+    await shot("startsystem.png");
 
     await p.goto(base + "index.html#/fall/gsk-1"); await p.waitForSelector(".lab-svg .el");
     pruefe((await p.$$(".fehler-mark")).length === 0, "Fehler im Trainingsfall verdeckt");

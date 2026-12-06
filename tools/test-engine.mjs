@@ -347,3 +347,188 @@ test("Gleichrichter: unterbrochene Diode → Einbruch einmal je Periode, Wicklun
 test("Generator-Fälle verweisen auf gültige Fehler", () => {
   for (const f of K.GEN_FAELLE) assert.ok(K.genFehler(f.fehler));
 });
+
+/* ---------------- Paket 3: Fehlerart Kurzschluss, neue Netzlisten ---------------- */
+function fallZustand(net, f) {
+  const z = K.neuerZustand(net);
+  for (const k in (f.stellung || {})) K.setzeStellung(net, z, k, f.stellung[k]);
+  for (const fe of f.fehler || []) z.fehler[fe.element] = { typ: fe.typ, pin: fe.pin, R: fe.R };
+  return z;
+}
+const RP = K.NETZE.reihenparallel, DI = K.NETZE.diode, LA = K.NETZE.ladesystem, ST = K.NETZE.startsystem;
+const fallVon = (net, id) => net.faelle.find(f => f.id === id);
+const rLampe21 = 12 * 12 / 21;
+
+test("Kurzschluss: Bauteil wird überbrückt (zweigF)", () => {
+  const z = K.neuerZustand(RP); z.fehler.H1 = { typ: "kurzschluss" };
+  const zw = K.zweigF(K.elementById(RP, "H1"), z, false);
+  nah(zw.g, 1 / K.MODELL.rKurzschluss, 1e-9, "Leitwert");
+  assert.equal(zw.src, 0);
+  assert.ok(K.FEHLER.kurzschluss && K.TYPEN.lampe.fehler.includes("kurzschluss"));
+  assert.ok(!K.TYPEN.leitung.fehler.includes("kurzschluss"), "Leitung kennt keinen Bauteilkurzschluss");
+});
+
+test("Reihen-/Parallelschaltung: I = U/(R1+R2) bzw. Summe der Zweigströme", () => {
+  const z = K.neuerZustand(RP); K.setzeStellung(RP, z, "art", 1); let r = K.loese(RP, z);
+  nah(r.I.H1, 12.6 / (2 * rLampe21), 0.01, "Reihe");
+  nah(r.I.H1, r.I.H2, 1e-9, "Reihe: gleicher Strom");
+  nah(r.U.H1 + r.U.H2, r.V.P, 0.01, "Maschenregel");
+  K.setzeStellung(RP, z, "art", 2); r = K.loese(RP, z);
+  nah(r.I.H1, 12.6 / rLampe21, 0.01, "Parallel H1");
+  nah(r.I.G1, r.I.H1 + r.I.H2, 1e-6, "Knotenregel");
+  K.setzeStellung(RP, z, "art", 0); r = K.loese(RP, z);
+  assert.ok(Math.abs(r.I.G1) < 1e-6, "Aus");
+});
+test("Reihen-/Parallel-Fälle", () => {
+  let z = fallZustand(RP, fallVon(RP, "rp-1")), r = K.loese(RP, z);
+  assert.ok(Math.abs(r.I.G1) < 1e-6, "rp-1 stromlos");
+  nah(K.messeU(RP, z, "C", "D").wert, 12.6, 0.01, "rp-1: Spannung an der Unterbrechung");
+  const ok = K.neuerZustand(RP); K.setzeStellung(RP, ok, "art", 2); const r0 = K.loese(RP, ok);
+  z = fallZustand(RP, fallVon(RP, "rp-2")); r = K.loese(RP, z);
+  assert.ok(r.I.H2 < 0.8 * r.I.H1, "rp-2: H2 schwächer");
+  nah(r.I.H1, r0.I.H1, 0.01, "rp-2: H1 unbeeinflusst");
+  z = fallZustand(RP, fallVon(RP, "rp-3")); r = K.loese(RP, z);
+  assert.ok(Math.abs(r.U.H1) < 0.01, "rp-3: kein Spannungsfall über H1");
+  nah(r.I.H2, 12.6 / rLampe21, 0.01, "rp-3: Strom wie bei einer Lampe");
+});
+
+test("Diode: Durchlass, Sperrrichtung und Freilaufdiode im Gleichstromfall", () => {
+  const z = K.neuerZustand(DI); z.schalter.S1 = true; const r = K.loese(DI, z);
+  assert.ok(r.konvergiert);
+  assert.ok(r.I.H1 > 0.3, "D1 leitet");
+  assert.ok(r.U.D1 > 0.6 && r.U.D1 < 0.9, "Durchlassspannung " + r.U.D1);
+  assert.ok(Math.abs(r.I.H2) < 1e-4, "D2 sperrt");
+  assert.ok(Math.abs(r.I.D3) < 1e-4, "Freilaufdiode sperrt im Betrieb");
+  assert.ok(z.relaisAn.K1S, "Relais zieht an");
+});
+test("Diode-Fälle: durchlegierte Freilaufdiode löst die Sicherung aus", () => {
+  let z = fallZustand(DI, fallVon(DI, "di-1")); z.schalter.S1 = true; K.loese(DI, z);
+  assert.ok(z.sicherungDefekt.F1, "di-1: F1 ausgelöst");
+  assert.ok(!z.relaisAn.K1S, "di-1: K1 zieht nicht an");
+  z = fallZustand(DI, fallVon(DI, "di-2")); z.schalter.S1 = true; const r = K.loese(DI, z);
+  assert.ok(Math.abs(r.I.H1) < 1e-4 && z.relaisAn.K1S, "di-2: H1 dunkel, K1 zieht an");
+});
+
+test("Ladesystem: Kontrollleuchte bei Zündung ein, Ladespannung bei laufendem Motor", () => {
+  const z = K.neuerZustand(LA); K.setzeStellung(LA, z, "zm", 1); let r = K.loese(LA, z);
+  nah(r.I.H1, 0.166, 0.03, "Kontrollleuchte ≈ 2 W / 12 V");
+  K.setzeStellung(LA, z, "zm", 2); r = K.loese(LA, z);
+  assert.ok(Math.abs(r.I.H1) < 0.005, "Motor läuft: Leuchte aus");
+  assert.ok(r.V.P > 13.8 && r.V.P < 14.4, "Batterie wird geladen: " + r.V.P);
+  assert.ok(r.I.G1 < 0, "Batteriestrom negativ = Ladestrom");
+});
+test("Ladesystem-Fälle", () => {
+  const ok = K.neuerZustand(LA); K.setzeStellung(LA, ok, "zm", 2); const r0 = K.loese(LA, ok);
+  for (const id of ["la-1", "la-2"]) {
+    const z = fallZustand(LA, fallVon(LA, id)), r = K.loese(LA, z);
+    assert.ok(r.V.P < r0.V.P - 0.5, id + ": Batteriespannung zu niedrig " + r.V.P);
+  }
+  const z1 = fallZustand(LA, fallVon(LA, "la-1")), r1 = K.loese(LA, z1);
+  assert.ok(r1.V.BP - r1.V.P > 0.5, "la-1: Spannungsfall über der Ladeleitung");
+  const z3 = fallZustand(LA, fallVon(LA, "la-3")), r3 = K.loese(LA, z3);
+  assert.ok(Math.abs(r3.I.H1) < 1e-6, "la-3: Leuchte bleibt dunkel");
+});
+
+test("Startsystem: hoher Starterstrom, Spannungseinbruch, Fälle mit Übergangswiderständen", () => {
+  const ok = K.neuerZustand(ST); K.setzeStellung(ST, ok, "zas", 1); const r0 = K.loese(ST, ok);
+  assert.ok(ok.relaisAn.K50S && r0.I.MS > 140, "Start: " + r0.I.MS);
+  assert.ok(r0.V.P < 10, "Batteriespannung bricht ein: " + r0.V.P);
+  for (const id of ["st-1", "st-2", "st-3"]) {
+    const r = K.loese(ST, fallZustand(ST, fallVon(ST, id)));
+    assert.ok(r.I.MS < 0.8 * r0.I.MS, id + ": weniger Starterstrom " + r.I.MS);
+  }
+});
+
+test("Alle Netz-Fälle: gültige Fehler, Lösung ist ein Element, Rechnung konvergiert", () => {
+  for (const id of Object.keys(K.NETZE)) {
+    const net = K.NETZE[id];
+    for (const f of net.faelle || []) {
+      const err = []; for (const fe of f.fehler) K.pruefeFehler(net, fe, err, f.id);
+      assert.equal(err.length, 0, err.join("; "));
+      assert.ok(K.elementById(net, f.loesung), f.id + ": Lösung " + f.loesung);
+      const z = fallZustand(net, f); for (const e of K.elemente(net)) if (e.typ === "schalter" && !(net.bedienung || []).length) z.schalter[e.id] = true;
+      assert.ok(K.loese(net, z).konvergiert, f.id + " konvergiert");
+    }
+  }
+});
+
+/* ---------------- Paket 3: Freilauf, Sensoren, PWM ---------------- */
+test("Freilauf: Abschaltspitze −I0·Rp ohne Diode, −Uf mit Diode; Abfallzeiten", () => {
+  const p = K.FREILAUF, I0 = p.U / p.R, uf = K.MODELL.diodeUf;
+  nah(K.freilauf(0, false).u86, -I0 * p.Rp, 1e-9, "ohne Diode");
+  nah(K.freilauf(0, true).u86, -uf, 1e-9, "mit Diode");
+  nah(K.freilauf(-1, true).i, I0, 1e-9, "vor dem Abschalten");
+  const tMit = K.freilaufAbfall(true), tOhne = K.freilaufAbfall(false);
+  nah(tMit, (p.L / p.R) * Math.log((I0 + uf / p.R) / (p.Uab / p.R + uf / p.R)), 1e-9);
+  nah(tOhne, p.L / (p.R + p.Rp) * Math.log(4), 1e-9);
+  assert.ok(tMit > 50 * tOhne, "Diode verzögert den Abfall deutlich");
+  nah(K.freilauf(tMit, true).i, p.Uab / p.R, 1e-6, "Strom an der Abfallschwelle");
+  // −1200 V liegt im Bereich der Abschaltspannungen nach TE (FACTS.diode.abschaltspannung)
+  assert.ok(-K.freilauf(0, false).u86 >= 1000 && -K.freilauf(0, false).u86 <= 1500);
+});
+
+test("NTC: R25, R80 ≈ 300 Ω, fallende Kennlinie, Fehlerbilder", () => {
+  nah(K.ntcR(25), 2500, 1e-9);
+  const r80 = K.ntcR(80); assert.ok(r80 > 250 && r80 < 350, "R80 = " + r80);
+  for (let T = -20; T < 120; T += 10) assert.ok(K.ntcR(T + 10) < K.ntcR(T) && K.ntcU(T + 10) < K.ntcU(T));
+  assert.equal(K.ntcU(90, "unterbrechung"), K.SENSOR.ntc.Uref);
+  assert.equal(K.ntcU(90, "masseschluss"), 0);
+  const u = K.ntcU(25); nah(u, 2.5, 1e-9, "Spannungsteiler bei R = Rv");
+});
+
+test("Geberrad 60−2: 58 Zähne, Induktiv- und Hallsignal", () => {
+  const N = 6000; let zaehne = 0, flanken = 0, alt = K.hallU(-1e-9);
+  const lueckeIdx = new Set();
+  for (let i = 0; i < N; i++) {
+    const th = 2 * Math.PI * i / N, p = K.radPosition(th);
+    if (p.luecke) { lueckeIdx.add(p.k); assert.equal(K.induktivU(th, 1000, 0.5), 0); }
+    const h = K.hallU(th); if (h > alt) flanken++; alt = h;
+    if (i % (N / 60) === 0 && !p.luecke) zaehne++;
+  }
+  assert.equal(zaehne, 58); assert.equal(flanken, 58);
+  assert.deepEqual([...lueckeIdx].sort(), [58, 59]);
+  const amp = (n, s) => Math.max(...Array.from({ length: 2400 }, (_, i) => K.induktivU(2 * Math.PI * i / 2400, n, s)));
+  nah(amp(2000, 0.5), 2 * amp(1000, 0.5), 1e-3, "Amplitude ∝ Drehzahl");
+  assert.ok(amp(200, 1.5) < amp(200, 0.5) / 2, "großer Luftspalt → schwächer");
+  nah(amp(1000, 0), K.SENSOR.induktiv.kAmp * 1000, 1e-6, "Spalt 0 → Bezugsspalt");
+  assert.equal(K.hallU(0.1, "versorgung"), 0);
+  assert.equal(K.induktivU(0.1, 1000, 0.5, "unterbrechung"), 0);
+});
+
+test("Lambdasonde: 450 mV und Pumpstrom 0 bei λ = 1, Vorzeichen fett/mager", () => {
+  nah(K.lambdaU(1), 0.45, 0.002);
+  assert.ok(K.lambdaU(0.9) > 0.88 && K.lambdaU(1.1) < 0.12, "fett ≈ 0,9 V, mager ≈ 0,1 V");
+  assert.equal(K.lambdaIp(1), 0);
+  assert.ok(K.lambdaIp(0.8) < 0 && K.lambdaIp(1.2) > 0);
+  assert.equal(K.FACTS.sensor.lambdaRef.s, "belegt");
+});
+
+test("PWM: Mittelwert = Ub·D, an der masseseitigen Steuerleitung Ub·(1 − D)", () => {
+  const Ub = K.PWM.Ub;
+  let k = K.pwmKennwerte(0.25, "masse", null);
+  nah(k.mittelMess, Ub * 0.75, 1e-9); nah(k.uAktor, Ub * 0.25, 1e-9);
+  nah(k.iMittel, Ub * 0.25 / K.PWM.R, 1e-9); nah(k.pMittel, 0.25 * Ub * Ub / K.PWM.R, 1e-9);
+  nah(K.pwmKennwerte(0.25, "plus", null).mittelMess, Ub * 0.25, 1e-9);
+  for (const art of ["masse", "plus"]) for (const f of [null, "endstufe", "plus"]) for (const D of [0.1, 0.5, 0.8]) {
+    let s = 0; const N = 1000; for (let i = 0; i < N; i++) s += K.pwmMesspunkt((i + 0.5) / N, D, art, f);
+    nah(s / N, K.pwmKennwerte(D, art, f).mittelMess, 1e-9, `${art}/${f}/${D}: Zeitmittel`);
+  }
+  k = K.pwmKennwerte(0.5, "masse", "endstufe"); assert.equal(k.mittelMess, Ub); assert.equal(k.uAktor, 0);
+  k = K.pwmKennwerte(0.5, "masse", "plus"); assert.equal(k.mittelMess, 0); assert.equal(k.iMittel, 0);
+});
+
+test("Signalfälle: Lösung unter den Antworten, eindeutige IDs, Fehler im Modell bekannt", () => {
+  const ids = new Set();
+  const FEHLER_OK = { ntc: [null, "ok", "unterbrechung", "masseschluss"], induktiv: [null, "ok", "unterbrechung"], hall: [null, "ok", "versorgung"] };
+  for (const [thema, liste] of Object.entries(K.SIGNAL_FAELLE)) for (const f of liste) {
+    assert.ok(!ids.has(f.id), "doppelt: " + f.id); ids.add(f.id);
+    assert.ok(f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung fehlt in Antworten");
+    assert.equal(new Set(f.antworten.map(a => a.id)).size, f.antworten.length, f.id + ": Antwort-IDs doppelt");
+    if (thema === "sensoren") assert.ok(FEHLER_OK[f.sensor].includes(f.fehler), f.id + ": Fehler " + f.fehler);
+    if (thema === "pwm") assert.ok([null, "endstufe", "plus"].includes(f.fehler), f.id);
+    assert.ok(K.NETZE[thema] === undefined, "Signalfall-Thema ist kein Netz: " + thema);
+  }
+  // pwm-1: Multimeter zeigt 75 % von Ub, richtig ist 25 % Einschaltdauer
+  const p1 = K.SIGNAL_FAELLE.pwm.find(f => f.id === "pwm-1");
+  nah(K.pwmKennwerte(p1.setup.D, p1.setup.art, p1.fehler).mittelMess / K.PWM.Ub, 0.75, 1e-9);
+});

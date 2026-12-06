@@ -193,6 +193,9 @@ td:not(:first-child){font-variant-numeric:tabular-nums}
 .symptom{background:var(--flaeche);border-left:4px solid var(--akzent);padding:.6rem .9rem;border-radius:4px}
 .antwort{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;margin:.8rem 0}
 .antwort .feld{min-width:0;max-width:100%;flex:1 1 16rem}.antwort select{width:100%;min-width:0;text-overflow:ellipsis}
+.wahl{border:0;margin:0;padding:0;min-width:0;flex:1 1 100%}.wahl legend{font-weight:600;margin-bottom:.3rem}
+.wahl-opt{display:flex;gap:.6rem;align-items:flex-start;min-height:44px;box-sizing:border-box;padding:.55rem .7rem;margin:.3rem 0;border:1px solid var(--rand,#ccc);border-radius:8px;cursor:pointer;overflow-wrap:anywhere}
+.wahl-opt input{margin-top:.2rem;flex:none;width:1.1rem;height:1.1rem}.wahl-opt:has(input:checked){border-color:var(--akzent,#1c7ed6);box-shadow:0 0 0 1px var(--akzent,#1c7ed6)}
 .rueck{border-radius:var(--radius);padding:.6rem 1rem;margin-top:.5rem}
 .rueck.ok{background:rgba(63,191,111,.12);border:1px solid var(--ok)}
 .rueck.falsch{background:rgba(255,93,93,.1);border:1px solid var(--fehler)}
@@ -5548,7 +5551,7 @@ function klemmenTabelle() {
 function faelleVon(t) {
   var basis = t.animation === "generator" ? K.GEN_FAELLE : K.SIGNAL_FAELLE[t.id] ? K.SIGNAL_FAELLE[t.id] : t.netz ? (K.NETZE[t.netz].faelle || []) : [];
   var v = K.VERSTAENDNIS[t.id];
-  return v ? basis.concat(v) : basis;
+  return v ? v.concat(basis) : basis; // erst Verständnis, dann Messen/Fehlersuche im Labor
 }
 function themaById(id) { for (var i = 0; i < THEMEN.length; i++) if (THEMEN[i].id === id) return THEMEN[i]; return null; }
 function alleFaelle() {
@@ -8104,6 +8107,32 @@ function ergebnisSpeichern(id, ok) {
 }
 function fachText(id) { var sr = P.sr[id]; return sr ? "Lernkartei: Fach " + sr.fach + " von " + K.LERNEN.faecher : "Lernkartei: neu"; }
 
+/* Auswahlantworten (Verständnis- und Signalfälle) als Auswahlknöpfe in gemischter Reihenfolge: lange Texte bleiben
+   auf dem Handy lesbar, und die Position der richtigen Antwort trägt keine Information. In der Prüfung ist die
+   Reihenfolge je Frage fest (aus dem Prüfungs-Seed), damit sie beim Zurückblättern gleich bleibt.
+   Netz- und Generatorfälle behalten das Dropdown (viele Elemente bzw. feste Kategorien). */
+function hashText(x) { var h = 2166136261; for (var i = 0; i < x.length; i++) { h ^= x.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function antwortFeldHTML(a, f, art, pr) {
+  if (art !== "signal")
+    return "<label class='feld'>" + a.frage + " <select id='antwort' data-fall='" + esc(f.id) + "'><option value=''>– wählen –</option>" +
+      a.optionen.map(function (o) { return "<option value='" + esc(o.id) + "'>" + esc(o.text) + "</option>"; }).join("") + "</select></label>";
+  var rnd = pr && PR ? K.zufall((PR.seed ^ hashText(f.id)) >>> 0) : Math.random;
+  return "<fieldset class='wahl' id='antwort' data-fall='" + esc(f.id) + "'><legend>" + a.frage + "</legend>" +
+    K.mischen(a.optionen, rnd).map(function (o) {
+      return "<label class='wahl-opt'><input type='radio' name='antwort' value='" + esc(o.id) + "'><span>" + esc(o.text) + "</span></label>";
+    }).join("") + "</fieldset>";
+}
+function antwortLesen() {
+  var e = $("#antwort"); if (!e) return "";
+  if (e.tagName === "SELECT") return e.value;
+  var r = e.querySelector("input:checked"); return r ? r.value : "";
+}
+function antwortSetzen(v) {
+  var e = $("#antwort"); if (!e) return;
+  if (e.tagName === "SELECT") { e.value = v; return; }
+  Array.prototype.forEach.call(e.querySelectorAll("input"), function (r) { r.checked = r.value === v; });
+}
+
 /** Eine Fallseite. modus: { art: "training" } | { art: "wdh", nr, gesamt } | { art: "pruefung", nr, gesamt } */
 /* Prüfung: Überschrift zeigt den Thementitel statt des Falltitels, weil manche Falltitel die Lösung andeuten;
    die Antwort wird erst bei der Abgabe gewertet und aufgedeckt. */
@@ -8119,8 +8148,7 @@ function fallSeite(t, f, modus) {
     (art === "netz" ? "<p class='klein'>Miss mit dem Multimeter (Modus „Messen“) und finde das fehlerhafte Element. Die Messwerte berechnet die App aus der Schaltung.</p>" : "") +
     "<div class='labor-host'></div>" +
     (art === "gen" ? "<p class='klein'>Rechenmodell ohne Batterie. Im Fahrzeug glättet die Batterie stark; dort wird die Restwelligkeit an " + fv("klemmen.kBp") + " mit AC-Kopplung gemessen, die Amplituden sind viel kleiner.</p>" : "") +
-    "<div class='antwort'><label class='feld'>" + a.frage + " <select id='antwort' data-fall='" + esc(f.id) + "'><option value=''>– wählen –</option>" +
-    a.optionen.map(function (o) { return "<option value='" + esc(o.id) + "'>" + esc(o.text) + "</option>"; }).join("") + "</select></label>" +
+    "<div class='antwort'>" + antwortFeldHTML(a, f, art, pr) +
     (pr ? "<div class='knopfreihe'>" + (modus.nr > 1 ? "<button type='button' class='btn sekundaer' id='zurueck'>Zurück</button>" : "") +
           "<button type='button' class='btn' id='weiter'>" + (modus.nr < modus.gesamt ? "Weiter" : "Zur Abgabe") + "</button></div>"
         : "<button type='button' class='btn' id='pruefen'>Antwort prüfen</button>") +
@@ -8130,7 +8158,7 @@ function fallSeite(t, f, modus) {
   aktivesLabor = lab;
   if (pr) return pruefungFrageAktiv(f, lab);
   $("#pruefen").addEventListener("click", function () {
-    var w = $("#antwort").value;
+    var w = antwortLesen();
     if (!w) { toast("Bitte eine Antwort wählen."); return; }
     var ok = w === a.loesung;
     ergebnisSpeichern(f.id, ok); speichern();
@@ -8193,8 +8221,8 @@ function pruefungStarten(anzahl, minuten, gebiete) {
 }
 function pruefungFrageAktiv(f, lab) {
   var sel = $("#antwort"), nr = PR.fragen.map(function (q) { return q.id; }).indexOf(f.id) + 1;
-  if (PR.antworten[f.id]) sel.value = PR.antworten[f.id];
-  sel.addEventListener("change", function () { PR.antworten[f.id] = sel.value; prSpeichern(PR); });
+  if (PR.antworten[f.id]) antwortSetzen(PR.antworten[f.id]);
+  sel.addEventListener("change", function () { PR.antworten[f.id] = antwortLesen(); prSpeichern(PR); });
   var uhr = $("#uhr");
   var tick = function () {
     var r = restzeit();

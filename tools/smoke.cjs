@@ -35,6 +35,10 @@ server.listen(0, "127.0.0.1", async () => {
   p.on("pageerror", e => fehler.push("Laufzeitfehler: " + e.message));
   p.on("console", m => { if (m.type() === "error") fehler.push("Konsole: " + m.text()); });
   const txt = async sel => (await p.textContent(sel)).replace(/\u00a0/g, " ");
+  // Antwort wählen: Dropdown (Netz-/Generatorfälle) oder Auswahlknöpfe (Auswahlfragen)
+  const istSelect = async () => (await p.$eval("#antwort", e => e.tagName)) === "SELECT";
+  const waehle = async v => { if (await istSelect()) await p.selectOption("#antwort", v); else await p.check("#antwort input[value='" + v + "']"); };
+  const gewaehlt = async () => (await istSelect()) ? p.inputValue("#antwort") : p.$eval("#antwort", e => { const r = e.querySelector("input:checked"); return r ? r.value : ""; });
   const shot = async n => { if (SHOTS) await p.screenshot({ path: path.join(SHOTS, n), fullPage: true }); };
   try {
     await p.goto(base + "index.html", { waitUntil: "networkidle" });
@@ -117,7 +121,7 @@ server.listen(0, "127.0.0.1", async () => {
     await shot("generator.png");
     await p.goto(base + "index.html#/fall/gen-1"); await p.waitForSelector(".gen-osz .gen-aus");
     pruefe(!(await p.$(".gen-schema")), "Generator-Fall zeigt nur das Oszillogramm");
-    await p.selectOption("#antwort", "diode"); await p.click("#pruefen");
+    await waehle("diode"); await p.click("#pruefen");
     const rg = await p.textContent("#rueck");
     pruefe(/Richtig/.test(rg) && /Plusdiode V/.test(rg), "Generator-Fall gelöst, Fehler aufgedeckt");
 
@@ -140,7 +144,7 @@ server.listen(0, "127.0.0.1", async () => {
     await p.goto(base + "index.html#/fall/di-1"); await p.waitForSelector(".lab-svg .el");
     await p.click("[data-schalter=S1]");
     pruefe(/F1 hat ausgelöst/.test(await txt("#toast")), "Fall di-1: durchlegierte Freilaufdiode löst F1 aus");
-    await p.selectOption("#antwort", "D3"); await p.click("#pruefen");
+    await waehle("D3"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")), "Fall di-1 gelöst");
 
     // Sensoren
@@ -154,7 +158,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/450 mV/.test(await txt(".sen-wert")) && /0,00 mA/.test(await txt(".sen-wert")), "Lambda 1: Sprungsonde 450 mV, Pumpstrom 0 mA");
     await p.goto(base + "index.html#/fall/sen-1"); await p.waitForSelector(".sen-osz path");
     pruefe(/5,000 V/.test(await txt(".sen-wert")), "Fall sen-1: Signal auf Referenzspannung 5 V");
-    await p.selectOption("#antwort", "unterbrechung"); await p.click("#pruefen");
+    await waehle("unterbrechung"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")), "Fall sen-1 gelöst");
 
     // PWM
@@ -164,7 +168,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/Multimeter \(V DC\) am Messpunkt: 3,150 V/.test(await txt(".pwm-werte")), "PWM plusseitig 25 %: Messpunkt 3,15 V");
     await shot("pwm.png");
     await p.goto(base + "index.html#/fall/pwm-1"); await p.waitForSelector(".pwm-osz path");
-    await p.selectOption("#antwort", "25"); await p.click("#pruefen");
+    await waehle("25"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")), "Fall pwm-1 gelöst");
 
     // Lade- und Startsystem
@@ -211,13 +215,13 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/CAN klassisch: 8 Byte · CAN FD: 32 Byte/.test(await txt(".bv-dlc")), "DLC 13: klassisch 8 Byte, FD 32 Byte");
     await p.goto(base + "index.html#/fall/can-3"); await p.waitForSelector("#antwort");
     pruefe(!(await p.$(".can-welle svg")), "Arbitrierungsfall: Busverlauf vor der Antwort verdeckt");
-    await p.selectOption("#antwort", "B"); await p.click("#pruefen");
+    await waehle("B"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && !!(await p.$(".can-welle svg")), "Fall can-3 gelöst, Verlauf aufgedeckt");
     await p.goto(base + "index.html#/fall/lin-3"); await p.waitForSelector("#antwort");
-    await p.selectOption("#antwort", "slave"); await p.click("#pruefen");
+    await waehle("slave"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")), "Fall lin-3 gelöst");
     await p.goto(base + "index.html#/fall/bv-1"); await p.waitForSelector("#antwort");
-    await p.selectOption("#antwort", "32"); await p.click("#pruefen");
+    await waehle("32"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")), "Fall bv-1 (ohne Labor) gelöst");
     await shot("bus.png");
 
@@ -252,7 +256,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/unter dem Mindestwert/.test(await txt(".iso-wert")), "iso-2: Abstecken an der Komponente hilft nicht");
     await p.selectOption("[data-zweig='klima']", "2");
     pruefe(/über dem Mindestwert/.test(await txt(".iso-wert")), "iso-2: Trennen am Verteiler beseitigt den Fehler");
-    await p.selectOption("#antwort", "leitung"); await p.click("#pruefen");
+    await waehle("leitung"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && (await p.$$(".iso-fehler")).length === 1, "Fall iso-2 gelöst, Leitung aufgedeckt");
     await p.goto(base + "index.html#/thema/hv-potenzial/animation"); await p.waitForSelector(".pa-schema");
     await p.selectOption("[data-pa='punkt']", "klima"); await p.click("[data-verf='2']"); await p.click("[data-pa='messen']");
@@ -270,16 +274,16 @@ server.listen(0, "127.0.0.1", async () => {
     await shot("hv-pilotlinie.png");
     await p.goto(base + "index.html#/fall/hvil-1"); await p.waitForSelector(".hvil-schema");
     pruefe((await p.$$(".hvil-el.offen")).length === 0 && !/Klimakompressor\)/.test(await txt(".hvil-status")), "Pilotlinienfall: Fehlerort verdeckt");
-    await p.selectOption("#antwort", "klima"); await p.click("#pruefen");
+    await waehle("klima"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && (await p.$$(".hvil-el.offen")).length === 1, "Fall hvil-1 gelöst, Stecker aufgedeckt");
     await p.goto(base + "index.html#/fall/hv-1"); await p.waitForSelector("#antwort");
     pruefe((await txt("main")).includes(HVH), "HV-Hinweis auch auf der Fallseite");
-    await p.selectOption("#antwort", "offen"); await p.click("#pruefen");
+    await waehle("offen"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")), "Fall hv-1 (ohne Labor) gelöst");
 
     await p.goto(base + "index.html#/fall/gsk-1"); await p.waitForSelector(".lab-svg .el");
     pruefe((await p.$$(".fehler-mark")).length === 0, "Fehler im Trainingsfall verdeckt");
-    await p.selectOption("#antwort", "L2"); await p.click("#pruefen");
+    await waehle("L2"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await p.textContent("#rueck")), "Fall gelöst, Rückmeldung");
     pruefe((await p.$$(".fehler-mark")).length === 1, "Fehler nach Antwort aufgedeckt");
     const gesp = JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1")));
@@ -306,7 +310,7 @@ server.listen(0, "127.0.0.1", async () => {
     await shot("batterie.png");
     await p.goto(base + "index.html#/fall/batt-5"); await p.waitForSelector(".bt-befund");
     pruefe((await p.$$(".bt-defekt")).length === 0 && /Bewerte die Anzeige selbst/.test(await txt(".bt-befund")), "Batteriefall: Befund verdeckt");
-    await p.selectOption("#antwort", "zelle"); await p.click("#pruefen");
+    await waehle("zelle"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")), "Batteriefall lösbar");
     // Ruhestrom
     await p.goto(base + "index.html#/thema/ruhestrom/animation"); await p.waitForSelector(".rs-schema .rs-sich");
@@ -345,7 +349,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe((await p.$$(".sf-schema .sf-fehler")).length === 0 && !(await p.$("[data-sf='fehler']")), "Spannungsfall-Fall: Fehler verdeckt");
     await p.click("[data-sf='last']"); await p.selectOption("[data-sf='a']", "gehaeuse"); await p.selectOption("[data-sf='b']", "motor"); await p.click("[data-sf='messen']");
     pruefe(/über 100 mV/.test(await txt(".sf-log")), "Generatorbefestigung über 0,1 V");
-    await p.selectOption("#antwort", "flansch"); await p.click("#pruefen");
+    await waehle("flansch"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && (await p.$$(".sf-schema .sf-fehler")).length === 1, "Fall gelöst, Fehlerstelle aufgedeckt");
     // Leitungen
     await p.goto(base + "index.html#/thema/leitungen/animation"); await p.waitForSelector(".lt-tab tr");
@@ -387,7 +391,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/aus der Kurve bestimmen/.test(await txt(".zl-tab")) && (await p.$$(".zl-tau")).length === 0, "RC-Fall: Kapazität und τ verdeckt");
     await setzeRange("[data-zl='t']", 94);
     pruefe(/470 ms/.test(await txt(".zl-tab")) && /7,58\d V/.test(await txt(".zl-tab")), "RC-Fall: bei 470 ms 63 % ablesbar");
-    await p.selectOption("#antwort", "470u"); await p.click("#pruefen");
+    await waehle("470u"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && (await p.$$(".zl-tau")).length > 0, "RC-Fall gelöst, τ aufgedeckt");
     // Spule
     await p.goto(base + "index.html#/thema/spule/animation"); await p.waitForSelector(".zl-tab tr");
@@ -407,7 +411,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/sperrt/.test(await txt(".tr-ausw")) && /12,00 V/.test(await txt(".tr-mess")), "MOSFET ohne U_GS sperrt");
     await p.goto(base + "index.html#/fall/tr-1"); await p.waitForSelector(".tr-mess tr");
     pruefe(/selbst aus/.test(await txt(".tr-ausw")) && await p.$eval("[data-trw='RB']", e => e.disabled), "Transistorfall: Auswertung verdeckt, Bedienung gesperrt");
-    await p.selectOption("#antwort", "ib"); await p.click("#pruefen");
+    await waehle("ib"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && /Nicht voll/.test(await txt(".tr-ausw")), "Transistorfall gelöst, Auswertung aufgedeckt");
     // PNP und P-Kanal als High-Side-Schalter
     await p.goto(base + "index.html#/thema/transistor/animation"); await p.waitForSelector(".tr-mess tr");
@@ -425,7 +429,7 @@ server.listen(0, "127.0.0.1", async () => {
     await shot("transistor-pmos.png");
     await p.goto(base + "index.html#/fall/tr-6"); await p.waitForSelector(".tr-mess tr");
     pruefe(/selbst aus/.test(await txt(".tr-ausw")) && await p.$eval("[data-uan='0']", e => e.disabled) && /6,3 mA/.test(await txt(".tr-mess")), "PNP-Fall: Basisstrom 6,3 mA sichtbar, Bedienung gesperrt");
-    await p.selectOption("#antwort", "pegel"); await p.click("#pruefen");
+    await waehle("pegel"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && /nicht abschalten/.test(await txt(".tr-ausw")), "PNP-Fall gelöst");
     await p.goto(base + "index.html#/fall/tr-7"); await p.waitForSelector(".tr-mess tr");
     pruefe(/0,0 mV/.test(await txt(".tr-mess")) && /12,00 V/.test(await txt(".tr-mess")), "P-Kanal-Fall: U_GS 0 V, U_SD 12 V");
@@ -444,7 +448,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/0,0 mV/.test(await txt(".lz-tab")) && /12,00 V/.test(await txt(".lz-tab")) && !(await p.$("[data-lz]")), "LED-Fall: 0 V am Widerstand, 12 V an der LED");
     await p.goto(base + "index.html#/fall/ld-3"); await p.waitForSelector(".lz-ztab tr");
     pruefe(/2,105 V/.test(await txt(".lz-ztab")) && /selbst aus/.test(await txt(".lz-ausw")), "Z-Dioden-Fall: Ausgang 2,1 V, Auswertung verdeckt");
-    await p.selectOption("#antwort", "last"); await p.click("#pruefen");
+    await waehle("last"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && /Nicht stabilisiert/.test(await txt(".lz-ausw")), "Z-Dioden-Fall gelöst");
     // Oszilloskop
     await p.goto(base + "index.html#/thema/oszilloskop/animation"); await p.waitForSelector(".os-schirm .os-spur");
@@ -461,7 +465,7 @@ server.listen(0, "127.0.0.1", async () => {
     await p.goto(base + "index.html#/fall/os-2"); await p.waitForSelector(".os-schirm .os-spur");
     pruefe(await p.$eval("[data-os='ausw']", e => e.hidden) && /unbekannt/.test(await txt(".labor")), "Oszi-Fall: Signal und Auswertung verdeckt");
     await p.click("[data-of='10']");
-    await p.selectOption("#antwort", "faktor"); await p.click("#pruefen");
+    await waehle("faktor"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && /12,00 V/.test(await txt(".os-ausw")), "Oszi-Fall gelöst, mit Faktor 10 × stimmt die Anzeige");
     // Rechentraining
     await p.goto(base + "index.html#/thema/rechnen/animation"); await p.waitForSelector(".re-karte[data-seed]");
@@ -506,12 +510,22 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(duenn.length === 0, "Jedes Thema hat mindestens 6 Fälle" + (duenn.length ? " (zu wenig: " + duenn.join(", ") + ")" : ""));
     await p.goto(base + "index.html#/thema/klemmen/training"); await p.waitForSelector(".karten");
     pruefe((await p.$$(".tabinhalt .karte")).length === 8, "Klemmen: 4 Messfälle und 4 Verständnisfragen");
+    {
+      const vs = p.viewportSize(); await p.setViewportSize({ width: 390, height: 844 });
+      await p.goto(base + "index.html#/fall/sen-v3"); await p.waitForSelector("#antwort input");
+      const breit = await p.evaluate(() => Math.max(document.documentElement.scrollWidth, ...[...document.querySelectorAll(".wahl-opt")].map(e => e.getBoundingClientRect().right)));
+      pruefe((await p.$$("#antwort input[type=radio]")).length === 4 && breit <= 390, "Lange Antworten als Auswahlknöpfe, 390 px ohne Querscrollen (" + Math.round(breit) + ")");
+      const reihen = new Set();
+      for (let i = 0; i < 6; i++) { await p.goto(base + "index.html#/fall/sen-v3?r=" + i); await p.waitForSelector("#antwort input"); reihen.add((await p.$$eval("#antwort input", e => e.map(x => x.value))).join()); }
+      pruefe(reihen.size > 1, "Antwortreihenfolge wird gemischt");
+      await p.setViewportSize(vs);
+    }
     await p.goto(base + "index.html#/thema/beleuchtung/animation"); await p.waitForSelector("main .labor svg");
     pruefe(/Lichtschalter/.test(await txt("main")) && /Lenkstockschalter/.test(await txt("main")), "Beleuchtung: Labor mit Licht- und Lenkstockschalter");
     await shot("beleuchtung.png");
     await p.goto(base + "index.html#/fall/lv-1"); await p.waitForSelector("#antwort");
     pruefe(!(await p.$(".labor-host .labor")) && /Kl\. 56b/.test(await txt("#antwort")), "Verständnisfrage im Netzthema: ohne Labor, eigene Antworten");
-    await p.selectOption("#antwort", "56b"); await p.click("#pruefen");
+    await waehle("56b"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && /Zur Fallübersicht/.test(await txt("#rueck")), "Verständnisfrage gelöst");
     await p.goto(base + "index.html#/fall/bel-7"); await p.waitForSelector("main .labor svg");
     pruefe(/Fehlerhaftes Element/.test(await txt(".antwort")), "Messfall Beleuchtung bleibt Netzfall");
@@ -525,7 +539,7 @@ server.listen(0, "127.0.0.1", async () => {
     await shot("blinker.png");
     await p.goto(base + "index.html#/fall/bl-4"); await p.waitForSelector(".bl-diagramm rect.bl-hell");
     pruefe(!/Perioden pro Minute/.test(await txt(".bl-befund")), "Blinker-Fall: Bewertung verdeckt");
-    await p.selectOption("#antwort", "spaet"); await p.click("#pruefen");
+    await waehle("spaet"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && /1,2 s/.test(await txt(".bl-befund")), "Blinker-Fall gelöst, Ansprechzeit aufgedeckt");
     // Scheinwerfer
     await p.goto(base + "index.html#/thema/scheinwerfer/animation"); await p.waitForSelector(".sw-befund b");
@@ -537,7 +551,7 @@ server.listen(0, "127.0.0.1", async () => {
     await shot("scheinwerfer.png");
     await p.goto(base + "index.html#/fall/sw-3"); await p.waitForSelector(".sw-befund p");
     pruefe(!/%/.test(await txt(".sw-befund")) && !(await p.$(".sw-grund")), "Scheinwerfer-Fall: Neigung und Grenzwerte verdeckt");
-    await p.selectOption("#antwort", "grenz"); await p.click("#pruefen");
+    await waehle("grenz"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && /−2,2 %/.test(await txt(".sw-befund")), "Scheinwerfer-Fall gelöst, Neigung aufgedeckt");
     // Anhängersteckdose
     await p.goto(base + "index.html#/thema/anhaenger/animation"); await p.waitForSelector(".an-dose [data-pin]");
@@ -551,7 +565,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/kein definierter Wert/.test(await txt(".an-anzeige")), "Anhänger-Fall: Masse offen → kein definierter Wert gegen Pin 3");
     await p.click("[data-anb='fahrzeug']"); await p.click(".an-dose [data-pin='1']");
     pruefe(/Fahrzeugmasse: 12,6/.test(await txt(".an-anzeige")), "Anhänger-Fall: gegen Fahrzeugmasse normal");
-    await p.selectOption("#antwort", "masse"); await p.click("#pruefen");
+    await waehle("masse"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")), "Anhänger-Fall gelöst");
     await p.goto(base + "index.html#/"); await p.waitForSelector(".karten");
     pruefe(/Beleuchtung und Signale/.test(await txt("main")), "Startseite zeigt das Gebiet Beleuchtung und Signale");
@@ -576,8 +590,8 @@ server.listen(0, "127.0.0.1", async () => {
     }, id);
     const falscheWahl = async () => {
       const id = await p.getAttribute("#antwort", "data-fall"), l = await loesung(id);
-      const v = await p.$$eval("#antwort option", (o, l) => o.map(x => x.value).find(x => x && x !== l), l);
-      await p.selectOption("#antwort", v); return id;
+      const v = await p.$$eval("#antwort option, #antwort input", (o, l) => o.map(x => x.value).find(x => x && x !== l), l);
+      await waehle(v); return id;
     };
     const P6 = () => p.evaluate(() => JSON.parse(localStorage.getItem("kfz-elektronik-trainer.v1")));
     await p.goto(base + "index.html#/lernen"); await p.waitForSelector(".kartei");
@@ -597,10 +611,10 @@ server.listen(0, "127.0.0.1", async () => {
     const pr = await p.evaluate(() => JSON.parse(sessionStorage.getItem("kfz-elektronik-trainer.pruefung")));
     pruefe(pr.fragen.length === 10 && pr.fragen.every(q => q.gebiet === "KFZ-Elektronik: Bussysteme") && new Set(pr.fragen.map(q => q.id)).size === 10, "10 verschiedene Fragen aus dem gewählten Gebiet");
     pruefe(!(await p.$("#pruefen")) && !/Richtig!/.test(await txt("main")), "Prüfung: keine Lösung vor der Abgabe");
-    const l1 = await loesung(pr.fragen[0].id); await p.selectOption("#antwort", l1);
+    const l1 = await loesung(pr.fragen[0].id); await waehle(l1);
     const frage = n => p.waitForFunction(n => new RegExp("Frage " + n + " von").test(document.querySelector(".brot").textContent), n);
     await p.click("#weiter"); await frage(2); await p.click("#zurueck"); await frage(1);
-    pruefe((await p.inputValue("#antwort")) === l1, "Antwort bleibt beim Zurückblättern erhalten");
+    pruefe((await gewaehlt()) === l1, "Antwort bleibt beim Zurückblättern erhalten");
     await p.click("#weiter"); await frage(2);
     await falscheWahl();
     await p.evaluate(() => { const k = "kfz-elektronik-trainer.pruefung", x = JSON.parse(sessionStorage.getItem(k)); x.ende = Date.now() + 1500; sessionStorage.setItem(k, JSON.stringify(x)); });

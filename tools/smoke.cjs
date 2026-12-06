@@ -285,6 +285,62 @@ server.listen(0, "127.0.0.1", async () => {
     const gesp = JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1")));
     pruefe(gesp.faelle["gsk-1"].richtig === 1, "Ergebnis in localStorage gespeichert");
 
+    // Paket 6: Lernsystem
+    const loesung = id => p.evaluate(id => {
+      const K = window.KERN;
+      for (const n of Object.values(K.NETZE)) for (const f of (n.faelle || [])) if (f.id === id) return f.loesung;
+      for (const l of Object.values(K.SIGNAL_FAELLE)) for (const f of l) if (f.id === id) return f.loesung;
+      const g = K.GEN_FAELLE.find(f => f.id === id); return g ? K.genFehler(g.fehler).kategorie : null;
+    }, id);
+    const falscheWahl = async () => {
+      const id = await p.getAttribute("#antwort", "data-fall"), l = await loesung(id);
+      const v = await p.$$eval("#antwort option", (o, l) => o.map(x => x.value).find(x => x && x !== l), l);
+      await p.selectOption("#antwort", v); return id;
+    };
+    const P6 = () => p.evaluate(() => JSON.parse(localStorage.getItem("kfz-elektronik-trainer.v1")));
+    await p.goto(base + "index.html#/lernen"); await p.waitForSelector(".kartei");
+    const vorher = await P6();
+    pruefe(Object.keys(vorher.sr).length >= 10 && Object.values(vorher.sr).every(x => x.fach === 2), "Gelöste Fälle liegen in Fach 2 der Lernkartei");
+    await p.click("#wdhStart"); await p.waitForSelector("#antwort[data-fall]");
+    const wId = await falscheWahl(); await p.click("#pruefen");
+    pruefe(/Nicht ganz/.test(await txt("#rueck")) && /Fach 1 von 5/.test(await txt("#rueck")), "Wiederholung: falsche Antwort → Fach 1");
+    pruefe((await P6()).sr[wId].fach === 1, "Lernkartei gespeichert");
+    const brot1 = await txt(".brot");
+    await p.click("#rueck a.btn"); await p.waitForFunction(() => /2 von/.test(document.querySelector(".brot").textContent));
+    pruefe(/1 von 5/.test(brot1) && /2 von 6/.test(await txt(".brot")), "Falsch beantworteter Fall kommt in der Sitzung noch einmal");
+    await p.goto(base + "index.html#/lernen"); await p.waitForSelector("#prStart");
+    for (const c of await p.$$(".prGebiet")) if ((await c.getAttribute("value")) !== "Bussysteme") await c.uncheck();
+    await p.selectOption("#prAnzahl", "10"); await p.click("#prStart"); await p.waitForSelector("#uhr");
+    pruefe(/Restzeit 1[45]:\d\d/.test(await txt("#uhr")), "Prüfung läuft mit Zeitlimit 15 min");
+    const pr = await p.evaluate(() => JSON.parse(sessionStorage.getItem("kfz-elektronik-trainer.pruefung")));
+    pruefe(pr.fragen.length === 10 && pr.fragen.every(q => q.gebiet === "Bussysteme") && new Set(pr.fragen.map(q => q.id)).size === 10, "10 verschiedene Fragen aus dem gewählten Gebiet");
+    pruefe(!(await p.$("#pruefen")) && !/Richtig!/.test(await txt("main")), "Prüfung: keine Lösung vor der Abgabe");
+    const l1 = await loesung(pr.fragen[0].id); await p.selectOption("#antwort", l1);
+    const frage = n => p.waitForFunction(n => new RegExp("Frage " + n + " von").test(document.querySelector(".brot").textContent), n);
+    await p.click("#weiter"); await frage(2); await p.click("#zurueck"); await frage(1);
+    pruefe((await p.inputValue("#antwort")) === l1, "Antwort bleibt beim Zurückblättern erhalten");
+    await p.click("#weiter"); await frage(2);
+    await falscheWahl();
+    await p.evaluate(() => { const k = "kfz-elektronik-trainer.pruefung", x = JSON.parse(sessionStorage.getItem(k)); x.ende = Date.now() + 1500; sessionStorage.setItem(k, JSON.stringify(x)); });
+    await p.reload(); await p.waitForSelector(".pr-ergebnis", { timeout: 8000 });
+    pruefe(/1 von 10 richtig \(10 %\) · 8 nicht beantwortet/.test(await txt(".pr-ergebnis")), "Zeitablauf: automatische Abgabe, 1/10, 8 offen");
+    pruefe((await p.$$(".pr-liste li")).length === 10 && /Bussysteme/.test(await txt(".tab")), "Ergebnis mit Einzelfragen und Gebietstabelle");
+    const nach = await P6();
+    pruefe(nach.pruefungen.length === 1 && nach.pruefungen[0].richtig === 1 && nach.sr[pr.fragen[0].id].fach >= 2 && nach.sr[pr.fragen[2].id].fach === 1, "Prüfung gespeichert, Lernkartei aktualisiert (offen = Fach 1)");
+    await p.goto(base + "index.html#/pruefung/3"); await p.waitForSelector(".pr-ergebnis");
+    pruefe(!(await p.$("#antwort")), "Abgegebene Prüfung lässt sich nicht weiter bearbeiten");
+    await p.goto(base + "index.html#/fortschritt"); await p.waitForSelector(".ga-tab");
+    const gaZeilen = await p.$$(".ga-tab tbody tr");
+    pruefe(gaZeilen.length === 5 && /Bussysteme/.test(await txt(".ga-tab")) && /Hochvolt/.test(await txt(".ga-tab")), "Auswertung nach 5 Themengebieten");
+    pruefe(/Prüfungen/.test(await txt("main")) && /1 \/ 10/.test(await txt("main")), "Prüfungsverlauf auf der Fortschrittsseite");
+    await shot("lernen-fortschritt.png");
+    const norm = await p.evaluate(() => {
+      const n = window.TRAINER.normalisiere({ app: "kfz-elektronik-trainer", version: 1, faelle: {}, sr: { a: { fach: 9, faellig: 1 }, b: { fach: 3, faellig: 5 }, "x y": { fach: 1, faellig: 1 } }, pruefungen: [{ datum: "2026-01-01", n: 5, richtig: 9 }] });
+      const alt = window.TRAINER.normalisiere({ app: "kfz-elektronik-trainer", version: 1, faelle: {} });
+      return { sr: n.sr, pr: n.pruefungen[0], alt: [alt.sr, alt.pruefungen] };
+    });
+    pruefe(JSON.stringify(norm.sr) === '{"b":{"fach":3,"faellig":5}}' && norm.pr.richtig === 5 && JSON.stringify(norm.alt) === "[{},[]]", "Import prüft Lernkartei/Prüfungen; alte Dateien ohne diese Felder gehen");
+
     await p.goto(base + "index.html#/fakten");
     pruefe((await p.$$(".fakt")).length > 50, "Fachwerte-Seite listet alle FACTS");
     pruefe((await p.$$(".st-TODO-PRUEFEN")).length >= 3, "TODO-PRÜFEN sichtbar gekennzeichnet");

@@ -742,3 +742,58 @@ test("HV-Fälle passen zu den Modellen", () => {
   for (const t of ["hv-freischalten", "hv-isolation", "hv-potenzial", "hv-pilotlinie"])
     for (const f of SF[t]) assert.ok(f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung in Antworten");
 });
+
+/* ---------------- Lernsystem (Paket 6) ---------------- */
+test("Lernkartei: richtig ein Fach weiter, falsch zurück in Fach 1, Abstände", () => {
+  const L = K.LERNEN, T = K.TAG_MS, j = 1_000_000;
+  assert.equal(L.faecher, 5); assert.equal(L.abstandTage.length, 5);
+  gleich(K.srBeantwortet(null, true, j), { fach: 2, faellig: j + L.abstandTage[1] * T }, "neu gilt als Fach 1");
+  gleich(K.srBeantwortet(null, false, j), { fach: 1, faellig: j }, "falsch: Fach 1, sofort fällig");
+  let sr = null;
+  for (let i = 0; i < 8; i++) sr = K.srBeantwortet(sr, true, j);
+  assert.equal(sr.fach, 5, "höchstens Fach 5"); assert.equal(sr.faellig, j + L.abstandTage[4] * T);
+  gleich(K.srBeantwortet(sr, false, j), { fach: 1, faellig: j }, "aus Fach 5 zurück in Fach 1");
+  for (let i = 1; i < L.abstandTage.length; i++) assert.ok(L.abstandTage[i] > L.abstandTage[i - 1], "Abstände wachsen");
+});
+test("Lernkartei: fällige, neue, Verteilung, Sitzung", () => {
+  const T = K.TAG_MS, j = 100 * T;
+  const sr = { a: { fach: 3, faellig: j - T }, b: { fach: 1, faellig: j }, c: { fach: 4, faellig: j + T }, d: { fach: 1, faellig: j - 2 * T } };
+  const ids = ["a", "b", "c", "d", "e", "f"];
+  gleich(K.srFaellige(sr, ids, j), ["d", "b", "a"], "Fach 1 zuerst, darin am längsten fällig");
+  gleich(K.srNeue(sr, ids), ["e", "f"]);
+  gleich(K.srVerteilung(sr, ids), [2, 2, 0, 1, 1, 0]);
+  gleich(K.srSitzung(sr, ids, j, 1), ["d", "b", "a", "e"]);
+  gleich(K.srSitzung({}, ids, j).length, K.LERNEN.neueJeSitzung);
+});
+test("Prüfung: reproduzierbar gezogen, alle Gebiete vertreten, keine Doppelten", () => {
+  const r1 = K.zufall(42), r2 = K.zufall(42), w = [];
+  for (let i = 0; i < 5; i++) { const x = r1(); assert.equal(x, r2()); assert.ok(x >= 0 && x < 1); w.push(x); }
+  assert.ok(new Set(w).size === 5);
+  gleich(K.mischen([1, 2, 3, 4, 5], K.zufall(1)).sort(), [1, 2, 3, 4, 5], "Mischen verliert nichts");
+  const gr = { A: ["a1", "a2", "a3", "a4", "a5", "a6"], B: ["b1", "b2"], C: ["c1", "c2", "c3"], D: [] };
+  const z = K.pruefungZiehen(gr, 6, 7);
+  assert.equal(z.length, 6); assert.equal(new Set(z.map(x => x.id)).size, 6);
+  for (const g of ["A", "B", "C"]) assert.ok(z.filter(x => x.gebiet === g).length === 2, "reihum: je 2 aus " + g);
+  gleich(K.pruefungZiehen(gr, 6, 7), z, "gleicher Startwert, gleiche Prüfung");
+  assert.equal(K.pruefungZiehen(gr, 99, 3).length, 11, "nicht mehr Fragen als Fälle");
+  assert.ok(z.every(x => gr[x.gebiet].includes(x.id)));
+});
+test("Prüfung: Auswertung, unbeantwortet zählt falsch", () => {
+  const fr = [{ id: "x", gebiet: "A", loesung: "1" }, { id: "y", gebiet: "A", loesung: "2" }, { id: "z", gebiet: "B", loesung: "3" }];
+  const r = K.pruefungAuswerten(fr, { x: "1", y: "9" });
+  assert.equal(r.richtig, 1); assert.equal(r.offen, 1); nah(r.quote, 1 / 3);
+  gleich(r.gebiete, { A: { n: 2, richtig: 1 }, B: { n: 1, richtig: 0 } });
+  gleich(r.einzel.map(e => e.ok), [true, false, false]);
+  assert.equal(K.pruefungAuswerten([], {}).quote, null);
+});
+test("Auswertung nach Themengebiet: fehlende Versuche sind null, nicht 0", () => {
+  const T = K.TAG_MS, j = 10 * T;
+  const fa = [{ id: "a", gebiet: "G1" }, { id: "b", gebiet: "G1" }, { id: "c", gebiet: "G2" }];
+  const st = { a: { richtig: 3, falsch: 1, letztesErgebnis: true }, b: { richtig: 0, falsch: 2, letztesErgebnis: false } };
+  const sr = { a: { fach: 4, faellig: j + T }, b: { fach: 1, faellig: j } };
+  const r = K.gebietsAuswertung(fa, st, sr, j);
+  const g1 = r.find(x => x.gebiet === "G1"), g2 = r.find(x => x.gebiet === "G2");
+  assert.equal(g1.n, 2); assert.equal(g1.bearbeitet, 2); assert.equal(g1.geloest, 1); nah(g1.quote, 3 / 6);
+  assert.equal(g1.faellig, 1); assert.equal(g1.sicher, 1);
+  assert.equal(g2.quote, null); assert.equal(g2.bearbeitet, 0);
+});

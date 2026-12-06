@@ -125,6 +125,13 @@ h3{font-size:1.05rem;margin:1.4rem 0 .5rem;color:var(--akzent2)}
 .sen-mess{fill:var(--steuer);stroke:#fff;stroke-width:1.5}
 .sen-wert{font-size:1.02rem;margin:.2rem 0}
 .pwm-lampe{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--strom);vertical-align:middle;box-shadow:0 0 10px var(--strom)}
+.pr-kopf{display:flex;justify-content:space-between;align-items:center;gap:.5rem;position:sticky;top:0;z-index:5;background:var(--flaeche);border:1px solid var(--rand);border-radius:8px;padding:.4rem .8rem;margin:.3rem 0}
+.pr-uhr{font-variant-numeric:tabular-nums;font-weight:700}.pr-uhr.knapp{color:var(--fehler)}
+.pr-liste li{margin:.35rem 0}.pr-ok b{color:var(--ok)}.pr-falsch b{color:var(--fehler)}.pr-ergebnis{font-size:1.15rem}
+.q-wert{white-space:nowrap}.q-balken{display:inline-block;width:36px;height:8px;border-radius:4px;background:var(--flaeche2);vertical-align:middle;overflow:hidden}.q-balken span{display:block;height:100%;background:var(--akzent)}
+.karte-block{border:1px solid var(--rand);border-radius:var(--radius);padding:.4rem 1rem .8rem;margin:.8rem 0}
+.kartei{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.3rem;margin:.4rem 0}.kartei-fach{display:flex;flex-direction:column;align-items:center;background:var(--flaeche2);border-radius:8px;padding:.3rem 0}
+.kartei-zahl{font-size:1.2rem;font-weight:700}.karte-lernen{border-color:var(--akzent)}
 .hv-sicherheit{border-left-color:var(--fehler);background:rgba(255,93,93,.1);font-size:1rem}
 .gut{color:var(--ok);font-weight:600}.schlecht{color:var(--fehler);font-weight:600}
 .lab-svg .iso-fehler{stroke:var(--fehler);stroke-dasharray:5 3}.lab-svg .iso-fehler-box{stroke:var(--fehler);stroke-width:2.5}.lab-svg .iso-ab-txt{fill:var(--warn)}
@@ -217,7 +224,7 @@ td:not(:first-child){font-variant-numeric:tabular-nums}
 <body>
 <header class="top">
   <h1><a href="#/">KFZ-Elektronik Trainer</a></h1>
-  <nav aria-label="Hauptnavigation"><a href="#/">Themen</a><a href="#/fakten">Fachwerte</a><a href="#/fortschritt">Fortschritt</a></nav>
+  <nav aria-label="Hauptnavigation"><a href="#/">Themen</a><a href="#/lernen">Lernen</a><a href="#/fakten">Fachwerte</a><a href="#/fortschritt">Fortschritt</a></nav>
 </header>
 <div id="updateBanner" hidden role="status">Neue Version verfügbar. <button type="button" class="btn klein" id="btnUpdate">Aktualisieren</button></div>
 <main id="app" tabindex="-1"><noscript>Diese App benötigt JavaScript.</noscript></main>
@@ -263,6 +270,7 @@ var Q = {
   isoPruef: "Tesla Model Y Servicehandbuch, Isolationsprüfung: https://service.tesla.com/docs/ModelY/ServiceManual/de-de/GUID-41BA9871-C6AA-4157-937D-D7CB2DB2B9A7.html ; MOTOR, EV isolation testing voltage guide (Herstellervorgabe maßgeblich): https://www.motor.com/2026/04/ev-isolation-testing-voltage-guide/ ; Fluke, Auswahl eines Isolationswiderstandsmessgeräts (nie an spannungsführende Kreise): https://fluke.com/de-de/mehr-erfahren/blog/elektrik/auswahl-eines-isolationswiderstandsmessgeraets",
   imd: "Bender, Isolationsüberwachung in Hochvolt-Bordnetzen (ATZelektronik 2009): https://www.bender.de/fileadmin/content/BenderGroup/Documents/Article/de/Isolationsueberwachung_in_Hochvolt-Bordnetzen_ATZelektronik__November_2009.pdf ; Bender, Elektrische Sicherheit EV: https://www.bender.de/fileadmin/content/BenderGroup/Documents/Article/de/ElektrischeSicherheitEV_ARTIKEL_de.pdf",
   kelvin: "Stahlgruber-Katalog, Potenzialausgleichs-Messgerät (Vierleitermessung): https://kunden.stahlgruber.de/kataloge/werkzeug/data/pdf/518396.pdf ; AT528293A4 (Potenzialausgleichsmessung am Fahrzeug): https://patents.google.com/patent/AT528293A4/de ; HTWG Konstanz, Übersicht ECE R100: https://wiki.ei.htwg-konstanz.de/_media/professoren_webseiten/rebholz/uebersicht_ece_r_100.pdf",
+  leitner: "Leitner-System (Lernkartei mit fünf Fächern; richtig → nächstes Fach, falsch → Fach 1): https://de.wikipedia.org/wiki/Lernkartei ; https://en.wikipedia.org/wiki/Leitner_system ; QuillBot, Leitner-System: https://quillbot.com/de/blog/lehren-und-lernen/leitner-system/",
   ove: "Schulungsanbieter zur OVE R 19:2024-12-01: https://www.hvtechnik.at/images/pdf/hv2.pdf ; https://www.wifi-ooe.at/kurs/7745-hv-2-spannungsfreischaltung-fuer-arbeiten-an-kfz-mit-hochvoltantrieben ; Originaltext: https://shop.ove.at",
   canHs: "CiA, CAN HS transmission: https://www.can-cia.org/can-knowledge/can-hs-transmission ; NI CAN Physical Layer and Termination Guide: https://www.ni.com/en/support/documentation/supplemental/09/can-physical-layer-and-termination-guide.html",
   vw66: "SEAT-Reparaturleitfaden (Datenbus prüfen, Anpassungswiderstand 66 Ω im Motorsteuergerät): https://workshop-manuals.com/seat/leon-mk2/ ; Audi S6 BBD, CAN-Bus: https://manuals.autorepairshq.com/Audi/2004/",
@@ -1933,6 +1941,99 @@ function freischaltNaechste(bisher) {
   return FREISCHALT_SCHRITTE.filter(function (s) { return freischaltPruefe(bisher, s.id).ok; }).map(function (s) { return s.id; });
 }
 
+/* =====================================================================
+   LERNSYSTEM (Paket 6) – Lernkartei nach dem Leitner-Prinzip und Prüfungsmodus.
+   Fünf Fächer; richtig → ein Fach weiter, falsch → zurück in Fach 1 (Q.leitner).
+   Die Tagesabstände je Fach legt Leitner nicht fest: Sie sind Lernparameter
+   dieser App, keine Fachwerte. Zeiten in Millisekunden seit 1970 (Date.now()).
+   ===================================================================== */
+var LERNEN = deepFreeze({
+  faecher: 5,
+  abstandTage: [0, 1, 3, 7, 14],     // Fach 1…5: wieder fällig nach … Tagen (Lernparameter, Fach 1 = sofort)
+  neueJeSitzung: 5,                  // neue, noch nie bearbeitete Fälle je Wiederholungssitzung (Lernparameter)
+  pruefungAnzahl: [10, 20, 30],      // Auswahl im Prüfungsmodus (Lernparameter)
+  pruefungMinuten: [10, 15, 20, 30], // Auswahl Zeitlimit (Lernparameter)
+  maxPruefungen: 50                  // gespeicherte Prüfungsergebnisse
+});
+var TAG_MS = 864e5;
+/** Neuer Karteistand nach einer Antwort. sr: null (neu, gilt als Fach 1) oder { fach, faellig } */
+function srBeantwortet(sr, richtig, jetzt) {
+  var alt = sr && sr.fach >= 1 ? sr.fach : 1;
+  var fach = richtig ? Math.min(LERNEN.faecher, alt + 1) : 1;
+  return { fach: fach, faellig: jetzt + LERNEN.abstandTage[fach - 1] * TAG_MS };
+}
+/** Fällige Fälle: schon bearbeitet und Fälligkeit erreicht; niedrige Fächer zuerst, dann am längsten fällig */
+function srFaellige(srMap, ids, jetzt) {
+  return ids.filter(function (id) { return srMap[id] && srMap[id].faellig <= jetzt; })
+    .sort(function (a, b) { return srMap[a].fach - srMap[b].fach || srMap[a].faellig - srMap[b].faellig || (a < b ? -1 : 1); });
+}
+function srNeue(srMap, ids) { return ids.filter(function (id) { return !srMap[id]; }); }
+/** Verteilung [neu, Fach 1, …, Fach 5] */
+function srVerteilung(srMap, ids) {
+  var v = [0, 0, 0, 0, 0, 0];
+  ids.forEach(function (id) { v[srMap[id] ? srMap[id].fach : 0]++; });
+  return v;
+}
+/** Warteschlange einer Wiederholungssitzung: alle fälligen, dann bis zu neueJeSitzung neue */
+function srSitzung(srMap, ids, jetzt, neueMax) {
+  return srFaellige(srMap, ids, jetzt).concat(srNeue(srMap, ids).slice(0, neueMax === undefined ? LERNEN.neueJeSitzung : neueMax));
+}
+/** Reproduzierbarer Zufall (mulberry32), damit Tests und Prüfungen nachvollziehbar sind */
+function zufall(seed) {
+  var a = seed >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) >>> 0; var t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+function mischen(liste, rnd) {
+  var a = liste.slice();
+  for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(rnd() * (i + 1)), x = a[i]; a[i] = a[j]; a[j] = x; }
+  return a;
+}
+/** Prüfungsfragen ziehen: reihum aus jedem Gebiet, damit alle gewählten Gebiete vorkommen.
+    gruppen: { gebiet: [fallIds] }; Ergebnis: [{ id, gebiet }] in gemischter Reihenfolge */
+function pruefungZiehen(gruppen, n, seed) {
+  var rnd = zufall(seed), stapel = {}, reihe = mischen(Object.keys(gruppen).filter(function (g) { return gruppen[g].length; }).sort(), rnd), out = [];
+  reihe.forEach(function (g) { stapel[g] = mischen(gruppen[g], rnd); });
+  while (out.length < n && reihe.some(function (g) { return stapel[g].length; })) {
+    reihe.forEach(function (g) { if (out.length < n && stapel[g].length) out.push({ id: stapel[g].shift(), gebiet: g }); });
+  }
+  return mischen(out, rnd);
+}
+/** Auswertung: fragen [{ id, gebiet, loesung }], antworten { id: antwortId }. Nicht beantwortet zählt als falsch. */
+function pruefungAuswerten(fragen, antworten) {
+  var r = { n: fragen.length, richtig: 0, offen: 0, gebiete: {}, einzel: [] };
+  fragen.forEach(function (f) {
+    var a = antworten[f.id], ok = a !== undefined && a !== null && a !== "" && a === f.loesung;
+    if (a === undefined || a === null || a === "") r.offen++;
+    if (ok) r.richtig++;
+    var g = r.gebiete[f.gebiet] || (r.gebiete[f.gebiet] = { n: 0, richtig: 0 });
+    g.n++; if (ok) g.richtig++;
+    r.einzel.push({ id: f.id, gebiet: f.gebiet, antwort: a === undefined ? null : a, ok: ok });
+  });
+  r.quote = r.n ? r.richtig / r.n : null;
+  return r;
+}
+/** Auswertung nach Themengebiet. faelle: [{ id, gebiet }], stats: P.faelle, srMap: P.sr */
+function gebietsAuswertung(faelle, stats, srMap, jetzt) {
+  var g = {};
+  faelle.forEach(function (f) {
+    var e = g[f.gebiet] || (g[f.gebiet] = { gebiet: f.gebiet, n: 0, bearbeitet: 0, geloest: 0, richtig: 0, falsch: 0, faellig: 0, sicher: 0 });
+    var s = stats[f.id], sr = srMap[f.id];
+    e.n++;
+    if (s && (s.richtig || s.falsch)) { e.bearbeitet++; e.richtig += s.richtig; e.falsch += s.falsch; if (s.letztesErgebnis === true) e.geloest++; }
+    if (sr && sr.faellig <= jetzt) e.faellig++;
+    if (sr && sr.fach >= 4) e.sicher++;
+  });
+  return Object.keys(g).map(function (k) {
+    var e = g[k], v = e.richtig + e.falsch;
+    e.quote = v ? e.richtig / v : null;   // Trefferquote aller Versuche; null = noch keine Versuche (nicht 0)
+    return e;
+  });
+}
+
 /* Signalfälle (Sensoren, PWM): Antwort nach Befund, Messwerte aus den Modellen oben */
 var SIGNAL_FAELLE = deepFreeze({
   sensoren: [
@@ -2137,7 +2238,9 @@ var KERN = {
   FR_MODELL: FR_MODELL, flexrayDynamisch: flexrayDynamisch,
   HV_MODELL: HV_MODELL, HV_ZWEIGE: HV_ZWEIGE, HV_PA_EXTRA: HV_PA_EXTRA, hvIsoMin: hvIsoMin, parallelR: parallelR, hvIsolation: hvIsolation, hvPotenzial: hvPotenzial,
   HVIL_KETTE: HVIL_KETTE, hvilZustand: hvilZustand, hvilDurchgang: hvilDurchgang,
-  FREISCHALT_SCHRITTE: FREISCHALT_SCHRITTE, FREISCHALT_FALSCH: FREISCHALT_FALSCH, freischaltPruefe: freischaltPruefe, freischaltNaechste: freischaltNaechste
+  FREISCHALT_SCHRITTE: FREISCHALT_SCHRITTE, FREISCHALT_FALSCH: FREISCHALT_FALSCH, freischaltPruefe: freischaltPruefe, freischaltNaechste: freischaltNaechste,
+  LERNEN: LERNEN, TAG_MS: TAG_MS, srBeantwortet: srBeantwortet, srFaellige: srFaellige, srNeue: srNeue, srVerteilung: srVerteilung, srSitzung: srSitzung,
+  zufall: zufall, mischen: mischen, pruefungZiehen: pruefungZiehen, pruefungAuswerten: pruefungAuswerten, gebietsAuswertung: gebietsAuswertung
 };
 root.KERN = KERN;
 })(typeof window !== "undefined" ? window : globalThis);
@@ -2167,7 +2270,7 @@ var reduziert = window.matchMedia && window.matchMedia("(prefers-reduced-motion:
 /* ---------------- Fortschritt (localStorage, immer mit try/catch) ---------------- */
 var SPEICHER_KEY = "kfz-elektronik-trainer.v1";
 function leer() {
-  return { app: "kfz-elektronik-trainer", version: 1, faelle: {}, themen: {},
+  return { app: "kfz-elektronik-trainer", version: 1, faelle: {}, themen: {}, sr: {}, pruefungen: [],
            einstellungen: { stromrichtung: "technisch", potenziale: false } };
 }
 function normalisiere(d) {
@@ -2184,6 +2287,22 @@ function normalisiere(d) {
   Object.keys(d.themen || {}).forEach(function (id) {
     var t = d.themen[id]; if (!t || typeof t !== "object" || !/^[\w-]{1,40}$/.test(id)) return;
     n.themen[id] = { gelesen: Array.isArray(t.gelesen) ? t.gelesen.filter(function (x) { return ["funktion", "aufbau", "fehler", "animation"].indexOf(x) >= 0; }) : [] };
+  });
+  // Paket 6: Lernkartei und Prüfungsergebnisse (in älteren Dateien nicht vorhanden → leer)
+  var sr = d.sr && typeof d.sr === "object" ? d.sr : {};
+  Object.keys(sr).forEach(function (id) {
+    var x = sr[id]; if (!x || typeof x !== "object" || !/^[\w-]{1,40}$/.test(id)) return;
+    var fach = Math.floor(x.fach);
+    if (fach >= 1 && fach <= K.LERNEN.faecher && typeof x.faellig === "number" && isFinite(x.faellig) && x.faellig >= 0) n.sr[id] = { fach: fach, faellig: x.faellig };
+  });
+  (Array.isArray(d.pruefungen) ? d.pruefungen : []).slice(0, K.LERNEN.maxPruefungen).forEach(function (x) {
+    if (!x || typeof x !== "object" || typeof x.datum !== "string") return;
+    var g = {};
+    Object.keys(x.gebiete || {}).slice(0, 30).forEach(function (k) {
+      var y = x.gebiete[k]; if (y && typeof y === "object" && k.length <= 60) g[k] = { n: zahl(y.n), richtig: Math.min(zahl(y.richtig), zahl(y.n)) };
+    });
+    var nn = zahl(x.n);
+    n.pruefungen.push({ datum: x.datum.slice(0, 30), n: nn, richtig: Math.min(zahl(x.richtig), nn), offen: Math.min(zahl(x.offen), nn), minuten: zahl(x.minuten), dauerS: zahl(x.dauerS), gebiete: g });
   });
   var e = d.einstellungen || {};
   if (e.stromrichtung === "elektronen") n.einstellungen.stromrichtung = "elektronen";
@@ -4141,29 +4260,6 @@ var LABOR_INTRO = {
   pilotlinie: "Pilotlinie (HVIL) als Reihenschaltung von Kontakten mit Durchgangsprüfung – schematisch."
 };
 
-/** Signalfall (Sensoren, PWM): Messbild deuten, Befund wählen */
-function seiteSignalFall(t, f) {
-  setzeTitel("Fall: " + f.titel);
-  app.innerHTML = "<nav class='brot'><a href='#/'>Themen</a> › <a href='#/thema/" + t.id + "/training'>" + esc(t.titel) + "</a> › Fall</nav>" +
-    "<h2>Trainingsfall: " + esc(f.titel) + "</h2>" + (t.gebiet === "Hochvolt" ? hvHinweisHTML() : "") + "<p class='symptom'><b>Befund:</b> " + esc(f.symptom) + "</p><div class='labor-host'></div>" +
-    "<div class='antwort'><label class='feld'>Deine Diagnose <select id='antwort'><option value=''>– wählen –</option>" +
-    f.antworten.map(function (a) { return "<option value='" + esc(a.id) + "'>" + esc(a.text) + "</option>"; }).join("") +
-    "</select></label><button type='button' class='btn' id='pruefen'>Antwort prüfen</button></div><div id='rueck' aria-live='polite'></div>";
-  aktivesLabor = f.setup && f.setup.ohneLabor ? { zerstoeren: function () {}, aufdecken: function () {} } : LABORE[t.animation]($(".labor-host", app), { fall: f });
-  $("#pruefen").addEventListener("click", function () {
-    var a = $("#antwort").value;
-    if (!a) { toast("Bitte eine Diagnose wählen."); return; }
-    var ok = a === f.loesung, richtig = f.antworten.filter(function (x) { return x.id === f.loesung; })[0];
-    var p = P.faelle[f.id] || (P.faelle[f.id] = { richtig: 0, falsch: 0, zuletzt: null, letztesErgebnis: null });
-    if (ok) p.richtig++; else p.falsch++;
-    p.zuletzt = new Date().toISOString(); p.letztesErgebnis = ok; speichern();
-    aktivesLabor.aufdecken();
-    $("#rueck").innerHTML = "<div class='rueck " + (ok ? "ok" : "falsch") + "'><p><b>" + (ok ? "Richtig!" : "Nicht ganz.") + "</b> Richtig ist: " + esc(richtig.text) + ".</p><p>" + esc(f.erklaerung) + "</p>" +
-      "<p><a class='btn' href='#/fall/" + f.id + "?neu=" + Date.now() + "'>Fall neu starten</a> <a class='btn sekundaer' href='#/thema/" + t.id + "/animation'>Zur Animation</a></p></div>";
-    $("#pruefen").disabled = true;
-  });
-}
-
 var aktivesLabor = null;
 function aufraeumen() { if (aktivesLabor) { aktivesLabor.zerstoeren(); aktivesLabor = null; } }
 function setzeTitel(t) { document.title = t ? t + " – KFZ-Elektronik Trainer" : "KFZ-Elektronik Trainer"; }
@@ -4184,6 +4280,9 @@ function seiteStart() {
     });
     h += "</ul>";
   });
+  var alleIds = alleFaelle().map(function (x) { return x.fall.id; }), nFaellig = K.srFaellige(P.sr, alleIds, Date.now()).length;
+  h = h.replace("</section>", "</section><ul class='karten'><li><a class='karte karte-lernen' href='#/lernen'><b>Lernen: Wiederholung und Prüfung</b><span class='klein'>" +
+    (nFaellig ? nFaellig + (nFaellig === 1 ? " Fall" : " Fälle") + " zur Wiederholung fällig" : K.srNeue(P.sr, alleIds).length + " Fälle noch nie bearbeitet") + " · Prüfungsmodus mit Zeitlimit</span></a></li></ul>");
   h += "<h3>Werkzeuge</h3><ul class='karten'>" +
     "<li><a class='karte' href='#/fakten'><b>Fachwerte & Quellen</b><span class='klein'>Alle Zahlenwerte zentral, mit Quelle und Prüfstatus</span></a></li>" +
     "<li><a class='karte' href='#/fortschritt'><b>Fortschritt</b><span class='klein'>Auswertung, Export und Import</span></a></li></ul>";
@@ -4242,64 +4341,240 @@ function findeFall(id) {
   for (var i = 0; i < all.length; i++) if (all[i].fall.id === id) return all[i];
   return null;
 }
-function seiteFall(id) {
-  var x = findeFall(id); if (!x) return seiteNichtGefunden();
-  var t = x.thema, f = x.fall;
-  if (t.animation === "generator") return seiteGenFall(t, f);
-  if (K.SIGNAL_FAELLE[t.id]) return seiteSignalFall(t, f);
-  var net = K.NETZE[t.netz];
-  setzeTitel("Fall: " + f.titel);
-  app.innerHTML = "<nav class='brot'><a href='#/'>Themen</a> › <a href='#/thema/" + t.id + "/training'>" + esc(t.titel) + "</a> › Fall</nav>" +
-    "<h2>Trainingsfall: " + esc(f.titel) + "</h2><p class='symptom'><b>Kundenbeanstandung:</b> " + esc(f.symptom) + "</p>" +
-    "<p class='klein'>Miss mit dem Multimeter (Modus „Messen“) und finde das fehlerhafte Element. Die Messwerte berechnet die App aus der Schaltung.</p>" +
-    "<div class='labor-host'></div>" +
-    "<div class='antwort'><label class='feld'>Fehlerhaftes Element <select id='antwort'><option value=''>– wählen –</option>" +
-    K.elemente(net).map(function (e) { return "<option value='" + esc(e.id) + "'>" + esc((e.label || e.id) + " (" + K.TYPEN[e.typ].name + ")") + "</option>"; }).join("") +
-    "</select></label><button type='button' class='btn' id='pruefen'>Antwort prüfen</button></div><div id='rueck' aria-live='polite'></div>";
-  aktivesLabor = Labor($(".labor-host", app), net, { fall: f });
-  $("#pruefen").addEventListener("click", function () {
-    var a = $("#antwort").value;
-    if (!a) { toast("Bitte ein Element wählen."); return; }
-    var ok = a === f.loesung;
-    var p = P.faelle[f.id] || (P.faelle[f.id] = { richtig: 0, falsch: 0, zuletzt: null, letztesErgebnis: null });
-    if (ok) p.richtig++; else p.falsch++;
-    p.zuletzt = new Date().toISOString(); p.letztesErgebnis = ok; speichern();
-    aktivesLabor.aufdecken();
-    var loes = K.elementById(net, f.loesung);
-    $("#rueck").innerHTML = "<div class='rueck " + (ok ? "ok" : "falsch") + "'><p><b>" + (ok ? "Richtig!" : "Nicht ganz.") + "</b> Fehlerhaft ist " + esc((loes.label || loes.id)) + ".</p><p>" + esc(f.erklaerung) + "</p>" +
-      "<p><a class='btn' href='#/fall/" + f.id + "?neu=" + Date.now() + "'>Fall neu starten</a> <a class='btn sekundaer' href='#/thema/" + t.id + "/training'>Zur Fallübersicht</a></p></div>";
-    $("#pruefen").disabled = true;
-  });
-}
-
 /** Generator-Fall: nur Oszillogramm, Antwort nach Fehlerkategorie */
 var GEN_ERKLAERUNG = {
   ok: "Sechs gleichmäßige Kuppen je Periode, der Ausgang schwankt nur zwischen 1,5 Û und √3 Û. Gleichrichter und Wicklungen sind in Ordnung.",
   diode: "Einmal je Periode fehlt eine der sechs Kuppen, weil eine Diode nicht leitet; dort bricht der Ausgang ein. Praxis-Musterbild: " + fv("generator.rippleDiode") + ".",
   phase: "Die unterbrochene Wicklung fehlt beiden Dioden ihrer Phase. Übrig bleibt die gleichgerichtete Spannung zwischen den zwei anderen Phasen: Im Rechenmodell bricht der Ausgang je Periode zweimal bis auf 0 ein."
 };
-function seiteGenFall(t, f) {
-  setzeTitel("Fall: " + f.titel);
-  app.innerHTML = "<nav class='brot'><a href='#/'>Themen</a> › <a href='#/thema/" + t.id + "/training'>" + esc(t.titel) + "</a> › Fall</nav>" +
-    "<h2>Trainingsfall: " + esc(f.titel) + "</h2><p class='symptom'><b>Kundenbeanstandung:</b> " + esc(f.symptom) + "</p>" +
+
+/* ---------------- Fallseiten: Training, Wiederholung, Prüfung ---------------- */
+function fallArt(t) { return t.animation === "generator" ? "gen" : K.SIGNAL_FAELLE[t.id] ? "signal" : "netz"; }
+/** Antwortmöglichkeiten, Lösung und Erklärung eines Falls – gleich für alle Modi */
+function fallAntwort(t, f) {
+  var art = fallArt(t);
+  if (art === "gen") {
+    var fe = K.genFehler(f.fehler);
+    return { frage: "Befund", optionen: K.GEN_KATEGORIEN.map(function (k) { return { id: k.id, text: k.name }; }), loesung: fe.kategorie,
+             loesungText: "Eingebaut war: " + fe.name, erklaerung: GEN_ERKLAERUNG[fe.kategorie], symptom: "Kundenbeanstandung" };
+  }
+  if (art === "signal") {
+    var r = f.antworten.filter(function (x) { return x.id === f.loesung; })[0];
+    return { frage: "Deine Diagnose", optionen: f.antworten, loesung: f.loesung, loesungText: "Richtig ist: " + r.text, erklaerung: f.erklaerung, symptom: "Befund" };
+  }
+  var net = K.NETZE[t.netz], loes = K.elementById(net, f.loesung);
+  return { frage: "Fehlerhaftes Element", optionen: K.elemente(net).map(function (e) { return { id: e.id, text: (e.label || e.id) + " (" + K.TYPEN[e.typ].name + ")" }; }),
+           loesung: f.loesung, loesungText: "Fehlerhaft ist " + (loes.label || loes.id), erklaerung: f.erklaerung, symptom: "Kundenbeanstandung" };
+}
+function fallLabor(t, f, host) {
+  var art = fallArt(t);
+  if (art === "gen") return GeneratorLabor(host, { fall: f });
+  if (art === "signal") return f.setup && f.setup.ohneLabor ? { zerstoeren: function () {}, aufdecken: function () {} } : LABORE[t.animation](host, { fall: f });
+  return Labor(host, K.NETZE[t.netz], { fall: f });
+}
+/** Ergebnis speichern: Zähler je Fall und Lernkartei */
+function ergebnisSpeichern(id, ok) {
+  var p = P.faelle[id] || (P.faelle[id] = { richtig: 0, falsch: 0, zuletzt: null, letztesErgebnis: null });
+  if (ok) p.richtig++; else p.falsch++;
+  p.zuletzt = new Date().toISOString(); p.letztesErgebnis = ok;
+  P.sr[id] = K.srBeantwortet(P.sr[id] || null, ok, Date.now());
+}
+function fachText(id) { var sr = P.sr[id]; return sr ? "Lernkartei: Fach " + sr.fach + " von " + K.LERNEN.faecher : "Lernkartei: neu"; }
+
+/** Eine Fallseite. modus: { art: "training" } | { art: "wdh", nr, gesamt } | { art: "pruefung", nr, gesamt } */
+/* Prüfung: Überschrift zeigt den Thementitel statt des Falltitels, weil manche Falltitel die Lösung andeuten;
+   die Antwort wird erst bei der Abgabe gewertet und aufgedeckt. */
+function fallSeite(t, f, modus) {
+  var a = fallAntwort(t, f), art = fallArt(t), pr = modus.art === "pruefung";
+  setzeTitel((pr ? "Prüfung: Frage " + modus.nr : "Fall: " + f.titel));
+  var brot = pr ? "<a href='#/lernen'>Lernen</a> › Prüfung › Frage " + modus.nr + " von " + modus.gesamt
+    : modus.art === "wdh" ? "<a href='#/lernen'>Lernen</a> › Wiederholung › " + modus.nr + " von " + modus.gesamt
+    : "<a href='#/'>Themen</a> › <a href='#/thema/" + t.id + "/training'>" + esc(t.titel) + "</a> › Fall";
+  var h = "<nav class='brot'>" + brot + "</nav>" + (pr ? "<p class='pr-kopf'><span>Frage <b>" + modus.nr + "</b> von " + modus.gesamt + "</span><span class='pr-uhr' id='uhr' aria-live='off'></span></p>" : "") +
+    "<h2>" + (pr ? "Frage " + modus.nr + ": " + esc(t.titel) : "Trainingsfall: " + esc(f.titel)) + "</h2>" + (t.gebiet === "Hochvolt" ? hvHinweisHTML() : "") +
+    "<p class='symptom'><b>" + a.symptom + ":</b> " + esc(f.symptom) + "</p>" +
+    (art === "netz" ? "<p class='klein'>Miss mit dem Multimeter (Modus „Messen“) und finde das fehlerhafte Element. Die Messwerte berechnet die App aus der Schaltung.</p>" : "") +
     "<div class='labor-host'></div>" +
-    "<p class='klein'>Rechenmodell ohne Batterie. Im Fahrzeug glättet die Batterie stark; dort wird die Restwelligkeit an " + fv("klemmen.kBp") + " mit AC-Kopplung gemessen, die Amplituden sind viel kleiner.</p>" +
-    "<div class='antwort'><label class='feld'>Befund <select id='antwort'><option value=''>– wählen –</option>" +
-    K.GEN_KATEGORIEN.map(function (k) { return "<option value='" + k.id + "'>" + esc(k.name) + "</option>"; }).join("") +
-    "</select></label><button type='button' class='btn' id='pruefen'>Antwort prüfen</button></div><div id='rueck' aria-live='polite'></div>";
-  aktivesLabor = GeneratorLabor($(".labor-host", app), { fall: f });
+    (art === "gen" ? "<p class='klein'>Rechenmodell ohne Batterie. Im Fahrzeug glättet die Batterie stark; dort wird die Restwelligkeit an " + fv("klemmen.kBp") + " mit AC-Kopplung gemessen, die Amplituden sind viel kleiner.</p>" : "") +
+    "<div class='antwort'><label class='feld'>" + a.frage + " <select id='antwort' data-fall='" + esc(f.id) + "'><option value=''>– wählen –</option>" +
+    a.optionen.map(function (o) { return "<option value='" + esc(o.id) + "'>" + esc(o.text) + "</option>"; }).join("") + "</select></label>" +
+    (pr ? "<div class='knopfreihe'>" + (modus.nr > 1 ? "<button type='button' class='btn sekundaer' id='zurueck'>Zurück</button>" : "") +
+          "<button type='button' class='btn' id='weiter'>" + (modus.nr < modus.gesamt ? "Weiter" : "Zur Abgabe") + "</button></div>"
+        : "<button type='button' class='btn' id='pruefen'>Antwort prüfen</button>") +
+    "</div><div id='rueck' aria-live='polite'></div>";
+  app.innerHTML = h;
+  var lab = fallLabor(t, f, $(".labor-host", app));
+  aktivesLabor = lab;
+  if (pr) return pruefungFrageAktiv(f, lab);
   $("#pruefen").addEventListener("click", function () {
-    var a = $("#antwort").value;
-    if (!a) { toast("Bitte einen Befund wählen."); return; }
-    var fe = K.genFehler(f.fehler), ok = a === fe.kategorie;
-    var p = P.faelle[f.id] || (P.faelle[f.id] = { richtig: 0, falsch: 0, zuletzt: null, letztesErgebnis: null });
-    if (ok) p.richtig++; else p.falsch++;
-    p.zuletzt = new Date().toISOString(); p.letztesErgebnis = ok; speichern();
-    aktivesLabor.aufdecken();
-    $("#rueck").innerHTML = "<div class='rueck " + (ok ? "ok" : "falsch") + "'><p><b>" + (ok ? "Richtig!" : "Nicht ganz.") + "</b> Eingebaut war: " + esc(fe.name) + ".</p><p>" + esc(GEN_ERKLAERUNG[fe.kategorie]) + "</p>" +
-      "<p>Im Animations-Tab kannst du jeden Fehler einbauen und sehen, welche Dioden wann leiten.</p>" +
-      "<p><a class='btn' href='#/fall/" + f.id + "?neu=" + Date.now() + "'>Fall neu starten</a> <a class='btn sekundaer' href='#/thema/" + t.id + "/animation'>Zur Animation</a></p></div>";
+    var w = $("#antwort").value;
+    if (!w) { toast("Bitte eine Antwort wählen."); return; }
+    var ok = w === a.loesung;
+    ergebnisSpeichern(f.id, ok); speichern();
+    lab.aufdecken();
+    var weiter = modus.art === "wdh"
+      ? "<a class='btn' href='#/wiederholen/weiter?" + Date.now() + "'>" + (modus.nr < modus.gesamt || !ok ? "Nächster Fall" : "Sitzung abschließen") + "</a>"
+      : "<a class='btn' href='#/fall/" + f.id + "?neu=" + Date.now() + "'>Fall neu starten</a> " +
+        (art === "netz" ? "<a class='btn sekundaer' href='#/thema/" + t.id + "/training'>Zur Fallübersicht</a>" : "<a class='btn sekundaer' href='#/thema/" + t.id + "/animation'>Zur Animation</a>");
+    if (modus.art === "wdh") WDH.ergebnis(f.id, ok);
+    $("#rueck").innerHTML = "<div class='rueck " + (ok ? "ok" : "falsch") + "'><p><b>" + (ok ? "Richtig!" : "Nicht ganz.") + "</b> " + esc(a.loesungText) + ".</p><p>" + esc(a.erklaerung) + "</p>" +
+      (art === "gen" ? "<p>Im Animations-Tab kannst du jeden Fehler einbauen und sehen, welche Dioden wann leiten.</p>" : "") +
+      "<p class='klein'>" + esc(fachText(f.id)) + (ok ? "" : " – der Fall kommt bald wieder.") + "</p><p>" + weiter + "</p></div>";
     $("#pruefen").disabled = true;
+  });
+}
+function seiteFall(id) {
+  var x = findeFall(id); if (!x) return seiteNichtGefunden();
+  fallSeite(x.thema, x.fall, { art: "training" });
+}
+
+/* ---------------- Wiederholung (Lernkartei) ---------------- */
+var WDH = {
+  liste: [], i: 0, richtig: 0, falsch: 0, wieder: {},
+  starten: function () {
+    this.liste = K.srSitzung(P.sr, alleFaelle().map(function (x) { return x.fall.id; }), Date.now());
+    this.i = 0; this.richtig = 0; this.falsch = 0; this.wieder = {};
+    return this.liste.length;
+  },
+  ergebnis: function (id, ok) {
+    if (ok) this.richtig++; else { this.falsch++; if (!this.wieder[id]) { this.wieder[id] = true; this.liste.push(id); } } // falsch: in dieser Sitzung einmal wiederholen
+  }
+};
+function seiteWiederholen(teil) {
+  if (teil === "weiter") { WDH.i++; teil = "fall"; }
+  if (teil === "fall" && WDH.i < WDH.liste.length) {
+    var x = findeFall(WDH.liste[WDH.i]); if (!x) { WDH.i++; return seiteWiederholen("fall"); }
+    return fallSeite(x.thema, x.fall, { art: "wdh", nr: WDH.i + 1, gesamt: WDH.liste.length });
+  }
+  setzeTitel("Wiederholung");
+  var fertig = teil === "fall" && WDH.liste.length > 0;
+  app.innerHTML = "<nav class='brot'><a href='#/lernen'>Lernen</a> › Wiederholung</nav><h2>Wiederholung abgeschlossen</h2>" +
+    (fertig ? "<p>" + WDH.richtig + "× richtig, " + WDH.falsch + "× falsch. Falsch beantwortete Fälle liegen wieder in Fach 1 und kommen bei der nächsten Wiederholung zuerst.</p>" : "<p>Keine laufende Wiederholung.</p>") +
+    "<p><a class='btn' href='#/lernen'>Zur Lernübersicht</a></p>";
+  WDH.liste = []; WDH.i = 0;
+}
+
+/* ---------------- Prüfungsmodus mit Zeitlimit ---------------- */
+var PR_KEY = "kfz-elektronik-trainer.pruefung";
+function prLaden() { try { var x = JSON.parse(sessionStorage.getItem(PR_KEY)); return x && Array.isArray(x.fragen) ? x : null; } catch (e) { return null; } }
+function prSpeichern(x) { try { if (x) sessionStorage.setItem(PR_KEY, JSON.stringify(x)); else sessionStorage.removeItem(PR_KEY); } catch (e) { /* ohne sessionStorage nur im Speicher */ } PR = x; }
+var PR = prLaden();
+function restzeit() { return PR ? Math.max(0, PR.ende - Date.now()) : 0; }
+function uhrText(ms) { var s = Math.ceil(ms / 1000); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
+function pruefungStarten(anzahl, minuten, gebiete) {
+  var gruppen = {};
+  alleFaelle().forEach(function (x) { if (gebiete.indexOf(x.thema.gebiet) >= 0) (gruppen[x.thema.gebiet] = gruppen[x.thema.gebiet] || []).push(x.fall.id); });
+  var seed = Math.floor(Math.random() * 4294967296), jetzt = Date.now();
+  prSpeichern({ fragen: K.pruefungZiehen(gruppen, anzahl, seed), antworten: {}, start: jetzt, ende: jetzt + minuten * 60000, minuten: minuten, seed: seed, ergebnis: null });
+  location.hash = "#/pruefung/1";
+}
+function pruefungFrageAktiv(f, lab) {
+  var sel = $("#antwort"), nr = PR.fragen.map(function (q) { return q.id; }).indexOf(f.id) + 1;
+  if (PR.antworten[f.id]) sel.value = PR.antworten[f.id];
+  sel.addEventListener("change", function () { PR.antworten[f.id] = sel.value; prSpeichern(PR); });
+  var uhr = $("#uhr");
+  var tick = function () {
+    var r = restzeit();
+    uhr.textContent = "Restzeit " + uhrText(r); uhr.classList.toggle("knapp", r < 60000);
+    if (r <= 0) { clearInterval(iv); pruefungAbgeben(); }
+  };
+  var iv = setInterval(tick, 1000); tick();
+  aktivesLabor = { zerstoeren: function () { clearInterval(iv); lab.zerstoeren(); } };
+  var z = $("#zurueck"); if (z) z.addEventListener("click", function () { location.hash = "#/pruefung/" + (nr - 1); });
+  $("#weiter").addEventListener("click", function () { location.hash = nr < PR.fragen.length ? "#/pruefung/" + (nr + 1) : "#/pruefung/abgabe"; });
+}
+function pruefungAbgeben() {
+  if (!PR || PR.ergebnis) { location.hash = "#/pruefung/ergebnis"; return; }
+  var fragen = PR.fragen.map(function (q) { var x = findeFall(q.id); return { id: q.id, gebiet: q.gebiet, loesung: fallAntwort(x.thema, x.fall).loesung }; });
+  var r = K.pruefungAuswerten(fragen, PR.antworten);
+  r.einzel.forEach(function (e) { ergebnisSpeichern(e.id, e.ok); });   // nicht beantwortet = nicht gewusst
+  var dauer = Math.min(Date.now(), PR.ende) - PR.start;
+  P.pruefungen.unshift({ datum: new Date().toISOString(), n: r.n, richtig: r.richtig, offen: r.offen, minuten: PR.minuten, dauerS: Math.round(dauer / 1000), gebiete: r.gebiete });
+  P.pruefungen = P.pruefungen.slice(0, K.LERNEN.maxPruefungen);
+  speichern();
+  PR.ergebnis = r; PR.dauerS = Math.round(dauer / 1000); prSpeichern(PR);
+  if (location.hash === "#/pruefung/ergebnis") route(); else location.hash = "#/pruefung/ergebnis";
+}
+function seitePruefung(teil) {
+  if (!PR) { location.replace("#/lernen"); return; }
+  if (teil === "ergebnis" && PR.ergebnis) return seitePruefungErgebnis();
+  if (PR.ergebnis) { location.replace("#/pruefung/ergebnis"); return; }
+  if (restzeit() <= 0) return pruefungAbgeben();
+  if (teil === "abgabe") {
+    setzeTitel("Prüfung abgeben");
+    var offen = PR.fragen.filter(function (q) { return !PR.antworten[q.id]; }).length, iv;
+    app.innerHTML = "<nav class='brot'><a href='#/lernen'>Lernen</a> › Prüfung › Abgabe</nav><p class='pr-kopf'><span>Abgabe</span><span class='pr-uhr' id='uhr'></span></p><h2>Prüfung abgeben?</h2>" +
+      "<p>" + (PR.fragen.length - offen) + " von " + PR.fragen.length + " Fragen beantwortet." + (offen ? " <b>" + offen + " offen</b> – offene Fragen zählen als falsch." : "") + "</p>" +
+      "<ol class='pr-liste'>" + PR.fragen.map(function (q, i) { return "<li><a href='#/pruefung/" + (i + 1) + "'>Frage " + (i + 1) + "</a> " + (PR.antworten[q.id] ? "beantwortet" : "<b>offen</b>") + "</li>"; }).join("") + "</ol>" +
+      "<div class='knopfreihe'><button type='button' class='btn' id='abgeben'>Jetzt abgeben</button></div>";
+    var tick = function () { var r = restzeit(); $("#uhr").textContent = "Restzeit " + uhrText(r); if (r <= 0) { clearInterval(iv); pruefungAbgeben(); } };
+    iv = setInterval(tick, 1000); tick();
+    aktivesLabor = { zerstoeren: function () { clearInterval(iv); } };
+    $("#abgeben").addEventListener("click", pruefungAbgeben);
+    return;
+  }
+  var nr = Math.max(1, Math.min(PR.fragen.length, parseInt(teil, 10) || 1)), x = findeFall(PR.fragen[nr - 1].id);
+  if (!x) return seiteNichtGefunden();
+  fallSeite(x.thema, x.fall, { art: "pruefung", nr: nr, gesamt: PR.fragen.length });
+}
+function prozent(q) { return q === null || q === undefined ? "–" : Math.round(q * 100) + " %"; }
+function seitePruefungErgebnis() {
+  var r = PR.ergebnis;
+  setzeTitel("Prüfungsergebnis");
+  var h = "<nav class='brot'><a href='#/lernen'>Lernen</a> › Prüfung › Ergebnis</nav><h2>Prüfungsergebnis</h2>" +
+    "<p class='pr-ergebnis'><b>" + r.richtig + " von " + r.n + "</b> richtig (" + prozent(r.quote) + ")" + (r.offen ? " · " + r.offen + " nicht beantwortet" : "") + " · Zeit: " + uhrText(PR.dauerS * 1000) + " von " + PR.minuten + ":00</p>" +
+    "<h3>Nach Themengebiet</h3><table class='tab'><thead><tr><th>Gebiet</th><th>Richtig</th><th>Anteil</th></tr></thead><tbody>" +
+    Object.keys(r.gebiete).sort().map(function (g) { var x = r.gebiete[g]; return "<tr><td>" + esc(g) + "</td><td>" + x.richtig + " / " + x.n + "</td><td>" + balken(x.richtig / x.n) + "</td></tr>"; }).join("") + "</tbody></table>" +
+    "<h3>Alle Fragen</h3><ol class='pr-liste'>" + r.einzel.map(function (e) {
+      var x = findeFall(e.id), a = fallAntwort(x.thema, x.fall);
+      var gew = a.optionen.filter(function (o) { return o.id === e.antwort; })[0], ri = a.optionen.filter(function (o) { return o.id === a.loesung; })[0];
+      return "<li class='" + (e.ok ? "pr-ok" : "pr-falsch") + "'><b>" + (e.ok ? "✓" : "✗") + " " + esc(x.fall.titel) + "</b> <span class='klein'>(" + esc(x.thema.gebiet) + ")</span><br>" +
+        "<span class='klein'>Deine Antwort: " + esc(gew ? gew.text : "keine") + (e.ok ? "" : " · Richtig: " + esc(ri.text)) + " · <a href='#/fall/" + e.id + "'>Fall üben</a></span></li>";
+    }).join("") + "</ol>" +
+    "<p class='klein'>Die Ergebnisse sind in die Lernkartei eingegangen: Falsche und offene Fragen liegen wieder in Fach 1.</p>" +
+    "<div class='knopfreihe'><a class='btn' href='#/lernen'>Zur Lernübersicht</a><a class='btn sekundaer' href='#/fortschritt'>Auswertung</a></div>";
+  app.innerHTML = h;
+}
+function balken(q) {
+  if (q === null || q === undefined) return "<span class='klein'>noch keine Versuche</span>";
+  return "<span class='q-wert'><span class='q-balken' aria-hidden='true'><span style='width:" + Math.round(q * 100) + "%'></span></span> " + prozent(q) + "</span>";
+}
+
+/* ---------------- Lernübersicht ---------------- */
+function gebieteListe() { var g = []; THEMEN.forEach(function (t) { if (g.indexOf(t.gebiet) < 0 && faelleVon(t).length) g.push(t.gebiet); }); return g; }
+function seiteLernen() {
+  if (PR && !PR.ergebnis && restzeit() <= 0) return pruefungAbgeben();   // abgelaufene Prüfung wird gewertet, nicht verworfen
+  setzeTitel("Lernen");
+  var ids = alleFaelle().map(function (x) { return x.fall.id; }), jetzt = Date.now();
+  var faellig = K.srFaellige(P.sr, ids, jetzt).length, neu = K.srNeue(P.sr, ids).length, v = K.srVerteilung(P.sr, ids);
+  var sitzung = Math.min(faellig + Math.min(neu, K.LERNEN.neueJeSitzung), ids.length), L = K.LERNEN;
+  var abst = L.abstandTage.map(function (d, i) { return "Fach " + (i + 1) + ": " + (d === 0 ? "sofort" : d === 1 ? "nach 1 Tag" : "nach " + d + " Tagen"); }).join(" · ");
+  var h = "<nav class='brot'><a href='#/'>Themen</a> › Lernen</nav><h2>Lernen</h2>" +
+    "<section class='karte-block'><h3>Wiederholen mit der Lernkartei</h3>" +
+    "<p><b>" + faellig + "</b> " + (faellig === 1 ? "Fall" : "Fälle") + " fällig, <b>" + neu + "</b> noch nie bearbeitet.</p>" +
+    "<div class='kartei' role='img' aria-label='Verteilung auf die Fächer'>" + ["neu", "Fach 1", "Fach 2", "Fach 3", "Fach 4", "Fach 5"].map(function (n, i) {
+      return "<div class='kartei-fach'><span class='kartei-zahl'>" + v[i] + "</span><span class='klein'>" + n + "</span></div>"; }).join("") + "</div>" +
+    (sitzung ? "<p><button type='button' class='btn' id='wdhStart'>Wiederholung starten (" + sitzung + (sitzung === 1 ? " Fall" : " Fälle") + ")</button></p>" : "<p>Gerade ist nichts fällig. Komm später wieder oder starte eine Prüfung.</p>") +
+    "<p class='klein'>Prinzip Lernkartei (Leitner-System): Richtig beantwortete Fälle wandern ein Fach weiter und kommen seltener, falsch beantwortete zurück in Fach 1. Abstände in dieser App: " + esc(abst) + ". Je Sitzung kommen höchstens " + L.neueJeSitzung + " neue Fälle dazu. Diese Abstände sind Lernparameter der App, keine Fachwerte. Quelle zum Prinzip: " + quelleHTML(K.Q.leitner) + "</p></section>";
+  if (PR && !PR.ergebnis && restzeit() > 0) {
+    h += "<section class='karte-block'><h3>Laufende Prüfung</h3><p>Restzeit " + uhrText(restzeit()) + ", " + Object.keys(PR.antworten).length + " von " + PR.fragen.length + " beantwortet.</p>" +
+      "<div class='knopfreihe'><a class='btn' href='#/pruefung/1'>Fortsetzen</a><button type='button' class='btn sekundaer' id='prVerwerfen'>Verwerfen</button></div></section>";
+  } else {
+    h += "<section class='karte-block'><h3>Prüfungsmodus</h3><p>Zufällig gezogene Fälle aus den gewählten Gebieten, reihum gemischt. Lösungen und Erklärungen siehst du erst nach der Abgabe; bei Zeitablauf wird automatisch abgegeben. Offene Fragen zählen als falsch.</p>" +
+      "<div class='lab-leiste'><label class='feld'>Anzahl Fragen <select id='prAnzahl'>" + L.pruefungAnzahl.map(function (n) { return "<option value='" + n + "'>" + n + "</option>"; }).join("") + "</select></label>" +
+      "<label class='feld'>Zeitlimit <select id='prMin'>" + L.pruefungMinuten.map(function (n) { return "<option value='" + n + "'" + (n === 15 ? " selected" : "") + ">" + n + " Minuten</option>"; }).join("") + "</select></label></div>" +
+      "<fieldset class='fr-wahl'><legend class='klein'>Themengebiete</legend>" + gebieteListe().map(function (g) { return "<label><input type='checkbox' class='prGebiet' value='" + esc(g) + "' checked> " + esc(g) + "</label>"; }).join("") + "</fieldset>" +
+      "<p><button type='button' class='btn' id='prStart'>Prüfung starten</button></p>" +
+      (PR && PR.ergebnis ? "<p class='klein'><a href='#/pruefung/ergebnis'>Ergebnis der letzten Prüfung ansehen</a></p>" : "") + "</section>";
+  }
+  app.innerHTML = h;
+  var w = $("#wdhStart"); if (w) w.addEventListener("click", function () { if (WDH.starten()) location.hash = "#/wiederholen/fall"; });
+  var vw = $("#prVerwerfen"); if (vw) vw.addEventListener("click", function () { if (confirm("Laufende Prüfung verwerfen? Sie wird nicht gewertet.")) { prSpeichern(null); seiteLernen(); } });
+  var st = $("#prStart");
+  if (st) st.addEventListener("click", function () {
+    var gb = Array.prototype.filter.call(app.querySelectorAll(".prGebiet"), function (c) { return c.checked; }).map(function (c) { return c.value; });
+    if (!gb.length) { toast("Bitte mindestens ein Themengebiet wählen."); return; }
+    pruefungStarten(+$("#prAnzahl").value, +$("#prMin").value, gb);
   });
 }
 
@@ -4342,9 +4617,36 @@ function seiteFakten() {
   app.innerHTML = h;
 }
 
+/** Empfehlung: Gebiet mit der niedrigsten Trefferquote (ab 3 Versuchen), sonst noch nicht bearbeitete Gebiete */
+function empfehlung(ga) {
+  var mit = ga.filter(function (e) { return e.quote !== null && e.richtig + e.falsch >= 3; }).sort(function (a, b) { return a.quote - b.quote; });
+  var ohne = ga.filter(function (e) { return e.bearbeitet === 0; }).map(function (e) { return e.gebiet; });
+  var t = [];
+  if (mit.length && mit[0].quote < 1) t.push("Am meisten Übung braucht gerade <b>" + esc(mit[0].gebiet) + "</b> (Trefferquote " + prozent(mit[0].quote) + ").");
+  if (ohne.length) t.push("Noch gar nicht bearbeitet: " + ohne.map(esc).join(", ") + ".");
+  return t.length ? "<p class='hinweis'>" + t.join(" ") + " <a href='#/lernen'>Zum Lernen</a></p>" : "";
+}
 function seiteFortschritt() {
   setzeTitel("Fortschritt");
-  var h = "<nav class='brot'><a href='#/'>Themen</a> › Fortschritt</nav><h2>Fortschritt</h2><table class='tab'><thead><tr><th>Thema</th><th>Teile angesehen</th><th>Fälle richtig/falsch</th></tr></thead><tbody>";
+  var faelle = alleFaelle().map(function (x) { return { id: x.fall.id, gebiet: x.thema.gebiet }; }), jetzt = Date.now();
+  var ga = K.gebietsAuswertung(faelle, P.faelle, P.sr, jetzt), reihe = gebieteListe();
+  ga.sort(function (a, b) { return reihe.indexOf(a.gebiet) - reihe.indexOf(b.gebiet); });
+  var h = "<nav class='brot'><a href='#/'>Themen</a> › Fortschritt</nav><h2>Fortschritt</h2>" +
+    "<h3>Auswertung nach Themengebiet</h3><table class='tab ga-tab'><thead><tr><th>Gebiet</th><th>Gelöst</th><th>Treffer</th><th>Fällig</th></tr></thead><tbody>" +
+    ga.map(function (e) {
+      return "<tr><td>" + esc(e.gebiet) + "<br><span class='klein'>" + e.sicher + " sicher</span></td><td>" + e.geloest + " / " + e.n +
+        "<br><span class='klein'>" + e.bearbeitet + " bearbeitet</span></td><td>" + balken(e.quote) + (e.quote !== null ? "<br><span class='klein'>" + (e.richtig + e.falsch) + " Versuche</span>" : "") + "</td><td>" + e.faellig + "</td></tr>";
+    }).join("") + "</tbody></table>" +
+    "<p class='klein'><b>Gelöst</b>: letzter Versuch richtig. <b>Treffer</b>: Anteil richtiger Antworten über alle Versuche, aus Training, Wiederholung und Prüfung. Bei wenigen Versuchen ist er noch wenig aussagekräftig. <b>Sicher</b>: Fall liegt in Fach 4 oder 5 der Lernkartei.</p>" +
+    empfehlung(ga);
+  if (P.pruefungen.length) {
+    h += "<h3>Prüfungen</h3><table class='tab'><thead><tr><th>Datum</th><th>Ergebnis</th><th>Zeit</th></tr></thead><tbody>" +
+      P.pruefungen.slice(0, 10).map(function (x) {
+        return "<tr><td>" + esc(new Date(x.datum).toLocaleDateString("de-AT")) + "</td><td>" + x.richtig + " / " + x.n + " (" + prozent(x.n ? x.richtig / x.n : null) + ")" +
+          (x.offen ? "<br><span class='klein'>" + x.offen + " offen</span>" : "") + "</td><td>" + uhrText(x.dauerS * 1000) + " / " + x.minuten + " min</td></tr>";
+      }).join("") + "</tbody></table>";
+  }
+  h += "<h3>Nach Thema</h3><table class='tab'><thead><tr><th>Thema</th><th>Gelesen</th><th>Richtig / falsch</th></tr></thead><tbody>";
   THEMEN.forEach(function (t) {
     var gel = (P.themen[t.id] || { gelesen: [] }).gelesen.length, ri = 0, fa = 0;
     faelleVon(t).forEach(function (f) { var p = P.faelle[f.id]; if (p) { ri += p.richtig; fa += p.falsch; } });
@@ -4372,6 +4674,9 @@ function route() {
   else if (teile[0] === "fall") seiteFall(teile[1]);
   else if (teile[0] === "fakten") seiteFakten();
   else if (teile[0] === "fortschritt") seiteFortschritt();
+  else if (teile[0] === "lernen") seiteLernen();
+  else if (teile[0] === "wiederholen") seiteWiederholen(teile[1]);
+  else if (teile[0] === "pruefung") seitePruefung(teile[1]);
   else seiteNichtGefunden();
   window.scrollTo(0, 0);
   app.focus({ preventScroll: true });

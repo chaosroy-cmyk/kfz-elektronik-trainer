@@ -38,7 +38,7 @@ Arbeiten nur mit Qualifikation und nach Herstellervorgabe.“
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor-, PWM-, Bus- und Hochvoltmodelle (ohne DOM), `<script id="ui">` die Oberfläche |
+| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor-, PWM-, Bus- und Hochvoltmodelle sowie das Lernsystem (ohne DOM), `<script id="ui">` die Oberfläche |
 | `manifest.webmanifest` | PWA-Manifest |
 | `sw.js` | Service Worker: Precache; Navigation network-first, alles andere cache-first; Update erst nach Bestätigung durch den Nutzer |
 | `icons/` | SVG-Quellen sowie PNGs (192, 512, maskable, apple-touch) |
@@ -155,6 +155,23 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - Nicht belegt und deshalb nur als herstellerabhängig geführt: Wartezeit nach dem Freischalten, Messstellen, Prüfspannung
   der Isolationsmessung, Ansprechwert des Isolationswächters, Reaktion bei unterbrochener Pilotlinie.
 
+## Lernsystem Paket 6
+
+- **Lernkartei (Leitner-Prinzip)**: Jeder Trainingsfall ist eine Karte. Richtig → ein Fach weiter (höchstens Fach 5),
+  falsch → zurück in Fach 1. Wieder fällig nach sofort / 1 / 3 / 7 / 14 Tagen (Fach 1–5). Diese Abstände legt das
+  Leitner-Prinzip nicht fest. Sie sind **Lernparameter** der App (`LERNEN` im Kern), keine Fachwerte. Eine Wiederholungssitzung
+  bringt alle fälligen Fälle (Fach 1 zuerst) und höchstens 5 neue. Ein in der Sitzung falsch beantworteter Fall kommt am Ende
+  noch einmal. Training, Wiederholung und Prüfung schreiben alle in dieselbe Kartei.
+- **Prüfungsmodus**: 10, 20 oder 30 Fälle, Zeitlimit 10–30 Minuten, Themengebiete wählbar. Die Fälle werden reihum aus den
+  Gebieten gezogen, damit jedes Gebiet vorkommt (reproduzierbarer Zufall, mulberry32). Lösungen erscheinen erst nach der
+  Abgabe. Bei Zeitablauf wird automatisch abgegeben, offene Fragen zählen als falsch und kommen in Fach 1. Eine laufende Prüfung
+  übersteht ein Neuladen (sessionStorage). Bestanden/nicht bestanden zeigt die App bewusst nicht an, weil es keine
+  einheitliche Grenze gibt. Es gibt nur Punkte und Anteil.
+- **Auswertung nach Themengebiet** (Fortschritt): gelöst (letzter Versuch richtig), Trefferquote über alle Versuche mit Anzahl der
+  Versuche, sicher (Fach 4–5), fällig, dazu der Verlauf der Prüfungen (die letzten 50 werden gespeichert) und eine Empfehlung,
+  welches Gebiet am meisten Übung braucht (ab 3 Versuchen). Ohne Versuche steht dort „noch keine Versuche“ statt 0 %.
+- Fortschrittsdatei: neue Felder `sr` und `pruefungen`, die beim Import geprüft werden. Ältere Dateien ohne diese Felder lassen sich weiter importieren.
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
@@ -168,7 +185,8 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - [x] **Paket 5** Hochvolt: Isolationsmessung mit Fehlersuche durch Abstecken, Potenzialausgleichsmessung (Zwei-/Vierleiter),
       Pilotlinie als eigene Animation mit Durchgangsprüfung, Freischalten als geführte Schrittfolge; Sicherheitshinweis oben
       auf jeder HV-Seite
-- [ ] Paket 6 sowie die Übernahme der bestehenden Module und der 14 Trainingsfälle aus der bisherigen
+- [x] **Paket 6** Lernsystem: Lernkartei (Spaced Repetition), Prüfungsmodus mit Zeitlimit, Auswertung nach Themengebiet
+- [ ] Übernahme der bestehenden Module und der 14 Trainingsfälle aus der bisherigen
       Trainer-`index.html`; diese Datei lag noch nicht vor
 
 ## Offene Punkte (TODO-PRUEFEN)

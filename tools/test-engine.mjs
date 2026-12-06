@@ -1245,7 +1245,9 @@ test("Messgerät anschließen: Messstelle wird bewertet, nicht der Wert", () => 
 });
 test("Praxisaufgaben: Themen, Netzbezüge, Rückmeldungen und Messwerte der Erklärungen", () => {
   const themaIds = new Set([...html.slice(html.indexOf("var THEMEN = [")).matchAll(/\n  \{\n    id: "([a-z0-9-]+)"/g)].map(m => m[1]));
+  const inhaltIds = new Set(K.INHALTE.flatMap(d => d.themen.map(t => t.id)));
   for (const [t, liste] of Object.entries(K.AUFGABEN)) {
+    if (inhaltIds.has(t)) continue;   // Lerninhalte: eigener Test unten
     assert.ok(themaIds.has(t), "AUFGABEN: Thema unbekannt " + t);
     for (const f of liste) {
       const nk = f.netz || f.plan || (f.protokoll && f.protokoll.netz), net = K.NETZE[nk];
@@ -1282,4 +1284,72 @@ test("Rückmeldung je falscher Antwort: jede falsche Auswahl hat ein warum", () 
   const zahl = [...Object.values(K.VERSTAENDNIS), ...Object.values(K.SIGNAL_FAELLE)].flat().filter(f => f.typ === "zahl");
   assert.ok(zahl.length >= 40, "Rechenfälle mit freier Eingabe: " + zahl.length);
   zahl.forEach(pruefeZahlFall);
+});
+
+/* ---------------- Paket 10: geprüfte Lerninhalte der Qualifikationsbereiche ---------------- */
+test("Lerninhalte: Form, Quellen, Fachwerte, Fälle und Zuordnung zu den Bereichen", () => {
+  const TAGS = new Set(["p", "b", "i", "ul", "ol", "li", "h3", "dl", "dt", "dd", "br", "table", "thead", "tbody", "tr", "th", "td"]);
+  const BEREICHE = new Set(K.MEISTER_BEREICHE.map(b => b.id));
+  const alteThemen = new Set([...html.slice(html.indexOf("var THEMEN = [")).matchAll(/\n  \{\n    id: "([a-z0-9-]+)"/g)].map(m => m[1]));
+  const alleFallIds = new Set([...Object.values(K.VERSTAENDNIS), ...Object.values(K.SIGNAL_FAELLE)].flat().map(f => f.id));
+  for (const n of Object.values(K.NETZE)) for (const f of (n.faelle || [])) alleFallIds.add(f.id);
+  for (const [t, l] of Object.entries(K.AUFGABEN)) if (!K.INHALTE.some(d => d.themen.some(x => x.id === t))) l.forEach(f => alleFallIds.add(f.id));
+  assert.ok(K.INHALTE.length >= 1);
+  for (const d of K.INHALTE) {
+    assert.ok(BEREICHE.has(d.bereich), "bereich unbekannt " + d.bereich);
+    for (const [k, v] of Object.entries(d.quellen)) assert.match(v, /https?:\/\//, d.bereich + ": Quelle ohne URL " + k);
+    for (const w of d.werte) {
+      const f = K.FACTS["bereich_" + d.bereich][w.key];
+      assert.ok(f && f.q === d.quellen[w.q], d.bereich + "." + w.key + ": Fachwert mit Quellentext");
+      assert.ok(f.v !== undefined || f.text, w.key + ": Wert oder Text");
+      assert.ok(["belegt", "sekundaer", "herstellerabhaengig"].includes(f.s), w.key + ": Status");
+      assert.ok(w.zitat && w.zitat.length > 10, w.key + ": wörtliches Zitat der Fundstelle");
+    }
+    for (const t of d.themen) {
+      assert.ok(!alteThemen.has(t.id), t.id + ": Themen-ID schon vergeben");
+      const b = t.bereich || d.bereich;
+      assert.ok(K.MEISTER_BEREICHE.find(x => x.id === b).themen.includes(t.id), t.id + ": im Bereich " + b + " eingetragen");
+      assert.ok(t.quellen.length && t.quellen.every(q => d.quellen[q]), t.id + ": Quellen");
+      for (const teil of ["funktion", "aufbau", "fehler"]) {
+        const h = t[teil];
+        assert.ok(h.length > 400, t.id + "." + teil + " zu kurz");
+        assert.ok(!/TODO|XXX/.test(h), t.id + "." + teil + ": Platzhalter");
+        assert.ok(!/'/.test(h.replace(/class='tab'/g, "")), t.id + "." + teil + ": Apostroph");
+        for (const m of h.matchAll(/<\/?([a-zA-Z0-9]+)([^>]*)>/g)) {
+          assert.ok(TAGS.has(m[1].toLowerCase()), t.id + "." + teil + ": Tag <" + m[1] + ">");
+          assert.ok(!m[2].trim() || m[2].trim() === "class='tab'", t.id + "." + teil + ": Attribut " + m[2]);
+        }
+      }
+      const faelle = K.AUFGABEN[t.id];
+      assert.ok(faelle.length >= 8, t.id + ": mindestens 8 Fälle");
+      assert.ok(faelle.filter(f => f.stufe === 3).length >= 2, t.id + ": mindestens 2 Meisterfälle");
+      assert.ok(faelle.some(f => f.typ === "reihenfolge"), t.id + ": Reihenfolge-Fall");
+      for (const f of faelle) {
+        assert.ok(!alleFallIds.has(f.id), "Fall-ID doppelt: " + f.id); alleFallIds.add(f.id);
+        assert.ok([1, 2, 3].includes(f.stufe) && f.titel && f.symptom && f.erklaerung && f.setup.ohneLabor, f.id + ": Grundfelder");
+        if (f.typ === "zahl") pruefeZahlFall(f);
+        else if (f.typ === "reihenfolge") {
+          assert.ok(f.schritte.length >= 4 && f.schritte.length <= 7, f.id + ": 4–7 Schritte");
+          assert.equal(new Set(f.schritte.map(x => x.id)).size, f.schritte.length, f.id + ": Schritt-IDs");
+          assert.ok(K.fallBewerten(f, f.schritte.map(x => x.id).join(",")).ok, f.id + ": richtige Reihenfolge wird erkannt");
+        } else {
+          assert.ok(!f.typ, f.id + ": Auswahlfall ohne typ");
+          assert.ok(f.antworten.length >= 3 && f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung in den Antworten");
+          assert.equal(new Set(f.antworten.map(a => a.id)).size, f.antworten.length, f.id + ": Antwort-IDs");
+          const L = f.antworten.find(x => x.id === f.loesung).text.length, D = Math.max(...f.antworten.filter(x => x.id !== f.loesung).map(x => x.text.length));
+          assert.ok(L <= 1.1 * D, f.id + ": Lösung deutlich länger als jede falsche Antwort");
+          for (const a of f.antworten) if (a.id !== f.loesung) assert.ok(a.warum && a.warum.length > 15, f.id + ": warum bei " + a.id);
+        }
+      }
+    }
+  }
+});
+
+test("Xenon/LED: Rechenfälle stimmen mit den Fachwerten überein", () => {
+  const X = K.FACTS.bereich_elektrik, fall = id => K.AUFGABEN.xenonled.find(f => f.id === id);
+  nah(fall("xl-2").wert, X.d2sLeistung.v / X.d2sSpannung.v);
+  nah(fall("xl-8").wert, (X.kennzahlSumme.v - 2 * 30) / 2);   // 30 = Kennzahl im Rechenbeispiel
+  assert.ok(fall("xl-2").fehlbilder.some(b => Math.abs(b.wert - X.d2sLeistung.v / X.d3sSpannung.v) < 1e-9), "D3S-Spannung als Fehlbild");
+  assert.ok(X.xenonLichtstrom.v > X.reinigung2000.v, "D2S liegt über der 2000-lm-Grenze der Scheinwerferreinigung");
+  assert.ok(K.MEISTER_BEREICHE.find(b => b.id === "elektrik").themen.includes("xenonled"));
 });

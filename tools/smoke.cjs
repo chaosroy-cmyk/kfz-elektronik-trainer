@@ -574,6 +574,14 @@ server.listen(0, "127.0.0.1", async () => {
       pruefe(true, "Alter Auswahlfall gsk-v2 jetzt als Rechenfall");
       await p.goto(base + "index.html#/thema/grundstromkreis/training"); await p.waitForSelector(".karten");
       pruefe(/Grundwissen/.test(await txt(".karten")) && /Meister|Anwenden/.test(await txt(".karten")), "Fallübersicht zeigt Stufen");
+      // Wissensthema aus den geprüften Lerninhalten: keine Animation, Quellenliste, Fälle
+      await p.goto(base + "index.html#/thema/xenonled"); await p.waitForSelector(".tabs");
+      pruefe(!/Animation/.test(await txt(".tabs")) && /Quellen dieses Themas/.test(await txt("details.quellen summary")), "Wissensthema: Text-Tabs ohne Animation, Quellenliste");
+      await p.goto(base + "index.html#/fall/xl-8"); await p.waitForSelector("#zahlWert");
+      await p.fill("#zahlWert", "20"); await p.click("#pruefen");
+      pruefe(/Richtig/.test(await txt("#rueck")), "Wissensthema: Rechenfall Kennzahl");
+      await p.goto(base + "index.html#/fakten"); await p.waitForSelector("main h3");
+      pruefe(/Bereich 5: KFZ-Elektrik/.test(await txt("main")) && /Fundstelle: „/.test(await txt("main")), "Fachwerte: Gruppe der Lerninhalte mit Fundstelle");
       await ctx10.close();
     }
     await p.goto(base + "index.html#/thema/beleuchtung/animation"); await p.waitForSelector("main .labor svg");

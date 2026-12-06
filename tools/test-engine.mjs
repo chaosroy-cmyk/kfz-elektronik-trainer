@@ -1118,7 +1118,7 @@ test("Scheinwerfer-Fälle passen zum Modell", () => {
     if (f.id === "sw-6") { assert.equal(u, "grenz"); assert.equal(K.neigungBewertung(f.setup.h, -0.8, 1).urteil, "zuHoch", "zweites Wertepaar"); continue; }
     assert.equal(u, f.loesung, f.id);
   }
-  nah(55 / 13.2, 4.1667, 1e-3, "H7 bei Prüfspannung");
+  nah(55 / 12, 4.5833, 1e-3, "H7 Nennstrom aus den Nennwerten"); nah(58 / 13.2, 4.3939, 1e-3, "H7 höchstens bei Prüfspannung");
   assert.ok(Math.abs(55 / 12 - 4.6) < 0.05, "Distraktor mit 12 V");
 });
 test("Anhängersteckdose: Belegung, Massen, Messwerte und Fälle", () => {
@@ -1150,6 +1150,24 @@ test("Beleuchtung: Netzfälle zeigen das beschriebene Fehlerbild", () => {
   r = f("bel-5"); assert.ok(["E1", "E2", "E3", "E4"].every(l => r.U[l] < 0.1) && r.V.J > 12);
   r = f("bel-6"); assert.ok(r.U.E3 > 11 && r.U.H1 > 11 && Math.abs(r.V.R86 - r.V.R85) < 0.01);
   const z7 = fallZustand(N, fallVon(N, "bel-7")); r = K.loese(N, z7); assert.ok(z7.sicherungDefekt.F1 && r.U.E1 < 0.1 && r.U.E2 > 11);
+});
+// Rat (Code): Die Messwerte, die die Erklärungen der neuen Netzfälle nennen, werden hier festgehalten.
+test("Neue Netzfälle: Messwerte der Erklärungen stimmen mit dem Modell", () => {
+  const lauf = (nk, id) => {
+    const net = K.NETZE[nk], z = fallZustand(net, fallVon(net, id));
+    if (!(net.bedienung || []).length) for (const k in z.schalter) z.schalter[k] = true; // Netze ohne Bedienung: S1 ein
+    return { r: K.loese(net, z), z };
+  };
+  let x = lauf("grundstromkreis", "gsk-5"); nah(x.r.U.L3, 2.8, 0.05, "gsk-5 über L3"); nah(x.r.U.L2, 0, 0.05); nah(x.r.U.H1, 9.7, 0.05);
+  x = lauf("grundstromkreis", "gsk-3"); assert.ok(x.z.sicherungDefekt.F1, "gsk-3: F1 löst aus");
+  x = lauf("relais", "rel-3"); nah(x.r.U.K1K, 3.6, 0.05, "rel-3 über dem Kontakt"); nah(x.r.I.M1, 7.2, 0.1);
+  x = lauf("relais", "rel-4"); nah(x.r.U.K1S, 5.6, 0.05, "rel-4 an der Spule"); nah(x.r.U.S1, 7.0, 0.05); assert.ok(!x.z.relaisAn.K1S);
+  x = lauf("reihenparallel", "rp-4"); nah(x.r.U.H1, 12.55, 0.05, "rp-4 über H1"); nah(x.r.I.F1, 1.83, 0.02);
+  x = lauf("diode", "di-4"); nah(x.r.U.LM1, 11.9, 0.05, "di-4 über LM1");
+  x = lauf("ladesystem", "la-4"); nah(Math.abs(x.r.U.LB), 1.76, 0.05, "la-4 über LB"); nah(Math.abs(x.r.I.H1), 0.024, 0.002);
+  x = lauf("startsystem", "st-5"); nah(x.r.U.LBM, 2.43, 0.05, "st-5 über LBM"); nah(x.r.U.LMB, 0.04, 0.01);
+  x = lauf("fensterheber", "fh-4"); nah(x.r.U.K2B, 12.6, 0.05, "fh-4 über K2 30/87a");
+  x = lauf("fensterheber", "fh-1"); nah(x.r.V.U1, 12.6, 0.05, "fh-1 Kl. 86"); nah(x.r.V.V1, 0, 0.05, "fh-1 Kl. 85");
 });
 test("Verständnisfragen und alle Fälle: Format, Lösung, eindeutige IDs", () => {
   const ids = new Set(), add = id => { assert.ok(!ids.has(id), "doppelt: " + id); ids.add(id); };

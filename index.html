@@ -66,6 +66,10 @@ h3{font-size:1.05rem;margin:1.4rem 0 .5rem;color:var(--akzent2)}
 .seg button:last-child{border-right:0}
 .seg button[aria-pressed="true"]{background:var(--akzent);color:#111;font-weight:600}
 .lab-svg-wrap{background:#081018;border:1px solid var(--rand);border-radius:var(--radius);overflow:hidden}
+.lab-svg-wrap.breit{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media (min-width:640px){.nur-schmal{display:none}}
+.tab-wrap{overflow-x:auto;max-width:100%}
+.sr-nur{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .lab-svg{display:block;width:100%;height:auto;max-height:70vh;touch-action:manipulation;user-select:none;-webkit-user-select:none}
 .lab-svg .draht,.lab-svg .sym line,.lab-svg .sym path,.lab-svg .sym rect,.lab-svg .sym circle,.lab-svg .masse-sym line{stroke:#c9d4df;stroke-width:2;fill:none;stroke-linecap:round}
 .lab-svg .sym .sym-bg{fill:#081018}
@@ -393,6 +397,7 @@ var Q = {
   /* Paket 9: Beleuchtung, Blinker, Anhängersteckdose */
   r48: "UN-Regelung Nr. 48 (Anbau der Beleuchtungs- und Lichtsignaleinrichtungen), Amtsblatt der EU L 14 vom 16.1.2019, Fassung bis Ergänzung 10 zur Änderungsserie 06 (spätere Änderungen möglich), Absätze 6.1.7–6.1.8 Fernlicht, 6.2.6–6.2.9 Abblendlicht und Leuchtweitenregelung, 6.5.7–6.5.9 Fahrtrichtungsanzeiger, 6.6 Warnblinklicht, 6.11.7–6.11.8 Nebelschlussleuchte: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:42019X0057",
   osramH7: "OSRAM, Datenblatt SUPER H7 (ECE-Kategorie H7, Sockel PX26d, 12 V, 55 W, Prüfspannung 13,2 V, 1500 lm ± 10 %): https://www.osram.com/ecat/SUPER-Halogen%20headlight%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057022/ZMP_1073998/",
+  r37: "UN-Regelung Nr. 37 Rev. 4 (Glühlampen), Anhang 1 Blatt H7/3: Nennwerte 12 V / 55 W, Prüfspannung 13,2 V, Sollwerte bei Prüfspannung: höchstens 58 W, 1500 lm ± 10 %: https://digitallibrary.un.org/record/559976/files/E_ECE_324_Rev.1_Add.36_Rev.4_E_ECE_TRANS_505_Rev.1_Add.36_Rev.4-EN.pdf",
   r37Pruef: "AUTO BILD, H4-Lampen im Test (Prüfung nach ECE-Regelung R37 bei 13,2 Volt): https://www.autobild.de/produkttests/h4-lampen-test-14146557.html ; OSRAM, Datenblatt SUPER H7 (Prüfspannung 13,2 V bei 12 V Nennspannung): https://www.osram.com/ecat/SUPER-Halogen%20headlight%20lamps-Car%20lighting-Automotive/gb/en/GPS01_1057022/ZMP_1073998/",
   iso11446: "Wikipedia, ISO 11446 (Belegung der 13-poligen Steckvorrichtung; Normtext ISO 11446-1:2012 nicht eingesehen): https://en.wikipedia.org/wiki/ISO_11446",
   hellaBlink: "HELLA, Technische Information LED-Blinkleuchtenausfallkontrolle und Kurz-Info Blinkgeber (Ausfallkontrolle u. a. durch Verdoppelung der Blinkfrequenz; nur über Suchauszug eingesehen): https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_led_blinkleuchtenausfallkontrolle.pdf ; https://www.hella.com/resources-soe/assets/documents/2265-Kurz-Info-Blinkgeber-FORVIA-HELLA-DE.pdf",
@@ -949,7 +954,7 @@ var FACTS = deepFreeze({
     abblendSchalter: { text: "Der Abblendschalter muss alle Fernscheinwerfer gleichzeitig ausschalten; das Abblendlicht darf zusammen mit dem Fernlicht eingeschaltet bleiben", t: "Abblendschalter (6.2.7.1, 6.2.7.2)", s: "belegt", q: Q.r48 },
     ausgangsneigung: { text: "Die Ausgangsneigung der Hell-Dunkel-Grenze legt der Hersteller auf 0,1 % genau fest; sie steht am Fahrzeug nahe dem Scheinwerfer oder am Herstellerschild und wird unbeladen mit einer Person auf dem Fahrersitz eingestellt", t: "Ausgangsneigung (6.2.6.1.1)", s: "belegt", q: Q.r48 },
     /* Grenzwerte und Grundeinstellung der Neigung in % (negativ = nach unten) je Anbauhöhe h des unteren Randes der leuchtenden Fläche.
-       Die Tabelle in 6.2.6.1.2 nennt h < 0,8 / 0,8 < h < 1,0 / h > 1,0; Anhang 6 Abs. 1.3.2 ordnet 0,8 ≤ h ≤ 1,0 dem mittleren Bereich zu. */
+       Die Tabelle in 6.2.6.1.2 nennt h < 0,8 / 0,8 < h < 1,0 / h > 1,0; Anhang 9 Abs. 1.3.2 ordnet 0,8 ≤ h ≤ 1,0 dem mittleren Bereich zu. */
     neigung: [
       { id: "h unter 0,8 m",       hVon: 0,   hBis: 0.8,      varianten: [ { grenz: [-0.5, -2.5], grund: [-1.0, -1.5] } ], text: "Grenzwerte −0,5 % bis −2,5 %, Grundeinstellung −1,0 % bis −1,5 %", s: "belegt", q: Q.r48 },
       { id: "h von 0,8 m bis 1,0 m", hVon: 0.8, hBis: 1.0,      varianten: [ { grenz: [-0.5, -2.5], grund: [-1.0, -1.5] }, { grenz: [-1.0, -3.0], grund: [-1.5, -2.0] } ],
@@ -963,18 +968,19 @@ var FACTS = deepFreeze({
     lumen2000:    { text: "Abblendlicht, dessen Lichtquelle oder LED-Module mehr als 2000 lm Soll-Lichtstrom haben, darf nur mit Scheinwerferreinigungsanlage (Regelung Nr. 45) angebaut werden; handbetätigte Leuchtweitenregler sind dafür nicht zulässig", t: "Über 2000 lm (6.2.9)", s: "belegt", q: Q.r48 },
     sollLichtstrom: { text: "Bei genehmigten Lichtquellen zählt der Soll-Lichtstrom bei der Prüfspannung laut Datenblatt der Regelung, ohne Toleranzen", t: "Welcher Lichtstrom zählt (6.2.9)", s: "belegt", q: Q.r48 },
     blinkSynchron:  { text: "Alle Fahrtrichtungsanzeiger einer Fahrzeugseite werden mit derselben Betätigungseinrichtung ein- und ausgeschaltet und blinken synchron", t: "Schaltung der Blinker (6.5.7)", s: "belegt", q: Q.r48 },
-    blinkKontrolle: { text: "Eine Funktionskontrolle ist vorgeschrieben (optisch, akustisch oder beides). Eine optische Kontrolle blinkt und erlischt bei einer Störung, wechselt auf Dauerlicht oder ändert ihre Blinkfrequenz merklich", t: "Kontrolle der Blinker (6.5.8)", s: "belegt", q: Q.r48 },
+    blinkKontrolle: { text: "Für die vorderen und hinteren Fahrtrichtungsanzeiger (Kategorien 1, 1a, 1b, 2a, 2b) ist eine Funktionskontrolle vorgeschrieben (optisch, akustisch oder beides). Eine optische Kontrolle blinkt und erlischt bei einer Störung, wechselt auf Dauerlicht oder ändert ihre Blinkfrequenz merklich", t: "Kontrolle der Blinker (6.5.8)", s: "belegt", q: Q.r48 },
     blinkAnhaenger: { text: "Zugfahrzeuge brauchen eine eigene Kontrollleuchte für die Anhänger-Blinker, außer jede Störung im Zug ist an der Kontrollleuchte des Zugfahrzeugs ablesbar. Die Anhänger-Blinker werden mit der Betätigung des Zugfahrzeugs eingeschaltet", t: "Blinker mit Anhänger (6.5.8, 6.5.9)", s: "belegt", q: Q.r48 },
     blinkFrequenz:  { text: "90 ± 30 Perioden pro Minute, also 60 bis 120", t: "Blinkfrequenz (6.5.9)", s: "belegt", q: Q.r48, min: 60, max: 120 },
     blinkZeiten:    { text: "Nach dem Einschalten muss das Licht innerhalb von höchstens 1 s aufleuchten und innerhalb von höchstens 1,5 s zum ersten Mal erlöschen", t: "Ansprechzeiten (6.5.9)", s: "belegt", q: Q.r48, ein: 1, aus: 1.5 },
     blinkAusfall:   { text: "Fällt ein Fahrtrichtungsanzeiger aus (nicht durch Kurzschluss), müssen die übrigen weiterblinken; die Frequenz darf dann von 90 ± 30 abweichen", t: "Ausfall einer Blinkleuchte (6.5.9)", s: "belegt", q: Q.r48 },
     ausfallVerdopplung: { text: "Häufige Ausführung der Ausfallkontrolle: Der Blinkgeber verdoppelt die Blinkfrequenz, wenn eine Lampe ausfällt", t: "Ausfallkontrolle in der Praxis", s: "sekundaer", q: Q.hellaBlink,
                           n: "Andere Ausführungen schalten die Kontrollleuchte ab. Welche verbaut ist, steht in den Herstellerunterlagen." },
-    warnblink:      { text: "Beim Warnblinklicht blinken alle Fahrtrichtungsanzeiger gleichzeitig; es wird mit einer eigenen handbetätigten Einrichtung eingeschaltet und hat eine Einschaltkontrollleuchte", t: "Warnblinklicht (6.6.1, 6.6.7.1, 6.6.8)", s: "belegt", q: Q.r48 },
+    warnblink:      { text: "Beim Warnblinklicht blinken alle Fahrtrichtungsanzeiger gleichzeitig; es wird durch eine handbetätigte Einrichtung eingeschaltet und hat eine Einschaltkontrollleuchte", t: "Warnblinklicht (6.6.1, 6.6.7.1, 6.6.8)", s: "belegt", q: Q.r48 },
     nebelSchluss:   { text: "Die Nebelschlussleuchte lässt sich nur einschalten, wenn Fernlicht, Abblendlicht oder Nebelscheinwerfer an sind, muss unabhängig ausschaltbar sein und hat eine nicht blinkende Einschaltkontrollleuchte", t: "Nebelschlussleuchte (6.11.7, 6.11.8)", s: "belegt", q: Q.r48 },
     nebelAnhaenger: { text: "Die Nebelschlussleuchte des Zugfahrzeugs darf sich automatisch ausschalten, wenn ein angekuppelter Anhänger seine Nebelschlussleuchte einschaltet", t: "Nebelschluss mit Anhänger (6.11.7.5)", s: "belegt", q: Q.r48 },
-    h7:             { text: "H7: 12 V, 55 W, Prüfspannung 13,2 V, 1500 lm ± 10 %, Sockel PX26d", t: "Halogenlampe H7 (Beispiel-Datenblatt)", s: "belegt", q: Q.osramH7, n: "Herstellerangabe für die Lampe OSRAM SUPER H7; andere Lampen derselben Kategorie können abweichen." },
-    pruefspannung:  { text: "12-V-Glühlampen nach Regelung Nr. 37 werden bei 13,2 V geprüft; Leistung und Lichtstrom im Datenblatt gelten bei dieser Spannung", t: "Prüfspannung", s: "sekundaer", q: Q.r37Pruef }
+    h7:             { text: "H7: Nennwerte 12 V, 55 W; Prüfspannung 13,2 V, dort höchstens 58 W und 1500 lm ± 10 %; Sockel PX26d", t: "Halogenlampe H7 (Beispiel-Datenblatt)", s: "belegt", q: Q.osramH7 + " ; " + Q.r37, n: "Herstellerangabe für die Lampe OSRAM SUPER H7; andere Lampen derselben Kategorie können abweichen." },
+    // Rat (Fachinhalt): Die Nennleistung bezieht sich auf die Nennspannung 12 V; bei 13,2 V gilt nur ein Höchstwert (R37 Blatt H7/3)
+    pruefspannung:  { text: "12-V-Glühlampen nach Regelung Nr. 37 werden bei 13,2 V geprüft. Die Nennleistung (H7: 55 W) bezieht sich auf die Nennspannung 12 V; bei 13,2 V gilt der Lichtstrom, und die Leistung darf einen Höchstwert nicht überschreiten (H7: 58 W)", t: "Prüfspannung", s: "belegt", q: Q.r37 }
   },
   /* Paket 9: 13-polige Anhängersteckdose nach ISO 11446 (Sekundärquelle, Normtext nicht eingesehen) */
   anhaenger: {
@@ -983,9 +989,9 @@ var FACTS = deepFreeze({
       { id: "Pin 2",  pin: 2,  text: "Nebelschlussleuchte",            art: "licht", s: "sekundaer", q: Q.iso11446 },
       { id: "Pin 3",  pin: 3,  text: "Masse für die Leuchten (Pins 1, 2, 4 bis 8)", art: "masse", s: "sekundaer", q: Q.iso11446 },
       { id: "Pin 4",  pin: 4,  text: "Fahrtrichtungsanzeiger rechts", art: "licht", s: "sekundaer", q: Q.iso11446 },
-      { id: "Pin 5",  pin: 5,  text: "Schluss-, Begrenzungs- und Kennzeichenleuchte rechts", art: "licht", s: "sekundaer", q: Q.iso11446 },
+      { id: "Pin 5",  pin: 5,  text: "Schlussleuchte rechts", art: "licht", s: "sekundaer", q: Q.iso11446 },
       { id: "Pin 6",  pin: 6,  text: "Bremsleuchten",                  art: "licht", s: "sekundaer", q: Q.iso11446 },
-      { id: "Pin 7",  pin: 7,  text: "Schluss-, Begrenzungs- und Kennzeichenleuchte links", art: "licht", s: "sekundaer", q: Q.iso11446 },
+      { id: "Pin 7",  pin: 7,  text: "Schlussleuchte links", art: "licht", s: "sekundaer", q: Q.iso11446 },
       { id: "Pin 8",  pin: 8,  text: "Rückfahrscheinwerfer",           art: "licht", s: "sekundaer", q: Q.iso11446 },
       { id: "Pin 9",  pin: 9,  text: "Dauerplus",                      art: "plus",  s: "sekundaer", q: Q.iso11446 },
       { id: "Pin 10", pin: 10, text: "Geschaltetes Plus (z. B. Kühlschrank im Wohnwagen)", art: "plus", s: "sekundaer", q: Q.iso11446, n: "Wann Pin 10 eingeschaltet ist, legt der Fahrzeughersteller fest." },
@@ -1475,7 +1481,7 @@ var NETZE = deepFreeze({
       { id: "gsk-3", titel: "Sicherung brennt sofort durch",
         symptom: "Sobald S1 eingeschaltet wird, löst F1 aus. Auch eine neue Sicherung brennt beim Einschalten sofort durch. Die Lampe H1 wurde schon gegen eine neue getauscht.",
         fehler: [ { element: "L1", typ: "masseschluss", pin: "b" } ], loesung: "L1",
-        erklaerung: "Die Zuleitung L1 hat Kurzschluss nach Masse (z. B. durchgescheuerte Isolierung). Den Strom begrenzen nur noch Leitungs- und Kontaktwiderstände, F1 löst aus. Danach steht die volle Spannung über der Sicherung: am Sicherungseingang gegen Masse rund 12,6 V, am Ausgang 0 V. Fehlersuche spannungsfrei (Batterie abgeklemmt): Lampenanschluss Pin 1 gegen Masse zeigt fast 0 Ω statt rund 6,9 Ω (Lampenwiderstand)." },
+        erklaerung: "Die Zuleitung L1 hat Kurzschluss nach Masse (z. B. durchgescheuerte Isolierung). Den Strom begrenzen nur noch Leitungs- und Kontaktwiderstände, F1 löst aus. Danach steht die volle Spannung über der Sicherung: am Sicherungseingang gegen Masse rund 12,6 V, am Ausgang 0 V. Fehlersuche spannungsfrei: Batterie abklemmen, Lampe abstecken und die Leitung am Lampenstecker gegen Masse messen – fast 0 Ω statt OL. Die Lampe muss ab, weil eine kalte Glühlampe selbst nur einen kleinen Widerstand hat und das Ergebnis verfälschen würde." },
       // Modell: loese; Thementext grundstromkreis.fehler (Unterbrechung)
       { id: "gsk-4", titel: "Lampe dunkel, Sicherung sieht gut aus",
         symptom: "S1 ist eingeschaltet, die Lampe H1 bleibt dunkel. Von außen ist an der Sicherung F1 nichts zu sehen.",
@@ -1797,7 +1803,7 @@ var NETZE = deepFreeze({
         symptom: "Beim Umschalten auf „Parallel“ löst F1 sofort aus. In der Stellung „Reihe“ leuchtet H1 hell und H2 gar nicht.",
         stellung: { art: 2 },
         fehler: [ { element: "H2", typ: "kurzschluss" } ], loesung: "H2",
-        erklaerung: "H2 ist überbrückt (Kurzschluss im Bauteil oder in der Fassung). In Reihe begrenzt H1 den Strom noch: H1 bekommt die ganze Spannung und leuchtet hell, über H2 fallen 0 V ab. Parallel liegt der Kurzschluss als eigener Zweig zwischen Plus und Masse – nur Leitungs- und Kontaktwiderstände begrenzen den Strom, F1 löst aus. Spannungsfrei (Batterie abgeklemmt, Schaltung „Aus“) zeigt H2 fast 0 Ω statt rund 6,9 Ω." }
+        erklaerung: "H2 ist überbrückt (Kurzschluss im Bauteil oder in der Fassung). In Reihe begrenzt H1 den Strom noch: H1 bekommt die ganze Spannung und leuchtet hell, über H2 fallen 0 V ab. Parallel liegt der Kurzschluss als eigener Zweig zwischen Plus und Masse – nur Leitungs- und Kontaktwiderstände begrenzen den Strom, F1 löst aus. Mit dem Ohmmeter lässt sich das schlecht prüfen: Die 6,9 Ω sind der Widerstand der leuchtenden, heißen Lampe im Rechenmodell; eine kalte Glühlampe misst deutlich weniger (siehe rp-v1). Den Kurzschluss grenzt du besser durch Abstecken von H2 und Sichtprüfung der Fassung ein." }
     ]
   },
 
@@ -1988,12 +1994,12 @@ var NETZE = deepFreeze({
       { id: "GHM", x: 650, y: 300, label: "Masse H1", masse: true }
     ],
     bauteile: [
-      { id: "G1",  typ: "batterie",  a: "M",   b: "P",   U: 12.6, Ri: 0.02, label: "G1 12,6 V" },
+      { id: "G1",  typ: "batterie",  a: "M",   b: "P",   U: 12.6, Ri: 0.02, label: "G1" },
       { id: "S56", typ: "schalter",  a: "J",   b: "K56", label: "S56 Licht", kreis: "last" },
       { id: "F1",  typ: "sicherung", a: "B1",  b: "A1",  In: 10, label: "F1 10 A", kreis: "last" },
-      { id: "E1",  typ: "lampe",     a: "A1L", b: "E1M", Un: 12, Pn: 55, label: "E1 Abblend li", kreis: "last" },
+      { id: "E1",  typ: "lampe",     a: "A1L", b: "E1M", Un: 12, Pn: 55, label: "E1 Abbl. li", kreis: "last" },
       { id: "F2",  typ: "sicherung", a: "B2",  b: "A2",  In: 10, label: "F2 10 A", kreis: "last" },
-      { id: "E2",  typ: "lampe",     a: "A2L", b: "E2M", Un: 12, Pn: 55, label: "E2 Abblend re", kreis: "last" },
+      { id: "E2",  typ: "lampe",     a: "A2L", b: "E2M", Un: 12, Pn: 55, label: "E2 Abbl. re", kreis: "last" },
       { id: "S2",  typ: "schalter",  a: "K56", b: "R86", label: "S2 Fern", kreis: "steuer" },
       { id: "K1S", typ: "relais_spule", a: "R86", b: "R85", R: 80, Uan: 7, Uab: 3, label: "K1 86/85", kreis: "steuer" },
       { id: "K1K", typ: "relais_kontakt", a: "K30", b: "K87", spule: "K1S", art: "schliesser", label: "K1 30/87", kreis: "last" },
@@ -2046,7 +2052,7 @@ var NETZE = deepFreeze({
         symptom: "Abblendlicht funktioniert. Beim Aufblenden bleiben die Fernscheinwerfer und die Kontrollleuchte H1 dunkel. Alle Sicherungen sind in Ordnung.",
         stellung: { licht: 1, lenk: 1 },
         fehler: [ { element: "LK85", typ: "unterbrechung" } ], loesung: "LK85",
-        erklaerung: "Die Masseleitung der Relaisspule (LK85) ist unterbrochen. An Kl. 86 und Kl. 85 misst du gegen Masse fast Batteriespannung, über der Spule 0 V – das Relais zieht nicht an. Weil H1 ebenfalls dunkel ist, liegt der Fehler vor Kl. 56a, also im Steuerstromkreis oder am Relais selbst." },
+        erklaerung: "Die Masseleitung der Relaisspule (LK85) ist unterbrochen. An Kl. 86 und Kl. 85 misst du gegen Masse fast Batteriespannung, über der Spule 0 V – das Relais zieht nicht an. Weil H1 ebenfalls dunkel ist, liegt der Fehler vor Kl. 56a, also im Steuerstromkreis, am Relais oder in dessen Kl.-30-Zuleitung." },
       { id: "bel-4", titel: "Rechtes Fernlicht dunkel, Kontrolle leuchtet",
         symptom: "Beim Aufblenden leuchtet der linke Fernscheinwerfer und die Kontrollleuchte H1, der rechte Fernscheinwerfer bleibt dunkel.",
         stellung: { licht: 1, lenk: 1 },
@@ -3481,7 +3487,7 @@ var VERSTAENDNIS = deepFreeze({
       symptom: "Rechenbeispiel: Ein RC-Glied mit 100 µF soll eine Zeitkonstante von 0,5 s haben. Welchen Widerstand brauchst du?",
       antworten: [ { id: "50", text: "50 Ω" }, { id: "5k", text: "5 kΩ" }, { id: "50k", text: "50 kΩ" }, { id: "mal", text: "0,00005 Ω" } ],
       loesung: "5k",
-      erklaerung: "τ = R · C, umgestellt R = τ / C. Erst umrechnen: 100 µF = 0,0001 F. R = 0,5 s / 0,0001 F = 5000 Ω = 5 kΩ. Probe: 5000 Ω · 0,0001 F = 0,5 s. 0,00005 entsteht, wenn man τ · C statt τ / C rechnet; 50 Ω, wenn man µF nicht umrechnet (0,5 · 100). Praktisch voll geladen ist der Kondensator nach etwa 5 τ = 2,5 s." },
+      erklaerung: "τ = R · C, umgestellt R = τ / C. Erst umrechnen: 100 µF = 0,0001 F. R = 0,5 s / 0,0001 F = 5000 Ω = 5 kΩ. Probe: 5000 Ω · 0,0001 F = 0,5 s. 0,00005 entsteht, wenn man τ · C statt τ / C rechnet; 50 Ω, wenn man µF nicht umrechnet und zusätzlich τ · C statt τ / C rechnet (0,5 · 100). Praktisch voll geladen ist der Kondensator nach etwa 5 τ = 2,5 s." },
     // FACTS: kondensator.entladen; Thementext kondensator.fehler (Geladener Kondensator nach dem Abschalten)
     { id: "rc-v3", titel: "Noch Spannung nach dem Abschalten", setup: { ohneLabor: true }, fehler: null,
       symptom: "Du hast die Versorgung einer Baugruppe abgeschaltet. Am Kondensator der Baugruppe misst du trotzdem noch Spannung. Was bedeutet das?",
@@ -4119,8 +4125,8 @@ var SIGNAL_FAELLE = deepFreeze({
       loesung: "spaet",
       erklaerung: "Die Frequenz (75 pro Minute) stimmt, aber das erste Aufleuchten kommt erst nach 1,2 s und das erste Erlöschen nach 1,6 s. UN R48 Abs. 6.5.9 verlangt höchstens 1 s bis zum Aufleuchten und höchstens 1,5 s bis zum ersten Erlöschen." },
     { id: "bl-5", titel: "Was muss die Blinker-Kontrolle können?", setup: { ohneLabor: true }, fehler: null,
-      symptom: "Ein Kunde rüstet LED-Blinkleuchten nach. Danach blinkt die Kontrollleuchte im Armaturenbrett normal, obwohl eine Leuchte ausgefallen ist. Welche Anforderung ist verletzt?",
-      antworten: [ { id: "funktion", text: "Für Blinker ist eine Funktionskontrolle vorgeschrieben – sie muss eine Störung anzeigen" },
+      symptom: "Ein Kunde rüstet LED-Blinkleuchten nach. Danach blinkt die Kontrollleuchte im Armaturenbrett normal, obwohl eine hintere Blinkleuchte ausgefallen ist. Welche Anforderung ist verletzt?",
+      antworten: [ { id: "funktion", text: "Die vorgeschriebene Funktionskontrolle muss den Ausfall anzeigen" },
                    { id: "keine", text: "Keine – die Kontrollleuchte muss nur zeigen, dass der Blinker eingeschaltet ist" },
                    { id: "akustisch", text: "Nur eine akustische Kontrolle ist vorgeschrieben" },
                    { id: "farbe", text: "Die Kontrollleuchte muss bei Ausfall rot leuchten" } ],
@@ -4151,40 +4157,42 @@ var SIGNAL_FAELLE = deepFreeze({
   scheinwerfer: [
     { id: "sw-1", titel: "Einstellung niedriger Scheinwerfer", setup: { h: 0.65, cm: 12 }, fehler: null,
       symptom: "Anbauhöhe (unterer Rand der leuchtenden Fläche) 0,65 m. Auf der Einstellwand in 10 m Abstand liegt die Hell-Dunkel-Grenze 12 cm unter der Höhe des Scheinwerfers. Bewerte die Einstellung.",
-      antworten: [ { id: "grund", text: "in Ordnung – im Bereich der Grundeinstellung" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber außerhalb der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt (blendet)" }, { id: "zuTief", text: "zu tief eingestellt" } ],
+      antworten: [ { id: "grund", text: "im Bereich, den UN R48 für die Grundeinstellung vorsieht" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber nicht im Bereich der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt – der Gegenverkehr wird geblendet" }, { id: "zuTief", text: "zu tief eingestellt – die Leuchtweite ist zu kurz" } ],
       loesung: "grund",
-      erklaerung: "12 cm auf 10 m sind −1,2 % (1 cm je 1 m Abstand = 1 %). Für h unter 0,8 m gelten nach UN R48 Abs. 6.2.6.1.2 Grenzwerte von −0,5 % bis −2,5 % und eine Grundeinstellung von −1,0 % bis −1,5 %." },
+      erklaerung: "12 cm auf 10 m sind −1,2 % (1 cm je 1 m Abstand = 1 %). Für h unter 0,8 m gelten nach UN R48 Abs. 6.2.6.1.2 Grenzwerte von −0,5 % bis −2,5 % und eine Grundeinstellung von −1,0 % bis −1,5 % Am Fahrzeug vergleichst du mit der dort angegebenen Ausgangsneigung (Abs. 6.2.6.1.1); die zulässige Abweichung steht in der Prüfvorschrift bzw. laut Herstellerunterlagen." },
     { id: "sw-2", titel: "Hell-Dunkel-Grenze fast waagrecht", setup: { h: 0.70, cm: 3 }, fehler: null,
       symptom: "Anbauhöhe 0,70 m. In 10 m Abstand liegt die Hell-Dunkel-Grenze nur 3 cm unter der Höhe des Scheinwerfers. Bewerte die Einstellung.",
-      antworten: [ { id: "grund", text: "in Ordnung – im Bereich der Grundeinstellung" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber außerhalb der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt (blendet)" }, { id: "zuTief", text: "zu tief eingestellt" } ],
+      antworten: [ { id: "grund", text: "im Bereich, den UN R48 für die Grundeinstellung vorsieht" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber nicht im Bereich der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt – der Gegenverkehr wird geblendet" }, { id: "zuTief", text: "zu tief eingestellt – die Leuchtweite ist zu kurz" } ],
       loesung: "zuHoch",
-      erklaerung: "3 cm auf 10 m sind −0,3 %. Die Grenze liegt höher als der obere Grenzwert −0,5 % (UN R48 Abs. 6.2.6.1.2) – der Gegenverkehr wird geblendet." },
+      erklaerung: "3 cm auf 10 m sind −0,3 %. Die Grenze liegt höher als der obere Grenzwert −0,5 % (UN R48 Abs. 6.2.6.1.2) – der Gegenverkehr wird geblendet Am Fahrzeug vergleichst du mit der dort angegebenen Ausgangsneigung (Abs. 6.2.6.1.1); die zulässige Abweichung steht in der Prüfvorschrift bzw. laut Herstellerunterlagen." },
     { id: "sw-3", titel: "Zulässig, aber nicht Grundeinstellung", setup: { h: 0.70, cm: 22 }, fehler: null,
       symptom: "Anbauhöhe 0,70 m. In 10 m Abstand liegt die Hell-Dunkel-Grenze 22 cm unter der Höhe des Scheinwerfers. Bewerte die Einstellung.",
-      antworten: [ { id: "grund", text: "in Ordnung – im Bereich der Grundeinstellung" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber außerhalb der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt (blendet)" }, { id: "zuTief", text: "zu tief eingestellt" } ],
+      antworten: [ { id: "grund", text: "im Bereich, den UN R48 für die Grundeinstellung vorsieht" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber nicht im Bereich der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt – der Gegenverkehr wird geblendet" }, { id: "zuTief", text: "zu tief eingestellt – die Leuchtweite ist zu kurz" } ],
       loesung: "grenz",
       erklaerung: "22 cm auf 10 m sind −2,2 %. Das liegt innerhalb der Grenzwerte −0,5 % bis −2,5 %, aber außerhalb der Grundeinstellung −1,0 % bis −1,5 % (UN R48 Abs. 6.2.6.1.2). Eingestellt wird auf die Ausgangsneigung, die der Hersteller am Fahrzeug angibt (Abs. 6.2.6.1.1)." },
     { id: "sw-4", titel: "Hoher Scheinwerfer (Transporter)", setup: { h: 1.10, cm: 18 }, fehler: null,
       symptom: "Anbauhöhe 1,10 m. In 10 m Abstand liegt die Hell-Dunkel-Grenze 18 cm unter der Höhe des Scheinwerfers. Bewerte die Einstellung.",
-      antworten: [ { id: "grund", text: "in Ordnung – im Bereich der Grundeinstellung" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber außerhalb der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt (blendet)" }, { id: "zuTief", text: "zu tief eingestellt" } ],
+      antworten: [ { id: "grund", text: "im Bereich, den UN R48 für die Grundeinstellung vorsieht" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber nicht im Bereich der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt – der Gegenverkehr wird geblendet" }, { id: "zuTief", text: "zu tief eingestellt – die Leuchtweite ist zu kurz" } ],
       loesung: "grund",
-      erklaerung: "18 cm auf 10 m sind −1,8 %. Für h über 1,0 m gelten Grenzwerte von −1,0 % bis −3,0 % und eine Grundeinstellung von −1,5 % bis −2,0 % (UN R48 Abs. 6.2.6.1.2)." },
+      erklaerung: "18 cm auf 10 m sind −1,8 %. Für h über 1,0 m gelten Grenzwerte von −1,0 % bis −3,0 % und eine Grundeinstellung von −1,5 % bis −2,0 % (UN R48 Abs. 6.2.6.1.2) Am Fahrzeug vergleichst du mit der dort angegebenen Ausgangsneigung (Abs. 6.2.6.1.1); die zulässige Abweichung steht in der Prüfvorschrift bzw. laut Herstellerunterlagen." },
     { id: "sw-5", titel: "Gleiche Absenkung, andere Höhe", setup: { h: 1.10, cm: 8 }, fehler: null,
       symptom: "Anbauhöhe 1,10 m. In 10 m Abstand liegt die Hell-Dunkel-Grenze 8 cm unter der Höhe des Scheinwerfers. Bei einem niedrigen Pkw wäre das zulässig. Und hier?",
-      antworten: [ { id: "grund", text: "in Ordnung – im Bereich der Grundeinstellung" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber außerhalb der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt (blendet)" }, { id: "zuTief", text: "zu tief eingestellt" } ],
+      antworten: [ { id: "grund", text: "im Bereich, den UN R48 für die Grundeinstellung vorsieht" }, { id: "grenz", text: "innerhalb der Grenzwerte, aber nicht im Bereich der Grundeinstellung" }, { id: "zuHoch", text: "zu hoch eingestellt – der Gegenverkehr wird geblendet" }, { id: "zuTief", text: "zu tief eingestellt – die Leuchtweite ist zu kurz" } ],
       loesung: "zuHoch",
-      erklaerung: "8 cm auf 10 m sind −0,8 %. Für h über 1,0 m beginnt der zulässige Bereich erst bei −1,0 % (UN R48 Abs. 6.2.6.1.2). Hoch angebaute Scheinwerfer müssen stärker geneigt sein, weil sie sonst weiter und höher in den Gegenverkehr leuchten." },
+      erklaerung: "8 cm auf 10 m sind −0,8 %. Für h über 1,0 m beginnt der zulässige Bereich erst bei −1,0 % (UN R48 Abs. 6.2.6.1.2). Hoch angebaute Scheinwerfer müssen stärker geneigt sein, weil sie sonst weiter und höher in den Gegenverkehr leuchten Am Fahrzeug vergleichst du mit der dort angegebenen Ausgangsneigung (Abs. 6.2.6.1.1); die zulässige Abweichung steht in der Prüfvorschrift bzw. laut Herstellerunterlagen." },
     { id: "sw-6", titel: "Anbauhöhe zwischen 0,8 und 1,0 m", setup: { h: 0.90, cm: 8 }, fehler: null,
       symptom: "Anbauhöhe 0,90 m. In 10 m Abstand liegt die Hell-Dunkel-Grenze 8 cm unter der Höhe des Scheinwerfers. Kannst du sofort entscheiden?",
-      antworten: [ { id: "hersteller", text: "Nein – im Bereich 0,8 bis 1,0 m wählt der Hersteller zwischen zwei Wertepaaren; die Angabe am Fahrzeug entscheidet" },
-                   { id: "ok", text: "Ja – zulässig, wie bei jedem Pkw" }, { id: "zuHoch", text: "Ja – immer zu hoch" }, { id: "zuTief", text: "Ja – immer zu tief" } ],
+      antworten: [ { id: "hersteller", text: "Nein – zwischen 0,8 und 1,0 m entscheidet die Angabe am Fahrzeug" },
+                   { id: "ok", text: "Ja – −0,8 % liegt wie beim niedrigen Pkw innerhalb der Grenzwerte" },
+                   { id: "zuHoch", text: "Ja – ab 0,8 m gilt der Bereich hoher Scheinwerfer, also zu hoch" },
+                   { id: "zuTief", text: "Ja – bei 0,90 m sind 8 cm Absenkung zu viel, also zu tief" } ],
       loesung: "hersteller",
-      erklaerung: "8 cm auf 10 m sind −0,8 %. Für 0,8 m bis 1,0 m sind nach UN R48 Abs. 6.2.6.1.2 entweder −0,5 % bis −2,5 % zulässig (dann in Ordnung) oder nach Wahl des Herstellers −1,0 % bis −3,0 % (dann zu hoch). Die Ausgangsneigung steht am Fahrzeug nahe dem Scheinwerfer oder am Herstellerschild (Abs. 6.2.6.1.1)." },
+      erklaerung: "8 cm auf 10 m sind −0,8 %. Für 0,8 m bis 1,0 m sind nach UN R48 Abs. 6.2.6.1.2 entweder Grenzwerte −0,5 % bis −2,5 % mit Grundeinstellung −1,0 % bis −1,5 % (dann innerhalb der Grenzwerte, aber außerhalb der Grundeinstellung) oder nach Wahl des Herstellers −1,0 % bis −3,0 % (dann zu hoch). Die Ausgangsneigung steht am Fahrzeug nahe dem Scheinwerfer oder am Herstellerschild (Abs. 6.2.6.1.1)." },
     { id: "sw-7", titel: "Strom einer H7-Lampe", setup: { ohneLabor: true }, fehler: null,
-      symptom: "Datenblatt einer H7-Lampe: 12 V, 55 W, Prüfspannung 13,2 V. Welcher Strom fließt bei der Prüfspannung (etwa)?",
-      antworten: [ { id: "42", text: "etwa 4,2 A" }, { id: "46", text: "etwa 4,6 A" }, { id: "024", text: "etwa 0,24 A" }, { id: "73", text: "etwa 7,3 A" } ],
-      loesung: "42",
-      erklaerung: "Leistung und Lichtstrom im Datenblatt gelten bei der Prüfspannung 13,2 V (Datenblatt OSRAM H7; R37-Prüfung bei 13,2 V laut Sekundärquelle). I = P / U = 55 W / 13,2 V ≈ 4,2 A. Mit 12 V gerechnet (4,6 A) nimmt man die falsche Spannung." },
+      symptom: "Datenblatt einer H7-Lampe: Nennwerte 12 V, 55 W; Prüfspannung 13,2 V, dort höchstens 58 W. Wie groß ist der Nennstrom der Lampe (etwa)?",
+      antworten: [ { id: "42", text: "etwa 4,2 A" }, { id: "46", text: "etwa 4,6 A" }, { id: "022", text: "etwa 0,22 A" }, { id: "48", text: "etwa 4,8 A" } ],
+      loesung: "46",
+      erklaerung: "Der Nennstrom folgt aus den Nennwerten: I = P / U = 55 W / 12 V ≈ 4,6 A. Die 55 W beziehen sich auf die Nennspannung 12 V; bei der Prüfspannung 13,2 V gilt nach UN R37 (Blatt H7/3) nur ein Höchstwert von 58 W, das sind höchstens 58 W / 13,2 V ≈ 4,4 A. 4,2 A entsteht, wenn man die Nennleistung mit der Prüfspannung mischt (55 W / 13,2 V), 4,8 A aus dem Höchstwert mit der Nennspannung (58 W / 12 V), 0,22 A aus U / P." },
     { id: "sw-8", titel: "Lichtquelle über 2000 lm", setup: { ohneLabor: true }, fehler: null,
       symptom: "Ein Abblendscheinwerfer hat eine Lichtquelle mit einem Soll-Lichtstrom von 2500 lm (Rechenbeispiel). Was verlangt UN R48?",
       antworten: [ { id: "sra", text: "Scheinwerferreinigungsanlage; ein handbetätigter Leuchtweitenregler ist nicht zulässig" },
@@ -4248,10 +4256,10 @@ var SIGNAL_FAELLE = deepFreeze({
       erklaerung: "Die Massen an Pin 3, 11 und 13 dürfen im Anhänger nicht miteinander verbunden werden (Masseschleifen; ISO 11446 laut Sekundärquelle). Jede Masse gehört zu ihrem Versorgungspin: Pin 3 zu den Leuchten, Pin 11 zu Pin 10, Pin 13 zu Pin 9." },
     { id: "an-6", titel: "Schlusslicht links am Anhänger dunkel", setup: { aktiv: ["schluss"], fehler: null }, fehler: null,
       symptom: "Am Anhänger leuchtet das linke Schlusslicht nicht. Anhänger abgesteckt, Standlicht ein. Miss an der Steckdose des Zugfahrzeugs.",
-      antworten: [ { id: "anhaenger", text: "Fehler im Anhänger – die Steckdose liefert an Pin 7 Spannung" }, { id: "zug", text: "Fehler im Zugfahrzeug" },
-                   { id: "masse", text: "Masse an Pin 3 unterbrochen" }, { id: "vertauscht", text: "Pin 5 und Pin 7 vertauscht" } ],
+      antworten: [ { id: "anhaenger", text: "Eher im Anhänger – Pin 7 hat Spannung" }, { id: "zug", text: "Im Zugfahrzeug – die Leitung zu Pin 7 ist unterbrochen" },
+                   { id: "masse", text: "Masse an Pin 3 der Steckdose unterbrochen" }, { id: "vertauscht", text: "Pin 5 und Pin 7 in der Steckdose vertauscht" } ],
       loesung: "anhaenger",
-      erklaerung: "Pin 7 (Schlusslicht links) und Pin 5 (rechts) haben gegen Pin 3 Batteriespannung – die Steckdose des Zugfahrzeugs ist in Ordnung. Der Fehler liegt im Anhänger: Stecker, Leitung, Leuchtmittel oder Masse der Leuchte." },
+      erklaerung: "Pin 7 (Schlusslicht links) und Pin 5 (rechts) haben gegen Pin 3 Batteriespannung – die Steckdose des Zugfahrzeugs ist in Ordnung. Der Fehler liegt deshalb wahrscheinlich im Anhänger: Stecker, Leitung, Leuchtmittel oder Masse der Leuchte. Aber: Ohne Last gemessen zeigt die Spannung nur, dass die Plusseite liefert. Einen Übergangswiderstand siehst du erst unter Last (Prüflampe oder Prüfgerät), weil ohne Strom an ihm keine Spannung abfällt." },
     { id: "an-7", titel: "Welche Pins haben Spannung?", setup: { aktiv: [], fehler: null }, fehler: null,
       symptom: "Licht aus, kein Blinker, keine Bremse, das geschaltete Plus an Pin 10 ist ausgeschaltet. Anhänger abgesteckt. An welchen Pins der Steckdose erwartest du Spannung gegen ihre Masse? Miss nach.",
       antworten: [ { id: "p9", text: "Nur an Pin 9 (Dauerplus)" }, { id: "p910", text: "An Pin 9 und Pin 10" }, { id: "keine", text: "An keinem Pin" }, { id: "p57", text: "An Pin 5 und Pin 7" } ],
@@ -5492,17 +5500,18 @@ var THEMEN = [
       "<p><b>Umrechnung (Geometrie):</b> 1 % Neigung entspricht 1 cm Absenkung je 1 m Abstand. Rechenbeispiel: 12 cm unter der Höhe des Scheinwerfers auf einer Wand in 10 m Abstand sind −1,2 %.</p>" +
       "<h3>Zulässige Neigung (UN R48 Abs. 6.2.6.1)</h3><table class='tab'><thead><tr><th>Anbauhöhe h</th><th>Werte</th></tr></thead><tbody>" +
       F.licht.neigung.map(function (b) { return "<tr><td class='kl'>" + esc(b.id) + "</td><td>" + esc(b.text) + (b.n ? "<br><span class='klein'>" + esc(b.n) + "</span>" : "") + "</td></tr>"; }).join("") + "</tbody></table>" +
-      "<p class='klein'>h = Anbauhöhe des unteren Randes der leuchtenden Fläche. " + esc(F.licht.ausgangsneigung.text) + ".</p>",
+      "<p class='klein'>h = Anbauhöhe des unteren Randes der leuchtenden Fläche. " + esc(F.licht.ausgangsneigung.text) + ".</p>" +
+      "<p>Die Tabelle ist eine Bauvorschrift für die Typgenehmigung: Die Grenzwerte gelten in allen Beladungszuständen, im Bereich der Grundeinstellung legt der Hersteller die Ausgangsneigung fest. In der Werkstatt ist der Sollwert die am Fahrzeug angegebene Ausgangsneigung; die zulässige Abweichung steht in der Prüfvorschrift bzw. laut Herstellerunterlagen.</p>",
     aufbau:
       "<h3>Leuchtmittel: Datenblatt lesen</h3><p>Beispiel " + esc(F.licht.h7.text) + " <span class='klein'>(" + esc(F.licht.h7.n) + ")</span></p>" +
-      "<p>" + esc(F.licht.pruefspannung.text) + " (Sekundärquelle). <b>Rechenbeispiel:</b> 55 W / 13,2 V ≈ " + K.formatI(55 / 13.2) + ".</p>" +
+      "<p>" + esc(F.licht.pruefspannung.text) + ". <b>Rechnung:</b> Nennstrom 55 W / 12 V ≈ " + K.formatI(55 / 12) + "; bei 13,2 V höchstens 58 W / 13,2 V ≈ " + K.formatI(58 / 13.2) + ".</p>" +
       "<h3>Leuchtweitenregelung und Lichtstrom</h3><ul>" +
       ["lwrAuto", "lwrAusfall", "lumen2000", "sollLichtstrom"].map(function (k) { return "<li><b>" + esc(F.licht[k].t) + ":</b> " + esc(F.licht[k].text) + ".</li>"; }).join("") + "</ul>",
     fehler:
-      "<dl><dt>Gegenverkehr blinkt auf</dt><dd>Neigung zu gering (zu hoch eingestellt) oder Fahrzeug beladen und Leuchtweite nicht angepasst. Einstellung prüfen: Fahrzeug unbeladen, eine Person auf dem Fahrersitz.</dd>" +
+      "<dl><dt>Gegenverkehr gibt Lichthupe</dt><dd>Neigung zu gering (zu hoch eingestellt) oder Fahrzeug beladen und Leuchtweite nicht angepasst. Einstellung prüfen: Fahrzeug unbeladen, eine Person auf dem Fahrersitz.</dd>" +
       "<dt>Leuchtweitenregelung ohne Funktion</dt><dd>" + esc(F.licht.lwrAusfall.text) + ". Stellmotor, Ansteuerung und Sensoren nach Herstellerunterlage prüfen.</dd>" +
       "<dt>Gleiche Absenkung, anderes Urteil</dt><dd>Die Grenzwerte hängen von der Anbauhöhe ab – hoch angebaute Scheinwerfer brauchen mehr Neigung.</dd>" +
-      "<dt>Strom oder Leistung „stimmen nicht“</dt><dd>Datenblattwerte gelten bei der Prüfspannung (13,2 V bei 12-V-Lampen), nicht bei 12 V.</dd></dl>"
+      "<dt>Strom oder Leistung „stimmen nicht“</dt><dd>Nennwerte (z. B. 55 W) gelten bei der Nennspannung 12 V, der Lichtstrom und ein Höchstwert der Leistung (H7: 58 W) bei der Prüfspannung 13,2 V. Nicht Nennleistung und Prüfspannung miteinander verrechnen.</dd></dl>"
   },
   {
     id: "anhaenger", titel: "Anhängersteckdose (13-polig)", gebiet: "Beleuchtung und Signale", animation: "anhaenger",
@@ -5515,7 +5524,7 @@ var THEMEN = [
       "<li><b>" + esc(F.licht.blinkAnhaenger.t) + ":</b> " + esc(F.licht.blinkAnhaenger.text) + ".</li>" +
       "<li><b>" + esc(F.licht.nebelAnhaenger.t) + ":</b> " + esc(F.licht.nebelAnhaenger.text) + ".</li></ul>" +
       "<h3>Messen an der Steckdose</h3><p>Die Steckdose ist die Grenze zwischen Zugfahrzeug und Anhänger. Mit abgestecktem Anhänger misst du dort, ob das Zugfahrzeug richtig liefert:</p>" +
-      "<ul><li>Spannung fehlt schon an der Steckdose → Fehler im Zugfahrzeug.</li><li>Spannung ist da, am Anhänger leuchtet trotzdem nichts → Fehler im Anhänger (Stecker, Leitung, Leuchte, Masse).</li>" +
+      "<ul><li>Spannung fehlt schon an der Steckdose → Fehler im Zugfahrzeug.</li><li>Spannung ist da, am Anhänger leuchtet trotzdem nichts → Fehler meist im Anhänger (Stecker, Leitung, Leuchte, Masse). Ohne Last gemessen beweist die Spannung aber nicht, dass die Steckdose belastbar ist: unter Last nachprüfen (Prüflampe oder Prüfgerät), denn ein Übergangswiderstand fällt erst mit Strom auf. Bei Fahrzeugen mit Anhängersteuergerät laut Herstellerunterlagen prüfen, wann die Ausgänge schalten.</li>" +
       "<li>Immer auch gegen den zugehörigen Massepin messen: Ist dieser unterbrochen, fehlt den Leuchten des Anhängers der Rückweg, obwohl die Plus-Seite in Ordnung ist.</li></ul>",
     fehler:
       "<dl><dt>Blinker am Anhänger falsch herum</dt><dd>Pin 1 und Pin 4 vertauscht – an der Steckdose messen, ob die Spannung am richtigen Pin ankommt.</dd>" +
@@ -5592,7 +5601,9 @@ function Labor(host, net, opt) {
         "<button type='button' data-richtung='elektronen' title='Elektronenfluss'>− → + e⁻</button>" +
       "</div>" +
     "</div>" +
-    "<div class='lab-svg-wrap'><svg class='lab-svg' viewBox='0 0 " + ansicht.w + " " + ansicht.h + "' role='img' aria-label='" + esc(net.titel) + "'></svg></div>" +
+    (ansicht.w >= 560 ? "<p class='klein nur-schmal'>Breiter Schaltplan: seitlich verschieben.</p>" : "") +
+    "<div class='lab-svg-wrap" + (ansicht.w >= 560 ? " breit" : "") + "'><svg class='lab-svg' viewBox='0 0 " + ansicht.w + " " + ansicht.h + "'" +
+    (ansicht.w >= 560 ? " style='min-width:" + Math.round(ansicht.w * 0.9) + "px'" : "") + " role='img' aria-label='" + esc(net.titel) + "'></svg></div>" +
     "<div class='lab-legende'><span><i class='pkt pkt-allg'></i>Strom</span>" +
       (es.some(function (e) { return e.kreis; }) ? "<span><i class='pkt pkt-steuer'></i>Steuerstrom</span><span><i class='pkt pkt-last'></i>Laststrom</span>" : "") +
       "<span class='richtung-text'></span><span>Tempo wächst mit der Stromstärke (logarithmisch).</span>" +
@@ -7345,7 +7356,7 @@ function ZeitLabor(art) {
       diagrammHost("zl-b", 440, 170, rc ? "Strom über der Zeit" : "Spannung an der Spule über der Zeit") +
       "<div class='lab-leiste'><label class='feld'>Zeit nach dem Schalten: <b data-anz='t'></b><input type='range' data-zl='t' min='0' max='500' step='1' value='0'></label>" +
       "<button type='button' class='btn sekundaer' data-zl='play'>Abspielen</button></div>" +
-      "<table class='tab zl-tab'><tbody></tbody></table>" +
+      "<div class='tab-wrap'><table class='tab zl-tab'><tbody></tbody></table></div>" +
       "<p class='klein'>Rechenbeispiel: " + K.zahl(U) + " V Gleichspannung, Schalter schließt bei t = 0" + (rc ? "" : " (Spule ohne eigenen Widerstand gerechnet, R ist der gesamte Kreiswiderstand)") +
       ". Kennzahlen aus den Fachwerten: " + (rc ? esc(F.kondensator.tau.text) + "; nach 1 τ etwa " + fv("kondensator.laden1") + ", nach 5 τ " + fv("kondensator.laden5") : esc(F.spule.tau.text) + "; nach 1 τ etwa " + fv("spule.ein1") + " des Endstroms") + ".</p></div>";
     host.innerHTML = h;
@@ -7750,6 +7761,7 @@ function prozText(v) { return (v < -1e-9 ? "−" : "") + K.zahl(Math.abs(v), 1) 
 /* ---------- Blinker: Zeitdiagramm aller Blinkleuchten ---------- */
 var BL_REIHEN = [["VL", "vorne links"], ["HL", "hinten links"], ["VR", "vorne rechts"], ["HR", "hinten rechts"], ["K", "Kontrollleuchte"]];
 var BL_DAUER = 4;   // s  dargestellter Zeitraum nach dem Einschalten
+function sek(x) { return K.zahl(x, 2).replace(/,?0+$/, "") + " s"; }
 function BlinkerLabor(host, opt) {
   opt = opt || {};
   var fall = opt.fall || null, verdeckt = !!fall, LM = K.LICHT_MODELL;
@@ -7761,7 +7773,7 @@ function BlinkerLabor(host, opt) {
     "<label class='feld'>Zeit bis zum ersten Aufleuchten: <b data-anz='verzug'></b><input type='range' data-bl='verzug' min='0' max='1.5' step='0.05' value='" + st.verzug + "'></label></div>" +
     "<div class='lab-leiste'><button type='button' class='btn sekundaer' data-bl='ausfall'></button><button type='button' class='btn sekundaer' data-bl='versatz'></button></div>";
   else h += "<p class='klein'>Eingeschaltet zur Zeit 0 s: " + (st.seite === "warn" ? "Warnblinklicht" : "Blinker " + st.seite) + ". Rasterlinien alle 0,1 s.</p>";
-  h += diagrammHost("bl-diagramm", 520, 230, "Zeitdiagramm der Blinkleuchten") + "<div class='bl-befund' aria-live='polite'></div>" +
+  h += diagrammHost("bl-diagramm", 520, 230, "Zeitdiagramm der Blinkleuchten") + "<div class='sr-nur bl-text'></div><div class='bl-befund' aria-live='polite'></div>" +
     "<p class='klein'>Rechenmodell: Hellphase = halbe Periode, Werte sind Rechenbeispiele. Vorgaben nach UN-Regelung Nr. 48 Abs. 6.5.7–6.5.9.</p></div>";
   host.innerHTML = h;
   function reihen() {
@@ -7771,12 +7783,12 @@ function BlinkerLabor(host, opt) {
     if (st.ausfall) p = st.periode / LM.ausfallFaktor;
     BL_REIHEN.forEach(function (x) {
       var id = x[0], an = id === "K" ? true : (id.charAt(1) === "L" ? links : rechts);
-      r[id] = an && dunkel.indexOf(id) < 0 ? { periode: p, verzug: st.verzug + (st.versatz[id] || 0) } : null;
+      r[id] = !an ? "aus" : dunkel.indexOf(id) >= 0 ? "dunkel" : { periode: p, verzug: st.verzug + (st.versatz[id] || 0) };
     });
     return r;
   }
   function zeichnen() {
-    var R = reihen(), w = 520, x0 = 104, x1 = w - 12, yT = 16, dy = 36, s = [];
+    var R = reihen(), w = 520, x0 = 104, x1 = w - 22, yT = 16, dy = 36, s = [], txt = [];
     var X = function (t) { return x0 + (x1 - x0) * t / BL_DAUER; };
     for (var k = 0; k <= BL_DAUER * 10; k++) {
       var t = k / 10, stark = k % 5 === 0;
@@ -7786,26 +7798,33 @@ function BlinkerLabor(host, opt) {
     BL_REIHEN.forEach(function (x, i) {
       var y = yT + dy * i + dy - 8, c = R[x[0]];
       s.push("<text class='lbl' x='4' y='" + (y - 6) + "'>" + esc(x[1]) + "</text><line class='gen-achse' x1='" + x0 + "' y1='" + y + "' x2='" + x1 + "' y2='" + y + "'/>");
-      if (!c) { s.push("<text class='lbl' x='" + (x0 + 6) + "' y='" + (y - 6) + "'>dunkel</text>"); return; }
+      if (typeof c === "string") {
+        var was = c === "aus" ? "aus (Seite nicht eingeschaltet)" : "bleibt dunkel";
+        s.push("<text class='lbl' x='" + (x0 + 6) + "' y='" + (y - 6) + "'>" + was + "</text>"); txt.push(x[1] + ": " + was); return;
+      }
+      var hell = [];
       for (var t0 = c.verzug; t0 < BL_DAUER - 1e-9; t0 += c.periode) {
         var t1 = Math.min(t0 + LM.hellAnteil * c.periode, BL_DAUER);
         s.push("<rect class='bl-hell' x='" + X(t0).toFixed(1) + "' y='" + (y - 20) + "' width='" + (X(t1) - X(t0)).toFixed(1) + "' height='20'/>");
+        hell.push(sek(t0) + " bis " + sek(t1));
       }
+      txt.push(x[1] + ": hell von " + hell.join(", "));
     });
     $(".bl-diagramm", host).innerHTML = s.join("");
-    var aP = $("[data-anz='periode']", host); if (aP) aP.textContent = zeitText(st.periode);
-    var aV = $("[data-anz='verzug']", host); if (aV) aV.textContent = zeitText(st.verzug);
+    $(".bl-text", host).innerHTML = "<p>Zeitdiagramm als Text (Zeit ab Einschalten):</p><ul>" + txt.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+    var aP = $("[data-anz='periode']", host); if (aP) aP.textContent = sek(st.periode);
+    var aV = $("[data-anz='verzug']", host); if (aV) aV.textContent = sek(st.verzug);
     var bA = $("[data-bl='ausfall']", host);
     if (bA) { bA.textContent = st.ausfall ? "Hintere Leuchte wieder in Ordnung" : "Hintere Leuchte ausfallen lassen"; bA.disabled = st.seite === "warn"; }
     var bV = $("[data-bl='versatz']", host); if (bV) bV.textContent = st.versatz.HL ? "Hinten links wieder synchron" : "Hinten links versetzt anklemmen (Fehler)";
     segSetzen(host, "bls", st.seite);
     if (verdeckt) { $(".bl-befund", host).innerHTML = "<p>Lies Periode und Ansprechzeiten selbst aus dem Diagramm ab und vergleiche mit der Vorschrift.</p>"; return; }
     var ref = R.K, b = K.blinkBewertung(ref.periode, ref.verzug, K.blinkErstesAus(ref)), FL = F.licht, t = [];
-    var asyn = Object.keys(R).some(function (id) { return id !== "K" && R[id] && (R[id].verzug !== ref.verzug || R[id].periode !== ref.periode); });
-    t.push("<ul><li class='" + (b.frequenzOk ? "gut" : st.ausfall || st.dunkel.length ? "" : "schlecht") + "'>Periode " + zeitText(ref.periode) + " → " + K.zahl(b.proMin, 0) + " Perioden pro Minute (zulässig: " + esc(FL.blinkFrequenz.text) + ")" +
+    var asyn = Object.keys(R).some(function (id) { return id !== "K" && typeof R[id] === "object" && (R[id].verzug !== ref.verzug || R[id].periode !== ref.periode); });
+    t.push("<ul><li class='" + (b.frequenzOk ? "gut" : st.ausfall || st.dunkel.length ? "" : "schlecht") + "'>Periode " + sek(ref.periode) + " → " + K.zahl(b.proMin, 0) + " Perioden pro Minute (zulässig: " + esc(FL.blinkFrequenz.text) + ")" +
       (!b.frequenzOk && (st.ausfall || st.dunkel.length) ? " – bei Ausfall einer Leuchte darf die Frequenz abweichen (" + esc(FL.blinkAusfall.t) + ")" : "") + "</li>" +
-      "<li class='" + (b.einOk ? "gut" : "schlecht") + "'>Erstes Aufleuchten nach " + zeitText(ref.verzug) + " (höchstens " + K.zahl(FL.blinkZeiten.ein) + " s)</li>" +
-      "<li class='" + (b.ausOk ? "gut" : "schlecht") + "'>Erstes Erlöschen nach " + zeitText(K.blinkErstesAus(ref)) + " (höchstens " + K.zahl(FL.blinkZeiten.aus) + " s)</li>" +
+      "<li class='" + (b.einOk ? "gut" : "schlecht") + "'>Erstes Aufleuchten nach " + sek(ref.verzug) + " (höchstens " + K.zahl(FL.blinkZeiten.ein) + " s)</li>" +
+      "<li class='" + (b.ausOk ? "gut" : "schlecht") + "'>Erstes Erlöschen nach " + sek(K.blinkErstesAus(ref)) + " (höchstens " + K.zahl(FL.blinkZeiten.aus) + " s)</li>" +
       (asyn ? "<li class='schlecht'>Die Leuchten einer Seite blinken nicht synchron – unzulässig (" + esc(FL.blinkSynchron.t) + ").</li>" : "") +
       (st.ausfall || st.dunkel.length ? "<li>Eine Leuchte ist dunkel. Die Funktionskontrolle zeigt das an – hier durch doppelte Frequenz, eine häufige Ausführung (Sekundärquelle HELLA). " + esc(FL.ausfallVerdopplung.n) + "</li>" : "") +
       (st.seite === "warn" ? "<li>" + esc(FL.warnblink.text) + ".</li>" : "") + "</ul>");
@@ -7838,11 +7857,14 @@ function ScheinwerferLabor(host, opt) {
     "<div class='lab-leiste sw-var'><span class='klein'>Wertepaar des Herstellers (nur 0,8 m bis 1,0 m):</span>" + segKnopf("swv", [[0, "−0,5 … −2,5 %"], [1, "−1,0 … −3,0 %"]], 0) + "</div>";
   else h += "<p class='klein'>Anbauhöhe h = " + K.zahl(st.h, 2) + " m · Einstellwand in " + A + " m Abstand · Absenkung der Hell-Dunkel-Grenze " + st.cm + " cm</p>";
   h += diagrammHost("sw-seite", 520, 200, "Seitenansicht Scheinwerfer und Einstellwand") + diagrammHost("sw-skala", 520, 110, "Neigungsskala mit Grenzwerten") +
-    "<div class='sw-befund' aria-live='polite'></div><p class='klein'>Seitenansicht nicht maßstäblich, die Absenkung ist " + SW_UEBERHOEHUNG + "-fach überhöht. Geometrie: 1 cm Absenkung je 1 m Abstand entspricht 1 % Neigung (Rechenbeispiel). Grenzwerte: UN-Regelung Nr. 48 Abs. 6.2.6.1.</p></div>";
+    "<div class='sw-befund' aria-live='polite'></div><p class='klein'>Seitenansicht nicht maßstäblich, <span data-anz='ueb'></span>. Geometrie: 1 cm Absenkung je 1 m Abstand entspricht 1 % Neigung (Rechenbeispiel). Grenzwerte: UN-Regelung Nr. 48 Abs. 6.2.6.1.</p></div>";
   host.innerHTML = h;
   function zeichnen() {
     var p = K.neigungAusAbsenkung(st.cm, A), bw = K.neigungBewertung(st.h, p, st.variante), s = [];
-    var yB = 180, k = 100, xS = 60, xW = 480, yS = yB - st.h * k - 6, yHD = yS + st.cm / 100 * k * SW_UEBERHOEHUNG;
+    var yB = 180, k = 100, xS = 60, xW = 480, yS = yB - st.h * k - 6;
+    var ueb = st.cm > 0 ? Math.min(SW_UEBERHOEHUNG, Math.floor((yB - 14 - yS) / (st.cm / 100 * k) * 10) / 10) : SW_UEBERHOEHUNG;
+    var yHD = yS + st.cm / 100 * k * ueb;
+    var aU = $("[data-anz='ueb']", host); if (aU) aU.textContent = ueb > 1 ? "die Absenkung ist " + K.zahl(ueb, 1).replace(/,0$/, "") + "-fach überhöht" : ueb === 1 ? "die Absenkung ist nicht überhöht" : "die Absenkung ist gestaucht";
     s.push("<line class='gen-achse' x1='10' y1='" + yB + "' x2='510' y2='" + yB + "'/><rect class='sg-box' x='" + xW + "' y='20' width='14' height='" + (yB - 20) + "'/>" +
       "<text class='lbl' x='" + (xW - 4) + "' y='14' text-anchor='end'>Einstellwand</text>" +
       "<rect class='sw-lampe' x='" + (xS - 22) + "' y='" + (yS - 6) + "' width='22' height='12' rx='3'/><line class='gen-raster' x1='" + (xS - 30) + "' y1='" + (yS + 6) + "' x2='" + (xS - 30) + "' y2='" + yB + "'/>" +
@@ -7866,8 +7888,12 @@ function ScheinwerferLabor(host, opt) {
     var vz = $(".sw-var", host); if (vz) vz.hidden = bw.bereich.varianten.length < 2;
     segSetzen(host, "swv", st.variante);
     if (verdeckt) { $(".sw-befund", host).innerHTML = "<p>Rechne die Absenkung in die Neigung um und vergleiche mit den Werten für diese Anbauhöhe.</p>"; return; }
-    var urteil = { grund: ["gut", "im Bereich der Grundeinstellung"], grenz: ["", "innerhalb der Grenzwerte, aber außerhalb der Grundeinstellung"], zuHoch: ["schlecht", "zu hoch – blendet"], zuTief: ["schlecht", "zu tief"] }[bw.urteil];
-    $(".sw-befund", host).innerHTML = "<p>Neigung: −" + st.cm + " cm / " + A + " m = <b>" + prozText(p) + "</b> → <span class='" + urteil[0] + "'>" + urteil[1] + "</span></p>" +
+    var URT = { grund: ["gut", "im Bereich der Grundeinstellung"], grenz: ["", "innerhalb der Grenzwerte, aber außerhalb der Grundeinstellung"], zuHoch: ["schlecht", "zu hoch – blendet"], zuTief: ["schlecht", "zu tief"] };
+    var urteilHTML = function (u) { return "<span class='" + URT[u][0] + "'>" + URT[u][1] + "</span>"; };
+    var zwei = fall && bw.bereich.varianten.length > 1;
+    $(".sw-befund", host).innerHTML = "<p>Neigung: −" + st.cm + " cm / " + A + " m = <b>" + prozText(p) + "</b> → " +
+      (zwei ? "Wertepaar −0,5 … −2,5 %: " + urteilHTML(K.neigungBewertung(st.h, p, 0).urteil) + "; Wertepaar −1,0 … −3,0 %: " + urteilHTML(K.neigungBewertung(st.h, p, 1).urteil) + ". Welches gilt, steht am Fahrzeug."
+            : urteilHTML(bw.urteil)) + "</p>" +
       "<p class='klein'>" + esc(bw.bereich.id) + ": " + esc(bw.bereich.text) + "." + (bw.bereich.n ? " " + esc(bw.bereich.n) : "") +
       " Breiter Balken: Grenzwerte, schmaler Balken: Grundeinstellung. " + esc(F.licht.ausgangsneigung.text) + ".</p>";
   }
@@ -7919,7 +7945,7 @@ function AnhaengerLabor(host, opt) {
     PINS.forEach(function (pi, i) {
       var reihe = i < 7 ? 0 : 1, sp = reihe ? i - 7 : i, x = reihe ? 100 + sp * 64 : 68 + sp * 64, y = reihe ? 118 : 58;
       s.push("<g class='an-pin klickbar" + (st.pin === pi.pin ? " gewaehlt" : "") + "' data-pin='" + pi.pin + "' role='button' tabindex='0' aria-label='Pin " + pi.pin + ": " + esc(pi.text) + "'>" +
-        "<circle class='an-kontakt an-" + pi.art + "' cx='" + x + "' cy='" + y + "' r='17'/><text class='lbl' x='" + x + "' y='" + (y + 5) + "' text-anchor='middle'>" + pi.pin + "</text></g>");
+        "<circle class='an-kontakt an-" + pi.art + "' cx='" + x + "' cy='" + y + "' r='24'/><text class='lbl' x='" + x + "' y='" + (y + 5) + "' text-anchor='middle'>" + pi.pin + "</text></g>");
     });
     $(".an-dose", host).innerHTML = s.join("");
     segSetzen(host, "anb", st.bezug);
@@ -7931,7 +7957,10 @@ function AnhaengerLabor(host, opt) {
     $(".an-anzeige", host).innerHTML = st.pin ? "<b>Pin " + st.pin + "</b> (" + esc(PINS[st.pin - 1].text) + ") " + esc(messwert(st.pin)) : "Noch nicht gemessen.";
     $(".an-log", host).innerHTML = st.log.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
   }
-  function messen(p) { st.pin = p; st.log.push("Pin " + p + " " + messwert(p)); if (st.log.length > 12) st.log.shift(); zeichnen(); }
+  function messen(p) {
+    st.pin = p; st.log.push("Pin " + p + " " + messwert(p)); if (st.log.length > 12) st.log.shift(); zeichnen();
+    var g = $("[data-pin='" + p + "']", host); if (g && g.focus) g.focus(); // zeichnen() ersetzt die Pins; Tastaturfokus erhalten
+  }
   host.addEventListener("click", function (ev) {
     var g = ev.target.closest("[data-pin]"); if (g) { messen(+g.dataset.pin); return; }
     var b = ev.target.closest("[data-anb]"); if (b) { st.bezug = b.dataset.anb; zeichnen(); }

@@ -20,7 +20,7 @@ Cloudflare Pages ausgeliefert. Die Oberfläche ist deutsch.
 | Grundlagen | LED und Z-Diode | LED-Vorwiderstand mit E12-Normwert, verpolte LED; Z-Dioden-Stabilisierung mit Kennlinie U_A(U_E) | 4 |
 | Grundlagen | Kondensator und RC-Glied | Lade-/Entladekurve mit Zeitkonstante, Cursor und Abspielen | 4 |
 | Grundlagen | Spule und Induktion | Einschaltstrom, Spulenspannung und Energie mit Zeitkonstante | 4 |
-| Grundlagen | Transistor und MOSFET als Schalter | Low-Side-Schalter mit NPN (Basisstrom, Übersteuerung) oder MOSFET (U_GS, RDS(on)), Verlustleistung | 5 |
+| Grundlagen | Transistor und MOSFET als Schalter | Low-Side-Schalter mit NPN (Basisstrom, Übersteuerung) oder N-Kanal-MOSFET (U_GS, RDS(on)); High-Side-Schalter mit PNP oder P-Kanal-MOSFET über Pegelwandler; Verlustleistung | 9 |
 | Grundlagen | Oszilloskop-Grundlagen | virtuelles Oszilloskop: V/div, s/div, Triggerpegel und -flanke, AC/DC, Tastkopf 1:1/10:1, Auswertung | 4 |
 | Sensoren und Aktoren | Sensoren (NTC, Induktivgeber, Hallgeber, Lambdasonde) | Kennlinien, Geberrad 60 − 2 mit Oszillogramm | 4 (Signal deuten) |
 | Sensoren und Aktoren | Aktoren mit PWM | Tastverhältnis, Messpunkt masse-/plusseitig, Multimeter-Mittelwert | 3 (Signal deuten) |
@@ -207,6 +207,12 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - **Transistor/MOSFET**: Low-Side-Schalter an 12 V. NPN mit B = 100, U_CE(sat) = 0,2 V (Modellannahmen) und U_BE = 0,7 V;
   sperrt / durchgeschaltet / nicht voll durchgeschaltet (linear, I_C = B · I_B). MOSFET mit RDS(on) 3,1 mΩ bei 5 V und
   2,2 mΩ bei 10 V (Beispiel aus der Quelle), andere U_GS werden nicht modelliert. Übersteuerungsfaktor 5 bis 10 (ELV).
+  High-Side: PNP mit denselben Modellannahmen; der Basisstrom fließt vom Emitter (12 V) über R_B zum Ansteuerpotenzial
+  (0 V Pegelwandler ein, 12 V aus, 5 V direkt = Fehlerfall: U_BE bleibt −0,7 V, der PNP sperrt nicht). P-Kanal-MOSFET:
+  U_GS = U_Gate − 12 V; −12 V leitet mit RDS(on) 10 mΩ (Rechenbeispiel, kein Herstellerwert), 0 V sperrt, −7 V (5 V am
+  Gate) ist „nicht abgeschaltet“ ohne Zahlen, weil typabhängig. Quellen: ELV (High-Side mit Pegelwandler), TI SLPA021
+  (Gate auf GND = ein, auf VIN = aus, max. U_GS prüfen), mikrocontroller.net. Strom durch Basis–Emitter- bzw.
+  Gate–Source-Widerstand vernachlässigt.
 - **LED/Z-Diode**: R_V = (U − U_F) / I_F, aufgerundet auf die E12-Reihe (IEC 60063), damit der Strom nicht über dem Sollwert
   liegt. Flussspannungen als Richtwerte (mikrocontroller.net). Z-Diode ideal (genau U_Z, sobald Strom fließt);
   I_Z,min und differenzieller Widerstand sind nicht modelliert.

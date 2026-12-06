@@ -358,6 +358,11 @@ var Q = {
   btuE02: "BTU Cottbus-Senftenberg, Praktikum E02 Kondensator und Spule im Gleichstromkreis (Entladen U(t) = U0 · e^(−t/τ); nach τ beim Abschalten auf den e-ten Teil, beim Einschalten (1 − 1/e) des Endwerts): https://www-docs.b-tu.de/ag-experimentalphysik/public/versuchsanleitungen/E02-Kondensator-und-Spule-im-Gleichstromkreis.pdf",
   spuleEnergie: "Wikibooks, Ing: GdE: Die Spule als Energiespeicher (W = L · I² / 2): https://de.wikibooks.org/wiki/Ing:_GdE:_Die_Spule_als_Energiespeicher",
   basisR: "mikrocontroller.net, Artikel Basiswiderstand (Transistor als Schalter, R_B = (U − U_BE) / I_B): https://www.mikrocontroller.net/articles/Basiswiderstand ; ELV, Transistor als Schalter (I_B = ü · I_C / hFE, ü in der Regel 5 bis 10, U_BE ca. 0,7 V; MOSFET schaltet sicher durch, wenn die minimale U_GS überschritten ist): https://media.elv.com/file/254715_pad_pro_exsb_anwendungen_teil10.pdf",
+  highSide: "ELV, Transistor als Schalter (High-Side-Schalter: Verbraucher mit einer Seite gegen Masse, der Schalttransistor schaltet die Versorgungsspannung zu; ein zusätzlicher Transistor, mit positiver Spannung angesteuert, schaltet die Basis des Schalttransistors nach Masse; Varianten für BJT und MOSFET): https://media.elv.com/file/254715_pad_pro_exsb_anwendungen_teil10.pdf",
+  pnp: "Studyflix, PNP-Transistor (Kollektorstrom vom Emitter zum Kollektor, Basisstrom gegenüber NPN umgekehrt): https://studyflix.de/elektrotechnik/pnp-transistor-2483 ; StudySmarter, PNP- und NPN-Transistoren (PNP leitet, wenn die Basis negativ gegenüber dem Emitter ist): https://www.studysmarter.de/studium/ingenieurwissenschaften/elektrotechnik/pnp-und-npn-transistoren/",
+  pkanal: "Texas Instruments SLPA021 (P-Kanal-FETs vorwiegend als High-Side-Schalter; einschalten: Gate nach GND ziehen, ausschalten: Gate auf VIN ziehen; VIN ≤ abs. max. VGS laut Datenblatt prüfen): https://www.ti.com/document-viewer/lit/html/SLPA021/GUID-8FE888D4-E37A-4357-8ADE-DC53ECF26B2C ; Renesas AN1263 (P-MOSFET: VGS muss zum Abschalten nahe 0 V kommen; nur über Suchauszug eingesehen): https://renesas.com/en/document/apn/an1263-expanding-voltage-range-hip1020-fet-driver",
+  pegel: "mikrocontroller.net, Forum Basiswiderstand bei einem PNP (Emitterspannung nicht ohne Weiteres höher als die Ausgangsspannung des treibenden ICs; für höhere Spannung einen zweiten Transistor davorschalten; Pull-up zur Basis): https://www.mikrocontroller.net/topic/108949",
+  gsWiderstand: "Texas Instruments SLPA021, Abschnitt 6 Use a Gate-to-source Resistor (10 kΩ bis 1 MΩ zwischen Gate und Source halten den FET bei offenem Gate aus; Beispiel mit N-Kanal): https://www.ti.com/document-viewer/lit/html/SLPA021/GUID-F102D213-96CA-44CC-8EDE-1B1B99C1D768 ; mikrocontroller.net, Forum Basiswiderstand bei einem PNP (Pull-up zwischen Emitter und Basis): https://www.mikrocontroller.net/topic/108949",
   mosfet: "Digi-Key, MOSFETs Target the Major Efficiency Losses in DC/DC Converters (Low-/High-Side, Durchlassverluste wachsen mit dem Quadrat des Stroms): https://www.digikey.de/de/articles/mosfets-target-the-major-efficiency-losses-in-dcdc-converters ; Diodes Inc., MOSFET selection for 48 V automotive systems (RDS(on)): https://www.diodes.com/design/support/technical-articles/optimizing-mosfet-selection-for-48v-automotive-systems-why-rdson-still-leads ; mikrocontroller.net, Auslegung MOS-FET-Endstufe (P = I² · RDS(on) · Tastgrad): https://www.mikrocontroller.net/attachment/160511/Auslegung.pdf ; US 9570985, Intelligent gate drive voltage generator (Beispiel RDS(on) 3,1 mΩ bei U_GS 5 V, 2,2 mΩ bei 10 V): https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9570985",
   ledMc: "mikrocontroller.net, Artikel LED (Tabelle Flussspannung je Farbe, Vorwiderstand R_V = (U − U_LED) / I_LED, Standard-LED 20 mA): https://www.mikrocontroller.net/articles/LED",
   zdiode: "HTW Dresden, Laborversuch ET 03 Nichtlineare Widerstände (Sperrkennlinie der Z-Diode, I_Z,min, I_Z,max = P_Z,max / U_Z, Vorwiderstand R_V = (U − U_a) / (I_Z + I_a)): https://www.htw-dresden.de/fileadmin/HTW/Fakultaeten/Elektrotechnik/Dokumente/Labore/Grundlagen_Elektrotechnik/ET_03_nichtlineare_Widerstaende_20190320.pdf",
@@ -827,7 +832,17 @@ var FACTS = deepFreeze({
     rdsUgs:   { text: "RDS(on) hängt von U_GS ab und steht im Datenblatt (Beispiel: 3,1 mΩ bei 5 V, 2,2 mΩ bei 10 V)", t: "Einschaltwiderstand RDS(on)", s: "sekundaer", q: Q.mosfet, n: "Beispielwerte aus einer Patentschrift (nur über Suchauszug eingesehen); maßgeblich ist das Datenblatt des Bauteils." },
     verlust:  { text: "P = I² · RDS(on), bei PWM zusätzlich mal Tastgrad", t: "Durchlassverlust des MOSFET", s: "belegt", q: Q.mosfet,
                 n: "Die Verluste wachsen mit dem Quadrat des Stroms." },
-    lowHigh:  { text: "Low-Side: Schalter zwischen Verbraucher und Masse; High-Side: Schalter zwischen Plus und Verbraucher", t: "Low-Side- und High-Side-Schalter", s: "sekundaer", q: Q.mosfet }
+    lowHigh:  { text: "Low-Side: Schalter zwischen Verbraucher und Masse; High-Side: Schalter zwischen Plus und Verbraucher", t: "Low-Side- und High-Side-Schalter", s: "sekundaer", q: Q.mosfet },
+    /* PNP und P-Kanal als High-Side-Schalter (Nachtrag zu Paket 8) */
+    highSide: { text: "Der Verbraucher liegt mit einer Seite an Masse, der Schalttransistor schaltet die Versorgungsspannung zu. Ein zusätzlicher Transistor, der mit positiver Spannung angesteuert wird, zieht die Basis bzw. das Gate des Schalttransistors nach Masse", t: "High-Side-Schalter mit PNP oder P-Kanal-MOSFET", s: "belegt", q: Q.highSide },
+    pnp:      { text: "Der Emitter liegt an Plus. Der PNP-Transistor leitet, wenn die Basis negativer ist als der Emitter (um etwa U_BE); der Basisstrom fließt dann aus der Basis heraus, der Kollektorstrom vom Emitter zum Kollektor", t: "PNP-Transistor", s: "sekundaer", q: Q.pnp,
+                n: "Lernportale (über Suchauszug eingesehen); das Vorzeichen folgt aus der Bauart (umgekehrte Polung gegenüber NPN). Liegt die Basis auf Emitterpotenzial, fließt kein Basisstrom." },
+    pmos:     { text: "Die Source liegt an Plus. Wird das Gate nach Masse gezogen, ist U_GS negativ und der P-Kanal-MOSFET leitet; wird das Gate auf Plus (Source-Potenzial) gezogen, ist U_GS ≈ 0 V und er sperrt", t: "P-Kanal-MOSFET", s: "belegt", q: Q.pkanal },
+    pmosUgsMax: { text: "Wird das Gate ganz nach Masse gezogen, liegt die volle Versorgungsspannung als U_GS an. Sie darf die maximale U_GS laut Datenblatt nicht überschreiten", t: "P-Kanal: maximale U_GS prüfen", s: "belegt", q: Q.pkanal },
+    pegel:    { text: "Bei 12 V Versorgung kann ein 5-V-Steuersignal einen PNP bzw. P-Kanal-MOSFET an Plus nicht abschalten: Basis bzw. Gate bleiben 7 V unter dem Emitter bzw. der Source. Deshalb zieht ein zusätzlicher Transistor (Pegelwandler, z. B. NPN), angesteuert mit positiver Spannung, die Basis bzw. das Gate nach Masse", t: "Ansteuerung aus 5 V bei 12 V Bordnetz", s: "sekundaer", q: Q.highSide + " ; " + Q.pkanal + " ; " + Q.pegel,
+                n: "Die 7 V ergeben sich aus 12 V − 5 V; zum Abschalten muss U_BE bzw. U_GS nahe 0 V kommen." },
+    pullup:   { text: "Ein Widerstand zwischen Gate und Source hält den MOSFET bei offenem Gate sicher aus; beim PNP übernimmt ein Widerstand zwischen Emitter und Basis (Pull-up) diese Aufgabe", t: "Widerstand Gate–Source bzw. Basis–Emitter", s: "sekundaer", q: Q.gsWiderstand,
+                n: "TI nennt 10 kΩ bis 1 MΩ (Beispiel mit N-Kanal-MOSFET). Im Rechenmodell wird der Strom durch diesen Widerstand vernachlässigt." }
   },
 
   /* Paket 8: LED und Z-Diode */
@@ -2481,7 +2496,7 @@ function rlEin(U, R, L, t) {
 /* Transistor- und MOSFET-Schalter. Rechenbeispiele: Bordnetz 12 V, U_CE(sat) 0,2 V
    und Stromverstärkung B = 100 sind KEINE Fachwerte, sondern Annahmen für das Modell
    (reale Werte stehen im Datenblatt des Bauteils). RDS(on) aus dem Beispiel in Q.mosfet. */
-var GL_MODELL = deepFreeze({ ub: 12, ucesat: 0.2, B: 100 });
+var GL_MODELL = deepFreeze({ ub: 12, ucesat: 0.2, B: 100, rdsP: 0.01 }); /* rdsP: RDS(on) des P-Kanal-MOSFET, Rechenbeispiel 10 mΩ, kein Herstellerwert */
 var LASTEN = deepFreeze({
   relais: { name: "Relaisspule 80 Ω", R: 80 },
   led:    { name: "Kontroll-LED mit 560 Ω", R: 560 },
@@ -2490,10 +2505,28 @@ var LASTEN = deepFreeze({
 });
 var MOSFET_BEISPIEL = deepFreeze([ { ugs: 5, rds: 0.0031 }, { ugs: 10, rds: 0.0022 } ]);
 
-/** Low-Side-Schalter (Schalter zwischen Last und Masse).
-    p: { typ: "npn"|"mosfet", Ub, Rlast, Ust, RB, B, Ube, Ucesat } bzw. { typ: "mosfet", Ub, Rlast, Ugs } */
+/** Transistor als Schalter.
+    Low-Side (Schalter zwischen Last und Masse):
+      { typ: "npn", Ub, Rlast, Ust, RB, B, Ube, Ucesat }   Ust: Steuerspannung gegen Masse
+      { typ: "mosfet", Ub, Rlast, Ugs }                     RDS(on) aus MOSFET_BEISPIEL
+    High-Side (Schalter zwischen Plus und Last, Last an Masse):
+      { typ: "pnp", Ub, Rlast, Ubasis, RB, B, Ube, Ucesat } Ubasis: Potenzial am Ende von R_B gegen Masse
+                                                            (0 V: Pegelwandler zieht nach Masse, Ub: aus)
+      { typ: "pmos", Ub, Rlast, Ug, rds }                   Ug: Gatepotenzial gegen Masse, U_GS = Ug − Ub
+    Vereinfachung: Strom durch einen Widerstand Basis–Emitter bzw. Gate–Source wird vernachlässigt.
+    Uce ist bei PNP der Betrag U_EC. */
 function transistorSchalter(p) {
   var Ub = p.Ub === undefined ? GL_MODELL.ub : p.Ub;
+  if (p.typ === "pmos") {
+    var Ugs = p.Ug - Ub, rdsP = p.rds === undefined ? GL_MODELL.rdsP : p.rds;
+    if (Ugs >= 0) return { zustand: "sperrt", seite: "high", Ugs: Ugs, Id: 0, Usd: Ub, Ulast: 0, P: 0, rds: null };
+    /* Nur U_GS = −Ub (Gate ganz auf Masse) ist mit dem Rechenbeispiel-RDS(on) modelliert. Bei
+       Zwischenwerten ist der MOSFET nicht abgeschaltet (U_GS nicht nahe 0 V, Q.pkanal); wie weit er
+       leitet, hängt vom Typ ab – daher keine Zahlen. */
+    if (p.Ug !== 0) return { zustand: "nicht abgeschaltet", seite: "high", Ugs: Ugs, Id: null, Usd: null, Ulast: null, P: null, rds: null };
+    var Idp = Ub / (p.Rlast + rdsP), Usd = Idp * rdsP;
+    return { zustand: "durchgeschaltet", seite: "high", Ugs: Ugs, Id: Idp, Usd: Usd, Ulast: Ub - Usd, P: Idp * Idp * rdsP, rds: rdsP };
+  }
   if (p.typ === "mosfet") {
     var e = MOSFET_BEISPIEL.filter(function (x) { return x.ugs === p.Ugs; })[0];
     if (!p.Ugs) return { zustand: "sperrt", Id: 0, Uds: Ub, Ulast: 0, P: 0, rds: null };
@@ -2502,9 +2535,12 @@ function transistorSchalter(p) {
     return { zustand: "durchgeschaltet", Id: Id, Uds: Uds, Ulast: Ub - Uds, P: Id * Id * e.rds, rds: e.rds };
   }
   var B = p.B || GL_MODELL.B, Ube = p.Ube === undefined ? FACTS.transistor.ube.v : p.Ube, Ucs = p.Ucesat === undefined ? GL_MODELL.ucesat : p.Ucesat;
-  var Ib = p.Ust > Ube ? (p.Ust - Ube) / p.RB : 0;
+  /* NPN: Strom von der Steuerspannung über R_B in die Basis. PNP: Strom vom Emitter (Ub) aus der
+     Basis über R_B zum niedrigeren Potenzial Ubasis; er fließt nur, wenn Ub − Ubasis > U_BE. */
+  var Uan = p.typ === "pnp" ? Ub - p.Ubasis : p.Ust;
+  var Ib = Uan > Ube ? (Uan - Ube) / p.RB : 0;
   var IcSat = (Ub - Ucs) / p.Rlast, IbMin = IcSat / B, ue = Ib / IbMin;
-  var r = { Ib: Ib, IbMin: IbMin, ue: ue, IcSat: IcSat, B: B };
+  var r = { Ib: Ib, IbMin: IbMin, ue: ue, IcSat: IcSat, B: B, seite: p.typ === "pnp" ? "high" : "low", Ube: Ib > 0 ? Ube : Math.max(0, Uan) };
   if (Ib <= 0) { r.zustand = "sperrt"; r.Ic = 0; r.Uce = Ub; }
   else if (B * Ib >= IcSat) { r.zustand = "durchgeschaltet"; r.Ic = IcSat; r.Uce = Ucs; }
   else { r.zustand = "nicht voll durchgeschaltet"; r.Ic = B * Ib; r.Uce = Ub - r.Ic * p.Rlast; }
@@ -2759,7 +2795,27 @@ var SIGNAL_FAELLE = deepFreeze({
       symptom: "Ein Magnetventil liegt mit einem Anschluss fest an Plus (über Sicherung). Das Steuergerät schaltet den anderen Anschluss nach Masse. Wie heißt diese Ansteuerung?",
       antworten: [ { id: "low", text: "Low-Side-Schalter (masseseitig)" }, { id: "high", text: "High-Side-Schalter (plusseitig)" }, { id: "bruecke", text: "H-Brücke" } ],
       loesung: "low",
-      erklaerung: "Der Schalter sitzt zwischen Verbraucher und Masse: Low-Side. Bei High-Side läge der Schalter zwischen Plus und Verbraucher, und der Verbraucher wäre fest an Masse." }
+      erklaerung: "Der Schalter sitzt zwischen Verbraucher und Masse: Low-Side. Bei High-Side läge der Schalter zwischen Plus und Verbraucher, und der Verbraucher wäre fest an Masse." },
+    { id: "tr-6", titel: "Relais fällt nicht ab (PNP)", setup: { typ: "pnp", last: "relais", Uan: 5, RB: 1000 }, fehler: null,
+      symptom: "Ein Relais (Rechenbeispiel 80 Ω) wird plusseitig über einen PNP-Transistor (B = 100) am 12-V-Bordnetz geschaltet. Nach einem Umbau hängt der Basiswiderstand (1 kΩ) direkt an einem 5-V-Ausgang. Der Ausgang steht auf 5 V (soll: aus), das Relais bleibt aber angezogen. Werte die Messung aus:",
+      antworten: [ { id: "pegel", text: "5 V reichen nicht zum Sperren – die Basis liegt 7 V unter dem Emitter; ein Pegelwandler ist nötig" }, { id: "kurz", text: "Der PNP ist durchlegiert (Kurzschluss Emitter–Kollektor)" }, { id: "relais", text: "Das Relais klemmt mechanisch" } ],
+      loesung: "pegel",
+      erklaerung: "Der Emitter liegt an 12 V, die Basis über R_B an 5 V. Es fließt ein Basisstrom von (12 V − 5 V − 0,7 V) / 1 kΩ = 6,3 mA aus der Basis, U_BE = −0,7 V: der Transistor wird eingeschaltet und arbeitet bestimmungsgemäß – falsch ist die Ansteuerung. Zum Sperren muss die Basis auf Emitterpotenzial (12 V); deshalb zieht ein NPN-Transistor als Pegelwandler die Basis nach Masse, und ein Widerstand Emitter–Basis zieht sie zum Abschalten auf Plus." },
+    { id: "tr-7", titel: "Lampe bleibt aus (P-Kanal)", setup: { typ: "pmos", last: "lampe", Uan: 12 }, fehler: null,
+      symptom: "Eine 21-W-Lampe wird plusseitig über einen P-Kanal-MOSFET geschaltet. Das Steuergerät soll sie einschalten, sie bleibt aber aus. Werte die Messung aus:",
+      antworten: [ { id: "gate", text: "Das Gate liegt auf Source-Potenzial (U_GS = 0 V) – Pegelwandler bzw. Ansteuerung prüfen" }, { id: "masse", text: "Die Lampe hat keine Masse" }, { id: "kurz", text: "Der MOSFET ist durchlegiert" } ],
+      loesung: "gate",
+      erklaerung: "U_GS = 0 V: das Gate wird nicht nach Masse gezogen, der P-Kanal-MOSFET sperrt. Zwischen Source und Drain liegen die vollen 12 V, an der Lampe 0 V. Ein durchlegierter MOSFET hätte U_SD ≈ 0 V und die Lampe wäre dauernd an. Fehlte nur die Masse der Lampe, läge bei leitendem MOSFET am Lampen-Plus die volle Spannung an." },
+    { id: "tr-8", titel: "High- oder Low-Side aus der Messung", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein Verbraucher ist ausgeschaltet. Sicherung in Ordnung, Bordnetz 12 V. Du misst gegen Fahrzeugmasse an beiden Anschlüssen des Verbrauchers 0 V. Wie wird er geschaltet?",
+      antworten: [ { id: "high", text: "High-Side – der offene Schalter liegt zwischen Plus und Verbraucher" }, { id: "low", text: "Low-Side – der offene Schalter liegt zwischen Verbraucher und Masse" }, { id: "nicht", text: "Das lässt sich so nicht unterscheiden" } ],
+      loesung: "high",
+      erklaerung: "Ohne Strom fällt am Verbraucher keine Spannung ab; beide Anschlüsse liegen auf dem Potenzial der Seite, mit der er noch verbunden ist. 0 V an beiden Anschlüssen: er hängt an Masse, der offene Schalter sitzt auf der Plusseite (High-Side). Bei Low-Side läge an beiden Anschlüssen die Bordnetzspannung." },
+    { id: "tr-9", titel: "P-Kanal: welche Datenblattangabe?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein P-Kanal-MOSFET schaltet plusseitig am 12-V-Bordnetz. Zum Einschalten zieht ein Pegelwandler das Gate ganz nach Masse. Welche Angabe im Datenblatt musst du deshalb besonders prüfen?",
+      antworten: [ { id: "ugsmax", text: "Die maximale Gate-Source-Spannung – sie muss die volle Versorgungsspannung aushalten" }, { id: "rds", text: "Nur RDS(on) – die Gate-Spannung ist beim P-Kanal unkritisch" }, { id: "ube", text: "Die Basis-Emitter-Spannung" } ],
+      loesung: "ugsmax",
+      erklaerung: "Gate auf Masse, Source auf 12 V: U_GS = −12 V. Diese Spannung muss innerhalb der maximalen U_GS des Bauteils liegen; das Datenblatt ist maßgeblich. U_BE gibt es nur beim Bipolartransistor." }
   ],
   ledzdiode: [
     { id: "ld-1", titel: "Vorwiderstand für eine Kontroll-LED", setup: { ohneLabor: true }, fehler: null,
@@ -3296,9 +3352,16 @@ var THEMEN = [
       "<li>" + esc(F.transistor.basisstrom.t) + ": " + esc(F.transistor.basisstrom.text) + "</li>" +
       "<li>" + esc(F.transistor.ue.t) + ": " + esc(F.transistor.ue.text) + "</li>" +
       "<li>" + esc(F.transistor.rb.t) + ": " + esc(F.transistor.rb.text) + " mit U_BE ≈ " + fv("transistor.ube") + "</li></ul>" +
-      "<p><b>" + esc(F.transistor.mosfet.t) + ":</b> " + esc(F.transistor.mosfet.text) + ". " + esc(F.transistor.rdsUgs.text) + ".</p>",
+      "<p><b>" + esc(F.transistor.mosfet.t) + ":</b> " + esc(F.transistor.mosfet.text) + ". " + esc(F.transistor.rdsUgs.text) + ".</p>" +
+      "<p>NPN-Transistor und N-Kanal-MOSFET schalten meist masseseitig. Für plusseitiges Schalten gibt es die umgekehrt gepolten Bauarten:</p><ul>" +
+      "<li><b>" + esc(F.transistor.pnp.t) + ":</b> " + esc(F.transistor.pnp.text) + ".</li>" +
+      "<li><b>" + esc(F.transistor.pmos.t) + ":</b> " + esc(F.transistor.pmos.text) + ".</li></ul>",
     aufbau:
       "<p><b>" + esc(F.transistor.lowHigh.t) + ":</b> " + esc(F.transistor.lowHigh.text) + ". Bei Low-Side ist der Verbraucher fest an Plus angeschlossen; das Steuergerät schaltet die Masse.</p>" +
+      "<h3>" + esc(F.transistor.highSide.t) + "</h3><p>" + esc(F.transistor.highSide.text) + ".</p>" +
+      "<p><b>" + esc(F.transistor.pegel.t) + ":</b> " + esc(F.transistor.pegel.text) + ".</p>" +
+      "<p><b>" + esc(F.transistor.pullup.t) + ":</b> " + esc(F.transistor.pullup.text) + ".</p>" +
+      "<p><b>" + esc(F.transistor.pmosUgsMax.t) + ":</b> " + esc(F.transistor.pmosUgsMax.text) + ".</p>" +
       "<h3>Rechenbeispiel Basiswiderstand</h3><p>Relais mit 150 mA, Stromverstärkung B = 100, ü = 5, Steuerspannung 5 V: I_B = 5 · 0,15 A / 100 = " + K.formatI(K.basisWiderstand(5, 0.15, 100, 5).Ib) +
       "; R_B = (5 V − " + fv("transistor.ube") + ") / " + K.formatI(K.basisWiderstand(5, 0.15, 100, 5).Ib) + " = " + K.formatR(K.basisWiderstand(5, 0.15, 100, 5).RB) + ". Beim Normwert prüfen, ob der Basisstrom noch reicht: ein kleinerer Widerstand ergibt mehr Basisstrom.</p>" +
       "<h3>" + esc(F.transistor.verlust.t) + "</h3><p>" + esc(F.transistor.verlust.text) + ". " + esc(F.transistor.verlust.n) + " <b>Rechenbeispiel:</b> 10 A bei 10 mΩ: (10 A)² · 0,01 Ω = " + K.zahl(100 * 0.01) + " W.</p>",
@@ -3306,7 +3369,9 @@ var THEMEN = [
       "<dl><dt>Basisstrom zu klein</dt><dd>Der Transistor schaltet nicht voll durch, an ihm bleibt Spannung stehen; er setzt Leistung in Wärme um und der Verbraucher bekommt zu wenig Spannung.</dd>" +
       "<dt>Keine Ansteuerung</dt><dd>U_BE bzw. U_GS ≈ 0 V: Steuersignal und Leitung zum Steuergerät prüfen, bevor die Endstufe verdächtigt wird.</dd>" +
       "<dt>Endstufe durchlegiert</dt><dd>Kurzschluss Kollektor–Emitter bzw. Drain–Source: der Verbraucher ist dauernd an, auch ohne Ansteuerung.</dd>" +
-      "<dt>Endstufe ohne Freilaufdiode</dt><dd>Beim Abschalten induktiver Verbraucher entsteht eine hohe Spannungsspitze (siehe Spule und Freilaufdiode).</dd></dl>"
+      "<dt>Endstufe ohne Freilaufdiode</dt><dd>Beim Abschalten induktiver Verbraucher entsteht eine hohe Spannungsspitze (siehe Spule und Freilaufdiode).</dd>" +
+      "<dt>PNP oder P-Kanal geht nicht aus</dt><dd>Basis bzw. Gate kommt nicht auf Plus, z. B. nur 5 V vom Steuergerät bei 12 V Bordnetz: U_BE bzw. U_GS bleiben deutlich negativ. Pegelwandler und Widerstand Basis–Emitter bzw. Gate–Source prüfen.</dd>" +
+      "<dt>Low- oder High-Side erkennen</dt><dd>Ausgeschaltet fließt kein Strom, am Verbraucher fällt nichts ab: beide Anschlüsse liegen auf dem Potenzial der festen Seite. High-Side: an beiden Anschlüssen 0 V gegen Masse; Low-Side: an beiden die Bordnetzspannung.</dd></dl>"
   },
   {
     id: "ledzdiode", titel: "LED und Z-Diode", gebiet: "Grundlagen", animation: "ledz",
@@ -5691,37 +5756,48 @@ function ZeitLabor(art) {
   };
 }
 
-/* ---------- Transistor und MOSFET als Low-Side-Schalter ---------- */
+/* ---------- Transistor und MOSFET als Low- und High-Side-Schalter ----------
+   Low-Side: NPN, N-Kanal-MOSFET (Verbraucher an Plus). High-Side: PNP, P-Kanal-MOSFET
+   (Verbraucher an Masse), angesteuert über einen Pegelwandler, der Basis bzw. Gate nach Masse zieht
+   (FACTS.transistor.highSide). „5 V direkt" zeigt den Fehler aus FACTS.transistor.pegel. */
 var TR_RB = [220, 470, 1000, 2200, 4700, 10000, 22000];
+var TR_NAMEN = { npn: { s: "U_CE", i: "I_C" }, mosfet: { s: "U_DS", i: "I_D" }, pnp: { s: "U_EC", i: "I_C" }, pmos: { s: "U_SD", i: "I_D" } };
 function TransistorLabor(host, opt) {
   opt = opt || {};
   var fall = opt.fall || null, verdeckt = !!fall, Ub = K.GL_MODELL.ub;
-  var st = { typ: "npn", last: "lampe", Ust: 5, RB: 1000, Ugs: 10 };
+  var st = { typ: "npn", last: "lampe", Ust: 5, RB: 1000, Ugs: 10, Uan: 0 };
   if (fall) Object.keys(fall.setup).forEach(function (k) { st[k] = fall.setup[k]; });
   var dis = verdeckt ? " disabled" : "";
   host.innerHTML = "<div class='labor'>" +
-    "<div class='lab-leiste'>" + segKnopf("tr", [["npn", "NPN-Transistor"], ["mosfet", "N-Kanal-MOSFET"]], st.typ) + "</div>" +
+    "<div class='lab-leiste'>" + segKnopf("tr", [["npn", "NPN"], ["mosfet", "N-Kanal-MOSFET"], ["pnp", "PNP"], ["pmos", "P-Kanal-MOSFET"]], st.typ) + "</div>" +
+    "<p class='tr-seite'></p>" +
     "<div class='lab-leiste'><label class='feld'>Verbraucher <select data-trw='last'" + dis + ">" + Object.keys(K.LASTEN).map(function (k) { return "<option value='" + k + "'" + (k === st.last ? " selected" : "") + ">" + esc(K.LASTEN[k].name) + "</option>"; }).join("") + "</select></label>" +
-    "<label class='feld tr-npn'>Basiswiderstand R_B <select data-trw='RB'" + dis + ">" + optListe(TR_RB, st.RB, K.formatR) + "</select></label></div>" +
+    "<label class='feld tr-bip'>Basiswiderstand R_B <select data-trw='RB'" + dis + ">" + optListe(TR_RB, st.RB, K.formatR) + "</select></label></div>" +
     "<div class='lab-leiste'><div class='feld tr-npn'>Steuerspannung<div>" + segKnopf("ust", [["0", "0 V (aus)"], ["5", "5 V (ein)"]], st.Ust) + "</div></div>" +
-    "<div class='feld tr-mos'>Gate-Source-Spannung<div>" + segKnopf("ugs", [["0", "0 V"], ["5", "5 V"], ["10", "10 V"]], st.Ugs) + "</div></div></div>" +
-    diagrammHost("tr-schema", 440, 240, "Low-Side-Schalter mit Verbraucher") +
+    "<div class='feld tr-mos'>Gate-Source-Spannung<div>" + segKnopf("ugs", [["0", "0 V"], ["5", "5 V"], ["10", "10 V"]], st.Ugs) + "</div></div>" +
+    "<div class='feld tr-hs'><span class='tr-hs-lbl'></span><div>" + segKnopf("uan", [["0", "Pegelwandler ein: 0 V"], ["12", "Pegelwandler aus: 12 V"], ["5", "5 V direkt"]], st.Uan) + "</div></div></div>" +
+    diagrammHost("tr-schema", 440, 240, "Transistorschalter mit Verbraucher") +
     "<h3>Messwerte</h3><table class='tab tr-mess'><tbody></tbody></table>" +
     "<h3>Auswertung</h3><div class='tr-ausw' aria-live='polite'></div>" +
-    "<p class='klein'>Rechenbeispiele: Bordnetz " + K.zahl(Ub) + " V, Stromverstärkung B = " + K.GL_MODELL.B + ", U_CE(sat) = " + K.formatU(K.GL_MODELL.ucesat) + ", U_BE = " + fv("transistor.ube") +
-    ". MOSFET: RDS(on) " + K.MOSFET_BEISPIEL.map(function (m) { return K.zahl(m.rds * 1000) + " mΩ bei " + m.ugs + " V"; }).join(", ") + " (Beispielwerte aus der Quelle; reale Werte im Datenblatt). Verbraucher als Widerstände (Rechenbeispiele), Lampe mit Warmwiderstand 12 V² / 21 W.</p></div>";
-  if (verdeckt) host.querySelectorAll("[data-tr],[data-ust],[data-ugs]").forEach(function (b) { b.disabled = true; });
-  function zeichne() {
-    var npn = st.typ === "npn", L = K.LASTEN[st.last];
-    var r = npn ? K.transistorSchalter({ typ: "npn", Rlast: L.R, Ust: st.Ust, RB: st.RB }) : K.transistorSchalter({ typ: "mosfet", Rlast: L.R, Ugs: st.Ugs });
-    host.querySelectorAll(".tr-npn").forEach(function (e) { e.hidden = !npn; });
-    host.querySelectorAll(".tr-mos").forEach(function (e) { e.hidden = npn; });
-    var I = npn ? r.Ic : r.Id, Us = npn ? r.Uce : r.Uds, an = I > 0, hell = Math.max(0, Math.min(1, r.Ulast / Ub));
-    var Ube = npn ? (st.Ust > K.FACTS.transistor.ube.v ? K.FACTS.transistor.ube.v : st.Ust) : null;
-    var s = [];
-    s.push("<text class='lbl' x='8' y='22'>+" + K.zahl(Ub) + " V</text><line class='draht' x1='50' y1='30' x2='330' y2='30'/>");
+    "<p class='klein'>Rechenbeispiele: Bordnetz " + K.zahl(Ub) + " V, Stromverstärkung B = " + K.GL_MODELL.B + ", U_CE(sat) bzw. U_EC(sat) = " + K.formatU(K.GL_MODELL.ucesat) + ", U_BE = " + fv("transistor.ube") + " (beim PNP negativ)" +
+    ". N-Kanal-MOSFET: RDS(on) " + K.MOSFET_BEISPIEL.map(function (m) { return K.zahl(m.rds * 1000) + " mΩ bei " + m.ugs + " V"; }).join(", ") + " (Beispielwerte aus der Quelle). P-Kanal-MOSFET: RDS(on) " + K.zahl(K.GL_MODELL.rdsP * 1000) + " mΩ (Rechenbeispiel, kein Herstellerwert). Reale Werte stehen im Datenblatt. " +
+    "Strom durch den Widerstand Basis–Emitter bzw. Gate–Source vernachlässigt. Verbraucher als Widerstände (Rechenbeispiele), Lampe mit Warmwiderstand 12 V² / 21 W.</p></div>";
+  if (verdeckt) host.querySelectorAll("[data-tr],[data-ust],[data-ugs],[data-uan]").forEach(function (b) { b.disabled = true; });
+
+  function rechne(L) {
+    if (st.typ === "npn") return K.transistorSchalter({ typ: "npn", Rlast: L.R, Ust: st.Ust, RB: st.RB });
+    if (st.typ === "mosfet") return K.transistorSchalter({ typ: "mosfet", Rlast: L.R, Ugs: st.Ugs });
+    if (st.typ === "pnp") return K.transistorSchalter({ typ: "pnp", Rlast: L.R, Ubasis: st.Uan, RB: st.RB });
+    return K.transistorSchalter({ typ: "pmos", Rlast: L.R, Ug: st.Uan });
+  }
+  function u(v) { return v === null ? "unbekannt (typabhängig)" : K.formatU(v); }
+  function ansteuerText() { return st.Uan === 0 ? "0 V (ein)" : st.Uan === 12 ? "12 V (aus)" : "5 V direkt"; }
+
+  /* Low-Side: Verbraucher oben, Schalter unten (wie bisher) */
+  function lowSide(s, r, an, Us, I) {
+    var npn = st.typ === "npn";
     s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='30' x2='300' y2='52'/><rect class='r-sym' x='278' y='52' width='44' height='46' rx='4'/>");
-    s.push("<circle class='tr-glow' cx='300' cy='75' r='15' style='opacity:" + (st.last === "lampe" || st.last === "led" ? hell.toFixed(2) : 0) + "'/><text class='lbl' x='330' y='70'>Verbraucher</text><text class='lbl' x='330' y='86'>U = " + esc(K.formatU(r.Ulast)) + "</text>");
+    s.push("<text class='lbl' x='330' y='70'>Verbraucher</text><text class='lbl' x='330' y='86'>U = " + esc(K.formatU(r.Ulast)) + "</text>");
     s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='98' x2='300' y2='130'/>");
     s.push("<circle class='tr-gehaeuse' cx='300' cy='155' r='25'/>");
     if (npn) {
@@ -5736,30 +5812,85 @@ function TransistorLabor(host, opt) {
       s.push("<text class='lbl' x='306' y='130'>D</text><text class='lbl' x='306' y='190'>S</text><text class='lbl' x='266' y='150'>G</text>");
       s.push("<rect class='sg-box' x='10' y='135' width='92' height='40' rx='4'/><text class='lbl' x='16' y='152'>Steuergerät</text><text class='lbl' x='16' y='168'>U_GS " + K.zahl(st.Ugs) + " V</text><line class='draht' x1='102' y1='155' x2='284' y2='155'/>");
     }
-    s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='180' x2='300' y2='212'/><line class='draht' x1='286' y1='212' x2='314' y2='212'/><line class='draht' x1='291' y1='218' x2='309' y2='218'/><line class='draht' x1='296' y1='224' x2='304' y2='224'/>");
-    s.push("<text class='kn-txt' x='334' y='150'>" + (npn ? "U_CE " : "U_DS ") + esc(Us === null ? "–" : K.formatU(Us)) + "</text><text class='kn-txt' x='334' y='168'>" + (npn ? "I_C " : "I_D ") + esc(I === null ? "–" : K.formatI(I)) + "</text>");
+    s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='180' x2='300' y2='212'/>");
+    s.push("<text class='kn-txt' x='334' y='150'>" + TR_NAMEN[st.typ].s + " " + esc(Us === null ? "–" : K.formatU(Us)) + "</text><text class='kn-txt' x='334' y='168'>" + TR_NAMEN[st.typ].i + " " + esc(I === null ? "–" : K.formatI(I)) + "</text>");
+    return 75;
+  }
+  /* High-Side: Schalter oben an Plus, Verbraucher unten an Masse */
+  function highSide(s, r, an, Us, I) {
+    var pnp = st.typ === "pnp";
+    s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='30' x2='300' y2='47'/>");
+    s.push("<circle class='tr-gehaeuse' cx='300' cy='72' r='25'/>");
+    if (pnp) {
+      s.push("<line class='draht' x1='288' y1='57' x2='288' y2='87'/><line class='draht' x1='288' y1='64' x2='300' y2='48'/><line class='draht' x1='288' y1='80' x2='300' y2='96'/><path class='tr-pfeil' d='M291.6,59.2 L299.2,54.9 L293.6,50.7 z'/>");
+      s.push("<text class='lbl' x='306' y='46'>E</text><text class='lbl' x='306' y='106'>C</text><text class='lbl' x='272' y='66'>B</text>");
+      s.push("<line class='draht' x1='288' y1='72' x2='216' y2='72'/><rect class='r-sym' x='160' y='64' width='56' height='16'/><text class='lbl' x='188' y='57' text-anchor='middle'>R_B " + esc(K.formatR(st.RB)) + "</text><line class='draht' x1='160' y1='72' x2='102' y2='72'/>");
+      s.push("<text class='kn-txt' x='120' y='104'>I_B " + esc(K.formatI(r.Ib)) + "  U_BE " + esc(K.formatU(-r.Ube)) + "</text>");
+    } else {
+      s.push("<line class='draht' x1='284' y1='59' x2='284' y2='85'/><line class='draht' x1='292' y1='57' x2='292' y2='65'/><line class='draht' x1='292' y1='68' x2='292' y2='76'/><line class='draht' x1='292' y1='79' x2='292' y2='87'/>");
+      s.push("<line class='draht' x1='292' y1='61' x2='300' y2='61'/><line class='draht' x1='300' y1='61' x2='300' y2='47'/><line class='draht' x1='292' y1='83' x2='300' y2='83'/><line class='draht' x1='300' y1='83' x2='300' y2='97'/><line class='draht' x1='292' y1='72' x2='300' y2='72'/><line class='draht' x1='300' y1='72' x2='300' y2='61'/><path class='tr-pfeil' d='M299,72 L293,68 L293,76 z'/>");
+      s.push("<text class='lbl' x='306' y='46'>S</text><text class='lbl' x='306' y='106'>D</text><text class='lbl' x='266' y='66'>G</text>");
+      s.push("<line class='draht' x1='284' y1='72' x2='102' y2='72'/>");
+      s.push("<text class='kn-txt' x='120' y='104'>U_GS " + esc(K.formatU(r.Ugs)) + "</text>");
+    }
+    s.push("<rect class='sg-box' x='10' y='52' width='92' height='40' rx='4'/><text class='lbl' x='16' y='69'>Ansteuerung</text><text class='lbl' x='16' y='85'>" + esc(ansteuerText()) + "</text>");
+    s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='97' x2='300' y2='118'/><rect class='r-sym' x='278' y='118' width='44' height='46' rx='4'/>");
+    s.push("<text class='lbl' x='330' y='136'>Verbraucher</text><text class='lbl' x='330' y='152'>U = " + esc(r.Ulast === null ? "?" : K.formatU(r.Ulast)) + "</text>");
+    s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='164' x2='300' y2='212'/>");
+    s.push("<text class='kn-txt' x='334' y='66'>" + TR_NAMEN[st.typ].s + " " + esc(Us === null ? "?" : K.formatU(Us)) + "</text><text class='kn-txt' x='334' y='84'>" + TR_NAMEN[st.typ].i + " " + esc(I === null ? "?" : K.formatI(I)) + "</text>");
+    return 141;
+  }
+
+  function zeichne() {
+    var typ = st.typ, hs = typ === "pnp" || typ === "pmos", bip = typ === "npn" || typ === "pnp", L = K.LASTEN[st.last];
+    var r = rechne(L);
+    host.querySelectorAll(".tr-npn").forEach(function (e) { e.hidden = typ !== "npn"; });
+    host.querySelectorAll(".tr-mos").forEach(function (e) { e.hidden = typ !== "mosfet"; });
+    host.querySelectorAll(".tr-bip").forEach(function (e) { e.hidden = !bip; });
+    host.querySelectorAll(".tr-hs").forEach(function (e) { e.hidden = !hs; });
+    $(".tr-hs-lbl", host).textContent = typ === "pnp" ? "Basis (über R_B) liegt auf" : "Gate liegt auf";
+    $(".tr-seite", host).innerHTML = hs ? "<b>High-Side-Schalter:</b> Schalter zwischen Plus und Verbraucher, Verbraucher an Masse." : "<b>Low-Side-Schalter:</b> Schalter zwischen Verbraucher und Masse, Verbraucher an Plus.";
+    var I = bip ? r.Ic : r.Id, Us = typ === "npn" || typ === "pnp" ? r.Uce : (typ === "mosfet" ? r.Uds : r.Usd);
+    var an = I !== 0, hell = r.Ulast === null ? 0.5 : Math.max(0, Math.min(1, r.Ulast / Ub));
+    var s = [];
+    s.push("<text class='lbl' x='8' y='22'>+" + K.zahl(Ub) + " V</text><line class='draht' x1='50' y1='30' x2='330' y2='30'/>");
+    var cy = hs ? highSide(s, r, an, Us, I) : lowSide(s, r, an, Us, I);
+    s.push("<circle class='tr-glow' cx='300' cy='" + cy + "' r='15' style='opacity:" + (st.last === "lampe" || st.last === "led" ? hell.toFixed(2) : 0) + "'/>");
+    s.push("<line class='draht' x1='286' y1='212' x2='314' y2='212'/><line class='draht' x1='291' y1='218' x2='309' y2='218'/><line class='draht' x1='296' y1='224' x2='304' y2='224'/>");
     $(".tr-schema", host).innerHTML = s.join("");
-    var m = npn ? [["U_BE", K.formatU(Ube)], ["Basisstrom I_B", K.formatI(r.Ib)], ["Kollektorstrom I_C", K.formatI(r.Ic)], ["U_CE", K.formatU(r.Uce)], ["Spannung am Verbraucher", K.formatU(r.Ulast)], ["Verlustleistung im Transistor U_CE · I_C", K.zahl(r.P, r.P < 1 ? 3 : 2) + " W"]]
-      : [["U_GS", K.formatU(st.Ugs)], ["Drainstrom I_D", I === null ? "–" : K.formatI(I)], ["U_DS", Us === null ? "–" : K.formatU(Us)], ["Spannung am Verbraucher", r.Ulast === null ? "–" : K.formatU(r.Ulast)], ["Verlustleistung I² · RDS(on)", r.P === null ? "–" : K.zahl(r.P, 3) + " W"]];
+
+    var m;
+    if (typ === "npn") m = [["U_BE", K.formatU(r.Ube)], ["Basisstrom I_B", K.formatI(r.Ib)], ["Kollektorstrom I_C", K.formatI(r.Ic)], ["U_CE", K.formatU(r.Uce)], ["Spannung am Verbraucher", K.formatU(r.Ulast)], ["Verlustleistung im Transistor U_CE · I_C", K.zahl(r.P, r.P < 1 ? 3 : 2) + " W"]];
+    else if (typ === "pnp") m = [["U_BE (Basis gegen Emitter)", K.formatU(-r.Ube)], ["Basisstrom I_B (aus der Basis)", K.formatI(r.Ib)], ["Kollektorstrom I_C", K.formatI(r.Ic)], ["U_EC", K.formatU(r.Uce)], ["Spannung am Verbraucher", K.formatU(r.Ulast)], ["Verlustleistung im Transistor U_EC · I_C", K.zahl(r.P, r.P < 1 ? 3 : 2) + " W"]];
+    else if (typ === "mosfet") m = [["U_GS", K.formatU(st.Ugs)], ["Drainstrom I_D", I === null ? "–" : K.formatI(I)], ["U_DS", Us === null ? "–" : K.formatU(Us)], ["Spannung am Verbraucher", r.Ulast === null ? "–" : K.formatU(r.Ulast)], ["Verlustleistung I² · RDS(on)", r.P === null ? "–" : K.zahl(r.P, 3) + " W"]];
+    else m = [["U_GS (Gate gegen Source)", K.formatU(r.Ugs)], ["Drainstrom I_D", I === null ? "unbekannt (typabhängig)" : K.formatI(I)], ["U_SD", u(Us)], ["Spannung am Verbraucher", u(r.Ulast)], ["Verlustleistung I² · RDS(on)", r.P === null ? "unbekannt (typabhängig)" : K.zahl(r.P, 3) + " W"]];
     $(".tr-mess tbody", host).innerHTML = m.map(function (x) { return "<tr><td>" + x[0] + "</td><td class='q-wert'><b>" + x[1] + "</b></td></tr>"; }).join("");
+
     var a;
     if (verdeckt) a = "<p>Werte die Messwerte selbst aus.</p>";
-    else if (npn) {
+    else if (bip) {
+      var pnp = typ === "pnp", Uan = pnp ? Ub - st.Uan : st.Ust;
       a = "<p>Mindestbasisstrom I_C / B = " + K.formatI(r.IcSat) + " / " + r.B + " = <b>" + K.formatI(r.IbMin) + "</b>. Tatsächlich: " + K.formatI(r.Ib) + (r.Ib > 0 ? " → Übersteuerung ü ≈ <b>" + K.zahl(r.ue, 1) + "</b>" : "") + ".</p>";
-      a += r.zustand === "sperrt" ? "<p>Kein Basisstrom: der Transistor <b>sperrt</b>, am Transistor liegt die volle Spannung.</p>"
+      a += r.zustand === "sperrt" ? (pnp ? "<p>Die Basis liegt auf Emitterpotenzial (U_BE = 0 V): kein Basisstrom, der PNP <b>sperrt</b>. Der Verbraucher hängt nur noch an Masse – an ihm liegen 0 V.</p>" : "<p>Kein Basisstrom: der Transistor <b>sperrt</b>, am Transistor liegt die volle Spannung.</p>")
         : r.zustand === "durchgeschaltet" ? "<p class='gut'>Durchgeschaltet (Sättigung).</p>" + (r.ue < 5 ? "<p>Die Übersteuerung liegt unter dem üblichen Wert (" + esc(F.transistor.ue.text) + ") – bei Exemplarstreuung von B wird es knapp.</p>" : "")
-        : "<p class='schlecht'>Nicht voll durchgeschaltet: der Basisstrom reicht nicht. Der Transistor wirkt wie ein Widerstand und setzt " + K.zahl(r.P, 1) + " W in Wärme um. R_B für ü = 5: " + K.formatR(K.basisWiderstand(st.Ust, r.IcSat, r.B, 5).RB) + ".</p>";
-    } else {
+        : "<p class='schlecht'>Nicht voll durchgeschaltet: der Basisstrom reicht nicht. Der Transistor wirkt wie ein Widerstand und setzt " + K.zahl(r.P, 1) + " W in Wärme um. R_B für ü = 5: " + K.formatR(K.basisWiderstand(Uan, r.IcSat, r.B, 5).RB) + ".</p>";
+      if (pnp && st.Uan === 5) a += "<p class='schlecht'>Das Steuergerät gibt 5 V aus, die Basis liegt damit aber 7 V unter dem Emitter (12 V − 5 V). Der PNP wird weiter angesteuert und lässt sich so <b>nicht abschalten</b>. Abhilfe: ein NPN-Transistor als Pegelwandler zieht die Basis nach Masse; ein Widerstand Emitter–Basis zieht sie zum Abschalten auf Plus.</p>";
+    } else if (typ === "mosfet") {
       a = r.zustand === "sperrt" ? "<p>U_GS = 0 V: der MOSFET <b>sperrt</b>.</p>" : "<p class='gut'>Durchgeschaltet: RDS(on) = " + K.zahl(r.rds * 1000) + " mΩ (Beispielwert bei U_GS " + st.Ugs + " V). Verlust nur " + K.zahl(r.P, 3) + " W.</p>";
+    } else {
+      a = r.zustand === "sperrt" ? "<p>Das Gate liegt auf Source-Potenzial: U_GS = 0 V, der P-Kanal-MOSFET <b>sperrt</b>. Am Verbraucher liegen 0 V.</p>"
+        : r.zustand === "durchgeschaltet" ? "<p class='gut'>Durchgeschaltet: Gate nach Masse gezogen, U_GS = " + K.formatU(r.Ugs) + ", der MOSFET leitet. RDS(on) " + K.zahl(r.rds * 1000) + " mΩ (Rechenbeispiel), Verlust " + K.zahl(r.P, 3) + " W.</p><p>" + esc(F.transistor.pmosUgsMax.text) + ".</p>"
+        : "<p class='schlecht'>U_GS = " + K.formatU(r.Ugs) + ": weit weg von 0 V – der MOSFET ist <b>nicht abgeschaltet</b>, der Verbraucher geht nicht aus. Wie weit er leitet, hängt vom Typ ab (Datenblatt), deshalb hier keine Zahlen. Abhilfe: ein NPN-Transistor als Pegelwandler zieht das Gate nach Masse; ein Widerstand Gate–Source zieht es zum Abschalten auf Plus.</p>";
     }
     $(".tr-ausw", host).innerHTML = a;
   }
   host.addEventListener("change", function (ev) { var d = ev.target.dataset.trw; if (d === "last") st.last = ev.target.value; if (d === "RB") st.RB = +ev.target.value; if (d) zeichne(); });
   host.addEventListener("click", function (ev) {
-    var b = ev.target.closest("[data-tr],[data-ust],[data-ugs]"); if (!b || b.disabled) return;
+    var b = ev.target.closest("[data-tr],[data-ust],[data-ugs],[data-uan]"); if (!b || b.disabled) return;
     if (b.dataset.tr) { st.typ = b.dataset.tr; segSetzen(host, "tr", st.typ); }
     if (b.dataset.ust) { st.Ust = +b.dataset.ust; segSetzen(host, "ust", st.Ust); }
     if (b.dataset.ugs) { st.Ugs = +b.dataset.ugs; segSetzen(host, "ugs", st.Ugs); }
+    if (b.dataset.uan) { st.Uan = +b.dataset.uan; segSetzen(host, "uan", st.Uan); }
     zeichne();
   });
   zeichne();
@@ -5988,7 +6119,7 @@ var LABOR_INTRO = {
   leitung: "Leitungswiderstand, Spannungsfall und Erwärmung berechnen; Farbcode der Flachstecksicherungen.",
   rc: "Laden und Entladen eines Kondensators über einen Widerstand – Zeitkonstante ablesen. Rechenmodell, Werte sind Rechenbeispiele.",
   rl: "Einschalten einer Spule – Stromanstieg, Spannung an der Spule und gespeicherte Energie. Rechenmodell, Werte sind Rechenbeispiele.",
-  transistor: "NPN-Transistor und MOSFET als masseseitiger Schalter: Basisstrom, Übersteuerung, Verlustleistung. Rechenmodell, Werte sind Rechenbeispiele.",
+  transistor: "NPN, PNP, N- und P-Kanal-MOSFET als Low- und High-Side-Schalter: Basisstrom, Übersteuerung, Ansteuerung über Pegelwandler, Verlustleistung. Rechenmodell, Werte sind Rechenbeispiele.",
   ledz: "LED-Vorwiderstand mit Normreihe E12 und Spannungsstabilisierung mit Z-Diode. Rechenmodell, Werte sind Rechenbeispiele.",
   oszi: "Virtuelles Oszilloskop: Ablenkkoeffizient, Zeitbasis, Trigger, Kopplung und Tastkopf einstellen und das Bild auswerten.",
   rechnen: "Rechenaufgaben mit eigener Eingabe – jede Aufgabe wird neu ausgewürfelt."

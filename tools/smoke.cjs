@@ -409,6 +409,26 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/selbst aus/.test(await txt(".tr-ausw")) && await p.$eval("[data-trw='RB']", e => e.disabled), "Transistorfall: Auswertung verdeckt, Bedienung gesperrt");
     await p.selectOption("#antwort", "ib"); await p.click("#pruefen");
     pruefe(/Richtig/.test(await txt("#rueck")) && /Nicht voll/.test(await txt(".tr-ausw")), "Transistorfall gelöst, Auswertung aufgedeckt");
+    // PNP und P-Kanal als High-Side-Schalter
+    await p.goto(base + "index.html#/thema/transistor/animation"); await p.waitForSelector(".tr-mess tr");
+    await p.click("[data-tr='pnp']"); await p.selectOption("[data-trw='RB']", "220");
+    pruefe(/High-Side/.test(await txt(".tr-seite")) && /Durchgeschaltet/.test(await txt(".tr-ausw")) && /−700 mV/.test(await txt(".tr-mess")) && /11,80 V/.test(await txt(".tr-mess")), "PNP mit Pegelwandler: durchgeschaltet, U_BE −0,7 V, 11,8 V am Verbraucher");
+    await shot("transistor-pnp.png");
+    await p.click("[data-uan='12']");
+    pruefe(/sperrt/.test(await txt(".tr-ausw")) && /0,0 mV/.test(await txt(".tr-mess")), "PNP mit Basis auf 12 V sperrt");
+    await p.click("[data-uan='5']");
+    pruefe(/nicht abschalten/.test(await txt(".tr-ausw")), "PNP mit 5 V direkt: lässt sich nicht abschalten");
+    await p.click("[data-tr='pmos']");
+    pruefe(/nicht abgeschaltet/.test(await txt(".tr-ausw")) && /−7,000 V/.test(await txt(".tr-mess")) && /unbekannt/.test(await txt(".tr-mess")) && !/undefined|NaN/.test(await txt(".labor")), "P-Kanal mit 5 V am Gate: U_GS −7 V, nicht abgeschaltet");
+    await p.click("[data-uan='0']");
+    pruefe(/Durchgeschaltet/i.test(await txt(".tr-ausw")) && /−12,00 V/.test(await txt(".tr-mess")) && /maximale U_GS/.test(await txt(".tr-ausw")), "P-Kanal mit Gate auf Masse leitet, Hinweis max. U_GS");
+    await shot("transistor-pmos.png");
+    await p.goto(base + "index.html#/fall/tr-6"); await p.waitForSelector(".tr-mess tr");
+    pruefe(/selbst aus/.test(await txt(".tr-ausw")) && await p.$eval("[data-uan='0']", e => e.disabled) && /6,3 mA/.test(await txt(".tr-mess")), "PNP-Fall: Basisstrom 6,3 mA sichtbar, Bedienung gesperrt");
+    await p.selectOption("#antwort", "pegel"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && /nicht abschalten/.test(await txt(".tr-ausw")), "PNP-Fall gelöst");
+    await p.goto(base + "index.html#/fall/tr-7"); await p.waitForSelector(".tr-mess tr");
+    pruefe(/0,0 mV/.test(await txt(".tr-mess")) && /12,00 V/.test(await txt(".tr-mess")), "P-Kanal-Fall: U_GS 0 V, U_SD 12 V");
     // LED und Z-Diode
     await p.goto(base + "index.html#/thema/ledzdiode/animation"); await p.waitForSelector(".lz-tab tr");
     pruefe(/510,0 Ω/.test(await txt(".lz-ausw")) && /560,0 Ω/.test(await txt(".lz-ausw")) && /18,2 mA/.test(await txt(".lz-ausw")), "LED rot 12 V 20 mA: 510 Ω → E12 560 Ω, 18,2 mA");
@@ -464,6 +484,12 @@ server.listen(0, "127.0.0.1", async () => {
         await p.goto(base + "index.html#/" + r); await p.waitForSelector("main h2, main .labor");
         const sw = await p.evaluate(() => document.documentElement.scrollWidth);
         pruefe(sw <= w, "Breite " + w + " px ohne Querscrollen: " + r + " (" + sw + ")");
+      }
+      await p.goto(base + "index.html#/thema/transistor/animation"); await p.waitForSelector(".tr-mess tr");
+      for (const t of ["pnp", "pmos"]) {
+        await p.click("[data-tr='" + t + "']");
+        const sw = await p.evaluate(() => document.documentElement.scrollWidth);
+        pruefe(sw <= w, "Breite " + w + " px ohne Querscrollen: Transistor " + t + " (" + sw + ")");
       }
     }
     await p.setViewportSize({ width: 400, height: 860 });

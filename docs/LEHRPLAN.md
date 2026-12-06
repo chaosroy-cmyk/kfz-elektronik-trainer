@@ -28,7 +28,7 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ geplant (Paket in Klammern)
 | Position (sinngemäß, AO) | Thema in der App | Stand |
 |---|---|---|
 | Grundkenntnisse der berufsspezifischen Elektrik und Elektronik | Grundstromkreis, Reihen-/Parallelschaltung, Diode, Relais | ✅ |
-| | Kondensator, Spule/Induktion, Transistor/MOSFET, Z-Diode/LED | ✅ (P8) |
+| | Kondensator, Spule/Induktion, Transistor/MOSFET (NPN, PNP, N- und P-Kanal, Low-/High-Side), Z-Diode/LED | ✅ (P8) |
 | Lesen von Schaltplänen und Anschlussplänen | Klemmenbezeichnungen | 🟡 |
 | | Schaltplan lesen (Symbole, Strompfade, Stromlaufplan nach Strompfaden) | ⬜ (P9, von P8 verschoben) |
 | Messen berufsspezifischer Größen mit elektrischen und elektronischen Mess- und Prüfgeräten | Multimeter in allen Netzlisten-Laboren, Oszillogramme bei Sensoren, Generator und Bussen | 🟡 |

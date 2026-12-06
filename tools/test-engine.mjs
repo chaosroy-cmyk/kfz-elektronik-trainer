@@ -925,6 +925,29 @@ test("Transistor- und MOSFET-Schalter", () => {
   const b = K.basisWiderstand(5, 0.15, 100, 5); nah(b.Ib, 0.0075); nah(b.RB, 4.3 / 0.0075);
   nah(100 * 0.01, 1); assert.equal(fall8("tr-4").loesung, "1W");
 });
+test("PNP und P-Kanal-MOSFET als High-Side-Schalter", () => {
+  const L = K.LASTEN, ube = K.FACTS.transistor.ube.v;
+  const p0 = K.transistorSchalter({ typ: "pnp", Rlast: L.relais.R, Ubasis: 0, RB: 1000 });
+  assert.equal(p0.seite, "high"); assert.equal(p0.zustand, "durchgeschaltet"); nah(p0.Ib, (12 - ube) / 1000); nah(p0.Ube, ube);
+  nah(p0.Uce, 0.2); nah(p0.Ulast, 11.8); nah(p0.Ic, 11.8 / 80);
+  const p12 = K.transistorSchalter({ typ: "pnp", Rlast: L.relais.R, Ubasis: 12, RB: 1000 });
+  assert.equal(p12.zustand, "sperrt"); assert.equal(p12.Ib, 0); assert.equal(p12.Ulast, 0); assert.equal(p12.Uce, 12); assert.equal(p12.Ube, 0);
+  const p5 = K.transistorSchalter({ typ: "pnp", Rlast: L.relais.R, Ubasis: 5, RB: 1000 });
+  assert.equal(p5.zustand, "durchgeschaltet", "5 V an der Basis schalten den PNP bei 12 V nicht ab"); nah(p5.Ib, (12 - 5 - ube) / 1000);
+  const p5l = K.transistorSchalter({ typ: "pnp", Rlast: L.lampe.R, Ubasis: 5, RB: 1000 });
+  assert.equal(p5l.zustand, "nicht voll durchgeschaltet"); assert.ok(p5l.Ulast > 0);
+  const g0 = K.transistorSchalter({ typ: "pmos", Rlast: L.lampe.R, Ug: 0 });
+  assert.equal(g0.zustand, "durchgeschaltet"); assert.equal(g0.Ugs, -12); nah(g0.Id, 12 / (L.lampe.R + 0.01)); nah(g0.Ulast, 12 - g0.Id * 0.01); nah(g0.P, g0.Id ** 2 * 0.01);
+  const g12 = K.transistorSchalter({ typ: "pmos", Rlast: L.lampe.R, Ug: 12 });
+  assert.equal(g12.zustand, "sperrt"); assert.equal(g12.Ugs, 0); assert.equal(g12.Usd, 12); assert.equal(g12.Ulast, 0);
+  const g5 = K.transistorSchalter({ typ: "pmos", Rlast: L.lampe.R, Ug: 5 });
+  assert.equal(g5.zustand, "nicht abgeschaltet"); assert.equal(g5.Ugs, -7); assert.equal(g5.Id, null); assert.equal(g5.Ulast, null);
+  assert.equal(K.transistorSchalter({ typ: "npn", Rlast: 80, Ust: 5, RB: 1000 }).seite, "low");
+  const f6 = fall8("tr-6"), f7 = fall8("tr-7");
+  assert.equal(K.transistorSchalter({ typ: f6.setup.typ, Rlast: L[f6.setup.last].R, Ubasis: f6.setup.Uan, RB: f6.setup.RB }).zustand, "durchgeschaltet"); assert.equal(f6.loesung, "pegel");
+  assert.equal(K.transistorSchalter({ typ: f7.setup.typ, Rlast: L[f7.setup.last].R, Ug: f7.setup.Uan }).zustand, "sperrt"); assert.equal(f7.loesung, "gate");
+  for (const k of ["highSide", "pnp", "pmos", "pmosUgsMax", "pegel", "pullup"]) { const f = K.FACTS.transistor[k]; assert.ok(f.text && f.q && /https:/.test(f.q), k + " mit Quelle"); }
+});
 test("E12, LED-Vorwiderstand, Z-Diode", () => {
   const w = K.e12Werte(10, 99); assert.equal(w.length, 12); assert.deepEqual(Array.from(w.slice(0, 4)), [10, 12, 15, 18]);
   assert.equal(K.e12Auf(510), 560); assert.equal(K.e12Auf(470), 470); assert.equal(K.e12Auf(471), 560); assert.equal(K.e12Auf(8.3), 10); assert.equal(K.e12Auf(0.0045), 0.0047); assert.equal(K.e12Auf(0), null);

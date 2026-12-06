@@ -1003,3 +1003,74 @@ test("Rechentraining: Aufgaben reproduzierbar, Prüfung mit Toleranz", () => {
   // feste Fälle
   nah(12 * 4 / 6, 8); nah(2 * 55 / 12, 9.1667, 1e-4); nah(6 * 12 / 18, 4); assert.equal(K.zahl(10 * rhoCu * 4 / 1.5, 2), "0,46");
 });
+test("Meisterprüfung: Bewertung nach § 19 der Prüfungsordnung", () => {
+  const j = x => JSON.parse(JSON.stringify(x));
+  const mod = (nr, noten, anger = {}) => j(K.meisterModul(nr, noten, anger));
+  const st = (nr, noten, anger) => mod(nr, noten, anger).status;
+  const n1 = (a, b, c) => ({ m1a: a, m1b1: b, m1b2: c });
+  // Modul 1 (§ 19 Abs. 3): zwei „Sehr gut“ und keiner schlechter als „Gut“ → Auszeichnung
+  assert.equal(st(1, n1(1, 1, 2)), "mit Auszeichnung");
+  assert.equal(st(1, n1(1, 1, 3)), "mit gutem Erfolg");
+  assert.equal(st(1, n1(1, 2, 2)), "mit gutem Erfolg");
+  assert.equal(st(1, n1(2, 2, 3)), "mit gutem Erfolg");
+  assert.equal(st(1, n1(2, 3, 3)), "bestanden");
+  assert.equal(st(1, n1(1, 1, 4)), "bestanden");
+  assert.equal(st(1, n1(1, 1, 5)), "nicht bestanden");
+  assert.equal(st(1, n1(1, 1, undefined)), "offen");
+  assert.equal(st(1, n1(1, 5, undefined)), "nicht bestanden");
+  // Modul 2 (Abs. 4)
+  for (const [a, b, e] of [[1, 2, "mit Auszeichnung"], [2, 1, "mit Auszeichnung"], [1, 1, "mit Auszeichnung"], [2, 2, "mit gutem Erfolg"], [1, 3, "mit gutem Erfolg"], [2, 3, "mit gutem Erfolg"], [3, 3, "bestanden"], [1, 4, "bestanden"]])
+    assert.equal(st(2, { m2a: a, m2b: b }), e, a + "/" + b);
+  // Modul 3 (Abs. 5): mindestens die Hälfte „Sehr gut“, Rest „Gut“
+  const n3 = (a, b, c, d) => ({ m3ft: a, m3pz: b, m3fk: c, m3sk: d });
+  assert.equal(st(3, n3(1, 1, 2, 2)), "mit Auszeichnung");
+  assert.equal(st(3, n3(1, 2, 2, 2)), "mit gutem Erfolg");
+  assert.equal(st(3, n3(1, 1, 1, 3)), "mit gutem Erfolg");
+  assert.equal(st(3, n3(2, 2, 3, 3)), "mit gutem Erfolg");
+  assert.equal(st(3, n3(2, 3, 3, 3)), "bestanden");
+  assert.equal(st(3, n3(1, 1, 2, 4)), "bestanden");
+  // Module 4 und 5: nur bestanden / nicht bestanden
+  assert.equal(st(4, { m4: "bestanden" }), "bestanden"); assert.equal(st(5, { m5: "nicht" }), "nicht bestanden"); assert.equal(st(5, {}), "offen");
+  // Anrechnung Teil A (Abs. 8 und 9): Auszeichnung nur mit „Sehr gut“ in Teil B; „gutem Erfolg“ nicht geregelt
+  const lap = j(K.meisterAnrechnung("lap"));
+  assert.deepEqual(lap, { m1a: true, m2a: true });
+  assert.deepEqual(mod(1, n1(undefined, 1, 1), lap), { status: "mit Auszeichnung", unklar: false });
+  assert.deepEqual(mod(1, n1(undefined, 1, 2), lap), { status: "bestanden", unklar: true });
+  assert.deepEqual(mod(1, n1(undefined, 3, 3), lap), { status: "bestanden", unklar: false });
+  assert.deepEqual(mod(2, { m2b: 2 }, lap), { status: "bestanden", unklar: true });
+  assert.deepEqual(mod(2, { m2b: 3 }, lap), { status: "bestanden", unklar: false });
+  assert.equal(st(1, n1(5, 1, 1), lap), "mit Auszeichnung", "angerechneter Gegenstand zählt nicht");
+  assert.equal(st(3, {}, j(K.meisterAnrechnung("bhs"))), "angerechnet");
+  assert.deepEqual(j(K.meisterAnrechnung("unbekannt")), {});
+  // Gesamtbewertung (Abs. 6 und 10)
+  const ges = (noten, art = "keine") => j(K.meisterBewertung(noten, K.meisterAnrechnung(art)));
+  const alle = (m1, m2, m3) => ({ ...m1, ...m2, ...m3, m4: "bestanden", m5: "bestanden" });
+  const A1 = n1(1, 1, 2), G1 = n1(2, 2, 3), B1 = n1(3, 3, 3), A2 = { m2a: 1, m2b: 2 }, G2 = { m2a: 2, m2b: 2 }, A3 = n3(1, 1, 2, 2), G3 = n3(2, 2, 3, 3);
+  assert.equal(ges(alle(A1, A2, A3)).status, "mit Auszeichnung");
+  assert.deepEqual(ges(alle(A1, G2, A3)), { module: ges(alle(A1, G2, A3)).module, status: "mit gutem Erfolg", unklar: false });
+  assert.equal(ges(alle(G1, G2, G3)).status, "mit gutem Erfolg");
+  assert.deepEqual([ges(alle(B1, A2, A3)).status, ges(alle(B1, A2, A3)).unklar], ["bestanden", false]);
+  assert.equal(ges({ ...alle(A1, A2, A3), m4: "nicht" }).status, "nicht bestanden");
+  assert.equal(ges({ ...alle(A1, A2, A3), m5: undefined }).status, "offen");
+  assert.equal(ges({ ...alle(A1, A2, A3), m3sk: 5, m5: undefined }).status, "nicht bestanden", "negativ geht vor offen");
+  assert.equal(ges(alle(A1, A2, A3)).module.length, 5);
+  // Modul 3 zur Gänze angerechnet: Auszeichnung nach Abs. 10, „gutem Erfolg“ nicht geregelt
+  const bhs1 = { m1b1: 1, m1b2: 1, m2b: 1, m4: "bestanden", m5: "bestanden" };
+  assert.deepEqual([ges(bhs1, "bhs").status, ges(bhs1, "bhs").unklar], ["mit Auszeichnung", false]);
+  assert.deepEqual([ges({ ...bhs1, m2b: 2 }, "bhs").status, ges({ ...bhs1, m2b: 2 }, "bhs").unklar], ["bestanden", true]);
+  assert.deepEqual([ges({ ...bhs1, m2b: 3 }, "bhs").status, ges({ ...bhs1, m2b: 3 }, "bhs").unklar], ["bestanden", false]);
+  // Lehrabschluss, Teil B mit „Gut“: Modul 1 und 2 unklar, gesamt bestanden mit Hinweis
+  const lapG = { m1b1: 2, m1b2: 2, m2b: 2, ...A3, m4: "bestanden", m5: "bestanden" };
+  assert.deepEqual([ges(lapG, "lap").status, ges(lapG, "lap").unklar], ["bestanden", true]);
+});
+test("Meisterprüfung: Bereiche, Module und Fachwerte vollständig", () => {
+  assert.equal(K.MEISTER_BEREICHE.length, 8);
+  assert.deepEqual(Array.from(K.MEISTER_BEREICHE, b => b.nr), [1, 2, 3, 4, 5, 6, 7, 8]);
+  const keys = []; K.MEISTER_MODULE.forEach(m => m.keys.forEach(k => keys.push(k)));
+  assert.equal(keys.length, 11);
+  assert.deepEqual(Array.from(K.FACTS.meister.gegenstaende, g => g.key), keys, "FACTS.meister.gegenstaende in Modulreihenfolge");
+  K.FACTS.meister.gegenstaende.forEach(g => { assert.ok(g.id.startsWith("Modul " + g.modul + " "), g.id); assert.ok(g.text && g.s && g.q, g.key); });
+  Object.keys(K.MEISTER_ANRECHNUNG).forEach(a => K.MEISTER_ANRECHNUNG[a].keys.forEach(k => assert.ok(keys.includes(k), a + ":" + k)));
+  assert.equal(K.meisterBereichVon("can").id, "elektronik"); assert.equal(K.meisterBereichVon("hv-isolation").id, "elektrik"); assert.equal(K.meisterBereichVon("gibtsnicht"), null);
+  assert.throws(() => { "use strict"; K.MEISTER_BEREICHE[0].themen.push("x"); });
+});

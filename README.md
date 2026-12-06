@@ -1,6 +1,8 @@
-# KFZ-Elektronik Trainer
+# KFZ-Meister Trainer
 
-Installierbare Lern-PWA, die Lehrlinge Schritt für Schritt auf Meisterniveau in KFZ-Elektronik bringen soll.
+Installierbare Lern-PWA für die **Meisterprüfung Kraftfahrzeugtechnik in Österreich**. Sie begann als KFZ-Elektronik-Trainer
+und wird nach dem Plan in [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) zur Meister-App ausgebaut. Die Themen sind
+nach den acht Qualifikationsbereichen der Meisterprüfungsordnung (Anlage 1) geordnet.
 Jedes Thema hat **Funktion · Aufbau · Fehler**, eine **interaktive Animation** und **Trainingsfälle mit
 Messwerten**. Die App ist eine einzige Datei mit Vanilla JS, braucht keinen Build-Schritt und wird über
 Cloudflare Pages ausgeliefert. Die Oberfläche ist deutsch.
@@ -182,6 +184,23 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   welches Gebiet am meisten Übung braucht (ab 3 Versuchen). Ohne Versuche steht dort „noch keine Versuche“ statt 0 %.
 - Fortschrittsdatei: neue Felder `sr` und `pruefungen`, die beim Import geprüft werden. Ältere Dateien ohne diese Felder lassen sich weiter importieren.
 
+## Meisterprüfung Paket M0
+
+- **Gliederung**: `MEISTER_BEREICHE` (Kern) enthält die acht Qualifikationsbereiche der Anlage 1 mit einem Auszug der verlangten
+  Kenntnisse und ordnet jedem App-Thema genau einen Bereich zu. Die Zuordnung ist eine didaktische Entscheidung der App, keine
+  Vorgabe der Verordnung. Bereiche ohne Inhalte zeigen das geplante Paket.
+- **Seite „Meister“** (`#/meister`, `#/meister/<bereich>`): Module und Gegenstände mit Form und Zeit (`FACTS.meister`),
+  Ausgangslage mit Anrechnung nach § 3 Abs. 5, Lernstoff je Bereich mit Lernstand, Notenrechner.
+- **Notenrechner** (`meisterModul`, `meisterBewertung`): Bewertung nach § 19. Angerechnete Gegenstände zählen nicht mit (Abs. 7).
+  Mit angerechnetem Teil A regelt die Verordnung nur „mit Auszeichnung“ (Abs. 8–10). Wo „mit gutem Erfolg“ nach der mildesten
+  sinngemäßen Lesart möglich wäre, zeigt die App konservativ „bestanden“ und verweist auf die Meisterprüfungsstelle.
+- **Prüfungsmodus und Auswertung**: Auswahl und Auswertung nach Lerngebiet (Bereich + bisheriges Themengebiet), dazu eine Tabelle
+  nach Qualifikationsbereich, in der auch Bereiche ohne Inhalte stehen. Zeitvorgaben wie in Modul 3 kommen bewusst nicht in den
+  Auswahltest: Modul 3 prüft offene Aufgaben, 140 Minuten Auswahlfragen wären keine realistische Simulation. Probeprüfungen im
+  Format von Modul 3 sind für Paket M8 geplant.
+- Fortschrittsdatei: neues Feld `meister` (`anrechnung`, `noten`), beim Import geprüft. Der Speicherschlüssel und die Kennung
+  `kfz-elektronik-trainer` bleiben, damit vorhandener Fortschritt erhalten bleibt.
+
 ## Bordnetz und Messen Paket 7 (Rechenbeispiele, schematisch)
 
 - **Starterbatterie**: Ladezustand aus der Ruhespannung nach der Tabelle von Banner Batterien (über ADAC), getrennt für
@@ -238,7 +257,9 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - [x] **Paket 6** Lernsystem: Lernkartei (Spaced Repetition), Prüfungsmodus mit Zeitlimit, Auswertung nach Themengebiet
 - [x] **Paket 7** Bordnetz und Messen: Starterbatterie, Ruhestrommessung, Spannungsfallmessung, Leitungen und Sicherungen
 - [x] **Paket 8** Grundlagen: Kondensator, Spule, Transistor/MOSFET, LED/Z-Diode, Oszilloskop-Grundlagen, Rechentraining
-- [ ] **Pakete 9–13** Ausbau auf den kompletten Lehrplan, siehe [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
+- [x] **Paket M0** Umbau zur Meister-App: Gliederung nach den 8 Qualifikationsbereichen, Seite „Meister“ mit Modulen,
+      Anrechnung und Notenrechner nach § 19
+- [ ] **Pakete 9–13 und M1–M8** Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
       (die frühere Trainer-`index.html` mit 14 Fällen ist nicht mehr vorhanden; die Inhalte entstehen neu)
 
 ## Offene Punkte (TODO-PRUEFEN)

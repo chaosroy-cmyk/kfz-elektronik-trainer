@@ -100,3 +100,6 @@ Cache-Version.
 Beleuchtungsschaltungen geübt, und die Normgrundlage (Schaltzeichen, Kennzeichnung) wird vorher eigens geprüft.
 
 Die Reihenfolge folgt der Ausbildung: Bordnetz und Grundlagen zuerst, weil spätere Systeme darauf aufbauen.
+
+Seit Paket M0 ist die App nach den Qualifikationsbereichen der Meisterprüfungsordnung gegliedert. Die Pakete P9 bis P13
+bleiben gültig und gehen im Ausbauplan der Meister-App auf, siehe [MEISTERPRUEFUNG-AT.md](MEISTERPRUEFUNG-AT.md).

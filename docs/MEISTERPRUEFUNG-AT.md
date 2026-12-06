@@ -69,7 +69,7 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ fehlt
 | 5 KFZ-Elektrik | Energiespeicher (Starter-, Traktionsbatterie), HV-Systeme und Normen (ISO 50110, OVE R 19), Lade- und Startsysteme, Rekuperation, Ladesysteme AC/DC, Zündanlagen | 🟡 Batterie, Laden/Starten, HV, Bordnetz ✅; Zündung ⬜ |
 | 6 Fahrwerk | Lenksystem und Lenkgeometrie, Bremssysteme und Prüfmethoden, § 57a KFG | ⬜ |
 | 7 KFZ-Elektronik | eCall, Schnittstellen und PIN-Belegung von Steuergeräten, OBD-Diagnose, Protokolle, Telematik, Komfortsysteme (Keyless, Klima …), Codierung, ADAS (ABS, ESP, Airbag, Spurwechsel …) | 🟡 Bussysteme, Sensoren/Aktoren ✅; OBD, Komfort, ADAS ⬜ |
-| 8 Sicherheit, Gesundheit, Umwelt | ASchG, Unfallverhütung, AUVA, Arbeitsplatzevaluierung, Betriebsmittel (HV, Klimagase, Gas), Brandschutz, AWG, Altfahrzeugverordnung, Ölabscheider, Altstoffe | ⬜ |
+| 8 Sicherheit, Gesundheit, Umwelt | ASchG, Unfallverhütung, AUVA, Arbeitsplatzevaluierung, Betriebsmittel (HV, Klimagase, Gas), betriebsanlagenrechtliche Maßnahmen (z. B. Feuerlöscher, Fluchtwege), AWG, Altfahrzeugverordnung, Ölabscheider, Altstoffe | ⬜ |
 | Modul 3 Rechnen/Kalkulation | Angewandte Mathematik, Fachkalkulation, Schadenskalkulation | 🟡 Rechentraining Elektrik ✅; Kalkulation ⬜ |
 | Modul 3 Zeichnen | Schaltpläne, Planskizzen für Umbauten | ⬜ (P9 Schaltplan lesen) |
 | Modul 2 Fachgespräch | Mündliche Prüfung mit 10–18 Lernergebnissen | ⬜ |
@@ -84,7 +84,7 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 
 | Paket | Inhalt | Prüfungsbezug |
 |---|---|---|
-| M0 | Umbau: Gliederung nach den 8 Bereichen und Modulen, Prüfungsmodus-Gerüst (Zeitlimits wie MPO), Notenrechner nach § 19 | alle |
+| M0 ✅ | Umbau: Gliederung nach den 8 Bereichen und Modulen, Seite „Meister“ mit Anrechnung, Notenrechner nach § 19 | alle |
 | P9 | Schaltplan lesen am Beispiel Beleuchtung | Modul 3 Zeichnen, Bereich 5 |
 | M1 | Service und Inspektion, Kostenvoranschlag, Fach- und Schadenskalkulation, Versicherung | Bereich 1, Modul 3 |
 | M2 | Fahrwerk: Bremsen, Lenkung und Geometrie, Reifen/Felgen/RDKS, § 57a | Bereiche 4 und 6 |
@@ -93,11 +93,17 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 | M5 | Komfortelektronik, Fahrerassistenz, eCall, Codierung (P11, P12) | Bereich 7 |
 | M6 | Karosserie, Werkstoffe und Verbindungstechnik, Verglasung, Umbauten und Typisierung | Bereich 2, Modul 1 B |
 | M7 | Arbeitssicherheit, Umweltschutz, Recht (ASchG, AWG, Altfahrzeuge, Klimagase) | Bereich 8 |
-| M8 | Fachgespräch-Trainer Modul 2 und Probeprüfungen Modul 3 | Module 2 und 3 |
+| M8 | Fachgespräch-Trainer Modul 2 und Probeprüfungen Modul 3 mit den Zeiten der MPO | Module 2 und 3 |
 | P13 | Hochvolt vertiefen | Bereich 5 |
 
 Modul 4 (Ausbilderprüfung) und Modul 5 (Unternehmerprüfung) haben eigene Prüfungsordnungen und sind nicht
 fahrzeugspezifisch. Sie kommen erst nach den fachlichen Modulen in Frage.
+
+**Umgesetzt in M0:** Die Zeitlimits der MPO kommen nicht in den bestehenden Auswahltest. Modul 3 besteht aus offenen
+Aufgaben; ein Auswahltest mit 140 Minuten wäre keine realistische Simulation. Die Zeiten stehen auf der Meister-Seite und
+kommen mit den Probeprüfungen in M8. Zu § 19: Bei angerechnetem Teil A (Abs. 8, 9) und bei ganz angerechnetem Modul 3
+(Abs. 10) regelt die Verordnung nur „mit Auszeichnung“. Der Notenrechner zeigt dann konservativ „bestanden“ mit Hinweis auf
+die Meisterprüfungsstelle.
 
 **Grenze der App:** Modul 1 ist eine praktische Prüfung von zusammen bis zu 30 Stunden. Die App kann Diagnosestrategie,
 Arbeitsplanung und Theorie trainieren, aber nicht die Arbeit am Fahrzeug ersetzen.

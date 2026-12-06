@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>KFZ-Elektronik Trainer</title>
+<title>KFZ-Meister Trainer</title>
 <meta name="description" content="Lern-PWA KFZ-Elektronik: Funktion, Aufbau, Fehler, interaktives Schaltungslabor mit Multimeter und Trainingsfälle.">
 <meta name="theme-color" content="#0b1016">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -28,7 +28,7 @@ header.top{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;align-ite
   padding:.6rem 1rem;padding-top:calc(.6rem + env(safe-area-inset-top));background:#0e151d;border-bottom:1px solid var(--rand)}
 header.top h1{font-size:1.05rem;margin:0;flex:1 1 auto}
 header.top h1 a{color:var(--text);text-decoration:none}
-header.top nav{display:flex;gap:.9rem;font-size:.95rem}
+header.top nav{display:flex;flex-wrap:wrap;gap:.3rem .9rem;font-size:.95rem}
 header.top nav a{text-decoration:none;color:var(--text2)}
 header.top nav a:hover{color:var(--text)}
 main{max-width:980px;margin:0 auto;padding:1rem;outline:none}
@@ -248,13 +248,20 @@ td:not(:first-child){font-variant-numeric:tabular-nums}
 .re-karte{border:1px solid var(--rand);border-radius:var(--radius);padding:.6rem .9rem;background:var(--flaeche)}
 .re-text{font-size:1.02rem}
 .re-zeile{display:flex;align-items:center;gap:.5rem}.re-zeile input{flex:1 1 auto;min-width:0}
-@media(max-width:420px){.rs-legende{columns:1}}
+@media(max-width:420px){.rs-legende{columns:1}header.top nav{gap:.3rem .7rem;font-size:.9rem}}
+h4{font-size:.98rem;margin:1rem 0 .4rem}
+.mp-modul td{background:var(--flaeche2)}.mp-bereich ul{margin:.2rem 0 .5rem;padding-left:1.2rem}.mp-bereich h4{margin-top:.6rem}
+.mp-tab td,.mp-noten td{vertical-align:top}.mp-noten select{min-width:0;width:100%}
+.ga-tab td,.ga-tab th,.mp-tab td,.mp-noten td{overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto}
+@media(max-width:600px){.mp-tab thead{display:none}.mp-tab tr,.mp-tab td{display:block}.mp-tab tr{border-bottom:1px solid var(--rand);padding:.3rem 0}.mp-tab td{border:0;padding:.1rem .3rem}
+  .mp-noten tr,.mp-noten td{display:block}.mp-noten tr{padding:.3rem 0;border-bottom:1px solid var(--rand)}.mp-noten td{border:0;padding:.1rem .3rem}
+  .ga-tab{font-size:.84rem}.ga-tab td,.ga-tab th{padding:.3rem .25rem}}
 </style>
 </head>
 <body>
 <header class="top">
-  <h1><a href="#/">KFZ-Elektronik Trainer</a></h1>
-  <nav aria-label="Hauptnavigation"><a href="#/">Themen</a><a href="#/lernen">Lernen</a><a href="#/fakten">Fachwerte</a><a href="#/fortschritt">Fortschritt</a></nav>
+  <h1><a href="#/">KFZ-Meister Trainer</a></h1>
+  <nav aria-label="Hauptnavigation"><a href="#/">Themen</a><a href="#/meister">Meister</a><a href="#/lernen">Lernen</a><a href="#/fakten">Fachwerte</a><a href="#/fortschritt">Fortschritt</a></nav>
 </header>
 <div id="updateBanner" hidden role="status">Neue Version verfügbar. <button type="button" class="btn klein" id="btnUpdate">Aktualisieren</button></div>
 <main id="app" tabindex="-1"><noscript>Diese App benötigt JavaScript.</noscript></main>
@@ -368,7 +375,11 @@ var Q = {
   zdiode: "HTW Dresden, Laborversuch ET 03 Nichtlineare Widerstände (Sperrkennlinie der Z-Diode, I_Z,min, I_Z,max = P_Z,max / U_Z, Vorwiderstand R_V = (U − U_a) / (I_Z + I_a)): https://www.htw-dresden.de/fileadmin/HTW/Fakultaeten/Elektrotechnik/Dokumente/Labore/Grundlagen_Elektrotechnik/ET_03_nichtlineare_Widerstaende_20190320.pdf",
   osziGrund: "Tektronix, Oszilloskop-Systeme und Bedienelemente (Zeitbasis sec/div, Kopplung): https://www.tek.com/de/documents/primer/oscilloscope-systems-and-controls ; Ostfalia, Grundlagen Oszilloskop (AC-Kopplung unterdrückt den Gleichanteil): https://www.ostfalia.de/cms/de/e/.content/documents/E_Stud_Zusatz/TuLa_ET_v3_Grundlagen_Oszilloskop.pdf ; Rohde & Schwarz, Grundlagen der Oszilloskop-Bedienung (Trigger): https://www.rohde-schwarz.com/ch/_254512.html ; Uni Regensburg, Praktikum Oszilloskop (Triggerpegel und Flanke): https://www.uni-regensburg.de/fileadmin/sub-websites/physik/user_upload/Praktika/Dokumente_LA_Che/ok.pdf",
   tastkopf: "Rohde & Schwarz, Passive Oszilloskop-Tastköpfe verstehen (9-MΩ-Widerstand in der Spitze als Spannungsteiler, Eingangsimpedanz × 10, Teilung am Oszilloskop einstellen): https://www.rohde-schwarz.com/de/_254518.html ; Rohde & Schwarz, Tastkopfkompensation verstehen: https://www.rohde-schwarz.com/ch/_254520.html ; Radiomuseum, Tastkopf an elektronischen Messgeräten (9 MΩ + 1 MΩ Eingang = Teilung 10:1): https://radiomuseum.org/forumdata/upload/Tastkopf%20an%20elektronischen%20Messgeraeten%5FV1neu%2Epdf",
-  e12: "Wikipedia, E series of preferred numbers (IEC 60063:2015; E12 mit Toleranz ±10 %): https://en.wikipedia.org/wiki/E_series_of_preferred_numbers"
+  e12: "Wikipedia, E series of preferred numbers (IEC 60063:2015; E12 mit Toleranz ±10 %): https://en.wikipedia.org/wiki/E_series_of_preferred_numbers",
+  /* Meisterprüfung Österreich (Paket M0) */
+  mpoKfz: "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung (§ 2 Niveau, § 3 Module und Anrechnung, §§ 4–16 Gegenstände und Zeiten, §§ 17–18 Module 4 und 5, § 19 Bewertung, § 20 Wiederholung, Anlage 1 Qualifikationsbereiche), PDF bei der WKO Niederösterreich: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+  wkoNoeMp: "WKO Niederösterreich, Meisterprüfung Kraftfahrzeugtechnik (Erst- und Zweitantritt seit 1.1.2024 gebührenfrei; über eine Anrechnung entscheidet die Meisterprüfungsstelle): https://www.wko.at/noe/bildung-lehre/mp-kfz-techniker",
+  wkoFzt: "WKO Bundesinnung Fahrzeugtechnik, Meister- und Befähigungsprüfung Kraftfahrzeugtechniker (neue Prüfungsordnung seit 1.5.2021; nur über Suchauszug eingesehen): https://www.wko.at/gewerbe-handwerk/fahrzeugtechnik/meister-und-befaehigungspruefung-kraftfahrzeugtechniker"
 };
 
 var FACTS = deepFreeze({
@@ -884,6 +895,33 @@ var FACTS = deepFreeze({
     e12:    { text: "1,0 · 1,2 · 1,5 · 1,8 · 2,2 · 2,7 · 3,3 · 3,9 · 4,7 · 5,6 · 6,8 · 8,2 (jeweils mal Zehnerpotenz)", t: "E12-Reihe nach IEC 60063", s: "belegt", q: Q.e12,
               werte: [1.0, 1.2, 1.5, 1.8, 2.2, 2.7, 3.3, 3.9, 4.7, 5.6, 6.8, 8.2] },
     e12tol: { v: 10, u: "%", t: "Toleranz der E12-Reihe (±)", s: "belegt", q: Q.e12 }
+  },
+
+  /* Paket M0: Meisterprüfung Kraftfahrzeugtechnik (Österreich). Wortlaut geprüft im PDF der Prüfungsordnung (Q.mpoKfz). */
+  meister: {
+    aufbau:  { text: "Fünf Module, die getrennt beurteilt werden. Reihenfolge und Antritt zu einzelnen Modulen sind frei", t: "Aufbau (§ 3)", s: "belegt", q: Q.mpoKfz },
+    niveau:  { text: "NQR-Niveau 6, also Lernergebnisse über dem Niveau der beruflichen Erstausbildung", t: "Qualifikationsniveau (§ 2)", s: "belegt", q: Q.mpoKfz },
+    teilB:   { text: "Zu Teil B von Modul 1 und Modul 2 kann erst nach positivem Teil A angetreten werden", t: "Teil A vor Teil B (§§ 4, 9)", s: "belegt", q: Q.mpoKfz },
+    gegenstaende: [
+      { id: "Modul 1 A – Prüfarbeit auf LAP-Niveau", key: "m1a", modul: 1, text: "praktisch; Aufgaben für 3,5 h, Ende nach 4 h", s: "belegt", q: Q.mpoKfz },   // § 5 Abs. 4
+      { id: "Modul 1 B – Meisterarbeit Verarbeitungs- und Verbindungstechniken", key: "m1b1", modul: 1, text: "praktisch; Aufgaben für 8 h, Ende nach 9 h", s: "belegt", q: Q.mpoKfz },   // § 7 Abs. 3
+      { id: "Modul 1 B – Meisterarbeit KFZ-Technik", key: "m1b2", modul: 1, text: "praktisch; Aufgaben für 16 h, Ende nach 17 h", s: "belegt", q: Q.mpoKfz },   // § 8 Abs. 4
+      { id: "Modul 2 A – Fachgespräch auf LAP-Niveau", key: "m2a", modul: 2, text: "mündlich vor der gesamten Kommission; mindestens 20 min, Ende nach 30 min", s: "belegt", q: Q.mpoKfz },   // § 3 Abs. 4, § 10 Abs. 4
+      { id: "Modul 2 B – Fachgespräch Technik, Management, Qualitäts- und Sicherheitsmanagement", key: "m2b", modul: 2, text: "mündlich; mindestens 45 min, Ende nach 60 min; die Kommission wählt 10 bis 18 Lernergebnisse aus", s: "belegt", q: Q.mpoKfz },   // § 11 Abs. 3 und 5
+      { id: "Modul 3 – Fachtechnologie", key: "m3ft", modul: 3, text: "schriftlich, auch digital möglich; Aufgaben für 120 min, Ende nach 140 min", s: "belegt", q: Q.mpoKfz },   // § 13
+      { id: "Modul 3 – Planung und Technisches Zeichnen", key: "m3pz", modul: 3, text: "schriftlich, auch digital möglich; Aufgaben für 120 min, Ende nach 140 min", s: "belegt", q: Q.mpoKfz },   // § 14
+      { id: "Modul 3 – Fachkalkulation und Angewandte Mathematik", key: "m3fk", modul: 3, text: "schriftlich, auch digital möglich; Aufgaben für 60 min, Ende nach 90 min", s: "belegt", q: Q.mpoKfz },   // § 15
+      { id: "Modul 3 – Schadenskalkulation", key: "m3sk", modul: 3, text: "schriftlich, auch digital möglich; Aufgaben für 45 min, Ende nach 60 min", s: "belegt", q: Q.mpoKfz },   // § 16
+      { id: "Modul 4 – Ausbilderprüfung", key: "m4", modul: 4, text: "Ausbilderprüfung nach §§ 29a ff Berufsausbildungsgesetz oder Ausbilderkurs nach § 29g", s: "belegt", q: Q.mpoKfz },   // § 17
+      { id: "Modul 5 – Unternehmerprüfung", key: "m5", modul: 5, text: "Unternehmerprüfung nach der Unternehmerprüfungsordnung", s: "belegt", q: Q.mpoKfz }   // § 18
+    ],
+    anrechnung:   { text: "Teil A von Modul 1 und 2 kann mit einschlägigem Lehrabschluss, einer berufsbildenden mittleren oder höheren Schule oder einem Hochschulstudium mit einem für das Handwerk spezifischen Schwerpunkt angerechnet werden, Modul 3 nur mit berufsbildender höherer Schule oder Studium (§ 3 Abs. 5, sofern die Inhalte der Anlage 2 erfüllt sind)",
+                    t: "Anrechnung", s: "belegt", q: Q.mpoKfz + " ; " + Q.wkoNoeMp, n: "Ob angerechnet wird, entscheidet die Meisterprüfungsstelle." },
+    bewertung:    { text: "Bewertet wird mit Schulnoten von „Sehr gut“ bis „Nicht genügend“. Ein Modul ist bestanden, wenn jeder Gegenstand mindestens „Genügend“ hat; „mit Auszeichnung“ und „mit gutem Erfolg“ hängen von der Notenkombination ab (§ 19)", t: "Bewertung", s: "belegt", q: Q.mpoKfz },
+    wiederholung: { text: "Wiederholt werden nur die negativ bewerteten Gegenstände (§ 20)", t: "Wiederholung", s: "belegt", q: Q.mpoKfz },
+    gratis:       { text: "Laut WKO Niederösterreich sind Erst- und Zweitantritt seit 1.1.2024 gebührenfrei", t: "Prüfungsgebühr", s: "belegt", q: Q.wkoNoeMp },
+    inkraft:      { text: "Die geltende Prüfungsordnung ersetzt jene vom 30.1.2004; laut WKO gilt sie seit 1.5.2021", t: "Gültigkeit", s: "sekundaer", q: Q.mpoKfz + " ; " + Q.wkoFzt,
+                    n: "Das Datum 1.5.2021 stammt aus einem Suchauszug der WKO-Seite; die Verordnung selbst nennt nur „Beginn des auf die Kundmachung folgenden Monats“ (§ 23)." }
   }
 });
 
@@ -2314,6 +2352,132 @@ function gebietsAuswertung(faelle, stats, srMap, jetzt) {
   });
 }
 
+/* =====================================================================
+   MEISTERPRÜFUNG KRAFTFAHRZEUGTECHNIK (ÖSTERREICH)
+   Gliederung, Anrechnung und Bewertung nach der Kraftfahrzeugtechniker-
+   Meisterprüfungsordnung (Q.mpoKfz). Zeiten und Regeln stehen in FACTS.meister.
+   Die Zuordnung der App-Themen zu den Bereichen der Anlage 1 ist eine
+   didaktische Entscheidung der App, keine Vorgabe der Verordnung.
+   ===================================================================== */
+/** Die acht Qualifikationsbereiche der Anlage 1 (Kenntnisse als Auszug).
+    themen: App-Themen, die zum Bereich gehören; paket: geplantes Ausbaupaket (docs/MEISTERPRUEFUNG-AT.md). */
+var MEISTER_BEREICHE = deepFreeze([
+  { id: "service", nr: 1, titel: "Service und Inspektion", paket: "M1",
+    kenntnisse: ["Fahrzeugübernahme, Garantie und Gewährleistung, Vorschadensdokumentation", "Prüfmethoden: optisch, elektrisch, elektronisch, mechanisch, physisch, chemisch, akustisch",
+                 "Ersatzteilarten, Kostenvoranschlag und Arbeitsauftrag", "Schadensabwicklung, Versicherungsrecht (Haftpflicht und Kasko)", "Qualitätssicherung und Endabnahme"],
+    themen: [] },
+  { id: "karosserie", nr: 2, titel: "Karosserie und Fahrzeugrahmen", paket: "M6",
+    kenntnisse: ["Korrosionsarten und Behandlung, Richtmethoden", "Abweichungen an Fahrzeugrahmen und Fahrwerk", "Fahrzeugverglasung mit Sensoren und Antennen, Montagemethoden",
+                 "Bauliche Veränderungen, Sonderumbauten und Typisierung"],
+    themen: [] },
+  { id: "motor", nr: 3, titel: "Motortechnik und Kraftstoffsysteme", paket: "M4",
+    kenntnisse: ["Antriebsstränge und Kraftstoffsysteme (Verbrennungsmotor, Elektromotor, Brennstoffzelle)", "Sicherheitsvorschriften (ASchG, ISO 50110 für Hochvolt, ÖVGW-Richtlinie G95 für Erdgas)",
+                 "Auspuff- und Abgasreinigungsanlagen, Abgasnachbehandlung (z. B. Harnstoffeinspritzung)", "Kraftfahrrechtliche Zulässigkeit von Umbauten, Manipulation"],
+    themen: [] },
+  { id: "antrieb", nr: 4, titel: "Antriebsstrang und Kraftübertragung", paket: "M3",
+    kenntnisse: ["Kupplungssysteme (mechanisch, hydraulisch, elektrisch, elektronisch)", "Getriebe: Bauarten, Fehlereingrenzung, Reparatur oder Austausch", "Antriebswellen und Differenziale",
+                 "Reifen, Felgen, Radsysteme, Reifendruckkontrolle (RDKS), Reifenlabel"],
+    themen: [] },
+  { id: "elektrik", nr: 5, titel: "KFZ-Elektrik", paket: "P9, P13",
+    kenntnisse: ["Energiespeicher: Starter-, Antriebs- und Traktionsbatterie, Prüfmethoden", "Hochvoltsysteme und Normen (ISO 50110, OVE R 19), Kennzeichnung von Leitungen und Steckern",
+                 "Lade- und Startsysteme, Energierückgewinnung, Ladesysteme für Elektrofahrzeuge (Wechselstrom, Gleichstrom)", "Zündanlagen und ihre Prüfmethoden"],
+    themen: ["grundstromkreis", "reihenparallel", "rechnen", "diode", "ledzdiode", "kondensator", "spule", "transistor", "relais", "klemmen", "oszilloskop",
+             "starterbatterie", "ruhestrom", "spannungsfall", "leitungen", "generator", "ladesystem", "startsystem", "elektromotoren",
+             "hv-freischalten", "hv-isolation", "hv-potenzial", "hv-pilotlinie"] },
+  { id: "fahrwerk", nr: 6, titel: "Fahrwerk", paket: "M2",
+    kenntnisse: ["Lenksystem: mechanische, hydraulische, elektrische und elektronische Komponenten, Lenkgeometrie", "Bremssysteme, Prüfmethoden, nicht herstellerkonforme Bauteile",
+                 "Kraftfahrrechtliche Bestimmungen (iVm § 57a KFG 1967)"],
+    themen: [] },
+  { id: "elektronik", nr: 7, titel: "KFZ-Elektronik", paket: "M4, M5",
+    kenntnisse: ["Schnittstellen, PIN-Belegung und Kommunikation der Steuergeräte", "Diagnose über OBD und andere Schnittstellen, Schnittstellenprotokolle, Telematik",
+                 "Komfortsysteme, Codierung und Programmierung", "Sicherheits- und Fahrerassistenzsysteme (z. B. ABS, ESP, Airbag, Spurwechselassistent), eCall"],
+    themen: ["sensoren", "pwm", "can", "lin", "flexray", "busvergleich"] },
+  { id: "sicherheit", nr: 8, titel: "Sicherheitsmanagement, Gesundheitsschutz und Umweltschutz", paket: "M7",
+    kenntnisse: ["Arbeitnehmerschutzgesetz, Unfallverhütung, Arbeitsplatzevaluierung, AUVA und Arbeitsinspektion", "Sicherheitstechnik für Betriebsmittel (Hochvolt, Klimagase, Gasantriebe), betriebsanlagenrechtliche Maßnahmen (z. B. Feuerlöscher, Fluchtwege)",
+                 "Umweltschutz: Abfallwirtschaftsgesetz, Altfahrzeugverordnung, Ölabscheider, Altstoffverwertung"],
+    themen: [] }
+]);
+/** Gegenstände der Meisterprüfung in Prüfungsreihenfolge (Zeiten in FACTS.meister.gegenstaende). */
+var MEISTER_MODULE = deepFreeze([
+  { nr: 1, titel: "Fachlich praktische Prüfung", keys: ["m1a", "m1b1", "m1b2"] },
+  { nr: 2, titel: "Fachlich mündliche Prüfung", keys: ["m2a", "m2b"] },
+  { nr: 3, titel: "Fachtheoretische schriftliche Prüfung", keys: ["m3ft", "m3pz", "m3fk", "m3sk"] },
+  { nr: 4, titel: "Ausbilderprüfung", keys: ["m4"] },
+  { nr: 5, titel: "Unternehmerprüfung", keys: ["m5"] }
+]);
+/** Anrechnungsmöglichkeiten nach § 3 Abs. 5 (sofern die Inhalte der Anlage 2 erfüllt sind).
+    Ob und wie weit angerechnet wird, stellt die Meisterprüfungsstelle fest (Q.wkoNoeMp). */
+var MEISTER_ANRECHNUNG = deepFreeze({
+  keine:   { name: "Keine einschlägige Ausbildung", keys: [] },
+  lap:     { name: "Lehrabschluss Kraftfahrzeugtechnik, Karosseriebautechnik, Land- und Baumaschinentechnik oder Metalltechnik (Hauptmodul Fahrzeugbautechnik), auch Vorgängerlehrberuf", keys: ["m1a", "m2a"] },
+  bms:     { name: "Berufsbildende mittlere Schule mit einem für das Handwerk spezifischen Schwerpunkt", keys: ["m1a", "m2a"] },
+  bhs:     { name: "Berufsbildende höhere Schule mit einem für das Handwerk spezifischen Schwerpunkt", keys: ["m1a", "m2a", "m3ft", "m3pz", "m3fk", "m3sk"] },
+  studium: { name: "Hochschulstudium mit einem für das Handwerk spezifischen Schwerpunkt", keys: ["m1a", "m2a", "m3ft", "m3pz", "m3fk", "m3sk"] }
+});
+function meisterAnrechnung(art) {
+  var a = MEISTER_ANRECHNUNG[art] || MEISTER_ANRECHNUNG.keine, r = {};
+  a.keys.forEach(function (k) { r[k] = true; });
+  return r;
+}
+var MP_STUFE = { "mit Auszeichnung": 3, "mit gutem Erfolg": 2, "bestanden": 1 };
+/** Bewertung eines Moduls nach § 19. noten: { key: 1..5 } (Schulnoten), bei Modul 4/5 "bestanden" | "nicht" ;
+    anger: { key: true } für angerechnete Gegenstände. Ergebnis: { status, unklar }.
+    unklar = true: § 19 regelt „mit gutem Erfolg" bei angerechnetem Teil A nicht ausdrücklich – dann wird
+    nur „bestanden" angezeigt (konservativ) und auf die Meisterprüfungsstelle verwiesen. */
+function meisterModul(nr, noten, anger) {
+  var m = MEISTER_MODULE.filter(function (x) { return x.nr === nr; })[0];
+  var ab = m.keys.filter(function (k) { return !anger[k]; });
+  if (!ab.length) return { status: "angerechnet", unklar: false };
+  if (nr >= 4) {
+    var v = noten[m.keys[0]];
+    return { status: v === "bestanden" ? "bestanden" : v === "nicht" ? "nicht bestanden" : "offen", unklar: false };
+  }
+  var n = ab.map(function (k) { return noten[k]; });
+  if (n.some(function (x) { return x === 5; })) return { status: "nicht bestanden", unklar: false };
+  if (n.some(function (x) { return !(x >= 1 && x <= 4); })) return { status: "offen", unklar: false };
+  var sg = n.filter(function (x) { return x === 1; }).length, gu = n.filter(function (x) { return x <= 2; }).length, max = Math.max.apply(null, n);
+  var teilweise = ab.length < m.keys.length, aus = false, gut = false, unklar = false;
+  if (nr === 1 || nr === 2) {
+    if (!teilweise) {
+      var rest = m.keys.length - 1;   // Modul 1: zwei von drei, Modul 2: einer von zwei
+      aus = sg >= rest && max <= 2;
+      gut = gu >= rest && max <= 3;
+    } else {
+      aus = n.every(function (x) { return x === 1; });   // § 19 Abs. 8 bzw. 9
+      // „mit gutem Erfolg" ist hier nicht geregelt. Offen nur, wenn ihn die mildeste sinngemäße Lesart
+      // (ein Gegenstand höchstens „Gut", keiner schlechter als „Befriedigend") zuließe.
+      unklar = !aus && gu >= 1 && max <= 3;
+    }
+  } else {
+    aus = sg >= n.length / 2 && max <= 2;                  // § 19 Abs. 5
+    gut = gu >= n.length / 2 && max <= 3;
+  }
+  return { status: aus ? "mit Auszeichnung" : gut ? "mit gutem Erfolg" : "bestanden", unklar: unklar };
+}
+/** Gesamtbewertung nach § 19 Abs. 6 und 10. Ergebnis: { module: [{ nr, status, unklar }], status, unklar } */
+function meisterBewertung(noten, anger) {
+  var mods = MEISTER_MODULE.map(function (m) { var r = meisterModul(m.nr, noten || {}, anger || {}); return { nr: m.nr, status: r.status, unklar: r.unklar }; });
+  var st = function (nr) { return mods[nr - 1]; };
+  var out = { module: mods, status: "offen", unklar: false };
+  if (mods.some(function (m) { return m.status === "nicht bestanden"; })) { out.status = "nicht bestanden"; return out; }
+  if (mods.some(function (m) { return m.status === "offen"; })) return out;
+  var drei = st(3).status === "angerechnet" ? [st(1), st(2)] : [st(1), st(2), st(3)];
+  var stufen = drei.map(function (m) { return MP_STUFE[m.status] || 0; });
+  if (stufen.every(function (s) { return s === 3; })) out.status = "mit Auszeichnung";
+  else if (st(3).status !== "angerechnet" && stufen.every(function (s) { return s >= 2; })) out.status = "mit gutem Erfolg";
+  else {
+    out.status = "bestanden";
+    // „mit gutem Erfolg" bleibt offen, wenn jedes Modul unter dieser Stufe nur wegen fehlender Regelung darunter liegt
+    // oder Modul 3 zur Gänze angerechnet ist (§ 19 Abs. 10 regelt nur „mit Auszeichnung").
+    out.unklar = drei.every(function (m) { return (MP_STUFE[m.status] || 0) >= 2 || m.unklar; }) && (st(3).status === "angerechnet" || drei.some(function (m) { return m.unklar; }));
+  }
+  return out;
+}
+/** Bereich eines Themas (null, wenn nicht zugeordnet) */
+function meisterBereichVon(themaId) {
+  return MEISTER_BEREICHE.filter(function (b) { return b.themen.indexOf(themaId) >= 0; })[0] || null;
+}
+
 /* Signalfälle (Sensoren, PWM): Antwort nach Befund, Messwerte aus den Modellen oben */
 /* =====================================================================
    PAKET 7: BORDNETZ UND MESSEN
@@ -3198,7 +3362,9 @@ var KERN = {
   rcLaden: rcLaden, rcEntladen: rcEntladen, rlEin: rlEin, GL_MODELL: GL_MODELL, LASTEN: LASTEN, MOSFET_BEISPIEL: MOSFET_BEISPIEL, transistorSchalter: transistorSchalter, basisWiderstand: basisWiderstand,
   e12Werte: e12Werte, e12Auf: e12Auf, ledVorwiderstand: ledVorwiderstand, ledStrom: ledStrom, zdiodeStab: zdiodeStab,
   OSZI_SIGNALE: OSZI_SIGNALE, OSZI_VDIV: OSZI_VDIV, OSZI_SDIV: OSZI_SDIV, OSZI_RASTER: OSZI_RASTER, osziU: osziU, osziMittel: osziMittel, osziAnzeigeU: osziAnzeigeU, osziTrigger: osziTrigger, osziBild: osziBild, osziKennwerte: osziKennwerte,
-  RECHNEN: RECHNEN, RECHEN_TYPEN: RECHEN_TYPEN, rechenAufgabe: rechenAufgabe, rechenPruefen: rechenPruefen, parseZahl: parseZahl
+  RECHNEN: RECHNEN, RECHEN_TYPEN: RECHEN_TYPEN, rechenAufgabe: rechenAufgabe, rechenPruefen: rechenPruefen, parseZahl: parseZahl,
+  MEISTER_BEREICHE: MEISTER_BEREICHE, MEISTER_MODULE: MEISTER_MODULE, MEISTER_ANRECHNUNG: MEISTER_ANRECHNUNG, meisterAnrechnung: meisterAnrechnung,
+  meisterModul: meisterModul, meisterBewertung: meisterBewertung, meisterBereichVon: meisterBereichVon
 };
 root.KERN = KERN;
 })(typeof window !== "undefined" ? window : globalThis);
@@ -3229,7 +3395,7 @@ var reduziert = window.matchMedia && window.matchMedia("(prefers-reduced-motion:
 var SPEICHER_KEY = "kfz-elektronik-trainer.v1";
 function leer() {
   return { app: "kfz-elektronik-trainer", version: 1, faelle: {}, themen: {}, sr: {}, pruefungen: [],
-           einstellungen: { stromrichtung: "technisch", potenziale: false } };
+           einstellungen: { stromrichtung: "technisch", potenziale: false }, meister: { anrechnung: "keine", noten: {} } };
 }
 function normalisiere(d) {
   var n = leer();
@@ -3257,7 +3423,7 @@ function normalisiere(d) {
     if (!x || typeof x !== "object" || typeof x.datum !== "string") return;
     var g = {};
     Object.keys(x.gebiete || {}).slice(0, 30).forEach(function (k) {
-      var y = x.gebiete[k]; if (y && typeof y === "object" && k.length <= 60) g[k] = { n: zahl(y.n), richtig: Math.min(zahl(y.richtig), zahl(y.n)) };
+      var y = x.gebiete[k]; if (y && typeof y === "object" && k.length <= 120) g[k] = { n: zahl(y.n), richtig: Math.min(zahl(y.richtig), zahl(y.n)) };
     });
     var nn = zahl(x.n);
     n.pruefungen.push({ datum: x.datum.slice(0, 30), n: nn, richtig: Math.min(zahl(x.richtig), nn), offen: Math.min(zahl(x.offen), nn), minuten: zahl(x.minuten), dauerS: zahl(x.dauerS), gebiete: g });
@@ -3265,6 +3431,18 @@ function normalisiere(d) {
   var e = d.einstellungen || {};
   if (e.stromrichtung === "elektronen") n.einstellungen.stromrichtung = "elektronen";
   n.einstellungen.potenziale = e.potenziale === true;
+  // Paket M0: Ausgangslage und Noten der Meisterprüfung (ältere Dateien: leer)
+  var m = d.meister && typeof d.meister === "object" ? d.meister : {};
+  if (typeof m.anrechnung === "string" && Object.prototype.hasOwnProperty.call(K.MEISTER_ANRECHNUNG, m.anrechnung)) n.meister.anrechnung = m.anrechnung;
+  var no = m.noten && typeof m.noten === "object" ? m.noten : {};
+  K.MEISTER_MODULE.forEach(function (mo) {
+    mo.keys.forEach(function (k) {
+      if (!Object.prototype.hasOwnProperty.call(no, k)) return;
+      var v = no[k];
+      if (mo.nr >= 4) { if (v === "bestanden" || v === "nicht") n.meister.noten[k] = v; }
+      else if (v === 1 || v === 2 || v === 3 || v === 4 || v === 5) n.meister.noten[k] = v;
+    });
+  });
   return n;
 }
 function laden() {
@@ -6127,26 +6305,34 @@ var LABOR_INTRO = {
 
 var aktivesLabor = null;
 function aufraeumen() { if (aktivesLabor) { aktivesLabor.zerstoeren(); aktivesLabor = null; } }
-function setzeTitel(t) { document.title = t ? t + " – KFZ-Elektronik Trainer" : "KFZ-Elektronik Trainer"; }
+function setzeTitel(t) { document.title = t ? t + " – KFZ-Meister Trainer" : "KFZ-Meister Trainer"; }
 
 function seiteStart() {
   setzeTitel("");
-  var gebiete = {};
-  THEMEN.forEach(function (t) { (gebiete[t.gebiet] = gebiete[t.gebiet] || []).push(t); });
-  var h = "<section class='intro'><h2>Lernen mit Funktion, Aufbau, Fehler – und echter Messung</h2>" +
-    "<p>Jedes Thema erklärt <b>Funktion</b>, <b>Aufbau</b> und typische <b>Fehler</b>. Im <b>Schaltungslabor</b> rechnet die App Spannungen und Ströme aus der Schaltung, zeigt den Stromfluss und lässt dich mit dem virtuellen Multimeter messen. In den <b>Trainingsfällen</b> ist ein Fehler versteckt – finde ihn durch Messen.</p>" +
+  var h = "<section class='intro'><h2>Kfz-Meisterprüfung Österreich: lernen mit Funktion, Aufbau, Fehler – und echter Messung</h2>" +
+    "<p>Die Themen sind nach den acht Qualifikationsbereichen der Meisterprüfungsordnung geordnet. Jedes Thema erklärt <b>Funktion</b>, <b>Aufbau</b> und typische <b>Fehler</b>. Im <b>Schaltungslabor</b> rechnet die App Spannungen und Ströme aus der Schaltung, zeigt den Stromfluss und lässt dich mit dem virtuellen Multimeter messen. In den <b>Trainingsfällen</b> ist ein Fehler versteckt – finde ihn durch Messen.</p>" +
     "<button type='button' class='btn' id="+"'btnInstall' hidden>App installieren</button></section>";
-  Object.keys(gebiete).forEach(function (g) {
-    h += "<h3>" + esc(g) + "</h3>" + (g === "Hochvolt" ? hvHinweisHTML() : "") + "<ul class='karten'>";
-    gebiete[g].forEach(function (t) {
-      var gel = (P.themen[t.id] || { gelesen: [] }).gelesen.length;
-      var fa = faelleVon(t), gel2 = fa.filter(function (f) { return P.faelle[f.id] && P.faelle[f.id].richtig > 0; }).length;
-      h += "<li><a class='karte' href='#/thema/" + t.id + "'><b>" + esc(t.titel) + "</b><span class='klein'>" + gel + "/4 Teile angesehen · " + gel2 + "/" + fa.length + " Fälle gelöst</span></a></li>";
+  var leere = [];
+  K.MEISTER_BEREICHE.forEach(function (b) {
+    var th = b.themen.map(themaById).filter(Boolean);
+    if (!th.length) { leere.push(b); return; }
+    var gebiete = {};
+    th.forEach(function (t) { (gebiete[t.gebiet] = gebiete[t.gebiet] || []).push(t); });
+    h += "<h3>" + b.nr + ". " + esc(b.titel) + " <a class='klein' href='#/meister/" + b.id + "'>Prüfungsstoff</a></h3>";
+    Object.keys(gebiete).forEach(function (g) {
+      h += "<h4>" + esc(g) + "</h4>" + (g === "Hochvolt" ? hvHinweisHTML() : "") + "<ul class='karten'>";
+      gebiete[g].forEach(function (t) {
+        var gel = (P.themen[t.id] || { gelesen: [] }).gelesen.length;
+        var fa = faelleVon(t), gel2 = fa.filter(function (f) { return P.faelle[f.id] && P.faelle[f.id].richtig > 0; }).length;
+        h += "<li><a class='karte' href='#/thema/" + t.id + "'><b>" + esc(t.titel) + "</b><span class='klein'>" + gel + "/4 Teile angesehen · " + gel2 + "/" + fa.length + " Fälle gelöst</span></a></li>";
+      });
+      h += "</ul>";
     });
-    h += "</ul>";
   });
+  if (leere.length) h += "<h3>Weitere Bereiche der Meisterprüfung</h3><p class='klein'>Für diese Bereiche gibt es noch keine Themen. Den verlangten Stoff zeigt die Meister-Seite.</p><ul class='karten'>" +
+    leere.map(function (b) { return "<li><a class='karte' href='#/meister/" + b.id + "'><b>" + b.nr + ". " + esc(b.titel) + "</b><span class='klein'>geplant in Paket " + esc(b.paket) + "</span></a></li>"; }).join("") + "</ul>";
   var alleIds = alleFaelle().map(function (x) { return x.fall.id; }), nFaellig = K.srFaellige(P.sr, alleIds, Date.now()).length;
-  h = h.replace("</section>", "</section><ul class='karten'><li><a class='karte karte-lernen' href='#/lernen'><b>Lernen: Wiederholung und Prüfung</b><span class='klein'>" +
+  h = h.replace("</section>", "</section><ul class='karten'><li><a class='karte karte-lernen' href='#/meister'><b>Meisterprüfung: Module, Lernstoff, Notenrechner</b><span class='klein'>Was in den fünf Modulen verlangt wird und was dir angerechnet werden kann</span></a></li><li><a class='karte karte-lernen' href='#/lernen'><b>Lernen: Wiederholung und Prüfung</b><span class='klein'>" +
     (nFaellig ? nFaellig + (nFaellig === 1 ? " Fall" : " Fälle") + " zur Wiederholung fällig" : K.srNeue(P.sr, alleIds).length + " Fälle noch nie bearbeitet") + " · Prüfungsmodus mit Zeitlimit</span></a></li></ul>");
   h += "<h3>Werkzeuge</h3><ul class='karten'>" +
     "<li><a class='karte' href='#/fakten'><b>Fachwerte & Quellen</b><span class='klein'>Alle Zahlenwerte zentral, mit Quelle und Prüfstatus</span></a></li>" +
@@ -6328,7 +6514,7 @@ function restzeit() { return PR ? Math.max(0, PR.ende - Date.now()) : 0; }
 function uhrText(ms) { var s = Math.ceil(ms / 1000); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
 function pruefungStarten(anzahl, minuten, gebiete) {
   var gruppen = {};
-  alleFaelle().forEach(function (x) { if (gebiete.indexOf(x.thema.gebiet) >= 0) (gruppen[x.thema.gebiet] = gruppen[x.thema.gebiet] || []).push(x.fall.id); });
+  alleFaelle().forEach(function (x) { var g = lerngebiet(x.thema); if (gebiete.indexOf(g) >= 0) (gruppen[g] = gruppen[g] || []).push(x.fall.id); });
   var seed = Math.floor(Math.random() * 4294967296), jetzt = Date.now();
   prSpeichern({ fragen: K.pruefungZiehen(gruppen, anzahl, seed), antworten: {}, start: jetzt, ende: jetzt + minuten * 60000, minuten: minuten, seed: seed, ergebnis: null });
   location.hash = "#/pruefung/1";
@@ -6388,12 +6574,12 @@ function seitePruefungErgebnis() {
   setzeTitel("Prüfungsergebnis");
   var h = "<nav class='brot'><a href='#/lernen'>Lernen</a> › Prüfung › Ergebnis</nav><h2>Prüfungsergebnis</h2>" +
     "<p class='pr-ergebnis'><b>" + r.richtig + " von " + r.n + "</b> richtig (" + prozent(r.quote) + ")" + (r.offen ? " · " + r.offen + " nicht beantwortet" : "") + " · Zeit: " + uhrText(PR.dauerS * 1000) + " von " + PR.minuten + ":00</p>" +
-    "<h3>Nach Themengebiet</h3><table class='tab'><thead><tr><th>Gebiet</th><th>Richtig</th><th>Anteil</th></tr></thead><tbody>" +
-    Object.keys(r.gebiete).sort().map(function (g) { var x = r.gebiete[g]; return "<tr><td>" + esc(g) + "</td><td>" + x.richtig + " / " + x.n + "</td><td>" + balken(x.richtig / x.n) + "</td></tr>"; }).join("") + "</tbody></table>" +
+    "<h3>Nach Lerngebiet</h3><table class='tab'><thead><tr><th>Bereich: Lerngebiet</th><th>Richtig</th><th>Anteil</th></tr></thead><tbody>" +
+    Object.keys(r.gebiete).sort(nachReihe(lerngebieteListe())).map(function (g) { var x = r.gebiete[g]; return "<tr><td>" + esc(g) + "</td><td>" + x.richtig + " / " + x.n + "</td><td>" + balken(x.richtig / x.n) + "</td></tr>"; }).join("") + "</tbody></table>" +
     "<h3>Alle Fragen</h3><ol class='pr-liste'>" + r.einzel.map(function (e) {
       var x = findeFall(e.id), a = fallAntwort(x.thema, x.fall);
       var gew = a.optionen.filter(function (o) { return o.id === e.antwort; })[0], ri = a.optionen.filter(function (o) { return o.id === a.loesung; })[0];
-      return "<li class='" + (e.ok ? "pr-ok" : "pr-falsch") + "'><b>" + (e.ok ? "✓" : "✗") + " " + esc(x.fall.titel) + "</b> <span class='klein'>(" + esc(x.thema.gebiet) + ")</span><br>" +
+      return "<li class='" + (e.ok ? "pr-ok" : "pr-falsch") + "'><b>" + (e.ok ? "✓" : "✗") + " " + esc(x.fall.titel) + "</b> <span class='klein'>(" + esc(lerngebiet(x.thema)) + ")</span><br>" +
         "<span class='klein'>Deine Antwort: " + esc(gew ? gew.text : "keine") + (e.ok ? "" : " · Richtig: " + esc(ri.text)) + " · <a href='#/fall/" + e.id + "'>Fall üben</a></span></li>";
     }).join("") + "</ol>" +
     "<p class='klein'>Die Ergebnisse sind in die Lernkartei eingegangen: Falsche und offene Fragen liegen wieder in Fach 1.</p>" +
@@ -6405,8 +6591,95 @@ function balken(q) {
   return "<span class='q-wert'><span class='q-balken' aria-hidden='true'><span style='width:" + Math.round(q * 100) + "%'></span></span> " + prozent(q) + "</span>";
 }
 
+/* ---------------- Meisterprüfung: Module, Anrechnung, Lernstoff, Notenrechner ---------------- */
+function bereichTitel(t) { var b = K.meisterBereichVon(t.id); return b ? b.titel : "Ohne Zuordnung"; }
+function bereichStand(b) {
+  var th = b.themen.map(themaById).filter(Boolean), n = 0, gel = 0;
+  th.forEach(function (t) { faelleVon(t).forEach(function (f) { n++; if (P.faelle[f.id] && P.faelle[f.id].letztesErgebnis === true) gel++; }); });
+  return { themen: th, n: n, geloest: gel };
+}
+var MP_NOTEN = [["", "–"], ["1", "1 Sehr gut"], ["2", "2 Gut"], ["3", "3 Befriedigend"], ["4", "4 Genügend"], ["5", "5 Nicht genügend"]];
+function mpErgebnisHTML() {
+  var r = K.meisterBewertung(P.meister.noten, K.meisterAnrechnung(P.meister.anrechnung));
+  var txt = function (x) {
+    var cls = x.status === "nicht bestanden" ? "schlecht" : (x.status === "offen" ? "" : "gut");
+    return "<b class='" + cls + "'>" + esc(x.status) + "</b>" + (x.unklar ? "<br><span class='klein'>Ob „mit gutem Erfolg“: regelt § 19 für diesen Fall nicht ausdrücklich – bei der Meisterprüfungsstelle nachfragen.</span>" : "");
+  };
+  return "<table class='tab'><tbody>" + r.module.map(function (m) { return "<tr><td>Modul " + m.nr + "</td><td>" + txt(m) + "</td></tr>"; }).join("") +
+    "<tr><td><b>Meisterprüfung</b></td><td>" + txt(r) + "</td></tr></tbody></table>" +
+    (r.status === "nicht bestanden" ? "<p class='klein'>" + esc(F.meister.wiederholung.text) + ".</p>" : "");
+}
+function seiteMeister(fokus) {
+  setzeTitel("Meisterprüfung");
+  var M = P.meister, anger = K.meisterAnrechnung(M.anrechnung), G = {}, FM = F.meister;
+  FM.gegenstaende.forEach(function (g) { G[g.key] = g; });
+  var h = "<nav class='brot'><a href='#/'>Themen</a> › Meisterprüfung</nav><h2>Meisterprüfung Kraftfahrzeugtechnik (Österreich)</h2>" +
+    "<p>" + esc(FM.aufbau.text) + ". " + esc(FM.niveau.t) + ": " + esc(FM.niveau.text) + ". " + esc(FM.gratis.text) + ".</p>" +
+    "<p class='klein'>Grundlage: " + quelleHTML(K.Q.mpoKfz) + ". Maßgeblich ist immer die Meisterprüfungsstelle deiner Landeskammer.</p>" +
+    "<section class='karte-block'><h3>Deine Ausgangslage</h3><label class='feld'>Abgeschlossene Ausbildung <select id='mpAnr'>" +
+    Object.keys(K.MEISTER_ANRECHNUNG).map(function (k) { return "<option value='" + k + "'" + (k === M.anrechnung ? " selected" : "") + ">" + esc(K.MEISTER_ANRECHNUNG[k].name) + "</option>"; }).join("") + "</select></label>" +
+    "<p class='klein'>" + esc(FM.anrechnung.text) + ". " + esc(FM.anrechnung.n) + "</p></section>" +
+    "<h3>Module und Gegenstände</h3><table class='tab mp-tab'><thead><tr><th>Gegenstand</th><th>Form und Zeit</th><th>Für dich</th></tr></thead><tbody>" +
+    K.MEISTER_MODULE.map(function (m) {
+      return "<tr class='mp-modul'><td colspan='3'><b>Modul " + m.nr + ": " + esc(m.titel) + "</b></td></tr>" + m.keys.map(function (k) {
+        return "<tr><td>" + esc(G[k].id.replace(/^Modul \d+ (?:[AB] )?– /, "")) + (k === "m1a" || k === "m2a" ? " <span class='klein'>(Teil A)</span>" : k === "m1b1" || k === "m1b2" || k === "m2b" ? " <span class='klein'>(Teil B)</span>" : "") +
+          "</td><td>" + esc(G[k].text) + "</td><td>" + (anger[k] ? "<span class='klein'>angerechnet, wenn die Prüfungsstelle zustimmt</span>" : "<b>abzulegen</b>") + "</td></tr>";
+      }).join("");
+    }).join("") + "</tbody></table>" +
+    "<p class='klein'>" + esc(FM.teilB.text) + ". " + esc(FM.bewertung.text) + ". " + esc(FM.wiederholung.text) + ". Zeiten und Regeln: " + quelleHTML(FM.bewertung.q) + "</p>" +
+    "<p class='hinweis'>Grenze der App: Modul 1 ist eine praktische Prüfung am Fahrzeug und an der Werkbank. Die App trainiert Wissen, Messen und Diagnosestrategie, ersetzt aber nicht die Praxis.</p>" +
+    "<h3>Lernstoff nach Qualifikationsbereichen</h3><p>Die Prüfungsordnung beschreibt den Stoff in acht Bereichen (Anlage 1). Pro Bereich steht hier ein Auszug der verlangten Kenntnisse und was die App dazu schon enthält.</p>";
+  K.MEISTER_BEREICHE.forEach(function (b) {
+    var s = bereichStand(b);
+    h += "<section class='karte-block mp-bereich' id='b-" + b.id + "'><h4>" + b.nr + ". " + esc(b.titel) + "</h4><ul>" + b.kenntnisse.map(function (k) { return "<li>" + esc(k) + "</li>"; }).join("") + "</ul>" +
+      (s.themen.length ? "<p><b>In der App:</b> " + s.themen.length + " Themen, " + s.geloest + " von " + s.n + " Fällen gelöst " + balken(s.n ? s.geloest / s.n : null) + "</p><p class='klein'>" +
+        s.themen.map(function (t) { return "<a href='#/thema/" + t.id + "'>" + esc(t.titel) + "</a>"; }).join(" · ") + "</p>"
+        : "<p class='klein'>Noch keine Themen in der App – geplant in Paket " + esc(b.paket) + ".</p>") + "</section>";
+  });
+  h += "<h3>Notenrechner</h3><p class='klein'>Trage deine Noten ein (oder Wunschnoten zum Durchspielen). Die Auswertung folgt § 19 der Prüfungsordnung; angerechnete Gegenstände zählen nicht mit.</p>" +
+    "<table class='tab mp-noten'><tbody>" + K.MEISTER_MODULE.map(function (m) {
+      return m.keys.map(function (k) {
+        var v = M.noten[k] === undefined ? "" : String(M.noten[k]), feld;
+        if (anger[k]) feld = "<span class='klein'>angerechnet</span>";
+        else if (m.nr >= 4) feld = "<select data-mpn='" + k + "' aria-label='" + esc(G[k].id) + "'>" + [["", "–"], ["bestanden", m.nr === 4 ? "bestanden oder Ausbilderkurs absolviert" : "bestanden"], ["nicht", "nicht bestanden"]].map(function (o) { return "<option value='" + o[0] + "'" + (o[0] === v ? " selected" : "") + ">" + o[1] + "</option>"; }).join("") + "</select>";
+        else feld = "<select data-mpn='" + k + "' aria-label='" + esc(G[k].id) + "'>" + MP_NOTEN.map(function (o) { return "<option value='" + o[0] + "'" + (o[0] === v ? " selected" : "") + ">" + o[1] + "</option>"; }).join("") + "</select>";
+        return "<tr><td>" + esc(G[k].id) + "</td><td>" + feld + "</td></tr>";
+      }).join("");
+    }).join("") + "</tbody></table><h4>Ergebnis</h4><div class='mp-ergebnis' aria-live='polite'>" + mpErgebnisHTML() + "</div>" +
+    "<p class='klein'>Die Noten werden nur auf diesem Gerät gespeichert und mit dem Fortschritt exportiert.</p>";
+  app.innerHTML = h;
+  $("#mpAnr").addEventListener("change", function (e) { P.meister.anrechnung = e.target.value; speichern(); seiteMeister(); });
+  $(".mp-noten").addEventListener("change", function (e) {
+    var k = e.target.dataset && e.target.dataset.mpn; if (!k) return;
+    var v = e.target.value;
+    if (v === "") delete P.meister.noten[k]; else P.meister.noten[k] = /^\d$/.test(v) ? +v : v;
+    speichern(); $(".mp-ergebnis").innerHTML = mpErgebnisHTML();
+  });
+  if (fokus) { var el = document.getElementById("b-" + fokus); if (el) setTimeout(function () { el.scrollIntoView(); }, 0); }
+}
+
 /* ---------------- Lernübersicht ---------------- */
-function gebieteListe() { var g = []; THEMEN.forEach(function (t) { if (g.indexOf(t.gebiet) < 0 && faelleVon(t).length) g.push(t.gebiet); }); return g; }
+/** Lerngebiet = Qualifikationsbereich der MPO + bisheriges Themengebiet (ein Themengebiet kann in zwei Bereichen vorkommen) */
+function lerngebiet(t) { return bereichTitel(t) + ": " + t.gebiet; }
+/** Lerngebiete mit Fällen, in der Reihenfolge der Bereiche (Anlage 1) */
+function lerngebieteListe() {
+  var g = [];
+  K.MEISTER_BEREICHE.forEach(function (b) { b.themen.map(themaById).filter(Boolean).forEach(function (t) { var x = lerngebiet(t); if (g.indexOf(x) < 0 && faelleVon(t).length) g.push(x); }); });
+  THEMEN.forEach(function (t) { var x = lerngebiet(t); if (g.indexOf(x) < 0 && faelleVon(t).length) g.push(x); });   // nicht zugeordnete Themen zuletzt
+  return g;
+}
+/** Sortierfunktion nach einer vorgegebenen Reihe; Unbekanntes ans Ende */
+function nachReihe(reihe) { return function (a, b) { var i = reihe.indexOf(a), j = reihe.indexOf(b); return (i < 0 ? 1e9 : i) - (j < 0 ? 1e9 : j) || (a < b ? -1 : a > b ? 1 : 0); }; }
+function lerngebieteFieldset() {
+  var h = "", liste = lerngebieteListe();
+  K.MEISTER_BEREICHE.concat([{ titel: "Ohne Zuordnung", nr: "" }]).forEach(function (b) {
+    var eigene = liste.filter(function (g) { return g.indexOf(b.titel + ": ") === 0; });
+    if (!eigene.length) return;
+    h += "<fieldset class='fr-wahl'><legend class='klein'>" + (b.nr ? b.nr + ". " : "") + esc(b.titel) + "</legend>" + eigene.map(function (g) {
+      return "<label><input type='checkbox' class='prGebiet' value='" + esc(g) + "' checked> " + esc(g.slice(b.titel.length + 2)) + "</label>"; }).join("") + "</fieldset>";
+  });
+  return h;
+}
 function seiteLernen() {
   if (PR && !PR.ergebnis && restzeit() <= 0) return pruefungAbgeben();   // abgelaufene Prüfung wird gewertet, nicht verworfen
   setzeTitel("Lernen");
@@ -6425,10 +6698,11 @@ function seiteLernen() {
     h += "<section class='karte-block'><h3>Laufende Prüfung</h3><p>Restzeit " + uhrText(restzeit()) + ", " + Object.keys(PR.antworten).length + " von " + PR.fragen.length + " beantwortet.</p>" +
       "<div class='knopfreihe'><a class='btn' href='#/pruefung/1'>Fortsetzen</a><button type='button' class='btn sekundaer' id='prVerwerfen'>Verwerfen</button></div></section>";
   } else {
-    h += "<section class='karte-block'><h3>Prüfungsmodus</h3><p>Zufällig gezogene Fälle aus den gewählten Gebieten, reihum gemischt. Lösungen und Erklärungen siehst du erst nach der Abgabe; bei Zeitablauf wird automatisch abgegeben. Offene Fragen zählen als falsch.</p>" +
+    h += "<section class='karte-block'><h3>Prüfungsmodus</h3><p>Zufällig gezogene Fälle aus den gewählten Lerngebieten, reihum gemischt. Lösungen und Erklärungen siehst du erst nach der Abgabe; bei Zeitablauf wird automatisch abgegeben. Offene Fragen zählen als falsch.</p>" +
       "<div class='lab-leiste'><label class='feld'>Anzahl Fragen <select id='prAnzahl'>" + L.pruefungAnzahl.map(function (n) { return "<option value='" + n + "'>" + n + "</option>"; }).join("") + "</select></label>" +
       "<label class='feld'>Zeitlimit <select id='prMin'>" + L.pruefungMinuten.map(function (n) { return "<option value='" + n + "'" + (n === 15 ? " selected" : "") + ">" + n + " Minuten</option>"; }).join("") + "</select></label></div>" +
-      "<fieldset class='fr-wahl'><legend class='klein'>Themengebiete</legend>" + gebieteListe().map(function (g) { return "<label><input type='checkbox' class='prGebiet' value='" + esc(g) + "' checked> " + esc(g) + "</label>"; }).join("") + "</fieldset>" +
+      lerngebieteFieldset() +
+      "<p class='klein'>Das ist ein Wissenstest mit Auswahlantworten. Die schriftliche Prüfung in Modul 3 besteht aus offenen Aufgaben (z. B. 120 Minuten Fachtechnologie); Probeprüfungen in diesem Format sind für ein späteres Paket geplant.</p>" +
       "<p><button type='button' class='btn' id='prStart'>Prüfung starten</button></p>" +
       (PR && PR.ergebnis ? "<p class='klein'><a href='#/pruefung/ergebnis'>Ergebnis der letzten Prüfung ansehen</a></p>" : "") + "</section>";
   }
@@ -6438,7 +6712,7 @@ function seiteLernen() {
   var st = $("#prStart");
   if (st) st.addEventListener("click", function () {
     var gb = Array.prototype.filter.call(app.querySelectorAll(".prGebiet"), function (c) { return c.checked; }).map(function (c) { return c.value; });
-    if (!gb.length) { toast("Bitte mindestens ein Themengebiet wählen."); return; }
+    if (!gb.length) { toast("Bitte mindestens ein Lerngebiet wählen."); return; }
     pruefungStarten(+$("#prAnzahl").value, +$("#prMin").value, gb);
   });
 }
@@ -6458,7 +6732,7 @@ function seiteFakten() {
   var GRUPPEN = [["hv", "Hochvolt (UN R100)"], ["ove", "Österreich: OVE-Richtlinie R 19"], ["can", "CAN"], ["lin", "LIN"], ["flexray", "FlexRay"], ["eth", "Automotive Ethernet"],
                  ["klemmen", "Klemmenbezeichnungen (DIN 72552)"], ["generator", "Generator"], ["motor", "Elektromotoren, Starter"], ["sensor", "Sensoren"], ["aktor", "Aktoren (PWM)"], ["diode", "Diode und Freilaufdiode"],
                  ["batterie", "Starterbatterie"], ["ruhestrom", "Ruhestrom"], ["spannungsfall", "Spannungsfall (HELLA-Beispielwerte)"], ["leitung", "Leitungen"], ["sicherung", "Flachstecksicherungen"],
-                 ["kondensator", "Kondensator"], ["spule", "Spule"], ["transistor", "Transistor und MOSFET"], ["led", "LED"], ["zdiode", "Z-Diode"], ["oszi", "Oszilloskop"], ["ereihe", "Normreihe E12"],
+                 ["kondensator", "Kondensator"], ["spule", "Spule"], ["transistor", "Transistor und MOSFET"], ["led", "LED"], ["zdiode", "Z-Diode"], ["oszi", "Oszilloskop"], ["ereihe", "Normreihe E12"], ["meister", "Meisterprüfung Kraftfahrzeugtechnik (Österreich)"],
                  ["messgeraet", "Messgerät"], ["physik", "Physik"]];
   var h = "<nav class='brot'><a href='#/'>Themen</a> › Fachwerte</nav><h2>Fachwerte & Quellen</h2>" +
     "<p>Stand: " + esc(F.meta.stand) + ", geprüft am " + esc(F.meta.geprueft) + ". Alle Zahlenwerte der App kommen aus dieser Tabelle oder sind als Rechenbeispiel gekennzeichnet.</p>" +
@@ -6496,15 +6770,23 @@ function empfehlung(ga) {
 }
 function seiteFortschritt() {
   setzeTitel("Fortschritt");
-  var faelle = alleFaelle().map(function (x) { return { id: x.fall.id, gebiet: x.thema.gebiet }; }), jetzt = Date.now();
-  var ga = K.gebietsAuswertung(faelle, P.faelle, P.sr, jetzt), reihe = gebieteListe();
-  ga.sort(function (a, b) { return reihe.indexOf(a.gebiet) - reihe.indexOf(b.gebiet); });
+  var alle = alleFaelle(), jetzt = Date.now();
+  var zeile = function (e, titel) {
+    return "<tr><td>" + titel + "<br><span class='klein'>" + e.sicher + " sicher</span></td><td>" + e.geloest + " / " + e.n +
+      "<br><span class='klein'>" + e.bearbeitet + " bearbeitet</span></td><td>" + balken(e.quote) + (e.quote !== null ? "<br><span class='klein'>" + (e.richtig + e.falsch) + " Versuche</span>" : "") + "</td><td>" + e.faellig + "</td></tr>";
+  };
+  var kopf = "<table class='tab ga-tab'><thead><tr><th>{T}</th><th>Gelöst</th><th>Treffer</th><th>Fällig</th></tr></thead><tbody>";
+  var gb = K.gebietsAuswertung(alle.map(function (x) { return { id: x.fall.id, gebiet: bereichTitel(x.thema) }; }), P.faelle, P.sr, jetzt), gbMap = {};
+  gb.forEach(function (e) { gbMap[e.gebiet] = e; });
+  var ga = K.gebietsAuswertung(alle.map(function (x) { return { id: x.fall.id, gebiet: lerngebiet(x.thema) }; }), P.faelle, P.sr, jetzt), reihe = lerngebieteListe();
+  ga.sort(function (a, b) { return nachReihe(reihe)(a.gebiet, b.gebiet); });
   var h = "<nav class='brot'><a href='#/'>Themen</a> › Fortschritt</nav><h2>Fortschritt</h2>" +
-    "<h3>Auswertung nach Themengebiet</h3><table class='tab ga-tab'><thead><tr><th>Gebiet</th><th>Gelöst</th><th>Treffer</th><th>Fällig</th></tr></thead><tbody>" +
-    ga.map(function (e) {
-      return "<tr><td>" + esc(e.gebiet) + "<br><span class='klein'>" + e.sicher + " sicher</span></td><td>" + e.geloest + " / " + e.n +
-        "<br><span class='klein'>" + e.bearbeitet + " bearbeitet</span></td><td>" + balken(e.quote) + (e.quote !== null ? "<br><span class='klein'>" + (e.richtig + e.falsch) + " Versuche</span>" : "") + "</td><td>" + e.faellig + "</td></tr>";
-    }).join("") + "</tbody></table>" +
+    "<h3>Nach Qualifikationsbereich der Meisterprüfung</h3>" + kopf.replace("{T}", "Bereich") +
+    K.MEISTER_BEREICHE.map(function (b) {
+      var e = gbMap[b.titel], t = b.nr + ". <a href='#/meister/" + b.id + "'>" + esc(b.titel) + "</a>";
+      return e ? zeile(e, t) : "<tr><td>" + t + "</td><td colspan='3' class='klein'>noch keine Inhalte – geplant in Paket " + esc(b.paket) + "</td></tr>";
+    }).join("") + (gbMap["Ohne Zuordnung"] ? zeile(gbMap["Ohne Zuordnung"], "Ohne Zuordnung") : "") + "</tbody></table>" +
+    "<h3>Nach Lerngebiet</h3>" + kopf.replace("{T}", "Bereich: Lerngebiet") + ga.map(function (e) { return zeile(e, esc(e.gebiet)); }).join("") + "</tbody></table>" +
     "<p class='klein'><b>Gelöst</b>: letzter Versuch richtig. <b>Treffer</b>: Anteil richtiger Antworten über alle Versuche, aus Training, Wiederholung und Prüfung. Bei wenigen Versuchen ist er noch wenig aussagekräftig. <b>Sicher</b>: Fall liegt in Fach 4 oder 5 der Lernkartei.</p>" +
     empfehlung(ga);
   if (P.pruefungen.length) {
@@ -6541,6 +6823,7 @@ function route() {
   else if (teile[0] === "thema") seiteThema(teile[1], teile[2]);
   else if (teile[0] === "fall") seiteFall(teile[1]);
   else if (teile[0] === "fakten") seiteFakten();
+  else if (teile[0] === "meister") seiteMeister(teile[1]);
   else if (teile[0] === "fortschritt") seiteFortschritt();
   else if (teile[0] === "lernen") seiteLernen();
   else if (teile[0] === "wiederholen") seiteWiederholen(teile[1]);

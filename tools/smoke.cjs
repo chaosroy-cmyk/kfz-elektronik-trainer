@@ -517,11 +517,11 @@ server.listen(0, "127.0.0.1", async () => {
     await p.click("#rueck a.btn"); await p.waitForFunction(() => /2 von/.test(document.querySelector(".brot").textContent));
     pruefe(/1 von 5/.test(brot1) && /2 von 6/.test(await txt(".brot")), "Falsch beantworteter Fall kommt in der Sitzung noch einmal");
     await p.goto(base + "index.html#/lernen"); await p.waitForSelector("#prStart");
-    for (const c of await p.$$(".prGebiet")) if ((await c.getAttribute("value")) !== "Bussysteme") await c.uncheck();
+    for (const c of await p.$$(".prGebiet")) if ((await c.getAttribute("value")) !== "KFZ-Elektronik: Bussysteme") await c.uncheck();
     await p.selectOption("#prAnzahl", "10"); await p.click("#prStart"); await p.waitForSelector("#uhr");
     pruefe(/Restzeit 1[45]:\d\d/.test(await txt("#uhr")), "Prüfung läuft mit Zeitlimit 15 min");
     const pr = await p.evaluate(() => JSON.parse(sessionStorage.getItem("kfz-elektronik-trainer.pruefung")));
-    pruefe(pr.fragen.length === 10 && pr.fragen.every(q => q.gebiet === "Bussysteme") && new Set(pr.fragen.map(q => q.id)).size === 10, "10 verschiedene Fragen aus dem gewählten Gebiet");
+    pruefe(pr.fragen.length === 10 && pr.fragen.every(q => q.gebiet === "KFZ-Elektronik: Bussysteme") && new Set(pr.fragen.map(q => q.id)).size === 10, "10 verschiedene Fragen aus dem gewählten Gebiet");
     pruefe(!(await p.$("#pruefen")) && !/Richtig!/.test(await txt("main")), "Prüfung: keine Lösung vor der Abgabe");
     const l1 = await loesung(pr.fragen[0].id); await p.selectOption("#antwort", l1);
     const frage = n => p.waitForFunction(n => new RegExp("Frage " + n + " von").test(document.querySelector(".brot").textContent), n);
@@ -538,8 +538,10 @@ server.listen(0, "127.0.0.1", async () => {
     await p.goto(base + "index.html#/pruefung/3"); await p.waitForSelector(".pr-ergebnis");
     pruefe(!(await p.$("#antwort")), "Abgegebene Prüfung lässt sich nicht weiter bearbeiten");
     await p.goto(base + "index.html#/fortschritt"); await p.waitForSelector(".ga-tab");
-    const gaZeilen = await p.$$(".ga-tab tbody tr");
-    pruefe(gaZeilen.length === 6 && /Bussysteme/.test(await txt(".ga-tab")) && /Hochvolt/.test(await txt(".ga-tab")), "Auswertung nach 6 Themengebieten");
+    const gaTabs = await p.$$(".ga-tab");
+    const bZeilen = await gaTabs[0].$$("tbody tr"), lZeilen = await gaTabs[1].$$("tbody tr"), bTxt = await gaTabs[0].textContent(), lTxt = await gaTabs[1].textContent();
+    pruefe(bZeilen.length === 8 && /5\. KFZ-Elektrik/.test(bTxt) && /noch keine Inhalte – geplant in Paket M1/.test(bTxt) && !/Ohne Zuordnung/.test(bTxt), "Auswertung nach den 8 Qualifikationsbereichen (leere sichtbar)");
+    pruefe(lZeilen.length === 7 && /KFZ-Elektronik: Bussysteme/.test(lTxt) && /KFZ-Elektrik: Hochvolt/.test(lTxt), "Auswertung nach 7 Lerngebieten");
     pruefe(/Prüfungen/.test(await txt("main")) && /1 \/ 10/.test(await txt("main")), "Prüfungsverlauf auf der Fortschrittsseite");
     await shot("lernen-fortschritt.png");
     const norm = await p.evaluate(() => {
@@ -548,6 +550,41 @@ server.listen(0, "127.0.0.1", async () => {
       return { sr: n.sr, pr: n.pruefungen[0], alt: [alt.sr, alt.pruefungen] };
     });
     pruefe(JSON.stringify(norm.sr) === '{"b":{"fach":3,"faellig":5}}' && norm.pr.richtig === 5 && JSON.stringify(norm.alt) === "[{},[]]", "Import prüft Lernkartei/Prüfungen; alte Dateien ohne diese Felder gehen");
+
+    // Paket M0: Meisterprüfung
+    await p.goto(base + "index.html#/"); await p.waitForSelector("main h3");
+    const startTxt = await txt("main");
+    pruefe(/5\. KFZ-Elektrik/.test(startTxt) && /7\. KFZ-Elektronik/.test(startTxt) && /Weitere Bereiche der Meisterprüfung/.test(startTxt) && (await p.$$("a.karte[href^='#/meister/']")).length === 6, "Startseite nach Qualifikationsbereichen, 6 leere Bereiche verlinkt");
+    pruefe(await p.evaluate(() => window.TRAINER.THEMEN.every(t => window.KERN.meisterBereichVon(t.id))), "Jedes Thema ist einem Qualifikationsbereich zugeordnet");
+    pruefe(await p.evaluate(() => { const ids = []; window.KERN.MEISTER_BEREICHE.forEach(b => b.themen.forEach(t => ids.push(t))); return new Set(ids).size === ids.length && ids.every(id => window.TRAINER.THEMEN.some(t => t.id === id)); }), "Bereichszuordnung ohne Doppelte und ohne unbekannte Themen");
+    await p.goto(base + "index.html#/meister"); await p.waitForSelector(".mp-noten");
+    pruefe((await p.$$(".mp-bereich")).length === 8 && /Modul 5: Unternehmerprüfung/.test(await txt(".mp-tab")) && /Ende nach 17 h/.test(await txt(".mp-tab")), "Meister-Seite: 8 Bereiche, 5 Module mit Zeiten");
+    pruefe((await p.$$("select[data-mpn]")).length === 11, "Ohne Anrechnung: 11 Gegenstände im Notenrechner");
+    await p.selectOption("#mpAnr", "lap"); await p.waitForFunction(() => document.querySelectorAll("select[data-mpn]").length === 9);
+    pruefe(/angerechnet, wenn die Prüfungsstelle zustimmt/.test(await txt(".mp-tab")), "Lehrabschluss: Teil A als angerechnet markiert");
+    for (const [k, v] of [["m1b1", "1"], ["m1b2", "1"], ["m2b", "2"], ["m3ft", "1"], ["m3pz", "2"], ["m3fk", "1"], ["m3sk", "2"], ["m4", "bestanden"]]) await p.selectOption("select[data-mpn='" + k + "']", v);
+    pruefe(/offen/.test(await txt(".mp-ergebnis")), "Notenrechner: ohne Modul 5 offen");
+    await p.selectOption("select[data-mpn='m5']", "bestanden");
+    const erg = await txt(".mp-ergebnis");
+    pruefe(/Modul 1\s*mit Auszeichnung/.test(erg) && /Modul 3\s*mit Auszeichnung/.test(erg) && /Meisterprüfung\s*bestanden/.test(erg) && /nicht ausdrücklich/.test(erg), "Notenrechner: Teil A angerechnet, B mit Sehr gut → Modul 1 mit Auszeichnung; Modul 2 mit Gut → gesamt bestanden mit Hinweis");
+    const mGesp = await P6();
+    pruefe(mGesp.meister.anrechnung === "lap" && mGesp.meister.noten.m5 === "bestanden" && mGesp.meister.noten.m1b1 === 1, "Ausgangslage und Noten gespeichert");
+    await p.selectOption("select[data-mpn='m2b']", "5");
+    pruefe(/nicht bestanden/.test(await txt(".mp-ergebnis")) && /negativ bewerteten/.test(await txt(".mp-ergebnis")), "Note 5 → nicht bestanden mit Wiederholungshinweis");
+    await p.goto(base + "index.html#/meister/fahrwerk"); await p.waitForSelector("#b-fahrwerk");
+    pruefe(/geplant in Paket M2/.test(await txt("#b-fahrwerk")), "Direktlink auf einen Bereich");
+    const mnorm = await p.evaluate(() => window.TRAINER.normalisiere({ app: "kfz-elektronik-trainer", version: 1, meister: { anrechnung: "toString", noten: { m1a: 6, m1b1: 2, m3ft: "1", m4: "ja", m5: "nicht", fremd: 1 } } }).meister);
+    pruefe(JSON.stringify(mnorm) === '{"anrechnung":"keine","noten":{"m1b1":2,"m5":"nicht"}}', "Import prüft Meister-Daten");
+    for (const w of [360, 390]) {
+      await p.setViewportSize({ width: w, height: 800 });
+      for (const r of ["meister", "", "lernen", "fortschritt"]) {
+        await p.goto(base + "index.html#/" + r); await p.waitForSelector("main h2, main h3");
+        const sw = await p.evaluate(() => document.documentElement.scrollWidth);
+        pruefe(sw <= w, "Breite " + w + " px ohne Querscrollen: #/" + r + " (" + sw + ")");
+      }
+    }
+    await shot("meister.png");
+    await p.setViewportSize({ width: 400, height: 860 });
 
     await p.goto(base + "index.html#/fakten");
     pruefe((await p.$$(".fakt")).length > 50, "Fachwerte-Seite listet alle FACTS");
@@ -574,7 +611,7 @@ server.listen(0, "127.0.0.1", async () => {
     await p.reload({ waitUntil: "load" });
     await ctx.setOffline(true);
     await p.reload({ waitUntil: "load" });
-    pruefe(/KFZ-Elektronik Trainer/.test(await p.textContent("h1")), "Offline-Start aus dem Service-Worker-Cache");
+    pruefe(/KFZ-Meister Trainer/.test(await p.textContent("h1")), "Offline-Start aus dem Service-Worker-Cache");
     await ctx.setOffline(false);
   } catch (e) { fehler.push("Abbruch: " + e.message); }
   await browser.close(); server.close();

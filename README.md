@@ -16,6 +16,12 @@ Cloudflare Pages ausgeliefert. Die Oberfläche ist deutsch.
 | Grundlagen | Diode und Freilaufdiode | Schaltungslabor (Durchlass/Sperr, Relais mit Freilaufdiode) und Abschaltvorgang mit/ohne Diode | 2 |
 | Grundlagen | Relais | Schaltungslabor (Steuer- und Laststrom getrennt) | 1 |
 | Grundlagen | Klemmenbezeichnungen (DIN 72552 und Praxis) | Zündanlassschalter mit Kl. 30/15/X/50 und Starter | 2 |
+| Grundlagen | Rechentraining | Zufallsaufgaben mit eigener Eingabe (Ohm, Leistung, Reihe/Parallel, Leitung, LED, RC, MOSFET), Lösungsweg | 4 |
+| Grundlagen | LED und Z-Diode | LED-Vorwiderstand mit E12-Normwert, verpolte LED; Z-Dioden-Stabilisierung mit Kennlinie U_A(U_E) | 4 |
+| Grundlagen | Kondensator und RC-Glied | Lade-/Entladekurve mit Zeitkonstante, Cursor und Abspielen | 4 |
+| Grundlagen | Spule und Induktion | Einschaltstrom, Spulenspannung und Energie mit Zeitkonstante | 4 |
+| Grundlagen | Transistor und MOSFET als Schalter | Low-Side-Schalter mit NPN (Basisstrom, Übersteuerung) oder MOSFET (U_GS, RDS(on)), Verlustleistung | 5 |
+| Grundlagen | Oszilloskop-Grundlagen | virtuelles Oszilloskop: V/div, s/div, Triggerpegel und -flanke, AC/DC, Tastkopf 1:1/10:1, Auswertung | 4 |
 | Sensoren und Aktoren | Sensoren (NTC, Induktivgeber, Hallgeber, Lambdasonde) | Kennlinien, Geberrad 60 − 2 mit Oszillogramm | 4 (Signal deuten) |
 | Sensoren und Aktoren | Aktoren mit PWM | Tastverhältnis, Messpunkt masse-/plusseitig, Multimeter-Mittelwert | 3 (Signal deuten) |
 | Sensoren und Aktoren | Elektromotoren (Reihenschluss-, Permanentmagnet-, Schritt-, BLDC-, Asynchron- und Synchronmotor) | Fensterheber mit Drehrichtungsumkehr über zwei Relais | 2 |
@@ -42,7 +48,7 @@ Arbeiten nur mit Qualifikation und nach Herstellervorgabe.“
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor-, PWM-, Bus-, Hochvolt- und Bordnetzmodelle sowie das Lernsystem (ohne DOM), `<script id="ui">` die Oberfläche |
+| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor-, PWM-, Bus-, Hochvolt-, Bordnetz- und Grundlagenmodelle sowie das Lernsystem (ohne DOM), `<script id="ui">` die Oberfläche |
 | `manifest.webmanifest` | PWA-Manifest |
 | `sw.js` | Service Worker: Precache; Navigation network-first, alles andere cache-first; Update erst nach Bestätigung durch den Nutzer |
 | `icons/` | SVG-Quellen sowie PNGs (192, 512, maskable, apple-touch) |
@@ -193,6 +199,23 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - **Leitungen**: R = ρ · l / A, ΔU = I · R, P = I² · R. Höchstwiderstand je Meter und Dauerstrom-Anhaltspunkte aus der
   HELLA-Übersicht (1 bis 50 mm²). Farbcode der Flachstecksicherungen 1–40 A nach der Littelfuse-Tabelle.
 
+## Grundlagen Paket 8 (Rechenbeispiele, schematisch)
+
+- **Kondensator/Spule**: u_C = U0 · (1 − e^(−t/τ)) mit τ = R · C, Entladen U0 · e^(−t/τ); i_L = U/R · (1 − e^(−t/τ)) mit
+  τ = L / R, W = ½ · L · i². Kennzahlen (63 %, 99,3 % nach 5 τ, 37 %) aus Wikibooks, BTU E02 und C.C. Buchner. Im Fall
+  ist die Kapazität bzw. Induktivität verdeckt und wird aus der Kurve bestimmt.
+- **Transistor/MOSFET**: Low-Side-Schalter an 12 V. NPN mit B = 100, U_CE(sat) = 0,2 V (Modellannahmen) und U_BE = 0,7 V;
+  sperrt / durchgeschaltet / nicht voll durchgeschaltet (linear, I_C = B · I_B). MOSFET mit RDS(on) 3,1 mΩ bei 5 V und
+  2,2 mΩ bei 10 V (Beispiel aus der Quelle), andere U_GS werden nicht modelliert. Übersteuerungsfaktor 5 bis 10 (ELV).
+- **LED/Z-Diode**: R_V = (U − U_F) / I_F, aufgerundet auf die E12-Reihe (IEC 60063), damit der Strom nicht über dem Sollwert
+  liegt. Flussspannungen als Richtwerte (mikrocontroller.net). Z-Diode ideal (genau U_Z, sobald Strom fließt);
+  I_Z,min und differenzieller Widerstand sind nicht modelliert.
+- **Oszilloskop**: Raster 10 × 8 Kästchen, Triggerpunkt in der Bildmitte, Triggersuche auf der angezeigten Spannung (mit
+  Kopplung und Tastkopffaktor). AC-Kopplung zieht den Mittelwert ab (ohne Einschwingen). Tastkopf teilt durch 1 oder 10,
+  das Oszilloskop multipliziert mit dem eingestellten Faktor; ohne Trigger läuft das Bild durch.
+- **Rechentraining**: neun Aufgabentypen, mit Startwert reproduzierbar (`rechenAufgabe(typ, seed)`), Toleranz 2 %.
+- **Schaltplan lesen** ist auf Paket 9 verschoben (siehe Lehrplan-Abgleich).
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
@@ -208,7 +231,8 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
       auf jeder HV-Seite
 - [x] **Paket 6** Lernsystem: Lernkartei (Spaced Repetition), Prüfungsmodus mit Zeitlimit, Auswertung nach Themengebiet
 - [x] **Paket 7** Bordnetz und Messen: Starterbatterie, Ruhestrommessung, Spannungsfallmessung, Leitungen und Sicherungen
-- [ ] **Pakete 8–13** Ausbau auf den kompletten Lehrplan, siehe [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
+- [x] **Paket 8** Grundlagen: Kondensator, Spule, Transistor/MOSFET, LED/Z-Diode, Oszilloskop-Grundlagen, Rechentraining
+- [ ] **Pakete 9–13** Ausbau auf den kompletten Lehrplan, siehe [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
       (die frühere Trainer-`index.html` mit 14 Fällen ist nicht mehr vorhanden; die Inhalte entstehen neu)
 
 ## Offene Punkte (TODO-PRUEFEN)

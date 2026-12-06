@@ -28,12 +28,13 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ geplant (Paket in Klammern)
 | Position (sinngemäß, AO) | Thema in der App | Stand |
 |---|---|---|
 | Grundkenntnisse der berufsspezifischen Elektrik und Elektronik | Grundstromkreis, Reihen-/Parallelschaltung, Diode, Relais | ✅ |
-| | Kondensator, Spule/Induktion, Transistor/MOSFET, Z-Diode/LED | ⬜ (P8) |
+| | Kondensator, Spule/Induktion, Transistor/MOSFET, Z-Diode/LED | ✅ (P8) |
 | Lesen von Schaltplänen und Anschlussplänen | Klemmenbezeichnungen | 🟡 |
-| | Schaltplan lesen (Symbole, Strompfade, Stromlaufplan nach Strompfaden) | ⬜ (P8) |
+| | Schaltplan lesen (Symbole, Strompfade, Stromlaufplan nach Strompfaden) | ⬜ (P9, von P8 verschoben) |
 | Messen berufsspezifischer Größen mit elektrischen und elektronischen Mess- und Prüfgeräten | Multimeter in allen Netzlisten-Laboren, Oszillogramme bei Sensoren, Generator und Bussen | 🟡 |
 | | Ruhestrommessung, Spannungsfallmessung | ✅ (P7) |
-| | Oszilloskop-Grundlagen (Zeitbasis, Trigger, Kopplung), Stromzange | ⬜ (P8) |
+| | Oszilloskop-Grundlagen (Zeitbasis, Trigger, Kopplung, Tastkopf) | ✅ (P8) |
+| | Stromzange (bei der Ruhestrommessung) | ✅ (P7) |
 | Spannungserzeuger: Starterbatterien, Generatoren | Generator, Ladesystem | ✅ |
 | | Starterbatterie (Ruhespannung, Ladezustand, Batteriesensor) | ✅ (P7) |
 | Verbraucher, Bordnetz | Startsystem, Elektromotoren | ✅ |
@@ -76,8 +77,8 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ geplant (Paket in Klammern)
 | Prüfungsgegenstand | Abdeckung |
 |---|---|
 | Kraftfahrzeugtechnik – Kraftfahrzeugelektrik und -elektronik, Diagnose | Themen, Trainingsfälle, Prüfungsmodus |
-| Angewandte Mathematik – Berechnungen zu elektrischen und elektronischen Schaltungen | Netzlisten-Labore rechnen U, I, R, P; ⬜ Rechenaufgaben mit eigener Eingabe (P8) |
-| Fachzeichnen – elektrische Schaltskizze | ⬜ Schaltplan lesen (P8) |
+| Angewandte Mathematik – Berechnungen zu elektrischen und elektronischen Schaltungen | Netzlisten-Labore rechnen U, I, R, P; Rechentraining mit eigener Eingabe ✅ (P8) |
+| Fachzeichnen – elektrische Schaltskizze | ⬜ Schaltplan lesen (P9) |
 
 ## Pakete
 
@@ -88,11 +89,14 @@ Cache-Version.
 | Paket | Inhalt | Gebiet |
 |---|---|---|
 | P7 ✅ | Starterbatterie, Ruhestrommessung, Spannungsfallmessung, Leitungen und Sicherungen | Bordnetz und Messen |
-| P8 | Kondensator, Spule, Transistor/MOSFET, Z-Diode/LED, Schaltplan lesen, Oszilloskop-Grundlagen, Rechenaufgaben | Grundlagen |
-| P9 | Leuchtmittel, Scheinwerfer und Leuchtweitenregelung, Blinker, Anhängersteckdose | Beleuchtung |
+| P8 ✅ | Kondensator, Spule, Transistor/MOSFET, Z-Diode/LED, Oszilloskop-Grundlagen, Rechentraining | Grundlagen |
+| P9 | Schaltplan lesen (Schaltzeichen, Stromlaufplan in aufgelöster Darstellung) am Beispiel Beleuchtung; Leuchtmittel, Scheinwerfer und Leuchtweitenregelung, Blinker, Anhängersteckdose | Grundlagen / Beleuchtung |
 | P10 | Zündanlage, Einspritzventile, Motorsensoren, E-Gas, Glühanlage, OBD und Fehlerspeicher | Motormanagement |
 | P11 | Raddrehzahlsensoren ABS/ESP, Airbag, Reifendruckkontrolle, EPS, elektrische Parkbremse, Fahrerassistenz | Sicherheitselektronik |
 | P12 | Zentralverriegelung, Einklemmschutz, Klima/Heizung, Sitzheizung, Wegfahrsperre/DWA, Infotainment, Gateway | Komfort- und Systemelektronik |
 | P13 | HV-Batterie/BMS, Schütze und Vorladung, E-Maschine/Inverter, DC/DC, Laden AC/DC, Hybridarten | Hochvolt |
+
+„Schaltplan lesen“ wurde von P8 nach P9 verschoben: Schaltzeichen und Stromlaufpläne werden dort an den echten
+Beleuchtungsschaltungen geübt, und die Normgrundlage (Schaltzeichen, Kennzeichnung) wird vorher eigens geprüft.
 
 Die Reihenfolge folgt der Ausbildung: Bordnetz und Grundlagen zuerst, weil spätere Systeme darauf aufbauen.

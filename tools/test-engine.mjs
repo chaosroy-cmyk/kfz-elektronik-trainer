@@ -882,3 +882,101 @@ test("Leitung: Widerstand, Spannungsfall, Tabellen, Sicherungsfarben", () => {
   const lt1 = K.SIGNAL_FAELLE.leitungen.find(x => x.id === "lt-1");
   assert.equal(lt1.antworten.find(a => a.id === lt1.loesung).text, K.zahl(r.dU, 2) + " V");
 });
+
+/* ---------------- Paket 8: Grundlagen ---------------- */
+const fall8 = id => Object.values(K.SIGNAL_FAELLE).flat().find(f => f.id === id);
+test("RC-Glied: Zeitkonstante, 63 %, 5 τ, Entladen", () => {
+  const r = K.rcLaden(12, 10000, 100e-6, 1);
+  nah(r.tau, 1); nah(r.anteil, 1 - Math.exp(-1));
+  assert.ok(Math.abs(r.anteil * 100 - K.FACTS.kondensator.laden1.v) < 0.5, "nach 1 τ etwa 63 %");
+  assert.ok(Math.abs(K.rcLaden(12, 10000, 100e-6, 5).anteil * 100 - K.FACTS.kondensator.laden5.v) < 0.05, "nach 5 τ 99,3 %");
+  assert.ok(Math.abs(r.i / (12 / 10000) * 100 - K.FACTS.kondensator.strom1.v) < 0.5, "Strom nach 1 τ etwa 37 %");
+  const e = K.rcEntladen(12, 1000, 1e-3, 1);
+  nah(e.u, 12 * Math.exp(-1)); assert.ok(e.i < 0);
+  nah(K.rcLaden(12, 1000, 1e-3, 0).u, 0); nah(K.rcLaden(12, 1000, 1e-3, 0).i, 0.012);
+  // Fälle nachrechnen
+  nah(10000 * 100e-6 * 5, 5); assert.equal(fall8("rc-1").loesung, "5s");
+  assert.equal(K.zahl(0.63 * 12, 1), "7,6"); assert.equal(K.zahl(12 * Math.exp(-1), 1), "4,4");
+  const f3 = fall8("rc-3"); nah(f3.setup.R * f3.setup.C, 0.47);
+  nah(K.rcLaden(12, f3.setup.R, f3.setup.C, 0.47).u, 12 * (1 - Math.exp(-1)));
+});
+test("RL-Glied: Zeitkonstante, Endstrom, Energie", () => {
+  const r = K.rlEin(12, 80, 0.16, 0.002);
+  nah(r.tau, 0.002); nah(r.iEnd, 0.15); nah(r.i, 0.15 * (1 - Math.exp(-1))); nah(r.uL, 12 * Math.exp(-1)); nah(r.W, 0.5 * 0.16 * r.i * r.i);
+  assert.ok(Math.abs(r.anteil * 100 - K.FACTS.spule.ein1.v) < 0.5);
+  nah(K.rlEin(12, 80, 0.16, 0).i, 0); nah(K.rlEin(12, 80, 0.16, 0).uL, 12);
+  nah(0.5 * 0.01 * 25, 0.125); assert.equal(K.zahl(0.15 * (1 - Math.exp(-1)) * 1000, 0), "95");
+  const f3 = fall8("rl-3"); nah(f3.setup.L / f3.setup.R, 0.005);
+});
+test("Transistor- und MOSFET-Schalter", () => {
+  const L = K.LASTEN, ube = K.FACTS.transistor.ube.v;
+  const t1 = K.transistorSchalter({ typ: "npn", Rlast: L.lampe.R, Ust: 5, RB: 1000 });
+  nah(t1.Ib, (5 - ube) / 1000); assert.equal(t1.zustand, "nicht voll durchgeschaltet");
+  nah(t1.Ic, 100 * t1.Ib); nah(t1.Uce, 12 - t1.Ic * L.lampe.R); nah(t1.P, t1.Uce * t1.Ic); assert.ok(t1.P > 3, "mehrere Watt");
+  const t3 = K.transistorSchalter({ typ: "npn", Rlast: L.relais.R, Ust: 5, RB: 1000 });
+  assert.equal(t3.zustand, "durchgeschaltet"); nah(t3.Uce, 0.2); nah(t3.Ic, 11.8 / 80); assert.ok(t3.ue > 2.8 && t3.ue < 3, "ü ≈ 2,9");
+  const aus = K.transistorSchalter({ typ: "npn", Rlast: 80, Ust: 0, RB: 1000 });
+  assert.equal(aus.zustand, "sperrt"); assert.equal(aus.Ic, 0); assert.equal(aus.Uce, 12);
+  const m0 = K.transistorSchalter({ typ: "mosfet", Rlast: L.last10.R, Ugs: 0 });
+  assert.equal(m0.zustand, "sperrt"); assert.equal(m0.Uds, 12);
+  const m10 = K.transistorSchalter({ typ: "mosfet", Rlast: L.last10.R, Ugs: 10 });
+  nah(m10.Id, 12 / (1.2 + 0.0022)); nah(m10.P, m10.Id ** 2 * 0.0022); assert.ok(m10.Uds < 0.03);
+  assert.equal(K.transistorSchalter({ typ: "mosfet", Rlast: 1, Ugs: 3 }).zustand, "nicht modelliert");
+  const b = K.basisWiderstand(5, 0.15, 100, 5); nah(b.Ib, 0.0075); nah(b.RB, 4.3 / 0.0075);
+  nah(100 * 0.01, 1); assert.equal(fall8("tr-4").loesung, "1W");
+});
+test("E12, LED-Vorwiderstand, Z-Diode", () => {
+  const w = K.e12Werte(10, 99); assert.equal(w.length, 12); assert.deepEqual(Array.from(w.slice(0, 4)), [10, 12, 15, 18]);
+  assert.equal(K.e12Auf(510), 560); assert.equal(K.e12Auf(470), 470); assert.equal(K.e12Auf(471), 560); assert.equal(K.e12Auf(8.3), 10); assert.equal(K.e12Auf(0.0045), 0.0047); assert.equal(K.e12Auf(0), null);
+  const rot = K.FACTS.led.uf.find(x => x.id === "rot");
+  const l = K.ledVorwiderstand(12, rot.v, 0.02);
+  nah(l.R, 510); assert.equal(l.Rnorm, 560); nah(l.I, 10.2 / 560); assert.ok(l.I <= 0.02); nah(l.PR, l.I ** 2 * 560);
+  assert.equal(fall8("ld-1").loesung, "560");
+  assert.equal(K.ledVorwiderstand(3, 3.6, 0.02).zuWenig, true);
+  assert.equal(K.ledStrom(12, 2.2, 0), Infinity); assert.equal(K.ledStrom(2, 2.2, 100), 0);
+  const z = K.zdiodeStab(12, 5.1, 220, Infinity);
+  assert.equal(z.stabil, true); nah(z.Iz, 6.9 / 220); nah(z.Pz, 5.1 * 6.9 / 220);
+  const z3 = K.zdiodeStab(12, 5.1, 470, 100);
+  assert.equal(z3.stabil, false); nah(z3.Ua, 12 * 100 / 570); assert.equal(z3.Iz, 0);
+  const z4 = K.zdiodeStab(12, 5.1, 100, Infinity); assert.equal(K.zahl(z4.Pz, 2), "0,35");
+  const zl = K.zdiodeStab(12, 5.1, 220, 1000); nah(zl.Iv, zl.Iz + zl.Il); nah(zl.Ua, 5.1);
+  // Formel aus FACTS: R_V = (U_E − U_Z) / (I_Z + I_L)
+  nah(220, (12 - 5.1) / (zl.Iz + zl.Il));
+});
+test("Oszilloskop: Trigger, Kopplung, Tastkopf, Kennwerte", () => {
+  const S = K.OSZI_SIGNALE, e = { vdiv: 5, sdiv: 0.002, level: 6, flanke: "steigend", kopplung: "dc", tastkopf: 1, osziFaktor: 1 };
+  const t = K.osziTrigger(S.rechteck, e);
+  assert.ok(t !== null && Math.abs(t - 0.01) < 1e-6, "steigende Flanke bei 10 ms (nächste Periode)" + t);
+  const tf = K.osziTrigger(S.rechteck, { ...e, flanke: "fallend" }); assert.ok(Math.abs(tf - 0.0025) < 1e-6, "fallende Flanke nach 25 % von 10 ms");
+  const kw = K.osziKennwerte(S.rechteck, e); nah(kw.divPeriode, 5); nah(kw.f, 100); nah(kw.divSS, 12 / 5); nah(kw.tEin, 0.0025);
+  assert.equal(fall8("os-1").loesung, "100");
+  // Tastkopf 10:1, Oszilloskop 1×: Anzeige ein Zehntel
+  const k2 = K.osziKennwerte(S.rechteck, { ...e, tastkopf: 10, osziFaktor: 1 }); nah(k2.Uss, 1.2);
+  nah(K.osziKennwerte(S.rechteck, { ...e, tastkopf: 10, osziFaktor: 10 }).Uss, 12);
+  // AC-Kopplung zieht den Mittelwert ab
+  nah(K.osziMittel(S.rechteck), 3); nah(K.osziAnzeigeU(S.rechteck, { ...e, kopplung: "ac" }, 0.001), 9);
+  const w = K.osziKennwerte(S.welligkeit, { ...e, vdiv: 0.1, kopplung: "ac" }); nah(w.uMax, 0.2); assert.equal(w.ueberlauf, false);
+  assert.equal(K.osziKennwerte(S.welligkeit, { ...e, vdiv: 0.1, kopplung: "dc" }).ueberlauf, true);
+  // Pegel außerhalb: kein Trigger
+  assert.equal(K.osziTrigger(S.sinus, { ...e, vdiv: 1, level: 3 }), null);
+  const ts = K.osziTrigger(S.sinus, { ...e, vdiv: 1, level: 0 }); assert.ok(ts !== null && Math.abs(K.osziAnzeigeU(S.sinus, e, ts)) < 1e-3);
+  const b = K.osziBild(S.rechteck, e, 0); assert.equal(b.getriggert, true); assert.equal(b.pts.length, 601);
+  // Bildmitte = Triggerpunkt: links davon low, rechts davon high
+  assert.equal(b.pts[299][1], 0); assert.equal(b.pts[302][1], 12 / 5);
+});
+test("Rechentraining: Aufgaben reproduzierbar, Prüfung mit Toleranz", () => {
+  for (const typ of K.RECHEN_TYPEN.map(x => x.id)) for (let seed = 1; seed < 40; seed++) {
+    const a = K.rechenAufgabe(typ, seed), b = K.rechenAufgabe(typ, seed);
+    assert.deepEqual(a, b); assert.ok(isFinite(a.loesung) && a.loesung > 0, typ); assert.ok(!/undefined|NaN/.test(a.text + a.weg), typ + ": " + a.text);
+    assert.equal(K.rechenPruefen(a, String(a.loesung)).ok, true);
+    assert.equal(K.rechenPruefen(a, K.zahl(+a.loesung.toPrecision(3))).ok, true, typ + " gerundet mit Komma");
+    assert.equal(K.rechenPruefen(a, String(a.loesung * 1.1)).ok, false);
+  }
+  const o = K.rechenAufgabe("ohmI", 7); assert.ok(o.text.includes(" Ω liegt an "));
+  const l = K.rechenAufgabe("leitung", 3); nah(l.loesung, 1000 * rhoCu * +l.text.match(/(\d+) m lang/)[1] / parseFloat(l.text.match(/lang, ([\d,]+) mm²/)[1].replace(",", ".")));
+  assert.equal(K.parseZahl(" 1,5 "), 1.5); assert.equal(K.parseZahl("2.25"), 2.25); assert.ok(isNaN(K.parseZahl("1,5 A"))); assert.ok(isNaN(K.parseZahl("")));
+  assert.equal(K.rechenPruefen(o, "abc").gueltig, false);
+  assert.throws(() => K.rechenAufgabe("quatsch", 1));
+  // feste Fälle
+  nah(12 * 4 / 6, 8); nah(2 * 55 / 12, 9.1667, 1e-4); nah(6 * 12 / 18, 4); assert.equal(K.zahl(10 * rhoCu * 4 / 1.5, 2), "0,46");
+});

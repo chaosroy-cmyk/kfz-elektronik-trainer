@@ -229,6 +229,25 @@ td:not(:first-child){font-variant-numeric:tabular-nums}
 @media(prefers-reduced-motion:reduce){.lab-svg .sf-fluss{animation:none}}
 .lab-svg .lt-griff{stroke:#c9d4df;stroke-width:1}.lab-svg .lt-bein{fill:#b9c2cc}
 .lt-check span{display:flex;gap:.4rem;align-items:center;color:var(--text)}
+.lab-svg .zl-pkt{fill:var(--akzent);stroke:#081018;stroke-width:1.5}
+.lab-svg .zl-tau{stroke:#3d5266}
+.lab-svg .draht.dick{stroke-width:5}
+.lab-svg .tr-fluss{stroke:var(--strom)}
+.lab-svg .tr-gehaeuse{fill:none;stroke:#c9d4df;stroke-width:1.5}
+.lab-svg .tr-pfeil{fill:#c9d4df;stroke:none}
+.lab-svg .tr-glow{fill:var(--strom);filter:blur(3px)}
+.lab-svg .lz-led{fill:#081018;stroke:#c9d4df;stroke-width:2}
+.lab-svg .os-bg{fill:#06120c}
+.lab-svg .os-raster{stroke:#1d3a2a;stroke-width:1}
+.lab-svg .os-achse{stroke:#2f5a42;stroke-width:1.2}
+.lab-svg .os-spur{fill:none;stroke:#5dff9b;stroke-width:2}
+.lab-svg .os-trig{fill:var(--akzent)}
+.lab-svg .os-txt{fill:#9fd8b4;font:600 11px system-ui,sans-serif}
+.lab-svg .os-warn{fill:var(--fehler);font:700 13px system-ui,sans-serif}
+.labor .feld{min-width:0}.labor .feld select{width:100%;min-width:0}
+.re-karte{border:1px solid var(--rand);border-radius:var(--radius);padding:.6rem .9rem;background:var(--flaeche)}
+.re-text{font-size:1.02rem}
+.re-zeile{display:flex;align-items:center;gap:.5rem}.re-zeile input{flex:1 1 auto;min-width:0}
 @media(max-width:420px){.rs-legende{columns:1}}
 </style>
 </head>
@@ -333,7 +352,18 @@ var Q = {
   littelfuse: "Littelfuse, Blade Fuse Selection Chart (Farbe je Nennstrom): https://www.waytekwire.com/userfiles/content%20page%20images/tools%20and%20resources/fuses%20resources/littelfuse_fuseselectionchart_website.pdf ; Littelfuse ATO 287 Series: https://littelfuse.com/products/fuses/automotive-aftermarket-products/blade-fuses/ato.aspx",
   wikiSich: "Wikipedia, Schmelzsicherung – Flachstecksicherungen (Bauform nach ISO 8820-3, Farbkodierung nicht blind vertrauen): https://de.wikipedia.org/wiki/Schmelzsicherung",
   absicherung: "promobil, Absicherung und Querschnitt von Leitungen (Sicherung schützt die Leitung, keine stärkere Sicherung einsetzen): https://www.promobil.de/werkstatt/absicherung-und-querschnitt-von-leitungen/",
-  leitformel: "kfz-tech.de, Formelsammlung Leitungswiderstand (R = ρ · l / A): https://www.kfz-tech.de/Engl/Formelsammlung/Leitungswiderstand.htm"
+  leitformel: "kfz-tech.de, Formelsammlung Leitungswiderstand (R = ρ · l / A): https://www.kfz-tech.de/Engl/Formelsammlung/Leitungswiderstand.htm",
+  rcWiki: "Wikibooks, Ing: GdE: Kondensator im Gleichstromkreis (τ = R · C; nach τ etwa 63 %, nach 5 τ 99,3 %): https://de.wikibooks.org/wiki/Ing:_GdE:_Kondensator_im_Gleichstromkreis",
+  rlGlied: "C.C. Buchner, Physik Bayern 12, Kapitel 8: Schaltvorgänge in einem RL-Glied und Zeitkonstante (τ = L/R, nach τ etwa 63 % des Endstroms, U_L = L · dI/dt): https://www.ccbuchner.de/produkt/physik-bayern-click-und-study-12-9502/download-28311/kapitel-8-schaltvorgaenge-in-einem-rl-glied-und-zeitkonstante.pdf",
+  btuE02: "BTU Cottbus-Senftenberg, Praktikum E02 Kondensator und Spule im Gleichstromkreis (Entladen U(t) = U0 · e^(−t/τ); nach τ beim Abschalten auf den e-ten Teil, beim Einschalten (1 − 1/e) des Endwerts): https://www-docs.b-tu.de/ag-experimentalphysik/public/versuchsanleitungen/E02-Kondensator-und-Spule-im-Gleichstromkreis.pdf",
+  spuleEnergie: "Wikibooks, Ing: GdE: Die Spule als Energiespeicher (W = L · I² / 2): https://de.wikibooks.org/wiki/Ing:_GdE:_Die_Spule_als_Energiespeicher",
+  basisR: "mikrocontroller.net, Artikel Basiswiderstand (Transistor als Schalter, R_B = (U − U_BE) / I_B): https://www.mikrocontroller.net/articles/Basiswiderstand ; ELV, Transistor als Schalter (I_B = ü · I_C / hFE, ü in der Regel 5 bis 10, U_BE ca. 0,7 V; MOSFET schaltet sicher durch, wenn die minimale U_GS überschritten ist): https://media.elv.com/file/254715_pad_pro_exsb_anwendungen_teil10.pdf",
+  mosfet: "Digi-Key, MOSFETs Target the Major Efficiency Losses in DC/DC Converters (Low-/High-Side, Durchlassverluste wachsen mit dem Quadrat des Stroms): https://www.digikey.de/de/articles/mosfets-target-the-major-efficiency-losses-in-dcdc-converters ; Diodes Inc., MOSFET selection for 48 V automotive systems (RDS(on)): https://www.diodes.com/design/support/technical-articles/optimizing-mosfet-selection-for-48v-automotive-systems-why-rdson-still-leads ; mikrocontroller.net, Auslegung MOS-FET-Endstufe (P = I² · RDS(on) · Tastgrad): https://www.mikrocontroller.net/attachment/160511/Auslegung.pdf ; US 9570985, Intelligent gate drive voltage generator (Beispiel RDS(on) 3,1 mΩ bei U_GS 5 V, 2,2 mΩ bei 10 V): https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9570985",
+  ledMc: "mikrocontroller.net, Artikel LED (Tabelle Flussspannung je Farbe, Vorwiderstand R_V = (U − U_LED) / I_LED, Standard-LED 20 mA): https://www.mikrocontroller.net/articles/LED",
+  zdiode: "HTW Dresden, Laborversuch ET 03 Nichtlineare Widerstände (Sperrkennlinie der Z-Diode, I_Z,min, I_Z,max = P_Z,max / U_Z, Vorwiderstand R_V = (U − U_a) / (I_Z + I_a)): https://www.htw-dresden.de/fileadmin/HTW/Fakultaeten/Elektrotechnik/Dokumente/Labore/Grundlagen_Elektrotechnik/ET_03_nichtlineare_Widerstaende_20190320.pdf",
+  osziGrund: "Tektronix, Oszilloskop-Systeme und Bedienelemente (Zeitbasis sec/div, Kopplung): https://www.tek.com/de/documents/primer/oscilloscope-systems-and-controls ; Ostfalia, Grundlagen Oszilloskop (AC-Kopplung unterdrückt den Gleichanteil): https://www.ostfalia.de/cms/de/e/.content/documents/E_Stud_Zusatz/TuLa_ET_v3_Grundlagen_Oszilloskop.pdf ; Rohde & Schwarz, Grundlagen der Oszilloskop-Bedienung (Trigger): https://www.rohde-schwarz.com/ch/_254512.html ; Uni Regensburg, Praktikum Oszilloskop (Triggerpegel und Flanke): https://www.uni-regensburg.de/fileadmin/sub-websites/physik/user_upload/Praktika/Dokumente_LA_Che/ok.pdf",
+  tastkopf: "Rohde & Schwarz, Passive Oszilloskop-Tastköpfe verstehen (9-MΩ-Widerstand in der Spitze als Spannungsteiler, Eingangsimpedanz × 10, Teilung am Oszilloskop einstellen): https://www.rohde-schwarz.com/de/_254518.html ; Rohde & Schwarz, Tastkopfkompensation verstehen: https://www.rohde-schwarz.com/ch/_254520.html ; Radiomuseum, Tastkopf an elektronischen Messgeräten (9 MΩ + 1 MΩ Eingang = Teilung 10:1): https://radiomuseum.org/forumdata/upload/Tastkopf%20an%20elektronischen%20Messgeraeten%5FV1neu%2Epdf",
+  e12: "Wikipedia, E series of preferred numbers (IEC 60063:2015; E12 mit Toleranz ±10 %): https://en.wikipedia.org/wiki/E_series_of_preferred_numbers"
 };
 
 var FACTS = deepFreeze({
@@ -761,6 +791,84 @@ var FACTS = deepFreeze({
   physik: {
     leitwertCu: { v: 58, u: "MS/m", t: "Leitfähigkeit Kupfer (100 % IACS, 20 °C)", s: "belegt", q: Q.iacs,
                   n: "Daraus spezifischer Widerstand ρ = 1/58 Ω·mm²/m ≈ 0,01724 Ω·mm²/m." }
+  },
+
+  /* Paket 8: Kondensator und RC-Glied */
+  kondensator: {
+    tau:     { text: "τ = R · C (Vorwiderstand mal Kapazität)", t: "Zeitkonstante des RC-Glieds", s: "belegt", q: Q.rcWiki,
+               n: "Einheit: Ω · F = s. Beispiel: 10 kΩ · 100 µF = 1 s." },
+    laden1:  { v: 63, u: "%", t: "Kondensatorspannung nach 1 τ (etwa, bezogen auf die angelegte Spannung)", s: "belegt", q: Q.rcWiki },
+    laden5:  { v: 99.3, u: "%", t: "Kondensatorspannung nach 5 τ", s: "belegt", q: Q.rcWiki, n: "Nach 5 τ gilt der Kondensator praktisch als voll geladen (Ladezeit ≈ 5 τ)." },
+    strom1:  { v: 37, u: "%", t: "Ladestrom nach 1 τ (etwa, bezogen auf den Anfangsstrom U/R)", s: "belegt", q: Q.rcWiki },
+    entladen:{ text: "Entladen über einen Widerstand: U(t) = U0 · e^(−t/τ); nach 1 τ ist die Spannung auf den e-ten Teil (etwa 37 %) gefallen", t: "Entladen", s: "belegt", q: Q.btuE02 }
+  },
+
+  /* Paket 8: Spule und RL-Glied */
+  spule: {
+    tau:     { text: "τ = L / R (Induktivität durch Widerstand des Stromkreises)", t: "Zeitkonstante des RL-Glieds", s: "belegt", q: Q.rlGlied,
+               n: "Einheit: H / Ω = s. Beispiel: 160 mH / 80 Ω = 2 ms." },
+    ein1:    { v: 63, u: "%", t: "Spulenstrom nach 1 τ (etwa, bezogen auf den Endstrom U/R)", s: "belegt", q: Q.rlGlied,
+               n: "Der Strom kann sich in der Spule nicht sprunghaft ändern; er steigt nach einer e-Funktion an." },
+    uL:      { text: "U_L = L · ΔI/Δt (Spannung an der Spule ist proportional zur Stromänderung)", t: "Induktionsspannung der Spule", s: "belegt", q: Q.rlGlied,
+               n: "Schnelles Abschalten (großes ΔI/Δt) erzeugt eine hohe Spannung." },
+    energie: { text: "W = ½ · L · I²", t: "Energie im Magnetfeld der Spule", s: "belegt", q: Q.spuleEnergie,
+               n: "Diese Energie muss beim Abschalten irgendwohin: ohne Freilaufdiode entsteht eine hohe Induktionsspannung." }
+  },
+
+  /* Paket 8: Transistor und MOSFET als Schalter */
+  transistor: {
+    schalter: { text: "Der Bipolartransistor wird über den Basisstrom gesteuert. Im Schalterbetrieb wird er übersteuert, damit er sicher durchschaltet (Sättigung)", t: "Bipolartransistor als Schalter", s: "belegt", q: Q.basisR },
+    basisstrom: { text: "I_B = ü · I_C / B (B: Stromverstärkung hFE aus dem Datenblatt, ü: Übersteuerungsfaktor)", t: "Basisstrom beim Schalten", s: "belegt", q: Q.basisR,
+                  n: "I_C / B ist der Mindestbasisstrom; reicht der Basisstrom nicht, leitet der Transistor nicht voll, an ihm fällt Spannung ab und er wird heiß." },
+    ue:       { text: "in der Regel 5 bis 10", t: "Übersteuerungsfaktor ü", s: "belegt", q: Q.basisR },
+    rb:       { text: "R_B = (U_Steuer − U_BE) / I_B", t: "Basisvorwiderstand", s: "belegt", q: Q.basisR },
+    ube:      { v: 0.7, u: "V", t: "Basis-Emitter-Spannung (etwa)", s: "belegt", q: Q.basisR, n: "Statt 0,7 V kann man den Wert aus dem Datenblatt nehmen." },
+    mosfet:   { text: "Der MOSFET wird über die Spannung zwischen Gate und Source (U_GS) gesteuert; ist die nötige U_GS überschritten, schaltet er sicher durch und die Drain-Source-Strecke wirkt wie ein kleiner Widerstand RDS(on)", t: "MOSFET als Schalter", s: "belegt", q: Q.basisR + " ; " + Q.mosfet },
+    rdsUgs:   { text: "RDS(on) hängt von U_GS ab und steht im Datenblatt (Beispiel: 3,1 mΩ bei 5 V, 2,2 mΩ bei 10 V)", t: "Einschaltwiderstand RDS(on)", s: "sekundaer", q: Q.mosfet, n: "Beispielwerte aus einer Patentschrift (nur über Suchauszug eingesehen); maßgeblich ist das Datenblatt des Bauteils." },
+    verlust:  { text: "P = I² · RDS(on), bei PWM zusätzlich mal Tastgrad", t: "Durchlassverlust des MOSFET", s: "belegt", q: Q.mosfet,
+                n: "Die Verluste wachsen mit dem Quadrat des Stroms." },
+    lowHigh:  { text: "Low-Side: Schalter zwischen Verbraucher und Masse; High-Side: Schalter zwischen Plus und Verbraucher", t: "Low-Side- und High-Side-Schalter", s: "sekundaer", q: Q.mosfet }
+  },
+
+  /* Paket 8: LED und Z-Diode */
+  led: {
+    formel: { text: "R_V = (U − U_F) / I_F (U Betriebsspannung, U_F Flussspannung der LED, I_F gewünschter Strom)", t: "Vorwiderstand der LED", s: "belegt", q: Q.ledMc },
+    strom:  { v: 20, u: "mA", t: "Üblicher Betriebsstrom einer Standard-Anzeige-LED", s: "belegt", q: Q.ledMc, n: "Höchstwerte stehen im Datenblatt; eine 20-mA-LED leuchtet auch mit 3 bis 5 mA." },
+    // Richtwerte der Flussspannung (mikrocontroller.net-Tabelle); Datenblatt maßgeblich
+    uf: [
+      { id: "rot",  v: 1.8, u: "V", farbe: "rot",  css: "#e03131", t: "Flussspannung LED rot (Richtwert)",  s: "herstellerabhaengig", q: Q.ledMc, n: "Je nach Typ abweichend – Datenblatt maßgeblich." },
+      { id: "gelb", v: 2.0, u: "V", farbe: "gelb", css: "#f2c200", t: "Flussspannung LED gelb (Richtwert)", s: "herstellerabhaengig", q: Q.ledMc },
+      { id: "gruen",v: 2.2, u: "V", farbe: "grün", css: "#2f9e44", t: "Flussspannung LED grün (Richtwert)", s: "herstellerabhaengig", q: Q.ledMc },
+      { id: "blau", v: 3.6, u: "V", farbe: "blau", css: "#1c7ed6", t: "Flussspannung LED blau (Richtwert)", s: "herstellerabhaengig", q: Q.ledMc },
+      { id: "weiss",v: 3.6, u: "V", farbe: "weiß", css: "#f1f3f5", t: "Flussspannung LED weiß (Richtwert)", s: "herstellerabhaengig", q: Q.ledMc }
+    ]
+  },
+  zdiode: {
+    betrieb:  { text: "Die Z-Diode wird in Sperrrichtung betrieben; ab der Durchbruchspannung U_Z bleibt ihre Spannung nahezu konstant (Parallelstabilisierung)", t: "Z-Diode", s: "belegt", q: Q.zdiode },
+    izmin:    { text: "Unterhalb des Mindeststroms I_Z,min (Knick der Kennlinie) stabilisiert die Z-Diode nicht mehr", t: "Mindeststrom I_Z,min", s: "belegt", q: Q.zdiode },
+    izmax:    { text: "I_Z,max ≈ P_Z,max / U_Z (P_Z,max zulässige Verlustleistung laut Datenblatt)", t: "Höchststrom der Z-Diode", s: "belegt", q: Q.zdiode },
+    rv:       { text: "R_V = (U_E − U_Z) / (I_Z + I_L) (I_Z Strom durch die Z-Diode, I_L Laststrom)", t: "Vorwiderstand der Z-Dioden-Stabilisierung", s: "belegt", q: Q.zdiode,
+                n: "Der Vorwiderstand nimmt die Differenz zwischen Eingangs- und Z-Spannung auf und begrenzt den Strom." }
+  },
+
+  /* Paket 8: Oszilloskop */
+  oszi: {
+    zeitbasis: { text: "Zeit je waagerechtem Rasterkästchen (Division)", t: "Zeitbasis (s/div)", s: "belegt", q: Q.osziGrund },
+    vdiv:      { text: "Spannung je senkrechtem Rasterkästchen (Division)", t: "Ablenkkoeffizient (V/div)", s: "sekundaer", q: Q.osziGrund },
+    trigger:   { text: "Der Trigger legt fest, wann die Aufzeichnung startet: am Triggerpegel (Level) auf der gewählten Flanke (steigend oder fallend)", t: "Trigger", s: "belegt", q: Q.osziGrund,
+                 n: "Liegt der Pegel außerhalb des Signals, findet das Oszilloskop keinen Startpunkt – das Bild steht nicht still." },
+    kopplung:  { text: "DC-Kopplung zeigt das ganze Signal einschließlich Gleichanteil; AC-Kopplung unterdrückt den Gleichanteil", t: "Eingangskopplung", s: "belegt", q: Q.osziGrund },
+    tastkopf:  { text: "Ein 10:1-Tastkopf hat einen 9-MΩ-Widerstand in der Spitze, der als Spannungsteiler wirkt; die Eingangsimpedanz steigt um den Faktor 10. Den Teilerfaktor am Oszilloskop einstellen, falls er nicht automatisch erkannt wird", t: "Tastkopf 10:1", s: "belegt", q: Q.tastkopf },
+    eingang:   { v: 1, u: "MΩ", t: "Eingangswiderstand des Oszilloskops (Standard)", s: "sekundaer", q: Q.tastkopf, n: "9 MΩ im Tastkopf + 1 MΩ Eingang = Teilung 10:1." },
+    abgleich:  { text: "Tastkopf am Rechteck-Kalibrierausgang des Oszilloskops abgleichen (Trimmer), bis die Ecken ohne Über- oder Unterschwingen dargestellt werden", t: "Tastkopfabgleich", s: "sekundaer", q: Q.tastkopf },
+    frequenz:  { text: "f = 1 / T (T Periodendauer = Kästchen je Periode × Zeitbasis)", t: "Frequenz aus dem Oszillogramm", s: "sekundaer", q: Q.osziGrund }
+  },
+
+  /* Paket 8: Normreihe für Widerstände */
+  ereihe: {
+    e12:    { text: "1,0 · 1,2 · 1,5 · 1,8 · 2,2 · 2,7 · 3,3 · 3,9 · 4,7 · 5,6 · 6,8 · 8,2 (jeweils mal Zehnerpotenz)", t: "E12-Reihe nach IEC 60063", s: "belegt", q: Q.e12,
+              werte: [1.0, 1.2, 1.5, 1.8, 2.2, 2.7, 3.3, 3.9, 4.7, 5.6, 6.8, 8.2] },
+    e12tol: { v: 10, u: "%", t: "Toleranz der E12-Reihe (±)", s: "belegt", q: Q.e12 }
   }
 });
 
@@ -2347,7 +2455,378 @@ function sicherungFarbe(I) {
   return FACTS.sicherung.farben.filter(function (x) { return x.v === I; })[0] || null;
 }
 
+/* =====================================================================
+   PAKET 8: GRUNDLAGEN – Kondensator, Spule, Transistor/MOSFET, LED/Z-Diode,
+   Oszilloskop, Rechentraining. Alle Bauteilwerte sind Rechenbeispiele;
+   Formeln und Kennzahlen stammen aus FACTS (kondensator, spule, transistor,
+   led, zdiode, oszi, ereihe).
+   ===================================================================== */
+
+/** Kondensator über R laden: u(t) = U0 · (1 − e^(−t/τ)), i(t) = U0/R · e^(−t/τ), τ = R · C */
+function rcLaden(U0, R, C, t) {
+  var tau = R * C, e = Math.exp(-Math.max(0, t) / tau);
+  return { tau: tau, u: U0 * (1 - e), i: U0 / R * e, anteil: 1 - e };
+}
+/** Kondensator über R entladen: u(t) = U0 · e^(−t/τ) (BTU E02), Strom fließt entgegen der Ladung */
+function rcEntladen(U0, R, C, t) {
+  var tau = R * C, e = Math.exp(-Math.max(0, t) / tau);
+  return { tau: tau, u: U0 * e, i: -U0 / R * e, anteil: e };
+}
+/** Spule einschalten: i(t) = U/R · (1 − e^(−t/τ)), u_L = U · e^(−t/τ), τ = L / R; W = ½ · L · i² */
+function rlEin(U, R, L, t) {
+  var tau = L / R, e = Math.exp(-Math.max(0, t) / tau), i = U / R * (1 - e);
+  return { tau: tau, i: i, iEnd: U / R, uL: U * e, anteil: 1 - e, W: 0.5 * L * i * i };
+}
+
+/* Transistor- und MOSFET-Schalter. Rechenbeispiele: Bordnetz 12 V, U_CE(sat) 0,2 V
+   und Stromverstärkung B = 100 sind KEINE Fachwerte, sondern Annahmen für das Modell
+   (reale Werte stehen im Datenblatt des Bauteils). RDS(on) aus dem Beispiel in Q.mosfet. */
+var GL_MODELL = deepFreeze({ ub: 12, ucesat: 0.2, B: 100 });
+var LASTEN = deepFreeze({
+  relais: { name: "Relaisspule 80 Ω", R: 80 },
+  led:    { name: "Kontroll-LED mit 560 Ω", R: 560 },
+  lampe:  { name: "Glühlampe 21 W (≈ 6,9 Ω warm)", R: 144 / 21 },
+  last10: { name: "Verbraucher ≈ 10 A (1,2 Ω)", R: 1.2 }
+});
+var MOSFET_BEISPIEL = deepFreeze([ { ugs: 5, rds: 0.0031 }, { ugs: 10, rds: 0.0022 } ]);
+
+/** Low-Side-Schalter (Schalter zwischen Last und Masse).
+    p: { typ: "npn"|"mosfet", Ub, Rlast, Ust, RB, B, Ube, Ucesat } bzw. { typ: "mosfet", Ub, Rlast, Ugs } */
+function transistorSchalter(p) {
+  var Ub = p.Ub === undefined ? GL_MODELL.ub : p.Ub;
+  if (p.typ === "mosfet") {
+    var e = MOSFET_BEISPIEL.filter(function (x) { return x.ugs === p.Ugs; })[0];
+    if (!p.Ugs) return { zustand: "sperrt", Id: 0, Uds: Ub, Ulast: 0, P: 0, rds: null };
+    if (!e) return { zustand: "nicht modelliert", Id: null, Uds: null, Ulast: null, P: null, rds: null };
+    var Id = Ub / (p.Rlast + e.rds), Uds = Id * e.rds;
+    return { zustand: "durchgeschaltet", Id: Id, Uds: Uds, Ulast: Ub - Uds, P: Id * Id * e.rds, rds: e.rds };
+  }
+  var B = p.B || GL_MODELL.B, Ube = p.Ube === undefined ? FACTS.transistor.ube.v : p.Ube, Ucs = p.Ucesat === undefined ? GL_MODELL.ucesat : p.Ucesat;
+  var Ib = p.Ust > Ube ? (p.Ust - Ube) / p.RB : 0;
+  var IcSat = (Ub - Ucs) / p.Rlast, IbMin = IcSat / B, ue = Ib / IbMin;
+  var r = { Ib: Ib, IbMin: IbMin, ue: ue, IcSat: IcSat, B: B };
+  if (Ib <= 0) { r.zustand = "sperrt"; r.Ic = 0; r.Uce = Ub; }
+  else if (B * Ib >= IcSat) { r.zustand = "durchgeschaltet"; r.Ic = IcSat; r.Uce = Ucs; }
+  else { r.zustand = "nicht voll durchgeschaltet"; r.Ic = B * Ib; r.Uce = Ub - r.Ic * p.Rlast; }
+  r.Ulast = Ub - r.Uce; r.P = r.Uce * r.Ic;
+  return r;
+}
+/** Basisvorwiderstand für einen Kollektorstrom: R_B = (U_Steuer − U_BE) / (ü · I_C / B) */
+function basisWiderstand(Ust, Ic, B, ue, Ube) {
+  Ube = Ube === undefined ? FACTS.transistor.ube.v : Ube;
+  var Ib = ue * Ic / B;
+  return { Ib: Ib, RB: (Ust - Ube) / Ib };
+}
+
+/* E12-Reihe (IEC 60063) */
+function e12Werte(von, bis) {
+  var r = [];
+  for (var k = -1; k <= 7; k++) FACTS.ereihe.e12.werte.forEach(function (b) {
+    var v = +(b * Math.pow(10, k)).toPrecision(3);
+    if (v >= von && v <= bis) r.push(v);
+  });
+  return r;
+}
+/** Nächstgrößerer E12-Wert (oder gleich). Aufrunden ist beim Vorwiderstand die sichere Seite: der Strom wird kleiner als gewollt. */
+function e12Auf(R) {
+  if (!(R > 0)) return null;
+  var k = Math.floor(Math.log10(R)) - 1, kand = [];
+  for (var j = k; j <= k + 2; j++) FACTS.ereihe.e12.werte.forEach(function (b) { kand.push(+(b * Math.pow(10, j)).toPrecision(3)); });
+  return kand.filter(function (v) { return v >= R * (1 - 1e-9); }).sort(function (a, b) { return a - b; })[0];
+}
+/** LED-Vorwiderstand: R_V = (U − U_F) / I_F, dazu Normwert (E12, aufgerundet), tatsächlicher Strom und Leistungen */
+function ledVorwiderstand(U, Uf, If) {
+  if (U <= Uf) return { R: null, Rnorm: null, I: 0, PR: 0, PL: 0, zuWenig: true };
+  var R = (U - Uf) / If, Rn = e12Auf(R), I = (U - Uf) / Rn;
+  return { R: R, Rnorm: Rn, I: I, PR: I * I * Rn, PL: Uf * I, zuWenig: false };
+}
+/** LED ohne bzw. mit beliebigem Vorwiderstand (Modell: konstante Flussspannung, Rest am Widerstand) */
+function ledStrom(U, Uf, R) { return U <= Uf ? 0 : (R > 0 ? (U - Uf) / R : Infinity); }
+
+/** Z-Dioden-Stabilisierung, ideale Z-Diode (Modellannahme: Spannung genau U_Z, sobald Strom fließt;
+    differenzieller Widerstand und Mindeststrom nicht modelliert). Rl = Infinity: ohne Last. */
+function zdiodeStab(Ue, Uz, Rv, Rl) {
+  var Uleer = isFinite(Rl) ? Ue * Rl / (Rv + Rl) : Ue;
+  if (Uleer < Uz) {
+    var I = isFinite(Rl) ? Ue / (Rv + Rl) : 0;
+    return { stabil: false, Ua: Uleer, Iv: I, Il: I, Iz: 0, Pz: 0, Pv: I * I * Rv };
+  }
+  var Iv = (Ue - Uz) / Rv, Il = isFinite(Rl) ? Uz / Rl : 0, Iz = Iv - Il;
+  return { stabil: true, Ua: Uz, Iv: Iv, Il: Il, Iz: Iz, Pz: Uz * Iz, Pv: Iv * Iv * Rv };
+}
+
+/* Oszilloskop: Signale sind Rechenbeispiele; Raster 10 × 8 Kästchen (div), Nulllinie in der Mitte.
+   AC-Kopplung idealisiert: Gleichanteil (Mittelwert) wird abgezogen, Einschwingen nicht modelliert. */
+var OSZI_SIGNALE = deepFreeze({
+  rechteck:   { name: "Rechteck 0–12 V, 100 Hz, 25 %", typ: "rechteck", f: 100, tief: 0, hoch: 12, D: 0.25 },
+  sinus:      { name: "Sinus 4 V Spitze-Spitze, 200 Hz", typ: "sinus", f: 200, dc: 0, amp: 2 },
+  welligkeit: { name: "14 V mit 0,4 V Welligkeit, 600 Hz", typ: "sinus", f: 600, dc: 14, amp: 0.2 }
+});
+var OSZI_VDIV = deepFreeze([0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10]);
+var OSZI_SDIV = deepFreeze([0.0001, 0.0002, 0.0005, 0.001, 0.002, 0.005, 0.01, 0.02]);
+var OSZI_RASTER = deepFreeze({ x: 10, y: 8 });
+
+function osziU(sig, t) {
+  var T = 1 / sig.f, ph = ((t % T) + T) % T / T;
+  if (sig.typ === "rechteck") return ph < sig.D ? sig.hoch : sig.tief;
+  return sig.dc + sig.amp * Math.sin(2 * Math.PI * ph);
+}
+function osziMittel(sig) { return sig.typ === "rechteck" ? sig.tief + sig.D * (sig.hoch - sig.tief) : sig.dc; }
+/** Angezeigte Spannung: Tastkopf teilt durch sein Verhältnis, das Oszilloskop multipliziert mit dem eingestellten Faktor */
+function osziAnzeigeU(sig, e, t) {
+  var u = osziU(sig, t);
+  if (e.kopplung === "ac") u -= osziMittel(sig);
+  return u / (e.tastkopf || 1) * (e.osziFaktor || 1);
+}
+/** Erster Triggerzeitpunkt ab t = 0 (Flanke "steigend"/"fallend" durch den Pegel e.level, Volt wie angezeigt). null = kein Trigger. */
+function osziTrigger(sig, e) {
+  var T = 1 / sig.f, n = 4000, dt = 2 * T / n, f = function (t) { return osziAnzeigeU(sig, e, t) - e.level; };
+  var a = f(0);
+  for (var k = 1; k <= n; k++) {
+    var t = k * dt, b = f(t);
+    var kreuzt = e.flanke === "fallend" ? (a >= 0 && b < 0) : (a < 0 && b >= 0);
+    if (kreuzt) {
+      var lo = t - dt, hi = t;
+      for (var j = 0; j < 40; j++) { var m = (lo + hi) / 2, fm = f(m); if ((e.flanke === "fallend") === (fm >= 0)) lo = m; else hi = m; }
+      return hi;
+    }
+    a = b;
+  }
+  return null;
+}
+/** Bildpunkte in Kästchen: x 0 … 10, y −4 … +4 (0 = Bildmitte). Triggerpunkt in der Bildmitte.
+    Ohne Trigger startet das Bild bei tFrei (UI: jedes Bild an anderer Stelle – läuft durch). */
+function osziBild(sig, e, tFrei) {
+  var tr = osziTrigger(sig, e), getriggert = tr !== null, t0 = getriggert ? tr : (tFrei || 0);
+  var pts = [], N = 600;
+  for (var i = 0; i <= N; i++) {
+    var x = OSZI_RASTER.x * i / N, t = t0 + (x - OSZI_RASTER.x / 2) * e.sdiv;
+    pts.push([x, osziAnzeigeU(sig, e, t) / e.vdiv]);
+  }
+  return { pts: pts, getriggert: getriggert, tTrigger: tr };
+}
+/** Auswertung wie am Gerät: Kästchen je Periode, Spitze-Spitze in Kästchen, daraus T, f, Uss (angezeigt) */
+function osziKennwerte(sig, e) {
+  var T = 1 / sig.f, max, min;
+  if (sig.typ === "rechteck") { max = sig.hoch; min = sig.tief; } else { max = sig.dc + sig.amp; min = sig.dc - sig.amp; }
+  var k = (e.osziFaktor || 1) / (e.tastkopf || 1), off = e.kopplung === "ac" ? osziMittel(sig) : 0;
+  var uMax = (max - off) * k, uMin = (min - off) * k;
+  return { T: T, f: sig.f, divPeriode: T / e.sdiv, divSS: (uMax - uMin) / e.vdiv, Uss: uMax - uMin, uMax: uMax, uMin: uMin,
+           tEin: sig.typ === "rechteck" ? sig.D * T : null, ueberlauf: uMax / e.vdiv > OSZI_RASTER.y / 2 || uMin / e.vdiv < -OSZI_RASTER.y / 2 };
+}
+
+/* Rechentraining: Aufgaben mit festem Startwert (seed) reproduzierbar. Alle Zahlen sind Rechenbeispiele.
+   Toleranz 2 % relativ, damit sinnvoll gerundete Ergebnisse als richtig gelten. */
+var RECHNEN = deepFreeze({ toleranz: 0.02 });
+function parseZahl(s) {
+  if (typeof s !== "string") return NaN;
+  var t = s.trim().replace(/\s/g, "").replace(/−/g, "-");
+  if (!/^-?\d+([.,]\d+)?$/.test(t)) return NaN;
+  return parseFloat(t.replace(",", "."));
+}
+function waehle(rnd, liste) { return liste[Math.floor(rnd() * liste.length)]; }
+var RECHEN_TYPEN = deepFreeze([
+  { id: "ohmI", name: "Ohmsches Gesetz: Strom" },
+  { id: "ohmR", name: "Ohmsches Gesetz: Widerstand" },
+  { id: "leistung", name: "Leistung und Strom" },
+  { id: "reihe", name: "Reihenschaltung" },
+  { id: "parallel", name: "Parallelschaltung" },
+  { id: "leitung", name: "Leitungswiderstand" },
+  { id: "led", name: "LED-Vorwiderstand" },
+  { id: "rc", name: "Zeitkonstante RC" },
+  { id: "mosfet", name: "Verlustleistung MOSFET" }
+]);
+/** Eine Aufgabe: { typ, text, einheit, loesung, weg } */
+function rechenAufgabe(typ, seed) {
+  var rnd = zufall(seed), z = zahl, U, R, I, P, a;
+  switch (typ) {
+    case "ohmI":
+      U = waehle(rnd, [12, 14, 24]); R = waehle(rnd, [2, 4, 6, 8, 12, 24, 48]);
+      return { typ: typ, text: "Ein Verbraucher mit " + z(R) + " Ω liegt an " + z(U) + " V. Welcher Strom fließt?", einheit: "A", loesung: U / R,
+               weg: "I = U / R = " + z(U) + " V / " + z(R) + " Ω = " + z(U / R, 3) + " A" };
+    case "ohmR":
+      U = waehle(rnd, [12, 14, 24]); I = waehle(rnd, [0.5, 1.5, 2, 3, 4, 5]);
+      return { typ: typ, text: "An " + z(U) + " V fließen " + z(I) + " A. Wie groß ist der Widerstand?", einheit: "Ω", loesung: U / I,
+               weg: "R = U / I = " + z(U) + " V / " + z(I) + " A = " + z(U / I, 2) + " Ω" };
+    case "leistung":
+      P = waehle(rnd, [5, 10, 21, 55, 60]); U = waehle(rnd, [12, 24]);
+      return { typ: typ, text: "Eine Glühlampe mit " + z(P) + " W Nennleistung wird an " + z(U) + " V Nennspannung betrieben. Welcher Strom fließt?", einheit: "A", loesung: P / U,
+               weg: "I = P / U = " + z(P) + " W / " + z(U) + " V = " + z(P / U, 3) + " A" };
+    case "reihe":
+      var r1 = waehle(rnd, [1, 2, 3, 4, 6]), r2 = waehle(rnd, [2, 4, 5, 8, 10]); U = 12;
+      return { typ: typ, text: "Zwei Widerstände " + z(r1) + " Ω und " + z(r2) + " Ω liegen in Reihe an " + z(U) + " V. Welche Spannung fällt am " + z(r2) + "-Ω-Widerstand ab?", einheit: "V", loesung: U * r2 / (r1 + r2),
+               weg: "I = U / (R1 + R2) = " + z(U) + " V / " + z(r1 + r2) + " Ω = " + z(U / (r1 + r2), 3) + " A; U2 = I · R2 = " + z(U * r2 / (r1 + r2), 2) + " V" };
+    case "parallel":
+      var p1 = waehle(rnd, [2, 3, 4, 6, 12]), p2 = waehle(rnd, [3, 6, 12, 24]);
+      return { typ: typ, text: "Zwei Widerstände " + z(p1) + " Ω und " + z(p2) + " Ω sind parallel geschaltet. Wie groß ist der Ersatzwiderstand?", einheit: "Ω", loesung: p1 * p2 / (p1 + p2),
+               weg: "R = R1 · R2 / (R1 + R2) = " + z(p1 * p2) + " / " + z(p1 + p2) + " Ω = " + z(p1 * p2 / (p1 + p2), 2) + " Ω" };
+    case "leitung":
+      var l = waehle(rnd, [2, 3, 4, 5, 6]), A = waehle(rnd, [1, 1.5, 2.5, 4]);
+      R = MODELL.rhoCu * l / A;
+      return { typ: typ, text: "Kupferleitung, " + z(l) + " m lang, " + z(A) + " mm². Wie groß ist ihr Widerstand? (ρ = 1/58 Ω·mm²/m)", einheit: "mΩ", loesung: R * 1000,
+               weg: "R = ρ · l / A = " + z(l) + " m / (58 · " + z(A) + " mm²) Ω·mm²/m = " + z(R * 1000, 1) + " mΩ" };
+    case "led":
+      var led = waehle(rnd, FACTS.led.uf); U = waehle(rnd, [12, 14]); I = waehle(rnd, [0.01, 0.015, 0.02]);
+      return { typ: typ, text: "LED " + led.farbe + " (U_F = " + z(led.v) + " V laut Tabelle) soll an " + z(U) + " V mit " + z(I * 1000) + " mA leuchten. Wie groß muss der Vorwiderstand rechnerisch sein?", einheit: "Ω", loesung: (U - led.v) / I,
+               weg: "R_V = (U − U_F) / I_F = (" + z(U) + " V − " + z(led.v) + " V) / " + z(I, 3) + " A = " + z((U - led.v) / I, 0) + " Ω; Normwert E12 aufgerundet: " + z(e12Auf((U - led.v) / I)) + " Ω" };
+    case "rc":
+      R = waehle(rnd, [1000, 2200, 4700, 10000]); var C = waehle(rnd, [10e-6, 47e-6, 100e-6, 220e-6]);
+      return { typ: typ, text: "RC-Glied mit R = " + z(R / 1000) + " kΩ und C = " + z(+(C * 1e6).toPrecision(3)) + " µF. Nach welcher Zeit ist der Kondensator praktisch voll geladen (5 τ)?", einheit: "s", loesung: 5 * R * C,
+               weg: "τ = R · C = " + z(R) + " Ω · " + z(+(C * 1e6).toPrecision(3)) + " µF = " + z(+(R * C).toPrecision(4)) + " s; 5 τ = " + z(+(5 * R * C).toPrecision(4)) + " s" };
+    case "mosfet":
+      I = waehle(rnd, [5, 10, 20]); var rds = waehle(rnd, [2.2, 3.1, 10]);
+      return { typ: typ, text: "Ein MOSFET mit RDS(on) = " + z(rds) + " mΩ führt dauernd " + z(I) + " A. Wie groß ist die Durchlass-Verlustleistung?", einheit: "W", loesung: I * I * rds / 1000,
+               weg: "P = I² · RDS(on) = (" + z(I) + " A)² · " + z(rds / 1000, 4) + " Ω = " + z(I * I * rds / 1000, 3) + " W" };
+  }
+  throw new Error("Rechentyp unbekannt: " + typ);
+}
+/** Eingabe prüfen: { gueltig, ok, wert, abw (relativ) } */
+function rechenPruefen(a, eingabe) {
+  var w = parseZahl(eingabe);
+  if (!isFinite(w)) return { gueltig: false, ok: false, wert: null, abw: null };
+  var abw = Math.abs(w - a.loesung) / Math.abs(a.loesung);
+  return { gueltig: true, ok: abw <= RECHNEN.toleranz, wert: w, abw: abw };
+}
+
 var SIGNAL_FAELLE = deepFreeze({
+  /* Paket 8: Grundlagen. Alle Bauteilwerte in den Fällen sind Rechenbeispiele; die Unit-Tests rechnen die Lösungen nach. */
+  kondensator: [
+    { id: "rc-1", titel: "Wann ist der Kondensator voll?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein Kondensator mit 100 µF wird über 10 kΩ an eine Gleichspannung gelegt. Nach welcher Zeit ist er praktisch voll geladen?",
+      antworten: [ { id: "1s", text: "nach etwa 1 s" }, { id: "5s", text: "nach etwa 5 s" }, { id: "01s", text: "nach etwa 0,1 s" }, { id: "nie", text: "nie – er lädt sich nur bis 63 %" } ],
+      loesung: "5s",
+      erklaerung: "τ = R · C = 10 000 Ω · 0,0001 F = 1 s. Nach 5 τ = 5 s ist der Kondensator zu 99,3 % geladen und gilt als voll. Nach 1 τ sind es erst etwa 63 %." },
+    { id: "rc-2", titel: "Spannung nach einer Zeitkonstante", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein leerer Kondensator wird über einen Widerstand an 12 V geladen. Welche Spannung hat er nach genau einer Zeitkonstante τ (etwa)?",
+      antworten: [ { id: "76", text: "etwa 7,6 V" }, { id: "6", text: "etwa 6 V" }, { id: "44", text: "etwa 4,4 V" }, { id: "12", text: "schon 12 V" } ],
+      loesung: "76",
+      erklaerung: "Nach 1 τ erreicht die Spannung etwa 63 % der angelegten Spannung: 0,63 · 12 V ≈ 7,6 V. 4,4 V (37 %) ist der Rest, der noch fehlt." },
+    { id: "rc-3", titel: "Kapazität aus der Ladekurve", setup: { R: 1000, C: 470e-6, modus: "laden" }, fehler: null,
+      symptom: "Ein Kondensator unbekannter Kapazität wird über 1 kΩ an 12 V geladen. Lies an der Kurve ab, wann 63 % erreicht sind, und bestimme die Kapazität.",
+      antworten: [ { id: "47u", text: "47 µF" }, { id: "470u", text: "470 µF" }, { id: "4m7", text: "4,7 mF" }, { id: "100u", text: "100 µF" } ],
+      loesung: "470u",
+      erklaerung: "63 % von 12 V sind etwa 7,6 V; die Kurve erreicht sie nach 0,47 s. Das ist τ. C = τ / R = 0,47 s / 1000 Ω = 470 µF." },
+    { id: "rc-4", titel: "Kondensator entladen", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein auf 12 V geladener Kondensator wird über einen Widerstand entladen. Wie hoch ist seine Spannung nach 1 τ (etwa)?",
+      antworten: [ { id: "44", text: "etwa 4,4 V" }, { id: "76", text: "etwa 7,6 V" }, { id: "0", text: "0 V" }, { id: "6", text: "etwa 6 V" } ],
+      loesung: "44",
+      erklaerung: "Beim Entladen fällt die Spannung nach U0 · e^(−t/τ): nach 1 τ auf den e-ten Teil, also etwa 37 % von 12 V ≈ 4,4 V. Praktisch leer ist er erst nach etwa 5 τ." }
+  ],
+  spule: [
+    { id: "rl-1", titel: "Zeitkonstante einer Relaisspule", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Eine Relaisspule hat 80 Ω und 160 mH. Wie groß ist die Zeitkonstante beim Einschalten?",
+      antworten: [ { id: "2ms", text: "2 ms" }, { id: "05ms", text: "0,5 ms" }, { id: "128s", text: "12,8 s" }, { id: "20ms", text: "20 ms" } ],
+      loesung: "2ms",
+      erklaerung: "τ = L / R = 0,16 H / 80 Ω = 0,002 s = 2 ms. Nach etwa 5 τ = 10 ms hat der Strom seinen Endwert praktisch erreicht." },
+    { id: "rl-2", titel: "Energie im Magnetfeld", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Durch eine Spule mit 10 mH fließen 5 A. Wie viel Energie ist in ihrem Magnetfeld gespeichert?",
+      antworten: [ { id: "0125", text: "0,125 J" }, { id: "025", text: "0,25 J" }, { id: "005", text: "0,05 J" }, { id: "125", text: "125 J" } ],
+      loesung: "0125",
+      erklaerung: "W = ½ · L · I² = 0,5 · 0,01 H · (5 A)² = 0,125 J. Diese Energie muss beim Abschalten abgebaut werden – deshalb die Freilaufdiode." },
+    { id: "rl-3", titel: "Induktivität aus dem Stromanstieg", setup: { R: 80, L: 0.4 }, fehler: null,
+      symptom: "Eine Spule mit 80 Ω Widerstand wird an 12 V eingeschaltet. Lies ab, wann der Strom 63 % seines Endwerts erreicht, und bestimme die Induktivität.",
+      antworten: [ { id: "40m", text: "40 mH" }, { id: "400m", text: "400 mH" }, { id: "4H", text: "4 H" }, { id: "5m", text: "5 mH" } ],
+      loesung: "400m",
+      erklaerung: "Endstrom 12 V / 80 Ω = 150 mA, 63 % davon ≈ 95 mA. Die Kurve erreicht sie nach 5 ms = τ. L = τ · R = 0,005 s · 80 Ω = 0,4 H = 400 mH." },
+    { id: "rl-4", titel: "Strom kurz nach dem Einschalten", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Eine Spule mit 80 Ω liegt an 12 V. Wie groß ist der Strom nach einer Zeitkonstante (etwa)?",
+      antworten: [ { id: "95", text: "etwa 95 mA" }, { id: "150", text: "150 mA" }, { id: "55", text: "etwa 55 mA" }, { id: "0", text: "0 mA" } ],
+      loesung: "95",
+      erklaerung: "Endstrom I = U / R = 12 V / 80 Ω = 150 mA. Nach 1 τ fließen etwa 63 % davon: 0,63 · 150 mA ≈ 95 mA. Der Strom kann in der Spule nicht springen." }
+  ],
+  transistor: [
+    { id: "tr-1", titel: "Lampe leuchtet schwach, Transistor heiß", setup: { typ: "npn", last: "lampe", Ust: 5, RB: 1000 }, fehler: null,
+      symptom: "Eine 21-W-Lampe wird über einen NPN-Transistor (Rechenbeispiel B = 100) masseseitig geschaltet. Steuerspannung 5 V, Basiswiderstand 1 kΩ. Die Lampe leuchtet nur schwach und der Transistor wird heiß. Werte die Messung aus:",
+      antworten: [ { id: "ib", text: "Basisstrom zu klein – der Transistor schaltet nicht voll durch" }, { id: "sperrt", text: "Der Transistor sperrt, es fehlt die Ansteuerung" }, { id: "lampe", text: "Die Lampe ist durchgebrannt" }, { id: "ok", text: "Voll durchgeschaltet – Fehler liegt an der Lampe" } ],
+      loesung: "ib",
+      erklaerung: "I_B = (5 V − 0,7 V) / 1 kΩ = 4,3 mA. Mit B = 100 reicht das nur für 0,43 A, die Lampe braucht aber rund 1,7 A. Der Transistor arbeitet nicht als Schalter, sondern als Widerstand: U_CE ist groß und er setzt mehrere Watt in Wärme um. Abhilfe: kleinerer Basiswiderstand mit Übersteuerung oder ein MOSFET." },
+    { id: "tr-2", titel: "Verbraucher bleibt aus", setup: { typ: "mosfet", last: "last10", Ugs: 0 }, fehler: null,
+      symptom: "Ein Verbraucher (ca. 10 A) wird über einen MOSFET masseseitig geschaltet. Das Steuergerät soll ihn einschalten, er bleibt aber aus. Werte die Messung aus:",
+      antworten: [ { id: "ugs", text: "U_GS fehlt – Ansteuerung bzw. Gate-Leitung prüfen" }, { id: "kurz", text: "MOSFET hat Kurzschluss Drain–Source" }, { id: "last", text: "Verbraucher hat Kurzschluss" } ],
+      loesung: "ugs",
+      erklaerung: "U_GS = 0 V: der MOSFET bekommt keine Steuerspannung und sperrt, an Drain–Source liegt die volle Bordnetzspannung. Bei einem Kurzschluss Drain–Source wäre U_DS ≈ 0 V und der Verbraucher immer an." },
+    { id: "tr-3", titel: "Auslegung des Basiswiderstands prüfen", setup: { typ: "npn", last: "relais", Ust: 5, RB: 1000 }, fehler: null,
+      symptom: "Eine Relaisspule (Rechenbeispiel 80 Ω) wird über einen NPN-Transistor (B = 100) geschaltet, Steuerspannung 5 V, Basiswiderstand 1 kΩ. Wie beurteilst du die Auslegung?",
+      antworten: [ { id: "knapp", text: "Schaltet durch, aber die Übersteuerung liegt unter der Empfehlung von 5 bis 10" }, { id: "nicht", text: "Der Transistor schaltet nicht durch" }, { id: "viel", text: "Übersteuerung über 10 – Basiswiderstand viel zu klein" } ],
+      loesung: "knapp",
+      erklaerung: "I_C = (12 V − 0,2 V) / 80 Ω ≈ 148 mA, Mindestbasisstrom 1,48 mA. Es fließen 4,3 mA, also ü ≈ 2,9. Das reicht im Rechenmodell, liegt aber unter dem üblichen Übersteuerungsfaktor von 5 bis 10 – bei Exemplarstreuung von B kann es knapp werden." },
+    { id: "tr-4", titel: "Verlustleistung im MOSFET", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein MOSFET mit RDS(on) = 10 mΩ (Rechenbeispiel) schaltet dauernd 10 A. Wie groß ist die Durchlass-Verlustleistung?",
+      antworten: [ { id: "1W", text: "1 W" }, { id: "01W", text: "0,1 W" }, { id: "10W", text: "10 W" }, { id: "100W", text: "100 W" } ],
+      loesung: "1W",
+      erklaerung: "P = I² · RDS(on) = (10 A)² · 0,01 Ω = 1 W. Bei doppeltem Strom wäre es das Vierfache – die Verluste wachsen mit dem Quadrat des Stroms." },
+    { id: "tr-5", titel: "Low-Side oder High-Side?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein Magnetventil liegt mit einem Anschluss fest an Plus (über Sicherung). Das Steuergerät schaltet den anderen Anschluss nach Masse. Wie heißt diese Ansteuerung?",
+      antworten: [ { id: "low", text: "Low-Side-Schalter (masseseitig)" }, { id: "high", text: "High-Side-Schalter (plusseitig)" }, { id: "bruecke", text: "H-Brücke" } ],
+      loesung: "low",
+      erklaerung: "Der Schalter sitzt zwischen Verbraucher und Masse: Low-Side. Bei High-Side läge der Schalter zwischen Plus und Verbraucher, und der Verbraucher wäre fest an Masse." }
+  ],
+  ledzdiode: [
+    { id: "ld-1", titel: "Vorwiderstand für eine Kontroll-LED", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Eine rote LED (U_F = 1,8 V laut Tabelle) soll an 12 V mit 20 mA leuchten. Welchen Normwiderstand aus der E12-Reihe wählst du?",
+      antworten: [ { id: "560", text: "560 Ω" }, { id: "470", text: "470 Ω" }, { id: "90", text: "90 Ω" }, { id: "600", text: "600 Ω" } ],
+      loesung: "560",
+      erklaerung: "R_V = (12 V − 1,8 V) / 0,02 A = 510 Ω. 510 Ω gibt es in der E12-Reihe nicht; der nächstgrößere Wert ist 560 Ω (Strom ≈ 18 mA). 470 Ω würde den gewünschten Strom überschreiten." },
+    { id: "ld-2", titel: "Kontroll-LED leuchtet nicht", setup: { modus: "led", U: 12, farbe: "gruen", R: 560, verpolt: true }, fehler: null,
+      symptom: "Eine neu eingebaute Kontroll-LED leuchtet nicht. Du misst die Spannungen an LED und Vorwiderstand:",
+      antworten: [ { id: "verpolt", text: "LED in Sperrrichtung (verpolt) oder unterbrochen – es fließt kein Strom" }, { id: "rgross", text: "Vorwiderstand zu groß" }, { id: "rkurz", text: "Vorwiderstand kurzgeschlossen" } ],
+      loesung: "verpolt",
+      erklaerung: "Die ganze Spannung liegt an der LED, am Vorwiderstand 0 V: es fließt kein Strom (U = R · I). Typisch für eine verpolt eingebaute LED (Sperrrichtung) oder eine Unterbrechung in der LED. Ein zu großer Vorwiderstand ließe noch einen kleinen Strom fließen." },
+    { id: "ld-3", titel: "Stabilisierte Spannung bricht ein", setup: { modus: "z", Ue: 12, Uz: 5.1, Rv: 470, Rl: 100 }, fehler: null,
+      symptom: "Eine Z-Dioden-Stabilisierung soll 5,1 V liefern. Ohne Last stimmt das, mit angeschlossenem Verbraucher misst du am Ausgang:",
+      antworten: [ { id: "last", text: "Laststrom zu groß für den Vorwiderstand – die Z-Diode bekommt keinen Strom mehr" }, { id: "kurz", text: "Z-Diode hat Kurzschluss" }, { id: "ue", text: "Eingangsspannung zu hoch" } ],
+      loesung: "last",
+      erklaerung: "Der Verbraucher (100 Ω) bräuchte bei 5,1 V schon 51 mA, über 470 Ω fließen aber höchstens (12 V − 5,1 V) / 470 Ω ≈ 15 mA. Die Z-Diode sperrt dann, und Vorwiderstand und Last bilden einen Spannungsteiler: 12 V · 100 / 570 ≈ 2,1 V. Bei Kurzschluss der Z-Diode wären es 0 V." },
+    { id: "ld-4", titel: "Belastung der Z-Diode ohne Verbraucher", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Stabilisierung mit U_E = 12 V, U_Z = 5,1 V, Vorwiderstand 100 Ω, kein Verbraucher angeschlossen. Welche Leistung setzt die Z-Diode um?",
+      antworten: [ { id: "035", text: "etwa 0,35 W" }, { id: "069", text: "etwa 0,69 W" }, { id: "144", text: "etwa 1,44 W" }, { id: "005", text: "etwa 0,05 W" } ],
+      loesung: "035",
+      erklaerung: "Ohne Last fließt der ganze Strom durch die Z-Diode: I_Z = (12 V − 5,1 V) / 100 Ω = 69 mA. P_Z = U_Z · I_Z = 5,1 V · 0,069 A ≈ 0,35 W. Ohne Verbraucher ist die Z-Diode am stärksten belastet – P_Z,max im Datenblatt prüfen." }
+  ],
+  oszilloskop: [
+    { id: "os-1", titel: "Frequenz ablesen", setup: { signal: "rechteck", vdiv: 5, sdiv: 0.002, level: 6, flanke: "steigend", kopplung: "dc", tastkopf: 1, osziFaktor: 1 }, fehler: null,
+      symptom: "Am Ausgang eines Steuergeräts liegt ein Rechtecksignal. Bestimme aus dem Oszillogramm die Frequenz:",
+      antworten: [ { id: "100", text: "100 Hz" }, { id: "50", text: "50 Hz" }, { id: "200", text: "200 Hz" }, { id: "1000", text: "1 kHz" } ],
+      loesung: "100",
+      erklaerung: "Eine Periode ist 5 Kästchen lang, die Zeitbasis steht auf 2 ms/div: T = 5 · 2 ms = 10 ms. f = 1 / T = 1 / 0,01 s = 100 Hz." },
+    { id: "os-2", titel: "Signal viel zu klein", setup: { signal: "rechteck", vdiv: 0.5, sdiv: 0.002, level: 0.6, flanke: "steigend", kopplung: "dc", tastkopf: 10, osziFaktor: 1 }, fehler: null,
+      symptom: "Mit einem 10:1-Tastkopf misst du ein Rechtecksignal, das zwischen 0 V und Bordnetzspannung schalten soll. Der angezeigte Hub ist viel zu klein. Woran liegt das?",
+      antworten: [ { id: "faktor", text: "Teilerfaktor 10:1 ist am Oszilloskop nicht eingestellt" }, { id: "sg", text: "Das Steuergerät liefert zu wenig Spannung" }, { id: "ac", text: "AC-Kopplung ist eingeschaltet" } ],
+      loesung: "faktor",
+      erklaerung: "Der Tastkopf teilt durch 10. Steht das Oszilloskop auf 1:1, zeigt es 1,2 V statt 12 V. Stellst du den Faktor auf 10 ×, stimmt die Anzeige. Die Kopplung steht auf DC." },
+    { id: "os-3", titel: "Restwelligkeit sichtbar machen", setup: { signal: "welligkeit", vdiv: 5, sdiv: 0.001, level: 14, flanke: "steigend", kopplung: "dc", tastkopf: 1, osziFaktor: 1 }, fehler: null,
+      symptom: "Du willst die kleine Welligkeit auf der Ladespannung ansehen. Bei DC und 5 V/div siehst du nur einen geraden Strich. Was stellst du ein? (Probiere es im Bild aus.)",
+      antworten: [ { id: "ac", text: "AC-Kopplung und einen kleinen V/div-Wert (z. B. 0,1 V/div)" }, { id: "zeit", text: "Zeitbasis vergrößern" }, { id: "tk", text: "Auf den 10:1-Tastkopf wechseln" } ],
+      loesung: "ac",
+      erklaerung: "AC-Kopplung unterdrückt den Gleichanteil von 14 V; dann kann man mit kleinem V/div-Wert die 0,4 V Spitze-Spitze groß darstellen, ohne dass das Bild nach oben wegläuft." },
+    { id: "os-4", titel: "Bild steht nicht still", setup: { signal: "sinus", vdiv: 1, sdiv: 0.001, level: 3, flanke: "steigend", kopplung: "dc", tastkopf: 1, osziFaktor: 1 }, fehler: null,
+      symptom: "Das Sinussignal läuft über den Bildschirm und steht nicht still. Woran liegt es?",
+      antworten: [ { id: "pegel", text: "Der Triggerpegel liegt außerhalb des Signals" }, { id: "zeit", text: "Die Zeitbasis ist falsch" }, { id: "kopplung", text: "Die Kopplung ist falsch" } ],
+      loesung: "pegel",
+      erklaerung: "Der Triggerpegel steht auf 3 V, das Signal erreicht aber nur ±2 V. Das Oszilloskop findet keinen Startpunkt. Pegel in das Signal legen (z. B. 0 V), dann steht das Bild." }
+  ],
+  rechnen: [
+    { id: "re-1", titel: "Spannungsteiler", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Zwei Widerstände 2 Ω und 4 Ω liegen in Reihe an 12 V. Welche Spannung fällt am 4-Ω-Widerstand ab?",
+      antworten: [ { id: "8", text: "8 V" }, { id: "4", text: "4 V" }, { id: "6", text: "6 V" }, { id: "2", text: "2 V" } ],
+      loesung: "8",
+      erklaerung: "I = 12 V / (2 Ω + 4 Ω) = 2 A. U = I · R = 2 A · 4 Ω = 8 V. Am größeren Widerstand fällt die größere Spannung ab." },
+    { id: "re-2", titel: "Zwei Lampen parallel", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Zwei Scheinwerferlampen mit je 55 W Nennleistung (12 V) sind parallel geschaltet. Welcher Gesamtstrom fließt bei Nennspannung?",
+      antworten: [ { id: "917", text: "etwa 9,2 A" }, { id: "458", text: "etwa 4,6 A" }, { id: "132", text: "etwa 1,3 A" }, { id: "18", text: "etwa 18 A" } ],
+      loesung: "917",
+      erklaerung: "Je Lampe I = P / U = 55 W / 12 V ≈ 4,58 A. Parallel addieren sich die Ströme: 2 · 4,58 A ≈ 9,2 A." },
+    { id: "re-3", titel: "Ersatzwiderstand parallel", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Wie groß ist der Ersatzwiderstand von 6 Ω parallel zu 12 Ω?",
+      antworten: [ { id: "4", text: "4 Ω" }, { id: "18", text: "18 Ω" }, { id: "9", text: "9 Ω" }, { id: "2", text: "2 Ω" } ],
+      loesung: "4",
+      erklaerung: "R = R1 · R2 / (R1 + R2) = 72 / 18 Ω = 4 Ω. Der Ersatzwiderstand ist immer kleiner als der kleinste Einzelwiderstand." },
+    { id: "re-4", titel: "Spannungsfall auf der Leitung", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Eine 4 m lange Kupferleitung mit 1,5 mm² führt 10 A (ρ = 1/58 Ω·mm²/m, Rückleitung über Masse nicht gerechnet). Wie groß ist der Spannungsfall?",
+      antworten: [ { id: "046", text: "etwa 0,46 V" }, { id: "46", text: "etwa 4,6 V" }, { id: "0046", text: "etwa 0,046 V" }, { id: "15", text: "etwa 1,5 V" } ],
+      loesung: "046",
+      erklaerung: "R = ρ · l / A = 4 m / (58 · 1,5 mm²) Ω·mm²/m ≈ 0,046 Ω. ΔU = I · R = 10 A · 0,046 Ω ≈ 0,46 V." }
+  ],
   sensoren: [
     { id: "sen-1", titel: "Temperaturanzeige bleibt kalt", sensor: "ntc", setup: { T: 90 }, fehler: "unterbrechung",
       symptom: "Motor betriebswarm (ca. 90 °C laut Thermometer am Kühler). Am Signal des Kühlmitteltemperatursensors misst du bei gestecktem Sensor:",
@@ -2659,7 +3138,11 @@ var KERN = {
   BATT_MODELL: BATT_MODELL, battLadezustand: battLadezustand, battBewertung: battBewertung, battZellen: battZellen,
   RUHE_KREISE: RUHE_KREISE, RUHE_FEHLER: RUHE_FEHLER, ruheKreisStrom: ruheKreisStrom, ruheStrom: ruheStrom, ruheEinschlafzeit: ruheEinschlafzeit, ruheStandzeit: ruheStandzeit,
   SF_MODELL: SF_MODELL, SF_PUNKTE: SF_PUNKTE, SF_GRENZEN: SF_GRENZEN, sfSegmentR: sfSegmentR, sfKreis: sfKreis, sfMessen: sfMessen,
-  leitungTabelle: leitungTabelle, leitungRechnen: leitungRechnen, leitungQuerschnitt: leitungQuerschnitt, sicherungFarbe: sicherungFarbe
+  leitungTabelle: leitungTabelle, leitungRechnen: leitungRechnen, leitungQuerschnitt: leitungQuerschnitt, sicherungFarbe: sicherungFarbe,
+  rcLaden: rcLaden, rcEntladen: rcEntladen, rlEin: rlEin, GL_MODELL: GL_MODELL, LASTEN: LASTEN, MOSFET_BEISPIEL: MOSFET_BEISPIEL, transistorSchalter: transistorSchalter, basisWiderstand: basisWiderstand,
+  e12Werte: e12Werte, e12Auf: e12Auf, ledVorwiderstand: ledVorwiderstand, ledStrom: ledStrom, zdiodeStab: zdiodeStab,
+  OSZI_SIGNALE: OSZI_SIGNALE, OSZI_VDIV: OSZI_VDIV, OSZI_SDIV: OSZI_SDIV, OSZI_RASTER: OSZI_RASTER, osziU: osziU, osziMittel: osziMittel, osziAnzeigeU: osziAnzeigeU, osziTrigger: osziTrigger, osziBild: osziBild, osziKennwerte: osziKennwerte,
+  RECHNEN: RECHNEN, RECHEN_TYPEN: RECHEN_TYPEN, rechenAufgabe: rechenAufgabe, rechenPruefen: rechenPruefen, parseZahl: parseZahl
 };
 root.KERN = KERN;
 })(typeof window !== "undefined" ? window : globalThis);
@@ -2770,6 +3253,114 @@ function importieren(datei, fertig) {
 /* ---------------- Themen (Funktion · Aufbau · Fehler · Animation · Training) ---------------- */
 var rho = K.zahl(1 / F.physik.leitwertCu.v, 5);
 var THEMEN = [
+  {
+    id: "kondensator", titel: "Kondensator und RC-Glied", gebiet: "Grundlagen", animation: "rc",
+    funktion:
+      "<p>Ein Kondensator speichert elektrische Ladung zwischen zwei voneinander isolierten Platten. Wird er über einen Widerstand an eine Gleichspannung gelegt, steigt seine Spannung nicht sofort, sondern nach einer e-Funktion an. Der Ladestrom ist am Anfang am größten und nimmt dann ab.</p>" +
+      "<p><b>" + esc(F.kondensator.tau.t) + ":</b> " + esc(F.kondensator.tau.text) + ". " + esc(F.kondensator.tau.n) + "</p>" +
+      "<ul><li>nach 1 τ: etwa " + fv("kondensator.laden1") + " der angelegten Spannung; der Strom ist auf etwa " + fv("kondensator.strom1") + " gesunken</li>" +
+      "<li>nach 5 τ: " + fv("kondensator.laden5") + " – " + esc(F.kondensator.laden5.n) + "</li></ul>" +
+      "<p><b>" + esc(F.kondensator.entladen.t) + ":</b> " + esc(F.kondensator.entladen.text) + ".</p>",
+    aufbau:
+      "<p>Im Labor ist ein Widerstand mit einem Kondensator in Reihe geschaltet (RC-Glied). Bei t = 0 schließt der Schalter.</p>" +
+      "<h3>Rechenbeispiel</h3><p>R = 10 kΩ, C = 100 µF: τ = 10 000 Ω · 0,0001 F = " + zeitText(K.rcLaden(12, 10000, 100e-6, 0).tau) + ". An 12 V hat der Kondensator nach 1 τ " + K.formatU(K.rcLaden(12, 10000, 100e-6, 1).u) +
+      ", nach 5 s " + K.formatU(K.rcLaden(12, 10000, 100e-6, 5).u) + ".</p>" +
+      "<p>Ein RC-Glied verzögert damit eine Spannungsänderung um einige Zeitkonstanten.</p>",
+    fehler:
+      "<dl><dt>Messung zu früh</dt><dd>Direkt nach dem Einschalten ist der Kondensator noch nicht geladen. Erst nach etwa 5 τ ist der Endwert erreicht.</dd>" +
+      "<dt>Geladener Kondensator nach dem Abschalten</dt><dd>Auch ohne Versorgung kann noch Spannung anliegen, bis er sich über einen Widerstand entladen hat (wieder etwa 5 τ).</dd>" +
+      "<dt>Zeitkonstante falsch berechnet</dt><dd>Einheiten umrechnen: kΩ in Ω, µF in F. 10 kΩ · 100 µF = 1 s, nicht 1000 s.</dd></dl>"
+  },
+  {
+    id: "spule", titel: "Spule und Induktion", gebiet: "Grundlagen", animation: "rl",
+    funktion:
+      "<p>Eine Spule baut bei Stromfluss ein Magnetfeld auf. Ändert sich der Strom, wird in der Spule eine Spannung induziert, die der Änderung entgegenwirkt (Selbstinduktion). " + esc(F.spule.ein1.n) + "</p>" +
+      "<p><b>" + esc(F.spule.uL.t) + ":</b> " + esc(F.spule.uL.text) + ". " + esc(F.spule.uL.n) + "</p>" +
+      "<p><b>" + esc(F.spule.tau.t) + ":</b> " + esc(F.spule.tau.text) + ". Nach 1 τ fließen etwa " + fv("spule.ein1") + " des Endstroms U / R.</p>" +
+      "<p><b>" + esc(F.spule.energie.t) + ":</b> " + esc(F.spule.energie.text) + ". " + esc(F.spule.energie.n) + "</p>",
+    aufbau:
+      "<p>Spulen im Fahrzeug: Relaisspulen, Magnetventile, Einspritzventile, Zündspulen, Wicklungen von Motoren und Generator.</p>" +
+      "<h3>Rechenbeispiel Relaisspule</h3><p>80 Ω, 160 mH an 12 V: τ = 0,16 H / 80 Ω = " + zeitText(K.rlEin(12, 80, 0.16, 0).tau) + ", Endstrom " + K.formatI(K.rlEin(12, 80, 0.16, 0).iEnd) +
+      ". Nach 1 τ fließen " + K.formatI(K.rlEin(12, 80, 0.16, 0.002).i) + ". Im Magnetfeld stecken bei Endstrom W = ½ · 0,16 H · (0,15 A)² = " + K.zahl(0.5 * 0.16 * 0.15 * 0.15 * 1000, 1) + " mJ.</p>" +
+      "<p>Was beim <b>Abschalten</b> passiert und wie die Freilaufdiode schützt, zeigt das Thema <a href='#/thema/diode/funktion'>Diode und Freilaufdiode</a>.</p>",
+    fehler:
+      "<dl><dt>Hohe Spannungsspitze beim Abschalten</dt><dd>" + esc(F.diode.abschaltspannung.t) + ": " + fv("diode.abschaltspannung") + ". Ohne Schutzbeschaltung kann sie den Schalttransistor im Steuergerät zerstören.</dd>" +
+      "<dt>Windungsschluss</dt><dd>Kurzgeschlossene Windungen verringern den Widerstand – der Strom steigt. Widerstand mit dem Sollwert des Herstellers vergleichen.</dd>" +
+      "<dt>Unterbrechung</dt><dd>Kein Strom, kein Magnetfeld: das Ohmmeter zeigt OL.</dd></dl>"
+  },
+  {
+    id: "transistor", titel: "Transistor und MOSFET als Schalter", gebiet: "Grundlagen", animation: "transistor",
+    funktion:
+      "<p>Steuergeräte schalten Relais, Lampen, Ventile und Motoren nicht mit mechanischen Kontakten, sondern mit Transistoren (Endstufen).</p>" +
+      "<p><b>" + esc(F.transistor.schalter.t) + ":</b> " + esc(F.transistor.schalter.text) + ".</p><ul>" +
+      "<li>" + esc(F.transistor.basisstrom.t) + ": " + esc(F.transistor.basisstrom.text) + "</li>" +
+      "<li>" + esc(F.transistor.ue.t) + ": " + esc(F.transistor.ue.text) + "</li>" +
+      "<li>" + esc(F.transistor.rb.t) + ": " + esc(F.transistor.rb.text) + " mit U_BE ≈ " + fv("transistor.ube") + "</li></ul>" +
+      "<p><b>" + esc(F.transistor.mosfet.t) + ":</b> " + esc(F.transistor.mosfet.text) + ". " + esc(F.transistor.rdsUgs.text) + ".</p>",
+    aufbau:
+      "<p><b>" + esc(F.transistor.lowHigh.t) + ":</b> " + esc(F.transistor.lowHigh.text) + ". Bei Low-Side ist der Verbraucher fest an Plus angeschlossen; das Steuergerät schaltet die Masse.</p>" +
+      "<h3>Rechenbeispiel Basiswiderstand</h3><p>Relais mit 150 mA, Stromverstärkung B = 100, ü = 5, Steuerspannung 5 V: I_B = 5 · 0,15 A / 100 = " + K.formatI(K.basisWiderstand(5, 0.15, 100, 5).Ib) +
+      "; R_B = (5 V − " + fv("transistor.ube") + ") / " + K.formatI(K.basisWiderstand(5, 0.15, 100, 5).Ib) + " = " + K.formatR(K.basisWiderstand(5, 0.15, 100, 5).RB) + ". Beim Normwert prüfen, ob der Basisstrom noch reicht: ein kleinerer Widerstand ergibt mehr Basisstrom.</p>" +
+      "<h3>" + esc(F.transistor.verlust.t) + "</h3><p>" + esc(F.transistor.verlust.text) + ". " + esc(F.transistor.verlust.n) + " <b>Rechenbeispiel:</b> 10 A bei 10 mΩ: (10 A)² · 0,01 Ω = " + K.zahl(100 * 0.01) + " W.</p>",
+    fehler:
+      "<dl><dt>Basisstrom zu klein</dt><dd>Der Transistor schaltet nicht voll durch, an ihm bleibt Spannung stehen; er setzt Leistung in Wärme um und der Verbraucher bekommt zu wenig Spannung.</dd>" +
+      "<dt>Keine Ansteuerung</dt><dd>U_BE bzw. U_GS ≈ 0 V: Steuersignal und Leitung zum Steuergerät prüfen, bevor die Endstufe verdächtigt wird.</dd>" +
+      "<dt>Endstufe durchlegiert</dt><dd>Kurzschluss Kollektor–Emitter bzw. Drain–Source: der Verbraucher ist dauernd an, auch ohne Ansteuerung.</dd>" +
+      "<dt>Endstufe ohne Freilaufdiode</dt><dd>Beim Abschalten induktiver Verbraucher entsteht eine hohe Spannungsspitze (siehe Spule und Freilaufdiode).</dd></dl>"
+  },
+  {
+    id: "ledzdiode", titel: "LED und Z-Diode", gebiet: "Grundlagen", animation: "ledz",
+    funktion:
+      "<p>Eine Leuchtdiode (LED) leuchtet nur in Durchlassrichtung. An ihr fällt dabei die Flussspannung U_F ab, die von der Farbe abhängt. Den Strom muss ein <b>Vorwiderstand</b> begrenzen.</p>" +
+      "<p><b>" + esc(F.led.formel.t) + ":</b> " + esc(F.led.formel.text) + ". " + esc(F.led.strom.t) + ": " + fv("led.strom") + " (" + esc(F.led.strom.n) + ")</p>" +
+      "<p>Den berechneten Wert gibt es meist nicht als Bauteil. Man wählt den nächsten Wert der Normreihe, beim Vorwiderstand den nächstgrößeren: dann bleibt der Strom unter dem gewünschten Wert.</p>" +
+      "<p><b>" + esc(F.zdiode.betrieb.t) + ":</b> " + esc(F.zdiode.betrieb.text) + ". " + esc(F.zdiode.rv.t) + ": " + esc(F.zdiode.rv.text) + ". " + esc(F.zdiode.rv.n) + "</p>",
+    aufbau:
+      "<h3>Flussspannungen (Richtwerte)</h3><table class='tab'><tbody>" + F.led.uf.map(function (x) { return "<tr><td>" + esc(x.farbe) + "</td><td class='q-wert'>" + fv("led.uf." + F.led.uf.indexOf(x)) + "</td></tr>"; }).join("") +
+      "</tbody></table><p class='klein'>" + esc(F.led.uf[0].n) + "</p>" +
+      "<h3>" + esc(F.ereihe.e12.t) + "</h3><p>" + esc(F.ereihe.e12.text) + ". Toleranz ±" + fv("ereihe.e12tol") + ".</p>" +
+      "<h3>Rechenbeispiel</h3><p>Rote LED an 12 V mit 20 mA: R_V = (12 V − " + fv("led.uf.0") + ") / 0,02 A = " + K.formatR(K.ledVorwiderstand(12, F.led.uf[0].v, 0.02).R) + " → E12: " +
+      K.formatR(K.ledVorwiderstand(12, F.led.uf[0].v, 0.02).Rnorm) + ", Strom dann " + K.formatI(K.ledVorwiderstand(12, F.led.uf[0].v, 0.02).I) + ".</p>" +
+      "<h3>Z-Diode</h3><ul><li>" + esc(F.zdiode.izmin.text) + ".</li><li>" + esc(F.zdiode.izmax.t) + ": " + esc(F.zdiode.izmax.text) + ".</li></ul>",
+    fehler:
+      "<dl><dt>LED leuchtet nicht</dt><dd>Verpolt eingebaut (Sperrrichtung) oder unterbrochen: am Vorwiderstand 0 V, die ganze Spannung an der LED.</dd>" +
+      "<dt>LED ohne Vorwiderstand</dt><dd>Nichts begrenzt den Strom – die LED wird überlastet.</dd>" +
+      "<dt>Stabilisierte Spannung bricht unter Last ein</dt><dd>Vorwiderstand zu groß für den Laststrom: die Z-Diode bekommt keinen Strom mehr, U_A sinkt unter U_Z.</dd>" +
+      "<dt>Z-Diode wird heiß</dt><dd>Ohne Last fließt der ganze Strom durch die Z-Diode. Verlustleistung U_Z · I_Z mit P_Z,max vergleichen.</dd></dl>"
+  },
+  {
+    id: "oszilloskop", titel: "Oszilloskop-Grundlagen", gebiet: "Grundlagen", animation: "oszi",
+    funktion:
+      "<p>Das Multimeter zeigt einen Mittelwert. Das Oszilloskop zeigt den <b>Verlauf</b> der Spannung über der Zeit: Signalform, Frequenz, Tastgrad, Spitzen und Störungen.</p><ul>" +
+      "<li><b>" + esc(F.oszi.vdiv.t) + ":</b> " + esc(F.oszi.vdiv.text) + "</li>" +
+      "<li><b>" + esc(F.oszi.zeitbasis.t) + ":</b> " + esc(F.oszi.zeitbasis.text) + "</li>" +
+      "<li><b>" + esc(F.oszi.trigger.t) + ":</b> " + esc(F.oszi.trigger.text) + ". " + esc(F.oszi.trigger.n) + "</li>" +
+      "<li><b>" + esc(F.oszi.kopplung.t) + ":</b> " + esc(F.oszi.kopplung.text) + "</li></ul>" +
+      "<p><b>" + esc(F.oszi.frequenz.t) + ":</b> " + esc(F.oszi.frequenz.text) + ".</p>",
+    aufbau:
+      "<h3>Ablesen</h3><p><b>Rechenbeispiel:</b> Eine Periode ist 5 Kästchen lang, Zeitbasis 2 ms/div: T = 5 · 2 ms = 10 ms, f = 1 / 0,01 s = 100 Hz. Das Signal ist 2,4 Kästchen hoch bei 5 V/div: 2,4 · 5 V = 12 V.</p>" +
+      "<h3>" + esc(F.oszi.tastkopf.t) + "</h3><p>" + esc(F.oszi.tastkopf.text) + ". " + esc(F.oszi.eingang.t) + ": " + fv("oszi.eingang") + " (" + esc(F.oszi.eingang.n) + ")</p>" +
+      "<p><b>" + esc(F.oszi.abgleich.t) + ":</b> " + esc(F.oszi.abgleich.text) + ".</p>",
+    fehler:
+      "<dl><dt>Bild läuft durch</dt><dd>Triggerpegel außerhalb des Signals oder falsche Triggerquelle – Pegel ins Signal legen.</dd>" +
+      "<dt>Anzeige um Faktor 10 falsch</dt><dd>Tastkopf auf 10:1, Oszilloskop auf 1 × (oder umgekehrt).</dd>" +
+      "<dt>Kleines Signal auf großem Gleichanteil nicht sichtbar</dt><dd>AC-Kopplung wählen und V/div verkleinern (z. B. Restwelligkeit der Ladespannung).</dd>" +
+      "<dt>Signal läuft oben aus dem Bild</dt><dd>V/div zu klein für das Signal – größeren Wert wählen.</dd></dl>"
+  },
+  {
+    id: "rechnen", titel: "Rechentraining", gebiet: "Grundlagen", animation: "rechnen",
+    funktion:
+      "<p>Für die Lehrabschlussprüfung (Angewandte Mathematik) musst du elektrische Größen sicher berechnen. Hier rechnest du mit eigener Eingabe; die App prüft das Ergebnis und zeigt den Lösungsweg.</p>" +
+      "<ul><li>Ohmsches Gesetz: U = R · I</li><li>Leistung: P = U · I = I² · R</li><li>Reihenschaltung: R = R1 + R2, gleicher Strom</li><li>Parallelschaltung: 1/R = 1/R1 + 1/R2, gleiche Spannung</li>" +
+      "<li>" + esc(F.leitung.formel.t) + ": " + esc(F.leitung.formel.text) + "</li><li>" + esc(F.led.formel.t) + ": " + esc(F.led.formel.text) + "</li>" +
+      "<li>" + esc(F.kondensator.tau.t) + ": " + esc(F.kondensator.tau.text) + "</li><li>" + esc(F.transistor.verlust.t) + ": " + esc(F.transistor.verlust.text) + "</li></ul>",
+    aufbau:
+      "<h3>Vorgehen</h3><ol><li>Gegebene Größen mit Einheit aufschreiben.</li><li>In Grundeinheiten umrechnen (mA → A, kΩ → Ω, µF → F, mm² bleibt bei ρ in Ω·mm²/m).</li><li>Formel umstellen, einsetzen, rechnen.</li><li>Ergebnis mit Einheit angeben und auf Plausibilität prüfen.</li></ol>",
+    fehler:
+      "<dl><dt>Einheiten nicht umgerechnet</dt><dd>20 mA sind 0,02 A, nicht 20 A.</dd>" +
+      "<dt>Reihe und Parallel verwechselt</dt><dd>Der Ersatzwiderstand einer Parallelschaltung ist kleiner als der kleinste Einzelwiderstand.</dd>" +
+      "<dt>Leistung mit falscher Formel</dt><dd>P = I² · R wächst mit dem Quadrat des Stroms: doppelter Strom, vierfache Leistung.</dd></dl>"
+  },
   {
     id: "starterbatterie", titel: "Starterbatterie", gebiet: "Lade- und Startsystem", animation: "batterie",
     funktion:
@@ -3227,7 +3818,7 @@ var THEMEN = [
 ];
 // Reihenfolge der Themen und Gebiete in der App
 (function () {
-  var ORDNUNG = ["grundstromkreis", "reihenparallel", "diode", "relais", "klemmen",
+  var ORDNUNG = ["grundstromkreis", "reihenparallel", "rechnen", "diode", "ledzdiode", "kondensator", "spule", "transistor", "relais", "klemmen", "oszilloskop",
                  "sensoren", "pwm", "elektromotoren", "starterbatterie", "generator", "ladesystem", "startsystem",
                  "ruhestrom", "spannungsfall", "leitungen",
                  "can", "lin", "flexray", "busvergleich",
@@ -5003,9 +5594,383 @@ function LeitungLabor(host) {
   rechnen(); sicherungen();
   return { zerstoeren: function () {}, aufdecken: function () {} };
 }
+/* =====================================================================
+   PAKET 8: GRUNDLAGEN-LABORE
+   ===================================================================== */
+function zeitText(s) {
+  var a = Math.abs(s);
+  if (a === 0) return "0 s";
+  if (a < 1e-3) return K.zahl(+(s * 1e6).toPrecision(3)) + " µs";
+  if (a < 1) return K.zahl(+(s * 1e3).toPrecision(3)) + " ms";
+  return K.zahl(+s.toPrecision(3)) + " s";
+}
+function schoenAuf(x) {
+  var p = Math.pow(10, Math.floor(Math.log10(x))), m = [1, 2, 2.5, 5, 10].filter(function (k) { return k * p >= x * (1 - 1e-9); })[0];
+  return m * p;
+}
+function kapText(c) { return c >= 1e-3 ? K.zahl(+(c * 1e3).toPrecision(3)) + " mF" : K.zahl(+(c * 1e6).toPrecision(3)) + " µF"; }
+function indText(l) { return l >= 1 ? K.zahl(l) + " H" : K.zahl(+(l * 1e3).toPrecision(3)) + " mH"; }
+function optListe(liste, wert, fmt) { return liste.map(function (v) { return "<option value='" + v + "'" + (v === wert ? " selected" : "") + ">" + esc(fmt(v)) + "</option>"; }).join(""); }
+function segKnopf(attr, liste, wert) {
+  return "<div class='seg' role='group'>" + liste.map(function (x) { return "<button type='button' data-" + attr + "='" + x[0] + "' aria-pressed='" + (String(x[0]) === String(wert)) + "'>" + esc(x[1]) + "</button>"; }).join("") + "</div>";
+}
+function segSetzen(host, attr, wert) { host.querySelectorAll("[data-" + attr + "]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-" + attr) === String(wert))); }); }
+
+/* ---------- Kondensator (RC) und Spule (RL): Lade-/Einschaltkurve mit Zeitkonstante ---------- */
+var RC_R = [1000, 2200, 4700, 10000], RC_C = [10e-6, 47e-6, 100e-6, 220e-6, 470e-6];
+var RL_R = [20, 40, 80], RL_L = [0.04, 0.16, 0.4];
+function ZeitLabor(art) {
+  return function (host, opt) {
+    opt = opt || {};
+    var fall = opt.fall || null, verdeckt = !!fall, rc = art === "rc", U = K.GL_MODELL.ub;
+    var st = rc ? { R: 1000, X: 100e-6, modus: "laden" } : { R: 80, X: 0.16, modus: "laden" };
+    if (fall) { st.R = fall.setup.R; st.X = rc ? fall.setup.C : fall.setup.L; st.modus = fall.setup.modus || "laden"; }
+    var tMax = 1, t = 0, raf = null;
+    var h = "<div class='labor'><div class='lab-leiste'>" +
+      "<label class='feld'>Widerstand R <select data-zl='R'" + (verdeckt ? " disabled" : "") + ">" + optListe(rc ? RC_R : RL_R, st.R, K.formatR) + "</select></label>" +
+      "<label class='feld'>" + (rc ? "Kapazität C" : "Induktivität L") + " <select data-zl='X'" + (verdeckt ? " disabled" : "") + ">" +
+      (verdeckt ? "<option>? (bestimmen)</option>" : optListe(rc ? RC_C : RL_L, st.X, rc ? kapText : indText)) + "</select></label></div>" +
+      (rc && !verdeckt ? "<div class='lab-leiste'>" + segKnopf("modus", [["laden", "Laden"], ["entladen", "Entladen"]], st.modus) + "</div>" : "") +
+      diagrammHost("zl-a", 440, 200, rc ? "Kondensatorspannung über der Zeit" : "Spulenstrom über der Zeit") +
+      diagrammHost("zl-b", 440, 170, rc ? "Strom über der Zeit" : "Spannung an der Spule über der Zeit") +
+      "<div class='lab-leiste'><label class='feld'>Zeit nach dem Schalten: <b data-anz='t'></b><input type='range' data-zl='t' min='0' max='500' step='1' value='0'></label>" +
+      "<button type='button' class='btn sekundaer' data-zl='play'>Abspielen</button></div>" +
+      "<table class='tab zl-tab'><tbody></tbody></table>" +
+      "<p class='klein'>Rechenbeispiel: " + K.zahl(U) + " V Gleichspannung, Schalter schließt bei t = 0" + (rc ? "" : " (Spule ohne eigenen Widerstand gerechnet, R ist der gesamte Kreiswiderstand)") +
+      ". Kennzahlen aus den Fachwerten: " + (rc ? esc(F.kondensator.tau.text) + "; nach 1 τ etwa " + fv("kondensator.laden1") + ", nach 5 τ " + fv("kondensator.laden5") : esc(F.spule.tau.text) + "; nach 1 τ etwa " + fv("spule.ein1") + " des Endstroms") + ".</p></div>";
+    host.innerHTML = h;
+    function wert(tt) { return rc ? (st.modus === "laden" ? K.rcLaden(U, st.R, st.X, tt) : K.rcEntladen(U, st.R, st.X, tt)) : K.rlEin(U, st.R, st.X, tt); }
+    function zeichne() {
+      var tau = rc ? st.R * st.X : st.X / st.R;
+      tMax = schoenAuf(5 * tau);
+      var ticks = [0, tMax / 4, tMax / 2, 3 * tMax / 4, tMax], w = wert(t);
+      var a, b;
+      if (rc) {
+        a = Diagramm({ w: 440, h: 200, x: [0, tMax], y: [0, 13], tx: ticks, ty: [0, 3, 6, 9, 12], fx: zeitText, fy: function (v) { return K.zahl(v) + " V"; }, titel: "Kondensatorspannung u_C" });
+        a.kurve(function (x) { return wert(x).u; }, 300, "gen-aus");
+        var Imax = U / st.R;
+        b = Diagramm({ w: 440, h: 170, x: [0, tMax], y: st.modus === "laden" ? [0, Imax * 1.1] : [-Imax * 1.1, 0], tx: ticks, ty: st.modus === "laden" ? [0, Imax / 2, Imax] : [-Imax, -Imax / 2, 0], fx: zeitText, fy: function (v) { return K.formatI(v); }, titel: "Strom i" });
+        b.kurve(function (x) { return wert(x).i; }, 300, "gen-aus");
+      } else {
+        var Ie = U / st.R;
+        a = Diagramm({ w: 440, h: 200, x: [0, tMax], y: [0, Ie * 1.1], tx: ticks, ty: [0, Ie / 2, Ie], fx: zeitText, fy: function (v) { return K.formatI(v); }, titel: "Spulenstrom i" });
+        a.kurve(function (x) { return wert(x).i; }, 300, "gen-aus");
+        b = Diagramm({ w: 440, h: 170, x: [0, tMax], y: [0, 13], tx: ticks, ty: [0, 6, 12], fx: zeitText, fy: function (v) { return K.zahl(v) + " V"; }, titel: "Spannung an der Spule u_L" });
+        b.kurve(function (x) { return wert(x).uL; }, 300, "gen-aus");
+      }
+      if (!verdeckt) {
+        var ziel = rc ? (st.modus === "laden" ? 0.63 * U : 0.37 * U) : 0.63 * U / st.R;
+        a.roh("<line class='gen-raster zl-63' x1='" + a.L + "' y1='" + a.Y(ziel) + "' x2='" + (a.w - a.R) + "' y2='" + a.Y(ziel) + "'/><text class='lbl' x='" + (a.w - 14) + "' y='" + (a.Y(ziel) - 4) + "' text-anchor='end'>" + (rc && st.modus === "entladen" ? "37 %" : "63 %") + "</text>");
+        for (var n = 1; n <= 5; n++) if (n * tau <= tMax) a.roh("<line class='gen-raster zl-tau' x1='" + a.X(n * tau) + "' y1='" + a.T + "' x2='" + a.X(n * tau) + "' y2='" + (a.h - a.B) + "'/><text class='lbl' x='" + (a.X(n * tau) + (a.X(n * tau) > a.w - 30 ? -3 : 3)) + "' y='" + (a.T + 10) + "'" + (a.X(n * tau) > a.w - 30 ? " text-anchor='end'" : "") + ">" + n + "τ</text>");
+      }
+      var ya = rc ? w.u : w.i, yb = rc ? w.i : w.uL;
+      a.roh("<line class='gen-cursor' x1='" + a.X(t) + "' y1='" + a.T + "' x2='" + a.X(t) + "' y2='" + (a.h - a.B) + "'/><circle class='zl-pkt' cx='" + a.X(t) + "' cy='" + a.Y(ya) + "' r='4.5'/>");
+      b.roh("<line class='gen-cursor' x1='" + b.X(t) + "' y1='" + b.T + "' x2='" + b.X(t) + "' y2='" + (b.h - b.B) + "'/><circle class='zl-pkt' cx='" + b.X(t) + "' cy='" + b.Y(yb) + "' r='4.5'/>");
+      $(".zl-a", host).innerHTML = a.svg(); $(".zl-b", host).innerHTML = b.svg();
+      $("[data-anz='t']", host).textContent = zeitText(t);
+      var z = [["Zeitkonstante τ = " + (rc ? "R · C" : "L / R"), verdeckt ? "? (aus der Kurve bestimmen)" : zeitText(tau)], ["Zeit t", zeitText(t) + (verdeckt ? "" : " = " + K.zahl(t / tau, 2) + " τ")]];
+      if (rc) z.push(["Kondensatorspannung u_C", K.formatU(w.u)], ["Strom i", K.formatI(w.i)], ["Anteil von " + K.zahl(U) + " V", K.zahl(w.u / U * 100, 1) + " %"]);
+      else z.push(["Spulenstrom i", K.formatI(w.i)], ["Endstrom U / R", K.formatI(w.iEnd)], ["Spannung an der Spule u_L", K.formatU(w.uL)], ["Energie im Magnetfeld W = ½ · L · i²", verdeckt ? "?" : K.zahl(w.W * 1000, 2) + " mJ"]);
+      $(".zl-tab tbody", host).innerHTML = z.map(function (x) { return "<tr><td>" + x[0] + "</td><td class='q-wert'><b>" + x[1] + "</b></td></tr>"; }).join("");
+    }
+    function setzeT(nt) { t = Math.max(0, Math.min(tMax, nt)); $("[data-zl='t']", host).value = String(Math.round(t / tMax * 500)); zeichne(); }
+    function stop() { if (raf) cancelAnimationFrame(raf); raf = null; }
+    function abspielen() {
+      stop(); var start = null;
+      var schritt = function (ts) { if (start === null) start = ts; var p = Math.min(1, (ts - start) / 4000); setzeT(p * tMax); if (p < 1) raf = requestAnimationFrame(schritt); else raf = null; };
+      raf = requestAnimationFrame(schritt);
+    }
+    host.addEventListener("input", function (ev) { if (ev.target.dataset.zl === "t") { stop(); t = +ev.target.value / 500 * tMax; zeichne(); } });
+    host.addEventListener("change", function (ev) { var d = ev.target.dataset.zl; if (d === "R" || d === "X") { st[d] = +ev.target.value; stop(); setzeT(0); } });
+    host.addEventListener("click", function (ev) {
+      var m = ev.target.closest("[data-modus]"); if (m) { st.modus = m.dataset.modus; segSetzen(host, "modus", st.modus); stop(); setzeT(0); return; }
+      if (ev.target.closest("[data-zl='play']")) abspielen();
+    });
+    zeichne();
+    return { zerstoeren: stop, aufdecken: function () { verdeckt = false; zeichne(); } };
+  };
+}
+
+/* ---------- Transistor und MOSFET als Low-Side-Schalter ---------- */
+var TR_RB = [220, 470, 1000, 2200, 4700, 10000, 22000];
+function TransistorLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall, Ub = K.GL_MODELL.ub;
+  var st = { typ: "npn", last: "lampe", Ust: 5, RB: 1000, Ugs: 10 };
+  if (fall) Object.keys(fall.setup).forEach(function (k) { st[k] = fall.setup[k]; });
+  var dis = verdeckt ? " disabled" : "";
+  host.innerHTML = "<div class='labor'>" +
+    "<div class='lab-leiste'>" + segKnopf("tr", [["npn", "NPN-Transistor"], ["mosfet", "N-Kanal-MOSFET"]], st.typ) + "</div>" +
+    "<div class='lab-leiste'><label class='feld'>Verbraucher <select data-trw='last'" + dis + ">" + Object.keys(K.LASTEN).map(function (k) { return "<option value='" + k + "'" + (k === st.last ? " selected" : "") + ">" + esc(K.LASTEN[k].name) + "</option>"; }).join("") + "</select></label>" +
+    "<label class='feld tr-npn'>Basiswiderstand R_B <select data-trw='RB'" + dis + ">" + optListe(TR_RB, st.RB, K.formatR) + "</select></label></div>" +
+    "<div class='lab-leiste'><div class='feld tr-npn'>Steuerspannung<div>" + segKnopf("ust", [["0", "0 V (aus)"], ["5", "5 V (ein)"]], st.Ust) + "</div></div>" +
+    "<div class='feld tr-mos'>Gate-Source-Spannung<div>" + segKnopf("ugs", [["0", "0 V"], ["5", "5 V"], ["10", "10 V"]], st.Ugs) + "</div></div></div>" +
+    diagrammHost("tr-schema", 440, 240, "Low-Side-Schalter mit Verbraucher") +
+    "<h3>Messwerte</h3><table class='tab tr-mess'><tbody></tbody></table>" +
+    "<h3>Auswertung</h3><div class='tr-ausw' aria-live='polite'></div>" +
+    "<p class='klein'>Rechenbeispiele: Bordnetz " + K.zahl(Ub) + " V, Stromverstärkung B = " + K.GL_MODELL.B + ", U_CE(sat) = " + K.formatU(K.GL_MODELL.ucesat) + ", U_BE = " + fv("transistor.ube") +
+    ". MOSFET: RDS(on) " + K.MOSFET_BEISPIEL.map(function (m) { return K.zahl(m.rds * 1000) + " mΩ bei " + m.ugs + " V"; }).join(", ") + " (Beispielwerte aus der Quelle; reale Werte im Datenblatt). Verbraucher als Widerstände (Rechenbeispiele), Lampe mit Warmwiderstand 12 V² / 21 W.</p></div>";
+  if (verdeckt) host.querySelectorAll("[data-tr],[data-ust],[data-ugs]").forEach(function (b) { b.disabled = true; });
+  function zeichne() {
+    var npn = st.typ === "npn", L = K.LASTEN[st.last];
+    var r = npn ? K.transistorSchalter({ typ: "npn", Rlast: L.R, Ust: st.Ust, RB: st.RB }) : K.transistorSchalter({ typ: "mosfet", Rlast: L.R, Ugs: st.Ugs });
+    host.querySelectorAll(".tr-npn").forEach(function (e) { e.hidden = !npn; });
+    host.querySelectorAll(".tr-mos").forEach(function (e) { e.hidden = npn; });
+    var I = npn ? r.Ic : r.Id, Us = npn ? r.Uce : r.Uds, an = I > 0, hell = Math.max(0, Math.min(1, r.Ulast / Ub));
+    var Ube = npn ? (st.Ust > K.FACTS.transistor.ube.v ? K.FACTS.transistor.ube.v : st.Ust) : null;
+    var s = [];
+    s.push("<text class='lbl' x='8' y='22'>+" + K.zahl(Ub) + " V</text><line class='draht' x1='50' y1='30' x2='330' y2='30'/>");
+    s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='30' x2='300' y2='52'/><rect class='r-sym' x='278' y='52' width='44' height='46' rx='4'/>");
+    s.push("<circle class='tr-glow' cx='300' cy='75' r='15' style='opacity:" + (st.last === "lampe" || st.last === "led" ? hell.toFixed(2) : 0) + "'/><text class='lbl' x='330' y='70'>Verbraucher</text><text class='lbl' x='330' y='86'>U = " + esc(K.formatU(r.Ulast)) + "</text>");
+    s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='98' x2='300' y2='130'/>");
+    s.push("<circle class='tr-gehaeuse' cx='300' cy='155' r='25'/>");
+    if (npn) {
+      s.push("<line class='draht' x1='288' y1='140' x2='288' y2='170'/><line class='draht' x1='288' y1='148' x2='300' y2='132'/><line class='draht' x1='288' y1='162' x2='300' y2='178'/><path class='tr-pfeil' d='M300,178 l-9,-3 l5,-6 z'/>");
+      s.push("<text class='lbl' x='306' y='130'>C</text><text class='lbl' x='306' y='190'>E</text><text class='lbl' x='272' y='150'>B</text>");
+      s.push("<rect class='sg-box' x='10' y='135' width='92' height='40' rx='4'/><text class='lbl' x='16' y='152'>Steuergerät</text><text class='lbl' x='16' y='168'>" + K.zahl(st.Ust) + " V</text>");
+      s.push("<line class='draht' x1='102' y1='155' x2='160' y2='155'/><rect class='r-sym' x='160' y='147' width='56' height='16'/><text class='lbl' x='188' y='140' text-anchor='middle'>R_B " + esc(K.formatR(st.RB)) + "</text><line class='draht' x1='216' y1='155' x2='288' y2='155'/>");
+      s.push("<text class='kn-txt' x='150' y='186'>I_B " + esc(K.formatI(r.Ib)) + "</text>");
+    } else {
+      s.push("<line class='draht' x1='284' y1='142' x2='284' y2='168'/><line class='draht' x1='292' y1='140' x2='292' y2='148'/><line class='draht' x1='292' y1='152' x2='292' y2='158'/><line class='draht' x1='292' y1='162' x2='292' y2='170'/>");
+      s.push("<line class='draht' x1='292' y1='144' x2='300' y2='144'/><line class='draht' x1='300' y1='144' x2='300' y2='131'/><line class='draht' x1='292' y1='166' x2='300' y2='166'/><line class='draht' x1='300' y1='166' x2='300' y2='179'/><line class='draht' x1='292' y1='155' x2='300' y2='155'/><line class='draht' x1='300' y1='155' x2='300' y2='166'/>");
+      s.push("<text class='lbl' x='306' y='130'>D</text><text class='lbl' x='306' y='190'>S</text><text class='lbl' x='266' y='150'>G</text>");
+      s.push("<rect class='sg-box' x='10' y='135' width='92' height='40' rx='4'/><text class='lbl' x='16' y='152'>Steuergerät</text><text class='lbl' x='16' y='168'>U_GS " + K.zahl(st.Ugs) + " V</text><line class='draht' x1='102' y1='155' x2='284' y2='155'/>");
+    }
+    s.push("<line class='draht" + (an ? " tr-fluss" : "") + "' x1='300' y1='180' x2='300' y2='212'/><line class='draht' x1='286' y1='212' x2='314' y2='212'/><line class='draht' x1='291' y1='218' x2='309' y2='218'/><line class='draht' x1='296' y1='224' x2='304' y2='224'/>");
+    s.push("<text class='kn-txt' x='334' y='150'>" + (npn ? "U_CE " : "U_DS ") + esc(Us === null ? "–" : K.formatU(Us)) + "</text><text class='kn-txt' x='334' y='168'>" + (npn ? "I_C " : "I_D ") + esc(I === null ? "–" : K.formatI(I)) + "</text>");
+    $(".tr-schema", host).innerHTML = s.join("");
+    var m = npn ? [["U_BE", K.formatU(Ube)], ["Basisstrom I_B", K.formatI(r.Ib)], ["Kollektorstrom I_C", K.formatI(r.Ic)], ["U_CE", K.formatU(r.Uce)], ["Spannung am Verbraucher", K.formatU(r.Ulast)], ["Verlustleistung im Transistor U_CE · I_C", K.zahl(r.P, r.P < 1 ? 3 : 2) + " W"]]
+      : [["U_GS", K.formatU(st.Ugs)], ["Drainstrom I_D", I === null ? "–" : K.formatI(I)], ["U_DS", Us === null ? "–" : K.formatU(Us)], ["Spannung am Verbraucher", r.Ulast === null ? "–" : K.formatU(r.Ulast)], ["Verlustleistung I² · RDS(on)", r.P === null ? "–" : K.zahl(r.P, 3) + " W"]];
+    $(".tr-mess tbody", host).innerHTML = m.map(function (x) { return "<tr><td>" + x[0] + "</td><td class='q-wert'><b>" + x[1] + "</b></td></tr>"; }).join("");
+    var a;
+    if (verdeckt) a = "<p>Werte die Messwerte selbst aus.</p>";
+    else if (npn) {
+      a = "<p>Mindestbasisstrom I_C / B = " + K.formatI(r.IcSat) + " / " + r.B + " = <b>" + K.formatI(r.IbMin) + "</b>. Tatsächlich: " + K.formatI(r.Ib) + (r.Ib > 0 ? " → Übersteuerung ü ≈ <b>" + K.zahl(r.ue, 1) + "</b>" : "") + ".</p>";
+      a += r.zustand === "sperrt" ? "<p>Kein Basisstrom: der Transistor <b>sperrt</b>, am Transistor liegt die volle Spannung.</p>"
+        : r.zustand === "durchgeschaltet" ? "<p class='gut'>Durchgeschaltet (Sättigung).</p>" + (r.ue < 5 ? "<p>Die Übersteuerung liegt unter dem üblichen Wert (" + esc(F.transistor.ue.text) + ") – bei Exemplarstreuung von B wird es knapp.</p>" : "")
+        : "<p class='schlecht'>Nicht voll durchgeschaltet: der Basisstrom reicht nicht. Der Transistor wirkt wie ein Widerstand und setzt " + K.zahl(r.P, 1) + " W in Wärme um. R_B für ü = 5: " + K.formatR(K.basisWiderstand(st.Ust, r.IcSat, r.B, 5).RB) + ".</p>";
+    } else {
+      a = r.zustand === "sperrt" ? "<p>U_GS = 0 V: der MOSFET <b>sperrt</b>.</p>" : "<p class='gut'>Durchgeschaltet: RDS(on) = " + K.zahl(r.rds * 1000) + " mΩ (Beispielwert bei U_GS " + st.Ugs + " V). Verlust nur " + K.zahl(r.P, 3) + " W.</p>";
+    }
+    $(".tr-ausw", host).innerHTML = a;
+  }
+  host.addEventListener("change", function (ev) { var d = ev.target.dataset.trw; if (d === "last") st.last = ev.target.value; if (d === "RB") st.RB = +ev.target.value; if (d) zeichne(); });
+  host.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-tr],[data-ust],[data-ugs]"); if (!b || b.disabled) return;
+    if (b.dataset.tr) { st.typ = b.dataset.tr; segSetzen(host, "tr", st.typ); }
+    if (b.dataset.ust) { st.Ust = +b.dataset.ust; segSetzen(host, "ust", st.Ust); }
+    if (b.dataset.ugs) { st.Ugs = +b.dataset.ugs; segSetzen(host, "ugs", st.Ugs); }
+    zeichne();
+  });
+  zeichne();
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; zeichne(); } };
+}
+
+/* ---------- LED-Vorwiderstand und Z-Dioden-Stabilisierung ---------- */
+var Z_UZ = [3.3, 5.1, 6.8, 9.1], Z_RV = [100, 220, 470, 1000], Z_RL = [Infinity, 1000, 470, 220, 100];
+function LedZLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall;
+  var st = { modus: "led", U: 12, farbe: "rot", If: 0.02, verpolt: false, R: null, Ue: 12, Uz: 5.1, Rv: 220, Rl: Infinity };
+  if (fall) Object.keys(fall.setup).forEach(function (k) { st[k] = fall.setup[k]; });
+  var dis = verdeckt ? " disabled" : "";
+  var rlText = function (r) { return isFinite(r) ? K.formatR(r) : "ohne Last"; };
+  host.innerHTML = "<div class='labor'>" + (verdeckt ? "" : "<div class='lab-leiste'>" + segKnopf("lz", [["led", "LED-Vorwiderstand"], ["z", "Z-Diode"]], st.modus) + "</div>") +
+    "<div class='lz-led'><div class='lab-leiste'><label class='feld'>Spannung <select data-lzw='U'" + dis + ">" + optListe([12, 14], st.U, function (v) { return K.zahl(v) + " V"; }) + "</select></label>" +
+    "<label class='feld'>LED-Farbe <select data-lzw='farbe'" + dis + ">" + F.led.uf.map(function (x) { return "<option value='" + x.id + "'" + (x.id === st.farbe ? " selected" : "") + ">" + esc(x.farbe) + " (U_F ≈ " + K.zahl(x.v) + " V)</option>"; }).join("") + "</select></label></div>" +
+    (verdeckt ? "" : "<div class='lab-leiste'><label class='feld'>Gewünschter Strom: <b data-anz='If'></b><input type='range' data-lzw='If' min='5' max='20' step='1' value='" + Math.round(st.If * 1000) + "'></label>" +
+      "<label class='feld lt-check'><span><input type='checkbox' data-lzw='verpolt'> LED verpolt einbauen</span></label></div>") +
+    diagrammHost("lz-schema", 440, 190, "LED mit Vorwiderstand") + "<table class='tab lz-tab'><tbody></tbody></table></div>" +
+    "<div class='lz-z'><div class='lab-leiste'><label class='feld'>Eingangsspannung U_E: <b data-anz='Ue'></b><input type='range' data-lzw='Ue' min='0' max='16' step='0.5' value='" + st.Ue + "'" + dis + "></label></div>" +
+    "<div class='lab-leiste'><label class='feld'>Z-Spannung <select data-lzw='Uz'" + dis + ">" + optListe(Z_UZ, st.Uz, function (v) { return K.zahl(v) + " V"; }) + "</select></label>" +
+    "<label class='feld'>Vorwiderstand <select data-lzw='Rv'" + dis + ">" + optListe(Z_RV, st.Rv, K.formatR) + "</select></label>" +
+    "<label class='feld'>Last <select data-lzw='Rl'" + dis + ">" + Z_RL.map(function (v) { return "<option value='" + v + "'" + (v === st.Rl ? " selected" : "") + ">" + esc(rlText(v)) + "</option>"; }).join("") + "</select></label></div>" +
+    diagrammHost("lz-kenn", 440, 200, "Ausgangsspannung über der Eingangsspannung") + "<table class='tab lz-ztab'><tbody></tbody></table></div>" +
+    "<div class='lz-ausw' aria-live='polite'></div>" +
+    "<p class='klein lz-hinweis'></p></div>";
+  function zeile(z) { return z.map(function (x) { return "<tr><td>" + x[0] + "</td><td class='q-wert'><b>" + x[1] + "</b></td></tr>"; }).join(""); }
+  function zeichneLed() {
+    var led = F.led.uf.filter(function (x) { return x.id === st.farbe; })[0];
+    var rech = K.ledVorwiderstand(st.U, led.v, st.If), R = st.R || rech.Rnorm;
+    var I = st.verpolt ? 0 : K.ledStrom(st.U, led.v, R), Ur = I * R, Uled = st.U - Ur;
+    var anz = $("[data-anz='If']", host); if (anz) anz.textContent = K.zahl(st.If * 1000) + " mA";
+    var hell = Math.max(0, Math.min(1, I / F.led.strom.v * 1000));
+    var d = st.verpolt ? "M270,26 L244,40 L270,54 z" : "M244,26 L270,40 L244,54 z", strich = st.verpolt ? 244 : 270;
+    $(".lz-schema", host).innerHTML =
+      "<line class='draht' x1='60' y1='60' x2='60' y2='40'/><line class='draht' x1='60' y1='40' x2='140' y2='40'/><rect class='r-sym' x='140' y='32' width='60' height='16'/><text class='lbl' x='170' y='24' text-anchor='middle'>R_V " + esc(K.formatR(R)) + "</text>" +
+      "<line class='draht' x1='200' y1='40' x2='244' y2='40'/>" +
+      "<circle class='tr-glow' cx='257' cy='40' r='20' style='opacity:" + hell.toFixed(2) + ";fill:" + led.css + "'/><path class='lz-led' d='" + d + "'/><line class='draht' x1='" + strich + "' y1='26' x2='" + strich + "' y2='54'/>" +
+      "<line class='draht' x1='270' y1='40' x2='380' y2='40'/><line class='draht' x1='380' y1='40' x2='380' y2='160'/><line class='draht' x1='380' y1='160' x2='60' y2='160'/><line class='draht' x1='60' y1='160' x2='60' y2='110'/>" +
+      "<line class='draht' x1='44' y1='60' x2='76' y2='60'/><line class='draht dick' x1='50' y1='70' x2='70' y2='70'/><line class='draht' x1='44' y1='90' x2='76' y2='90'/><line class='draht dick' x1='50' y1='100' x2='70' y2='100'/><line class='draht' x1='60' y1='100' x2='60' y2='110'/>" +
+      "<text class='lbl' x='84' y='86'>" + K.zahl(st.U) + " V</text>" +
+      "<text class='kn-txt' x='150' y='76'>U_R " + esc(K.formatU(Ur)) + "</text><text class='kn-txt' x='240' y='86'>U_LED " + esc(K.formatU(Uled)) + "</text><text class='kn-txt' x='150' y='130'>I " + esc(K.formatI(I)) + "</text>";
+    var z = [["Spannung am Vorwiderstand", K.formatU(Ur)], ["Spannung an der LED", K.formatU(Uled)], ["Strom", K.formatI(I)]];
+    $(".lz-tab tbody", host).innerHTML = zeile(z);
+    var a = "";
+    if (!verdeckt && !st.R) {
+      a = "<p>R_V = (U − U_F) / I_F = (" + K.zahl(st.U) + " V − " + K.zahl(led.v) + " V) / " + K.zahl(st.If * 1000) + " mA = <b>" + K.formatR(rech.R) + "</b></p><table class='tab'><tbody>" + zeile([
+        ["Normwert E12 (aufgerundet)", K.formatR(rech.Rnorm)], ["Tatsächlicher Strom", K.formatI(rech.I)], ["Leistung am Widerstand I² · R", K.zahl(rech.PR * 1000, 0) + " mW"]]) + "</tbody></table>" +
+        (st.verpolt ? "<p class='schlecht'>Verpolt: Die LED sperrt, es fließt kein Strom. Die ganze Spannung liegt an der LED.</p>" : "");
+    } else if (verdeckt) a = "<p>Werte die Messwerte selbst aus.</p>";
+    $(".lz-ausw", host).innerHTML = a;
+    $(".lz-hinweis", host).textContent = "Flussspannung als Richtwert (" + F.led.uf[0].n.replace(/\.$/, "") + "). Modell: konstante Flussspannung, in Sperrrichtung kein Strom. Normreihe: " + F.ereihe.e12.t + ".";
+  }
+  function zeichneZ() {
+    var r = K.zdiodeStab(st.Ue, st.Uz, st.Rv, st.Rl);
+    $("[data-anz='Ue']", host).textContent = K.zahl(st.Ue) + " V";
+    var d = Diagramm({ w: 440, h: 200, x: [0, 16], y: [0, 12], tx: [0, 4, 8, 12, 16], ty: [0, 3, 6, 9, 12], fx: function (v) { return K.zahl(v) + " V"; }, fy: function (v) { return K.zahl(v) + " V"; }, titel: "Ausgangsspannung U_A über U_E" });
+    d.kurve(function (u) { return K.zdiodeStab(u, st.Uz, st.Rv, st.Rl).Ua; }, 160, "gen-aus");
+    if (!verdeckt) d.roh("<line class='gen-raster' x1='" + d.L + "' y1='" + d.Y(st.Uz) + "' x2='" + (d.w - d.R) + "' y2='" + d.Y(st.Uz) + "'/><text class='lbl' x='" + (d.w - 14) + "' y='" + (d.Y(st.Uz) - 4) + "' text-anchor='end'>U_Z</text>");
+    d.roh("<circle class='zl-pkt' cx='" + d.X(st.Ue) + "' cy='" + d.Y(r.Ua) + "' r='5'/>");
+    $(".lz-kenn", host).innerHTML = d.svg();
+    $(".lz-ztab tbody", host).innerHTML = zeile([["Eingangsspannung U_E", K.formatU(st.Ue)], ["Ausgangsspannung U_A", K.formatU(r.Ua)], ["Strom durch R_V", K.formatI(r.Iv)], ["Laststrom", K.formatI(r.Il)],
+      ["Strom durch die Z-Diode", K.formatI(r.Iz)], ["Leistung der Z-Diode U_Z · I_Z", K.zahl(r.Pz * 1000, 0) + " mW"]]);
+    $(".lz-ausw", host).innerHTML = verdeckt ? "<p>Werte die Messwerte selbst aus.</p>" : r.stabil
+      ? "<p class='gut'>Stabilisiert: U_A = U_Z. Der Vorwiderstand nimmt " + K.formatU(st.Ue - st.Uz) + " auf.</p>"
+      : "<p class='schlecht'>Nicht stabilisiert: Über R_V fließt zu wenig Strom, die Z-Diode sperrt. R_V und Last bilden einen Spannungsteiler.</p>";
+    $(".lz-hinweis", host).textContent = "Modell: ideale Z-Diode (genau U_Z, sobald Strom fließt); Mindeststrom I_Z,min und differenzieller Widerstand nicht modelliert. Z-Spannungen, Widerstände und Last sind Rechenbeispiele. Formel: " + F.zdiode.rv.text + ".";
+  }
+  function zeichne() {
+    $(".lz-led", host).hidden = st.modus !== "led"; $(".lz-z", host).hidden = st.modus !== "z";
+    if (st.modus === "led") zeichneLed(); else zeichneZ();
+  }
+  host.addEventListener("input", function (ev) { var d = ev.target.dataset.lzw; if (d === "If") { st.If = +ev.target.value / 1000; zeichne(); } if (d === "Ue") { st.Ue = +ev.target.value; zeichne(); } });
+  host.addEventListener("change", function (ev) {
+    var d = ev.target.dataset.lzw; if (!d || d === "If" || d === "Ue") return;
+    if (d === "verpolt") st.verpolt = ev.target.checked; else if (d === "farbe") st.farbe = ev.target.value; else st[d] = +ev.target.value;
+    zeichne();
+  });
+  host.addEventListener("click", function (ev) { var b = ev.target.closest("[data-lz]"); if (b) { st.modus = b.dataset.lz; segSetzen(host, "lz", st.modus); zeichne(); } });
+  zeichne();
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; zeichne(); } };
+}
+
+/* ---------- Oszilloskop: V/div, s/div, Trigger, Kopplung, Tastkopf ---------- */
+function vdivText(v) { return v < 1 ? K.zahl(+(v * 1000).toPrecision(3)) + " mV/div" : K.zahl(v) + " V/div"; }
+function OsziLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall, zeigen = false;
+  var st = { signal: "rechteck", vdiv: 5, sdiv: 0.002, level: 6, flanke: "steigend", kopplung: "dc", tastkopf: 1, osziFaktor: 1 };
+  if (fall) Object.keys(fall.setup).forEach(function (k) { st[k] = fall.setup[k]; });
+  var raf = null, letzte = 0, tFrei = 0;
+  host.innerHTML = "<div class='labor'>" +
+    "<div class='lab-leiste'><label class='feld'>Messsignal " + (verdeckt ? "<select disabled><option>(Fall – unbekannt)</option></select>" :
+      "<select data-os='signal'>" + Object.keys(K.OSZI_SIGNALE).map(function (k) { return "<option value='" + k + "'" + (k === st.signal ? " selected" : "") + ">" + esc(K.OSZI_SIGNALE[k].name) + "</option>"; }).join("") + "</select>") + "</label></div>" +
+    diagrammHost("os-schirm", 420, 340, "Oszilloskop-Bildschirm mit 10 × 8 Kästchen") +
+    "<p class='os-status' aria-live='polite'></p>" +
+    "<div class='lab-leiste'><label class='feld'>Ablenkkoeffizient <select data-os='vdiv'>" + optListe(K.OSZI_VDIV, st.vdiv, vdivText) + "</select></label>" +
+    "<label class='feld'>Zeitbasis <select data-os='sdiv'>" + optListe(K.OSZI_SDIV, st.sdiv, function (v) { return zeitText(v) + "/div"; }) + "</select></label></div>" +
+    "<div class='lab-leiste'><label class='feld'>Triggerpegel: <b data-anz='level'></b><input type='range' data-os='level' min='-400' max='400' step='1' value='0'></label></div>" +
+    "<div class='lab-leiste'><div class='feld'>Triggerflanke<div>" + segKnopf("fl", [["steigend", "steigend ↑"], ["fallend", "fallend ↓"]], st.flanke) + "</div></div>" +
+    "<div class='feld'>Kopplung<div>" + segKnopf("ko", [["dc", "DC"], ["ac", "AC"]], st.kopplung) + "</div></div></div>" +
+    "<div class='lab-leiste'><div class='feld'>Tastkopf (Schalter am Tastkopf)<div>" + segKnopf("tk", [["1", "1:1"], ["10", "10:1"]], st.tastkopf) + "</div></div>" +
+    "<div class='feld'>Tastkopffaktor am Oszilloskop<div>" + segKnopf("of", [["1", "1 ×"], ["10", "10 ×"]], st.osziFaktor) + "</div></div></div>" +
+    "<button type='button' class='btn sekundaer' data-os='ausw'" + (verdeckt ? " hidden" : "") + ">Auswertung zeigen</button><div class='os-ausw' aria-live='polite'></div>" +
+    "<p class='klein'>Signale sind Rechenbeispiele (Welligkeit vereinfacht als Sinus). AC-Kopplung idealisiert (Gleichanteil abgezogen, ohne Einschwingen). " + esc(F.oszi.tastkopf.text) + ".</p></div>";
+  if (verdeckt) host.querySelectorAll("[data-tk]").forEach(function (b) { b.disabled = true; });
+  function bereich() { return 4 * st.vdiv; }
+  function sliderSetzen() { var s = $("[data-os='level']", host); s.value = String(Math.round(st.level / bereich() * 400)); $("[data-anz='level']", host).textContent = K.zahl(+st.level.toPrecision(3)) + " V"; }
+  function zeichne() {
+    var sig = K.OSZI_SIGNALE[st.signal], e = { vdiv: st.vdiv, sdiv: st.sdiv, level: st.level, flanke: st.flanke, kopplung: st.kopplung, tastkopf: st.tastkopf, osziFaktor: st.osziFaktor };
+    var b = K.osziBild(sig, e, tFrei), D = 40, X0 = 10, Y0 = 20, W = 400, H = 320, mY = Y0 + H / 2;
+    var s = ["<rect class='os-bg' x='" + X0 + "' y='" + Y0 + "' width='" + W + "' height='" + H + "'/>"];
+    for (var i = 0; i <= 10; i++) s.push("<line class='" + (i === 5 ? "os-achse" : "os-raster") + "' x1='" + (X0 + i * D) + "' y1='" + Y0 + "' x2='" + (X0 + i * D) + "' y2='" + (Y0 + H) + "'/>");
+    for (var j = 0; j <= 8; j++) s.push("<line class='" + (j === 4 ? "os-achse" : "os-raster") + "' x1='" + X0 + "' y1='" + (Y0 + j * D) + "' x2='" + (X0 + W) + "' y2='" + (Y0 + j * D) + "'/>");
+    var kl = function (y) { return Math.max(Y0 - 2, Math.min(Y0 + H + 2, y)); };
+    s.push("<path class='os-spur' d='" + b.pts.map(function (p, k) { return (k ? "L" : "M") + (X0 + p[0] * D).toFixed(1) + "," + kl(mY - p[1] * D).toFixed(1); }).join("") + "'/>");
+    var ly = kl(mY - st.level / st.vdiv * D);
+    s.push("<path class='os-trig' d='M" + (X0 + W) + "," + ly + " l10,-6 v12 z'/>");
+    s.push("<text class='os-txt' x='" + X0 + "' y='13'>CH1 " + esc(vdivText(st.vdiv)) + " " + st.kopplung.toUpperCase() + " " + st.osziFaktor + "×   " + esc(zeitText(st.sdiv)) + "/div   Trig " + (st.flanke === "steigend" ? "↑" : "↓") + " " + esc(K.zahl(+st.level.toPrecision(3))) + " V</text>");
+    if (!b.getriggert) s.push("<text class='os-warn' x='" + (X0 + W - 6) + "' y='" + (Y0 + 16) + "' text-anchor='end'>Trig?</text>");
+    $(".os-schirm", host).innerHTML = s.join("");
+    $(".os-status", host).textContent = b.getriggert ? "Getriggert: Das Bild steht. Der Triggerpunkt liegt in der Bildmitte." : "Kein Trigger: Der Pegel wird vom Signal nicht durchlaufen – das Bild läuft durch. Pegel ins Signal legen.";
+    if (b.getriggert) stopLauf(); else startLauf();
+    var a = "";
+    if (zeigen && !verdeckt) {
+      var kw = K.osziKennwerte(sig, e);
+      a = "<table class='tab'><tbody>" + [
+        ["Kästchen je Periode", K.zahl(kw.divPeriode, 2)],
+        ["Periodendauer T = Kästchen × Zeitbasis", zeitText(kw.T)],
+        ["Frequenz f = 1 / T", K.zahl(kw.f) + " Hz"],
+        ["Spitze-Spitze angezeigt", K.zahl(kw.divSS, 2) + " Kästchen = " + K.formatU(kw.Uss)]
+      ].concat(kw.tEin !== null ? [["Einschaltdauer je Periode (Tastgrad)", zeitText(kw.tEin) + " (" + K.zahl(kw.tEin / kw.T * 100) + " %)"]] : [])
+       .map(function (x) { return "<tr><td>" + x[0] + "</td><td class='q-wert'><b>" + x[1] + "</b></td></tr>"; }).join("") + "</tbody></table>" +
+        (kw.ueberlauf ? "<p class='schlecht'>Das Signal ist größer als der Bildschirm – V/div größer wählen.</p>" : "") +
+        (kw.divPeriode > 10 ? "<p class='schlecht'>Weniger als eine Periode im Bild – Zeitbasis größer wählen.</p>" : "") +
+        (st.tastkopf !== st.osziFaktor ? "<p class='schlecht'>Tastkopf und Oszilloskop-Einstellung passen nicht zusammen – Anzeige um Faktor 10 falsch.</p>" : "");
+    }
+    $(".os-ausw", host).innerHTML = a;
+  }
+  function lauf(ts) {
+    if (ts - letzte > 140) { letzte = ts; tFrei = Math.random() / K.OSZI_SIGNALE[st.signal].f; zeichne(); }
+    if (raf) raf = requestAnimationFrame(lauf);
+  }
+  function startLauf() { if (!raf) raf = requestAnimationFrame(lauf); }
+  function stopLauf() { if (raf) cancelAnimationFrame(raf); raf = null; }
+  host.addEventListener("input", function (ev) { if (ev.target.dataset.os === "level") { st.level = +ev.target.value / 400 * bereich(); sliderSetzen(); zeichne(); } });
+  host.addEventListener("change", function (ev) {
+    var d = ev.target.dataset.os; if (!d || d === "level") return;
+    if (d === "signal") st.signal = ev.target.value; else st[d] = +ev.target.value;
+    if (Math.abs(st.level) > bereich()) st.level = Math.sign(st.level) * bereich();
+    sliderSetzen(); zeichne();
+  });
+  host.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-fl],[data-ko],[data-tk],[data-of],[data-os='ausw']"); if (!b || b.disabled) return;
+    if (b.dataset.fl) { st.flanke = b.dataset.fl; segSetzen(host, "fl", st.flanke); }
+    if (b.dataset.ko) { st.kopplung = b.dataset.ko; segSetzen(host, "ko", st.kopplung); }
+    if (b.dataset.tk) { st.tastkopf = +b.dataset.tk; segSetzen(host, "tk", st.tastkopf); }
+    if (b.dataset.of) { st.osziFaktor = +b.dataset.of; segSetzen(host, "of", st.osziFaktor); }
+    if (b.dataset.os === "ausw") { zeigen = !zeigen; b.textContent = zeigen ? "Auswertung ausblenden" : "Auswertung zeigen"; }
+    zeichne();
+  });
+  sliderSetzen(); zeichne();
+  return { zerstoeren: stopLauf, aufdecken: function () { verdeckt = false; zeigen = true; var k = $("[data-os='ausw']", host); k.hidden = false; k.textContent = "Auswertung ausblenden"; zeichne(); } };
+}
+
+/* ---------- Rechentraining mit freier Eingabe ---------- */
+function RechnenLabor(host) {
+  var st = { typ: "alle", a: null, seed: 0, richtig: 0, gesamt: 0, geprueft: false };
+  host.innerHTML = "<div class='labor'><div class='lab-leiste'><label class='feld'>Aufgabenart <select data-re='typ'><option value='alle'>alle gemischt</option>" +
+    K.RECHEN_TYPEN.map(function (x) { return "<option value='" + x.id + "'>" + esc(x.name) + "</option>"; }).join("") + "</select></label></div>" +
+    "<div class='re-karte'><p class='re-text'></p><div class='lab-leiste re-eingabe'><label class='feld'>Ergebnis <span class='re-zeile'><input type='text' inputmode='decimal' autocomplete='off' data-re='wert'> <b class='re-einheit'></b></span></label></div>" +
+    "<div class='knopfreihe'><button type='button' class='btn' data-re='pruefen'>Prüfen</button><button type='button' class='btn sekundaer' data-re='neu'>Neue Aufgabe</button><button type='button' class='btn sekundaer' data-re='loesung'>Lösungsweg</button></div>" +
+    "<div class='re-rueck' aria-live='polite'></div></div><p class='klein re-stand'></p>" +
+    "<p class='klein'>Alle Zahlen sind Rechenbeispiele. Als richtig gilt eine Abweichung bis " + K.zahl(K.RECHNEN.toleranz * 100) + " % (Rundung). Dezimalkomma oder -punkt sind erlaubt.</p></div>";
+  function neu() {
+    st.seed = Math.floor(Math.random() * 1e9);
+    var typ = st.typ === "alle" ? K.RECHEN_TYPEN[Math.floor(Math.random() * K.RECHEN_TYPEN.length)].id : st.typ;
+    st.a = K.rechenAufgabe(typ, st.seed); st.geprueft = false;
+    var karte = $(".re-karte", host); karte.dataset.typ = typ; karte.dataset.seed = String(st.seed);
+    $(".re-text", host).textContent = st.a.text; $(".re-einheit", host).textContent = st.a.einheit;
+    var inp = $("[data-re='wert']", host); inp.value = ""; inp.classList.remove("ungueltig");
+    $(".re-rueck", host).innerHTML = "";
+  }
+  function stand() { $(".re-stand", host).textContent = st.gesamt ? "Diese Sitzung: " + st.richtig + " von " + st.gesamt + " richtig." : ""; }
+  function pruefen() {
+    var inp = $("[data-re='wert']", host), r = K.rechenPruefen(st.a, inp.value);
+    if (!r.gueltig) { inp.classList.add("ungueltig"); $(".re-rueck", host).innerHTML = "<p class='schlecht'>Bitte eine Zahl eingeben, z. B. 1,5.</p>"; return; }
+    inp.classList.remove("ungueltig");
+    if (!st.geprueft) { st.gesamt++; if (r.ok) st.richtig++; st.geprueft = true; }
+    $(".re-rueck", host).innerHTML = (r.ok ? "<p class='gut'><b>Richtig.</b></p>" : "<p class='schlecht'><b>Noch nicht richtig</b> (Abweichung " + K.zahl(r.abw * 100, 0) + " %).</p>") +
+      "<p>" + esc(st.a.weg) + "</p>";
+    stand();
+  }
+  host.addEventListener("change", function (ev) { if (ev.target.dataset.re === "typ") { st.typ = ev.target.value; neu(); } });
+  host.addEventListener("keydown", function (ev) { if (ev.target.dataset.re === "wert" && ev.key === "Enter") { ev.preventDefault(); pruefen(); } });
+  host.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-re]"); if (!b) return;
+    if (b.dataset.re === "pruefen") pruefen();
+    if (b.dataset.re === "neu") neu();
+    if (b.dataset.re === "loesung") $(".re-rueck", host).innerHTML = "<p>" + esc(st.a.weg) + "</p>";
+  });
+  neu(); stand();
+  return { zerstoeren: function () {}, aufdecken: function () {} };
+}
+
 var LABORE = { sensoren: SensorLabor, pwm: PwmLabor, can: CanLabor, lin: LinLabor, flexray: FlexrayLabor, busvergleich: BusVergleichLabor,
                freischalten: FreischaltLabor, isolation: IsolationsLabor, potenzial: PotenzialLabor, pilotlinie: PilotlinieLabor,
-               batterie: BatterieLabor, ruhestrom: RuhestromLabor, spannungsfall: SpannungsfallLabor, leitung: LeitungLabor };
+               batterie: BatterieLabor, ruhestrom: RuhestromLabor, spannungsfall: SpannungsfallLabor, leitung: LeitungLabor,
+               rc: ZeitLabor("rc"), rl: ZeitLabor("rl"), transistor: TransistorLabor, ledz: LedZLabor, oszi: OsziLabor, rechnen: RechnenLabor };
 var LABOR_INTRO = {
   sensoren: "Sensorsignale und Kennlinien – schematische Rechenmodelle, Werte sind Rechenbeispiele.",
   pwm: "PWM-Ansteuerung eines Aktors – Rechenmodell mit ohmscher Last.",
@@ -5020,7 +5985,13 @@ var LABOR_INTRO = {
   batterie: "Ruhespannung messen und den Ladezustand nach Tabelle bewerten – mit Messzeitpunkt und defekter Zelle.",
   ruhestrom: "Ruhestrom messen und den Verbraucher durch Ziehen von Sicherungen eingrenzen – Rechenmodell, Werte sind Rechenbeispiele.",
   spannungsfall: "Spannungsfälle im Starter- und Generatorkreis unter Last messen – Rechenmodell, Grenzwerte sind HELLA-Beispielwerte.",
-  leitung: "Leitungswiderstand, Spannungsfall und Erwärmung berechnen; Farbcode der Flachstecksicherungen."
+  leitung: "Leitungswiderstand, Spannungsfall und Erwärmung berechnen; Farbcode der Flachstecksicherungen.",
+  rc: "Laden und Entladen eines Kondensators über einen Widerstand – Zeitkonstante ablesen. Rechenmodell, Werte sind Rechenbeispiele.",
+  rl: "Einschalten einer Spule – Stromanstieg, Spannung an der Spule und gespeicherte Energie. Rechenmodell, Werte sind Rechenbeispiele.",
+  transistor: "NPN-Transistor und MOSFET als masseseitiger Schalter: Basisstrom, Übersteuerung, Verlustleistung. Rechenmodell, Werte sind Rechenbeispiele.",
+  ledz: "LED-Vorwiderstand mit Normreihe E12 und Spannungsstabilisierung mit Z-Diode. Rechenmodell, Werte sind Rechenbeispiele.",
+  oszi: "Virtuelles Oszilloskop: Ablenkkoeffizient, Zeitbasis, Trigger, Kopplung und Tastkopf einstellen und das Bild auswerten.",
+  rechnen: "Rechenaufgaben mit eigener Eingabe – jede Aufgabe wird neu ausgewürfelt."
 };
 
 var aktivesLabor = null;
@@ -5356,6 +6327,7 @@ function seiteFakten() {
   var GRUPPEN = [["hv", "Hochvolt (UN R100)"], ["ove", "Österreich: OVE-Richtlinie R 19"], ["can", "CAN"], ["lin", "LIN"], ["flexray", "FlexRay"], ["eth", "Automotive Ethernet"],
                  ["klemmen", "Klemmenbezeichnungen (DIN 72552)"], ["generator", "Generator"], ["motor", "Elektromotoren, Starter"], ["sensor", "Sensoren"], ["aktor", "Aktoren (PWM)"], ["diode", "Diode und Freilaufdiode"],
                  ["batterie", "Starterbatterie"], ["ruhestrom", "Ruhestrom"], ["spannungsfall", "Spannungsfall (HELLA-Beispielwerte)"], ["leitung", "Leitungen"], ["sicherung", "Flachstecksicherungen"],
+                 ["kondensator", "Kondensator"], ["spule", "Spule"], ["transistor", "Transistor und MOSFET"], ["led", "LED"], ["zdiode", "Z-Diode"], ["oszi", "Oszilloskop"], ["ereihe", "Normreihe E12"],
                  ["messgeraet", "Messgerät"], ["physik", "Physik"]];
   var h = "<nav class='brot'><a href='#/'>Themen</a> › Fachwerte</nav><h2>Fachwerte & Quellen</h2>" +
     "<p>Stand: " + esc(F.meta.stand) + ", geprüft am " + esc(F.meta.geprueft) + ". Alle Zahlenwerte der App kommen aus dieser Tabelle oder sind als Rechenbeispiel gekennzeichnet.</p>" +

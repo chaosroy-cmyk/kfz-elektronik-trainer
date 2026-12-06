@@ -367,6 +367,106 @@ server.listen(0, "127.0.0.1", async () => {
       }
     }
     await p.setViewportSize({ width: 400, height: 860 });
+    // Paket 8: Grundlagen
+    const P8 = { kondensator: "Kondensator", spule: "Spule", transistor: "Transistor", ledzdiode: "LED und Z-Diode", oszilloskop: "Oszilloskop", rechnen: "Rechentraining" };
+    for (const id of Object.keys(P8)) for (const teil of ["funktion", "aufbau", "fehler"]) {
+      await p.goto(base + "index.html#/thema/" + id + "/" + teil);
+      await p.waitForFunction(t => document.querySelector(".brot") && document.querySelector(".brot").textContent.includes(t), P8[id]);
+      pruefe(!/undefined|NaN/.test(await txt("main")), "Paket 8: " + id + "/" + teil + " ohne undefined/NaN");
+    }
+    const setzeRange = async (sel, v) => p.$eval(sel, (e, v) => { e.value = String(v); e.dispatchEvent(new Event("input", { bubbles: true })); }, v);
+    // Kondensator
+    await p.goto(base + "index.html#/thema/kondensator/animation"); await p.waitForSelector(".zl-tab tr");
+    pruefe(/100 ms/.test(await txt(".zl-tab")) && (await p.$$(".zl-a .zl-tau")).length === 5, "RC: τ = 1 kΩ · 100 µF = 100 ms, 5 τ-Marken");
+    await setzeRange("[data-zl='t']", 100);
+    pruefe(/7,58\d V/.test(await txt(".zl-tab")) && /63,2 %/.test(await txt(".zl-tab")), "RC: nach 1 τ 63 % von 12 V");
+    await p.click("[data-modus='entladen']"); await setzeRange("[data-zl='t']", 100);
+    pruefe(/4,41\d V/.test(await txt(".zl-tab")) && /−/.test(await txt(".zl-tab")), "RC entladen: nach 1 τ 37 %, Strom negativ");
+    await shot("kondensator.png");
+    await p.goto(base + "index.html#/fall/rc-3"); await p.waitForSelector(".zl-tab tr");
+    pruefe(/aus der Kurve bestimmen/.test(await txt(".zl-tab")) && (await p.$$(".zl-tau")).length === 0, "RC-Fall: Kapazität und τ verdeckt");
+    await setzeRange("[data-zl='t']", 94);
+    pruefe(/470 ms/.test(await txt(".zl-tab")) && /7,58\d V/.test(await txt(".zl-tab")), "RC-Fall: bei 470 ms 63 % ablesbar");
+    await p.selectOption("#antwort", "470u"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && (await p.$$(".zl-tau")).length > 0, "RC-Fall gelöst, τ aufgedeckt");
+    // Spule
+    await p.goto(base + "index.html#/thema/spule/animation"); await p.waitForSelector(".zl-tab tr");
+    pruefe(/2 ms/.test(await txt(".zl-tab")) && /150 mA/.test(await txt(".zl-tab")), "RL: τ = 160 mH / 80 Ω = 2 ms, Endstrom 150 mA");
+    await setzeRange("[data-zl='t']", 500);
+    pruefe(/1,78 mJ/.test(await txt(".zl-tab")), "RL: Energie bei Endstrom ≈ 1,8 mJ");
+    await shot("spule.png");
+    // Transistor
+    await p.goto(base + "index.html#/thema/transistor/animation"); await p.waitForSelector(".tr-mess tr");
+    pruefe(/Nicht voll durchgeschaltet/.test(await txt(".tr-ausw")) && /4,3 mA/.test(await txt(".tr-mess")), "NPN mit 1 kΩ an 21-W-Lampe: nicht voll durchgeschaltet");
+    await p.selectOption("[data-trw='RB']", "220");
+    pruefe(/Durchgeschaltet/.test(await txt(".tr-ausw")) && /200 mV/.test(await txt(".tr-mess")), "R_B 220 Ω: durchgeschaltet, U_CE = U_CE(sat)");
+    await shot("transistor.png");
+    await p.click("[data-tr='mosfet']");
+    pruefe(/Durchgeschaltet/.test(await txt(".tr-ausw")) && /RDS\(on\)/.test(await txt(".tr-ausw")), "MOSFET mit 10 V durchgeschaltet");
+    await p.click("[data-ugs='0']");
+    pruefe(/sperrt/.test(await txt(".tr-ausw")) && /12,00 V/.test(await txt(".tr-mess")), "MOSFET ohne U_GS sperrt");
+    await p.goto(base + "index.html#/fall/tr-1"); await p.waitForSelector(".tr-mess tr");
+    pruefe(/selbst aus/.test(await txt(".tr-ausw")) && await p.$eval("[data-trw='RB']", e => e.disabled), "Transistorfall: Auswertung verdeckt, Bedienung gesperrt");
+    await p.selectOption("#antwort", "ib"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && /Nicht voll/.test(await txt(".tr-ausw")), "Transistorfall gelöst, Auswertung aufgedeckt");
+    // LED und Z-Diode
+    await p.goto(base + "index.html#/thema/ledzdiode/animation"); await p.waitForSelector(".lz-tab tr");
+    pruefe(/510,0 Ω/.test(await txt(".lz-ausw")) && /560,0 Ω/.test(await txt(".lz-ausw")) && /18,2 mA/.test(await txt(".lz-ausw")), "LED rot 12 V 20 mA: 510 Ω → E12 560 Ω, 18,2 mA");
+    await p.check("[data-lzw='verpolt']");
+    pruefe(/Verpolt/.test(await txt(".lz-ausw")) && /0,00 A/.test(await txt(".lz-tab")), "LED verpolt: kein Strom");
+    await shot("led.png");
+    await p.click("[data-lz='z']");
+    pruefe(/Stabilisiert/.test(await txt(".lz-ausw")) && /5,100 V/.test(await txt(".lz-ztab")), "Z-Diode ohne Last stabilisiert 5,1 V");
+    await p.selectOption("[data-lzw='Rl']", "100");
+    pruefe(/Nicht stabilisiert/.test(await txt(".lz-ausw")) && /3,750 V/.test(await txt(".lz-ztab")), "Z-Diode mit 100 Ω Last: Spannungsteiler 3,75 V");
+    await shot("zdiode.png");
+    await p.goto(base + "index.html#/fall/ld-2"); await p.waitForSelector(".lz-tab tr");
+    pruefe(/0,0 mV/.test(await txt(".lz-tab")) && /12,00 V/.test(await txt(".lz-tab")) && !(await p.$("[data-lz]")), "LED-Fall: 0 V am Widerstand, 12 V an der LED");
+    await p.goto(base + "index.html#/fall/ld-3"); await p.waitForSelector(".lz-ztab tr");
+    pruefe(/2,105 V/.test(await txt(".lz-ztab")) && /selbst aus/.test(await txt(".lz-ausw")), "Z-Dioden-Fall: Ausgang 2,1 V, Auswertung verdeckt");
+    await p.selectOption("#antwort", "last"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && /Nicht stabilisiert/.test(await txt(".lz-ausw")), "Z-Dioden-Fall gelöst");
+    // Oszilloskop
+    await p.goto(base + "index.html#/thema/oszilloskop/animation"); await p.waitForSelector(".os-schirm .os-spur");
+    pruefe(/Getriggert/.test(await txt(".os-status")), "Oszilloskop: Rechteck getriggert");
+    await p.click("[data-os='ausw']");
+    pruefe(/100 Hz/.test(await txt(".os-ausw")) && /10 ms/.test(await txt(".os-ausw")) && /25 %/.test(await txt(".os-ausw")), "Auswertung: T = 10 ms, f = 100 Hz, Tastgrad 25 %");
+    await shot("oszi.png");
+    await setzeRange("[data-os='level']", 400);
+    pruefe(/Kein Trigger/.test(await txt(".os-status")) && /Trig\?/.test(await txt(".os-schirm")), "Pegel über dem Signal: kein Trigger");
+    await p.waitForTimeout(400);
+    await p.selectOption("[data-os='signal']", "welligkeit"); await p.click("[data-ko='ac']"); await p.selectOption("[data-os='vdiv']", "0.1"); await setzeRange("[data-os='level']", 0);
+    pruefe(/Getriggert/.test(await txt(".os-status")) && /400 mV/.test(await txt(".os-ausw")), "Welligkeit mit AC und 0,1 V/div: 0,4 V Spitze-Spitze");
+    await shot("oszi-ac.png");
+    await p.goto(base + "index.html#/fall/os-2"); await p.waitForSelector(".os-schirm .os-spur");
+    pruefe(await p.$eval("[data-os='ausw']", e => e.hidden) && /unbekannt/.test(await txt(".labor")), "Oszi-Fall: Signal und Auswertung verdeckt");
+    await p.click("[data-of='10']");
+    await p.selectOption("#antwort", "faktor"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && /12,00 V/.test(await txt(".os-ausw")), "Oszi-Fall gelöst, mit Faktor 10 × stimmt die Anzeige");
+    // Rechentraining
+    await p.goto(base + "index.html#/thema/rechnen/animation"); await p.waitForSelector(".re-karte[data-seed]");
+    for (let i = 0; i < 3; i++) {
+      const l = await p.$eval(".re-karte", e => { const a = window.KERN.rechenAufgabe(e.dataset.typ, +e.dataset.seed); return window.KERN.zahl(+a.loesung.toPrecision(3)); });
+      await p.fill("[data-re='wert']", l); await p.click("[data-re='pruefen']");
+      pruefe(/Richtig/.test(await txt(".re-rueck")), "Rechenaufgabe " + (i + 1) + " mit Eingabe " + l + " als richtig erkannt");
+      await p.click("[data-re='neu']");
+    }
+    await p.fill("[data-re='wert']", "999999"); await p.click("[data-re='pruefen']");
+    pruefe(/Noch nicht richtig/.test(await txt(".re-rueck")) && /3 von 4/.test(await txt(".re-stand")), "Falsche Eingabe erkannt, Zähler 3 von 4");
+    await p.fill("[data-re='wert']", "zwölf"); await p.click("[data-re='pruefen']");
+    pruefe(/Bitte eine Zahl/.test(await txt(".re-rueck")), "Ungültige Eingabe abgefangen");
+    await shot("rechnen.png");
+    await p.goto(base + "index.html#/fakten"); await p.waitForSelector(".fakt");
+    pruefe(/Normreihe E12/.test(await txt("main")) && /Z-Diode/.test(await txt("main")) && /Tastkopf 10:1/.test(await txt("main")), "Fachwerte-Seite zeigt Paket-8-Gruppen");
+    for (const w of [360, 390]) {
+      await p.setViewportSize({ width: w, height: 800 });
+      for (const r of ["thema/kondensator/animation", "thema/spule/animation", "thema/transistor/animation", "thema/ledzdiode/animation", "thema/oszilloskop/animation", "thema/rechnen/animation", "thema/ledzdiode/aufbau"]) {
+        await p.goto(base + "index.html#/" + r); await p.waitForSelector("main h2, main .labor");
+        const sw = await p.evaluate(() => document.documentElement.scrollWidth);
+        pruefe(sw <= w, "Breite " + w + " px ohne Querscrollen: " + r + " (" + sw + ")");
+      }
+    }
+    await p.setViewportSize({ width: 400, height: 860 });
     // Paket 6: Lernsystem
     const loesung = id => p.evaluate(id => {
       const K = window.KERN;

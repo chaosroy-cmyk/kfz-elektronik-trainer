@@ -125,6 +125,22 @@ h3{font-size:1.05rem;margin:1.4rem 0 .5rem;color:var(--akzent2)}
 .sen-mess{fill:var(--steuer);stroke:#fff;stroke-width:1.5}
 .sen-wert{font-size:1.02rem;margin:.2rem 0}
 .pwm-lampe{display:inline-block;width:18px;height:18px;border-radius:50%;background:var(--strom);vertical-align:middle;box-shadow:0 0 10px var(--strom)}
+.hv-sicherheit{border-left-color:var(--fehler);background:rgba(255,93,93,.1);font-size:1rem}
+.gut{color:var(--ok);font-weight:600}.schlecht{color:var(--fehler);font-weight:600}
+.lab-svg .iso-fehler{stroke:var(--fehler);stroke-dasharray:5 3}.lab-svg .iso-fehler-box{stroke:var(--fehler);stroke-width:2.5}.lab-svg .iso-ab-txt{fill:var(--warn)}
+.iso-tab select,.feld select{max-width:100%}
+.lab-svg .pa-masse{fill:#3a4a5a}.lab-svg .pa-i{stroke:var(--last);stroke-width:2;fill:none}.lab-svg .pa-u{stroke:var(--steuer);stroke-width:2;fill:none;stroke-dasharray:6 3}
+.lab-svg .pa-i-txt{fill:var(--last)}.lab-svg .pa-u-txt{fill:var(--steuer)}.lab-svg .pa-rl{stroke:var(--warn)}
+.pa-fehler-zeile td{background:rgba(255,93,93,.12)}
+.lab-svg .hvil-el.klickbar{cursor:pointer}.lab-svg .hvil-el .treffer-box{fill:transparent;stroke:none}
+.lab-svg .hvil-el.klickbar:focus{outline:none}.lab-svg .hvil-el.klickbar:focus .treffer-box{stroke:var(--akzent);stroke-width:2;stroke-dasharray:4 3}
+.lab-svg .hvil-el.offen .hvil-kontakt{stroke:var(--fehler)}
+.lab-svg .hvil-fluss{stroke:var(--strom);stroke-dasharray:8 6;animation:hvilfluss 1.2s linear infinite}
+@keyframes hvilfluss{to{stroke-dashoffset:-28}}
+@media(prefers-reduced-motion:reduce){.lab-svg .hvil-fluss{animation:none}}
+.lab-svg .hvil-frei{fill:rgba(63,191,111,.2);stroke:var(--ok)}.lab-svg .hvil-sperr{fill:rgba(255,93,93,.15);stroke:var(--fehler)}.lab-svg .hvil-schuetz-txt{fill:var(--text)}
+.fs-knoepfe{display:flex;flex-direction:column;gap:.4rem}.fs-opt{justify-content:flex-start;text-align:left}
+.fs-liste li{margin:.3rem 0}
 .lab-svg .lbl{fill:var(--text2);font:11px system-ui,sans-serif}
 .lab-svg .pol{fill:var(--text);font:700 13px system-ui,sans-serif}
 .lab-svg .kn-pkt{fill:#c9d4df}
@@ -238,6 +254,15 @@ var Q = {
   r100: "UN-Regelung Nr. 100 (UN R100) Rev. 3 – Text: https://www.mlit.go.jp/jidosha/un/UN_R100.pdf ; EU-Amtsblatt: https://eur-lex.europa.eu/eli/reg/2021/2190/oj",
   hioki: "Hioki, Equipotential Bonding Test of EV (nach ECE R100): https://www.hioki.com/in-en/learning/applications/detail/id_n1265994",
   entladung: "Miba, Zwischenkreiskondensator entladen: https://www.miba.com/de/produktbereiche/leistungselektronik/zwischenkreiskondensator-dc-link-entladen ; EBG Resistors: https://www.ebg-resistors.com/de/entladewiderstand-kondensator",
+  dguvHv: "DGUV Information 209-093 „Qualifizierung für Arbeiten an Fahrzeugen mit Hochvoltsystemen“: https://publikationen.dguv.de/regelwerk/dguv-informationen/3982/qualifizierung-fuer-arbeiten-an-fahrzeugen-mit-hochvoltsystemen ; Textfassung (erste drei Regeln Pflicht, Regel 4 und 5 im Einzelfall): https://www.umwelt-online.de/recht/arbeitss/uvv/bgi8000/8686a.htm ; BGHM, Qualifikationsanforderungen: https://dguv.de/medien/fb-holzundmetall/veranst/dokumente/2024/01_qualifikationsanforderungen_kopka_bghm_handout.pdf",
+  dguvFaq: "DGUV Fachbereich Holz und Metall, FAQ Elektromobilität (Erden und Kurzschließen bei HV-Fahrzeugen): https://www.dguv.de/medien/fb-holzundmetall/sachgebiete/fahrzeug/bilder/2023_12_faq_elektromobilitaet.pdf ; https://www.dguv.de/fb-holzundmetall/sg/sg_fai/mechatronik/faq/02_hochvolt/",
+  msHv: "MS Motorservice, High-voltage safety rules (Zündschlüssel außerhalb der Funkreichweite sicher verwahren; Batterien nicht kurzschließen oder erden): https://www.ms-motorservice.com/sg/en/technipedia/high-voltage-safety-rules-working-on-electric-vehicles-safely ; Pierburg, Working on electric vehicles safely (Energie bleibt in der HV-Batterie): https://www.techtips.ie/Pierburg/working-on-electric-vehicles-safely.pdf",
+  spgPruefer: "DIN EN 61243-3 (VDE 0682-401):2015-08, zweipolige Spannungsprüfer bis 1000 V AC / 1500 V DC: https://din.de/en/wdc-beuth:din21:234013979 ; Wiha-Bedienungsanleitung (Spannungsfreiheit nur mit zweipoligem Prüfer nach EN 61243-3): https://wiha.com/media/9c/80/99/1735815311/Voltage%20tester%20VoltDetector%20without%20EX%20INT%2043797.pdf ; WEKA, Fünf Sicherheitsregeln in der Praxis (Prüfer vor und nach dem Einsatz prüfen): https://www.weka.de/elektrosicherheit/umsetzung-der-fuenf-sicherheitsregeln-in-der-praxis/",
+  hvil: "evkx.net, Hochvolt-Interlock-Schleife (HVIL): https://evkx.net/de/dictionary/high-voltage-interlock-loop ; TE Connectivity, HV-Stecker mit HVIL: https://www.te.com/de/products/connectors/automotive-connectors/intersection/hva-hd-accessories.html ; Aptiv, What is HVIL: https://aptiv.com/en/insights/article/what-is-hvil",
+  pilotlinie: "AVL DiTEST, Sicherer HV-Umgang in der Werkstätte (2012; Bezeichnungen Pilotlinie, Sicherheitslinie, Pilotkreis, Sicherheitskreis): https://fahrzeugtechnik.fh-joanneum.at/veranstaltungen/2012-2013/2012-10-24-AVL-DiTEST-Sicherer-HV-Umgang-in-der-Werkstaette.pdf",
+  isoPruef: "Tesla Model Y Servicehandbuch, Isolationsprüfung: https://service.tesla.com/docs/ModelY/ServiceManual/de-de/GUID-41BA9871-C6AA-4157-937D-D7CB2DB2B9A7.html ; MOTOR, EV isolation testing voltage guide (Herstellervorgabe maßgeblich): https://www.motor.com/2026/04/ev-isolation-testing-voltage-guide/ ; Fluke, Auswahl eines Isolationswiderstandsmessgeräts (nie an spannungsführende Kreise): https://fluke.com/de-de/mehr-erfahren/blog/elektrik/auswahl-eines-isolationswiderstandsmessgeraets",
+  imd: "Bender, Isolationsüberwachung in Hochvolt-Bordnetzen (ATZelektronik 2009): https://www.bender.de/fileadmin/content/BenderGroup/Documents/Article/de/Isolationsueberwachung_in_Hochvolt-Bordnetzen_ATZelektronik__November_2009.pdf ; Bender, Elektrische Sicherheit EV: https://www.bender.de/fileadmin/content/BenderGroup/Documents/Article/de/ElektrischeSicherheitEV_ARTIKEL_de.pdf",
+  kelvin: "Stahlgruber-Katalog, Potenzialausgleichs-Messgerät (Vierleitermessung): https://kunden.stahlgruber.de/kataloge/werkzeug/data/pdf/518396.pdf ; AT528293A4 (Potenzialausgleichsmessung am Fahrzeug): https://patents.google.com/patent/AT528293A4/de ; HTWG Konstanz, Übersicht ECE R100: https://wiki.ei.htwg-konstanz.de/_media/professoren_webseiten/rebholz/uebersicht_ece_r_100.pdf",
   ove: "Schulungsanbieter zur OVE R 19:2024-12-01: https://www.hvtechnik.at/images/pdf/hv2.pdf ; https://www.wifi-ooe.at/kurs/7745-hv-2-spannungsfreischaltung-fuer-arbeiten-an-kfz-mit-hochvoltantrieben ; Originaltext: https://shop.ove.at",
   canHs: "CiA, CAN HS transmission: https://www.can-cia.org/can-knowledge/can-hs-transmission ; NI CAN Physical Layer and Termination Guide: https://www.ni.com/en/support/documentation/supplemental/09/can-physical-layer-and-termination-guide.html",
   vw66: "SEAT-Reparaturleitfaden (Datenbus prüfen, Anpassungswiderstand 66 Ω im Motorsteuergerät): https://workshop-manuals.com/seat/leon-mk2/ ; Audi S6 BBD, CAN-Bus: https://manuals.autorepairshq.com/Audi/2004/",
@@ -299,7 +324,38 @@ var FACTS = deepFreeze({
                 n: "Nur über Herstellerangaben belegt; der zugrunde liegende Normtext (z. B. ISO 6469-3, LV 123, FMVSS) wurde nicht eingesehen." },
     entladeT: { v: 5,    u: "s",   t: "Zwischenkreis: Entladezeit höchstens",      s: "sekundaer", q: Q.entladung },
     schuetzReihenfolge: { text: "Schaltreihenfolge der HV-Schütze und Vorladeschwellen", s: "herstellerabhaengig",
-                q: "Herstellervorgabe des jeweiligen Fahrzeugs", n: "Immer nach Herstellerunterlage – keine allgemeingültigen Werte." }
+                q: "Herstellervorgabe des jeweiligen Fahrzeugs", n: "Immer nach Herstellerunterlage – keine allgemeingültigen Werte." },
+    // Paket 5 – geprüft per Websuche am 06.12.2026
+    regeln:   { t: "Fünf Sicherheitsregeln", text: "1. Freischalten · 2. Gegen Wiedereinschalten sichern · 3. Spannungsfreiheit feststellen · 4. Erden und Kurzschließen · 5. Benachbarte, unter Spannung stehende Teile abdecken oder abschranken",
+                s: "belegt", q: Q.dguvHv },   // DGUV 209-093, Abschnitt Sicherheitsregeln
+    regelnHv: { t: "Sicherheitsregeln am HV-System", text: "Die ersten drei Regeln sind anzuwenden; ob Regel 4 und 5 angewendet werden müssen, ist im Einzelfall festzulegen",
+                s: "belegt", q: Q.dguvHv,
+                n: "Erden und Kurzschließen wird am HV-Fahrzeug laut Sekundärquellen normalerweise nicht durchgeführt. Die HV-Batterie darf nie kurzgeschlossen oder geerdet werden." },
+    erdenHinweis: { t: "Erden und Kurzschließen", text: "am HV-Fahrzeug normalerweise nicht durchgeführt; HV-Batterie nie kurzschließen oder erden", s: "sekundaer", q: Q.dguvFaq + " ; " + Q.msHv },
+    freischaltMittel: { t: "Freischalten am Fahrzeug", text: "z. B. Servicestecker ziehen oder Sicherheitsschalter auf OFF – Art und Ort je nach Fahrzeug", s: "herstellerabhaengig",
+                q: Q.dguvHv + " ; Herstellervorgabe des jeweiligen Fahrzeugs" },
+    schluessel: { t: "Gegen Wiedereinschalten", text: "Zündung aus, Zündschlüssel außerhalb der Funkreichweite sicher verwahren", s: "belegt", q: Q.msHv },
+    restenergie: { t: "Nach dem Freischalten", text: "In der HV-Batterie bleibt weiterhin Energie gespeichert", s: "belegt", q: Q.msHv },
+    wartezeit: { t: "Wartezeit nach dem Freischalten", text: "nach Herstellervorgabe (Zwischenkreis entlädt sich)", s: "herstellerabhaengig",
+                q: "Herstellervorgabe des jeweiligen Fahrzeugs ; " + Q.entladung, n: "Keine allgemeingültige Wartezeit gefunden – nur die Herstellerangabe gilt." },
+    spgPruefer: { t: "Spannungsfreiheit feststellen mit", text: "zweipoligem Spannungsprüfer nach DIN EN 61243-3 (bis 1000 V AC / 1500 V DC); berührungslose Prüfer sind dafür nicht zulässig",
+                s: "belegt", q: Q.spgPruefer },
+    prueferTest: { t: "Spannungsprüfer selbst prüfen", text: "unmittelbar vor und möglichst auch nach der Prüfung an einer bekannten Spannungsquelle", s: "belegt", q: Q.spgPruefer },
+    messstellen: { t: "Messstellen für die Spannungsfreiheit", text: "nach Herstellervorgabe", s: "herstellerabhaengig", q: "Herstellervorgabe des jeweiligen Fahrzeugs ; " + Q.dguvHv },
+    hvil:     { t: "Pilotlinie / HVIL (High Voltage Interlock Loop)", text: "Niederspannungs-Schleife durch die HV-Steckverbinder und Abdeckungen, vom Steuergerät überwacht",
+                s: "belegt", q: Q.hvil },
+    hvilNamen: { t: "Bezeichnungen der Sicherheitsschleife", text: "u. a. Pilotlinie, Sicherheitslinie, Pilotkreis, Sicherheitskreis, HVIL", s: "sekundaer", q: Q.pilotlinie + " ; " + Q.hvil,
+                n: "Herstellerübliche Bezeichnungen, keine genormten Begriffe." },
+    hvilReaktion: { t: "Pilotlinie unterbrochen", text: "z. B. Schütze schließen nicht oder öffnen, Laden wird beendet, Fehlerspeichereintrag – je nach Fahrzeug",
+                s: "herstellerabhaengig", q: Q.hvil },
+    hvilKeineIso: { t: "Was die Pilotlinie nicht kann", text: "Sie misst nicht den Isolationswiderstand des HV-Systems gegen die Fahrzeugmasse", s: "belegt", q: Q.hvil },
+    isoSpannung: { t: "Prüfspannung der Isolationsmessung", text: "nach Herstellervorgabe", s: "herstellerabhaengig", q: Q.isoPruef,
+                n: "Beispiel aus einem Servicehandbuch (Tesla Model Y): 500 V, 1000 V nur am Ladeanschluss; Prüfspannungen über 250 V können dort PTC-Heizer und Klimakompressor beschädigen." },
+    isoGeraet: { t: "Isolationsmessgerät", text: "nie an einen spannungsführenden Kreis anschließen – erst freischalten und Spannungsfreiheit feststellen", s: "belegt", q: Q.isoPruef },
+    imd:      { t: "Isolationswächter im Fahrzeug", text: "überwacht den Isolationswiderstand im Betrieb und meldet das Unterschreiten eines Ansprechwerts", s: "belegt", q: Q.imd },
+    imdWert:  { t: "Ansprechwert des Isolationswächters", text: "herstellerabhängig", s: "herstellerabhaengig", q: Q.imd },
+    paOrte:   { t: "Potenzialausgleich: Messstrecke", text: "berührbare leitfähige Teile (z. B. Gehäuse von HV-Komponenten) gegen die elektrische Masse des Fahrzeugs", s: "belegt", q: Q.r100 + " ; " + Q.kelvin },
+    paMessung: { t: "Potenzialausgleich: Messverfahren", text: "Vierleitermessung (Kelvin) im Milliohmbereich; ein übliches Multimeter ist dafür ungeeignet", s: "belegt", q: Q.kelvin }
   },
 
   ove: {
@@ -1753,6 +1809,130 @@ function flexrayDynamisch(wuensche, minislots, startId) {
   return { belegt: belegt, wartet: offen.map(function (w) { return w.id; }), leer: minislots - ms };
 }
 
+/* =====================================================================
+   HOCHVOLT (Paket 5) – schematische Rechenmodelle.
+   Alle Bauteilwerte hier sind Rechenbeispiele, keine Herstellerangaben.
+   Grenzwerte (Ω/V, 0,1 Ω, 0,2 A) kommen aus FACTS.hv (UN R100).
+   ===================================================================== */
+var HV_MODELL = deepFreeze({
+  Unenn: 400,            // V   Rechenbeispiel: Nennspannung des Beispielsystems
+  rIsoKomponente: 100e6, // Ω   Rechenbeispiel: intakte Isolation einer Komponente gegen Masse
+  rIsoLeitung: 500e6,    // Ω   Rechenbeispiel: intakte Isolation einer HV-Leitung gegen Masse
+  rIsoVerteiler: 1e9,    // Ω   Rechenbeispiel: Messpunkt/Verteiler selbst
+  rIsoFehler: 30e3,      // Ω   Rechenbeispiel: Isolationsfehler (z. B. Feuchtigkeit im Stecker)
+  rPaFehler: 0.35,       // Ω   Rechenbeispiel: korrodiertes Masseband / lose Schraube
+  rMessleitungen: 0.12   // Ω   Rechenbeispiel: beide Messleitungen inkl. Übergängen (Zweileitermessung)
+});
+/* Beispielarchitektur, vereinfacht: Jeder Zweig = HV-Leitung + Komponente am Verteiler.
+   Die E-Maschine hängt hinter dem Pulswechselrichter und wird hier mit ihm zusammengefasst. */
+var HV_ZWEIGE = deepFreeze([
+  { id: "pwr",   name: "Pulswechselrichter mit E-Maschine", pa: 0.018 },
+  { id: "dcdc",  name: "DC/DC-Wandler",                     pa: 0.022 },
+  { id: "klima", name: "Elektrischer Klimakompressor",      pa: 0.024 },
+  { id: "ptc",   name: "Hochvolt-Heizer (PTC)",             pa: 0.031 },
+  { id: "lader", name: "Bordladegerät",                     pa: 0.020 }
+]);  // pa: Ω, Rechenbeispiel für den intakten Potenzialausgleich des Gehäuses
+var HV_PA_EXTRA = deepFreeze([ { id: "batt", name: "Gehäuse HV-Batterie", pa: 0.012 } ]);
+
+/** Mindest-Isolationswiderstand nach UN R100: (Ω/V) × Betriebsspannung */
+function hvIsoMin(U, ohmProVolt) { return U * (ohmProVolt === undefined ? FACTS.hv.isoDc.v : ohmProVolt); }
+function parallelR(liste) { var g = 0; liste.forEach(function (r) { g += 1 / r; }); return g > 0 ? 1 / g : Infinity; }
+/** Isolationswiderstand am Messpunkt (Parallelschaltung aller angeschlossenen Teile).
+    zustand[zweig]: 0 gesteckt · 1 Komponente abgesteckt (Leitung bleibt) · 2 Leitung am Verteiler abgesteckt
+    fehler: null | { zweig, teil: "leitung" | "komponente", R } */
+function hvIsolation(zustand, fehler) {
+  zustand = zustand || {};
+  var M = HV_MODELL, teile = [M.rIsoVerteiler];
+  HV_ZWEIGE.forEach(function (z) {
+    var st = zustand[z.id] || 0;
+    var r = function (teil, ok) { return fehler && fehler.zweig === z.id && fehler.teil === teil ? (fehler.R || M.rIsoFehler) : ok; };
+    if (st < 2) teile.push(r("leitung", M.rIsoLeitung));
+    if (st < 1) teile.push(r("komponente", M.rIsoKomponente));
+  });
+  return parallelR(teile);
+}
+/** Potenzialausgleich: angezeigter Wert. Zweileiter misst die Messleitungen mit, Vierleiter (Kelvin) nicht. */
+function hvPotenzial(punktId, fehlerPunkt, vierleiter) {
+  var p = HV_ZWEIGE.concat(HV_PA_EXTRA).filter(function (x) { return x.id === punktId; })[0];
+  if (!p) throw new Error("unbekannter Messpunkt " + punktId);
+  var R = punktId === fehlerPunkt ? HV_MODELL.rPaFehler : p.pa;
+  var anzeige = vierleiter ? R : R + HV_MODELL.rMessleitungen, I = FACTS.hv.paStrom.v;
+  return { R: R, anzeige: anzeige, I: I, U: I * anzeige, ok: anzeige < FACTS.hv.paMax.v };
+}
+/* Pilotlinie (HVIL): Reihenschaltung von Kontakten in Steckern und Deckeln (Beispielkette, vereinfacht).
+   Knoten 0 und n liegen am überwachenden Steuergerät; Element i liegt zwischen Knoten i und i+1. */
+var HVIL_KETTE = deepFreeze([
+  { id: "service", name: "Servicestecker" },
+  { id: "batt",    name: "HV-Stecker Batterie" },
+  { id: "pwr",     name: "Deckel Pulswechselrichter" },
+  { id: "klima",   name: "HV-Stecker Klimakompressor" },
+  { id: "ptc",     name: "HV-Stecker PTC-Heizer" },
+  { id: "lader",   name: "HV-Stecker Bordladegerät" }
+]);
+function hvilZustand(offen) {
+  offen = offen || {};
+  var o = HVIL_KETTE.filter(function (e) { return offen[e.id]; }).map(function (e) { return e.id; });
+  return { geschlossen: o.length === 0, offen: o };
+}
+/** Durchgangsprüfung zwischen zwei Knoten der Kette (ohne Weg durch das Steuergerät) */
+function hvilDurchgang(von, bis, offen) {
+  var n = HVIL_KETTE.length;
+  if (!(von >= 0 && bis >= 0 && von <= n && bis <= n)) throw new Error("Knoten 0…" + n + " erwartet");
+  var a = Math.min(von, bis), b = Math.max(von, bis);
+  for (var i = a; i < b; i++) if (offen && offen[HVIL_KETTE[i].id]) return false;
+  return true;
+}
+/* Freischalten als Schrittfolge. nach: Schritte, die vorher erledigt sein müssen;
+   direktNach: muss unmittelbar auf diesen Schritt folgen. regel: Nummer der Sicherheitsregel. */
+var FREISCHALT_SCHRITTE = deepFreeze([
+  { id: "vorbereiten", nach: [], regel: null, hersteller: true, fakt: "hv.regelnHv",
+    text: "Herstellerunterlage für genau dieses Fahrzeug bereitlegen; Qualifikation und Schutzausrüstung nach Vorgabe" },
+  { id: "freischalten", nach: ["vorbereiten"], regel: 1, hersteller: true, fakt: "hv.freischaltMittel",
+    text: "Zündung aus und HV-System freischalten (z. B. Servicestecker ziehen oder Sicherheitsschalter auf OFF – je nach Fahrzeug)" },
+  { id: "sichern", nach: ["freischalten"], regel: 2, hersteller: true, fakt: "hv.schluessel",
+    text: "Gegen Wiedereinschalten sichern: Zündschlüssel außerhalb der Funkreichweite sicher verwahren, Trennstelle nach Herstellervorgabe sichern" },
+  { id: "warten", nach: ["freischalten"], regel: null, hersteller: true, fakt: "hv.wartezeit",
+    text: "Wartezeit nach Herstellervorgabe einhalten (Zwischenkreis entlädt sich)" },
+  { id: "testVor", nach: ["sichern", "warten"], regel: 3, hersteller: false, fakt: "hv.prueferTest",
+    text: "Zweipoligen Spannungsprüfer an einer bekannten Spannungsquelle prüfen" },
+  { id: "messen", nach: ["testVor"], direktNach: "testVor", regel: 3, hersteller: true, fakt: "hv.spgPruefer",
+    text: "Spannungsfreiheit zweipolig an den vom Hersteller vorgegebenen Messstellen feststellen" },
+  { id: "testNach", nach: ["messen"], direktNach: "messen", regel: 3, hersteller: false, fakt: "hv.prueferTest",
+    text: "Spannungsprüfer erneut an der bekannten Spannungsquelle prüfen" },
+  { id: "abdecken", nach: ["testNach"], regel: 5, hersteller: true, fakt: "hv.regelnHv",
+    text: "Im Einzelfall festlegen, ob benachbarte, unter Spannung stehende Teile abgedeckt werden müssen – die HV-Batterie bleibt geladen" }
+]);
+var FREISCHALT_FALSCH = deepFreeze([
+  { id: "beruehrungslos", fakt: "hv.spgPruefer",
+    text: "Spannungsfreiheit mit einem berührungslosen Spannungsprüfer feststellen",
+    grund: "Berührungslose Prüfer sind zum Nachweis der Spannungsfreiheit nicht zulässig – nur ein zweipoliger Spannungsprüfer nach DIN EN 61243-3." },
+  { id: "kurzschliessen", fakt: "hv.erdenHinweis",
+    text: "Pole der HV-Batterie kurzschließen und erden",
+    grund: "Die HV-Batterie darf nie kurzgeschlossen oder geerdet werden. Erden und Kurzschließen wird am HV-Fahrzeug normalerweise nicht durchgeführt." },
+  { id: "isoZuerst", fakt: "hv.isoGeraet",
+    text: "Vor dem Freischalten eine Isolationsmessung durchführen",
+    grund: "Ein Isolationsmessgerät darf nie an einen spannungsführenden Kreis angeschlossen werden – erst freischalten und Spannungsfreiheit feststellen." }
+]);
+/** Ist kandidat als nächster Schritt zulässig? bisher: Liste erledigter Schritt-IDs */
+function freischaltPruefe(bisher, kandidat) {
+  var f = FREISCHALT_FALSCH.filter(function (x) { return x.id === kandidat; })[0];
+  if (f) return { ok: false, grund: f.grund };
+  var s = FREISCHALT_SCHRITTE.filter(function (x) { return x.id === kandidat; })[0];
+  if (!s) throw new Error("unbekannter Schritt " + kandidat);
+  if (bisher.indexOf(kandidat) >= 0) return { ok: false, grund: "Dieser Schritt ist schon erledigt." };
+  var fehlt = s.nach.filter(function (id) { return bisher.indexOf(id) < 0; });
+  if (fehlt.length) {
+    var namen = fehlt.map(function (id) { return "„" + FREISCHALT_SCHRITTE.filter(function (x) { return x.id === id; })[0].text + "“"; });
+    return { ok: false, grund: "Zu früh – vorher fehlt: " + namen.join(" und ") + "." };
+  }
+  if (s.direktNach && bisher[bisher.length - 1] !== s.direktNach) return { ok: false, grund: "Dieser Schritt muss unmittelbar auf den vorherigen Prüfschritt folgen." };
+  return { ok: true, grund: "" };
+}
+/** Zulässige nächste Schritte (für Tests und Hinweise) */
+function freischaltNaechste(bisher) {
+  return FREISCHALT_SCHRITTE.filter(function (s) { return freischaltPruefe(bisher, s.id).ok; }).map(function (s) { return s.id; });
+}
+
 /* Signalfälle (Sensoren, PWM): Antwort nach Befund, Messwerte aus den Modellen oben */
 var SIGNAL_FAELLE = deepFreeze({
   sensoren: [
@@ -1866,6 +2046,74 @@ var SIGNAL_FAELLE = deepFreeze({
       antworten: [ { id: "t1s", text: "10BASE-T1S" }, { id: "t1", text: "100BASE-T1" }, { id: "t1000", text: "1000BASE-T1" } ],
       loesung: "t1s",
       erklaerung: "10BASE-T1S (IEEE 802.3cg) erlaubt Multidrop: mehrere Teilnehmer an einem Adernpaar. 100BASE-T1 verbindet genau zwei Teilnehmer (Punkt-zu-Punkt); auch 1000BASE-T1 arbeitet im Vollduplex zwischen zwei Teilnehmern." }
+  ],
+  "hv-freischalten": [
+    { id: "hv-1", titel: "Anzeige 0 V – spannungsfrei?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Nach dem Freischalten zeigt der zweipolige Spannungsprüfer an den Messstellen 0 V. Den Prüfer hast du vorher nicht an einer bekannten Spannungsquelle getestet. Was gilt?",
+      antworten: [ { id: "frei", text: "Das System ist spannungsfrei" }, { id: "offen", text: "Spannungsfreiheit nicht nachgewiesen – Prüfer an bekannter Quelle testen, erneut messen, Prüfer wieder testen" }, { id: "iso", text: "Jetzt eine Isolationsmessung machen, die zeigt es sicher" } ],
+      loesung: "offen",
+      erklaerung: "Ein defekter Spannungsprüfer zeigt ebenfalls 0 V. Deshalb wird er unmittelbar vor und möglichst auch nach der Messung an einer bekannten Spannungsquelle geprüft. Erst dann ist die Anzeige 0 V aussagekräftig." },
+    { id: "hv-2", titel: "Welche Sicherheitsregeln?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Welche der fünf Sicherheitsregeln sind bei Arbeiten am HV-System eines Fahrzeugs laut DGUV-Information 209-093 immer anzuwenden?",
+      antworten: [ { id: "alle", text: "Immer alle fünf" }, { id: "drei", text: "Die ersten drei; Regel 4 und 5 werden im Einzelfall festgelegt" }, { id: "eins", text: "Nur das Freischalten" } ],
+      loesung: "drei",
+      erklaerung: "Freischalten, gegen Wiedereinschalten sichern und Spannungsfreiheit feststellen sind Pflicht. Erden und Kurzschließen sowie das Abdecken benachbarter Teile werden im Einzelfall festgelegt; die HV-Batterie wird nie kurzgeschlossen oder geerdet." },
+    { id: "hv-3", titel: "Prüfgerät wählen", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Mit welchem Gerät stellst du die Spannungsfreiheit am HV-System fest?",
+      antworten: [ { id: "zweipolig", text: "Zweipoliger Spannungsprüfer nach DIN EN 61243-3" }, { id: "beruehrungslos", text: "Berührungsloser Spannungsprüfer" }, { id: "iso", text: "Isolationsmessgerät" } ],
+      loesung: "zweipolig",
+      erklaerung: "Die Spannungsfreiheit wird mit einem zweipoligen Spannungsprüfer nach DIN EN 61243-3 festgestellt (bis 1000 V AC / 1500 V DC). Berührungslose Prüfer sind dafür nicht zulässig; ein Isolationsmessgerät darf nie an einen spannungsführenden Kreis." }
+  ],
+  "hv-isolation": [
+    { id: "iso-1", titel: "Isolationsfehler nach Starkregen", setup: {}, fehler: { zweig: "ptc", teil: "komponente" },
+      symptom: "Das Fahrzeug meldet einen Isolationsfehler. Das System ist freigeschaltet, die Spannungsfreiheit ist festgestellt. Grenze den Fehler durch Abstecken ein:",
+      antworten: [ { id: "pwr", text: "Pulswechselrichter mit E-Maschine" }, { id: "dcdc", text: "DC/DC-Wandler" }, { id: "klima", text: "Elektrischer Klimakompressor" }, { id: "ptc", text: "Hochvolt-Heizer (PTC)" }, { id: "lader", text: "Bordladegerät" }, { id: "leitung", text: "eine HV-Leitung (nicht die Komponente)" }, { id: "ok", text: "kein Isolationsfehler" } ],
+      loesung: "ptc",
+      erklaerung: "Erst als der PTC-Heizer abgesteckt war, stieg der Isolationswiderstand auf den Wert der intakten Anlage. Die Leitung zum Heizer allein war in Ordnung – der Fehler liegt in der Komponente." },
+    { id: "iso-2", titel: "Fehler bleibt nach dem Abstecken", setup: {}, fehler: { zweig: "klima", teil: "leitung" },
+      symptom: "Isolationsfehler gemeldet. System freigeschaltet, Spannungsfreiheit festgestellt. Grenze den Fehler ein – achte darauf, wo du absteckst:",
+      antworten: [ { id: "pwr", text: "Pulswechselrichter mit E-Maschine" }, { id: "dcdc", text: "DC/DC-Wandler" }, { id: "klima", text: "Elektrischer Klimakompressor" }, { id: "ptc", text: "Hochvolt-Heizer (PTC)" }, { id: "lader", text: "Bordladegerät" }, { id: "leitung", text: "eine HV-Leitung (nicht die Komponente)" }, { id: "ok", text: "kein Isolationsfehler" } ],
+      loesung: "leitung",
+      erklaerung: "Das Abstecken an der Komponente brachte nichts; erst als die Leitung zum Klimakompressor am Verteiler getrennt war, war der Wert in Ordnung. Fehlerhaft ist also die Leitung, nicht der Kompressor." },
+    { id: "iso-3", titel: "Kontrollmessung nach der Reparatur", setup: {}, fehler: null,
+      symptom: "Nach einer Reparatur misst du den Isolationswiderstand der gesamten Anlage. Alle Komponenten sind gesteckt:",
+      antworten: [ { id: "pwr", text: "Pulswechselrichter mit E-Maschine" }, { id: "dcdc", text: "DC/DC-Wandler" }, { id: "klima", text: "Elektrischer Klimakompressor" }, { id: "ptc", text: "Hochvolt-Heizer (PTC)" }, { id: "lader", text: "Bordladegerät" }, { id: "leitung", text: "eine HV-Leitung (nicht die Komponente)" }, { id: "ok", text: "kein Isolationsfehler" } ],
+      loesung: "ok",
+      erklaerung: "Der Wert entspricht der intakten Anlage im Rechenmodell und liegt weit über dem Mindestwert. Abstecken einzelner Komponenten ändert ihn kaum." }
+  ],
+  "hv-potenzial": [
+    { id: "pa-1", titel: "Zu hoher Wert mit dem Multimeter", setup: { vierleiter: false, punkt: "klima" }, fehler: null,
+      symptom: "Ein Kollege misst den Potenzialausgleich am Klimakompressor mit Zweileitermessung (zwei Messleitungen, Prüfstrom eingespeist und Spannung über dieselben Leitungen gemessen) und erhält einen Wert über dem Grenzwert. Was tust du?",
+      antworten: [ { id: "kelvin", text: "Mit Vierleitermessung (Kelvin) wiederholen – die Messleitungen wurden mitgemessen" }, { id: "defekt", text: "Massebändchen sofort tauschen" }, { id: "ok", text: "Grenzwert gilt nur für Neufahrzeuge, alles in Ordnung" } ],
+      loesung: "kelvin",
+      erklaerung: "Bei der Zweileitermessung addieren sich Messleitungen und Übergangswiderstände der Prüfspitzen zum Messwert. Im Milliohmbereich ist das entscheidend. Die Vierleitermessung misst die Spannung mit getrennten Leitungen direkt an den Messpunkten." },
+    { id: "pa-2", titel: "Gehäuse ohne sicheren Potenzialausgleich", setup: { vierleiter: true }, fehler: "dcdc",
+      symptom: "Nach einer Reparatur im Motorraum prüfst du den Potenzialausgleich aller HV-Gehäuse mit Vierleitermessung. Welcher Messpunkt fällt durch?",
+      antworten: [ { id: "batt", text: "Gehäuse HV-Batterie" }, { id: "pwr", text: "Pulswechselrichter mit E-Maschine" }, { id: "dcdc", text: "DC/DC-Wandler" }, { id: "klima", text: "Elektrischer Klimakompressor" }, { id: "ptc", text: "Hochvolt-Heizer (PTC)" }, { id: "lader", text: "Bordladegerät" }, { id: "ok", text: "alle Messpunkte in Ordnung" } ],
+      loesung: "dcdc",
+      erklaerung: "Am DC/DC-Wandler liegt der Widerstand gegen die Fahrzeugmasse über dem Grenzwert. Ursache kann z. B. ein nicht angeschlossenes oder korrodiertes Masseband oder eine Lackschicht unter der Befestigung sein." },
+    { id: "pa-3", titel: "Abschlussprüfung Potenzialausgleich", setup: { vierleiter: true }, fehler: null,
+      symptom: "Abschlussprüfung nach dem Tausch des Klimakompressors. Miss alle Gehäuse mit Vierleitermessung:",
+      antworten: [ { id: "batt", text: "Gehäuse HV-Batterie" }, { id: "pwr", text: "Pulswechselrichter mit E-Maschine" }, { id: "dcdc", text: "DC/DC-Wandler" }, { id: "klima", text: "Elektrischer Klimakompressor" }, { id: "ptc", text: "Hochvolt-Heizer (PTC)" }, { id: "lader", text: "Bordladegerät" }, { id: "ok", text: "alle Messpunkte in Ordnung" } ],
+      loesung: "ok",
+      erklaerung: "Alle Messpunkte liegen unter dem Grenzwert – der Potenzialausgleich ist in Ordnung." }
+  ],
+  "hv-pilotlinie": [
+    { id: "hvil-1", titel: "Nach Klima-Service nicht fahrbereit", setup: {}, fehler: "klima",
+      symptom: "Nach einem Klima-Service ist das Fahrzeug nicht fahrbereit; im Fehlerspeicher steht „Pilotlinie unterbrochen“. Finde die Unterbrechung mit der Durchgangsprüfung zwischen den Messpunkten:",
+      antworten: [ { id: "service", text: "Servicestecker" }, { id: "batt", text: "HV-Stecker Batterie" }, { id: "pwr", text: "Deckel Pulswechselrichter" }, { id: "klima", text: "HV-Stecker Klimakompressor" }, { id: "ptc", text: "HV-Stecker PTC-Heizer" }, { id: "lader", text: "HV-Stecker Bordladegerät" } ],
+      loesung: "klima",
+      erklaerung: "Zwischen den Messpunkten vor und nach dem Klimakompressor-Stecker gibt es keinen Durchgang. Mögliche Ursache: Stecker nach der Arbeit nicht vollständig gesteckt oder verriegelt. Mit der Halbierungsmethode findest du den Fehler mit wenigen Messungen." },
+    { id: "hvil-2", titel: "Unterbrechung eingrenzen", setup: {}, fehler: "service",
+      symptom: "Das HV-System lässt sich nicht aktivieren; die Pilotlinie ist unterbrochen. Grenze die Stelle mit der Durchgangsprüfung ein:",
+      antworten: [ { id: "service", text: "Servicestecker" }, { id: "batt", text: "HV-Stecker Batterie" }, { id: "pwr", text: "Deckel Pulswechselrichter" }, { id: "klima", text: "HV-Stecker Klimakompressor" }, { id: "ptc", text: "HV-Stecker PTC-Heizer" }, { id: "lader", text: "HV-Stecker Bordladegerät" } ],
+      loesung: "service",
+      erklaerung: "Die Unterbrechung liegt am Servicestecker; mögliche Ursache: nicht vollständig gesteckt oder verriegelt. Ob und wie der Servicestecker in die Pilotlinie eingebunden ist, steht in der Herstellerunterlage." },
+    { id: "hvil-3", titel: "Meldet die Pilotlinie Isolationsfehler?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein Kollege meint: „Die Pilotlinie ist geschlossen, also kann es keinen Isolationsfehler geben.“ Stimmt das?",
+      antworten: [ { id: "nein", text: "Nein – die Pilotlinie misst nicht den Isolationswiderstand; dafür gibt es den Isolationswächter bzw. die Isolationsmessung" }, { id: "ja", text: "Ja, bei geschlossener Pilotlinie ist die Isolation in Ordnung" } ],
+      loesung: "nein",
+      erklaerung: "Die Pilotlinie überwacht nur, ob alle Stecker und Deckel geschlossen sind. Den Isolationswiderstand gegen die Fahrzeugmasse überwacht der Isolationswächter; in der Werkstatt wird er mit dem Isolationsmessgerät gemessen." }
   ]
 });
 
@@ -1886,7 +2134,10 @@ var KERN = {
   bitsVon: bitsVon, canCrc15: canCrc15, CAN_FELDER: CAN_FELDER, canRahmen: canRahmen, canLaengsteFolge: canLaengsteFolge, canArbitrierung: canArbitrierung,
   canPegel: canPegel, canBusR: canBusR, CAN_FD_DLC: CAN_FD_DLC, canFdBytes: canFdBytes, canKlassikBytes: canKlassikBytes,
   LIN_MODELL: LIN_MODELL, linPid: linPid, linPruefsumme: linPruefsumme, linByteBits: linByteBits, linRahmen: linRahmen, linPegel: linPegel,
-  FR_MODELL: FR_MODELL, flexrayDynamisch: flexrayDynamisch
+  FR_MODELL: FR_MODELL, flexrayDynamisch: flexrayDynamisch,
+  HV_MODELL: HV_MODELL, HV_ZWEIGE: HV_ZWEIGE, HV_PA_EXTRA: HV_PA_EXTRA, hvIsoMin: hvIsoMin, parallelR: parallelR, hvIsolation: hvIsolation, hvPotenzial: hvPotenzial,
+  HVIL_KETTE: HVIL_KETTE, hvilZustand: hvilZustand, hvilDurchgang: hvilDurchgang,
+  FREISCHALT_SCHRITTE: FREISCHALT_SCHRITTE, FREISCHALT_FALSCH: FREISCHALT_FALSCH, freischaltPruefe: freischaltPruefe, freischaltNaechste: freischaltNaechste
 };
 root.KERN = KERN;
 })(typeof window !== "undefined" ? window : globalThis);
@@ -2281,6 +2532,83 @@ var THEMEN = [
       "<dl><dt>DLC falsch gedeutet</dt><dd>Bei CAN FD bedeuten DLC 9–15 nicht 9–15 Byte: " + fv("can.fdRahmen.dlc") + ". " + esc(F.can.fdRahmen.dlc.n) + "</dd>" +
       "<dt>Datenrate verwechselt</dt><dd>Die hohe Datenrate von CAN FD gilt nur in der Datenphase (BRS rezessiv); die Arbitrierung läuft mit der normalen Bitrate.</dd>" +
       "<dt>Topologie verwechselt</dt><dd>100BASE-T1 verbindet genau zwei Teilnehmer; nur 10BASE-T1S erlaubt mehrere Teilnehmer an einem Adernpaar.</dd></dl>"
+  },
+  {
+    id: "hv-freischalten", titel: "Hochvolt: Freischalten", gebiet: "Hochvolt", animation: "freischalten",
+    funktion:
+      "<p>Als Hochvolt gelten im Fahrzeug nach UN R100 Gleichspannungen größer als " + fv("hv.dcUnten") + " bis " + fv("hv.dcOben") + " und Wechselspannungen (Effektivwert) größer als " + fv("hv.acUnten") + " bis " + fv("hv.acOben") + ".</p>" +
+      "<p>Vor Arbeiten an HV-Komponenten wird das System freigeschaltet. Grundlage sind die fünf Sicherheitsregeln:</p><p><b>" + esc(fv("hv.regeln")) + "</b></p>" +
+      "<p>" + esc(F.hv.regelnHv.text) + " (DGUV Information 209-093). " + esc(F.hv.regelnHv.n) + "</p>" +
+      "<p>" + esc(F.hv.restenergie.t) + ": " + esc(F.hv.restenergie.text) + ".</p>",
+    aufbau: function () {
+      var REGEL = { 1: "Regel 1", 2: "Regel 2", 3: "Regel 3", 5: "Regel 4/5" };
+      return "<h3>Allgemeine Schrittfolge</h3><ol>" + K.FREISCHALT_SCHRITTE.map(function (x) {
+          return "<li>" + esc(x.text) + (x.regel ? " <span class='badge'>" + REGEL[x.regel] + "</span>" : "") + (x.hersteller ? " <span class='st st-herstellerabhaengig'>herstellerabhängig</span>" : "") + "</li>"; }).join("") + "</ol>" +
+        "<ul><li>" + esc(F.hv.freischaltMittel.t) + ": " + esc(F.hv.freischaltMittel.text) + ".</li>" +
+        "<li>" + esc(F.hv.schluessel.t) + ": " + esc(F.hv.schluessel.text) + ".</li>" +
+        "<li>" + esc(F.hv.wartezeit.t) + ": " + esc(F.hv.wartezeit.text) + ". <span class='klein'>" + esc(F.hv.wartezeit.n) + "</span></li>" +
+        "<li>" + esc(F.hv.spgPruefer.t) + ": " + esc(F.hv.spgPruefer.text) + ".</li>" +
+        "<li>" + esc(F.hv.prueferTest.t) + ": " + esc(F.hv.prueferTest.text) + ".</li>" +
+        "<li>" + esc(F.hv.messstellen.t) + ": " + esc(F.hv.messstellen.text) + ".</li></ul>" +
+        "<h3>Qualifikation</h3><p>In Deutschland beschreibt die DGUV Information 209-093 die Qualifizierung für Arbeiten an Fahrzeugen mit HV-Systemen. In Österreich gilt die " + esc(F.ove.richtlinie.text) + " (Ausgabe " + esc(F.ove.ausgabe.text) + "):</p><ul>" +
+        F.ove.stufen.map(function (x) { return "<li><b>" + esc(x.id) + "</b>: " + esc(x.text) + (x.s !== "belegt" ? " <span class='st st-" + x.s + "'>" + (x.s === "TODO-PRUEFEN" ? "TODO-PRÜFEN" : x.s) + "</span>" : "") + (x.n ? "<br><span class='klein'>" + esc(x.n) + "</span>" : "") + "</li>"; }).join("") + "</ul>";
+    },
+    fehler:
+      "<dl><dt>Spannungsprüfer nicht geprüft</dt><dd>Ein defekter Prüfer zeigt auch 0 V. " + esc(F.hv.prueferTest.t) + ": " + esc(F.hv.prueferTest.text) + ".</dd>" +
+      "<dt>Falsches Prüfgerät</dt><dd>" + esc(F.hv.spgPruefer.text) + ".</dd>" +
+      "<dt>Schlüssel in Reichweite</dt><dd>Bei schlüssellosen Systemen kann ein Schlüssel in Funkreichweite das Fahrzeug aktivieren: " + esc(F.hv.schluessel.text) + ".</dd>" +
+      "<dt>Wartezeit nicht eingehalten</dt><dd>" + esc(F.hv.wartezeit.text) + ". " + esc(F.hv.wartezeit.n) + "</dd>" +
+      "<dt>HV-Batterie gilt als spannungsfrei</dt><dd>Falsch: " + esc(F.hv.restenergie.text) + ". " + esc(F.hv.erdenHinweis.text) + ".</dd></dl>"
+  },
+  {
+    id: "hv-isolation", titel: "Hochvolt: Isolationsmessung", gebiet: "Hochvolt", animation: "isolation",
+    funktion:
+      "<p>Das HV-System ist gegenüber der Fahrzeugmasse isoliert aufgebaut. Solange die Isolation intakt ist, fließt bei Berührung nur eines Pols kein gefährlicher Strom über die Karosserie.</p>" +
+      "<p>" + esc(F.hv.imd.t) + ": " + esc(F.hv.imd.text) + ". " + esc(F.hv.imdWert.t) + ": " + esc(F.hv.imdWert.text) + ".</p>" +
+      "<p>Mindestwerte nach UN R100: " + fv("hv.isoDc") + " für DC-Kreise, " + fv("hv.isoAc") + " für AC-Kreise, jeweils bezogen auf die Betriebsspannung. <span class='klein'>" + esc(F.hv.isoDc.n) + "</span></p>" +
+      "<p><b>Rechenbeispiel:</b> 400 V × " + fv("hv.isoDc") + " = " + K.formatR(K.hvIsoMin(400)) + ". Den Prüfwert in der Werkstatt gibt der Hersteller vor.</p>",
+    aufbau:
+      "<ul><li>" + esc(F.hv.isoGeraet.t) + ": " + esc(F.hv.isoGeraet.text) + ".</li>" +
+      "<li>" + esc(F.hv.isoSpannung.t) + ": " + esc(F.hv.isoSpannung.text) + ". <span class='klein'>" + esc(F.hv.isoSpannung.n) + "</span></li></ul>" +
+      "<h3>Warum Abstecken hilft</h3><p>Alle Leitungen und Komponenten liegen mit ihrer Isolation <b>parallel</b> zwischen HV und Masse. Der Gesamtwert ist kleiner als der kleinste Einzelwert – ein einziger Fehler zieht den ganzen Wert nach unten.</p>" +
+      "<p>Steckst du nacheinander einzelne Komponenten ab und misst neu, steigt der Wert genau dann deutlich an, wenn das fehlerhafte Teil abgetrennt ist. Bleibt der Wert beim Abstecken an der Komponente niedrig, kommt die Leitung dorthin in Frage.</p>" +
+      "<p class='klein'>Abstecken nur im freigeschalteten Zustand, nach festgestellter Spannungsfreiheit und nach Herstellervorgabe.</p>",
+    fehler:
+      "<dl><dt>Wert unter dem Mindestwert</dt><dd>Isolationsfehler – durch Abstecken eingrenzen (Animation).</dd>" +
+      "<dt>Wert springt nach dem Abstecken einer Komponente</dt><dd>Fehler in dieser Komponente.</dd>" +
+      "<dt>Wert bleibt niedrig, obwohl die Komponente abgesteckt ist</dt><dd>Leitung dorthin oder anderer Zweig – Leitung am Verteiler trennen und erneut messen.</dd>" +
+      "<dt>Falsche Prüfspannung</dt><dd>" + esc(F.hv.isoSpannung.n) + "</dd>" +
+      "<dt>Pilotlinie geschlossen = Isolation in Ordnung?</dt><dd>Nein. " + esc(F.hv.hvilKeineIso.text) + ".</dd></dl>"
+  },
+  {
+    id: "hv-potenzial", titel: "Hochvolt: Potenzialausgleich", gebiet: "Hochvolt", animation: "potenzial",
+    funktion:
+      "<p>Der Potenzialausgleich verbindet berührbare leitfähige Teile – z. B. Gehäuse von HV-Komponenten – niederohmig mit der elektrischen Masse des Fahrzeugs. Zusammen mit der Isolation schützt er bei einem Fehler vor gefährlicher Berührungsspannung zwischen zwei berührbaren Teilen (Schutz gegen indirektes Berühren).</p>" +
+      "<p>Grenzwert nach UN R100: Widerstand kleiner als " + fv("hv.paMax") + " bei einem Prüfstrom von mindestens " + fv("hv.paStrom") + ".</p>",
+    aufbau:
+      "<ul><li>" + esc(F.hv.paOrte.t) + ": " + esc(F.hv.paOrte.text) + ".</li><li>" + esc(F.hv.paMessung.t) + ": " + esc(F.hv.paMessung.text) + ".</li></ul>" +
+      "<h3>Zweileiter- und Vierleitermessung</h3><p>Bei der <b>Zweileitermessung</b> laufen Prüfstrom und Spannungsmessung über dieselben Leitungen. Der Spannungsabfall an Messleitungen und Prüfspitzen wird mitgemessen.</p>" +
+      "<p>Bei der <b>Vierleitermessung (Kelvin)</b> speisen zwei Leitungen den Strom ein, zwei weitere greifen die Spannung direkt an den Messpunkten ab. Durch die Spannungsleitungen fließt praktisch kein Strom, ihr Widerstand fällt heraus.</p>" +
+      "<p><b>Rechenbeispiel:</b> " + fv("hv.paStrom") + " × 20 mΩ = " + K.formatU(0.2 * 0.02) + " Spannungsabfall – darum sind Übergangswiderstände der Messleitungen hier nicht vernachlässigbar.</p>",
+    fehler:
+      "<dl><dt>Wert über dem Grenzwert</dt><dd>z. B. Masseband fehlt oder ist korrodiert, Verschraubung lose oder auf Lack – Verbindung herstellen und erneut messen.</dd>" +
+      "<dt>Zu hoher Wert mit Multimeter oder Zweileitermessung</dt><dd>Messleitungen und Übergänge werden mitgemessen – mit Vierleitermessung wiederholen.</dd>" +
+      "<dt>Nach Reparaturen</dt><dd>Wurde eine HV-Komponente aus- und eingebaut, den Potenzialausgleich nach Herstellervorgabe prüfen.</dd></dl>"
+  },
+  {
+    id: "hv-pilotlinie", titel: "Hochvolt: Pilotlinie (HVIL)", gebiet: "Hochvolt", animation: "pilotlinie",
+    funktion:
+      "<p>" + esc(F.hv.hvil.t) + ": " + esc(F.hv.hvil.text) + ".</p>" +
+      "<p>" + esc(F.hv.hvilReaktion.t) + ": " + esc(F.hv.hvilReaktion.text) + ".</p>" +
+      "<p>" + esc(F.hv.hvilKeineIso.t) + ": " + esc(F.hv.hvilKeineIso.text) + ". Dafür gibt es den Isolationswächter.</p>",
+    aufbau:
+      "<p>Die Kontakte der Pilotlinie liegen in <b>Reihe</b>: in den HV-Steckverbindern und an Abdeckungen. Ist ein Stecker gezogen oder ein Deckel offen, ist die Schleife unterbrochen.</p>" +
+      "<p>" + esc(F.hv.hvilNamen.t) + ": " + esc(F.hv.hvilNamen.text) + ". <span class='klein'>" + esc(F.hv.hvilNamen.n) + "</span></p>" +
+      "<p class='klein'>Welche Stecker und Deckel in der Pilotlinie liegen und wie sie zu prüfen ist, steht in der Herstellerunterlage.</p>",
+    fehler:
+      "<dl><dt>Pilotlinie unterbrochen</dt><dd>Eingrenzen mit der <b>Halbierungsmethode</b>: Durchgang zwischen Anfang und Mitte prüfen; je nach Ergebnis die fehlerhafte Hälfte weiter teilen. Bei sechs Elementen reichen so höchstens drei Messungen.</dd>" +
+      "<dt>Nach Arbeiten nicht fahrbereit</dt><dd>Stecker oder Deckel nicht vollständig geschlossen bzw. verriegelt – die Pilotlinie meldet das.</dd>" +
+      "<dt>Pilotlinie in Ordnung, trotzdem Isolationsfehler</dt><dd>Kein Widerspruch – die Pilotlinie prüft nur, ob alles gesteckt ist.</dd></dl>"
   }
 
 ];
@@ -2288,7 +2616,8 @@ var THEMEN = [
 (function () {
   var ORDNUNG = ["grundstromkreis", "reihenparallel", "diode", "relais", "klemmen",
                  "sensoren", "pwm", "elektromotoren", "generator", "ladesystem", "startsystem",
-                 "can", "lin", "flexray", "busvergleich"];
+                 "can", "lin", "flexray", "busvergleich",
+                 "hv-freischalten", "hv-isolation", "hv-potenzial", "hv-pilotlinie"];
   THEMEN.sort(function (a, b) { return ORDNUNG.indexOf(a.id) - ORDNUNG.indexOf(b.id); });
 })();
 function klemmenTabelle() {
@@ -3580,21 +3909,243 @@ function OsziBilder(host, thema) {
   laden();
   return { zerstoeren: freigeben };
 }
-var LABORE = { sensoren: SensorLabor, pwm: PwmLabor, can: CanLabor, lin: LinLabor, flexray: FlexrayLabor, busvergleich: BusVergleichLabor };
+
+/* =====================================================================
+   HOCHVOLT-LABORE (Paket 5)
+   ===================================================================== */
+var HV_HINWEIS = "Die App ersetzt keine HV-Ausbildung. Arbeiten nur mit Qualifikation und nach Herstellervorgabe.";
+function hvHinweisHTML() { return "<p class='hinweis hv-sicherheit' role='note'><b>Sicherheitshinweis:</b> " + esc(HV_HINWEIS) + "</p>"; }
+function isoTxt(r) { return r >= 1e9 ? K.zahl(r / 1e9, 2) + " GΩ" : K.formatR(r); }
+
+/* ---------- Freischalten: geführte Schrittfolge ---------- */
+function FreischaltLabor(host) {
+  var S = K.FREISCHALT_SCHRITTE, FA = K.FREISCHALT_FALSCH;
+  var st = { bisher: [], fehlgriffe: 0, meldung: null };
+  var REGEL = { 1: "Regel 1", 2: "Regel 2", 3: "Regel 3", 5: "Regel 4/5" };
+  var STATUS = { 0: "HV-System betriebsbereit", 2: "freigeschaltet", 3: "freigeschaltet und gesichert", 5: "bereit zur Prüfung", 6: "Spannungsfreiheit festgestellt", 7: "Prüfung bestätigt", 8: "Arbeitsstelle vorbereitet" };
+  function schritt(id) { return S.filter(function (x) { return x.id === id; })[0]; }
+  function mischwert(id) { var h = st.bisher.length * 7 + 3; for (var i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) % 997; return h; }
+  host.innerHTML = "<div class='labor'><p class='fs-status' aria-live='polite'></p><ol class='fs-liste'></ol>" +
+    "<div class='fs-wahl'><h3>Was kommt als Nächstes?</h3><div class='fs-knoepfe'></div></div><div class='fs-meldung' aria-live='polite'></div>" +
+    "<p><button type='button' class='btn klein sekundaer' data-fs='neu'>Von vorn beginnen</button></p>" +
+    "<p class='klein'>Allgemeine Schrittfolge nach den Sicherheitsregeln. Schritte mit dem Zeichen „herstellerabhängig“ führst du genau so aus, wie es die Herstellerunterlage des Fahrzeugs vorgibt.</p></div>";
+  function zeichne() {
+    var fertig = st.bisher.length === S.length;
+    var lezt = 0; Object.keys(STATUS).forEach(function (k) { if (st.bisher.length >= +k) lezt = +k; });
+    $(".fs-status", host).innerHTML = "Zustand: <b>" + esc(STATUS[lezt]) + "</b> · Schritte " + st.bisher.length + "/" + S.length + " · Fehlgriffe: " + st.fehlgriffe;
+    $(".fs-liste", host).innerHTML = st.bisher.map(function (id) {
+      var x = schritt(id), f = K.fact(x.fakt);
+      return "<li><b>" + esc(x.text) + "</b>" + (x.regel ? " <span class='badge'>" + REGEL[x.regel] + "</span>" : "") + (x.hersteller ? " <span class='st st-herstellerabhaengig'>herstellerabhängig</span>" : "") +
+        "<br><span class='klein'>" + esc((f.t ? f.t + ": " : "") + (f.v !== undefined ? fv(x.fakt) : f.text)) + "</span></li>";
+    }).join("");
+    var opt = fertig ? [] : S.filter(function (x) { return st.bisher.indexOf(x.id) < 0; }).map(function (x) { return { id: x.id, text: x.text }; })
+      .concat(FA.map(function (x) { return { id: x.id, text: x.text }; }));
+    opt.sort(function (a, b) { return mischwert(a.id) - mischwert(b.id); });
+    $(".fs-wahl", host).hidden = fertig;
+    $(".fs-knoepfe", host).innerHTML = opt.map(function (o) { return "<button type='button' class='btn sekundaer fs-opt' data-schritt='" + o.id + "'>" + esc(o.text) + "</button>"; }).join("");
+    var m = st.meldung;
+    $(".fs-meldung", host).innerHTML = fertig ? "<div class='rueck ok'><p><b>Fertig.</b> Alle Schritte in zulässiger Reihenfolge – " + st.fehlgriffe + " Fehlgriff(e). Die HV-Batterie selbst bleibt geladen: " + esc(F.hv.restenergie.text) + ".</p></div>"
+      : m ? "<div class='rueck " + (m.ok ? "ok" : "falsch") + "'><p>" + esc(m.text) + "</p></div>" : "";
+  }
+  host.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-schritt]");
+    if (b) {
+      var id = b.dataset.schritt, r = K.freischaltPruefe(st.bisher, id);
+      if (r.ok) { st.bisher.push(id); st.meldung = { ok: true, text: "Richtig: " + schritt(id).text + "." }; }
+      else { st.fehlgriffe++; st.meldung = { ok: false, text: r.grund }; }
+      zeichne(); return;
+    }
+    if (ev.target.closest("[data-fs='neu']")) { st = { bisher: [], fehlgriffe: 0, meldung: null }; zeichne(); }
+  });
+  zeichne();
+  return { zerstoeren: function () {}, aufdecken: function () {} };
+}
+
+/* ---------- Isolationsmessung mit Fehlersuche durch Abstecken ---------- */
+function IsolationsLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall, Z = K.HV_ZWEIGE, M = K.HV_MODELL;
+  var st = { zustand: {}, fehler: fall ? fall.fehler : null, log: [] };
+  var min = K.hvIsoMin(M.Unenn);
+  var FEHLER_WAHL = [["", "kein Fehler"]].concat(Z.map(function (z) { return [z.id + ":komponente", z.name + " (Komponente)"]; }), Z.map(function (z) { return [z.id + ":leitung", "Leitung zu: " + z.name]; }));
+  var h = "<div class='labor'>";
+  if (!fall) h += "<div class='lab-leiste'><label class='feld'>Fehler einbauen <select data-iso='fehler'>" + FEHLER_WAHL.map(function (f) { return "<option value='" + f[0] + "'>" + esc(f[1]) + "</option>"; }).join("") + "</select></label></div>";
+  h += diagrammHost("iso-schema", 450, 60 + Z.length * 52, "Isolationsmessung am HV-Verteiler") +
+    "<div class='iso-wert' aria-live='polite'></div>" +
+    "<p class='klein'><b>an Komponente ab</b>: nur die Komponente ist getrennt, ihre Leitung wird weiter mitgemessen. <b>am Verteiler ab</b>: Leitung und Komponente sind getrennt.</p><table class='tab iso-tab'><thead><tr><th>Zweig</th><th>Zustand</th></tr></thead><tbody>" + Z.map(function (z) {
+      return "<tr><td>" + esc(z.name) + "</td><td><select data-zweig='" + z.id + "' aria-label='Zustand " + esc(z.name) + "'><option value='0'>gesteckt</option><option value='1'>an Komponente ab</option><option value='2'>am Verteiler ab</option></select></td></tr>";
+    }).join("") + "</tbody></table><h3>Messprotokoll</h3><ol class='iso-log klein'></ol>" +
+    "<p class='klein'>Vereinfachtes Rechenmodell: ein Isolationswiderstand je Leitung bzw. Komponente gegen Masse, beide HV-Pole zusammengefasst; Werte sind Rechenbeispiele. " +
+    esc(F.hv.isoSpannung.t) + ": " + esc(F.hv.isoSpannung.text) + ". " + esc(F.hv.isoSpannung.n) + " Abstecken nur im freigeschalteten Zustand und nach Herstellervorgabe.</p></div>";
+  host.innerHTML = h;
+  function schema() {
+    var s = [], y0 = 40, xv = 90, xk = 255;
+    s.push("<rect class='sg-box' x='10' y='" + (y0 - 22) + "' width='" + (xv - 30) + "' height='" + (Z.length * 52 - 8) + "' rx='6'/><text class='lbl' x='" + (10 + (xv - 30) / 2) + "' y='" + (y0 - 4) + "' text-anchor='middle'>HV-Verteiler</text>" +
+      "<text class='lbl' x='" + (10 + (xv - 30) / 2) + "' y='" + (y0 + 12) + "' text-anchor='middle'>Messpunkt</text>");
+    Z.forEach(function (z, i) {
+      var y = y0 + i * 52, zst = st.zustand[z.id] || 0;
+      var fehlerHier = !verdeckt && st.fehler && st.fehler.zweig === z.id;
+      var lCls = "draht" + (fehlerHier && st.fehler.teil === "leitung" ? " iso-fehler" : ""), kCls = "sg-box" + (fehlerHier && st.fehler.teil === "komponente" ? " iso-fehler-box" : "");
+      var xa = zst === 2 ? xv + 26 : xv - 10, xb = zst === 1 ? xk - 26 : xk;
+      s.push("<g class='" + (zst ? "iso-ab" : "") + "'><line class='" + lCls + "' x1='" + xa + "' y1='" + y + "' x2='" + xb + "' y2='" + y + "'/>" +
+        (zst === 2 ? "<text class='lbl iso-ab-txt' x='" + (xv - 6) + "' y='" + (y - 6) + "'>ab</text>" : "") +
+        (zst === 1 ? "<text class='lbl iso-ab-txt' x='" + (xk - 22) + "' y='" + (y - 6) + "'>ab</text>" : "") +
+        "<rect class='" + kCls + "' x='" + xk + "' y='" + (y - 16) + "' width='185' height='32' rx='6'" + (zst ? " opacity='.45'" : "") + "/><text class='lbl' x='" + (xk + 92) + "' y='" + (y + 4) + "' text-anchor='middle'>" + esc(z.name.replace(" mit E-Maschine", " + E-Maschine")) + "</text></g>");
+    });
+    s.push("<text class='lbl' x='" + xv + "' y='" + (y0 + Z.length * 52 - 4) + "'>Leitungen</text><text class='lbl' x='" + xk + "' y='" + (y0 + Z.length * 52 - 4) + "'>Komponenten</text>");
+    $(".iso-schema", host).innerHTML = s.join("");
+  }
+  function zeichne(protokoll) {
+    var R = K.hvIsolation(st.zustand, st.fehler), ok = R >= min;
+    $(".iso-wert", host).innerHTML = "<p class='sen-wert'>Isolationswiderstand am Messpunkt: <b>" + isoTxt(R) + "</b> " + (ok ? "<span class='gut'>über dem Mindestwert</span>" : "<span class='schlecht'>unter dem Mindestwert</span>") + "</p>" +
+      "<p class='klein'>Mindestwert nach UN R100 als Rechenbeispiel: " + K.zahl(M.Unenn) + " V × " + fv("hv.isoDc") + " = " + isoTxt(min) + " (Nennspannung " + K.zahl(M.Unenn) + " V ist ein Rechenbeispiel). Den Prüfwert für die Werkstatt gibt der Hersteller vor.</p>";
+    if (protokoll) { st.log.push(protokoll + " → " + isoTxt(R)); $(".iso-log", host).innerHTML = st.log.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join(""); }
+    schema();
+  }
+  host.addEventListener("change", function (ev) {
+    var t = ev.target;
+    if (t.dataset.zweig) {
+      st.zustand[t.dataset.zweig] = +t.value;
+      var z = Z.filter(function (x) { return x.id === t.dataset.zweig; })[0];
+      zeichne(z.name + ": " + ["gesteckt", "Komponente abgesteckt (Leitung bleibt)", "Leitung am Verteiler abgesteckt"][+t.value]);
+    } else if (t.dataset.iso === "fehler") {
+      var v = t.value.split(":"); st.fehler = v[0] ? { zweig: v[0], teil: v[1] } : null; st.log = []; zeichne("Fehler geändert, Ausgangsmessung");
+    }
+  });
+  zeichne("Ausgangsmessung, alles gesteckt");
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; schema(); } };
+}
+
+/* ---------- Potenzialausgleichsmessung ---------- */
+function PotenzialLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall;
+  var PUNKTE = K.HV_PA_EXTRA.concat(K.HV_ZWEIGE);
+  var st = { vierleiter: fall ? fall.setup.vierleiter !== false : true, punkt: fall && fall.setup.punkt ? fall.setup.punkt : PUNKTE[0].id, fehler: fall ? fall.fehler : null, log: [] };
+  var h = "<div class='labor'>";
+  if (!fall) h += "<div class='lab-leiste'><label class='feld'>Fehler einbauen <select data-pa='fehler'><option value=''>kein Fehler</option>" + PUNKTE.map(function (p) { return "<option value='" + p.id + "'>" + esc(p.name) + "</option>"; }).join("") + "</select></label></div>";
+  h += "<div class='lab-leiste'><div class='seg' role='group' aria-label='Messverfahren'><button type='button' data-verf='2'>Zweileiter</button><button type='button' data-verf='4'>Vierleiter (Kelvin)</button></div>" +
+    "<label class='feld'>Messpunkt <select data-pa='punkt'>" + PUNKTE.map(function (p) { return "<option value='" + p.id + "'" + (p.id === st.punkt ? " selected" : "") + ">" + esc(p.name) + "</option>"; }).join("") + "</select></label>" +
+    "<button type='button' class='btn' data-pa='messen'>Messen</button></div>" +
+    diagrammHost("pa-schema", 450, 215, "Messaufbau Potenzialausgleich") + "<p class='pa-text klein'></p>" +
+    "<table class='tab'><thead><tr><th>Messpunkt</th><th>Anzeige</th><th>Bewertung</th></tr></thead><tbody class='pa-log'></tbody></table>" +
+    "<p class='klein'>Grenzwert nach UN R100: kleiner als " + fv("hv.paMax") + " bei mindestens " + fv("hv.paStrom") + " Prüfstrom. Widerstände der Massebänder und Messleitungen sind Rechenbeispiele.</p></div>";
+  host.innerHTML = h;
+  function schema() {
+    var vier = st.vierleiter, s = [];
+    s.push("<rect class='sg-box' x='240' y='18' width='200' height='44' rx='6'/><text class='lbl' x='340' y='37' text-anchor='middle'>Gehäuse der Komponente</text><text class='lbl' x='340' y='52' text-anchor='middle'>(berührbares leitfähiges Teil)</text>" +
+      "<line class='draht' x1='370' y1='62' x2='370' y2='88'/><rect class='r-sym' x='360' y='88' width='20' height='46'/><line class='draht' x1='370' y1='134' x2='370' y2='162'/>" +
+      "<text class='lbl' x='386' y='108'>Masse-</text><text class='lbl' x='386' y='121'>band</text>" +
+      "<rect class='pa-masse' x='230' y='162' width='215' height='12' rx='3'/><text class='lbl' x='337' y='194' text-anchor='middle'>Elektrische Masse (Karosserie)</text>" +
+      "<rect class='mm-box' x='8' y='72' width='118' height='76' rx='8'/><text class='mm-txt' x='67' y='102' text-anchor='middle'>" + (vier ? "mΩ-Meter" : "Zweileiter") + "</text>" +
+      "<text class='lbl' x='67' y='122' text-anchor='middle'>Prüfstrom " + fv("hv.paStrom") + "</text>");
+    if (vier) s.push("<path class='pa-i' d='M126 90 H262 V62'/><path class='pa-i' d='M126 130 H262 V162'/><path class='pa-u' d='M126 100 H300 V62'/><path class='pa-u' d='M126 120 H300 V162'/>" +
+      "<text class='lbl pa-i-txt' x='132' y='84'>Strom I+ / I−</text><text class='lbl pa-u-txt' x='132' y='146'>Spannung U+ / U−</text><text class='lbl pa-u-txt' x='132' y='159'>direkt am Messpunkt</text>");
+    else s.push("<path class='pa-i' d='M126 100 H262 V62'/><path class='pa-i' d='M126 120 H262 V162'/><rect class='r-sym pa-rl' x='180' y='94' width='26' height='12'/><rect class='r-sym pa-rl' x='180' y='114' width='26' height='12'/>" +
+      "<text class='lbl pa-i-txt' x='132' y='86'>Strom und Spannung</text><text class='lbl' x='132' y='146'>Messleitungen und Übergänge</text><text class='lbl' x='132' y='159'>werden mitgemessen</text>");
+    $(".pa-schema", host).innerHTML = s.join("");
+    host.querySelectorAll("[data-verf]").forEach(function (b) { b.setAttribute("aria-pressed", String((b.dataset.verf === "4") === vier)); });
+    $(".pa-text", host).textContent = vier ? "Vierleitermessung: Der Prüfstrom fließt über zwei Leitungen, die Spannung wird mit zwei getrennten Leitungen direkt an den Messpunkten abgegriffen. Leitungs- und Übergangswiderstände fallen heraus."
+      : "Zweileitermessung: Der Spannungsabfall an Messleitungen und Prüfspitzen wird mitgemessen. Im Milliohmbereich verfälscht das den Wert stark – " + F.hv.paMessung.text + ".";
+  }
+  function logZeichnen() {
+    $(".pa-log", host).innerHTML = st.log.map(function (e) {
+      var p = PUNKTE.filter(function (x) { return x.id === e.punkt; })[0], r = e.r;
+      return "<tr" + (!verdeckt && st.fehler === e.punkt ? " class='pa-fehler-zeile'" : "") + "><td>" + esc(p.name) + "<br><span class='klein'>" + (e.vier ? "Vierleiter" : "Zweileiter") + "</span></td><td><b>" + K.formatR(r.anzeige) + "</b><br><span class='klein'>" + K.formatU(r.U) + " bei " + fv("hv.paStrom") + "</span></td><td>" +
+        (r.ok ? "<span class='gut'>unter Grenzwert</span>" : "<span class='schlecht'>über Grenzwert</span>") + "</td></tr>";
+    }).join("");
+  }
+  host.addEventListener("click", function (ev) {
+    var v = ev.target.closest("[data-verf]");
+    if (v) { st.vierleiter = v.dataset.verf === "4"; schema(); return; }
+    if (ev.target.closest("[data-pa='messen']")) {
+      st.log.push({ punkt: st.punkt, vier: st.vierleiter, r: K.hvPotenzial(st.punkt, st.fehler, st.vierleiter) }); logZeichnen();
+    }
+  });
+  host.addEventListener("change", function (ev) {
+    if (ev.target.dataset.pa === "punkt") st.punkt = ev.target.value;
+    if (ev.target.dataset.pa === "fehler") { st.fehler = ev.target.value || null; st.log = []; logZeichnen(); }
+  });
+  schema(); logZeichnen();
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; logZeichnen(); } };
+}
+
+/* ---------- Pilotlinie (HVIL) ---------- */
+var HVIL_KURZ = { service: ["Service-", "stecker"], batt: ["Stecker", "Batterie"], pwr: ["Deckel", "Wechselrichter"], klima: ["Stecker", "Klimakompr."], ptc: ["Stecker", "PTC-Heizer"], lader: ["Stecker", "Ladegerät"] };
+function PilotlinieLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall, KE = K.HVIL_KETTE, n = KE.length;
+  var st = { offen: {}, a: 0, b: n, log: [] };
+  if (fall) st.offen[fall.fehler] = true;
+  var punkte = []; for (var i = 0; i <= n; i++) punkte.push(i);
+  var h = "<div class='labor'>";
+  if (!fall) h += "<p class='klein'>Tippe auf einen Stecker oder Deckel, um ihn zu öffnen oder zu schließen.</p>";
+  h += diagrammHost("hvil-schema", 440, 236, "Pilotlinie als Reihenschaltung") + "<p class='hvil-status' aria-live='polite'></p>" +
+    "<h3>Durchgangsprüfung</h3><div class='lab-leiste'><label class='feld'>Messspitze A <select data-hv='a'>" + punkte.map(function (k) { return "<option value='" + k + "'" + (k === 0 ? " selected" : "") + ">P" + k + "</option>"; }).join("") + "</select></label>" +
+    "<label class='feld'>Messspitze B <select data-hv='b'>" + punkte.map(function (k) { return "<option value='" + k + "'" + (k === n ? " selected" : "") + ">P" + k + "</option>"; }).join("") + "</select></label>" +
+    "<button type='button' class='btn' data-hv='pruefen'>Durchgang prüfen</button></div><ol class='hvil-log klein'></ol>" +
+    "<p class='klein'>Beispielkette, vereinfacht; welche Stecker und Deckel in der Pilotlinie liegen, wie sie gemessen wird und welche Sollwerte gelten, steht in der Herstellerunterlage. " + esc(F.hv.hvilNamen.t) + ": " + esc(F.hv.hvilNamen.text) + ".</p></div>";
+  host.innerHTML = h;
+  function schema() {
+    var z = K.hvilZustand(st.offen), s = [], yT = 60, yB = 190, half = n / 2, xL = 100, xR = 400, dx = (xR - xL) / half;
+    var pos = function (k) { return k <= half ? { x: xL + k * dx, y: yT } : { x: xR - (k - half) * dx, y: yB }; };
+    var fluss = z.geschlossen ? " hvil-fluss" : "";
+    s.push("<rect class='sg-box' x='8' y='" + (yT - 22) + "' width='64' height='" + (yB - yT + 44) + "' rx='6'/><text class='lbl' x='40' y='" + (yT + 52) + "' text-anchor='middle'>Steuer-</text><text class='lbl' x='40' y='" + (yT + 66) + "' text-anchor='middle'>gerät</text>" +
+      "<text class='lbl' x='40' y='" + (yT + 80) + "' text-anchor='middle'>über-</text><text class='lbl' x='40' y='" + (yT + 94) + "' text-anchor='middle'>wacht</text>");
+    s.push("<line class='draht" + fluss + "' x1='72' y1='" + yT + "' x2='" + xL + "' y2='" + yT + "'/><line class='draht" + fluss + "' x1='" + xR + "' y1='" + yT + "' x2='" + xR + "' y2='" + yB + "'/>" +
+      "<line class='draht" + fluss + "' x1='" + xL + "' y1='" + yB + "' x2='72' y2='" + yB + "'/>");
+    KE.forEach(function (e, k) {
+      var unten = function (j) { return { x: xR - (j - half) * dx, y: yB }; }, A = k < half ? pos(k) : unten(k), B = k < half ? pos(k + 1) : unten(k + 1), y = A.y, xa = Math.min(A.x, B.x), xb = Math.max(A.x, B.x), xm = (xa + xb) / 2, offen = !!st.offen[e.id], zeigeOffen = offen && !verdeckt;
+      var cls = "hvil-el" + (zeigeOffen ? " offen" : "") + (fall ? "" : " klickbar"), ty = y === yT ? y + 26 : y + 26;
+      s.push("<g class='" + cls + "' data-el='" + e.id + "'" + (fall ? "" : " role='button' tabindex='0' aria-label='" + esc(e.name) + (offen ? " geöffnet" : " geschlossen") + "'") + ">" +
+        "<line class='draht" + fluss + "' x1='" + xa + "' y1='" + y + "' x2='" + (xm - 14) + "' y2='" + y + "'/><line class='draht" + fluss + "' x1='" + (xm + 14) + "' y1='" + y + "' x2='" + xb + "' y2='" + y + "'/>" +
+        "<line class='draht hvil-kontakt' x1='" + (xm - 14) + "' y1='" + y + "' x2='" + (xm + 14) + "' y2='" + (zeigeOffen ? y - 16 : y) + "'/>" +
+        "<rect class='treffer-box' x='" + (xm - 44) + "' y='" + (y - 30) + "' width='88' height='70'/>" +
+        "<text class='lbl' x='" + xm + "' y='" + ty + "' text-anchor='middle'>" + esc(HVIL_KURZ[e.id][0]) + "</text>" +
+        "<text class='lbl' x='" + xm + "' y='" + (ty + 13) + "' text-anchor='middle'>" + esc(HVIL_KURZ[e.id][1]) + "</text></g>");
+    });
+    s.push("<circle class='kn-pkt' cx='" + xR + "' cy='" + yB + "' r='4'/>");
+    punkte.forEach(function (k) { var q = pos(k); s.push("<circle class='kn-pkt' cx='" + q.x + "' cy='" + q.y + "' r='4'/><text class='pol' x='" + (k === half ? q.x + 8 : q.x) + "' y='" + (q.y - 10) + "' text-anchor='" + (k === half ? "start" : "middle") + "'>P" + k + "</text>"); });
+    s.push("<rect class='" + (z.geschlossen ? "hvil-frei" : "hvil-sperr") + "' x='110' y='" + (yT + 52) + "' width='280' height='30' rx='6'/><text class='lbl hvil-schuetz-txt' x='250' y='" + (yT + 72) + "' text-anchor='middle'>" +
+      (z.geschlossen ? "Pilotlinie geschlossen – Freigabe möglich" : "Pilotlinie unterbrochen – keine Freigabe") + "</text>");
+    $(".hvil-schema", host).innerHTML = s.join("");
+    $(".hvil-status", host).innerHTML = z.geschlossen ? "Die Schleife ist geschlossen; das Steuergerät erkennt alle Stecker und Deckel als geschlossen."
+      : "Die Schleife ist unterbrochen" + (verdeckt ? "" : " (" + z.offen.map(function (id) { return esc(KE.filter(function (e) { return e.id === id; })[0].name); }).join(", ") + ")") + ". Mögliche Reaktion: " + esc(F.hv.hvilReaktion.text) + ".";
+  }
+  host.addEventListener("click", function (ev) {
+    var g = ev.target.closest("[data-el]");
+    if (g && !fall) { st.offen[g.dataset.el] = !st.offen[g.dataset.el]; schema(); return; }
+    if (ev.target.closest("[data-hv='pruefen']")) {
+      var d = K.hvilDurchgang(st.a, st.b, st.offen);
+      st.log.push("P" + st.a + " – P" + st.b + ": " + (st.a === st.b ? "gleicher Punkt" : d ? "Durchgang" : "kein Durchgang"));
+      $(".hvil-log", host).innerHTML = st.log.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("");
+    }
+  });
+  host.addEventListener("keydown", function (ev) { var g = ev.target.closest && ev.target.closest("[data-el]"); if (g && !fall && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); st.offen[g.dataset.el] = !st.offen[g.dataset.el]; schema(); } });
+  host.addEventListener("change", function (ev) { if (ev.target.dataset.hv === "a") st.a = +ev.target.value; if (ev.target.dataset.hv === "b") st.b = +ev.target.value; });
+  schema();
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; schema(); } };
+}
+var LABORE = { sensoren: SensorLabor, pwm: PwmLabor, can: CanLabor, lin: LinLabor, flexray: FlexrayLabor, busvergleich: BusVergleichLabor,
+               freischalten: FreischaltLabor, isolation: IsolationsLabor, potenzial: PotenzialLabor, pilotlinie: PilotlinieLabor };
 var LABOR_INTRO = {
   sensoren: "Sensorsignale und Kennlinien – schematische Rechenmodelle, Werte sind Rechenbeispiele.",
   pwm: "PWM-Ansteuerung eines Aktors – Rechenmodell mit ohmscher Last.",
   can: "CAN-Datenrahmen bitgenau: Identifier, Steuerbits, Daten, CRC-15 und Bitstuffing werden wirklich berechnet. Pegel sind Nennwerte.",
   lin: "LIN-Rahmen bitgenau mit PID-Paritätsbits und Prüfsumme; Spannungspegel schematisch.",
   flexray: "FlexRay-Kommunikationszyklus schematisch: statisches Segment, dynamisches Segment mit Minislots, Symbolfenster, NIT.",
-  busvergleich: "CAN klassisch, CAN FD, CAN XL, FlexRay und Automotive Ethernet im Vergleich – alle Zahlen aus den Fachwerten."
+  busvergleich: "CAN klassisch, CAN FD, CAN XL, FlexRay und Automotive Ethernet im Vergleich – alle Zahlen aus den Fachwerten.",
+  freischalten: "Freischalten als geführte Schrittfolge: Wähle jeweils den nächsten Schritt. Falsche Schritte werden erklärt.",
+  isolation: "Isolationsmessung am HV-Verteiler mit Fehlersuche durch Abstecken – Rechenmodell, Werte sind Rechenbeispiele.",
+  potenzial: "Potenzialausgleichsmessung: Zwei- und Vierleitermessung im Vergleich – Rechenmodell, Werte sind Rechenbeispiele.",
+  pilotlinie: "Pilotlinie (HVIL) als Reihenschaltung von Kontakten mit Durchgangsprüfung – schematisch."
 };
 
 /** Signalfall (Sensoren, PWM): Messbild deuten, Befund wählen */
 function seiteSignalFall(t, f) {
   setzeTitel("Fall: " + f.titel);
   app.innerHTML = "<nav class='brot'><a href='#/'>Themen</a> › <a href='#/thema/" + t.id + "/training'>" + esc(t.titel) + "</a> › Fall</nav>" +
-    "<h2>Trainingsfall: " + esc(f.titel) + "</h2><p class='symptom'><b>Befund:</b> " + esc(f.symptom) + "</p><div class='labor-host'></div>" +
+    "<h2>Trainingsfall: " + esc(f.titel) + "</h2>" + (t.gebiet === "Hochvolt" ? hvHinweisHTML() : "") + "<p class='symptom'><b>Befund:</b> " + esc(f.symptom) + "</p><div class='labor-host'></div>" +
     "<div class='antwort'><label class='feld'>Deine Diagnose <select id='antwort'><option value=''>– wählen –</option>" +
     f.antworten.map(function (a) { return "<option value='" + esc(a.id) + "'>" + esc(a.text) + "</option>"; }).join("") +
     "</select></label><button type='button' class='btn' id='pruefen'>Antwort prüfen</button></div><div id='rueck' aria-live='polite'></div>";
@@ -3625,7 +4176,7 @@ function seiteStart() {
     "<p>Jedes Thema erklärt <b>Funktion</b>, <b>Aufbau</b> und typische <b>Fehler</b>. Im <b>Schaltungslabor</b> rechnet die App Spannungen und Ströme aus der Schaltung, zeigt den Stromfluss und lässt dich mit dem virtuellen Multimeter messen. In den <b>Trainingsfällen</b> ist ein Fehler versteckt – finde ihn durch Messen.</p>" +
     "<button type='button' class='btn' id="+"'btnInstall' hidden>App installieren</button></section>";
   Object.keys(gebiete).forEach(function (g) {
-    h += "<h3>" + esc(g) + "</h3><ul class='karten'>";
+    h += "<h3>" + esc(g) + "</h3>" + (g === "Hochvolt" ? hvHinweisHTML() : "") + "<ul class='karten'>";
     gebiete[g].forEach(function (t) {
       var gel = (P.themen[t.id] || { gelesen: [] }).gelesen.length;
       var fa = faelleVon(t), gel2 = fa.filter(function (f) { return P.faelle[f.id] && P.faelle[f.id].richtig > 0; }).length;
@@ -3646,7 +4197,7 @@ function seiteThema(id, teil) {
   teil = teil || "funktion";
   setzeTitel(t.titel);
   var net = t.netz ? K.NETZE[t.netz] : null;
-  var h = "<nav class='brot'><a href='#/'>Themen</a> › " + esc(t.titel) + "</nav><h2>" + esc(t.titel) + "</h2>" +
+  var h = "<nav class='brot'><a href='#/'>Themen</a> › " + esc(t.titel) + "</nav><h2>" + esc(t.titel) + "</h2>" + (t.gebiet === "Hochvolt" ? hvHinweisHTML() : "") +
     "<div class='tabs' role='tablist'>" + TEILE.map(function (x) {
       return "<a role='tab' href='#/thema/" + t.id + "/" + x[0] + "' aria-selected='" + (x[0] === teil) + "'>" + x[1] + "</a>";
     }).join("") + "</div><div class='tabinhalt'></div>";

@@ -26,12 +26,19 @@ Cloudflare Pages ausgeliefert. Die Oberfläche ist deutsch.
 | Bussysteme | LIN-Bus | Kopf (Break, Sync, PID) und Antwort (Daten, Prüfsumme) als Pegelverlauf, Fehler einbaubar; eigene Oszi-Referenzbilder | 4 |
 | Bussysteme | FlexRay | Kommunikationszyklus mit statischem und dynamischem Segment (Minislots), Symbolfenster, NIT; Pegel BP/BM | 2 |
 | Bussysteme | CAN FD, CAN XL und Automotive Ethernet | DLC-Codierung, Nutzdaten und Datenraten im Vergleich, Topologie Punkt-zu-Punkt / Multidrop | 3 |
+| Hochvolt | Freischalten | geführte Schrittfolge nach den Sicherheitsregeln mit Fehlgriffen und Erklärung | 3 |
+| Hochvolt | Isolationsmessung | Isolationswiderstand am HV-Verteiler, Fehlersuche durch Abstecken an Komponente oder Verteiler | 3 |
+| Hochvolt | Potenzialausgleich | Zwei- und Vierleitermessung (Kelvin) an den HV-Gehäusen, Grenzwert 0,1 Ω bei 0,2 A | 3 |
+| Hochvolt | Pilotlinie (HVIL) | Schleife durch Stecker und Deckel, Freigabe ja/nein, Durchgangsprüfung zwischen Messpunkten | 3 |
+
+Jede Hochvolt-Seite (Thema, Fall, Startseite) zeigt oben den Sicherheitshinweis: „Die App ersetzt keine HV-Ausbildung.
+Arbeiten nur mit Qualifikation und nach Herstellervorgabe.“
 
 ## Dateien
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor-, PWM- und Busmodelle (ohne DOM), `<script id="ui">` die Oberfläche |
+| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor-, PWM-, Bus- und Hochvoltmodelle (ohne DOM), `<script id="ui">` die Oberfläche |
 | `manifest.webmanifest` | PWA-Manifest |
 | `sw.js` | Service Worker: Precache; Navigation network-first, alles andere cache-first; Update erst nach Bestätigung durch den Nutzer |
 | `icons/` | SVG-Quellen sowie PNGs (192, 512, maskable, apple-touch) |
@@ -128,6 +135,26 @@ Alle Zahlen dieser Modelle sind Rechenbeispiele. Belegte Fachaussagen stehen in 
   die nicht mehr hineinpasst, wartet auf den nächsten Zyklus.
 - **Eigene Oszi-Bilder**: Sie werden in IndexedDB gespeichert, nur auf dem Gerät und nicht im JSON-Export.
 
+## Hochvolt-Modelle Paket 5 (Rechenbeispiele, schematisch)
+
+Grenzwerte stammen aus `FACTS.hv` (UN R100: 100 Ω/V bzw. 500 Ω/V, Potenzialausgleich < 0,1 Ω bei ≥ 0,2 A). Alle
+Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
+
+- **Isolation**: Beispielarchitektur mit fünf Zweigen (Pulswechselrichter mit E-Maschine, DC/DC-Wandler, Klimakompressor,
+  PTC-Heizer, Bordladegerät). Jeder Zweig besteht aus Leitung (500 MΩ) und Komponente (100 MΩ), dazu kommt der Verteiler (1 GΩ),
+  alle parallel. Intakt ergibt das 16,39 MΩ. Ein Fehler (30 kΩ) liegt unter dem Mindestwert von 40 kΩ (400 V × 100 Ω/V,
+  Nennspannung als Rechenbeispiel). Absteckbar ist an der Komponente (Leitung bleibt) oder am Verteiler. Beide HV-Pole sind zusammengefasst.
+- **Potenzialausgleich**: Gehäusewiderstände 12–31 mΩ, Fehler 350 mΩ. Die Zweileitermessung addiert 120 mΩ Messleitungen,
+  die Vierleitermessung nicht. Angezeigt wird zusätzlich U = I · R bei 0,2 A.
+- **Pilotlinie**: Reihenschaltung von sechs Kontakten mit den Messpunkten P0–P6. Durchgang besteht nur, wenn zwischen
+  zwei Punkten kein Kontakt offen ist. Die Reaktion des Fahrzeugs ist herstellerabhängig.
+- **Freischalten**: Die Schritte tragen Vorbedingungen (`nach`) statt einer starren Reihenfolge. Sichern und Wartezeit dürfen in
+  beliebiger Folge kommen; „Spannungsfreiheit feststellen“ muss unmittelbar auf den Prüfertest folgen und der zweite Test
+  unmittelbar auf die Messung. Drei typische Fehlgriffe werden mit Begründung abgelehnt: berührungsloser Prüfer,
+  HV-Batterie kurzschließen und erden, Isolationsmessung vor dem Freischalten.
+- Nicht belegt und deshalb nur als herstellerabhängig geführt: Wartezeit nach dem Freischalten, Messstellen, Prüfspannung
+  der Isolationsmessung, Ansprechwert des Isolationswächters, Reaktion bei unterbrochener Pilotlinie.
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
@@ -138,14 +165,18 @@ Alle Zahlen dieser Modelle sind Rechenbeispiele. Belegte Fachaussagen stehen in 
       induktiv, Lambdasonde), Aktoren mit PWM, Lade- und Startsystem; neue Fehlerart Kurzschluss
 - [x] **Paket 4** Bussysteme: CAN-Botschaft Bit für Bit mit Arbitrierung zweier Sender, LIN-Kopf und Antwort,
       FlexRay-Zeitschlitze, Modul CAN FD / CAN XL / Automotive Ethernet, Upload eigener Oszi-Referenzbilder
-- [ ] Paket 5–6 sowie die Übernahme der bestehenden Module und der 14 Trainingsfälle aus der bisherigen
+- [x] **Paket 5** Hochvolt: Isolationsmessung mit Fehlersuche durch Abstecken, Potenzialausgleichsmessung (Zwei-/Vierleiter),
+      Pilotlinie als eigene Animation mit Durchgangsprüfung, Freischalten als geführte Schrittfolge; Sicherheitshinweis oben
+      auf jeder HV-Seite
+- [ ] Paket 6 sowie die Übernahme der bestehenden Module und der 14 Trainingsfälle aus der bisherigen
       Trainer-`index.html`; diese Datei lag noch nicht vor
 
 ## Offene Punkte (TODO-PRUEFEN)
 
 - CAN-High/CAN-Low gegen Masse: als „typisch, am Fahrzeug messen“ markiert. Eigene Oszi-Bilder lassen sich seit Paket 4
   im CAN- und LIN-Thema als Referenz speichern.
-- OVE R 19:2024: Wortlaut von HV-1, HV-A und HV-3 aus dem Originaltext übernehmen.
+- OVE R 19:2024: Wortlaut von HV-1, HV-A und HV-3 aus dem Originaltext übernehmen. Die Stufen stehen im Thema
+  „Hochvolt: Freischalten“ (Aufbau) mit sichtbarem TODO-PRÜFEN.
 - Reihenfolge der HV-Schütze und Vorladeschwellen: herstellerabhängig.
 - Generator: Grenzwert der Restwelligkeit herstellerabhängig.
 

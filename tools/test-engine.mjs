@@ -655,3 +655,90 @@ test("Bus-Fälle passen zu den Modellen", () => {
   assert.equal(SF.busvergleich.find(f => f.id === "bv-1").loesung, String(K.canFdBytes(13)));
   assert.equal(SF.busvergleich.find(f => f.id === "bv-2").loesung, String(K.canKlassikBytes(13)));
 });
+
+/* ---------------- Hochvolt (Paket 5) ---------------- */
+test("HV: Mindest-Isolationswiderstand nach UN R100 (Rechenbeispiel)", () => {
+  assert.equal(K.FACTS.hv.isoDc.v, 100); assert.equal(K.FACTS.hv.isoAc.v, 500);
+  assert.equal(K.hvIsoMin(400), 40000, "400 V × 100 Ω/V = 40 kΩ");
+  assert.equal(K.hvIsoMin(800, K.FACTS.hv.isoAc.v), 400000, "800 V × 500 Ω/V = 400 kΩ");
+});
+test("HV: Isolationswiderstand als Parallelschaltung, Fehlersuche durch Abstecken", () => {
+  const M = K.HV_MODELL, n = K.HV_ZWEIGE.length;
+  nah(K.parallelR([100, 100]), 50); nah(K.parallelR([1e6, 1e6, 1e6, 1e6]), 250e3);
+  const gesund = 1 / (1 / M.rIsoVerteiler + n / M.rIsoLeitung + n / M.rIsoKomponente);
+  nah(K.hvIsolation({}, null), gesund, 1e-9, "intakte Anlage");
+  assert.ok(K.hvIsolation({}, null) > 100 * K.hvIsoMin(M.Unenn), "intakt weit über dem Mindestwert");
+  const f = { zweig: "ptc", teil: "komponente" };
+  const mitFehler = K.hvIsolation({}, f);
+  assert.ok(mitFehler < M.rIsoFehler && mitFehler < K.hvIsoMin(M.Unenn), "Fehler bestimmt den Gesamtwert und liegt unter dem Mindestwert");
+  for (const z of K.HV_ZWEIGE) {
+    const ab = K.hvIsolation({ [z.id]: 1 }, f);
+    if (z.id === "ptc") assert.ok(ab > 1e6, "Abstecken der fehlerhaften Komponente beseitigt den Fehler");
+    else assert.ok(ab < K.hvIsoMin(M.Unenn), `Abstecken von ${z.id} ändert nichts`);
+  }
+  const fl = { zweig: "klima", teil: "leitung" };
+  assert.ok(K.hvIsolation({ klima: 1 }, fl) < K.hvIsoMin(M.Unenn), "Leitungsfehler bleibt beim Abstecken an der Komponente");
+  assert.ok(K.hvIsolation({ klima: 2 }, fl) > 1e6, "Trennen am Verteiler beseitigt den Leitungsfehler");
+  const alleAb = Object.fromEntries(K.HV_ZWEIGE.map(z => [z.id, 2]));
+  nah(K.hvIsolation(alleAb, fl), M.rIsoVerteiler, 1e-9, "nur noch der Verteiler");
+});
+test("HV: Potenzialausgleich gegen 0,1 Ω bei 0,2 A, Zwei- und Vierleitermessung", () => {
+  assert.equal(K.FACTS.hv.paMax.v, 0.1); assert.equal(K.FACTS.hv.paStrom.v, 0.2);
+  for (const p of K.HV_ZWEIGE.concat(K.HV_PA_EXTRA)) {
+    const r = K.hvPotenzial(p.id, null, true);
+    assert.ok(r.ok && r.anzeige === p.pa, `${p.id} intakt mit Vierleitermessung`);
+    nah(r.U, 0.2 * p.pa, 1e-9, "U = I · R");
+    nah(K.hvPotenzial(p.id, null, false).anzeige, p.pa + K.HV_MODELL.rMessleitungen, 1e-9, "Zweileiter misst Leitungen mit");
+    assert.equal(K.hvPotenzial(p.id, p.id, true).ok, false, `${p.id} mit Fehler fällt durch`);
+  }
+  assert.throws(() => K.hvPotenzial("xyz", null, true));
+});
+test("HV: Pilotlinie als Reihenschaltung, Durchgangsprüfung zwischen Knoten", () => {
+  const n = K.HVIL_KETTE.length;
+  assert.equal(K.hvilZustand({}).geschlossen, true);
+  gleich(K.hvilZustand({ klima: true, service: true }).offen, ["service", "klima"]);
+  const i = K.HVIL_KETTE.findIndex(e => e.id === "klima");
+  assert.equal(K.hvilDurchgang(0, n, { klima: true }), false);
+  assert.equal(K.hvilDurchgang(i, i + 1, { klima: true }), false, "direkt über dem Fehler");
+  assert.equal(K.hvilDurchgang(0, i, { klima: true }), true, "vor dem Fehler");
+  assert.equal(K.hvilDurchgang(n, i + 1, { klima: true }), true, "nach dem Fehler, Richtung egal");
+  assert.equal(K.hvilDurchgang(2, 2, { klima: true }), true);
+  assert.throws(() => K.hvilDurchgang(-1, 3, {}));
+});
+test("HV: Freischalten – Reihenfolge und Fehlgriffe", () => {
+  const S = K.FREISCHALT_SCHRITTE.map(s => s.id);
+  let bisher = [];
+  // Jede gültige Reihenfolge muss sich vollständig abarbeiten lassen
+  for (const id of S) { assert.ok(K.freischaltPruefe(bisher, id).ok, `${id} nach ${bisher.join(",")}`); bisher.push(id); }
+  gleich(K.freischaltNaechste([]), ["vorbereiten"]);
+  gleich(K.freischaltNaechste(["vorbereiten", "freischalten"]), ["sichern", "warten"], "Sichern und Warten in beliebiger Reihenfolge");
+  assert.ok(K.freischaltPruefe(["vorbereiten", "freischalten", "warten", "sichern"], "testVor").ok);
+  assert.equal(K.freischaltPruefe(["vorbereiten"], "messen").ok, false, "Messen vor dem Freischalten");
+  assert.equal(K.freischaltPruefe(["vorbereiten", "freischalten", "sichern"], "testVor").ok, false, "Wartezeit fehlt");
+  for (const f of K.FREISCHALT_FALSCH) assert.equal(K.freischaltPruefe([], f.id).ok, false, f.id);
+  assert.equal(K.freischaltPruefe(["vorbereiten"], "vorbereiten").ok, false, "doppelt");
+  // Regelnummern in aufsteigender Folge 1 → 2 → 3 → 5
+  const regeln = K.FREISCHALT_SCHRITTE.map(s => s.regel).filter(r => r);
+  gleich(regeln, [...regeln].sort((a, b) => a - b));
+  for (const s of K.FREISCHALT_SCHRITTE.concat(K.FREISCHALT_FALSCH)) assert.ok(K.fact(s.fakt), `${s.id}: Fakt ${s.fakt}`);
+});
+test("HV-Fälle passen zu den Modellen", () => {
+  const SF = K.SIGNAL_FAELLE, M = K.HV_MODELL, min = K.hvIsoMin(M.Unenn);
+  for (const f of SF["hv-isolation"]) {
+    if (!f.fehler) { assert.equal(f.loesung, "ok"); assert.ok(K.hvIsolation({}, null) > min); continue; }
+    assert.equal(f.loesung, f.fehler.teil === "leitung" ? "leitung" : f.fehler.zweig, f.id);
+    assert.ok(K.hvIsolation({}, f.fehler) < min, f.id + " unter Mindestwert");
+  }
+  for (const f of SF["hv-potenzial"]) {
+    const alle = K.HV_ZWEIGE.concat(K.HV_PA_EXTRA);
+    if (f.setup.punkt) { assert.equal(K.hvPotenzial(f.setup.punkt, f.fehler, f.setup.vierleiter).ok, false, f.id); assert.equal(K.hvPotenzial(f.setup.punkt, f.fehler, true).ok, true); continue; }
+    const durch = alle.filter(p => !K.hvPotenzial(p.id, f.fehler, true).ok).map(p => p.id);
+    gleich(durch, f.fehler ? [f.fehler] : [], f.id);
+    assert.equal(f.loesung, f.fehler || "ok");
+  }
+  for (const f of SF["hv-pilotlinie"].filter(x => !x.setup.ohneLabor)) {
+    assert.equal(f.loesung, f.fehler); assert.equal(K.hvilZustand({ [f.fehler]: true }).geschlossen, false);
+  }
+  for (const t of ["hv-freischalten", "hv-isolation", "hv-potenzial", "hv-pilotlinie"])
+    for (const f of SF[t]) assert.ok(f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung in Antworten");
+});

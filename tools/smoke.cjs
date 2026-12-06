@@ -221,6 +221,62 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/Richtig/.test(await txt("#rueck")), "Fall bv-1 (ohne Labor) gelöst");
     await shot("bus.png");
 
+    // Paket 5: Hochvolt
+    const HVH = "Die App ersetzt keine HV-Ausbildung. Arbeiten nur mit Qualifikation und nach Herstellervorgabe.";
+    for (const id of ["hv-freischalten", "hv-isolation", "hv-potenzial", "hv-pilotlinie"]) {
+      for (const teil of ["funktion", "aufbau", "fehler", "animation", "training"]) {
+        await p.goto(base + "index.html#/thema/" + id + "/" + teil); await p.waitForSelector(".tabinhalt");
+        const t = await txt("main");
+        if (!t.includes(HVH) || t.indexOf(HVH) > t.indexOf(await txt("h2")) + 200) fehler.push("HV-Hinweis fehlt oben: " + id + "/" + teil);
+      }
+    }
+    pruefe(!fehler.some(f => f.startsWith("HV-Hinweis")), "HV-Sicherheitshinweis auf allen 20 HV-Seiten oben sichtbar");
+    await p.goto(base + "index.html#/thema/hv-freischalten/aufbau"); await p.waitForSelector(".tabinhalt");
+    pruefe((await p.$$(".tabinhalt .st-TODO-PRUEFEN")).length === 3, "OVE R 19: HV-1, HV-A, HV-3 als TODO-PRÜFEN gekennzeichnet");
+    await p.goto(base + "index.html#/thema/hv-freischalten/animation"); await p.waitForSelector(".fs-opt");
+    await p.click("[data-schritt='beruehrungslos']");
+    pruefe(/berührungslose Prüfer sind zum Nachweis/i.test(await txt(".fs-meldung")), "Freischalten: berührungsloser Prüfer wird abgelehnt");
+    for (const id of ["vorbereiten", "freischalten", "warten", "sichern", "testVor", "messen", "testNach", "abdecken"]) await p.click("[data-schritt='" + id + "']");
+    pruefe(/Fertig\. .* 1 Fehlgriff/.test(await txt(".fs-meldung")), "Freischalten vollständig, 1 Fehlgriff gezählt");
+    await shot("hv-freischalten.png");
+    await p.goto(base + "index.html#/thema/hv-isolation/animation"); await p.waitForSelector(".iso-wert");
+    pruefe(/16,39 MΩ über dem Mindestwert/.test(await txt(".iso-wert")) && /40,00 kΩ/.test(await txt(".iso-wert")), "Isolation intakt 16,39 MΩ, Mindestwert 40 kΩ (Rechenbeispiel)");
+    await p.selectOption("[data-iso='fehler']", "ptc:komponente");
+    pruefe(/29,95 kΩ unter dem Mindestwert/.test(await txt(".iso-wert")), "PTC-Fehler: 29,95 kΩ unter Mindestwert");
+    await p.selectOption("[data-zweig='ptc']", "1");
+    pruefe(/19,61 MΩ/.test(await txt(".iso-wert")) && (await p.$$(".iso-log li")).length === 2, "PTC abgesteckt: 19,61 MΩ, Protokoll");
+    await shot("hv-isolation.png");
+    await p.goto(base + "index.html#/fall/iso-2"); await p.waitForSelector(".iso-wert");
+    pruefe((await p.$$(".iso-fehler, .iso-fehler-box")).length === 0, "Isolationsfall: Fehlerort verdeckt");
+    await p.selectOption("[data-zweig='klima']", "1");
+    pruefe(/unter dem Mindestwert/.test(await txt(".iso-wert")), "iso-2: Abstecken an der Komponente hilft nicht");
+    await p.selectOption("[data-zweig='klima']", "2");
+    pruefe(/über dem Mindestwert/.test(await txt(".iso-wert")), "iso-2: Trennen am Verteiler beseitigt den Fehler");
+    await p.selectOption("#antwort", "leitung"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && (await p.$$(".iso-fehler")).length === 1, "Fall iso-2 gelöst, Leitung aufgedeckt");
+    await p.goto(base + "index.html#/thema/hv-potenzial/animation"); await p.waitForSelector(".pa-schema");
+    await p.selectOption("[data-pa='punkt']", "klima"); await p.click("[data-verf='2']"); await p.click("[data-pa='messen']");
+    await p.click("[data-verf='4']"); await p.click("[data-pa='messen']");
+    const pa = await txt(".pa-log");
+    pruefe(/144 mΩ28,8 mV bei 0,2 Aüber Grenzwert.*24 mΩ4,8 mV bei 0,2 Aunter Grenzwert/.test(pa), "Potenzialausgleich: Zweileiter 144 mΩ, Vierleiter 24 mΩ / 4,8 mV");
+    await shot("hv-potenzial.png");
+    await p.goto(base + "index.html#/thema/hv-pilotlinie/animation"); await p.waitForSelector(".hvil-schema");
+    pruefe(/geschlossen/.test(await txt(".hvil-status")) && (await p.$$(".hvil-fluss")).length > 0, "Pilotlinie geschlossen, Fluss animiert");
+    await p.click("[data-el='klima']");
+    pruefe(/unterbrochen \(HV-Stecker Klimakompressor\)/.test(await txt(".hvil-status")) && (await p.$$(".hvil-fluss")).length === 0, "Klimakompressor offen: Pilotlinie unterbrochen");
+    await p.selectOption("[data-hv='a']", "0"); await p.selectOption("[data-hv='b']", "3"); await p.click("[data-hv='pruefen']");
+    await p.selectOption("[data-hv='a']", "3"); await p.selectOption("[data-hv='b']", "4"); await p.click("[data-hv='pruefen']");
+    pruefe(/P0 – P3: Durchgang.*P3 – P4: kein Durchgang/.test(await txt(".hvil-log")), "Durchgangsprüfung grenzt den offenen Stecker ein");
+    await shot("hv-pilotlinie.png");
+    await p.goto(base + "index.html#/fall/hvil-1"); await p.waitForSelector(".hvil-schema");
+    pruefe((await p.$$(".hvil-el.offen")).length === 0 && !/Klimakompressor\)/.test(await txt(".hvil-status")), "Pilotlinienfall: Fehlerort verdeckt");
+    await p.selectOption("#antwort", "klima"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && (await p.$$(".hvil-el.offen")).length === 1, "Fall hvil-1 gelöst, Stecker aufgedeckt");
+    await p.goto(base + "index.html#/fall/hv-1"); await p.waitForSelector("#antwort");
+    pruefe((await txt("main")).includes(HVH), "HV-Hinweis auch auf der Fallseite");
+    await p.selectOption("#antwort", "offen"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")), "Fall hv-1 (ohne Labor) gelöst");
+
     await p.goto(base + "index.html#/fall/gsk-1"); await p.waitForSelector(".lab-svg .el");
     pruefe((await p.$$(".fehler-mark")).length === 0, "Fehler im Trainingsfall verdeckt");
     await p.selectOption("#antwort", "L2"); await p.click("#pruefen");

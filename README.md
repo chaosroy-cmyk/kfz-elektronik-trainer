@@ -258,6 +258,14 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   zeigt das Labor „kein definierter Wert“ statt einer erfundenen Zahl. Wann Pin 10 geschaltet ist, legt der Hersteller fest.
 - **Verständnisfragen**: Fälle mit Antwortliste lassen sich jetzt auch an Netz- und Generatorthemen hängen (`VERSTAENDNIS`).
 
+## Ausbau dünner Themen
+
+- Jedes Thema hat jetzt mindestens 7 Fälle (vorher teils nur 1–4), zusammen 254. Neu sind 92 Verständnis-, Mess- und
+  Rechenfragen und 19 Netzfälle für Grundlagen, Bordnetz, Lade- und Startsystem, Sensoren/PWM, Bussysteme und Hochvolt.
+- Jeder neue Fall nennt im Quelltext seinen Beleg (FACTS-Eintrag, Rechenmodell oder reine Rechnung). Zahlen ohne FACTS-Eintrag
+  sind als Rechenbeispiel gekennzeichnet. Jede Messaussage der Netzfälle ist mit dem Rechenmodell nachgerechnet.
+- Der Rauchtest prüft, dass kein Thema unter 6 Fälle fällt.
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
@@ -276,6 +284,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - [x] **Paket 8** Grundlagen: Kondensator, Spule, Transistor/MOSFET, LED/Z-Diode, Oszilloskop-Grundlagen, Rechentraining
 - [x] **Paket 9** Beleuchtung und Signale: Schaltplan lesen am Beispiel Beleuchtung, Blinker, Scheinwerfereinstellung und
       Leuchtweite, Anhängersteckdose; Verständnisfragen auch für Netzthemen
+- [x] **Ausbau dünner Themen** auf mindestens 6 Fälle je Thema (Verständnis, Messstrategie, Rechnen)
 - [x] **Paket M0** Umbau zur Meister-App: Gliederung nach den 8 Qualifikationsbereichen, Seite „Meister“ mit Modulen,
       Anrechnung und Notenrechner nach § 19
 - [ ] **Pakete 10–13 und M1–M8** Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)

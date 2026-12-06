@@ -502,6 +502,10 @@ server.listen(0, "127.0.0.1", async () => {
     }
     await p.goto(base + "index.html#/thema/beleuchtung/training"); await p.waitForSelector(".karten");
     pruefe((await p.$$(".tabinhalt .karte")).length === 13, "Beleuchtung: 7 Messfälle und 6 Verständnisfragen");
+    const duenn = await p.evaluate(() => { const T = window.TRAINER; return T.THEMEN.filter(t => T.faelleVon(t).length < 6).map(t => t.id + ":" + T.faelleVon(t).length); });
+    pruefe(duenn.length === 0, "Jedes Thema hat mindestens 6 Fälle" + (duenn.length ? " (zu wenig: " + duenn.join(", ") + ")" : ""));
+    await p.goto(base + "index.html#/thema/klemmen/training"); await p.waitForSelector(".karten");
+    pruefe((await p.$$(".tabinhalt .karte")).length === 8, "Klemmen: 4 Messfälle und 4 Verständnisfragen");
     await p.goto(base + "index.html#/thema/beleuchtung/animation"); await p.waitForSelector("main .labor svg");
     pruefe(/Lichtschalter/.test(await txt("main")) && /Lenkstockschalter/.test(await txt("main")), "Beleuchtung: Labor mit Licht- und Lenkstockschalter");
     await shot("beleuchtung.png");

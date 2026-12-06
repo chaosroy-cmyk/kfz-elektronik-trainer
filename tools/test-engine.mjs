@@ -1156,8 +1156,11 @@ test("Verständnisfragen und alle Fälle: Format, Lösung, eindeutige IDs", () =
   Object.values(K.NETZE).forEach(n => (n.faelle || []).forEach(f => add(f.id)));
   Object.values(K.SIGNAL_FAELLE).flat().forEach(f => add(f.id));
   K.GEN_FAELLE.forEach(f => add(f.id));
+  // Schlüssel von VERSTAENDNIS sind Thema-IDs aus THEMEN (UI-Skript); hier aus dem Quelltext gelesen.
+  const themaIds = new Set([...html.slice(html.indexOf("var THEMEN = [")).matchAll(/\n  \{\n    id: "([a-z0-9-]+)"/g)].map(m => m[1]));
+  assert.ok(themaIds.size > 30, "THEMEN nicht gefunden");
   for (const [thema, liste] of Object.entries(K.VERSTAENDNIS)) {
-    assert.ok(K.NETZE[thema] || K.SIGNAL_FAELLE[thema] || thema === "generator", "Thema unbekannt: " + thema);
+    assert.ok(themaIds.has(thema), "Thema unbekannt: " + thema);
     for (const f of liste) {
       add(f.id);
       assert.ok(f.setup.ohneLabor && f.fehler === null, f.id + ": ohne Labor");

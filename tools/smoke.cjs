@@ -505,11 +505,11 @@ server.listen(0, "127.0.0.1", async () => {
       pruefe(!/undefined|NaN/.test(await txt("main")), "Paket 9: " + id + "/" + teil + " ohne undefined/NaN");
     }
     await p.goto(base + "index.html#/thema/beleuchtung/training"); await p.waitForSelector(".karten");
-    pruefe((await p.$$(".tabinhalt .karte")).length === 13, "Beleuchtung: 7 Messfälle und 6 Verständnisfragen");
+    pruefe((await p.$$(".tabinhalt .karte")).length === 17, "Beleuchtung: 7 Messfälle, 6 Verständnisfragen, 4 Praxisaufgaben");
     const duenn = await p.evaluate(() => { const T = window.TRAINER; return T.THEMEN.filter(t => T.faelleVon(t).length < 6).map(t => t.id + ":" + T.faelleVon(t).length); });
     pruefe(duenn.length === 0, "Jedes Thema hat mindestens 6 Fälle" + (duenn.length ? " (zu wenig: " + duenn.join(", ") + ")" : ""));
     await p.goto(base + "index.html#/thema/klemmen/training"); await p.waitForSelector(".karten");
-    pruefe((await p.$$(".tabinhalt .karte")).length === 8, "Klemmen: 4 Messfälle und 4 Verständnisfragen");
+    pruefe((await p.$$(".tabinhalt .karte")).length === 9, "Klemmen: 4 Messfälle, 4 Verständnisfragen, 1 Schaltplanaufgabe");
     {
       const vs = p.viewportSize(); await p.setViewportSize({ width: 390, height: 844 });
       await p.goto(base + "index.html#/fall/sen-v3"); await p.waitForSelector("#antwort input");
@@ -519,6 +519,62 @@ server.listen(0, "127.0.0.1", async () => {
       for (let i = 0; i < 6; i++) { await p.goto(base + "index.html#/fall/sen-v3?r=" + i); await p.waitForSelector("#antwort input"); reihen.add((await p.$$eval("#antwort input", e => e.map(x => x.value))).join()); }
       pruefe(reihen.size > 1, "Antwortreihenfolge wird gemischt");
       await p.setViewportSize(vs);
+    }
+    // Paket 10: freie Zahleneingabe, Reihenfolge, Messgerät anschließen, Messprotokoll, Schaltplan lesen, Rückmeldung je Antwort.
+    // Eigener Browser-Kontext: die absichtlich falschen Antworten sollen die Lernkartei der späteren Prüfungen nicht verändern.
+    {
+      const ctx10 = await browser.newContext({ viewport: { width: 400, height: 860 } });
+      const p = await ctx10.newPage();
+      p.on("pageerror", e => fehler.push("Laufzeitfehler: " + e.message));
+      p.on("console", m => { if (m.type() === "error") fehler.push("Konsole: " + m.text()); });
+      const txt = async sel => (await p.textContent(sel)).replace(/\u00a0/g, " ");
+      const waehle = async v => p.check("#antwort input[value='" + v + "']");
+      await p.goto(base + "index.html", { waitUntil: "networkidle" });
+      await p.goto(base + "index.html#/fall/sw-7"); await p.waitForSelector("#zahlWert");
+      pruefe(!(await p.$("#antwort input[type=radio]")) && /A/.test(await txt(".zahl-einheit")), "Rechenfall: Eingabefeld statt Auswahl");
+      await p.fill("#zahlWert", "4,17"); await p.click("#pruefen");
+      pruefe(/Nicht ganz/.test(await txt("#rueck")) && /Typischer Fehler/.test(await txt("#rueck")) && /13,2/.test(await txt("#rueck")), "Rechenfall: Fehlbild erkannt und erklärt");
+      await p.goto(base + "index.html#/fall/sw-7?n=2"); await p.waitForSelector("#zahlWert");
+      await p.fill("#zahlWert", "4,6"); await p.press("#zahlWert", "Enter");
+      pruefe(/Richtig/.test(await txt("#rueck")), "Rechenfall: 4,6 A richtig (Eingabetaste)");
+      await p.goto(base + "index.html#/fall/sw-7?n=3"); await p.waitForSelector("#zahlWert");
+      await p.fill("#zahlWert", "vier"); await p.click("#pruefen");
+      pruefe((await txt("#rueck")) === "", "Rechenfall: ungültige Eingabe wird nicht gewertet");
+
+      await p.goto(base + "index.html#/fall/gsk-s1"); await p.waitForSelector(".reihe li");
+      pruefe(!!(await p.$(".labor-host .lab-svg")) && !(await p.isVisible(".labor-host [data-modus=messen]")), "Schaltplan lesen: Plan ohne Messgerät");
+      const soll = ["f1", "s1", "l1", "h1", "l2", "l3"];
+      for (let i = 0; i < soll.length; i++) {   // mit den Pfeilen sortieren
+        for (let n = 0; n < soll.length; n++) {   // begrenzt: bewegt der Knopf nichts, schlägt die Prüfung unten fehl statt zu hängen
+          const ids = await p.$$eval(".reihe li", e => e.map(x => x.dataset.id)), j = ids.indexOf(soll[i]);
+          if (j === i) break;
+          await p.click(".reihe li[data-id=" + soll[i] + "] [data-schieb='-1']");
+        }
+      }
+      await p.click("#pruefen");
+      pruefe(/Richtig/.test(await txt("#rueck")), "Reihenfolge: mit Pfeilen sortiert und richtig gewertet");
+
+      await p.goto(base + "index.html#/fall/gsk-a2"); await p.waitForSelector("main .labor svg");
+      await p.click("#pruefen");
+      pruefe((await txt("#rueck")) === "", "Messgerät anschließen: ohne Messstelle keine Wertung");
+      await p.click("[data-modus=messen]"); await p.selectOption("[data-wahl=rot]", "N2"); await p.selectOption("[data-wahl=schwarz]", "M");
+      await p.click("#pruefen");
+      pruefe(/Nicht ganz/.test(await txt("#rueck")) && /N2 \(rot\)/.test(await txt("#rueck")), "Messgerät anschließen: falsche Messstelle erkannt");
+      await p.goto(base + "index.html#/fall/gsk-a2?n=2"); await p.waitForSelector("main .labor svg");
+      await p.click("[data-modus=messen]"); await p.selectOption("[data-wahl=rot]", "N3"); await p.selectOption("[data-wahl=schwarz]", "N2");
+      await p.click("#pruefen");
+      pruefe(/Richtig/.test(await txt("#rueck")), "Messgerät anschließen: Spannungsfall über L1 richtig");
+
+      await p.goto(base + "index.html#/fall/gsk-p1"); await p.waitForSelector(".protokoll");
+      const prot = await txt(".protokoll");
+      pruefe(/1,6\d\d V/.test(prot) && !/undefined|NaN/.test(prot), "Messprotokoll mit Werten aus dem Modell (" + prot.replace(/\s+/g, " ").slice(0, 90) + ")");
+      await waehle("masse"); await p.click("#pruefen");
+      pruefe(/Deine Antwort/.test(await txt("#rueck")) && /Millivolt/.test(await txt("#rueck")), "Rückmeldung zur gewählten falschen Antwort");
+      await p.goto(base + "index.html#/fall/gsk-v2"); await p.waitForSelector("#zahlWert");
+      pruefe(true, "Alter Auswahlfall gsk-v2 jetzt als Rechenfall");
+      await p.goto(base + "index.html#/thema/grundstromkreis/training"); await p.waitForSelector(".karten");
+      pruefe(/Grundwissen/.test(await txt(".karten")) && /Meister|Anwenden/.test(await txt(".karten")), "Fallübersicht zeigt Stufen");
+      await ctx10.close();
     }
     await p.goto(base + "index.html#/thema/beleuchtung/animation"); await p.waitForSelector("main .labor svg");
     pruefe(/Lichtschalter/.test(await txt("main")) && /Lenkstockschalter/.test(await txt("main")), "Beleuchtung: Labor mit Licht- und Lenkstockschalter");

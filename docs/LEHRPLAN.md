@@ -9,15 +9,25 @@ wie Mechanik, Fahrwerk, Werkstoffe oder Betriebswirtschaft gehören nicht zum Um
 
 | Kürzel | Dokument | Fundstelle |
 |---|---|---|
-| AO | Kraftfahrzeugtechnik-Ausbildungsordnung, BGBl. II Nr. 408/2008 (Modullehrberuf; Grundmodul, Hauptmodule PKW / NFZ / Motorrad, Spezialmodul Systemelektronik) | https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2008_II_408/BGBLA_2008_II_408.pdf |
+| AO | Kraftfahrzeugtechnik-Ausbildungsordnung, BGBl. II Nr. 408/2008 idF BGBl. II Nr. 141/2013 und Nr. 276/2020 (Modullehrberuf; Grundmodul, Hauptmodule PKW / NFZ / Motorrad, Spezialmodule Systemelektronik (S1) und Hochvolt-Antriebe (S2)); Gesetzesnummer 20006084 | https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2008_II_408/BGBLA_2008_II_408.pdf |
 | LP-B | Rahmenlehrpläne für Berufsschulen, BGBl. II Nr. 211/2016 idF BGBl. II Nr. 349/2020 | https://www.ris.bka.gv.at |
 | LP-St | Landeslehrplan Steiermark, Anlage 73, BGBl. II Nr. 296/2023 (Kompetenzbereiche, Spezialmodule „Systemelektronik oder Hochvolt-Antriebe“) | https://www.ris.bka.gv.at |
 
-**Prüfen:** Der LP-St nennt neben Systemelektronik auch das Spezialmodul **Hochvolt-Antriebe**. Es wurde 2015 als
-Ausbildungsversuch eingeführt; das ibw hat es evaluiert:
-https://ibw.at/en/resource/download/2960/ibw-bericht-evaluierungsbericht-kfz-technik-spezialm-hochvolt,pdf.
-Die AO von 2008 kennt nur Systemelektronik. Der aktuell gültige Wortlaut steht in der konsolidierten Fassung im RIS.
-Bis dahin sind die Hochvolt-Positionen unten aus dem LP-St übernommen.
+**Geprüft im RIS (06.12.2026):**
+- Das Spezialmodul **Hochvolt-Antriebe (S2)** steht regulär in der AO: § 1 Abs. 3 „1. Systemelektronik (S1) 2. Hochvolt-Antriebe (S2)“
+  (https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224159/NOR40224159.html). Eingeführt wurde es mit BGBl. II Nr. 141/2013
+  ab 1. Jänner 2015 als Ausbildungsversuch (§ 1 Abs. 3a, befristet bis 30. Juni 2020). BGBl. II Nr. 276/2020 hat die Befristung
+  gestrichen („§ 1 Abs. 3a entfällt.“), seither ist es Regelausbildung
+  (https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2020_II_276/BGBLA_2020_II_276.html).
+- Die Berufsbildpositionen (§ 3 Abs. 3, 12 Positionen) stehen unten in der Tabelle „Hochvolt-Antriebe“
+  (https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40224160/NOR40224160.html).
+- **Neu ab 2027:** Die **Fahrzeugtechnik-Ausbildungsordnung**, BGBl. II Nr. 195/2026, richtet den Lehrberuf Fahrzeugtechnik „als
+  Schwerpunktlehrberuf mit einer Lehrzeit von vier Jahren“ ein, ohne Spezialmodule. Hochvolt ist dort Pflichtinhalt
+  (Kompetenzbereich „Umgang mit Hochvolt-Systemen“). Sie tritt mit Ausnahme der §§ 4 bis 13 mit 1. Jänner 2027 in Kraft, die §§ 4
+  bis 13 (Prüfung) mit 1. Jänner 2031. Die Kraftfahrzeugtechnik-AO tritt mit Ablauf des 31. Dezember 2026 außer Kraft, ihre
+  §§ 4 bis 15 mit Ablauf des 31. Dezember 2030; laufende Lehrverhältnisse nach Maßgabe von § 14 Abs. 7
+  (https://www.ris.bka.gv.at/Dokumente/BgblAuth/BGBLA_2026_II_195/BGBLA_2026_II_195.html).
+- Für die **Meisterprüfung** ändert das nichts: Sie richtet sich nach der Meisterprüfungsordnung (siehe MEISTERPRUEFUNG-AT.md).
 
 ## Positionen und Abdeckung
 
@@ -63,7 +73,15 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ geplant (Paket in Klammern)
 | | | Motormanagement, Fehlerspeicher | ⬜ (P10) |
 | 10 | Kundenberatung zu Bedienung und Programmierung | (nicht als Fachwissen abbildbar) | – |
 
-### Hochvolt-Antriebe (LP-St)
+### Spezialmodul Hochvolt-Antriebe (AO § 3 Abs. 3, Pos. 1–12)
+
+Berufsbildpositionen laut RIS (Kurzfassung): 1 Mess-, Steuer- und Regeltechnik · 2–4 Aufbau und Funktion von Fahrzeugen mit
+alternativen Antrieben, der Antriebe (Elektro, Hybrid, Brennstoffzelle) und ihrer Energiespeicher · 5–6 Diagnose und
+Mitarbeit bei Prüf-, Montage- und Wartungsarbeiten an alternativen Antrieben · 7 Sicherheitskonzepte (Trennung der
+Spannungsnetze, farbliche Kennzeichnung der HV-Kabel, Kennzeichnung der Komponenten, HV-Batterie, Service-Stecker) · 8 Umgang
+mit HV-Komponenten (Spannungsfreischalten, Feststellen der Spannungsfreiheit, Sichern) · 9–10 Diagnose und Mitarbeit an
+HV-Komponenten · 11 Normen und rechtliche Bestimmungen · 12 Sicherheitsvorschriften.
+
 
 | Inhalt (LP-St) | Thema in der App | Stand |
 |---|---|---|

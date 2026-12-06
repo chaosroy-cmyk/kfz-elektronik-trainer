@@ -18,6 +18,19 @@ const ctx = { globalThis: null };
 ctx.globalThis = ctx;
 vm.runInNewContext(m[1], ctx);
 const K = ctx.KERN;
+/** Zahlfall: Wert, Einheit, Toleranz; Fehlbilder außerhalb der Toleranz und mit Begründung (Paket 10) */
+function pruefeZahlFall(f) {
+  assert.ok(typeof f.wert === "number" && isFinite(f.wert) && f.wert !== 0, f.id + ": wert");
+  assert.ok(f.einheit, f.id + ": einheit"); assert.ok(!f.antworten, f.id + ": Zahlfall ohne Auswahl");
+  const tol = f.toleranz || K.RECHNEN.toleranz;
+  assert.ok(K.fallBewerten(f, String(f.wert)).ok, f.id + ": exakter Wert richtig");
+  assert.ok(f.fehlbilder && f.fehlbilder.length, f.id + ": Fehlbilder");
+  for (const b of f.fehlbilder) {
+    assert.ok(Math.abs(b.wert - f.wert) > tol * Math.abs(f.wert), f.id + ": Fehlbild " + b.wert + " in der Toleranz");
+    assert.ok(b.warum && b.warum.length > 15, f.id + ": Fehlbild ohne Begründung");
+    if (b.wert !== 0) assert.equal(K.fallBewerten(f, b.wert.toFixed(12)).fehlbild, b, f.id + ": Fehlbild " + b.wert + " wird erkannt");
+  }
+}
 const nah = (ist, soll, tol = 1e-6, msg) =>
   assert.ok(Math.abs(ist - soll) <= tol * Math.max(1, Math.abs(soll)), `${msg || ""} ist ${ist}, soll ${soll}`);
 
@@ -522,6 +535,7 @@ test("Signalfälle: Lösung unter den Antworten, eindeutige IDs, Fehler im Model
   const FEHLER_OK = { ntc: [null, "ok", "unterbrechung", "masseschluss"], induktiv: [null, "ok", "unterbrechung"], hall: [null, "ok", "versorgung"] };
   for (const [thema, liste] of Object.entries(K.SIGNAL_FAELLE)) for (const f of liste) {
     assert.ok(!ids.has(f.id), "doppelt: " + f.id); ids.add(f.id);
+    if (f.typ === "zahl") { pruefeZahlFall(f); continue; }
     assert.ok(f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung fehlt in Antworten");
     assert.equal(new Set(f.antworten.map(a => a.id)).size, f.antworten.length, f.id + ": Antwort-IDs doppelt");
     if (thema === "sensoren") assert.ok(FEHLER_OK[f.sensor].includes(f.fehler), f.id + ": Fehler " + f.fehler);
@@ -740,7 +754,7 @@ test("HV-Fälle passen zu den Modellen", () => {
     assert.equal(f.loesung, f.fehler); assert.equal(K.hvilZustand({ [f.fehler]: true }).geschlossen, false);
   }
   for (const t of ["hv-freischalten", "hv-isolation", "hv-potenzial", "hv-pilotlinie"])
-    for (const f of SF[t]) assert.ok(f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung in Antworten");
+    for (const f of SF[t]) assert.ok(f.typ === "zahl" || f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung in Antworten");
 });
 
 /* ---------------- Lernsystem (Paket 6) ---------------- */
@@ -880,7 +894,7 @@ test("Leitung: Widerstand, Spannungsfall, Tabellen, Sicherungsfarben", () => {
   assert.equal(new Set(f.map(x => x.farbe)).size, f.length);
   assert.equal(K.sicherungFarbe(15).farbe, "blau"); assert.equal(K.sicherungFarbe(10).farbe, "rot"); assert.equal(K.sicherungFarbe(12), null);
   const lt1 = K.SIGNAL_FAELLE.leitungen.find(x => x.id === "lt-1");
-  assert.equal(lt1.antworten.find(a => a.id === lt1.loesung).text, K.zahl(r.dU, 2) + " V");
+  assert.ok(K.fallBewerten(lt1, K.zahl(r.dU, 2)).ok, "lt-1: gerechneter Spannungsfall wird als richtig gewertet");
 });
 
 /* ---------------- Paket 8: Grundlagen ---------------- */
@@ -895,7 +909,7 @@ test("RC-Glied: Zeitkonstante, 63 %, 5 τ, Entladen", () => {
   nah(e.u, 12 * Math.exp(-1)); assert.ok(e.i < 0);
   nah(K.rcLaden(12, 1000, 1e-3, 0).u, 0); nah(K.rcLaden(12, 1000, 1e-3, 0).i, 0.012);
   // Fälle nachrechnen
-  nah(10000 * 100e-6 * 5, 5); assert.equal(fall8("rc-1").loesung, "5s");
+  nah(10000 * 100e-6 * 5, 5); nah(fall8("rc-1").wert, 5);
   assert.equal(K.zahl(0.63 * 12, 1), "7,6"); assert.equal(K.zahl(12 * Math.exp(-1), 1), "4,4");
   const f3 = fall8("rc-3"); nah(f3.setup.R * f3.setup.C, 0.47);
   nah(K.rcLaden(12, f3.setup.R, f3.setup.C, 0.47).u, 12 * (1 - Math.exp(-1)));
@@ -923,7 +937,7 @@ test("Transistor- und MOSFET-Schalter", () => {
   nah(m10.Id, 12 / (1.2 + 0.0022)); nah(m10.P, m10.Id ** 2 * 0.0022); assert.ok(m10.Uds < 0.03);
   assert.equal(K.transistorSchalter({ typ: "mosfet", Rlast: 1, Ugs: 3 }).zustand, "nicht modelliert");
   const b = K.basisWiderstand(5, 0.15, 100, 5); nah(b.Ib, 0.0075); nah(b.RB, 4.3 / 0.0075);
-  nah(100 * 0.01, 1); assert.equal(fall8("tr-4").loesung, "1W");
+  nah(100 * 0.01, 1); nah(fall8("tr-4").wert, 1);
 });
 test("PNP und P-Kanal-MOSFET als High-Side-Schalter", () => {
   const L = K.LASTEN, ube = K.FACTS.transistor.ube.v;
@@ -954,7 +968,7 @@ test("E12, LED-Vorwiderstand, Z-Diode", () => {
   const rot = K.FACTS.led.uf.find(x => x.id === "rot");
   const l = K.ledVorwiderstand(12, rot.v, 0.02);
   nah(l.R, 510); assert.equal(l.Rnorm, 560); nah(l.I, 10.2 / 560); assert.ok(l.I <= 0.02); nah(l.PR, l.I ** 2 * 560);
-  assert.equal(fall8("ld-1").loesung, "560");
+  assert.equal(fall8("ld-1").wert, 560);
   assert.equal(K.ledVorwiderstand(3, 3.6, 0.02).zuWenig, true);
   assert.equal(K.ledStrom(12, 2.2, 0), Infinity); assert.equal(K.ledStrom(2, 2.2, 100), 0);
   const z = K.zdiodeStab(12, 5.1, 220, Infinity);
@@ -1182,14 +1196,17 @@ test("Verständnisfragen und alle Fälle: Format, Lösung, eindeutige IDs", () =
     for (const f of liste) {
       add(f.id);
       assert.ok(f.setup.ohneLabor && f.fehler === null, f.id + ": ohne Labor");
-      assert.ok(f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung fehlt in Antworten");
-      assert.equal(new Set(f.antworten.map(a => a.id)).size, f.antworten.length, f.id);
+      if (f.typ === "zahl") pruefeZahlFall(f);
+      else {
+        assert.ok(f.antworten.some(a => a.id === f.loesung), f.id + ": Lösung fehlt in Antworten");
+        assert.equal(new Set(f.antworten.map(a => a.id)).size, f.antworten.length, f.id);
+      }
       assert.ok(f.titel && f.symptom && f.erklaerung.length > 40, f.id);
     }
   }
   for (const t of ["blinker", "scheinwerfer", "anhaenger"]) assert.ok(K.SIGNAL_FAELLE[t].length >= 6, t + ": mindestens 6 Fälle");
   // Rat (Didaktik): Die richtige Antwort darf nicht an ihrer Länge erkennbar sein.
-  const auswahl = [...Object.values(K.VERSTAENDNIS), ...Object.values(K.SIGNAL_FAELLE)].flat();
+  const auswahl = [...Object.values(K.VERSTAENDNIS), ...Object.values(K.SIGNAL_FAELLE)].flat().filter(f => f.antworten);
   let laengste = 0;
   for (const f of auswahl) {
     const L = f.antworten.find(x => x.id === f.loesung).text.length, D = Math.max(...f.antworten.filter(x => x.id !== f.loesung).map(x => x.text.length));
@@ -1198,4 +1215,71 @@ test("Verständnisfragen und alle Fälle: Format, Lösung, eindeutige IDs", () =
   }
   assert.ok(laengste / auswahl.length <= 0.35, "Lösung zu oft die längste Antwort: " + laengste + " von " + auswahl.length);
   assert.ok(K.NETZE.beleuchtung.faelle.length + K.VERSTAENDNIS.beleuchtung.length >= 6);
+});
+
+/* ---------------- Paket 10: Aufgabentypen ---------------- */
+test("Aufgabentypen: Zahl mit Toleranz und Fehlbild, Reihenfolge, Auswahl", () => {
+  const z = { typ: "zahl", wert: 55 / 12, einheit: "A", fehlbilder: [{ wert: 55 / 13.2, warum: "x" }] };
+  assert.equal(K.fallTyp(z), "zahl");
+  assert.ok(K.fallBewerten(z, "4,6").ok, "4,6 A liegt in 2 %");
+  assert.ok(K.fallBewerten(z, "4.58").ok);
+  const f = K.fallBewerten(z, "4,17");
+  assert.ok(!f.ok && f.fehlbild && f.fehlbild.wert === 55 / 13.2, "Fehlbild erkannt");
+  assert.ok(!K.fallBewerten(z, "4,4").fehlbild, "4,4 ist kein bekanntes Fehlbild");
+  assert.equal(K.fallBewerten(z, "abc").gueltig, false);
+  assert.ok(K.fallBewerten(z, "").offen);
+  const r = { typ: "reihenfolge", schritte: [{ id: "a" }, { id: "b" }, { id: "c" }] };
+  assert.ok(K.fallBewerten(r, "a,b,c").ok); assert.ok(!K.fallBewerten(r, "b,a,c").ok);
+  const w = { antworten: [{ id: "x" }, { id: "y" }], loesung: "y" };
+  assert.ok(K.fallBewerten(w, "y").ok); assert.ok(!K.fallBewerten(w, "x").ok);
+  assert.equal(K.fallStufe({}, true), 1); assert.equal(K.fallStufe({}, false), 2); assert.equal(K.fallStufe({ stufe: 3 }, true), 3);
+  const p = K.pruefungAuswerten([{ id: "z", gebiet: "G", loesung: null, fall: z }, { id: "r", gebiet: "G", loesung: null, fall: r }], { z: "4,6", r: "c,b,a" });
+  assert.equal(p.richtig, 1); assert.equal(p.offen, 0);
+});
+test("Messgerät anschließen: Messstelle wird bewertet, nicht der Wert", () => {
+  const f = { typ: "anschliessen", ziel: { art: "U", paare: [["N2", "N3"]] } };
+  assert.ok(K.anschlussPruefen(f, "U:N2>N3")); assert.ok(K.anschlussPruefen(f, "U:N3>N2"), "Polarität egal");
+  assert.ok(!K.anschlussPruefen(f, "U:N2>M")); assert.ok(!K.anschlussPruefen(f, "R:N2>N3"), "falsche Messart");
+  const i = { typ: "anschliessen", ziel: { art: "I", elemente: ["K1S", "S1"] } };
+  assert.ok(K.fallBewerten(i, "I:S1").ok); assert.ok(!K.fallBewerten(i, "I:L5").ok);
+});
+test("Praxisaufgaben: Themen, Netzbezüge, Rückmeldungen und Messwerte der Erklärungen", () => {
+  const themaIds = new Set([...html.slice(html.indexOf("var THEMEN = [")).matchAll(/\n  \{\n    id: "([a-z0-9-]+)"/g)].map(m => m[1]));
+  for (const [t, liste] of Object.entries(K.AUFGABEN)) {
+    assert.ok(themaIds.has(t), "AUFGABEN: Thema unbekannt " + t);
+    for (const f of liste) {
+      const nk = f.netz || f.plan || (f.protokoll && f.protokoll.netz), net = K.NETZE[nk];
+      assert.ok(net, f.id + ": Netz fehlt");
+      if (f.typ === "anschliessen") {
+        if (f.ziel.art === "U") f.ziel.paare.flat().forEach(k => assert.ok(K.knotenById(net, k), f.id + ": Knoten " + k));
+        else f.ziel.elemente.forEach(e => assert.ok(K.elementById(net, e), f.id + ": Element " + e));
+      }
+      if (f.protokoll) for (const x of f.protokoll.zeilen) x.art === "I" ? assert.ok(K.elementById(net, x.element)) : assert.ok(K.knotenById(net, x.rot) && K.knotenById(net, x.schwarz), f.id);
+      if (f.antworten) for (const a of f.antworten) if (a.id !== f.loesung) assert.ok(a.warum && a.warum.length > 15, f.id + ": warum fehlt bei " + a.id);
+    }
+  }
+  const W = id => { const f = Object.values(K.AUFGABEN).flat().find(x => x.id === id); return K.protokollWerte(f.protokoll).map(x => x.wert); };
+  let v = W("gsk-p1"); assert.ok(v[0] > 12.5); nah(v[1], 10.9, 0.05); nah(v[2], 1.6, 0.06); assert.ok(v[3] < 0.05);
+  v = W("gsk-n1"); nah(v[0], 12.6, 0.02);
+  v = W("rel-p1"); assert.ok(v[0] < 0.05); assert.ok(v[1] < 0.1); nah(v[2], 8.7, 0.05); nah(v[3], 3.7, 0.05); nah(v[4], 7.2, 0.05);
+  v = W("rel-n1"); nah(v[0], 12.6, 0.02); nah(v[1], 12.6, 0.02);
+  v = W("st-p1"); nah(v[1], 2.5, 0.05); nah(v[2], 0.07, 0.01); assert.ok(v[2] < K.FACTS.spannungsfall.startMinusGeh.v); assert.ok(v[1] > K.FACTS.spannungsfall.startPlus.v);
+  v = W("bel-p1"); nah(v[0], 12.3, 0.05); assert.ok(Math.abs(v[1]) < 0.01); nah(v[2], 12.3, 0.05); assert.ok(v[3] > 11);
+  v = W("bel-n1"); assert.ok(v[0] > 12); assert.ok(Math.abs(v[1]) < 0.01); assert.ok(v[2] > 12);
+  // Schaltplanaufgabe kl-s1: In „Start“ ist Kontakt X offen, Kontakt 15 bleibt zu
+  const st = K.NETZE.zuendschloss.bedienung[0].stellungen.find(x => x.name === "Start").schalter;
+  assert.equal(st.SX, false); assert.equal(st.S15, true);
+});
+
+test("Rückmeldung je falscher Antwort: jede falsche Auswahl hat ein warum", () => {
+  const alle = [...Object.values(K.VERSTAENDNIS), ...Object.values(K.SIGNAL_FAELLE), ...Object.values(K.AUFGABEN)].flat().filter(f => f.antworten);
+  assert.ok(alle.length > 150);
+  for (const f of alle) for (const a of f.antworten) {
+    if (a.id === f.loesung) { assert.ok(!a.warum, f.id + ": warum bei der richtigen Antwort"); continue; }
+    const w = a.warum || (f.warum && f.warum[a.id]);
+    assert.ok(w && w.length > 15, f.id + ": warum fehlt bei " + a.id);
+  }
+  const zahl = [...Object.values(K.VERSTAENDNIS), ...Object.values(K.SIGNAL_FAELLE)].flat().filter(f => f.typ === "zahl");
+  assert.ok(zahl.length >= 40, "Rechenfälle mit freier Eingabe: " + zahl.length);
+  zahl.forEach(pruefeZahlFall);
 });

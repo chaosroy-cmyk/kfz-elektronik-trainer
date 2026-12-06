@@ -216,9 +216,20 @@ td:not(:first-child){font-variant-numeric:tabular-nums}
 @media (prefers-color-scheme: light){
   :root{--bg:#f4f6f8;--flaeche:#fff;--flaeche2:#eef2f6;--rand:#cfd8e1;--text:#14202c;--text2:#4a5a6a;--akzent2:#8a5a00}
   header.top{background:#fff}
-  .lab-svg-wrap{background:#0b1218}
+  .lab-svg-wrap{background:#0b1218;--text:#e6edf3;--text2:#9fb0c0;--akzent2:#ffd25a}
 }
 @media print{header.top,#updateBanner,.lab-leiste,.lab-optionen{display:none}}
+.lab-svg .bt-zelle{fill:#1d2a36;stroke:#5d6b78}.lab-svg .bt-zelle.bt-defekt{stroke:var(--fehler);stroke-width:2.5;stroke-dasharray:5 3}.lab-svg .bt-pol{fill:#5d6b78}
+.bt-aktiv td{background:rgba(255,200,60,.14)}
+.lab-svg .rs-sich.klickbar,.lab-svg .lt-fuse.klickbar{cursor:pointer}.lab-svg .rs-sich .treffer-box,.lab-svg .lt-fuse .treffer-box{fill:transparent;stroke:none}
+.lab-svg .rs-sich:focus,.lab-svg .lt-fuse:focus{outline:none}.lab-svg .rs-sich:focus .treffer-box,.lab-svg .lt-fuse:focus .treffer-box,.lab-svg .lt-fuse.gewaehlt .treffer-box{stroke:var(--akzent);stroke-width:2;stroke-dasharray:4 3}
+.lab-svg .rs-sockel{fill:#0d141c;stroke:#5d6b78}.lab-svg .rs-einsatz{fill:#c8a26e;stroke:#e5d3b3}.lab-svg .rs-einsatz.rs-fehl{stroke:var(--fehler);stroke-width:3}
+.rs-legende{columns:2;margin:.4rem 0}.rs-legende li{break-inside:avoid}
+.lab-svg .sf-fluss{stroke:var(--strom);stroke-dasharray:8 6;animation:hvilfluss 1.2s linear infinite}.lab-svg .sf-fehler{stroke:var(--fehler)}
+@media(prefers-reduced-motion:reduce){.lab-svg .sf-fluss{animation:none}}
+.lab-svg .lt-griff{stroke:#c9d4df;stroke-width:1}.lab-svg .lt-bein{fill:#b9c2cc}
+.lt-check span{display:flex;gap:.4rem;align-items:center;color:var(--text)}
+@media(max-width:420px){.rs-legende{columns:1}}
 </style>
 </head>
 <body>
@@ -312,7 +323,17 @@ var Q = {
   eth: "TI, IEEE 802.3bw/802.3bp: https://ti.com/lit/pdf/sszt730 ; NXP TJA1101B (100BASE-T1, Vollduplex): https://nxp.com/docs/en/data-sheet/TJA1101B.pdf ; IEEE 802.24, Single Pair Ethernet: https://mentor.ieee.org/802.24/dcn/21/24-21-0020-00-0000-single-pair-ethernet-for-the-wired-world.pdf ; IEEE 802.3bp Clause 97 (Vollduplex über ein Adernpaar): https://www.ieee802.org/3/bp/public/mar15/regev_3bp_01_0315.pdf",
   t1s: "UNH-IOL, 10BASE-T1S/L: https://www.iol.unh.edu/news/2024/06/27/10base-t1s-l-connects-sensors-cars-and-buildings ; TI SBAA743 (bis 16 Teilnehmer im Segment, PLCA mind. 8): https://www.ti.com/lit/pdf/sbaa743",
   fluke: "Fluke 83V/87V Spezifikation, Eingangsimpedanz V DC 10 MΩ (< 100 pF): https://my.fluke.com/en-us/article/KA-04308",
-  iacs: "International Annealed Copper Standard, 100 % IACS = 58 MS/m bei 20 °C: https://en.wikipedia.org/wiki/International_Annealed_Copper_Standard"
+  iacs: "International Annealed Copper Standard, 100 % IACS = 58 MS/m bei 20 °C: https://en.wikipedia.org/wiki/International_Annealed_Copper_Standard",
+  zvei28: "ZVEI-Merkblatt Nr. 28 „Blei-Starterbatterien im System“ (Januar 2024): https://ZVEI.ORG/fileadmin/user_upload/Verband/Fachverbaende/Batterien/Merkblaetter/Starterbatterien/ZVEI_28-Merkblatt_Blei-Starterbatterien_im_System_2024.pdf",
+  zvei32: "ZVEI-Merkblatt Nr. 32 „Laden von Blei-Starterbatterien“ (November 2016): https://ZVEI.ORG/fileadmin/user_upload/Verband/Fachverbaende/Batterien/Merkblaetter/Starterbatterien/32_Laden_von_Starterbatterien_11.2016.pdf",
+  adacBatt: "ADAC, Autobatterie testen (Tabelle Ruhespannung und Ladezustand, dort Quelle Banner Batterien; Stand 23.03.2026): https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/autobatterie-testen/",
+  hellaIbs: "FORVIA HELLA, Kundeninformation Intelligenter Batteriesensor IBS Generation II 12 V: https://hella.com/resources-soe/assets/documents_global/2044_ki_ibs_generation_ii_12v_forvia_hella_de.pdf",
+  ruheWerkstatt: "kfz-dietrich (Werkstatt-Blog, Sekundärquelle), Ruhestrom messen: https://kfz-dietrich.com/blog/fahrzeugelektronik-ruhestrom-diagnose/ ; Ruhestrom finden – Methodik: https://kfz-dietrich.com/blog/ruhestrom-finden-werkstatt-methodik/",
+  hellaMasse: "HELLA, Datenblatt „Masse (31) – Fehlersuche“ (Leitungswiderstände, Dauerströme und zulässige Spannungsabfälle im 12-V-Bordnetz als Beispiel): https://hella.com/techworld/de/ti/pdf/masse-31-fehlersuche/masse__31____fehlersuche.pdf",
+  littelfuse: "Littelfuse, Blade Fuse Selection Chart (Farbe je Nennstrom): https://www.waytekwire.com/userfiles/content%20page%20images/tools%20and%20resources/fuses%20resources/littelfuse_fuseselectionchart_website.pdf ; Littelfuse ATO 287 Series: https://littelfuse.com/products/fuses/automotive-aftermarket-products/blade-fuses/ato.aspx",
+  wikiSich: "Wikipedia, Schmelzsicherung – Flachstecksicherungen (Bauform nach ISO 8820-3, Farbkodierung nicht blind vertrauen): https://de.wikipedia.org/wiki/Schmelzsicherung",
+  absicherung: "promobil, Absicherung und Querschnitt von Leitungen (Sicherung schützt die Leitung, keine stärkere Sicherung einsetzen): https://www.promobil.de/werkstatt/absicherung-und-querschnitt-von-leitungen/",
+  leitformel: "kfz-tech.de, Formelsammlung Leitungswiderstand (R = ρ · l / A): https://www.kfz-tech.de/Engl/Formelsammlung/Leitungswiderstand.htm"
 };
 
 var FACTS = deepFreeze({
@@ -594,6 +615,142 @@ var FACTS = deepFreeze({
     abschaltspannung: { text: "1.000 bis 1.500 V (Beispiel eines 12-V-Relais ohne Beschaltung)", t: "Induktionsspannung beim Abschalten einer Relaisspule", s: "belegt", q: Q.teSpule,
                         n: "Die Höhe hängt von Spule und Abschaltgeschwindigkeit ab (U = L · di/dt)." },
     freilauf:     { text: "begrenzt die Abschaltspannung, verzögert aber das Abfallen des Relaisankers", t: "Freilaufdiode parallel zur Spule", s: "belegt", q: Q.teSpule }
+  },
+
+  /* Paket 7: Starterbatterie (Blei-Säure, 12 V) */
+  batterie: {
+    zellen:     { v: 6, u: "Zellen", t: "12-V-Bleibatterie: Zellen in Reihe", s: "belegt", q: Q.zvei28,
+                  n: "Folgt aus der Angabe des ZVEI: Gasungsspannung 14,4 V = 2,4 V je Zelle." },
+    gasung:     { v: 14.4, u: "V", t: "Gasungsspannung einer neuen Batterie bei Raumtemperatur (Richtwert)", s: "belegt", q: Q.zvei28,
+                  n: "Abhängig von Batterietechnologie, Alter und Temperatur." },
+    typen:      { text: "konventionell (flüssiger Elektrolyt), EFB (verbesserte Zyklenfestigkeit für Start-Stopp), AGM (Elektrolyt in Glasmatte gebunden, verschlossen mit Ventilen, für Start-Stopp)", t: "Bauarten von Starterbatterien", s: "belegt", q: Q.zvei32 },
+    // Ruhespannung ↔ Ladezustand: Tabelle von Banner Batterien (über ADAC). Andere Hersteller veröffentlichen
+    // abweichende Tabellen, deshalb Status „herstellerabhängig“. Zwischen den Tabellenwerten rechnet die App linear (Rechenbeispiel).
+    ruhe: {
+      konv: [
+        { v: 12.70, u: "V", soc: 100, t: "Konventionell: Ruhespannung bei 100 % Ladezustand", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.60, u: "V", soc: 90,  t: "Konventionell: Ruhespannung bei 90 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.50, u: "V", soc: 80,  t: "Konventionell: Ruhespannung bei 80 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.40, u: "V", soc: 70,  t: "Konventionell: Ruhespannung bei 70 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.30, u: "V", soc: 60,  t: "Konventionell: Ruhespannung bei 60 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.20, u: "V", soc: 50,  t: "Konventionell: Ruhespannung bei 50 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 11.80, u: "V", soc: 20,  t: "Konventionell: Ruhespannung bei 20 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 10.50, u: "V", soc: 0, socBis: 10, t: "Konventionell: Ruhespannung bei 0–10 %", s: "herstellerabhaengig", q: Q.adacBatt }
+      ],
+      agm: [
+        { v: 12.90, u: "V", soc: 100, t: "AGM: Ruhespannung bei 100 % Ladezustand", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.75, u: "V", soc: 90,  t: "AGM: Ruhespannung bei 90 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.65, u: "V", soc: 80,  t: "AGM: Ruhespannung bei 80 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.50, u: "V", soc: 70,  t: "AGM: Ruhespannung bei 70 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.40, u: "V", soc: 60,  t: "AGM: Ruhespannung bei 60 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 12.25, u: "V", soc: 50,  t: "AGM: Ruhespannung bei 50 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 11.80, u: "V", soc: 20,  t: "AGM: Ruhespannung bei 20 %", s: "herstellerabhaengig", q: Q.adacBatt },
+        { v: 10.50, u: "V", soc: 0, socBis: 10, t: "AGM: Ruhespannung bei 0–10 %", s: "herstellerabhaengig", q: Q.adacBatt }
+      ]
+    },
+    ruheMessen: { text: "nicht direkt nach einer Fahrt messen, sondern nach einigen Stunden Standzeit", t: "Ruhespannung messen", s: "belegt", q: Q.adacBatt,
+                  n: "Begründung des ADAC: Direkt nach der Fahrt ist die Batterie gerade aufgeladen." },
+    nachladen:  { v: 12.4, u: "V", t: "Gelagerte Batterie nachladen, sobald die Ruhespannung darunter fällt", s: "belegt", q: Q.zvei32,
+                  n: "Bei Lagerung nach 3 Monaten die Ruhespannung prüfen." },
+    einbau:     { v: 12.5, u: "V", t: "Ruhespannung kleiner als: vor dem Einbau erst laden", s: "belegt", q: Q.zvei32 },
+    minSoc:     { v: 50, u: "%", t: "Mindestladezustand im Fahrzeug meist über (wegen der Startfähigkeit)", s: "belegt", q: Q.zvei28,
+                  n: "Entladungen über 80 % der Nennkapazität vermeiden; dauerhaft niedriger Ladezustand schädigt die Batterie." },
+    ladenMax:   { v: 14.8, u: "V", t: "Laden im Fahrzeug: Ladespannung höchstens", s: "belegt", q: Q.zvei32,
+                  n: "Höhere Spannung kann die Steuergeräte zerstören; Ladegeräte mit höherer Spannung nur bei abgeklemmter oder ausgebauter Batterie." },
+    erhaltung:  { text: "13,5 V (Standard-Starterbatterie), 13,8 V (verschlossene VRLA-Batterie) bei 25 °C ± 10 °C", t: "Empfohlene Erhaltungsladespannung", s: "belegt", q: Q.zvei32 },
+    kennlinie:  { text: "IU- oder WU-Kennlinie: erst konstanter Strom bis zur Spannungsschwelle, dann konstante Spannung mit sinkendem Strom", t: "Ladekennlinie", s: "belegt", q: Q.zvei32 },
+    klemmen:    { text: "Ausbau: zuerst Minus, dann Plus abklemmen. Einbau: zuerst Plus, dann Minus anklemmen", t: "Reihenfolge beim Aus- und Einbau", s: "belegt", q: Q.zvei32,
+                  n: "Dabei Kurzschlüsse durch vorsichtigen Gebrauch der Werkzeuge vermeiden." },
+    ladenMasse: { text: "Minuszange des Ladegeräts nicht direkt an den Minuspol oder das Batteriedatenmodul, sondern an den Motorblock oder einen gekennzeichneten Massepunkt", t: "Laden im Fahrzeug mit Start-Stopp-System", s: "belegt", q: Q.zvei32,
+                  n: "Abgeleitet aus dem Aufbau des Batteriesensors: Nur so fließt der Ladestrom durch dessen Shunt und wird mitgezählt." },
+    tiefentladen:{ text: "Bei langer Standzeit entlädt sich die Batterie stark, an den Platten bildet sich Bleisulfat (Sulfatierung). Nach einer Tiefentladung mindestens 24 h laden, optimal 48 h", t: "Tiefentladung", s: "belegt", q: Q.zvei32 },
+    ibs:        { text: "sitzt mit der Polklemme direkt am Minuspol, Shunt im Lastpfad; misst Spannung, Strom und Temperatur; meldet Ladezustand (SOC), Alterung (SOH) und Startfähigkeit (SOF) über LIN", t: "Intelligenter Batteriesensor (IBS)", s: "belegt", q: Q.hellaIbs },
+    ibsShunt:   { v: 68, u: "µΩ", t: "Nennwiderstand des Shunts (HELLA IBS Gen. II 12 V)", s: "belegt", q: Q.hellaIbs },
+    ibsRuhe:    { v: 200, u: "µA", t: "Ruhestrom des Batteriesensors höchstens (HELLA IBS Gen. II 12 V)", s: "belegt", q: Q.hellaIbs,
+                  n: "Betriebsstrom laut Datenblatt 10 mA. Andere Sensoren: Datenblatt beachten." }
+  },
+
+  /* Paket 7: Ruhestrom */
+  ruhestrom: {
+    grenze:     { text: "Grenzwert und Messablauf stehen in der Herstellerunterlage des Fahrzeugs", t: "Ruhestrom: zulässiger Wert", s: "herstellerabhaengig", q: Q.ruheWerkstatt },
+    richtwert:  { text: "nach vollständigem Einschlafen meist einige 10 mA (oft genannt: unter 50 mA); die Angaben schwanken je nach Quelle und Fahrzeug", t: "Ruhestrom: Werte aus der Werkstattpraxis", s: "sekundaer", q: Q.ruheWerkstatt },
+    einschlafen:{ text: "Steuergeräte schlafen erst nach einer Nachlaufzeit ein; genannt werden wenige Minuten bis über eine Stunde – zu früh gemessen ist der Wert zu hoch", t: "Einschlafzeit des Bordnetzes", s: "herstellerabhaengig", q: Q.ruheWerkstatt },
+    messung:    { text: "Amperemeter in Reihe (Batterie beim Anklemmen überbrücken, damit die Versorgung nicht unterbrochen wird) oder Stromzange mit mA-Bereich am Massekabel", t: "Ruhestrom messen", s: "sekundaer", q: Q.ruheWerkstatt,
+                  n: "Die Stromzange trennt nichts auf; im unteren mA-Bereich misst das Amperemeter in Reihe genauer." },
+    wecken:     { text: "Unterbrechen der Versorgung, Ziehen einer Sicherung, Öffnen von Tür oder Klappe kann Steuergeräte wecken – danach erneut die Einschlafzeit abwarten", t: "Ruhestrom: Steuergeräte wecken", s: "sekundaer", q: Q.ruheWerkstatt },
+    eingrenzen: { text: "Sicherungen nacheinander ziehen; fällt der Strom deutlich ab, liegt der Verbraucher in diesem Stromkreis", t: "Ruhestrom eingrenzen", s: "sekundaer", q: Q.ruheWerkstatt },
+    ursachen:   { text: "nicht einschlafende Steuergeräte, Zubehör und Nachrüstungen (z. B. Alarmanlage, OBD-Stecker), klemmende Kontakte (z. B. Türkontakt)", t: "Typische Ursachen für zu hohen Ruhestrom", s: "sekundaer", q: Q.ruheWerkstatt }
+  },
+
+  /* Paket 7: zulässige Spannungsfälle (HELLA-Beispielwerte im 12-V-Bordnetz) */
+  spannungsfall: {
+    bedingung:   { v: 12.4, u: "V", t: "Leerlaufspannung der Batterie bei allen Prüfarbeiten mindestens", s: "belegt", q: Q.hellaMasse },
+    unterLast:   { text: "Spannungsfall möglichst unter Last messen", t: "Spannungsfallmessung", s: "belegt", q: Q.hellaMasse,
+                   n: "Ohne Strom fällt an einem Übergangswiderstand keine Spannung ab (U = R · I)." },
+    startPlus:   { v: 0.5, u: "V", t: "Starter: Batterie Plus zum Hauptstromanschluss Starter, höchstens", s: "herstellerabhaengig", q: Q.hellaMasse, n: "Beispielwert von HELLA; am Fahrzeug gilt die Herstellervorgabe." },
+    startGeh:    { v: 0.1, u: "V", t: "Starter: Startergehäuse zum Motorblock (bzw. zur Karosserie), höchstens", s: "herstellerabhaengig", q: Q.hellaMasse, n: "Beispielwert von HELLA." },
+    startMinus:  { v: 0.2, u: "V", t: "Starter: Batterie Minus zum Motorblock (bzw. zur Karosserie), höchstens", s: "herstellerabhaengig", q: Q.hellaMasse, n: "Beispielwert von HELLA." },
+    startMinusGeh:{ v: 0.3, u: "V", t: "Starter: Batterie Minus zum Startergehäuse, höchstens", s: "herstellerabhaengig", q: Q.hellaMasse, n: "Beispielwert von HELLA." },
+    startSteuer: { v: 1.5, u: "V", t: "Starter: Zündanlassschalter zum Steuerstromanschluss (Kl. 50), höchstens", s: "herstellerabhaengig", q: Q.hellaMasse, n: "Beispielwert von HELLA." },
+    genPlus:     { v: 0.4, u: "V", t: "Generator: Batterie Plus zum Hauptstromanschluss Generator, höchstens", s: "herstellerabhaengig", q: Q.hellaMasse, n: "Beispielwert von HELLA." },
+    genGeh:      { v: 0.1, u: "V", t: "Generator: Generatorgehäuse zum Motorblock (bzw. zur Karosserie), höchstens", s: "herstellerabhaengig", q: Q.hellaMasse, n: "Beispielwert von HELLA." },
+    genMinus:    { v: 0.2, u: "V", t: "Generator: Batterie Minus zum Motorblock (bzw. zur Karosserie), höchstens", s: "herstellerabhaengig", q: Q.hellaMasse, n: "Beispielwert von HELLA." },
+    genMinusGeh: { v: 0.3, u: "V", t: "Generator: Batterie Minus zum Generatorgehäuse, höchstens", s: "herstellerabhaengig", q: Q.hellaMasse, n: "Beispielwert von HELLA." }
+  },
+
+  /* Paket 7: Leitungen (HELLA-Übersicht, Anhaltspunkte) */
+  leitung: {
+    formel: { text: "R = ρ · l / A (ρ spezifischer Widerstand, l Länge, A Querschnitt)", t: "Leitungswiderstand", s: "belegt", q: Q.leitformel,
+              n: "Die App rechnet mit ρ = 1/58 Ω·mm²/m (Kupfer, 100 % IACS). Viele Lehrbücher verwenden 0,0178 Ω·mm²/m." },
+    rMax: [
+      { v: 18.5,  u: "mΩ/m", qs: 1,   t: "Höchstwiderstand je Meter bei 20 °C: 1 mm²",   s: "belegt", q: Q.hellaMasse },
+      { v: 12.7,  u: "mΩ/m", qs: 1.5, t: "Höchstwiderstand je Meter bei 20 °C: 1,5 mm²", s: "belegt", q: Q.hellaMasse },
+      { v: 7.6,   u: "mΩ/m", qs: 2.5, t: "Höchstwiderstand je Meter bei 20 °C: 2,5 mm²", s: "belegt", q: Q.hellaMasse },
+      { v: 4.71,  u: "mΩ/m", qs: 4,   t: "Höchstwiderstand je Meter bei 20 °C: 4 mm²",   s: "belegt", q: Q.hellaMasse },
+      { v: 3.14,  u: "mΩ/m", qs: 6,   t: "Höchstwiderstand je Meter bei 20 °C: 6 mm²",   s: "belegt", q: Q.hellaMasse },
+      { v: 1.82,  u: "mΩ/m", qs: 10,  t: "Höchstwiderstand je Meter bei 20 °C: 10 mm²",  s: "belegt", q: Q.hellaMasse },
+      { v: 1.16,  u: "mΩ/m", qs: 16,  t: "Höchstwiderstand je Meter bei 20 °C: 16 mm²",  s: "belegt", q: Q.hellaMasse },
+      { v: 0.743, u: "mΩ/m", qs: 25,  t: "Höchstwiderstand je Meter bei 20 °C: 25 mm²",  s: "belegt", q: Q.hellaMasse },
+      { v: 0.527, u: "mΩ/m", qs: 35,  t: "Höchstwiderstand je Meter bei 20 °C: 35 mm²",  s: "belegt", q: Q.hellaMasse },
+      { v: 0.368, u: "mΩ/m", qs: 50,  t: "Höchstwiderstand je Meter bei 20 °C: 50 mm²",  s: "belegt", q: Q.hellaMasse }
+    ],
+    // Dauerstrom: Anhaltspunkte; real abhängig von Umgebungstemperatur, Bündelung und Isolierwerkstoff.
+    dauer: [
+      { v: 10,  u: "A", qs: 1,   t: "Zulässiger Dauerstrom (Anhaltspunkt): 1 mm²",   s: "herstellerabhaengig", q: Q.hellaMasse },
+      { v: 20,  u: "A", qs: 1.5, t: "Zulässiger Dauerstrom (Anhaltspunkt): 1,5 mm²", s: "herstellerabhaengig", q: Q.hellaMasse },
+      { v: 25,  u: "A", qs: 2.5, t: "Zulässiger Dauerstrom (Anhaltspunkt): 2,5 mm²", s: "herstellerabhaengig", q: Q.hellaMasse },
+      { v: 35,  u: "A", qs: 4,   t: "Zulässiger Dauerstrom (Anhaltspunkt): 4 mm²",   s: "herstellerabhaengig", q: Q.hellaMasse },
+      { v: 50,  u: "A", qs: 6,   t: "Zulässiger Dauerstrom (Anhaltspunkt): 6 mm²",   s: "herstellerabhaengig", q: Q.hellaMasse },
+      { v: 65,  u: "A", qs: 10,  t: "Zulässiger Dauerstrom (Anhaltspunkt): 10 mm²",  s: "herstellerabhaengig", q: Q.hellaMasse },
+      { v: 85,  u: "A", qs: 16,  t: "Zulässiger Dauerstrom (Anhaltspunkt): 16 mm²",  s: "herstellerabhaengig", q: Q.hellaMasse },
+      { v: 120, u: "A", qs: 25,  t: "Zulässiger Dauerstrom (Anhaltspunkt): 25 mm²",  s: "herstellerabhaengig", q: Q.hellaMasse },
+      { v: 160, u: "A", qs: 35,  t: "Zulässiger Dauerstrom (Anhaltspunkt): 35 mm²",  s: "herstellerabhaengig", q: Q.hellaMasse },
+      { v: 200, u: "A", qs: 50,  t: "Zulässiger Dauerstrom (Anhaltspunkt): 50 mm²",  s: "herstellerabhaengig", q: Q.hellaMasse }
+    ]
+  },
+
+  /* Paket 7: Flachstecksicherungen */
+  sicherung: {
+    bauform:  { text: "Flachstecksicherung nach ISO 8820-3; Nennstrom auf dem Griff aufgedruckt, Farbe zeigt den Nennstrom", t: "Flachstecksicherung", s: "belegt", q: Q.wikiSich + " ; " + Q.littelfuse },
+    aufdruck: { text: "Farbe kann abweichen – im Zweifel gilt der Aufdruck", t: "Farbcode prüfen", s: "sekundaer", q: Q.wikiSich },
+    schutz:   { text: "Die Sicherung schützt vor allem die Leitung vor Überhitzung; ihr Nennstrom richtet sich nach dem Leitungsquerschnitt. Nie durch eine stärkere Sicherung ersetzen", t: "Wozu die Sicherung da ist", s: "sekundaer", q: Q.absicherung,
+                n: "Löst eine Sicherung wiederholt aus, liegt meist ein Fehler im Stromkreis vor (z. B. Kurzschluss nach Masse)." },
+    // Farbe je Nennstrom (Littelfuse-Tabelle, Bauform ATO/Mini); css nur für die Darstellung
+    farben: [
+      { v: 1,   u: "A", farbe: "schwarz",   css: "#1b1b1b", t: "Flachstecksicherung schwarz",   s: "belegt", q: Q.littelfuse },
+      { v: 2,   u: "A", farbe: "grau",      css: "#8a8f96", t: "Flachstecksicherung grau",      s: "belegt", q: Q.littelfuse },
+      { v: 3,   u: "A", farbe: "violett",   css: "#7a3fb0", t: "Flachstecksicherung violett",   s: "belegt", q: Q.littelfuse },
+      { v: 4,   u: "A", farbe: "rosa",      css: "#f29ac2", t: "Flachstecksicherung rosa",      s: "belegt", q: Q.littelfuse },
+      { v: 5,   u: "A", farbe: "hellbraun", css: "#c8a26e", t: "Flachstecksicherung hellbraun", s: "belegt", q: Q.littelfuse },
+      { v: 7.5, u: "A", farbe: "braun",     css: "#7b4a26", t: "Flachstecksicherung braun",     s: "belegt", q: Q.littelfuse },
+      { v: 10,  u: "A", farbe: "rot",       css: "#d22a2a", t: "Flachstecksicherung rot",       s: "belegt", q: Q.littelfuse },
+      { v: 15,  u: "A", farbe: "blau",      css: "#2a62d2", t: "Flachstecksicherung blau",      s: "belegt", q: Q.littelfuse },
+      { v: 20,  u: "A", farbe: "gelb",      css: "#f2d22a", t: "Flachstecksicherung gelb",      s: "belegt", q: Q.littelfuse },
+      { v: 25,  u: "A", farbe: "klar",      css: "#e9eef2", t: "Flachstecksicherung klar (durchsichtig)", s: "belegt", q: Q.littelfuse, n: "Andere Quellen nennen „weiß“ oder „matt“." },
+      { v: 30,  u: "A", farbe: "grün",      css: "#2f9e44", t: "Flachstecksicherung grün",      s: "belegt", q: Q.littelfuse },
+      { v: 35,  u: "A", farbe: "blaugrün",  css: "#1f8f8a", t: "Flachstecksicherung blaugrün",  s: "belegt", q: Q.littelfuse, n: "Nur Bauform ATO (Standard)." },
+      { v: 40,  u: "A", farbe: "orange",    css: "#f08a24", t: "Flachstecksicherung orange",    s: "belegt", q: Q.littelfuse, n: "Nur Bauform ATO (Standard)." }
+    ]
   },
 
   messgeraet: {
@@ -2035,6 +2192,161 @@ function gebietsAuswertung(faelle, stats, srMap, jetzt) {
 }
 
 /* Signalfälle (Sensoren, PWM): Antwort nach Befund, Messwerte aus den Modellen oben */
+/* =====================================================================
+   PAKET 7: BORDNETZ UND MESSEN
+   Starterbatterie, Ruhestrom, Spannungsfall, Leitungen und Sicherungen.
+   Fachwerte aus FACTS; alle Werte in *_MODELL sind Rechenbeispiele.
+   ===================================================================== */
+var BATT_MODELL = deepFreeze({
+  oberflaeche: 0.25,   // V  Mehrspannung direkt nach der Fahrt (Rechenbeispiel; real abhängig von Ladung, Temperatur, Zeit)
+  zelleNenn: 2.1       // V  Ruhespannung einer vollen Zelle (Rechenbeispiel ≈ 12,7 V / 6)
+});
+/** Ladezustand aus der Ruhespannung nach Tabelle (FACTS.batterie.ruhe[art]).
+    Zwischen zwei Tabellenwerten mit festem Ladezustand wird linear gerechnet (Rechenbeispiel).
+    Unterhalb von 20 % gibt die Tabelle nur den Bereich 0–10 % an – dort keine Zahl (null). */
+function battLadezustand(U, art) {
+  var tab = FACTS.batterie.ruhe[art];
+  if (!tab) throw new Error("Batterieart konv oder agm erwartet");
+  if (U >= tab[0].v) return { soc: 100, text: "100 %", interpoliert: false };
+  for (var i = 0; i < tab.length - 1; i++) {
+    var o = tab[i], u = tab[i + 1];
+    if (U >= u.v) {
+      if (U === u.v && u.socBis === undefined) return { soc: u.soc, text: u.soc + " %", interpoliert: false };
+      if (u.socBis !== undefined) return U === u.v ? { soc: null, text: u.soc + "–" + u.socBis + " %", interpoliert: false } : { soc: null, text: "unter " + o.soc + " %", interpoliert: false };
+      var soc = u.soc + (o.soc - u.soc) * (U - u.v) / (o.v - u.v);
+      return { soc: soc, text: "ca. " + Math.round(soc) + " %", interpoliert: true };
+    }
+  }
+  var z = tab[tab.length - 1];
+  return { soc: null, text: z.soc + "–" + z.socBis + " % oder weniger", interpoliert: false };
+}
+/** Bewertung einer Ruhespannung nach ZVEI-Regeln; gültig nur nach Standzeit */
+function battBewertung(U, art, nachFahrt) {
+  var anzeige = nachFahrt ? U + BATT_MODELL.oberflaeche : U;
+  return {
+    anzeige: anzeige, gueltig: !nachFahrt, ls: battLadezustand(anzeige, art),
+    nachladen: anzeige < FACTS.batterie.nachladen.v,
+    erstLaden: anzeige < FACTS.batterie.einbau.v,
+    unterMinSoc: (function () { var l = battLadezustand(anzeige, art); return l.soc === null || l.soc < FACTS.batterie.minSoc.v; })()
+  };
+}
+/** Ruhespannung bei kurzgeschlossenen Zellen (Rechenbeispiel: Zellen in Reihe, je BATT_MODELL.zelleNenn) */
+function battZellen(defekt) {
+  var n = FACTS.batterie.zellen.v, d = Math.max(0, Math.min(n, defekt || 0));
+  return { zellen: n, aktiv: n - d, U: (n - d) * BATT_MODELL.zelleNenn };
+}
+
+/* ---------- Ruhestrom ----------
+   Stromkreise mit Wach- und Schlafstrom und Nachlaufzeit (alles Rechenbeispiele).
+   Der Batteriesensor (Ruhestrom aus FACTS) liegt vor dem Messpunkt nicht – er sitzt am Minuspol und
+   wird hier nicht mitgemessen (Messung am Massekabel hinter dem Sensor, vereinfachend). */
+var RUHE_KREISE = deepFreeze([
+  { id: "F11", name: "Motorsteuergerät",               wach: 0.45, schlaf: 0.002, nachlauf: 8 },
+  { id: "F14", name: "Komfortsteuergerät (Türen, ZV)", wach: 0.38, schlaf: 0.006, nachlauf: 20 },
+  { id: "F18", name: "Kombiinstrument",                wach: 0.22, schlaf: 0.003, nachlauf: 5 },
+  { id: "F23", name: "Infotainment",                   wach: 0.85, schlaf: 0.004, nachlauf: 15 },
+  { id: "F27", name: "Innenraumleuchten, Kofferraum",  wach: 0.30, schlaf: 0,     nachlauf: 10 },
+  { id: "F31", name: "Zigarettenanzünder, Steckdose",  wach: 0,    schlaf: 0,     nachlauf: 0 },
+  { id: "F35", name: "Gateway, Diagnose",              wach: 0.25, schlaf: 0.003, nachlauf: 25 }
+]);
+// Fehlerbilder: Kreis bleibt wach, Zubehör zieht dauernd Strom, Leuchte bleibt an (Werte Rechenbeispiele)
+var RUHE_FEHLER = deepFreeze({
+  wach:    { name: "Steuergerät schläft nicht ein" },
+  zubehoer:{ name: "Nachgerüstetes Zubehör zieht Dauerstrom", strom: 0.12 },
+  leuchte: { name: "Kontakt klemmt, Leuchte bleibt an", strom: 0.30 }
+});
+/** Strom eines Kreises t Minuten nach dem letzten Wecken (gezogen = Sicherung gezogen) */
+function ruheKreisStrom(k, t, fehler, gezogen) {
+  if (gezogen && gezogen[k.id]) return 0;
+  if (fehler && fehler.kreis === k.id) {
+    if (fehler.art === "wach") return k.wach;
+    return RUHE_FEHLER[fehler.art].strom + (t < k.nachlauf ? k.wach : k.schlaf);
+  }
+  return t < k.nachlauf ? k.wach : k.schlaf;
+}
+/** Gesamtstrom am Messpunkt; fehler = { kreis, art } oder null */
+function ruheStrom(t, fehler, gezogen) {
+  return RUHE_KREISE.reduce(function (s, k) { return s + ruheKreisStrom(k, t, fehler, gezogen); }, 0);
+}
+/** Nachlaufzeit, nach der alle (nicht gezogenen) Kreise schlafen */
+function ruheEinschlafzeit(gezogen) {
+  return RUHE_KREISE.reduce(function (m, k) { return gezogen && gezogen[k.id] ? m : Math.max(m, k.nachlauf); }, 0);
+}
+/** Standzeit in Stunden, bis der Mindestladezustand erreicht ist (ohne Selbstentladung – Rechenbeispiel) */
+function ruheStandzeit(kapazitaetAh, stromA, socStart) {
+  if (!(stromA > 0)) return null;
+  var start = socStart === undefined ? 100 : socStart, min = FACTS.batterie.minSoc.v;
+  if (start <= min) return 0;
+  return kapazitaetAh * (start - min) / 100 / stromA;
+}
+
+/* ---------- Spannungsfall im Starter- und Generatorstromkreis ----------
+   Reihenkreis: Batterie (Leerlaufspannung U0, Innenwiderstand Ri) – Plusleitung – Verbraucher bzw. Generator –
+   Gehäuse/Flansch zum Motorblock – Massekabel Motorblock zum Batterie-Minus. Werte sind Rechenbeispiele. */
+var SF_MODELL = deepFreeze({
+  U0: 12.6, Ri: 0.012,
+  starter: { Rlast: 0.06 },
+  generator: { I: 60 },
+  segmente: {
+    plus:    { name: "Plusleitung mit Anschlüssen", l: 1.0, q: 25, rKontakt: 0.0006 },
+    flansch: { name: "Gehäuse/Flansch zum Motorblock", R: 0.0003 },
+    masse:   { name: "Massekabel Motorblock zum Batterie-Minus", l: 0.6, q: 25, rKontakt: 0.0006 }
+  },
+  rFehler: 0.008   // Ω zusätzlicher Übergangswiderstand bei eingebautem Fehler
+});
+var SF_PUNKTE = ["bplus", "anschluss", "gehaeuse", "motor", "bminus"];
+var SF_GRENZEN = deepFreeze({
+  starter:   [ { a: "bplus", b: "anschluss", f: "startPlus" }, { a: "gehaeuse", b: "motor", f: "startGeh" }, { a: "bminus", b: "motor", f: "startMinus" }, { a: "bminus", b: "gehaeuse", f: "startMinusGeh" } ],
+  generator: [ { a: "bplus", b: "anschluss", f: "genPlus" },   { a: "gehaeuse", b: "motor", f: "genGeh" },   { a: "bminus", b: "motor", f: "genMinus" },   { a: "bminus", b: "gehaeuse", f: "genMinusGeh" } ]
+});
+function sfSegmentR(id, fehler) {
+  var s = SF_MODELL.segmente[id];
+  var R = s.R !== undefined ? s.R : MODELL.rhoCu * s.l / s.q + s.rKontakt;
+  return R + (fehler === id ? SF_MODELL.rFehler : 0);
+}
+/** Potenziale der Messpunkte gegen Batterie-Minus; last = Starter betätigt bzw. Generator lädt */
+function sfKreis(kreis, fehler, last) {
+  var Rp = sfSegmentR("plus", fehler), Rf = sfSegmentR("flansch", fehler), Rm = sfSegmentR("masse", fehler), M = SF_MODELL, I, V = {};
+  if (kreis === "starter") {
+    I = last ? M.U0 / (M.Ri + Rp + M.starter.Rlast + Rf + Rm) : 0;
+    V.bminus = 0; V.motor = I * Rm; V.gehaeuse = V.motor + I * Rf; V.bplus = M.U0 - I * M.Ri; V.anschluss = V.bplus - I * Rp;
+  } else if (kreis === "generator") {
+    // Generator speist: Strom fließt vom Generator-B+ in den Pluspol und über Minus und Masse zurück zum Gehäuse
+    I = last ? M.generator.I : 0;
+    V.bminus = 0; V.motor = -I * Rm; V.gehaeuse = V.motor - I * Rf; V.bplus = M.U0 + I * M.Ri; V.anschluss = V.bplus + I * Rp;
+  } else throw new Error("Kreis starter oder generator erwartet");
+  return { I: I, V: V, R: { plus: Rp, flansch: Rf, masse: Rm } };
+}
+/** Spannungsmessung zwischen roter (a) und schwarzer (b) Messspitze mit Grenzwert, falls die Strecke einen hat */
+function sfMessen(kreis, fehler, last, a, b) {
+  var k = sfKreis(kreis, fehler, last), U = k.V[a] - k.V[b];
+  var g = SF_GRENZEN[kreis].filter(function (x) { return (x.a === a && x.b === b) || (x.a === b && x.b === a); })[0];
+  var grenze = g ? FACTS.spannungsfall[g.f].v : null;
+  return { U: U, I: k.I, grenze: grenze, fakt: g ? g.f : null, ok: grenze === null ? null : Math.abs(U) <= grenze };
+}
+
+/* ---------- Leitung ---------- */
+function leitungTabelle(liste, q) {
+  var e = FACTS.leitung[liste].filter(function (x) { return x.qs === q; })[0];
+  return e ? e.v : null;
+}
+/** Widerstand, Spannungsfall und Verlustleistung einer Kupferleitung (Rechenbeispiel mit ρ = 1/58 Ω·mm²/m).
+    rueck = true: Hin- und Rückleitung als Kabel (doppelte Länge), sonst Rückleitung über Masse nicht gerechnet. */
+function leitungRechnen(l, q, I, rueck) {
+  var lg = rueck ? 2 * l : l, R = MODELL.rhoCu * lg / q, rMaxM = leitungTabelle("rMax", q), dauer = leitungTabelle("dauer", q);
+  return { R: R, dU: I * R, P: I * I * R, lGesamt: lg,
+           rMax: rMaxM === null ? null : rMaxM / 1000 * lg,
+           dauer: dauer, ueberDauer: dauer === null ? null : I > dauer };
+}
+/** Kleinster Querschnitt der Tabelle, dessen Dauerstrom-Anhaltspunkt den Strom abdeckt (null = keiner) */
+function leitungQuerschnitt(I) {
+  var e = FACTS.leitung.dauer.filter(function (x) { return x.v >= I; })[0];
+  return e ? e.qs : null;
+}
+function sicherungFarbe(I) {
+  return FACTS.sicherung.farben.filter(function (x) { return x.v === I; })[0] || null;
+}
+
 var SIGNAL_FAELLE = deepFreeze({
   sensoren: [
     { id: "sen-1", titel: "Temperaturanzeige bleibt kalt", sensor: "ntc", setup: { T: 90 }, fehler: "unterbrechung",
@@ -2215,6 +2527,109 @@ var SIGNAL_FAELLE = deepFreeze({
       antworten: [ { id: "nein", text: "Nein – die Pilotlinie misst nicht den Isolationswiderstand; dafür gibt es den Isolationswächter bzw. die Isolationsmessung" }, { id: "ja", text: "Ja, bei geschlossener Pilotlinie ist die Isolation in Ordnung" } ],
       loesung: "nein",
       erklaerung: "Die Pilotlinie überwacht nur, ob alle Stecker und Deckel geschlossen sind. Den Isolationswiderstand gegen die Fahrzeugmasse überwacht der Isolationswächter; in der Werkstatt wird er mit dem Isolationsmessgerät gemessen." }
+  ],
+  "starterbatterie": [
+    { id: "batt-1", titel: "Motor springt morgens schwer an", setup: { art: "agm", U: 12.25, nachFahrt: false }, fehler: null,
+      symptom: "Fahrzeug mit AGM-Batterie, der Motor springt morgens schwer an. Nach einer Nacht Standzeit misst du die Ruhespannung. Wie bewertest du sie?",
+      antworten: [ { id: "voll", text: "Batterie voll geladen – Ursache liegt woanders" }, { id: "laden", text: "Etwa halb geladen – Batterie laden und die Ursache der Entladung suchen" }, { id: "tausch", text: "Tiefentladen – Batterie sofort tauschen" } ],
+      loesung: "laden",
+      erklaerung: "Nach der AGM-Tabelle entspricht die Ruhespannung etwa 50 % Ladezustand. Der Mindestladezustand im Fahrzeug liegt meist über 50 %. Also laden und die Ursache suchen: Verbraucher bei abgestelltem Motor (Ruhestrom), Kurzstrecken, lange Standzeiten oder Fehler am Ladesystem." },
+    { id: "batt-2", titel: "Messung nach der Probefahrt", setup: { art: "konv", U: 12.55, nachFahrt: true }, fehler: null,
+      symptom: "Direkt nach der Probefahrt misst du an der konventionellen Starterbatterie die Spannung bei abgestelltem Motor. Was folgt daraus?",
+      antworten: [ { id: "voll", text: "Batterie voll geladen, alles in Ordnung" }, { id: "spaeter", text: "Nicht aussagekräftig – nach einigen Stunden Standzeit erneut messen" }, { id: "regler", text: "Batterie überladen – Generatorregler defekt" } ],
+      loesung: "spaeter",
+      erklaerung: "Direkt nach einer Fahrt ist die Batterie gerade aufgeladen worden; die Spannung liegt höher als die Ruhespannung. Für die Bewertung des Ladezustands erst nach einigen Stunden Standzeit messen." },
+    { id: "batt-3", titel: "Neue Batterie aus dem Lager", setup: { art: "konv", U: 12.45, nachFahrt: false }, fehler: null,
+      symptom: "Eine neue konventionelle Batterie stand einige Wochen im Lager. Vor dem Einbau misst du die Ruhespannung. Was tust du?",
+      antworten: [ { id: "einbau", text: "Einbauen – neue Batterien sind immer voll" }, { id: "laden", text: "Vor dem Einbau laden" }, { id: "rekl", text: "Reklamieren – die Batterie ist defekt" } ],
+      loesung: "laden",
+      erklaerung: "Batterien mit einer Ruhespannung unter " + fv("batterie.einbau") + " sollen nicht ohne vorherige Ladung eingebaut werden (ZVEI). Im Lager entlädt sich jede Batterie langsam selbst." },
+    { id: "batt-4", titel: "Laden mit Batteriesensor", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Du lädst die Batterie eines Start-Stopp-Fahrzeugs im eingebauten Zustand. Am Minuspol sitzt ein Batteriesensor. Wohin kommt die Minuszange des Ladegeräts?",
+      antworten: [ { id: "pol", text: "Direkt auf den Minuspol der Batterie" }, { id: "motor", text: "An den Motorblock oder einen gekennzeichneten Massepunkt" }, { id: "sensor", text: "Auf den Stecker des Batteriesensors" } ],
+      loesung: "motor",
+      erklaerung: FACTS.batterie.ladenMasse.text + ". " + FACTS.batterie.ladenMasse.n + " Außerdem gilt: Ladespannung im Fahrzeug höchstens " + fv("batterie.ladenMax") + "." },
+    { id: "batt-5", titel: "Nach dem Laden zu niedrig", setup: { art: "konv", U: battZellen(1).U, nachFahrt: false }, fehler: null,
+      symptom: "Die konventionelle Batterie wurde vollständig geladen, das Ladegerät meldet „voll“. Nach mehreren Stunden Standzeit misst du die Ruhespannung. Was ist die wahrscheinlichste Ursache?",
+      antworten: [ { id: "zelle", text: "Eine Zelle ist kurzgeschlossen – Batterie tauschen" }, { id: "nochmal", text: "Nur zu kurz geladen – noch einmal laden" }, { id: "ruhe", text: "Ruhestrom zu hoch" } ],
+      loesung: "zelle",
+      erklaerung: "Eine 12-V-Bleibatterie hat " + fv("batterie.zellen") + " in Reihe. Rechenbeispiel: je Zelle ca. " + zahl(BATT_MODELL.zelleNenn) + " V. Ist eine Zelle kurzgeschlossen, bleiben " + battZellen(1).aktiv + " × " + zahl(BATT_MODELL.zelleNenn) + " V = " + zahl(battZellen(1).U) + " V. Zellenkurzschlüsse können gegen Ende der Gebrauchsdauer auftreten (ZVEI). Ein Ruhestrom entlädt in wenigen Stunden nach dem Laden nicht so weit." }
+  ],
+  "ruhestrom": [
+    { id: "rs-1", titel: "Batterie leer nach Nachrüstung", setup: { fehler: { kreis: "F31", art: "zubehoer" }, t: 40 }, fehler: "F31",
+      symptom: "Nach einigen Tagen Standzeit ist die Batterie leer. Der Kunde hat vor kurzem Zubehör nachrüsten lassen. Das Fahrzeug ist seit 40 Minuten verriegelt. Grenze den Stromkreis ein:",
+      antworten: RUHE_KREISE.map(function (k) { return { id: k.id, text: k.id + " " + k.name }; }).concat([ { id: "ok", text: "Kein Stromkreis auffällig" } ]),
+      loesung: "F31",
+      erklaerung: "Ziehst du F31, fällt der Strom deutlich ab: Im Kreis Zigarettenanzünder/Steckdose hängt ein Verbraucher, der dauernd Strom zieht. Zubehör und Nachrüstungen sind typische Ursachen. Nach jedem Ziehen einer Sicherung die Einschlafzeit abwarten, bevor du abliest." },
+    { id: "rs-2", titel: "Ein Steuergerät bleibt wach", setup: { fehler: { kreis: "F23", art: "wach" }, t: 40 }, fehler: "F23",
+      symptom: "Die Batterie ist nach einem Wochenende leer. Das Fahrzeug ist seit 40 Minuten verriegelt. Miss den Ruhestrom und grenze den Stromkreis ein:",
+      antworten: RUHE_KREISE.map(function (k) { return { id: k.id, text: k.id + " " + k.name }; }).concat([ { id: "ok", text: "Kein Stromkreis auffällig" } ]),
+      loesung: "F23",
+      erklaerung: "Das Infotainment schläft nicht ein und zieht weiter seinen Wachstrom. Erst nach dem Ziehen von F23 und Abwarten der Einschlafzeit sinkt der Strom auf den üblichen Wert. Nächster Schritt: Fehlerspeicher und Schlafstatus der Steuergeräte mit dem Tester prüfen." },
+    { id: "rs-3", titel: "Zu früh gemessen?", setup: { fehler: null, t: 3 }, fehler: null,
+      symptom: "Ein Kollege hat 3 Minuten nach dem Verriegeln gemessen, einen hohen Strom gesehen und will das Infotainment tauschen. Prüfe selbst:",
+      antworten: [ { id: "info", text: "Infotainment defekt – tauschen" }, { id: "frueh", text: "Zu früh gemessen – nach der Einschlafzeit ist der Strom unauffällig" }, { id: "batt", text: "Batterie defekt" } ],
+      loesung: "frueh",
+      erklaerung: "Kurz nach dem Verriegeln sind die Steuergeräte noch wach (Nachlaufzeit). " + FACTS.ruhestrom.einschlafen.text + ". Wartest du ab, sinkt der Strom im Beispiel auf wenige 10 mA." },
+    { id: "rs-4", titel: "Wie lange reicht die Batterie?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Rechenbeispiel: Eine voll geladene 70-Ah-Batterie wird durch einen zu hohen Ruhestrom von 0,3 A entladen. Nach wie vielen Tagen ist der Mindestladezustand von " + fv("batterie.minSoc") + " erreicht (ohne Selbstentladung)?",
+      antworten: [ { id: "a", text: "nach etwa " + zahl(ruheStandzeit(70, 0.3) / 24, 1) + " Tagen" }, { id: "b", text: "nach etwa " + zahl(ruheStandzeit(70, 0.3) / 24 * 2, 1) + " Tagen" }, { id: "c", text: "nach etwa " + zahl(ruheStandzeit(70, 0.3) / 240, 1) + " Tagen" } ],
+      loesung: "a",
+      erklaerung: "Nutzbar bis " + fv("batterie.minSoc") + ": 70 Ah × 0,5 = 35 Ah. Zeit = 35 Ah / 0,3 A = " + zahl(ruheStandzeit(70, 0.3), 1) + " h ≈ " + zahl(ruheStandzeit(70, 0.3) / 24, 1) + " Tage." }
+  ],
+  "spannungsfall": [
+    { id: "sf-1", titel: "Starter dreht zu langsam", setup: { kreis: "starter" }, fehler: "masse",
+      symptom: "Der Starter dreht zu langsam, die Batterie ist geladen (Leerlaufspannung im Beispiel " + zahl(SF_MODELL.U0) + " V). Miss die Spannungsfälle beim Starten. Wo liegt der Fehler?",
+      antworten: [ { id: "plus", text: "Plusleitung Batterie – Starter" }, { id: "flansch", text: "Startergehäuse zum Motorblock (Flansch)" }, { id: "masse", text: "Massekabel Motorblock – Batterie-Minus" }, { id: "ok", text: "Alle Strecken in Ordnung" } ],
+      loesung: "masse",
+      erklaerung: "Zwischen Batterie-Minus und Motorblock fällt beim Starten mehr als " + fv("spannungsfall.startMinus") + " ab (HELLA-Beispielwert). Ursache kann ein korrodierter Anschluss oder ein beschädigtes Massekabel sein. Ohne Last zeigt das Voltmeter dort 0 V – deshalb unter Last messen." },
+    { id: "sf-2", titel: "Klicken, aber Starter kraftlos", setup: { kreis: "starter" }, fehler: "plus",
+      symptom: "Beim Starten klickt es, der Starter dreht kraftlos. Batterie geladen. Miss die Spannungsfälle beim Starten:",
+      antworten: [ { id: "plus", text: "Plusleitung Batterie – Starter" }, { id: "flansch", text: "Startergehäuse zum Motorblock (Flansch)" }, { id: "masse", text: "Massekabel Motorblock – Batterie-Minus" }, { id: "ok", text: "Alle Strecken in Ordnung" } ],
+      loesung: "plus",
+      erklaerung: "Zwischen Batterie-Plus und Hauptstromanschluss des Starters fällt mehr als " + fv("spannungsfall.startPlus") + " ab. Übergangswiderstand im Plusweg, z. B. lose oder oxidierte Polklemme oder Kabelschuh." },
+    { id: "sf-3", titel: "Batterie wird schlecht geladen", setup: { kreis: "generator" }, fehler: "flansch",
+      symptom: "Nach dem Tausch des Generators wird die Batterie schlecht geladen. Miss die Spannungsfälle bei laufendem Motor, während der Generator lädt:",
+      antworten: [ { id: "plus", text: "Ladeleitung Generator – Batterie-Plus" }, { id: "flansch", text: "Generatorgehäuse zum Motorblock (Befestigung)" }, { id: "masse", text: "Massekabel Motorblock – Batterie-Minus" }, { id: "ok", text: "Alle Strecken in Ordnung" } ],
+      loesung: "flansch",
+      erklaerung: "Zwischen Generatorgehäuse und Motorblock fällt mehr als " + fv("spannungsfall.genGeh") + " ab. Der Generator ist über seine Befestigung mit Masse verbunden. Lack, Korrosion oder lose Schrauben an der Auflage erhöhen den Übergangswiderstand." },
+    { id: "sf-4", titel: "Starter-Stromkreis prüfen", setup: { kreis: "starter" }, fehler: null,
+      symptom: "Routineprüfung des Starter-Stromkreises nach einer Reparatur. Miss die Spannungsfälle beim Starten:",
+      antworten: [ { id: "plus", text: "Plusleitung Batterie – Starter" }, { id: "flansch", text: "Startergehäuse zum Motorblock (Flansch)" }, { id: "masse", text: "Massekabel Motorblock – Batterie-Minus" }, { id: "ok", text: "Alle Strecken in Ordnung" } ],
+      loesung: "ok",
+      erklaerung: "Alle gemessenen Spannungsfälle liegen unter den Beispielwerten von HELLA." },
+    { id: "sf-5", titel: "Warum unter Last?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Ein Lehrling misst den Spannungsfall am Massekabel bei abgestelltem Motor und ohne Verbraucher: 0 mV. Ist das Massekabel damit in Ordnung?",
+      antworten: [ { id: "ja", text: "Ja, 0 mV heißt kein Übergangswiderstand" }, { id: "nein", text: "Nicht beurteilbar – ohne Strom fällt auch an einem Übergangswiderstand keine Spannung ab; unter Last messen" }, { id: "ohm", text: "Nein, das Kabel ist unterbrochen" } ],
+      loesung: "nein",
+      erklaerung: FACTS.spannungsfall.unterLast.n + " " + FACTS.spannungsfall.unterLast.text + "." }
+  ],
+  "leitungen": [
+    { id: "lt-1", titel: "Spannungsfall berechnen", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Rechenbeispiel: Eine Plusleitung aus Kupfer, 1,5 mm², 5 m lang, führt 15 A. Wie groß ist der Spannungsfall an der Leitung (ρ = 1/58 Ω·mm²/m)?",
+      antworten: [ { id: "a", text: zahl(leitungRechnen(5, 1.5, 15).dU, 2) + " V" }, { id: "b", text: zahl(leitungRechnen(5, 1.5, 15).dU / 10, 3) + " V" }, { id: "c", text: zahl(leitungRechnen(5, 1.5, 15).dU * 10, 1) + " V" } ],
+      loesung: "a",
+      erklaerung: "R = ρ · l / A = (1/58) · 5 / 1,5 Ω = " + zahl(leitungRechnen(5, 1.5, 15).R * 1000, 1) + " mΩ. ΔU = I · R = 15 A · " + zahl(leitungRechnen(5, 1.5, 15).R * 1000, 1) + " mΩ = " + zahl(leitungRechnen(5, 1.5, 15).dU, 2) + " V." },
+    { id: "lt-2", titel: "Welche Sicherung ist das?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Im Sicherungskasten steckt eine blaue Flachstecksicherung. Welcher Nennstrom gehört nach dem Farbcode dazu?",
+      antworten: [ { id: "10", text: "10 A" }, { id: "15", text: "15 A" }, { id: "20", text: "20 A" }, { id: "30", text: "30 A" } ],
+      loesung: "15",
+      erklaerung: "Blau steht für " + zahl(sicherungFarbe(15).v) + " A (rot 10 A, gelb 20 A, grün 30 A). " + FACTS.sicherung.aufdruck.text + "." },
+    { id: "lt-3", titel: "Sicherung brennt immer wieder durch", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Eine 15-A-Sicherung brennt immer wieder durch. Der Kunde schlägt vor, eine 25-A-Sicherung einzusetzen. Wie reagierst du?",
+      antworten: [ { id: "ok", text: "Einverstanden, wenn die Bauform passt" }, { id: "nein", text: "Ablehnen – die Sicherung schützt die Leitung; die Ursache im Stromkreis suchen" }, { id: "kurz", text: "Einverstanden, aber nur bis zum nächsten Werkstattbesuch" } ],
+      loesung: "nein",
+      erklaerung: FACTS.sicherung.schutz.text + ". " + FACTS.sicherung.schutz.n },
+    { id: "lt-4", titel: "Leitungsquerschnitt wählen", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Für einen Verbraucher mit 20 A Dauerstrom soll eine Leitung verlegt werden. Welcher kleinste Querschnitt reicht nach der HELLA-Übersicht (Anhaltspunkt)?",
+      antworten: [ { id: "1", text: "1 mm²" }, { id: "1.5", text: "1,5 mm²" }, { id: "2.5", text: "2,5 mm²" } ],
+      loesung: String(leitungQuerschnitt(20)),
+      erklaerung: "Nach der HELLA-Übersicht sind für " + zahl(leitungQuerschnitt(20)) + " mm² " + zahl(leitungTabelle("dauer", leitungQuerschnitt(20))) + " A Dauerstrom zulässig, für 1 mm² nur " + zahl(leitungTabelle("dauer", 1)) + " A. Das sind Anhaltspunkte; Umgebungstemperatur, Bündelung und Leitungslänge (Spannungsfall) können einen größeren Querschnitt nötig machen." },
+    { id: "lt-5", titel: "Leitungswiderstand zu hoch?", setup: { ohneLabor: true }, fehler: null,
+      symptom: "Eine ausgebaute Leitung, 1 mm², 2 m lang: Das Milliohmmeter zeigt zwischen den Enden 120 mΩ (Messleitungen abgeglichen). Bewertung?",
+      antworten: [ { id: "ok", text: "In Ordnung" }, { id: "hoch", text: "Zu hoch – z. B. Litzenbruch oder korrodierter Kabelschuh" }, { id: "kurz", text: "Kurzschluss in der Leitung" } ],
+      loesung: "hoch",
+      erklaerung: "Nach der HELLA-Übersicht darf 1 mm² höchstens " + fv("leitung.rMax.0") + " haben, bei 2 m also " + zahl(leitungRechnen(2, 1, 0).rMax * 1000, 0) + " mΩ. 120 mΩ sind mehr als das Dreifache." }
   ]
 });
 
@@ -2240,7 +2655,11 @@ var KERN = {
   HVIL_KETTE: HVIL_KETTE, hvilZustand: hvilZustand, hvilDurchgang: hvilDurchgang,
   FREISCHALT_SCHRITTE: FREISCHALT_SCHRITTE, FREISCHALT_FALSCH: FREISCHALT_FALSCH, freischaltPruefe: freischaltPruefe, freischaltNaechste: freischaltNaechste,
   LERNEN: LERNEN, TAG_MS: TAG_MS, srBeantwortet: srBeantwortet, srFaellige: srFaellige, srNeue: srNeue, srVerteilung: srVerteilung, srSitzung: srSitzung,
-  zufall: zufall, mischen: mischen, pruefungZiehen: pruefungZiehen, pruefungAuswerten: pruefungAuswerten, gebietsAuswertung: gebietsAuswertung
+  zufall: zufall, mischen: mischen, pruefungZiehen: pruefungZiehen, pruefungAuswerten: pruefungAuswerten, gebietsAuswertung: gebietsAuswertung,
+  BATT_MODELL: BATT_MODELL, battLadezustand: battLadezustand, battBewertung: battBewertung, battZellen: battZellen,
+  RUHE_KREISE: RUHE_KREISE, RUHE_FEHLER: RUHE_FEHLER, ruheKreisStrom: ruheKreisStrom, ruheStrom: ruheStrom, ruheEinschlafzeit: ruheEinschlafzeit, ruheStandzeit: ruheStandzeit,
+  SF_MODELL: SF_MODELL, SF_PUNKTE: SF_PUNKTE, SF_GRENZEN: SF_GRENZEN, sfSegmentR: sfSegmentR, sfKreis: sfKreis, sfMessen: sfMessen,
+  leitungTabelle: leitungTabelle, leitungRechnen: leitungRechnen, leitungQuerschnitt: leitungQuerschnitt, sicherungFarbe: sicherungFarbe
 };
 root.KERN = KERN;
 })(typeof window !== "undefined" ? window : globalThis);
@@ -2351,6 +2770,81 @@ function importieren(datei, fertig) {
 /* ---------------- Themen (Funktion · Aufbau · Fehler · Animation · Training) ---------------- */
 var rho = K.zahl(1 / F.physik.leitwertCu.v, 5);
 var THEMEN = [
+  {
+    id: "starterbatterie", titel: "Starterbatterie", gebiet: "Lade- und Startsystem", animation: "batterie",
+    funktion:
+      "<p>Die Starterbatterie liefert den Strom zum Starten und versorgt bei abgestelltem Motor die elektronischen Verbraucher. Bei laufendem Motor lädt der Generator sie wieder auf.</p>" +
+      "<p>" + esc(F.batterie.typen.t) + ": " + esc(F.batterie.typen.text) + ".</p>" +
+      "<p>Der Ladezustand lässt sich über die <b>Ruhespannung</b> abschätzen: " + esc(F.batterie.ruheMessen.text) + ". Wie die Spannung zum Ladezustand passt, zeigt die Tabelle im Labor.</p>",
+    aufbau:
+      "<p>" + esc(F.batterie.zellen.t) + ": " + fv("batterie.zellen") + ". " + esc(F.batterie.gasung.t) + ": " + fv("batterie.gasung") + " (" + esc(F.batterie.gasung.n) + ").</p>" +
+      "<h3>Batteriesensor</h3><p>" + esc(F.batterie.ibs.t) + ": " + esc(F.batterie.ibs.text) + ". Beispiel HELLA IBS Gen. II: Shunt " + fv("batterie.ibsShunt") + ", eigener Ruhestrom höchstens " + fv("batterie.ibsRuhe") + ".</p>" +
+      "<p><b>Rechenbeispiel:</b> 30 mA Ruhestrom × " + fv("batterie.ibsShunt") + " = " + K.zahl(0.03 * F.batterie.ibsShunt.v, 2) + " µV am Shunt.</p>" +
+      "<h3>Laden</h3><ul><li>" + esc(F.batterie.kennlinie.t) + ": " + esc(F.batterie.kennlinie.text) + ".</li>" +
+      "<li>" + esc(F.batterie.ladenMax.t) + " " + fv("batterie.ladenMax") + ". " + esc(F.batterie.ladenMax.n) + "</li>" +
+      "<li>" + esc(F.batterie.erhaltung.t) + ": " + esc(F.batterie.erhaltung.text) + ".</li>" +
+      "<li>" + esc(F.batterie.ladenMasse.t) + ": " + esc(F.batterie.ladenMasse.text) + ".</li>" +
+      "<li>" + esc(F.batterie.klemmen.t) + ": " + esc(F.batterie.klemmen.text) + ".</li></ul>",
+    fehler:
+      "<dl><dt>Ruhespannung zu niedrig</dt><dd>Unter dem Mindestladezustand (" + esc(F.batterie.minSoc.t) + " " + fv("batterie.minSoc") + ") laden und die Ursache suchen: Verbraucher bei abgestelltem Motor (Ruhestrom), Kurzstrecken, lange Standzeiten, Fehler am Generator oder an der Verkabelung.</dd>" +
+      "<dt>Neue oder gelagerte Batterie</dt><dd>Unter " + fv("batterie.einbau") + " vor dem Einbau laden; im Lager unter " + fv("batterie.nachladen") + " nachladen.</dd>" +
+      "<dt>" + esc(F.batterie.tiefentladen.t) + "</dt><dd>" + esc(F.batterie.tiefentladen.text) + ".</dd>" +
+      "<dt>Nach vollständigem Laden deutlich zu niedrig</dt><dd>Hinweis auf eine kurzgeschlossene Zelle – gegen Ende der Gebrauchsdauer möglich. Laden hilft nicht.</dd>" +
+      "<dt>Direkt nach der Fahrt gemessen</dt><dd>Wert liegt zu hoch und ist nicht aussagekräftig – nach einigen Stunden Standzeit erneut messen.</dd></dl>"
+  },
+  {
+    id: "ruhestrom", titel: "Ruhestrommessung", gebiet: "Bordnetz und Messen", animation: "ruhestrom",
+    funktion:
+      "<p>Auch bei abgestelltem Motor sind im Fahrzeug Verbraucher aktiv. Der Strom, den das verriegelte Fahrzeug dann aus der Batterie zieht, heißt <b>Ruhestrom</b>. Ist er zu hoch, ist die Batterie nach einigen Tagen leer.</p>" +
+      "<p>" + esc(F.ruhestrom.grenze.t) + ": " + esc(F.ruhestrom.grenze.text) + ". " + esc(F.ruhestrom.richtwert.t) + ": " + esc(F.ruhestrom.richtwert.text) + ".</p>" +
+      "<p>" + esc(F.ruhestrom.einschlafen.t) + ": " + esc(F.ruhestrom.einschlafen.text) + ".</p>",
+    aufbau:
+      "<h3>Messen</h3><p>" + esc(F.ruhestrom.messung.text) + ". " + esc(F.ruhestrom.messung.n) + "</p>" +
+      "<p>" + esc(F.ruhestrom.wecken.text) + ".</p>" +
+      "<h3>Rechenbeispiel Standzeit</h3><p>Volle 70-Ah-Batterie, nutzbar bis " + fv("batterie.minSoc") + " = 35 Ah (ohne Selbstentladung):</p><ul>" +
+      "<li>30 mA: 35 Ah / 0,03 A = " + K.zahl(K.ruheStandzeit(70, 0.03), 0) + " h ≈ " + K.zahl(K.ruheStandzeit(70, 0.03) / 24, 0) + " Tage</li>" +
+      "<li>300 mA: 35 Ah / 0,3 A = " + K.zahl(K.ruheStandzeit(70, 0.3), 0) + " h ≈ " + K.zahl(K.ruheStandzeit(70, 0.3) / 24, 1) + " Tage</li></ul>",
+    fehler:
+      "<dl><dt>Ruhestrom zu hoch</dt><dd>" + esc(F.ruhestrom.eingrenzen.text) + ". Nach jedem Ziehen erneut die Einschlafzeit abwarten.</dd>" +
+      "<dt>" + esc(F.ruhestrom.ursachen.t) + "</dt><dd>" + esc(F.ruhestrom.ursachen.text) + ".</dd>" +
+      "<dt>Hoher Wert direkt nach dem Verriegeln</dt><dd>Steuergeräte noch wach – Einschlafzeit abwarten, dann ablesen.</dd>" +
+      "<dt>Amperemeter ohne Überbrückung angeklemmt</dt><dd>Die Versorgung war unterbrochen, Steuergeräte können aufwachen – von vorn warten.</dd></dl>"
+  },
+  {
+    id: "spannungsfall", titel: "Spannungsfallmessung", gebiet: "Bordnetz und Messen", animation: "spannungsfall",
+    funktion:
+      "<p>Jeder Widerstand im Stromkreis erzeugt bei Stromfluss einen Spannungsfall U = R · I. Das gilt auch für einen Übergangswiderstand an einer lockeren oder oxidierten Klemme. Diese Spannung fehlt dem Verbraucher.</p>" +
+      "<p>Das Voltmeter wird an die beiden Enden der Leitung oder Verbindung gelegt und misst den Spannungsfall direkt. " + esc(F.spannungsfall.unterLast.text) + ": " + esc(F.spannungsfall.unterLast.n) + "</p>" +
+      "<p><b>Rechenbeispiel:</b> 5 mΩ Übergangswiderstand bei 150 A Startstrom: 0,005 Ω × 150 A = " + K.formatU(0.005 * 150) + ".</p>",
+    aufbau:
+      "<p>Beispielwerte von HELLA für das 12-V-Bordnetz (" + esc(F.spannungsfall.bedingung.t) + " " + fv("spannungsfall.bedingung") + "):</p>" +
+      "<table class='tab'><thead><tr><th>Strecke</th><th>höchstens</th></tr></thead><tbody>" +
+      ["startPlus", "startGeh", "startMinus", "startMinusGeh", "startSteuer", "genPlus", "genGeh", "genMinus", "genMinusGeh"].map(function (k) {
+        return "<tr><td>" + esc(F.spannungsfall[k].t.replace(/, höchstens$/, "")) + "</td><td class='q-wert'>" + fv("spannungsfall." + k) + "</td></tr>";
+      }).join("") + "</tbody></table><p class='klein'>Am Fahrzeug gilt die Herstellervorgabe.</p>",
+    fehler:
+      "<dl><dt>Starter dreht langsam, Batterie geladen</dt><dd>Spannungsfälle im Plus- und Masseweg beim Starten messen. Die Strecke über dem Grenzwert enthält den Übergangswiderstand.</dd>" +
+      "<dt>Batterie wird schlecht geladen</dt><dd>Bei laufendem Motor Ladeleitung, Generatorbefestigung und Massekabel messen.</dd>" +
+      "<dt>0 V ohne Last</dt><dd>Ohne Strom fällt keine Spannung ab – die Messung sagt nichts über den Übergangswiderstand.</dd></dl>"
+  },
+  {
+    id: "leitungen", titel: "Leitungen und Sicherungen", gebiet: "Bordnetz und Messen", animation: "leitung",
+    funktion:
+      "<p>" + esc(F.leitung.formel.t) + ": " + esc(F.leitung.formel.text) + ". " + esc(F.leitung.formel.n) + "</p>" +
+      "<p>Fließt Strom, fällt an der Leitung die Spannung ΔU = I · R ab, und sie erwärmt sich mit der Verlustleistung P = I² · R. Lange, dünne Leitungen haben einen großen Widerstand.</p>" +
+      "<p>" + esc(F.sicherung.schutz.t) + ": " + esc(F.sicherung.schutz.text) + ".</p>",
+    aufbau:
+      "<p>HELLA-Übersicht (Anhaltspunkte, 20 °C):</p><table class='tab'><thead><tr><th>Querschnitt</th><th>Widerstand höchstens</th><th>Dauerstrom</th></tr></thead><tbody>" +
+      F.leitung.rMax.map(function (e, i) { return "<tr><td>" + K.zahl(e.qs) + " mm²</td><td class='q-wert'>" + K.zahl(e.v) + " mΩ/m</td><td class='q-wert'>" + K.zahl(F.leitung.dauer[i].v) + " A</td></tr>"; }).join("") +
+      "</tbody></table><p class='klein'>Der zulässige Dauerstrom hängt real auch von Umgebungstemperatur, Bündelung und Isolierung ab.</p>" +
+      "<h3>Flachstecksicherungen</h3><p>" + esc(F.sicherung.bauform.text) + ".</p><p>" +
+      F.sicherung.farben.map(function (f) { return K.zahl(f.v) + " A " + esc(f.farbe); }).join(" · ") + "</p>",
+    fehler:
+      "<dl><dt>Leitungswiderstand zu hoch</dt><dd>Litzenbruch, korrodierter Kabelschuh oder schlechte Crimpung – Widerstand mit dem Höchstwert der Tabelle vergleichen oder den Spannungsfall unter Last messen.</dd>" +
+      "<dt>Sicherung löst wiederholt aus</dt><dd>" + esc(F.sicherung.schutz.n) + " Nie eine stärkere Sicherung einsetzen.</dd>" +
+      "<dt>Leitung zu dünn</dt><dd>Großer Spannungsfall und Erwärmung (P = I² · R).</dd>" +
+      "<dt>Farbe passt nicht zum Aufdruck</dt><dd>" + esc(F.sicherung.aufdruck.text) + ".</dd></dl>"
+  },
   {
     id: "grundstromkreis", titel: "Grundstromkreis", gebiet: "Grundlagen", netz: "grundstromkreis",
     funktion:
@@ -2734,7 +3228,8 @@ var THEMEN = [
 // Reihenfolge der Themen und Gebiete in der App
 (function () {
   var ORDNUNG = ["grundstromkreis", "reihenparallel", "diode", "relais", "klemmen",
-                 "sensoren", "pwm", "elektromotoren", "generator", "ladesystem", "startsystem",
+                 "sensoren", "pwm", "elektromotoren", "starterbatterie", "generator", "ladesystem", "startsystem",
+                 "ruhestrom", "spannungsfall", "leitungen",
                  "can", "lin", "flexray", "busvergleich",
                  "hv-freischalten", "hv-isolation", "hv-potenzial", "hv-pilotlinie"];
   THEMEN.sort(function (a, b) { return ORDNUNG.indexOf(a.id) - ORDNUNG.indexOf(b.id); });
@@ -4245,8 +4740,272 @@ function PilotlinieLabor(host, opt) {
   schema();
   return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; schema(); } };
 }
+/* =====================================================================
+   PAKET 7: LABORE BORDNETZ UND MESSEN
+   ===================================================================== */
+/* ---------- Starterbatterie: Ruhespannung bewerten ---------- */
+function BatterieLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall, FB = F.batterie;
+  var st = fall ? { art: fall.setup.art, U: fall.setup.U, nachFahrt: !!fall.setup.nachFahrt, zelle: false }
+                : { art: "konv", U: 12.5, nachFahrt: false, zelle: false };
+  var h = "<div class='labor'>";
+  if (!fall) h += "<div class='lab-leiste'><div class='seg' role='group' aria-label='Batterieart'><button type='button' data-art='konv'>Konventionell</button><button type='button' data-art='agm'>AGM</button></div>" +
+    "<div class='seg' role='group' aria-label='Messzeitpunkt'><button type='button' data-zeit='ruhe'>nach Standzeit</button><button type='button' data-zeit='fahrt'>direkt nach der Fahrt</button></div></div>" +
+    "<div class='lab-leiste'><label class='feld'>Ruhespannung der Batterie: <b data-anz='U'></b><input type='range' data-bt='U' min='10.4' max='13' step='0.05' value='" + st.U + "'></label></div>" +
+    "<div class='lab-leiste'><button type='button' class='btn' data-bt='zelle'>Eine Zelle kurzschließen</button></div>";
+  else h += "<p class='klein'>Batterie: " + (st.art === "agm" ? "AGM" : "konventionell") + " · gemessen " + (st.nachFahrt ? "direkt nach der Fahrt" : "nach Standzeit") + "</p>";
+  h += diagrammHost("bt-schema", 440, 160, "Starterbatterie mit Voltmeter") + "<div class='bt-befund' aria-live='polite'></div>" +
+    "<h3>Ruhespannung und Ladezustand</h3><table class='tab bt-tab'><thead><tr><th>Ladezustand</th><th>Konventionell</th><th>AGM</th></tr></thead><tbody></tbody></table>" +
+    "<p class='klein'>Tabelle von Banner Batterien (über ADAC); andere Hersteller nennen abweichende Werte. Zwischenwerte rechnet die App linear (Rechenbeispiel).</p></div>";
+  host.innerHTML = h;
+  function zeichnen() {
+    var b = K.battBewertung(st.U, st.art, st.nachFahrt), n = FB.zellen.v, s = [], x0 = 20, w = 46;
+    s.push("<rect class='sg-box' x='12' y='40' width='" + (n * w + 16) + "' height='86' rx='8'/>");
+    for (var i = 0; i < n; i++) {
+      var defekt = st.zelle && !verdeckt && i === n - 1;
+      s.push("<rect class='bt-zelle" + (defekt ? " bt-defekt" : "") + "' x='" + (x0 + i * w) + "' y='52' width='" + (w - 6) + "' height='62' rx='4'/>" +
+        "<text class='lbl' x='" + (x0 + i * w + (w - 6) / 2) + "' y='88' text-anchor='middle'>" + (defekt ? "Kurz-" : "Zelle") + "</text>" +
+        "<text class='lbl' x='" + (x0 + i * w + (w - 6) / 2) + "' y='101' text-anchor='middle'>" + (defekt ? "schluss" : (i + 1)) + "</text>");
+      if (i < n - 1) s.push("<line class='draht' x1='" + (x0 + i * w + w - 6) + "' y1='60' x2='" + (x0 + (i + 1) * w) + "' y2='60'/>");
+    }
+    var xp = x0 + n * w - 26, xm = x0 + 14;
+    s.push("<rect class='bt-pol' x='" + (xm - 10) + "' y='28' width='20' height='12'/><text class='pol' x='" + xm + "' y='22' text-anchor='middle'>−</text>" +
+      "<rect class='bt-pol' x='" + (xp - 10) + "' y='28' width='20' height='12'/><text class='pol' x='" + xp + "' y='22' text-anchor='middle'>+</text>" +
+      "<path class='draht' d='M" + xp + " 28 V14 H372 V52'/><path class='draht' d='M" + xm + " 28 V8 H404 V52'/>" +
+      "<rect class='mm-box' x='330' y='52' width='100' height='64' rx='8'/><text class='mm-txt' x='380' y='82' text-anchor='middle'>" + K.formatU(b.anzeige) + "</text>" +
+      "<text class='lbl' x='380' y='102' text-anchor='middle'>Voltmeter</text>" +
+      "<text class='lbl' x='" + (12 + (n * w + 16) / 2) + "' y='146' text-anchor='middle'>" + n + " Zellen in Reihe · " + (st.art === "agm" ? "AGM" : "konventionell") + "</text>");
+    $(".bt-schema", host).innerHTML = s.join("");
+    var anz = $("[data-anz='U']", host); if (anz) anz.textContent = K.formatU(st.U);
+    host.querySelectorAll("[data-art]").forEach(function (x) { x.setAttribute("aria-pressed", String(x.dataset.art === st.art)); });
+    host.querySelectorAll("[data-zeit]").forEach(function (x) { x.setAttribute("aria-pressed", String((x.dataset.zeit === "fahrt") === st.nachFahrt)); });
+    var t = [];
+    if (verdeckt) t.push("<p>Bewerte die Anzeige selbst mit der Tabelle. Beachte, wann gemessen wurde.</p>");
+    else {
+      if (!b.gueltig) t.push("<p class='schlecht'>Messung nicht aussagekräftig: " + esc(FB.ruheMessen.text) + ".</p>");
+      t.push("<p>Ladezustand nach Tabelle (" + (st.art === "agm" ? "AGM" : "konventionell") + "): <b>" + esc(b.ls.text) + "</b>" + (b.ls.interpoliert ? " <span class='klein'>(linear zwischen Tabellenwerten, Rechenbeispiel)</span>" : "") + (b.gueltig ? "" : " – nur scheinbar") + "</p><ul>");
+      if (b.gueltig) {
+        t.push(b.unterMinSoc ? "<li class='schlecht'>Unter dem üblichen Mindestladezustand (meist über " + fv("batterie.minSoc") + ", wegen der Startfähigkeit): laden und die Ursache der Entladung suchen.</li>" : "<li class='gut'>Über dem üblichen Mindestladezustand von " + fv("batterie.minSoc") + ".</li>");
+        if (b.erstLaden) t.push("<li>Unter " + fv("batterie.einbau") + ": eine neue oder gelagerte Batterie vor dem Einbau laden (ZVEI).</li>");
+        if (b.nachladen) t.push("<li>Unter " + fv("batterie.nachladen") + ": gelagerte Batterie nachladen (ZVEI).</li>");
+        if (st.zelle) t.push("<li>Rechenbeispiel: " + K.battZellen(1).aktiv + " intakte Zellen × " + K.zahl(K.BATT_MODELL.zelleNenn) + " V = " + K.formatU(K.battZellen(1).U) + ". Laden hilft hier nicht.</li>");
+      }
+      t.push("</ul>");
+    }
+    $(".bt-befund", host).innerHTML = t.join("");
+    var ka = FB.ruhe.konv, ag = FB.ruhe.agm, aktiv = -1;
+    if (!verdeckt && b.gueltig) { var tab = FB.ruhe[st.art]; for (var i2 = 0; i2 < tab.length; i2++) if (b.anzeige >= tab[i2].v - 1e-9) { aktiv = i2; break; } }
+    $(".bt-tab tbody", host).innerHTML = ka.map(function (z, i) {
+      var soc = z.socBis !== undefined ? z.soc + "–" + z.socBis + " %" : z.soc + " %";
+      return "<tr" + (i === aktiv ? " class='bt-aktiv'" : "") + "><td>" + soc + "</td><td>" + K.formatU(z.v) + "</td><td>" + K.formatU(ag[i].v) + "</td></tr>";
+    }).join("");
+  }
+  host.addEventListener("click", function (ev) {
+    var a = ev.target.closest("[data-art]"), z = ev.target.closest("[data-zeit]");
+    if (a) { st.art = a.dataset.art; zeichnen(); return; }
+    if (z) { st.nachFahrt = z.dataset.zeit === "fahrt"; zeichnen(); return; }
+    if (ev.target.closest("[data-bt='zelle']")) {
+      st.zelle = !st.zelle; st.U = st.zelle ? K.battZellen(1).U : FB.ruhe[st.art][0].v;
+      var r = $("[data-bt='U']", host); if (r) r.value = st.U;
+      ev.target.closest("[data-bt='zelle']").textContent = st.zelle ? "Zelle wieder in Ordnung" : "Eine Zelle kurzschließen";
+      zeichnen();
+    }
+  });
+  host.addEventListener("input", function (ev) { if (ev.target.dataset.bt === "U") { st.U = +ev.target.value; zeichnen(); } });
+  zeichnen();
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; zeichnen(); } };
+}
+
+/* ---------- Ruhestrom messen und eingrenzen ---------- */
+var RUHE_ZANGE = 0.01;   // A  Auflösung der Stromzange im Modell (Modellannahme)
+var RUHE_FEHLER_WAHL = [
+  { wert: "", text: "kein Fehler", f: null },
+  { wert: "F31-zubehoer", text: "F31: nachgerüstetes Zubehör", f: { kreis: "F31", art: "zubehoer" } },
+  { wert: "F23-wach", text: "F23: Infotainment schläft nicht", f: { kreis: "F23", art: "wach" } },
+  { wert: "F14-wach", text: "F14: Komfortsteuergerät schläft nicht", f: { kreis: "F14", art: "wach" } },
+  { wert: "F27-leuchte", text: "F27: Kontakt klemmt, Leuchte an", f: { kreis: "F27", art: "leuchte" } }
+];
+function RuhestromLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall, KR = K.RUHE_KREISE;
+  var st = { t: fall ? fall.setup.t : 0, fehler: fall ? fall.setup.fehler : null, gezogen: {}, methode: "reihe", log: [], C: 70, hinweis: "" };
+  var h = "<div class='labor'>";
+  if (!fall) h += "<div class='lab-leiste'><label class='feld'>Fehler einbauen <select data-rs='fehler'>" + RUHE_FEHLER_WAHL.map(function (o) { return "<option value='" + o.wert + "'>" + esc(o.text) + "</option>"; }).join("") + "</select></label></div>";
+  h += "<div class='lab-leiste'><div class='seg' role='group' aria-label='Messverfahren'><button type='button' data-meth='reihe'>In Reihe, überbrückt</button><button type='button' data-meth='ohne'>In Reihe, ohne Überbrückung</button><button type='button' data-meth='zange'>Stromzange</button></div></div>" +
+    "<div class='lab-leiste'><button type='button' class='btn' data-rs='w5'>5 min warten</button><button type='button' class='btn' data-rs='w30'>30 min warten</button><button type='button' class='btn' data-rs='messen'>Ablesen</button></div>" +
+    "<p class='rs-uhr' aria-live='polite'></p>" + diagrammHost("rs-schema", 440, 150, "Sicherungskasten, Sicherung antippen zum Ziehen oder Stecken") +
+    "<ul class='klein rs-legende'>" + KR.map(function (k) { return "<li><b>" + k.id + "</b> " + esc(k.name) + "</li>"; }).join("") + "</ul>" +
+    "<table class='tab'><thead><tr><th>Zeit</th><th>Gezogen</th><th>Anzeige</th></tr></thead><tbody class='rs-log'></tbody></table>" +
+    "<p class='rs-stand'></p><div class='lab-leiste'><label class='feld'>Batterie für die Standzeit-Rechnung (Rechenbeispiel) <select data-rs='C'><option value='60'>60 Ah</option><option value='70' selected>70 Ah</option><option value='80'>80 Ah</option></select></label></div>" +
+    "<p class='klein'>Ströme, Nachlaufzeiten und Fehler sind Rechenbeispiele. Auflösung der Stromzange im Modell: " + K.formatI(RUHE_ZANGE) + ". " + esc(F.ruhestrom.grenze.text) + ".</p></div>";
+  host.innerHTML = h;
+  function anzeige() {
+    var I = K.ruheStrom(st.t, st.fehler, st.gezogen);
+    return st.methode === "zange" ? Math.round(I / RUHE_ZANGE) * RUHE_ZANGE : I;
+  }
+  function wecken(grund) { st.t = 0; st.hinweis = grund + " " + F.ruhestrom.wecken.text + "."; }
+  function zeichnen() {
+    var s = [], w = 58, x0 = 18;
+    s.push("<rect class='sg-box' x='8' y='14' width='424' height='96' rx='8'/>");
+    KR.forEach(function (k, i) {
+      var x = x0 + i * w, raus = !!st.gezogen[k.id], fehl = !verdeckt && st.fehler && st.fehler.kreis === k.id;
+      s.push("<g class='rs-sich klickbar' data-sich='" + k.id + "' role='button' tabindex='0' aria-label='Sicherung " + k.id + " " + esc(k.name) + (raus ? " gezogen" : " gesteckt") + "'>" +
+        "<rect class='treffer-box' x='" + (x - 4) + "' y='18' width='" + (w - 6) + "' height='120'/>" +
+        "<rect class='rs-sockel' x='" + x + "' y='30' width='" + (w - 14) + "' height='64' rx='4'/>" +
+        (raus ? "<text class='lbl' x='" + (x + (w - 14) / 2) + "' y='66' text-anchor='middle'>leer</text>"
+              : "<rect class='rs-einsatz" + (fehl ? " rs-fehl" : "") + "' x='" + (x + 6) + "' y='36' width='" + (w - 26) + "' height='52' rx='3'/>") +
+        "<text class='kn-txt' x='" + (x + (w - 14) / 2) + "' y='128' text-anchor='middle'>" + k.id + "</text></g>");
+    });
+    $(".rs-schema", host).innerHTML = s.join("");
+    host.querySelectorAll("[data-meth]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.meth === st.methode)); });
+    var T = K.ruheEinschlafzeit(st.gezogen);
+    $(".rs-uhr", host).innerHTML = "Zeit seit dem letzten Wecken: <b>" + st.t + " min</b>" + (verdeckt ? "" : " · im Beispiel schlafen alle Steuergeräte nach " + T + " min") +
+      (st.hinweis ? "<br><span class='klein'>" + esc(st.hinweis) + "</span>" : "");
+    $(".rs-log", host).innerHTML = st.log.map(function (e) {
+      return "<tr><td>" + e.t + " min</td><td>" + (e.gez.length ? e.gez.join(", ") : "–") + "</td><td><b>" + K.formatI(e.I) + "</b><br><span class='klein'>" + e.meth + "</span></td></tr>";
+    }).join("");
+    var letzt = st.log.length ? st.log[st.log.length - 1].I : null, std = letzt ? K.ruheStandzeit(st.C, letzt) : null;
+    $(".rs-stand", host).innerHTML = std === null ? "" : "Mit dem zuletzt abgelesenen Strom wäre eine volle " + st.C + "-Ah-Batterie nach ca. <b>" + K.zahl(std / 24, 1) + " Tagen</b> beim Mindestladezustand von " + fv("batterie.minSoc") + " (Rechenbeispiel ohne Selbstentladung).";
+  }
+  function ziehen(id) { st.gezogen[id] = !st.gezogen[id]; wecken("Sicherung " + id + (st.gezogen[id] ? " gezogen." : " gesteckt.")); zeichnen(); }
+  host.addEventListener("click", function (ev) {
+    var m = ev.target.closest("[data-meth]"), g = ev.target.closest("[data-sich]");
+    if (m) {
+      if (m.dataset.meth === "ohne" && st.methode !== "ohne") { st.methode = "ohne"; wecken("Beim Auftrennen ohne Überbrückung war die Versorgung kurz unterbrochen."); }
+      else { st.methode = m.dataset.meth; st.hinweis = ""; }
+      zeichnen(); return;
+    }
+    if (g) { ziehen(g.dataset.sich); return; }
+    var a = ev.target.closest("[data-rs]"); if (!a) return;
+    if (a.dataset.rs === "w5") { st.t += 5; st.hinweis = ""; zeichnen(); }
+    if (a.dataset.rs === "w30") { st.t += 30; st.hinweis = ""; zeichnen(); }
+    if (a.dataset.rs === "messen") {
+      st.log.push({ t: st.t, gez: KR.filter(function (k) { return st.gezogen[k.id]; }).map(function (k) { return k.id; }), I: anzeige(),
+                    meth: st.methode === "zange" ? "Stromzange" : "Amperemeter in Reihe" });
+      zeichnen();
+    }
+  });
+  host.addEventListener("keydown", function (ev) { var g = ev.target.closest && ev.target.closest("[data-sich]"); if (g && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); ziehen(g.dataset.sich); } });
+  host.addEventListener("change", function (ev) {
+    if (ev.target.dataset.rs === "fehler") { st.fehler = RUHE_FEHLER_WAHL.filter(function (o) { return o.wert === ev.target.value; })[0].f; st.log = []; zeichnen(); }
+    if (ev.target.dataset.rs === "C") { st.C = +ev.target.value; zeichnen(); }
+  });
+  zeichnen();
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; zeichnen(); } };
+}
+
+/* ---------- Spannungsfall im Starter- und Generatorkreis ---------- */
+var SF_NAMEN = {
+  starter:   { bplus: "Batterie Plus", anschluss: "Starter Hauptstromanschluss (Kl. 30)", gehaeuse: "Startergehäuse", motor: "Motorblock", bminus: "Batterie Minus", geraet: "Starter" },
+  generator: { bplus: "Batterie Plus", anschluss: "Generator Hauptstromanschluss (B+)", gehaeuse: "Generatorgehäuse", motor: "Motorblock", bminus: "Batterie Minus", geraet: "Generator" }
+};
+var SF_KURZ = { bplus: "B+", anschluss: "A", gehaeuse: "G", motor: "M", bminus: "B−" };
+function SpannungsfallLabor(host, opt) {
+  opt = opt || {};
+  var fall = opt.fall || null, verdeckt = !!fall, P = K.SF_PUNKTE;
+  var st = { kreis: fall ? fall.setup.kreis : "starter", fehler: fall ? fall.fehler : null, last: false, a: "bplus", b: "anschluss", log: [] };
+  var h = "<div class='labor'>";
+  if (!fall) h += "<div class='lab-leiste'><div class='seg' role='group' aria-label='Stromkreis'><button type='button' data-kreis='starter'>Starterkreis</button><button type='button' data-kreis='generator'>Generatorkreis</button></div>" +
+    "<label class='feld'>Fehler einbauen <select data-sf='fehler'><option value=''>kein Fehler</option><option value='plus'>Übergangswiderstand Plusleitung</option><option value='flansch'>Übergangswiderstand Gehäuse/Flansch</option><option value='masse'>Übergangswiderstand Massekabel</option></select></label></div>";
+  h += "<div class='lab-leiste'><button type='button' class='btn' data-sf='last' aria-pressed='false'></button></div>" +
+    diagrammHost("sf-schema", 450, 205, "Starter- oder Generatorstromkreis mit Messpunkten") +
+    "<div class='lab-leiste'><label class='feld'>Rote Messspitze <select data-sf='a'></select></label><label class='feld'>Schwarze Messspitze <select data-sf='b'></select></label>" +
+    "<button type='button' class='btn' data-sf='messen'>Messen</button></div>" +
+    "<table class='tab'><thead><tr><th>Strecke</th><th>Anzeige</th><th>Bewertung</th></tr></thead><tbody class='sf-log'></tbody></table>" +
+    "<p class='klein'>Grenzwerte: Beispielwerte von HELLA für das 12-V-Bordnetz, Leerlaufspannung der Batterie mindestens " + fv("spannungsfall.bedingung") + ". Am Fahrzeug gilt die Herstellervorgabe. Widerstände, Ströme und die Leerlaufspannung von " + K.formatU(K.SF_MODELL.U0) + " sind Rechenbeispiele.</p></div>";
+  host.innerHTML = h;
+  function auswahl() {
+    var N = SF_NAMEN[st.kreis], opts = function (sel) { return P.map(function (p) { return "<option value='" + p + "'" + (p === sel ? " selected" : "") + ">" + SF_KURZ[p] + " – " + esc(N[p]) + "</option>"; }).join(""); };
+    $("[data-sf='a']", host).innerHTML = opts(st.a); $("[data-sf='b']", host).innerHTML = opts(st.b);
+  }
+  function zeichnen() {
+    var N = SF_NAMEN[st.kreis], k = K.sfKreis(st.kreis, st.fehler, st.last), f = st.last ? " sf-fluss" : "", s = [];
+    var seg = function (id) { return "draht" + f + (!verdeckt && st.fehler === id ? " sf-fehler" : ""); };
+    s.push("<rect class='sg-box' x='14' y='70' width='96' height='60' rx='6'/><text class='lbl' x='62' y='98' text-anchor='middle'>Batterie</text><text class='lbl' x='62' y='112' text-anchor='middle'>" + K.formatU(K.SF_MODELL.U0) + " leer</text>" +
+      "<rect class='sg-box' x='318' y='70' width='110' height='56' rx='6'/><text class='lbl' x='373' y='102' text-anchor='middle'>" + N.geraet + "</text>" +
+      "<rect class='pa-masse' x='196' y='168' width='240' height='16' rx='3'/><text class='lbl' x='316' y='198' text-anchor='middle'>Motorblock</text>" +
+      "<path class='" + seg("plus") + "' d='M86 70 V36 H346 V70'/><text class='lbl' x='216' y='30' text-anchor='middle'>Plusleitung</text>" +
+      "<path class='" + seg("flansch") + "' d='M400 126 V168'/><text class='lbl' x='408' y='152'>Flansch</text>" +
+      "<path class='" + seg("masse") + "' d='M210 176 H86 V130'/><text class='lbl' x='150' y='170' text-anchor='middle'>Massekabel</text>");
+    var pos = { bplus: [86, 56], anschluss: [346, 56], gehaeuse: [400, 140], motor: [240, 176], bminus: [86, 146] };
+    P.forEach(function (p) { var q = pos[p]; s.push("<circle class='kn-pkt' cx='" + q[0] + "' cy='" + q[1] + "' r='4.5'/><text class='kn-txt' x='" + (q[0] + 8) + "' y='" + (q[1] - 6) + "'>" + SF_KURZ[p] + "</text>"); });
+    s.push("<text class='lbl' x='225' y='120' text-anchor='middle'>" + (st.last ? "Strom ca. " + K.formatI(k.I) : "kein Strom (keine Last)") + "</text>");
+    $(".sf-schema", host).innerHTML = s.join("");
+    host.querySelectorAll("[data-kreis]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.kreis === st.kreis)); });
+    var lb = $("[data-sf='last']", host); lb.setAttribute("aria-pressed", String(st.last));
+    lb.textContent = st.kreis === "starter" ? (st.last ? "Starter loslassen" : "Starter betätigen") : (st.last ? "Motor abstellen" : "Motor läuft, Generator lädt");
+    $(".sf-log", host).innerHTML = st.log.map(function (e) {
+      return "<tr><td>" + SF_KURZ[e.a] + " → " + SF_KURZ[e.b] + "<br><span class='klein'>" + (e.last ? "unter Last" : "ohne Last") + "</span></td><td class='q-wert'><b>" + K.formatU(e.r.U) + "</b></td><td>" +
+        (e.r.grenze === null ? "<span class='klein'>kein Grenzwert für diese Strecke</span>" : (e.r.ok ? "<span class='gut'>bis " + K.formatU(e.r.grenze) + ": in Ordnung</span>" : "<span class='schlecht'>über " + K.formatU(e.r.grenze) + "</span>") + (e.last ? "" : "<br><span class='klein'>ohne Last nicht aussagekräftig</span>")) + "</td></tr>";
+    }).join("");
+  }
+  host.addEventListener("click", function (ev) {
+    var kr = ev.target.closest("[data-kreis]");
+    if (kr) { st.kreis = kr.dataset.kreis; st.log = []; st.last = false; auswahl(); zeichnen(); return; }
+    var a = ev.target.closest("[data-sf]"); if (!a) return;
+    if (a.dataset.sf === "last") { st.last = !st.last; zeichnen(); }
+    if (a.dataset.sf === "messen") { st.log.push({ a: st.a, b: st.b, last: st.last, r: K.sfMessen(st.kreis, st.fehler, st.last, st.a, st.b) }); zeichnen(); }
+  });
+  host.addEventListener("change", function (ev) {
+    var d = ev.target.dataset.sf;
+    if (d === "a") st.a = ev.target.value; if (d === "b") st.b = ev.target.value;
+    if (d === "fehler") { st.fehler = ev.target.value || null; st.log = []; zeichnen(); }
+  });
+  auswahl(); zeichnen();
+  return { zerstoeren: function () {}, aufdecken: function () { verdeckt = false; zeichnen(); } };
+}
+
+/* ---------- Leitungen und Sicherungen ---------- */
+function LeitungLabor(host) {
+  var Q2 = F.leitung.rMax.map(function (e) { return e.qs; });
+  var st = { l: 3, q: 1.5, I: 15, rueck: false, sich: null };
+  var h = "<div class='labor'><div class='lab-leiste'>" +
+    "<label class='feld'>Länge: <b data-anz='l'></b><input type='range' data-lt='l' min='0.5' max='10' step='0.5' value='" + st.l + "'></label>" +
+    "<label class='feld'>Strom: <b data-anz='I'></b><input type='range' data-lt='I' min='1' max='100' step='1' value='" + st.I + "'></label></div>" +
+    "<div class='lab-leiste'><label class='feld'>Querschnitt <select data-lt='q'>" + Q2.map(function (q) { return "<option value='" + q + "'" + (q === st.q ? " selected" : "") + ">" + K.zahl(q) + " mm²</option>"; }).join("") + "</select></label>" +
+    "<label class='feld lt-check'><span><input type='checkbox' data-lt='rueck'> Rückleitung als Kabel (sonst über Masse, hier nicht gerechnet)</span></label></div>" +
+    "<table class='tab lt-tab'><tbody></tbody></table>" +
+    "<p class='klein'>Widerstand, Spannungsfall und Leistung: Rechenbeispiel mit ρ = 1/58 Ω·mm²/m bei 20 °C. Höchstwiderstand und Dauerstrom: HELLA-Übersicht (Anhaltspunkte).</p>" +
+    "<h3>Farbcode der Flachstecksicherungen</h3>" + diagrammHost("lt-sich", 440, 120, "Flachstecksicherungen nach Farbe, antippen für den Nennstrom") +
+    "<p class='lt-sich-txt' aria-live='polite'>Tippe auf eine Sicherung.</p><p class='klein'>" + esc(F.sicherung.aufdruck.text) + ". Farben nach Littelfuse (Bauform ATO/Mini).</p></div>";
+  host.innerHTML = h;
+  function rechnen() {
+    var r = K.leitungRechnen(st.l, st.q, st.I, st.rueck);
+    $("[data-anz='l']", host).textContent = K.zahl(st.l) + " m"; $("[data-anz='I']", host).textContent = K.zahl(st.I) + " A";
+    var z = [
+      ["Gerechnete Länge", K.zahl(r.lGesamt) + " m"],
+      ["Widerstand R = ρ · l / A", K.formatR(r.R)],
+      ["Höchstwiderstand nach Tabelle", r.rMax === null ? "–" : K.formatR(r.rMax)],
+      ["Spannungsfall ΔU = I · R", K.formatU(r.dU)],
+      ["Verlustleistung P = I² · R", K.zahl(r.P, r.P < 10 ? 2 : 1) + " W"],
+      ["Dauerstrom (Anhaltspunkt)", r.dauer === null ? "–" : K.zahl(r.dauer) + " A " + (r.ueberDauer ? "<span class='schlecht'>überschritten</span>" : "<span class='gut'>eingehalten</span>")]
+    ];
+    $(".lt-tab tbody", host).innerHTML = z.map(function (x) { return "<tr><td>" + x[0] + "</td><td class='q-wert'><b>" + x[1] + "</b></td></tr>"; }).join("");
+  }
+  function sicherungen() {
+    var FA = F.sicherung.farben, w = 33, s = [];
+    FA.forEach(function (f, i) {
+      var x = 6 + i * w, sel = st.sich === i;
+      s.push("<g class='lt-fuse klickbar" + (sel ? " gewaehlt" : "") + "' data-fuse='" + i + "' role='button' tabindex='0' aria-label='Sicherung " + esc(f.farbe) + "'>" +
+        "<rect class='treffer-box' x='" + x + "' y='4' width='" + (w - 2) + "' height='108'/>" +
+        "<rect class='lt-griff' x='" + (x + 2) + "' y='14' width='" + (w - 6) + "' height='40' rx='4' style='fill:" + f.css + "'/>" +
+        "<rect class='lt-bein' x='" + (x + 5) + "' y='54' width='7' height='26'/><rect class='lt-bein' x='" + (x + w - 15) + "' y='54' width='7' height='26'/>" +
+        "<text class='lbl' x='" + (x + (w - 2) / 2) + "' y='100' text-anchor='middle'>" + K.zahl(f.v) + "</text></g>");
+    });
+    $(".lt-sich", host).innerHTML = s.join("");
+  }
+  function waehlen(i) { st.sich = +i; var f = F.sicherung.farben[st.sich]; $(".lt-sich-txt", host).innerHTML = "<b>" + esc(f.farbe) + "</b>: " + K.zahl(f.v) + " A" + (f.n ? " <span class='klein'>(" + esc(f.n) + ")</span>" : ""); sicherungen(); }
+  host.addEventListener("input", function (ev) { var d = ev.target.dataset.lt; if (d === "l" || d === "I") { st[d] = +ev.target.value; rechnen(); } });
+  host.addEventListener("change", function (ev) { var d = ev.target.dataset.lt; if (d === "q") { st.q = +ev.target.value; rechnen(); } if (d === "rueck") { st.rueck = ev.target.checked; rechnen(); } });
+  host.addEventListener("click", function (ev) { var g = ev.target.closest("[data-fuse]"); if (g) waehlen(g.dataset.fuse); });
+  host.addEventListener("keydown", function (ev) { var g = ev.target.closest && ev.target.closest("[data-fuse]"); if (g && (ev.key === "Enter" || ev.key === " ")) { ev.preventDefault(); waehlen(g.dataset.fuse); } });
+  rechnen(); sicherungen();
+  return { zerstoeren: function () {}, aufdecken: function () {} };
+}
 var LABORE = { sensoren: SensorLabor, pwm: PwmLabor, can: CanLabor, lin: LinLabor, flexray: FlexrayLabor, busvergleich: BusVergleichLabor,
-               freischalten: FreischaltLabor, isolation: IsolationsLabor, potenzial: PotenzialLabor, pilotlinie: PilotlinieLabor };
+               freischalten: FreischaltLabor, isolation: IsolationsLabor, potenzial: PotenzialLabor, pilotlinie: PilotlinieLabor,
+               batterie: BatterieLabor, ruhestrom: RuhestromLabor, spannungsfall: SpannungsfallLabor, leitung: LeitungLabor };
 var LABOR_INTRO = {
   sensoren: "Sensorsignale und Kennlinien – schematische Rechenmodelle, Werte sind Rechenbeispiele.",
   pwm: "PWM-Ansteuerung eines Aktors – Rechenmodell mit ohmscher Last.",
@@ -4257,7 +5016,11 @@ var LABOR_INTRO = {
   freischalten: "Freischalten als geführte Schrittfolge: Wähle jeweils den nächsten Schritt. Falsche Schritte werden erklärt.",
   isolation: "Isolationsmessung am HV-Verteiler mit Fehlersuche durch Abstecken – Rechenmodell, Werte sind Rechenbeispiele.",
   potenzial: "Potenzialausgleichsmessung: Zwei- und Vierleitermessung im Vergleich – Rechenmodell, Werte sind Rechenbeispiele.",
-  pilotlinie: "Pilotlinie (HVIL) als Reihenschaltung von Kontakten mit Durchgangsprüfung – schematisch."
+  pilotlinie: "Pilotlinie (HVIL) als Reihenschaltung von Kontakten mit Durchgangsprüfung – schematisch.",
+  batterie: "Ruhespannung messen und den Ladezustand nach Tabelle bewerten – mit Messzeitpunkt und defekter Zelle.",
+  ruhestrom: "Ruhestrom messen und den Verbraucher durch Ziehen von Sicherungen eingrenzen – Rechenmodell, Werte sind Rechenbeispiele.",
+  spannungsfall: "Spannungsfälle im Starter- und Generatorkreis unter Last messen – Rechenmodell, Grenzwerte sind HELLA-Beispielwerte.",
+  leitung: "Leitungswiderstand, Spannungsfall und Erwärmung berechnen; Farbcode der Flachstecksicherungen."
 };
 
 var aktivesLabor = null;
@@ -4591,7 +5354,9 @@ function quelleHTML(q) {
 function seiteFakten() {
   setzeTitel("Fachwerte & Quellen");
   var GRUPPEN = [["hv", "Hochvolt (UN R100)"], ["ove", "Österreich: OVE-Richtlinie R 19"], ["can", "CAN"], ["lin", "LIN"], ["flexray", "FlexRay"], ["eth", "Automotive Ethernet"],
-                 ["klemmen", "Klemmenbezeichnungen (DIN 72552)"], ["generator", "Generator"], ["motor", "Elektromotoren, Starter"], ["sensor", "Sensoren"], ["aktor", "Aktoren (PWM)"], ["diode", "Diode und Freilaufdiode"], ["messgeraet", "Messgerät"], ["physik", "Physik"]];
+                 ["klemmen", "Klemmenbezeichnungen (DIN 72552)"], ["generator", "Generator"], ["motor", "Elektromotoren, Starter"], ["sensor", "Sensoren"], ["aktor", "Aktoren (PWM)"], ["diode", "Diode und Freilaufdiode"],
+                 ["batterie", "Starterbatterie"], ["ruhestrom", "Ruhestrom"], ["spannungsfall", "Spannungsfall (HELLA-Beispielwerte)"], ["leitung", "Leitungen"], ["sicherung", "Flachstecksicherungen"],
+                 ["messgeraet", "Messgerät"], ["physik", "Physik"]];
   var h = "<nav class='brot'><a href='#/'>Themen</a> › Fachwerte</nav><h2>Fachwerte & Quellen</h2>" +
     "<p>Stand: " + esc(F.meta.stand) + ", geprüft am " + esc(F.meta.geprueft) + ". Alle Zahlenwerte der App kommen aus dieser Tabelle oder sind als Rechenbeispiel gekennzeichnet.</p>" +
     "<p class='legende'>" + Object.keys(STATUS_TXT).map(function (k) { return "<span class='st st-" + k + "'>" + STATUS_TXT[k][0] + "</span> " + esc(STATUS_TXT[k][1]); }).join("<br>") + "</p>";

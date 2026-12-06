@@ -19,9 +19,13 @@ Cloudflare Pages ausgeliefert. Die Oberfläche ist deutsch.
 | Sensoren und Aktoren | Sensoren (NTC, Induktivgeber, Hallgeber, Lambdasonde) | Kennlinien, Geberrad 60 − 2 mit Oszillogramm | 4 (Signal deuten) |
 | Sensoren und Aktoren | Aktoren mit PWM | Tastverhältnis, Messpunkt masse-/plusseitig, Multimeter-Mittelwert | 3 (Signal deuten) |
 | Sensoren und Aktoren | Elektromotoren (Reihenschluss-, Permanentmagnet-, Schritt-, BLDC-, Asynchron- und Synchronmotor) | Fensterheber mit Drehrichtungsumkehr über zwei Relais | 2 |
+| Lade- und Startsystem | Starterbatterie | Ruhespannung → Ladezustand nach Tabelle (konventionell/AGM), Messzeitpunkt, kurzgeschlossene Zelle | 5 |
 | Lade- und Startsystem | Generator (Drehstrom, B6-Gleichrichter, Regler, LIN) | Sternschaltung und B6-Brücke mit leitenden Dioden und Oszillogramm | 4 (Oszillogramm deuten) |
 | Lade- und Startsystem | Ladesystem | Schaltungslabor mit Ladekontrollleuchte, B+ und Masse | 3 |
 | Lade- und Startsystem | Startsystem | Schaltungslabor mit Magnetschalter und Hauptstromkreis | 3 |
+| Bordnetz und Messen | Ruhestrommessung | Sicherungskasten, Einschlafzeit, Amperemeter/Stromzange, Eingrenzen durch Ziehen, Standzeit | 4 |
+| Bordnetz und Messen | Spannungsfallmessung | Starter- und Generatorkreis unter Last, Messspitzen frei wählbar, HELLA-Beispielgrenzwerte | 5 |
+| Bordnetz und Messen | Leitungen und Sicherungen | Leitungsrechner (R, ΔU, P, Dauerstrom), Farbcode der Flachstecksicherungen | 5 |
 | Bussysteme | CAN-Bus: Rahmen und Arbitrierung | Arbitrierung zweier Sender Bit für Bit, Datenrahmen mit CRC-15 und Bitstuffing, Widerstandsmessung; eigene Oszi-Referenzbilder | 4 |
 | Bussysteme | LIN-Bus | Kopf (Break, Sync, PID) und Antwort (Daten, Prüfsumme) als Pegelverlauf, Fehler einbaubar; eigene Oszi-Referenzbilder | 4 |
 | Bussysteme | FlexRay | Kommunikationszyklus mit statischem und dynamischem Segment (Minislots), Symbolfenster, NIT; Pegel BP/BM | 2 |
@@ -38,7 +42,7 @@ Arbeiten nur mit Qualifikation und nach Herstellervorgabe.“
 
 | Datei | Zweck |
 |---|---|
-| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor-, PWM-, Bus- und Hochvoltmodelle sowie das Lernsystem (ohne DOM), `<script id="ui">` die Oberfläche |
+| `index.html` | die ganze App: `<script id="kern">` enthält FACTS, Engine, Netzlisten, Generator-, Freilauf-, Sensor-, PWM-, Bus-, Hochvolt- und Bordnetzmodelle sowie das Lernsystem (ohne DOM), `<script id="ui">` die Oberfläche |
 | `manifest.webmanifest` | PWA-Manifest |
 | `sw.js` | Service Worker: Precache; Navigation network-first, alles andere cache-first; Update erst nach Bestätigung durch den Nutzer |
 | `icons/` | SVG-Quellen sowie PNGs (192, 512, maskable, apple-touch) |
@@ -172,6 +176,23 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   welches Gebiet am meisten Übung braucht (ab 3 Versuchen). Ohne Versuche steht dort „noch keine Versuche“ statt 0 %.
 - Fortschrittsdatei: neue Felder `sr` und `pruefungen`, die beim Import geprüft werden. Ältere Dateien ohne diese Felder lassen sich weiter importieren.
 
+## Bordnetz und Messen Paket 7 (Rechenbeispiele, schematisch)
+
+- **Starterbatterie**: Ladezustand aus der Ruhespannung nach der Tabelle von Banner Batterien (über ADAC), getrennt für
+  konventionell und AGM; zwischen Tabellenwerten linear (Rechenbeispiel), unter 20 % nur als Bereich. Regeln aus den
+  ZVEI-Merkblättern 28 und 32: unter 12,5 V vor dem Einbau laden, unter 12,4 V nachladen, Mindestladezustand meist über 50 %,
+  Ladespannung im Fahrzeug höchstens 14,8 V, Minuszange beim Laden mit Batteriesensor an den Motorblock. Gemessen direkt nach
+  der Fahrt zeigt das Modell 0,25 V mehr (Rechenbeispiel) und die Messung gilt als nicht aussagekräftig.
+- **Ruhestrom**: sieben Stromkreise mit Wach- und Schlafstrom und Nachlaufzeit (`RUHE_KREISE`, Rechenbeispiele, alle schlafen nach
+  25 min, dann 18 mA). Ziehen einer Sicherung oder Anklemmen ohne Überbrückung weckt die Steuergeräte (Werkstattquelle,
+  sekundär). Stromzange mit 10 mA Auflösung (Modellannahme). Einen festen Grenzwert zeigt die App nicht: Er ist
+  herstellerabhängig. Standzeit = Kapazität × (100 % − Mindestladezustand) / Strom, ohne Selbstentladung.
+- **Spannungsfall**: Reihenkreis Batterie (12,6 V, 12 mΩ) – Plusleitung – Starter (60 mΩ) bzw. Generator (60 A) – Flansch –
+  Massekabel, Leitungswiderstand mit ρ = 1/58 Ω·mm²/m. Ein Fehler addiert 8 mΩ. Grenzwerte sind die Beispielwerte aus dem
+  HELLA-Datenblatt „Masse (31) – Fehlersuche“ (z. B. Batterie Plus–Starter 0,5 V, Minus–Startergehäuse 0,3 V).
+- **Leitungen**: R = ρ · l / A, ΔU = I · R, P = I² · R. Höchstwiderstand je Meter und Dauerstrom-Anhaltspunkte aus der
+  HELLA-Übersicht (1 bis 50 mm²). Farbcode der Flachstecksicherungen 1–40 A nach der Littelfuse-Tabelle.
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
@@ -186,8 +207,9 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
       Pilotlinie als eigene Animation mit Durchgangsprüfung, Freischalten als geführte Schrittfolge; Sicherheitshinweis oben
       auf jeder HV-Seite
 - [x] **Paket 6** Lernsystem: Lernkartei (Spaced Repetition), Prüfungsmodus mit Zeitlimit, Auswertung nach Themengebiet
-- [ ] Übernahme der bestehenden Module und der 14 Trainingsfälle aus der bisherigen
-      Trainer-`index.html`; diese Datei lag noch nicht vor
+- [x] **Paket 7** Bordnetz und Messen: Starterbatterie, Ruhestrommessung, Spannungsfallmessung, Leitungen und Sicherungen
+- [ ] **Pakete 8–13** Ausbau auf den kompletten Lehrplan, siehe [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
+      (die frühere Trainer-`index.html` mit 14 Fällen ist nicht mehr vorhanden; die Inhalte entstehen neu)
 
 ## Offene Punkte (TODO-PRUEFEN)
 

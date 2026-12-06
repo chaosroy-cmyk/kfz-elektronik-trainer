@@ -797,3 +797,88 @@ test("Auswertung nach Themengebiet: fehlende Versuche sind null, nicht 0", () =>
   assert.equal(g1.faellig, 1); assert.equal(g1.sicher, 1);
   assert.equal(g2.quote, null); assert.equal(g2.bearbeitet, 0);
 });
+
+/* ---------------- Paket 7: Bordnetz und Messen ---------------- */
+test("Starterbatterie: Ladezustand aus Ruhespannung nach Tabelle", () => {
+  const F = K.FACTS.batterie;
+  for (const art of ["konv", "agm"]) {
+    const t = F.ruhe[art];
+    for (let i = 1; i < t.length; i++) assert.ok(t[i].v < t[i - 1].v && t[i].soc < t[i - 1].soc, art + ": Tabelle fallend");
+    for (const z of t) if (z.socBis === undefined) assert.equal(K.battLadezustand(z.v, art).soc, z.soc, art + " " + z.v);
+  }
+  assert.equal(K.battLadezustand(13.1, "konv").soc, 100);
+  nah(K.battLadezustand(12.25, "konv").soc, 55, 1e-9, "linear zwischen 12,2 V (50 %) und 12,3 V (60 %)");
+  assert.equal(K.battLadezustand(12.25, "agm").soc, 50, "AGM-Tabelle: 12,25 V = 50 %");
+  const unter = K.battLadezustand(11.5, "konv"); assert.equal(unter.soc, null); assert.match(unter.text, /unter 20/);
+  assert.equal(K.battLadezustand(10.5, "konv").text, "0–10 %");
+  assert.equal(K.battLadezustand(10.0, "agm").soc, null);
+  assert.throws(() => K.battLadezustand(12, "efb"));
+});
+test("Starterbatterie: ZVEI-Regeln, Messung nach Fahrt, Zellen", () => {
+  let b = K.battBewertung(12.45, "konv", false);
+  assert.equal(b.gueltig, true); assert.equal(b.nachladen, false); assert.equal(b.erstLaden, true);
+  b = K.battBewertung(12.35, "konv", false); assert.equal(b.nachladen, true);
+  b = K.battBewertung(12.55, "konv", true);
+  assert.equal(b.gueltig, false); nah(b.anzeige, 12.55 + K.BATT_MODELL.oberflaeche);
+  assert.equal(K.battBewertung(12.25, "agm", false).unterMinSoc, false, "genau 50 % ist nicht unter 50 %");
+  assert.equal(K.battBewertung(12.2, "agm", false).unterMinSoc, true);
+  const z = K.battZellen(1); assert.equal(z.zellen, 6); assert.equal(z.aktiv, 5); nah(z.U, 5 * K.BATT_MODELL.zelleNenn);
+  assert.equal(K.FACTS.batterie.gasung.v / K.FACTS.batterie.zellen.v, 2.4, "14,4 V = 2,4 V je Zelle");
+});
+test("Ruhestrom: Nachlauf, Einschlafen, Fehlerbilder, Sicherung ziehen", () => {
+  const schlaf = K.RUHE_KREISE.reduce((s, k) => s + k.schlaf, 0);
+  const T = K.ruheEinschlafzeit();
+  assert.equal(T, Math.max(...K.RUHE_KREISE.map(k => k.nachlauf)));
+  nah(K.ruheStrom(T, null), schlaf); assert.ok(K.ruheStrom(0, null) > 10 * schlaf, "direkt nach dem Verriegeln viel höher");
+  assert.ok(schlaf < 0.05, "Beispielfahrzeug schläft mit wenigen 10 mA");
+  const fz = { kreis: "F31", art: "zubehoer" };
+  nah(K.ruheStrom(T, fz), schlaf + K.RUHE_FEHLER.zubehoer.strom);
+  nah(K.ruheStrom(T, fz, { F31: true }), schlaf - K.RUHE_KREISE.find(k => k.id === "F31").schlaf, 1e-9, "Ziehen von F31 entfernt den Fehler");
+  nah(K.ruheStrom(T, fz, { F14: true }), schlaf + K.RUHE_FEHLER.zubehoer.strom - 0.006, 1e-9, "anderer Kreis ändert wenig");
+  const fw = { kreis: "F23", art: "wach" }, k23 = K.RUHE_KREISE.find(k => k.id === "F23");
+  nah(K.ruheStrom(T + 100, fw), schlaf - k23.schlaf + k23.wach, 1e-9, "bleibt wach");
+  assert.ok(K.ruheEinschlafzeit({ F35: true }) < T);
+  for (const liste of [K.SIGNAL_FAELLE.ruhestrom]) for (const f of liste) if (f.setup.fehler) assert.ok(K.RUHE_KREISE.some(k => k.id === f.setup.fehler.kreis) && f.loesung === f.setup.fehler.kreis);
+});
+test("Ruhestrom: Standzeit bis zum Mindestladezustand", () => {
+  nah(K.ruheStandzeit(70, 0.3), 70 * 0.5 / 0.3);
+  nah(K.ruheStandzeit(60, 0.03, 80), 60 * 0.3 / 0.03);
+  assert.equal(K.ruheStandzeit(70, 0), null); assert.equal(K.ruheStandzeit(70, 0.1, 40), 0);
+});
+test("Spannungsfall: Starterkreis gegen Handrechnung, ohne Last 0 V", () => {
+  const M = K.SF_MODELL, rho = rhoCu;
+  const Rp = rho * 1.0 / 25 + 0.0006, Rf = 0.0003, Rm = rho * 0.6 / 25 + 0.0006;
+  nah(K.sfSegmentR("plus"), Rp); nah(K.sfSegmentR("masse"), Rm); nah(K.sfSegmentR("flansch", "flansch"), Rf + M.rFehler);
+  const I = M.U0 / (M.Ri + Rp + M.starter.Rlast + Rf + Rm), k = K.sfKreis("starter", null, true);
+  nah(k.I, I); nah(k.V.bplus - k.V.anschluss, I * Rp); nah(k.V.gehaeuse - k.V.motor, I * Rf); nah(k.V.motor, I * Rm);
+  nah(k.V.anschluss - k.V.gehaeuse, I * M.starter.Rlast, 1e-9, "Spannung am Starter");
+  const leer = K.sfMessen("starter", "masse", false, "bminus", "motor");
+  assert.equal(leer.U, 0); assert.equal(leer.ok, true);
+  // ohne Fehler alle Strecken unter dem Beispielgrenzwert, mit Fehler die betroffene darüber
+  for (const kreis of ["starter", "generator"]) {
+    for (const g of K.SF_GRENZEN[kreis]) assert.equal(K.sfMessen(kreis, null, true, g.a, g.b).ok, true, kreis + " " + g.f + " ohne Fehler");
+    const fehlStrecken = { plus: ["bplus|anschluss"], flansch: ["gehaeuse|motor", "bminus|gehaeuse"], masse: ["bminus|motor", "bminus|gehaeuse"] };
+    for (const [fehler, schlecht] of Object.entries(fehlStrecken))
+      for (const g of K.SF_GRENZEN[kreis]) assert.equal(K.sfMessen(kreis, fehler, true, g.a, g.b).ok, !schlecht.includes(g.a + "|" + g.b), kreis + "/" + fehler + ": " + g.f);
+  }
+  const ohne = K.sfMessen("starter", null, true, "bplus", "gehaeuse"); assert.equal(ohne.grenze, null); assert.equal(ohne.ok, null);
+  const gen = K.sfKreis("generator", null, true);
+  assert.ok(gen.V.anschluss > gen.V.bplus && gen.V.motor < 0, "Generator speist: Strom fließt zur Batterie");
+  assert.throws(() => K.sfKreis("licht", null, true));
+});
+test("Leitung: Widerstand, Spannungsfall, Tabellen, Sicherungsfarben", () => {
+  const r = K.leitungRechnen(5, 1.5, 15);
+  nah(r.R, rhoCu * 5 / 1.5); nah(r.dU, 15 * rhoCu * 5 / 1.5); nah(r.P, 225 * rhoCu * 5 / 1.5);
+  nah(r.rMax, 0.0127 * 5); assert.equal(r.dauer, 20); assert.equal(r.ueberDauer, false);
+  const h = K.leitungRechnen(2, 1, 12, true); assert.equal(h.lGesamt, 4); assert.equal(h.ueberDauer, true);
+  assert.equal(K.leitungRechnen(1, 0.75, 1).rMax, null, "Querschnitt nicht in der Tabelle");
+  // Rechenwert mit idealem Kupfer liegt unter dem Höchstwert der Tabelle
+  for (const e of K.FACTS.leitung.rMax) assert.ok(rhoCu / e.qs * 1000 <= e.v, e.qs + " mm²");
+  assert.equal(K.leitungQuerschnitt(20), 1.5); assert.equal(K.leitungQuerschnitt(21), 2.5); assert.equal(K.leitungQuerschnitt(500), null);
+  const f = K.FACTS.sicherung.farben;
+  for (let i = 1; i < f.length; i++) assert.ok(f[i].v > f[i - 1].v);
+  assert.equal(new Set(f.map(x => x.farbe)).size, f.length);
+  assert.equal(K.sicherungFarbe(15).farbe, "blau"); assert.equal(K.sicherungFarbe(10).farbe, "rot"); assert.equal(K.sicherungFarbe(12), null);
+  const lt1 = K.SIGNAL_FAELLE.leitungen.find(x => x.id === "lt-1");
+  assert.equal(lt1.antworten.find(a => a.id === lt1.loesung).text, K.zahl(r.dU, 2) + " V");
+});

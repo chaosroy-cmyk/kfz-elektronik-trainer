@@ -285,6 +285,88 @@ server.listen(0, "127.0.0.1", async () => {
     const gesp = JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1")));
     pruefe(gesp.faelle["gsk-1"].richtig === 1, "Ergebnis in localStorage gespeichert");
 
+    // Paket 7: Bordnetz und Messen
+    for (const id of ["starterbatterie", "ruhestrom", "spannungsfall", "leitungen"]) {
+      for (const teil of ["funktion", "aufbau", "fehler"]) {
+        await p.goto(base + "index.html#/thema/" + id + "/" + teil);
+        await p.waitForFunction(t => document.querySelector(".brot") && document.querySelector(".brot").textContent.includes(t), id === "leitungen" ? "Leitungen" : id === "starterbatterie" ? "Starterbatterie" : id === "ruhestrom" ? "Ruhestrom" : "Spannungsfall");
+      }
+    }
+    pruefe(!/undefined|NaN/.test(await txt("main")), "Paket 7: Thementexte ohne undefined/NaN");
+    // Starterbatterie
+    await p.goto(base + "index.html#/thema/starterbatterie/animation"); await p.waitForSelector(".bt-befund");
+    await p.$eval("[data-bt='U']", e => { e.value = "12.25"; e.dispatchEvent(new Event("input", { bubbles: true })); });
+    pruefe(/ca\. 55 %/.test(await txt(".bt-befund")), "Batterie konventionell 12,25 V → ca. 55 %");
+    await p.click("[data-art='agm']");
+    pruefe(/Ladezustand nach Tabelle \(AGM\): 50 %/.test(await txt(".bt-befund")) && (await p.$$(".bt-aktiv")).length === 1, "AGM 12,25 V → 50 %, Tabellenzeile markiert");
+    await p.click("[data-zeit='fahrt']");
+    pruefe(/nicht aussagekräftig/.test(await txt(".bt-befund")) && /12,50 V/.test(await txt(".bt-schema")), "Messung direkt nach der Fahrt: Anzeige höher, nicht aussagekräftig");
+    await p.click("[data-zeit='ruhe']"); await p.click("[data-bt='zelle']");
+    pruefe(/10,50 V/.test(await txt(".bt-schema")) && (await p.$$(".bt-defekt")).length === 1 && /Laden hilft hier nicht/.test(await txt(".bt-befund")), "Kurzgeschlossene Zelle: 5 × 2,1 V");
+    await shot("batterie.png");
+    await p.goto(base + "index.html#/fall/batt-5"); await p.waitForSelector(".bt-befund");
+    pruefe((await p.$$(".bt-defekt")).length === 0 && /Bewerte die Anzeige selbst/.test(await txt(".bt-befund")), "Batteriefall: Befund verdeckt");
+    await p.selectOption("#antwort", "zelle"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")), "Batteriefall lösbar");
+    // Ruhestrom
+    await p.goto(base + "index.html#/thema/ruhestrom/animation"); await p.waitForSelector(".rs-schema .rs-sich");
+    await p.click("[data-rs='messen']");
+    const ruheWach = await txt(".rs-log tr:last-child td:nth-child(3) b");
+    await p.click("[data-rs='w30']"); await p.click("[data-rs='messen']");
+    pruefe(/A$/.test(ruheWach) && /18,0 mA/.test(await txt(".rs-log tr:last-child")), "Ruhestrom: erst Wachstrom (" + ruheWach + "), nach 30 min 18,0 mA");
+    await p.selectOption("[data-rs='fehler']", "F31-zubehoer"); await p.click("[data-rs='w30']"); await p.click("[data-rs='messen']");
+    pruefe(/138 mA/.test(await txt(".rs-log")), "Fehler Zubehör: 138 mA");
+    await p.click("[data-sich='F31']");
+    pruefe(/0 min/.test(await txt(".rs-uhr")) && /wecken/.test(await txt(".rs-uhr")), "Sicherung ziehen weckt die Steuergeräte");
+    await p.click("[data-rs='w30']"); await p.click("[data-rs='messen']");
+    pruefe(/F31/.test(await txt(".rs-log tr:last-child")) && /18,0 mA/.test(await txt(".rs-log tr:last-child")), "F31 gezogen: Strom fällt auf den Normalwert");
+    await p.click("[data-meth='zange']"); await p.click("[data-rs='messen']");
+    pruefe(/20,0 mA/.test(await txt(".rs-log tr:last-child")) && /Stromzange/.test(await txt(".rs-log tr:last-child")), "Stromzange zeigt gerundet (Auflösung 10 mA)");
+    await p.click("[data-meth='ohne']");
+    pruefe(/0 min/.test(await txt(".rs-uhr")), "Ohne Überbrückung angeklemmt: geweckt");
+    pruefe(/Tagen/.test(await txt(".rs-stand")), "Standzeit-Rechnung angezeigt");
+    await shot("ruhestrom.png");
+    await p.goto(base + "index.html#/fall/rs-3"); await p.waitForSelector(".rs-uhr");
+    pruefe(!/schlafen alle/.test(await txt(".rs-uhr")) && /3 min/.test(await txt(".rs-uhr")), "Ruhestromfall startet nach 3 min, Einschlafzeit verdeckt");
+    // Spannungsfall
+    await p.goto(base + "index.html#/thema/spannungsfall/animation"); await p.waitForSelector(".sf-schema circle");
+    await p.selectOption("[data-sf='fehler']", "masse");
+    await p.selectOption("[data-sf='a']", "motor"); await p.selectOption("[data-sf='b']", "bminus"); await p.click("[data-sf='messen']");
+    pruefe(/0,0 mV/.test(await txt(".sf-log tr:last-child")) && /ohne Last nicht aussagekräftig/.test(await txt(".sf-log tr:last-child")), "Spannungsfall ohne Last: 0 mV");
+    await p.click("[data-sf='last']"); await p.click("[data-sf='messen']");
+    pruefe(/über 200 mV/.test(await txt(".sf-log tr:last-child")), "Massekabel mit Übergangswiderstand: über 0,2 V");
+    await p.selectOption("[data-sf='a']", "bplus"); await p.selectOption("[data-sf='b']", "anschluss"); await p.click("[data-sf='messen']");
+    pruefe(/in Ordnung/.test(await txt(".sf-log tr:last-child")), "Plusleitung in Ordnung");
+    pruefe((await p.$$(".sf-schema .sf-fluss")).length >= 3 && (await p.$$(".sf-schema .sf-fehler")).length === 1, "Stromfluss animiert, Fehlerstelle markiert");
+    await shot("spannungsfall.png");
+    await p.click("[data-kreis='generator']");
+    pruefe(/Generator lädt/.test(await txt("[data-sf='last']")) && (await p.$$(".sf-log tr")).length === 0, "Generatorkreis umschaltbar");
+    await p.goto(base + "index.html#/fall/sf-3"); await p.waitForSelector(".sf-schema circle");
+    pruefe((await p.$$(".sf-schema .sf-fehler")).length === 0 && !(await p.$("[data-sf='fehler']")), "Spannungsfall-Fall: Fehler verdeckt");
+    await p.click("[data-sf='last']"); await p.selectOption("[data-sf='a']", "gehaeuse"); await p.selectOption("[data-sf='b']", "motor"); await p.click("[data-sf='messen']");
+    pruefe(/über 100 mV/.test(await txt(".sf-log")), "Generatorbefestigung über 0,1 V");
+    await p.selectOption("#antwort", "flansch"); await p.click("#pruefen");
+    pruefe(/Richtig/.test(await txt("#rueck")) && (await p.$$(".sf-schema .sf-fehler")).length === 1, "Fall gelöst, Fehlerstelle aufgedeckt");
+    // Leitungen
+    await p.goto(base + "index.html#/thema/leitungen/animation"); await p.waitForSelector(".lt-tab tr");
+    await p.$eval("[data-lt='l']", e => { e.value = "5"; e.dispatchEvent(new Event("input", { bubbles: true })); });
+    pruefe(/862 mV/.test(await txt(".lt-tab")) && /eingehalten/.test(await txt(".lt-tab")), "Leitung 5 m, 1,5 mm², 15 A → 862 mV");
+    await p.$eval("[data-lt='I']", e => { e.value = "25"; e.dispatchEvent(new Event("input", { bubbles: true })); });
+    pruefe(/überschritten/.test(await txt(".lt-tab")), "25 A auf 1,5 mm²: Dauerstrom überschritten");
+    await p.click("[data-fuse='7']");
+    pruefe(/blau: 15 A/.test(await txt(".lt-sich-txt")), "Sicherung blau = 15 A");
+    await shot("leitungen.png");
+    await p.goto(base + "index.html#/fakten"); await p.waitForSelector(".fakt");
+    pruefe(/Starterbatterie/.test(await txt("main")) && /Flachstecksicherungen/.test(await txt("main")) && /Spannungsfall \(HELLA/.test(await txt("main")), "Fachwerte-Seite zeigt Paket-7-Gruppen");
+    for (const w of [360, 390]) {
+      await p.setViewportSize({ width: w, height: 800 });
+      for (const r of ["thema/starterbatterie/animation", "thema/ruhestrom/animation", "thema/spannungsfall/animation", "thema/leitungen/animation", "thema/leitungen/aufbau", "thema/spannungsfall/aufbau"]) {
+        await p.goto(base + "index.html#/" + r); await p.waitForSelector("main h2, main .labor");
+        const sw = await p.evaluate(() => document.documentElement.scrollWidth);
+        pruefe(sw <= w, "Breite " + w + " px ohne Querscrollen: " + r + " (" + sw + ")");
+      }
+    }
+    await p.setViewportSize({ width: 400, height: 860 });
     // Paket 6: Lernsystem
     const loesung = id => p.evaluate(id => {
       const K = window.KERN;
@@ -331,7 +413,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(!(await p.$("#antwort")), "Abgegebene Prüfung lässt sich nicht weiter bearbeiten");
     await p.goto(base + "index.html#/fortschritt"); await p.waitForSelector(".ga-tab");
     const gaZeilen = await p.$$(".ga-tab tbody tr");
-    pruefe(gaZeilen.length === 5 && /Bussysteme/.test(await txt(".ga-tab")) && /Hochvolt/.test(await txt(".ga-tab")), "Auswertung nach 5 Themengebieten");
+    pruefe(gaZeilen.length === 6 && /Bussysteme/.test(await txt(".ga-tab")) && /Hochvolt/.test(await txt(".ga-tab")), "Auswertung nach 6 Themengebieten");
     pruefe(/Prüfungen/.test(await txt("main")) && /1 \/ 10/.test(await txt("main")), "Prüfungsverlauf auf der Fortschrittsseite");
     await shot("lernen-fortschritt.png");
     const norm = await p.evaluate(() => {

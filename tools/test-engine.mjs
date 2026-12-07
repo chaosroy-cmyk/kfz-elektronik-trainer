@@ -1475,3 +1475,33 @@ test("P13: Vorladung des Zwischenkreises (RC mit Leckpfad)", () => {
   assert.equal(K.FACTS.hv.vorladeZweck.s, "belegt"); assert.match(K.FACTS.hv.vorladeZweck.q, /SLVAFB0/);
   assert.equal(K.FACTS.hv.vorladeBeispiel.s, "herstellerabhaengig");
 });
+
+test("P13: Ladesignal Control Pilot, Tastgrad und Kabelkodierung", () => {
+  // Nennpegel aus FACTS.hv.cpZustaende: mit Diode (Rechenbeispiel 0,7 V) trifft der Spannungsteiler 9 / 6 / 3 V auf 0,1 V
+  for (const [fz, soll] of [["A", 12], ["B", 9], ["C", 6], ["D", 3]]) {
+    const p = K.cpPegel(fz, true, false);
+    assert.ok(Math.abs(p.hoch - soll) < 0.1, fz + ": " + p.hoch);
+    nah(p.tief, -12, 1e-9, fz + " unterer Pegel bleibt −12 V (Diode sperrt)");
+  }
+  // 882 Ω = 2,74 kΩ ∥ 1,3 kΩ (TI)
+  assert.ok(Math.abs(2740 * 1300 / (2740 + 1300) - K.CP_MODELL.rFahrzeug.C) < 1);
+  // Diode fehlt: unterer Pegel nicht mehr −12 V; Kurzschluss CP–PE: 0 V (Zustand E)
+  const ohne = K.cpPegel("B", false, false);
+  nah(ohne.tief, -12 * 2740 / 3740); assert.ok(ohne.tief > -12);
+  const kurz = K.cpPegel("C", true, true); assert.equal(kurz.hoch, 0); assert.equal(kurz.tief, 0);
+  // Tastgrad-Tabelle (FACTS.hv.cpTastgrad, Beckhoff): Grenzen und Beispiel 25 A ↔ 41,7 %
+  assert.equal(K.cpStrom(2).art, "ungueltig"); assert.equal(K.cpStrom(5).art, "digital"); assert.equal(K.cpStrom(7).art, "digital");
+  assert.equal(K.cpStrom(7.5).art, "ungueltig"); nah(K.cpStrom(8).a, 6); nah(K.cpStrom(9.9).a, 6);
+  nah(K.cpStrom(10).a, 6); nah(K.cpStrom(25).a, 15); nah(K.cpStrom(50).a, 30); nah(K.cpStrom(85).a, 51);
+  nah(K.cpStrom(90).a, 65); nah(K.cpStrom(96).a, 80); nah(K.cpStrom(97).a, 80); assert.equal(K.cpStrom(98).art, "ungueltig");
+  nah(K.cpStrom(25 / 0.6).a, 25);
+  // Übergang 85 %: Die Tabelle springt von 51 A (85 % · 0,6 A) auf über 52,5 A ((85 − 64) · 2,5 A); stetig bei 96 %
+  nah(K.cpStrom(85.0001).a, 52.5, 1e-3); nah(K.cpStrom(96.0001).a, 80, 1e-9);
+  // Kabelkodierung (FACTS.hv.ppKodierung)
+  assert.equal(K.ppStrom(1500), 13); assert.equal(K.ppStrom(680), 20); assert.equal(K.ppStrom(220), 32); assert.equal(K.ppStrom(100), 63);
+  assert.equal(K.ppStrom(0), null); assert.equal(K.ppStrom(470), null);
+  // Rechenbeispiel Ladeleistung 16 A: 3,68 kW einphasig, 11,09 kW dreiphasig (230/400 V, FACTS.hv.netzNenn)
+  nah(K.acLeistung(16, 1), 3680); nah(K.acLeistung(16, 3), Math.sqrt(3) * 400 * 16);
+  assert.equal(K.FACTS.hv.netzNenn.text, "230/400 V"); assert.equal(K.FACTS.hv.netzNenn.s, "belegt");
+  for (const k of ["cpSignal", "cpZustaende", "cpWiderstaende", "cpDiode", "cpTastgrad", "ppKodierung"]) assert.equal(K.FACTS.hv[k].s, "sekundaer", k);
+});

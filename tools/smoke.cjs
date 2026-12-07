@@ -794,6 +794,41 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/nicht bewiesen/.test(await txt("#rueck")), "Wo misst du als Nächstes? Richtiger Befund ohne Beweismessung zählt nicht");
 
 
+    // P13: Hochvolt-Themen aus inhalte/hochvolt.json, Labore Vorladung und Ladesignal
+    for (const id of ["hv-batterie", "hv-schuetz-vorladung", "hv-antrieb", "hv-dcdc-nebenaggregate", "hv-laden", "hv-hybrid"]) {
+      for (const teil of ["funktion", "fehler", "training"]) {
+        await p.goto(base + "index.html#/thema/" + id + "/" + teil); await p.waitForSelector(".tabinhalt");
+        const t = await txt("main");
+        if (!t.includes(HVH) || t.indexOf(HVH) > t.indexOf(await txt("h2")) + 200) fehler.push("HV-Hinweis fehlt oben: " + id + "/" + teil);
+      }
+    }
+    pruefe(!fehler.some(f => f.startsWith("HV-Hinweis")), "P13: HV-Sicherheitshinweis auf allen neuen HV-Seiten oben sichtbar");
+    await p.goto(base + "index.html#/thema/hv-schuetz-vorladung/animation"); await p.waitForSelector(".vl-tab td");
+    pruefe(/Zeitkonstante/.test(await txt(".vl-tab")) && /50 ms/.test(await txt(".vl-tab")) && /HV-Ausbildung/.test(await txt("main")), "Vorladung: Labor im Inhaltsthema, τ = 50 ms, HV-Hinweis");
+    await p.selectOption("[data-vl='Rp']", "500");
+    pruefe(/nie erreicht/.test(await txt(".vl-befund")), "Vorladung: Leckpfad 500 Ω – Schwelle wird nie erreicht");
+    await p.click("[data-vlm='ohne']");
+    pruefe(/verschweißt/.test(await txt(".vl-befund")) && /4\.?000 A|4 000 A|4000 A/.test(await txt(".vl-tab")), "Vorladung: ohne Vorladung Einschaltstrom U / Ri");
+    await shot("vorladung.png");
+    await p.goto(base + "index.html#/thema/hv-laden/animation"); await p.waitForSelector(".cp-tab td");
+    pruefe(/B2/.test(await txt(".cp-tab")) && /keine Energie an/.test(await txt(".cp-befund")), "Ladesignal: eingesteckt, Station bietet an – Zustand B2");
+    await p.click("[data-cpfz='C']");
+    pruefe(/15,0 A/.test(await txt(".cp-befund")) && /10,4 kW/.test(await txt(".cp-tab")) && /\+5,99\d V/.test(await txt(".cp-tab")), "Ladesignal: 25 % → 15 A, dreiphasig 10,4 kW, oberer Pegel ≈ 6 V");
+    await p.selectOption("[data-cp='pp']", "1500");
+    pruefe(/höchstens 13,0 A/.test(await txt(".cp-befund")), "Ladesignal: 13-A-Kabel begrenzt");
+    await p.selectOption("[data-cp='fehler']", "diode");
+    pruefe(/Diode fehlt/.test(await txt(".cp-befund")) && !/kW/.test(await txt(".cp-tab")), "Ladesignal: fehlende Diode erkannt, kein Laden");
+    await p.selectOption("[data-cp='fehler']", "kurz");
+    pruefe(/Zustand E/.test(await txt(".cp-befund")), "Ladesignal: Kurzschluss CP–PE = Zustand E");
+    await p.selectOption("[data-cp='fehler']", "keiner");
+    await p.$eval("[data-cp='d']", e => { e.value = "5"; e.dispatchEvent(new Event("input", { bubbles: true })); });
+    pruefe(/digitale Kommunikation/.test(await txt(".cp-befund")) && !/undefined|NaN/.test(await txt(".labor")), "Ladesignal: 5 % = digitale Kommunikation");
+    await shot("ladesignal.png");
+    for (const id of ["mt-egas-gluehen", "ek-parkbremse-sitzheizung"]) {
+      await p.goto(base + "index.html#/thema/" + id + "/funktion"); await p.waitForSelector(".tabinhalt");
+      pruefe(!/undefined|NaN/.test(await txt("main")) && (await txt("main")).length > 1500, "Neues Thema " + id + " wird angezeigt");
+    }
+
     await p.goto(base + "index.html#/fortschritt");
     const [dl] = await Promise.all([p.waitForEvent("download"), p.click("#exp")]);
     const exp = JSON.parse(fs.readFileSync(await dl.path(), "utf8"));

@@ -37,7 +37,18 @@
   "hella-keys": "HELLA TECH WORLD, Programming car keys and changing batteries: https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/programming-car-keys-and-changing-batteries/",
   "hella-fh-golf": "Hella KGaA Hueck & Co., Blitz-Info „VW Golf IV, Bora – Fensterscheibe schließt nicht komplett“ (18.01.2006): https://hella.com/tibi/bi/de/electronics/bi_d_electronics_vw_golf_bora_fensterheber.pdf",
   "hella-blower": "HELLA TECH WORLD, Interior blower regulators (Funktionsweise im Klimaregelkreis): https://www.hella.com/techworld/en/car-parts/thermal-management/interior-blower-regulators/",
-  "vo2024-1180": "Delegierte Verordnung (EU) 2024/1180 zur Änderung der VO (EU) 2015/758 (eCall über paketvermittelte Netze), EUR-Lex (gelesen 07.12.2026): https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32024R1180"
+  "vo2024-1180": "Delegierte Verordnung (EU) 2024/1180 zur Änderung der VO (EU) 2015/758 (eCall über paketvermittelte Netze), EUR-Lex (gelesen 07.12.2026): https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32024R1180",
+  "ekDr13h": "UN-Regelung Nr. 13-H (Bremsen Pkw), englischer Wortlaut mit Ergänzungen bis Ergänzung 14, vollständig wiedergegeben in Appendix A der australischen Vehicle Standard (ADR 31/03) 2013, Compilation 2 vom 14.05.2021 : https://legislation.gov.au/F2013L01853/2021-05-14/2021-05-14/text/original/pdf",
+  "ekDtrw": "TRW (ZF Aftermarket), Allgemeine Anleitung zum Erneuern von Bauteilen der Elektrischen Parkbremse, Publikation XZM200DE : https://aftermarket.zf.com/de/media/master/downloads/xzm200.pdf",
+  "ekDzf": "ZF Aftermarket (TRW), Assembly Instructions XZB830, EPB-Aktuator : https://aftermarket.zf.com/app/controller/ti/download/Binary/2e8c44e1-db37-11ec-a2ea-00505690da53.pdf",
+  "ekDhella": "HELLA TechWorld, „Maintaining electric parking brakes correctly – function, variants and troubleshooting“ : https://www.hella.com/techworld/au/technical/brakes/electric-parking-brake/",
+  "ekDti": "Texas Instruments, TIDUD91 Smart Power Switch for Seat Heater Reference Design (TIDA-01184), September 2018 : https://www.ti.com/lit/pdf/tidud91",
+  "ekDigb": "Europäische Patentschrift EP 2 805 869 B1, I.G. Bauerhin GmbH, Heizeinrichtung für Kraftfahrzeuge, Sitzheizung sowie Lenkradheizung (2018) : https://patentimages.storage.googleapis.com/3f/7a/e3/b5c9cc4cfd3fcd/EP2805869B1.pdf",
+  "ekDsgl": "Europäische Patentanmeldung EP 2 160 072 A2, SGL Carbon SE, Streckgerissene Carbonfasergarne für eine Heizvorrichtung (2010) : https://data.epo.org/publication-server/rest/v1.2/patents/EP2160072NWA2/document.pdf",
+  "ekDgentherm": "Gentherm, Mobility – Climate & Comfort (Sitzheizung CCS Heat) : https://gentherm.com/mobility/climate-comfort/",
+  "ekDtdk": "TDK Electronics, NTC thermistors (SMD), Produktseite : https://www.tdk-electronics.tdk.com/en/ntc_smd",
+  "ekDseat": "SEAT, Car Terms: Battery Energy Management : https://www.seat.com/car-terms/b/battery-energy-management",
+  "ekDtesla": "Tesla Service Manual Model S, Sensor - Occupant Classification - Front Passenger Seat - Calibration : https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-344A817B-2666-4C51-B2A4-B93009B7EB50.html"
  },
  "werte": [
   {
@@ -1677,6 +1688,284 @@
    "s": "belegt",
    "q": "vo2019-2144",
    "zitat": "C: Tag der Verweigerung der EU-Typgenehmigung: 7. Juli 2024 Tag des Verbots der Zulassung von Kraftfahrzeugen sowie der Markteinführung und der Inbetriebnahme von Bauteilen und selbständigen technischen Einheiten: 7. Juli 2026"
+  },
+  {
+   "key": "ekDr13Mech",
+   "t": "Feststellbremse: Halten durch rein mechanische Vorrichtung (R13-H 5.1.2.3)",
+   "v": null,
+   "u": null,
+   "text": "Halten am Gefälle auch ohne Fahrer; Teile durch rein mechanische Vorrichtung in Bremsstellung gehalten; Betätigung vom Fahrersitz",
+   "s": "sekundaer",
+   "q": "ekDr13h",
+   "zitat": "The parking braking system must make it possible to hold the vehicle stationary on an up or down gradient even in the absence of the driver, the working parts being then held in the locked position by a purely mechanical device.",
+   "n": "Wortlaut von R13-H in der australischen Übernahme (Stand bis Ergänzung 14); die aktuelle EU-Fassung 2026/502 war nicht abrufbar, Absatznummern dort bitte gegenprüfen."
+  },
+  {
+   "key": "ekDr13Unbeab",
+   "t": "Kein ungewolltes Zuspannen bei Fehler (R13-H 5.2.19.1)",
+   "v": null,
+   "u": null,
+   "text": "Bei einem Fehler in der elektrischen Übertragung muss ungewolltes Betätigen der Feststellbremse verhindert werden",
+   "s": "sekundaer",
+   "q": "ekDr13h",
+   "zitat": "In the case of a failure within the electric transmission, any unintended actuation of the parking braking system shall be prevented;",
+   "n": "Siehe Anmerkung zu ekDr13Mech."
+  },
+  {
+   "key": "ekDr13Fehl8",
+   "t": "Leitungsunterbrechung Bedienteil–Steuergerät (R13-H 5.2.19.2)",
+   "v": 8,
+   "u": "% Steigung oder Gefälle, beladenes Fahrzeug",
+   "text": "weiterhin vom Fahrersitz betätigbar und Halten an 8 %; alternativ automatisches Zuspannen im Stillstand, unabhängig von der Zündung, automatisches Lösen beim Anfahren",
+   "s": "sekundaer",
+   "q": "ekDr13h",
+   "zitat": "In the case of an electrical failure in the control or a break in the wiring within the electric control transmission between the control and the ECU directly connected with it, excluding the energy supply, it shall remain possible to apply the parking braking system from the driver's seat and thereby be capable of holding the laden vehicle stationary on an 8 per cent up or down gradient.",
+   "n": "Siehe Anmerkung zu ekDr13Mech. Die normale Haltefähigkeit bei der Typgenehmigung steht im Thema Bremsprüfung."
+  },
+  {
+   "key": "ekDr13Warn",
+   "t": "Warnsignale bei Fehler der elektrischen Feststellbremse (R13-H 5.2.19.2.1)",
+   "v": null,
+   "u": null,
+   "text": "gelbes Warnsignal; bei Fehler außerhalb des Steuergeräts (ohne Energieversorgung) zusätzlich blinkendes rotes Warnsignal, solange Zündung ein und Bedienteil betätigt",
+   "s": "sekundaer",
+   "q": "ekDr13h",
+   "zitat": "A break in the wiring within the electrical transmission, or an electrical failure in the control of the parking braking system shall be signalled to the driver by the yellow warning signal specified in paragraph 5.2.21.1.2.",
+   "n": "Siehe Anmerkung zu ekDr13Mech. Rotes Signal: „shall be signalled to the driver by flashing the red warning signal specified in paragraph 5.2.21.1.1.“"
+  },
+  {
+   "key": "ekDr13Aus",
+   "t": "Nach Ausschalten der Zündung (R13-H 5.2.19.4)",
+   "v": null,
+   "u": null,
+   "text": "Feststellen muss möglich bleiben, Lösen muss verhindert sein",
+   "s": "sekundaer",
+   "q": "ekDr13h",
+   "zitat": "After the ignition/start switch which controls the electrical energy for the braking equipment has been switched off and/or the key removed, it shall remain possible to apply the parking braking system, whereas releasing shall be prevented.",
+   "n": "Siehe Anmerkung zu ekDr13Mech."
+  },
+  {
+   "key": "ekDtrwObd",
+   "t": "Diagnosegerät für Arbeiten an der EPB (TRW)",
+   "v": null,
+   "u": null,
+   "text": "Elektronisches Diagnosegerät über OBD erforderlich",
+   "s": "belegt",
+   "q": "ekDtrw",
+   "zitat": "Für die sachgemäße Reparatur, Wartung und Diagnose an der elektrischen Parkbremse, muss ein elektronisches Diagnosegerät zur Verfügung stehen, das über die On-Board-Diagnose (OBD) mit dem Fahrzeug verbunden werden kann."
+  },
+  {
+   "key": "ekDtrwModus",
+   "t": "Wartungsmodus „Belagwechsel“ (TRW)",
+   "v": null,
+   "u": null,
+   "text": "Vor dem Belagwechsel mit Diagnosegerät aktivieren; Steuergerät dreht die Spindel, Druckmutter fährt in Ausgangsposition",
+   "s": "belegt",
+   "q": "ekDtrw",
+   "zitat": "In diesem Wartungsmodus veranlasst das Steuergerät ein Verdrehen der Spindel (Abb.1), so dass die Druckmutter in ihre Ausgangsposition zurückgefahren wird (Abb.2).",
+   "n": "Davor: „Vor dem Austausch der Bremsbeläge muss das System, mit Hilfe eines Diagnosegerätes, in den Wartungsmodus „Belagwechsel“ gebracht werden.“"
+  },
+  {
+   "key": "ekDtrwDreh",
+   "t": "Kolben am EPB-Sattel zurückdrücken, nicht drehen (TRW)",
+   "v": null,
+   "u": null,
+   "text": "Kolben mit Werkzeug zurückdrücken; Zurückdrehen beschädigt Druckmutter und/oder Spindel",
+   "s": "belegt",
+   "q": "ekDtrw",
+   "zitat": "Der Bremskolben darf bei einem EPB - Bremssattel, im Gegensatz zur mechanischen Handbremse, nicht zurück gedreht werden. Dies führt zu einer Beschädigung von Druckmutter und/ oder Spindel!",
+   "n": "Davor: „Vor der Montage des Gehäuses am Bremsträger muss der Kolben, mit einem geeigneten Werkzeug, in seine Ausgangsstellung zurück gedrückt werden.“"
+  },
+  {
+   "key": "ekDtrwKal",
+   "t": "Kalibrieren nach dem Einbau (TRW)",
+   "v": null,
+   "u": null,
+   "text": "System mit Diagnosegerät kalibrieren, Fahrzeugherstellerangaben befolgen",
+   "s": "belegt",
+   "q": "ekDtrw",
+   "zitat": "Nach dem Einbau muss das System, mit Hilfe eines Diagnosegerätes, kalibriert werden. Dazu sind die Fahrzeugherstellerangaben zu befolgen."
+  },
+  {
+   "key": "ekDtrwSpindel",
+   "t": "Spindel und Druckmutter (TRW)",
+   "v": null,
+   "u": null,
+   "text": "selbsthemmendes Gewinde; Lösen über Rückverformung des Kolbendichtrings (Rollback)",
+   "s": "belegt",
+   "q": "ekDtrw",
+   "zitat": "Die Spindel ist über ein selbsthemmendes Gewinde mit der Druckmutter verbunden.",
+   "n": "Weiter: „Bei entgegengesetzter Drehrichtung wird die Bremse, durch die Verformung des Kolbendichtrings (Rollback), gelöst.“"
+  },
+  {
+   "key": "ekDtrwKraft",
+   "t": "Zuspannkraft der TRW-Aktuatoren",
+   "v": null,
+   "u": "kN",
+   "text": "Taumelradgetriebe bis 19 kN (Übersetzung ca. 150:1), Planetengetriebe bis 25 kN (ca. 120:1)",
+   "s": "belegt",
+   "q": "ekDtrw",
+   "zitat": "Mit einer Zuspannkraft von bis zu 19kN, bei einer Gesamtübersetzung von ~150:1",
+   "n": "Planetengetriebe: „mit einem Gesamtübersetzungsverhältnis von ~120:1, in eine Zuspannkraft von bis zu 25kN“."
+  },
+  {
+   "key": "ekDzfFeucht",
+   "t": "Schmutz und Feuchtigkeit im Aktuator (ZF/TRW)",
+   "v": null,
+   "u": null,
+   "text": "Eindringen von Schmutz und Feuchtigkeit in Aktuator oder Sattel kann zum Ausfall der EPB führen",
+   "s": "belegt",
+   "q": "ekDzf",
+   "zitat": "The ingress of dirt and moisture into the actuator or brake caliper can lead to the failure of the EPB system!",
+   "n": "Abschluss laut ZF je nach Modell: Wartungsmodus aktivieren/deaktivieren, Fehlerspeicher lesen und löschen, System kalibrieren; Funktion prüfen und Probefahrt."
+  },
+  {
+   "key": "ekDhellaBau",
+   "t": "EPB-Bauarten (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Audi A8: Motor und Spindel wirken direkt auf die Beläge der Hinterachse; BMW: Aktuator betätigt Seile zur Duo-Servo-Trommelbremse",
+   "s": "belegt",
+   "q": "ekDhella",
+   "zitat": "On BMW vehicles, an electromechanical actuator operates the cables used to actuate the duo-servo drum brake.",
+   "n": "Audi: „On the Audi A8, the EPB acts directly on the rear axle's brake pads by means of an electric motor and a spindle.“"
+  },
+  {
+   "key": "ekDhellaNot",
+   "t": "Dynamische Notbremsung über den EPB-Schalter (Audi A8, Hella)",
+   "v": 8,
+   "u": "km/h (darunter bremst die Parkbremse)",
+   "text": "Gebremst wird, solange der Schalter gehalten wird; über 8 km/h verteilt ESP den Bremsdruck auf alle vier Räder",
+   "s": "belegt",
+   "q": "ekDhella",
+   "zitat": "The parking brake only brakes the vehicle at speeds of less than 8 km/h.",
+   "n": "Weiter: „At higher speeds the braking is provided by the ESP system“, das „distributes the brake pressure to all four wheel brakes“. Fahrzeugspezifisch."
+  },
+  {
+   "key": "ekDhellaAnf",
+   "t": "Anfahrassistent (Audi A8, Hella)",
+   "v": null,
+   "u": null,
+   "text": "Anfahren am Berg ohne Zurückrollen; vom Fahrer nicht abschaltbar",
+   "s": "belegt",
+   "q": "ekDhella",
+   "zitat": "It is not possible for the driver to switch off this function."
+  },
+  {
+   "key": "ekDhellaPruef",
+   "t": "EPB-Fehlersuche (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Zuerst Bremse am Bremsprüfstand prüfen; Funktion nur auf Rollenprüfstand prüfbar, Plattenprüfstand ungeeignet",
+   "s": "belegt",
+   "q": "ekDhella",
+   "zitat": "The function of the electromechanical parking brake can only be checked on a roller test bench.",
+   "n": "Weiter: „A plate test bench is unsuitable for this task.“ und „the first step must always be to test the brake on the brake test stand.“"
+  },
+  {
+   "key": "ekDhellaA8",
+   "t": "Belagwechsel Audi A8 (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Diagnosegerät nötig; nach dem Wechsel Belagdicke über die Funktion „Anpassung“ eingeben",
+   "s": "belegt",
+   "q": "ekDhella",
+   "zitat": "Using the \"adjustment\" function, enter the thickness of the new brake pads as the final step."
+  },
+  {
+   "key": "ekDtiPwm",
+   "t": "Sitzheizungsregelung im Referenzdesign (TI)",
+   "v": null,
+   "u": null,
+   "text": "Temperaturrückmeldung an Mikrocontroller, der den Tastgrad des PWM-Signals für den Leistungsschalter anpasst; Erkennung offener Last",
+   "s": "belegt",
+   "q": "ekDti",
+   "zitat": "MCU control algorithm, which adjusts the duty cycle of the pulse-width modulated (PWM) signal that drives the smart high-side switch.",
+   "n": "Merkmal laut TI: „Open-Load and Short-to-Battery Detection“."
+  },
+  {
+   "key": "ekDtiR",
+   "t": "Heizelement im TI-Referenzdesign",
+   "v": 6,
+   "u": "Ω je Sitz (typisch 2 A Dauerstrom)",
+   "text": null,
+   "s": "belegt",
+   "q": "ekDti",
+   "zitat": "Resistance of heating element — 6 Ω per seat",
+   "n": "Referenzdesign eines Halbleiterherstellers, kein Fahrzeugsollwert; Sollwerte nach Herstellervorgabe."
+  },
+  {
+   "key": "ekDigbNtc",
+   "t": "Temperatursensor in der Heizmatte (Bauerhin)",
+   "v": null,
+   "u": null,
+   "text": "Stand der Technik: Temperatursensor (NTC) in der Heizmatte, Regelung über Soll-Ist-Vergleich; es gibt auch Systeme ohne Sensor im Heizelement",
+   "s": "belegt",
+   "q": "ekDigb",
+   "zitat": "Es ist Stand der Technik für Sitzheizungs- oder Lenkradheizungsregelungen, einen Temperatursensor in die Heizmatte zu integrieren und über einen Soll-Istwert Vergleich die Oberflächentemperatur der Heizmatte zu regeln.",
+   "n": "Ziel des Patents: „bei dem ein Temperatursensor (NTC) im Heizelement entfallen kann“."
+  },
+  {
+   "key": "ekDigbTk",
+   "t": "Heizleiter als Temperaturfühler ungeeignet (Bauerhin)",
+   "v": null,
+   "u": null,
+   "text": "geringer Temperaturkoeffizient des Heizleiters",
+   "s": "belegt",
+   "q": "ekDigb",
+   "zitat": "Der Heizleiter funktioniert wegen seines geringen Temperaturkoeffizienten nur unzureichend als Temperatursensor."
+  },
+  {
+   "key": "ekDgentherm",
+   "t": "Heizelemente für Sitzheizungen (Gentherm)",
+   "v": null,
+   "u": null,
+   "text": "Drahtheizung und Carbonheizung",
+   "s": "belegt",
+   "q": "ekDgentherm",
+   "zitat": "including robust and proven wire heating, over-sewable and near-surface integration, carbon heating solutions and more."
+  },
+  {
+   "key": "ekDsgl",
+   "t": "Carbon-Flächenheizelement (SGL Carbon, Patent)",
+   "v": null,
+   "u": null,
+   "text": "Carbonfaser-Widerstandsmaterial zwischen mindestens zwei Elektroden; Funktion erst beeinträchtigt, wenn ein Kontaktleiter völlig durchtrennt ist",
+   "s": "belegt",
+   "q": "ekDsgl",
+   "zitat": "Eine Beeinträchtigung kommt allenfalls dann in Betracht, wenn durch Schnitt, Riss oder Bruch der Kontaktleiter völlig durchtrennt ist.",
+   "n": "Aussage des Anmelders zu seiner Erfindung; Aufbau: „Die Heizvorrichtung ist zwischen zwei Elektroden für die elektrische Kontaktierung angeordnet.“"
+  },
+  {
+   "key": "ekDntc",
+   "t": "NTC-Thermistor (Heißleiter)",
+   "v": null,
+   "u": null,
+   "text": "Widerstand sinkt, wenn die Temperatur steigt",
+   "s": "belegt",
+   "q": "ekDtdk",
+   "zitat": "NTC (Negative Temperature Coefficient) thermistors are thermally sensitive resistors whose resistance decreases when the temperature increases."
+  },
+  {
+   "key": "ekDseatLast",
+   "t": "Energiemanagement schaltet Sitzheizung ab (SEAT)",
+   "v": null,
+   "u": null,
+   "text": "Im Extremfall werden Großverbraucher wie die Sitzheizung vorübergehend abgeschaltet",
+   "s": "belegt",
+   "q": "ekDseat",
+   "zitat": "In extreme cases, very high-consumption components such as seat heating are temporarily shut down",
+   "n": "Strategie und Schwellen sind herstellerabhängig."
+  },
+  {
+   "key": "ekDtesla",
+   "t": "Sitz mit Belegungssensor: Kalibrierung nach Arbeiten (Beispiel Tesla Model S)",
+   "v": null,
+   "u": null,
+   "text": "Jede Arbeit an einer Sitzbaugruppe mit Belegungssensor wird mit einer Kalibrierung abgeschlossen",
+   "s": "herstellerabhaengig",
+   "q": "ekDtesla",
+   "zitat": "Any service performed on a seat assembly with an occupancy sensor must be followed by a calibration procedure."
   }
  ],
  "themen": [
@@ -3265,6 +3554,441 @@
       }
      ],
      "erklaerung": "Entnommene Ladung Q = I · t = 0,35 A · 48 h = 16,8 Ah. Bei einer kleineren Batterie kann das schon einen großen Teil der nutzbaren Kapazität ausmachen – ein Buswecker fällt deshalb oft nach einem Wochenende auf."
+    }
+   ]
+  },
+  {
+   "id": "ek-parkbremse-sitzheizung",
+   "titel": "Elektrische Parkbremse und Sitzheizung",
+   "gebiet": "Elektronik",
+   "quellen": [
+    "ekDr13h",
+    "ekDtrw",
+    "ekDzf",
+    "ekDhella",
+    "ekDti",
+    "ekDigb",
+    "ekDsgl",
+    "ekDgentherm",
+    "ekDtdk",
+    "ekDseat",
+    "ekDtesla"
+   ],
+   "funktion": "<h3>Elektromechanische Feststellbremse (EPB)</h3><p>Bei der elektrischen Parkbremse ersetzt ein Schalter den Handbremshebel; ein Steuergerät spannt die Bremse über Elektromotoren zu und löst sie wieder. Rechtlich bleibt sie eine <b>Feststellbremse</b> nach UN-Regelung 13-H: Sie muss das Fahrzeug auch ohne Fahrer am Gefälle halten, und die Teile müssen dabei durch eine <b>rein mechanische Vorrichtung</b> in Bremsstellung gehalten werden. Bei der EPB übernimmt das ein <b>selbsthemmendes Gewinde</b> (TRW): Der Motor spannt nur zu oder löst, zum Halten braucht es keinen Strom. Die geforderte Haltefähigkeit bei der Typgenehmigung steht im Thema Bremsprüfung.</p><p>Für die elektrische Übertragung verlangt R13-H zusätzlich:</p><ul><li>Bei einem Fehler darf die Feststellbremse nicht ungewollt zuspannen.</li><li>Bei einem elektrischen Fehler im Bedienteil oder einer Leitungsunterbrechung zwischen Bedienteil und Steuergerät muss sie weiter vom Fahrersitz aus betätigt werden können und das beladene Fahrzeug an 8 % Steigung oder Gefälle halten. Alternativ darf sie im Stillstand automatisch zuspannen.</li><li>Ein solcher Fehler wird mit dem <b>gelben</b> Warnsignal angezeigt, bei einem Fehler außerhalb des Steuergeräts zusätzlich mit <b>blinkendem rotem</b> Signal.</li><li>Nach dem Ausschalten der Zündung muss Feststellen möglich bleiben, Lösen dagegen verhindert sein.</li></ul><p>Zusatzfunktionen sind herstellerabhängig. Hella beschreibt zum Beispiel einen Anfahrassistenten am Berg (Audi A8), das Halten an der Ampel (BMW, dort über die Fahrdynamikregelung DSC) und die <b>dynamische Notbremsung</b>: Zieht der Fahrer während der Fahrt den Schalter, wird gebremst, solange er ihn hält; unter 8 km/h über die Parkbremse, darüber verteilt das ESP den Bremsdruck auf alle vier Räder.</p><h3>Sitzheizung</h3><p>Die Sitzheizung ist eine <b>Widerstandsheizung</b>: Strom fließt durch Heizleiter und erzeugt Wärme. Es gilt I = U / R und P = U · I = U² / R. Ein kleinerer Widerstand ergibt bei gleicher Spannung mehr Strom und mehr Leistung. Stand der Technik ist ein Temperatursensor in der Heizmatte, meist ein <b>NTC</b>; das Steuergerät vergleicht Soll- und Istwert und stellt die Leistung über einen Halbleiterschalter mit <b>PWM</b> ein (siehe Grundlagen Pulsweitenmodulation). Weil die Sitzheizung ein großer Verbraucher ist, kann das Energiemanagement sie bei kritischem Ladezustand vorübergehend abschalten (SEAT).</p>",
+   "aufbau": "<h3>Bauarten der EPB</h3><table class='tab'><thead><tr><th>Bauart</th><th>Aufbau</th><th>Beispiel laut Hella</th></tr></thead><tbody><tr><td>Seilzug-Aktuator</td><td>Ein zentraler elektromechanischer Aktuator zieht über Seile an den Bremsen der Hinterachse.</td><td>BMW: Seile betätigen eine Duo-Servo-Trommelbremse im Bremsscheibentopf.</td></tr><tr><td>Motor am Bremssattel („Motor on Caliper“)</td><td>Je Hinterrad ein Aktuator direkt am Faustsattel; Motor und Spindel drücken die Beläge an.</td><td>Audi A8: Gleichstrommotor, Taumelscheibengetriebe und Spindel.</td></tr></tbody></table><h3>Motor am Bremssattel (TRW)</h3><ul><li>Hydraulisch ein normaler Einkolben-Faustsattel: Die Betriebsbremse arbeitet wie ohne EPB.</li><li><b>Aktuator:</b> Elektromotor, Zahnriemen und Getriebe. TRW nennt bis 19 kN Zuspannkraft mit Taumelradgetriebe und bis 25 kN mit Planetengetriebe für schwerere Fahrzeuge.</li><li><b>Spindel und Druckmutter:</b> Die Spindel dreht in einem selbsthemmenden Gewinde, die verdrehgesicherte Druckmutter schiebt den Kolben gegen die Scheibe. Beim Lösen dreht die Spindel zurück, der Kolben geht durch die Rückverformung des Dichtrings (Rollback) zurück.</li></ul><h3>Werkstattablauf beim Belagwechsel</h3><p>Nötig ist ein Diagnosegerät über OBD. Im <b>Wartungsmodus „Belagwechsel“</b> dreht das Steuergerät die Spindel zurück, bis die Druckmutter in Ausgangsstellung steht. Erst dann wird der Kolben mit einem geeigneten Werkzeug zurückgedrückt – <b>nicht zurückgedreht</b> wie beim mechanischen Handbremssattel, sonst werden Druckmutter oder Spindel beschädigt. Nach dem Einbau wird das System nach Herstellervorgabe kalibriert. Bei manchen Fahrzeugen wird zusätzlich die neue Belagdicke eingegeben (Hella, Audi A8).</p><h3>Sitzheizung</h3><ul><li><b>Heizmatte:</b> Drahtheizleiter oder Carbonheizung (Gentherm). Beim Carbon-Flächenheizelement liegt das leitfähige Fasermaterial zwischen zwei Elektroden (Kontaktleitern).</li><li><b>Temperaturfühler:</b> meist NTC (Heißleiter): Sein Widerstand sinkt, wenn die Temperatur steigt (TDK). Der Heizleiter selbst eignet sich wegen seines geringen Temperaturkoeffizienten kaum als Fühler; es gibt aber auch Systeme ganz ohne Fühler in der Matte (Bauerhin).</li><li><b>Steuergerät bzw. Leistungsstufe:</b> Halbleiterschalter mit PWM; moderne Schalter melden Strom und erkennen eine offene Last (TI).</li><li><b>Bedienteil</b> und Einbindung ins Energiemanagement.</li></ul><p><b>Nicht verwechseln:</b> Im Beifahrersitz kann zusätzlich ein <b>Sensor der Sitzbelegungserkennung</b> für Airbag oder Gurtwarner liegen. Er gehört zum Rückhaltesystem, nicht zur Heizung. Bei Tesla (Model S) muss jede Arbeit an einem Sitz mit Belegungssensor mit einer Kalibrierung abgeschlossen werden; bei anderen Herstellern gilt deren Vorgabe.</p>",
+   "fehler": "<h3>Elektrische Parkbremse</h3><dl><dt>Warnleuchte und Fehlermeldung direkt nach dem Belagwechsel</dt><dd>Meist wurde der Wartungsmodus nicht beendet oder das System nicht kalibriert. Fehlerspeicher lesen, Kalibrierung nach Herstellervorgabe durchführen, dann Funktion prüfen.</dd><dt>Bremse schleift oder spannt falsch nach Belagwechsel</dt><dd>Wurde der Kolben zurückgedreht oder ohne Wartungsmodus mit Gewalt zurückgedrückt, können Druckmutter und Spindel beschädigt sein (TRW). Ursache am Sattel suchen, Teile nach Herstellervorgabe erneuern.</dd><dt>Feststellbremse hält schlecht oder meldet einen Fehler</dt><dd>Hella: Der erste Schritt ist immer die Prüfung am Bremsprüfstand. Die Funktion der EPB lässt sich nur am <b>Rollen</b>prüfstand prüfen, ein Plattenprüfstand ist ungeeignet. Danach Sichtprüfung von Belägen, Seilen (Seilzugbauart) und Dichtheit, mechanische Prüfung, dann Fehlerspeicher und Stellglieddiagnose mit dem Diagnosegerät.</dd><dt>Ein Aktuator arbeitet nicht oder nur sporadisch</dt><dd>Elektrisch systematisch vorgehen (siehe Thema Steuergeräte): Versorgung und Masse am Steuergerät und am Stellmotorstecker während der Betätigung messen, Spannungsabfall unter Last, Leitung und Stecker. Laut ZF kann eingedrungener Schmutz oder Feuchtigkeit Aktuator oder Sattel ausfallen lassen – Dichtring und Stecker prüfen. Sollwerte nach Herstellervorgabe.</dd><dt>EPB lässt sich bei ausgeschalteter Zündung nicht lösen</dt><dd>Kein Fehler: R13-H verlangt, dass nach dem Ausschalten Lösen verhindert ist. Zum Lösen Zündung ein; bei leerer Batterie Bordnetz stabilisieren oder die Notentriegelung nach Herstellervorgabe nutzen.</dd></dl><h3>Sitzheizung</h3><dl><dt>Eine Seite bleibt kalt</dt><dd>Fehlerspeicher lesen (die Leistungsstufe erkennt oft eine offene Last). Dann Sicherung, Spannung am Mattenstecker bei eingeschalteter Heizung, danach Widerstand der Matte im stromlosen Zustand. Unendlicher Widerstand heißt Unterbrechung im Heizleiter oder in der Zuleitung. Mit der anderen Seite vergleichen; Sollwert nach Herstellervorgabe.</dd><dt>Heizt schwächer, nur in einem Bereich warm</dt><dd>Sind Sitzfläche und Lehne getrennte Heizkreise, fällt bei einer Unterbrechung nur ein Teil aus; der Gesamtstrom sinkt entsprechend. Strommessung mit Zange zeigt, welcher Kreis fehlt.</dd><dt>Sitzheizung schaltet sich im Winter auf Kurzstrecke von selbst ab</dt><dd>Oft das Energiemanagement: Bei kritischem Ladezustand werden Großverbraucher wie die Sitzheizung vorübergehend abgeschaltet (SEAT). Batterie, Ladung und Ruhestrom prüfen statt die Heizung zu tauschen.</dd><dt>Wird zu heiß oder regelt unplausibel</dt><dd>Temperaturfühler und seine Leitung prüfen. Ein unterbrochener NTC hat einen sehr hohen Widerstand – das entspricht einer sehr tiefen Temperatur. Wie das Steuergerät darauf reagiert, ist herstellerabhängig.</dd><dt>Airbag-Kontrollleuchte nach Arbeiten am Beifahrersitz</dt><dd>Sitzbelegungserkennung betroffen, nicht die Heizung. Arbeiten am Rückhaltesystem nur nach Herstellervorgabe, gegebenenfalls Kalibrierung.</dd></dl>",
+   "faelle": [
+    {
+     "id": "ek-pb-01",
+     "titel": "Gibt es noch Handbremsseile?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde mit elektrischer Parkbremse fragt, ob bei seinem Auto noch Handbremsseile verbaut sind, die man nachstellen muss. Wovon hängt die Antwort ab?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Von der Bauart: Aktuator mit Seilen oder Motor direkt am Sattel"
+      },
+      {
+       "id": "b",
+       "text": "Elektrische Parkbremsen haben nie Seile, das ist der Unterschied",
+       "warum": "Hella beschreibt bei BMW einen Aktuator, der über Seile eine Trommelbremse betätigt."
+      },
+      {
+       "id": "c",
+       "text": "Elektrische Parkbremsen haben immer Seile, nur der Hebel fehlt",
+       "warum": "Bei der Bauart mit Motor am Sattel (z. B. Audi A8) wirken Motor und Spindel direkt auf die Beläge."
+      },
+      {
+       "id": "d",
+       "text": "Nur von der Motorisierung: Diesel mit Seilen, Benziner ohne Seile",
+       "warum": "Die Bauart der EPB hängt nicht von der Motorart ab."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Hella unterscheidet grundsätzlich zwei Bauarten: Bei BMW betätigt ein elektromechanischer Aktuator Seile zu einer Duo-Servo-Trommelbremse, beim Audi A8 wirken Elektromotor und Spindel direkt im Bremssattel auf die Beläge. Welche Bauart verbaut ist und ob nachgestellt wird, steht in der Herstellervorgabe."
+    },
+    {
+     "id": "ek-pb-02",
+     "titel": "Kolben zurückstellen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beim Belagwechsel hinten an einem Sattel mit angebautem EPB-Aktuator (TRW-Bauart) setzt ein Kollege das Rückstellwerkzeug an und will den Kolben „wie bei der mechanischen Handbremse“ zurückdrehen. Der Wartungsmodus ist noch nicht aktiviert. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zurückdrehen ist richtig, nur langsam und mit wenig Kraft",
+       "warum": "Laut TRW darf der Kolben am EPB-Sattel nicht zurückgedreht werden, weil Druckmutter oder Spindel Schaden nehmen."
+      },
+      {
+       "id": "b",
+       "text": "Erst Wartungsmodus per Diagnosegerät, dann Kolben gerade zurückdrücken"
+      },
+      {
+       "id": "c",
+       "text": "Den Stecker abziehen, dann lässt sich der Kolben beliebig zurückdrehen",
+       "warum": "Ohne Wartungsmodus steht die Druckmutter vorn im selbsthemmenden Gewinde; Stecker abziehen ändert das nicht."
+      },
+      {
+       "id": "d",
+       "text": "Den Aktuator direkt an 12 V legen, damit er den Kolben zurückzieht",
+       "warum": "Der Motor zieht den Kolben nicht zurück, und ein Betrieb ohne Steuergerät ist nicht vorgesehen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "TRW verlangt vor dem Belagwechsel den Wartungsmodus „Belagwechsel“ über ein Diagnosegerät: Das Steuergerät dreht die Spindel, bis die Druckmutter in Ausgangsposition steht. Erst dann wird der Kolben mit einem geeigneten Werkzeug zurückgedrückt. Zurückdrehen wie bei der mechanischen Handbremse ist verboten, es beschädigt Druckmutter und/oder Spindel."
+    },
+    {
+     "id": "ek-pb-03",
+     "titel": "Belagwechsel an der EPB",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Hinterachse mit EPB in Bauart „Motor am Bremssattel“ (TRW). Bringe die Arbeitsschritte für den Belagwechsel in die richtige Reihenfolge. Details, Drehmomente und Diagnosefunktionen nach Herstellervorgabe.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Mit dem Diagnosegerät den Wartungsmodus „Belagwechsel“ aktivieren"
+      },
+      {
+       "id": "s2",
+       "text": "Gehäuse samt Aktuator abbauen, alte Beläge entnehmen, Träger und Gehäuse prüfen und reinigen"
+      },
+      {
+       "id": "s3",
+       "text": "Kolben mit Werkzeug zurückdrücken (nicht drehen) und neue Beläge einsetzen"
+      },
+      {
+       "id": "s4",
+       "text": "Gehäuse anbauen, Schrauben mit dem vom Hersteller vorgeschriebenen Drehmoment anziehen"
+      },
+      {
+       "id": "s5",
+       "text": "System mit dem Diagnosegerät kalibrieren bzw. Wartungsmodus beenden"
+      },
+      {
+       "id": "s6",
+       "text": "Fehlerspeicher prüfen, Bremse auf Funktion prüfen und Probefahrt"
+      }
+     ],
+     "erklaerung": "Ohne Wartungsmodus steht die Druckmutter vorn im selbsthemmenden Gewinde und der Kolben lässt sich nicht zurückstellen. Erst nach dem Zerlegen und Reinigen werden Kolben und Beläge vorbereitet, dann der Sattel montiert. Die Kalibrierung braucht den fertig montierten Sattel, und erst danach ist eine Funktionsprüfung sinnvoll (TRW XZM200, ZF XZB830)."
+    },
+    {
+     "id": "ek-pb-04",
+     "titel": "Meldung nach dem Belagwechsel",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach einem Belagwechsel hinten zeigt das Kombiinstrument eine Störung der Parkbremse, die Feststellbremse reagiert nicht auf den Schalter. Mechanisch wurde alles nach Anleitung montiert. Was prüfst du zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Beide Aktuatoren tauschen, sie sind beim Wechsel beschädigt worden",
+       "warum": "Ohne Diagnose ist das Teiletausch auf Verdacht; die häufigste Ursache ist ein offener Arbeitsschritt."
+      },
+      {
+       "id": "b",
+       "text": "Die Beläge sind zu dick, deshalb neue, dünnere Beläge bestellen",
+       "warum": "Die Belagdicke wird gerade über die Kalibrierung angelernt; ein Belagtausch löst das nicht."
+      },
+      {
+       "id": "c",
+       "text": "Fehlerspeicher lesen, ob Wartungsmodus beendet und System kalibriert ist"
+      },
+      {
+       "id": "d",
+       "text": "Batterie längere Zeit abklemmen, damit sich das Steuergerät zurücksetzt",
+       "warum": "Die Kalibrierung ist ein Ablauf mit dem Diagnosegerät nach Herstellervorgabe, kein Zurücksetzen durch Abklemmen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "TRW schreibt vor, dass das System nach dem Einbau mit einem Diagnosegerät kalibriert wird; ZF nennt als Abschluss je nach Modell das Beenden des Wartungsmodus, Fehlerspeicher lesen und löschen sowie die Kalibrierung. Bei manchen Fahrzeugen wird zusätzlich die neue Belagdicke eingegeben (Hella, Audi A8). Ein ausgelassener Schritt ist daher die naheliegendste Ursache."
+    },
+    {
+     "id": "ek-pb-05",
+     "titel": "Welcher Prüfstand?",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Eine Kundin beanstandet, dass ihr Fahrzeug mit elektromechanischer Parkbremse am Gefälle leicht wegrollt. Im Betrieb steht ein Plattenbremsprüfstand, ein Rollenprüfstand ist in der Partnerwerkstatt. Wie gehst du laut Hella vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Am Plattenprüfstand messen, das reicht für jede Feststellbremse",
+       "warum": "Hella: Für die EPB ist ein Plattenprüfstand ungeeignet."
+      },
+      {
+       "id": "b",
+       "text": "Gleich den Aktuator tauschen, weil wegrollen immer elektrisch ist",
+       "warum": "Laut Hella wird zuerst die Bremse am Prüfstand geprüft, dann Beläge, Seile und Dichtheit."
+      },
+      {
+       "id": "c",
+       "text": "Nur den Fehlerspeicher lesen, ohne Eintrag ist die Bremse in Ordnung",
+       "warum": "Mechanische Ursachen wie verglaste Beläge erzeugen oft keinen Eintrag; die Wirkung zeigt nur der Prüfstand."
+      },
+      {
+       "id": "d",
+       "text": "Am Rollenprüfstand prüfen, dann Beläge, Seile, Dichtheit und Diagnose"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Hella schreibt: Bei Fehlern der elektromechanischen Parkbremse ist der erste Schritt immer die Prüfung am Bremsprüfstand, und die Funktion lässt sich nur auf einem Rollenprüfstand prüfen – ein Plattenprüfstand ist ungeeignet. Danach folgen Sichtprüfung von Belägen bzw. Backen, Seilen und Dichtheit, die mechanische Prüfung und die Diagnose mit Fehlerspeicher und Stellglieddiagnose."
+    },
+    {
+     "id": "ek-pb-06",
+     "titel": "Leitung zum EPB-Schalter unterbrochen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei der Fehlersuche stellst du fest, dass eine Leitung zwischen EPB-Schalter und EPB-Steuergerät unterbrochen ist. Der Kunde fragt, ob er „so gar nicht mehr parken“ könne. Was verlangt UN-Regelung 13-H für diesen Fehlerfall?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts, bei Leitungsfehlern darf die Feststellbremse ganz ausfallen",
+       "warum": "R13-H verlangt auch in diesem Fehlerfall eine Restfunktion."
+      },
+      {
+       "id": "b",
+       "text": "Vom Fahrersitz betätigbar, Halten an 8 % – oder automatisch im Stand"
+      },
+      {
+       "id": "c",
+       "text": "Die Bremse muss sofort von selbst zuspannen, auch während der Fahrt",
+       "warum": "R13-H verlangt im Gegenteil, dass ungewolltes Zuspannen bei einem Fehler verhindert wird."
+      },
+      {
+       "id": "d",
+       "text": "Nur das rote Warnsignal muss dauerhaft leuchten, sonst nichts",
+       "warum": "Verlangt sind eine Restfunktion und ein gelbes Warnsignal, bei Fehlern außerhalb des Steuergeräts zusätzlich blinkendes Rot."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach R13-H Absatz 5.2.19.2 muss bei einem elektrischen Fehler im Bedienteil oder einer Leitungsunterbrechung zwischen Bedienteil und Steuergerät die Feststellbremse weiterhin vom Fahrersitz betätigt werden können und das beladene Fahrzeug an 8 % Steigung oder Gefälle halten; alternativ darf sie im Stillstand automatisch zuspannen. Der Fehler wird gelb angezeigt. Die Reparatur ist trotzdem nötig, weil die volle Haltefähigkeit nicht mehr sicher ist."
+    },
+    {
+     "id": "ek-pb-07",
+     "titel": "Schalter bei Autobahntempo gezogen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde (Audi A8) fragt, was passiert, wenn der Beifahrer auf der Autobahn den Parkbremsschalter zieht und festhält. Was beschreibt Hella für diese Notbremsfunktion?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Hinterräder blockieren sofort über die Parkbremse",
+       "warum": "Die Parkbremse bremst laut Hella nur unter 8 km/h; darüber übernimmt das ESP."
+      },
+      {
+       "id": "b",
+       "text": "Nichts, der Schalter ist während der Fahrt immer gesperrt",
+       "warum": "Die Notbremsfunktion ist gerade für das Ziehen während der Fahrt vorgesehen."
+      },
+      {
+       "id": "c",
+       "text": "ESP bremst alle vier Räder, solange der Schalter gehalten wird"
+      },
+      {
+       "id": "d",
+       "text": "Der Motor geht aus und das Fahrzeug rollt ohne Bremsung aus",
+       "warum": "Hella beschreibt eine Bremsung über ESP; das Motormoment wird bei Gas nur reduziert."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Hella (Audi A8) wird gebremst, solange der Schalter gehalten wird. Unter 8 km/h bremst die Parkbremse, bei höherer Geschwindigkeit übernimmt das ESP und verteilt den Bremsdruck auf alle vier Räder; ein betätigtes Gaspedal führt zur Reduzierung des Motormoments, gibt der Fahrer erneut Gas, wird die Notbremsung abgebrochen. Die Funktionen sind fahrzeugspezifisch."
+    },
+    {
+     "id": "ek-pb-08",
+     "titel": "Lösen bei Zündung aus",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde beschwert sich: Bei ausgeschalteter Zündung kann er die elektrische Parkbremse zwar anziehen, aber nicht lösen. Er hält das für einen Defekt. Was sagst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das ist ein Steuergerätefehler, das Gerät muss neu programmiert werden",
+       "warum": "Das Verhalten ist von der Vorschrift verlangt und kein Fehler."
+      },
+      {
+       "id": "b",
+       "text": "Der Schalter ist defekt, weil er nur in eine Richtung schaltet",
+       "warum": "Mit eingeschalteter Zündung funktioniert das Lösen; der Schalter arbeitet also in beide Richtungen."
+      },
+      {
+       "id": "c",
+       "text": "Die Batterie ist zu schwach für das Lösen, sie muss getauscht werden",
+       "warum": "Das Lösen wird bei Zündung aus absichtlich verhindert, unabhängig vom Batteriezustand."
+      },
+      {
+       "id": "d",
+       "text": "So verlangt es R13-H: Feststellen möglich, Lösen erst mit Zündung ein"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "UN-Regelung 13-H, Absatz 5.2.19.4: Nach dem Ausschalten der Zündung bzw. Abziehen des Schlüssels muss das Betätigen der Feststellbremse möglich bleiben, das Lösen muss verhindert werden. So kann niemand ein abgestelltes Fahrzeug ohne Berechtigung lösen und wegrollen lassen."
+    },
+    {
+     "id": "ek-pb-09",
+     "titel": "Fahrersitz bleibt kalt",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Sitzheizung: Beifahrerseite wird warm, Fahrerseite bleibt kalt. Sicherung in Ordnung. Am abgezogenen Stecker der Fahrer-Heizmatte liegt bei eingeschalteter Heizung Spannung an. Den Widerstand der Matte misst du im stromlosen Zustand: Das Multimeter zeigt „OL“ (Überlauf, unendlich). Welche Diagnose passt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Heizleiter oder Mattenzuleitung unterbrochen"
+      },
+      {
+       "id": "b",
+       "text": "Steuergerät defekt, weil es keine Spannung liefert",
+       "warum": "Die Spannung am Stecker ist vorhanden; das Steuergerät liefert also."
+      },
+      {
+       "id": "c",
+       "text": "Kurzschluss in der Matte, deshalb fließt zu viel Strom",
+       "warum": "Ein Kurzschluss ergäbe einen sehr kleinen Widerstand, nicht unendlich."
+      },
+      {
+       "id": "d",
+       "text": "NTC-Fühler meldet zu warm, die Matte ist in Ordnung",
+       "warum": "Der Heizkreis selbst ist offen; ohne geschlossenen Stromkreis kann keine Matte heizen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Versorgung bis zum Stecker ist vorhanden, der Heizkreis der Matte ist aber offen: Unendlicher Widerstand bedeutet Unterbrechung, es kann kein Strom fließen (I = U / R). Die Leistungsstufe erkennt das oft als offene Last (TI) und legt einen Fehler ab. Den Sollwert der Matte entnimmst du der Herstellervorgabe; Reparatur oder Tausch der Matte nach Herstellervorgabe."
+    },
+    {
+     "id": "ek-pb-10",
+     "titel": "Sitzheizung schaltet sich ab",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Eine Kundin fährt im Winter fast nur Kurzstrecke. Seit Kurzem schaltet sich die Sitzheizung während der Fahrt manchmal von selbst ab, im Fehlerspeicher der Sitzheizung steht nichts. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Beide Heizmatten tauschen, weil sie überhitzen",
+       "warum": "Ohne Fehlereintrag und mit sporadischem Abschalten deutet nichts auf die Matten."
+      },
+      {
+       "id": "b",
+       "text": "Den NTC-Fühler überbrücken, damit die Regelung nicht abschaltet",
+       "warum": "Ein überbrückter Fühler hebelt die Temperaturregelung aus – Verbrennungsgefahr."
+      },
+      {
+       "id": "c",
+       "text": "Batterie, Ladezustand und Ruhestrom, weil Lastabwurf möglich ist"
+      },
+      {
+       "id": "d",
+       "text": "Den Sitzbelegungssensor des Airbags neu kalibrieren",
+       "warum": "Die Sitzbelegungserkennung gehört zum Rückhaltesystem und schaltet nicht die Heizung ab."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Bei kritischem Ladezustand kann das Energiemanagement Großverbraucher wie die Sitzheizung vorübergehend abschalten (SEAT). Viel Kurzstrecke im Winter lädt die Batterie schlecht nach. Deshalb zuerst Batteriezustand, Ladung und Ruhestrom prüfen; die Abschaltstrategie ist herstellerabhängig."
+    },
+    {
+     "id": "ek-pb-11",
+     "titel": "Heizmatte im Beifahrersitz tauschen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Die Heizmatte im Sitzkissen des Beifahrersitzes ist unterbrochen und soll getauscht werden. Laut Unterlagen liegt im selben Sitzkissen ein Sensor der Sitzbelegungserkennung für den Beifahrerairbag. Wie planst du die Arbeit?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur die Heizmatte ersetzen, der andere Sensor betrifft die Heizung nicht",
+       "warum": "Das Teil gehört zum Rückhaltesystem; Arbeiten am Sitz können seine Funktion beeinflussen."
+      },
+      {
+       "id": "b",
+       "text": "Nach Herstellervorgabe arbeiten, danach Airbagsystem prüfen, ggf. kalibrieren"
+      },
+      {
+       "id": "c",
+       "text": "Den Belegungssensor abklemmen, damit keine Airbagmeldung erscheint",
+       "warum": "Dann stimmt die Airbagabschaltung nicht mehr – ein Sicherheitsrisiko für Insassen."
+      },
+      {
+       "id": "d",
+       "text": "Eine Nachrüst-Heizmatte unter den Bezug kleben, ohne Kissen zu öffnen",
+       "warum": "Ein nicht vorgesehenes Bauteil kann die Sitzbelegungserkennung verfälschen und ist nicht freigegeben."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Heizmatte und Sitzbelegungserkennung sind verschiedene Systeme, liegen aber oft im selben Kissen. Arbeiten am Rückhaltesystem erfolgen nur nach Herstellervorgabe. Bei Tesla (Model S) muss zum Beispiel jede Arbeit an einer Sitzbaugruppe mit Belegungssensor mit einer Kalibrierung abgeschlossen werden. Danach Fehlerspeicher des Airbagsystems und Kontrollleuchte prüfen und den Kunden informieren."
+    },
+    {
+     "id": "ek-pb-12",
+     "titel": "Heizleistung einer Matte",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Eine Heizmatte hat warm einen Widerstand von 2,7 Ω. Bei laufendem Motor liegen 13,5 V an, die Heizung ist dauernd eingeschaltet (Tastgrad 100 %). Welche Heizleistung in Watt nimmt die Matte auf? Auf eine Nachkommastelle runden.",
+     "einheit": "W",
+     "wert": 67.5,
+     "fehlbilder": [
+      {
+       "wert": 36.5,
+       "warum": "U · R gerechnet; richtig ist P = U² / R."
+      },
+      {
+       "wert": 5,
+       "warum": "Das ist der Strom I = U / R in Ampere, nicht die Leistung."
+      },
+      {
+       "wert": 53.3,
+       "warum": "Mit 12 V statt mit den angegebenen 13,5 V gerechnet."
+      }
+     ],
+     "erklaerung": "P = U² / R = (13,5 V)² / 2,7 Ω = 182,25 V² / 2,7 Ω = 67,5 W. Zur Kontrolle: I = U / R = 13,5 V / 2,7 Ω = 5 A, P = U · I = 13,5 V · 5 A = 67,5 W. Regelt das Steuergerät mit PWM herunter, sinkt die mittlere Leistung im Verhältnis des Tastgrads."
+    },
+    {
+     "id": "ek-pb-13",
+     "titel": "Strommessung an zwei Heizkreisen",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel mit einem Beispielaufbau: Sitzfläche (3,0 Ω) und Lehne (4,5 Ω) sind als zwei Heizkreise parallel an 13,5 V geschaltet. Die Kundin sagt, nur die Sitzfläche werde warm. Welchen Gesamtstrom in Ampere erwartest du bei intakter Anlage (Heizung dauernd ein)? Danach vergleichst du mit der Stromzange. Auf eine Nachkommastelle runden.",
+     "einheit": "A",
+     "wert": 7.5,
+     "fehlbilder": [
+      {
+       "wert": 4.5,
+       "warum": "Das ist nur der Strom der Sitzfläche – genau das würdest du messen, wenn die Lehne unterbrochen ist."
+      },
+      {
+       "wert": 1.8,
+       "warum": "Die Widerstände wurden in Reihe addiert (7,5 Ω); die Kreise sind aber parallel."
+      },
+      {
+       "wert": 3,
+       "warum": "Das ist nur der Strom der Lehne."
+      }
+     ],
+     "erklaerung": "Parallel liegt an jedem Kreis die volle Spannung. Sitzfläche: I1 = 13,5 V / 3,0 Ω = 4,5 A. Lehne: I2 = 13,5 V / 4,5 Ω = 3,0 A. Gesamt: I = 4,5 A + 3,0 A = 7,5 A. Zeigt die Zange nur etwa 4,5 A, fehlt der Lehnenkreis: dort Stecker, Leitung und Matte auf Unterbrechung prüfen. Echte Sollwerte nach Herstellervorgabe."
+    },
+    {
+     "id": "ek-pb-14",
+     "titel": "Was meldet der Fühler?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "In der Heizmatte sitzt ein NTC-Temperaturfühler. Die Matte heizt auf. Wie ändert sich sein Widerstand, und was macht das Steuergerät mit dem Wert?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Widerstand steigt; das Steuergerät erhöht dann die Heizleistung",
+       "warum": "Das wäre ein PTC; beim NTC sinkt der Widerstand mit steigender Temperatur."
+      },
+      {
+       "id": "b",
+       "text": "Widerstand bleibt gleich; der Fühler meldet nur Ein oder Aus",
+       "warum": "Ein NTC ändert seinen Widerstand stetig mit der Temperatur und liefert einen Istwert."
+      },
+      {
+       "id": "c",
+       "text": "Widerstand sinkt; Steuergerät vergleicht Ist- mit Sollwert, regelt"
+      },
+      {
+       "id": "d",
+       "text": "Widerstand sinkt; das Steuergerät schaltet dann sofort ganz ab",
+       "warum": "Das Steuergerät regelt über einen Soll-Ist-Vergleich, es schaltet nicht bei jeder Erwärmung ab."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "NTC heißt Negative Temperature Coefficient: Der Widerstand sinkt, wenn die Temperatur steigt (TDK). Laut Bauerhin ist es Stand der Technik, einen Temperatursensor in die Heizmatte zu integrieren und über einen Soll-Istwert-Vergleich die Oberflächentemperatur zu regeln. Das Steuergerät passt dazu die Leistung an, etwa über den Tastgrad des PWM-Signals (TI)."
     }
    ]
   }

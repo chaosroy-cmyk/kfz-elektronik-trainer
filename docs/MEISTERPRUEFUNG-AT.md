@@ -66,7 +66,7 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ fehlt
 | 2 Karosserie und Fahrzeugrahmen | Korrosion, Richtmethoden, Fahrwerksabweichungen, Verglasung mit Sensoren (Regensensor, Spurassistent …), Typisierung und Umbauten | ✅ Korrosion, Verbindungstechnik, Vermessung/Richten, Verglasung mit ADAS-Kamera, Umbauten/Typisierung, Planskizze |
 | 3 Motortechnik und Kraftstoffsysteme | Antriebsarten (Verbrenner, E-Motor, Brennstoffzelle), Sicherheitsvorschriften (ASchG, ISO 50110 für HV, ÖVGW G95 für Erdgas), Abgasanlagen und Abgasnachbehandlung (z. B. Harnstoffeinspritzung), Manipulation | ✅ Motorgrundlagen und Diagnose, Kraftstoffsysteme, Abgasnachbehandlung/AU, Manipulation, CNG/LPG/Brennstoffzelle |
 | 4 Antriebsstrang und Kraftübertragung | Kupplungssysteme, Getriebe, Antriebswellen, Differenziale, Reifen/Felgen/RDKS, Reifenlabel | ✅ Kupplung/ZMS/DKG, Getriebe, Wellen/Differenzial/Allrad, Reifen/Felgen/Reifenlabel, RDKS |
-| 5 KFZ-Elektrik | Energiespeicher (Starter-, Traktionsbatterie), HV-Systeme und Normen (ISO 50110, OVE R 19), Lade- und Startsysteme, Rekuperation, Ladesysteme AC/DC, Zündanlagen | ✅ Batterie, Laden/Starten, HV, Bordnetz, Beleuchtung, Xenon/LED, Zündanlage |
+| 5 KFZ-Elektrik | Energiespeicher (Starter-, Traktionsbatterie), HV-Systeme und Normen (ISO 50110, OVE R 19), Lade- und Startsysteme, Rekuperation, Ladesysteme AC/DC, Zündanlagen | ✅ Batterie, Laden/Starten, HV (Sicherheit, Batterie/BMS, Schütze/Vorladung, Antrieb, DC/DC, Laden AC/DC, Hybrid), Bordnetz, Beleuchtung, Xenon/LED, Zündanlage |
 | 6 Fahrwerk | Lenksystem und Lenkgeometrie, Bremssysteme und Prüfmethoden, § 57a KFG | ✅ Bremshydraulik, Bremsprüfung, Lenkung, Geometrie/Vermessung, Federung/Dämpfung, § 57a (inkl. Fristen ab 19.05.2027) |
 | 7 KFZ-Elektronik | eCall, Schnittstellen und PIN-Belegung von Steuergeräten, OBD-Diagnose, Protokolle, Telematik, Komfortsysteme (Keyless, Klima …), Codierung, ADAS (ABS, ESP, Airbag, Spurwechsel …) | ✅ Bussysteme, Sensoren/Aktoren, OBD, Steuergeräte/Codierung, ABS/ESP, Airbag/ADAS, Komfort/Wegfahrsperre/eCall |
 | 8 Sicherheit, Gesundheit, Umwelt | ASchG, Unfallverhütung, AUVA, Arbeitsplatzevaluierung, Betriebsmittel (HV, Klimagase, Gas), betriebsanlagenrechtliche Maßnahmen (z. B. Feuerlöscher, Fluchtwege), AWG, Altfahrzeugverordnung, Ölabscheider, Altstoffe | ✅ ASchG/AUVA/Evaluierung, Arbeitsmittel und -stoffe, Kältemittel/Gas/HV-Fahrzeuge, Brandschutz/Erste Hilfe, Abfall/Gewässerschutz |
@@ -92,12 +92,12 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 | M1 ✅ | Service und Inspektion, Kostenvoranschlag, Fach- und Schadenskalkulation, Versicherung | Bereich 1, Modul 3 |
 | M2 ✅ | Fahrwerk: Bremsen, Lenkung und Geometrie, Reifen/Felgen/RDKS, § 57a | Bereiche 4 und 6 |
 | M3 ✅ | Antriebsstrang: Kupplung, Getriebe, Antriebswellen, Differenzial | Bereich 4 |
-| M4 ✅ | Motortechnik, Kraftstoffsysteme, Abgasnachbehandlung, Zündung, Einspritzung, OBD (inkl. P10) | Bereiche 3, 5, 7 |
-| M5 ✅ | Komfortelektronik, Fahrerassistenz, eCall, Codierung (P11, P12) | Bereich 7 |
+| M4 ✅ | Motortechnik, Kraftstoffsysteme, Abgasnachbehandlung, Zündung, Einspritzung, E-Gas und Glühanlage, OBD (P10; offen: eigene Themen zu Luftmassen-, Saugrohrdruck- und Klopfsensor) | Bereiche 3, 5, 7 |
+| M5 ✅ | Komfortelektronik, Fahrerassistenz, eCall, Codierung, elektrische Parkbremse, Sitzheizung (P11; P12 offen: Infotainment, Innenraumüberwachung) | Bereich 7 |
 | M6 ✅ | Karosserie, Werkstoffe und Verbindungstechnik, Verglasung, Umbauten und Typisierung | Bereich 2, Modul 1 B |
 | M7 ✅ | Arbeitssicherheit, Umweltschutz, Recht (ASchG, AWG, Altfahrzeuge, Klimagase) | Bereich 8 |
 | M8 ✅ | Fachgespräch-Trainer Modul 2 und Probeprüfungen Modul 3 mit den Zeiten der MPO | Module 2 und 3 |
-| P13 | Hochvolt vertiefen | Bereich 5 |
+| P13 ✅ | Hochvolt vertiefen: HV-Batterie und BMS, Schütze und Vorladung, E-Maschine und Wechselrichter, DC/DC, Laden AC/DC, Hybridarten; Labore Vorladung und Ladesignal | Bereich 5 |
 
 Modul 4 (Ausbilderprüfung) und Modul 5 (Unternehmerprüfung) haben eigene Prüfungsordnungen und sind nicht
 fahrzeugspezifisch. Sie kommen erst nach den fachlichen Modulen in Frage.

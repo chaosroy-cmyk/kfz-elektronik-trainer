@@ -297,7 +297,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   BGBl. I Nr. 79/2026, Next Generation eCall nach VO (EU) 2024/1180, Euro 7).
 - **HV-Hinweis:** Wissensthemen, die HV-Systeme behandeln, tragen `"hv": true` und zeigen oben auf Themen- und Fallseite den
   Sicherheitshinweis; ein Test erzwingt das.
-- **Umfang:** 40 Themen, 385 Fälle, 559 Fachwerte mit Quelle.
+- **Umfang:** 48 Themen, 480 Fälle, 812 Fachwerte mit Quelle.
 
 | Bereich | Thema | Fälle | davon Rechnen | davon Reihenfolge |
 |---|---|---|---|---|
@@ -318,13 +318,20 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 3 Motortechnik und Kraftstoffsysteme | Abgasnachbehandlung und Abgasuntersuchung | 9 | 2 | 1 |
 | 3 Motortechnik und Kraftstoffsysteme | Manipulation an emissionsrelevanten Bauteilen: Recht und Folgen | 9 | 1 | 1 |
 | 3 Motortechnik und Kraftstoffsysteme | Gasantriebe (CNG, LPG) und Brennstoffzellenfahrzeuge (HV-Hinweis oben) | 9 | 2 | 1 |
-| 4 Antriebsstrang und Kraftübertragung | Kupplung, Zweimassenschwungrad und Doppelkupplung | 10 | 0 | 1 |
+| 3 Motortechnik und Kraftstoffsysteme | E-Gas und Glühanlage | 13 | 2 | 1 |
+| 4 Antriebsstrang und Kraftübertragung | Kupplung, Zweimassenschwungrad und Doppelkupplung | 11 | 1 | 1 |
 | 4 Antriebsstrang und Kraftübertragung | Schalt- und Automatikgetriebe, Übersetzung und Getriebediagnose | 10 | 3 | 1 |
 | 4 Antriebsstrang und Kraftübertragung | Gelenkwellen, Antriebswellen, Ausgleichsgetriebe und Allrad | 9 | 1 | 1 |
 | 4 Antriebsstrang und Kraftübertragung | Reifen und Felgen: Bezeichnung, Recht und Kennzeichnung | 9 | 1 | 1 |
 | 4 Antriebsstrang und Kraftübertragung | Reifendruckkontrollsysteme (RDKS) | 9 | 1 | 1 |
-| 5 KFZ-Elektrik | Xenon, LED und Licht nachrüsten | 13 | 2 | 2 |
 | 5 KFZ-Elektrik | Zündanlage, Zündkerze und Zündoszillogramm | 10 | 3 | 2 |
+| 5 KFZ-Elektrik | Hochvolt-Batterie und Batteriemanagement (HV-Hinweis oben) | 11 | 2 | 1 |
+| 5 KFZ-Elektrik | HV-Schütze, Vorladung und Zwischenkreis (HV-Hinweis oben) | 11 | 3 | 1 |
+| 5 KFZ-Elektrik | E-Maschine, Wechselrichter und Rekuperation (HV-Hinweis oben) | 11 | 3 | 2 |
+| 5 KFZ-Elektrik | DC/DC-Wandler, 12-V-Bordnetz und HV-Nebenverbraucher (HV-Hinweis oben) | 11 | 3 | 1 |
+| 5 KFZ-Elektrik | Laden mit Wechsel- und Gleichstrom (AC/DC) (HV-Hinweis oben) | 12 | 3 | 1 |
+| 5 KFZ-Elektrik | Hybridantriebe: Bauarten und Betriebszustände (HV-Hinweis oben) | 11 | 2 | 1 |
+| 5 KFZ-Elektrik | Xenon, LED und Licht nachrüsten | 13 | 2 | 2 |
 | 6 Fahrwerk | Hydraulische Bremsanlage und Bremsflüssigkeit | 10 | 2 | 1 |
 | 6 Fahrwerk | Bremsprüfung, ABS/ESP und Ersatzteile | 11 | 2 | 1 |
 | 6 Fahrwerk | Lenksysteme: mechanisch, hydraulisch, elektrisch, elektronisch | 9 | 1 | 1 |
@@ -336,6 +343,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 7 KFZ-Elektronik | ABS und ESP: Raddrehzahlsensoren, Regelung und Diagnose | 10 | 1 | 1 |
 | 7 KFZ-Elektronik | Airbag, Gurtstraffer und Fahrerassistenzsysteme (ADAS) (HV-Hinweis oben) | 11 | 1 | 2 |
 | 7 KFZ-Elektronik | Komfortsysteme, Wegfahrsperre und eCall | 11 | 1 | 1 |
+| 7 KFZ-Elektronik | Elektrische Parkbremse und Sitzheizung | 14 | 2 | 1 |
 | 8 Sicherheit, Gesundheit, Umwelt | Arbeitnehmerschutz im Betrieb: Pflichten, Evaluierung, Unterweisung | 9 | 1 | 1 |
 | 8 Sicherheit, Gesundheit, Umwelt | Arbeitsmittel und Arbeitsstoffe sicher einsetzen (HV-Hinweis oben) | 9 | 1 | 1 |
 | 8 Sicherheit, Gesundheit, Umwelt | Kältemittel, Klimaservice und Fahrzeuge mit Gas- oder HV-Antrieb (HV-Hinweis oben) | 9 | 1 | 1 |
@@ -368,6 +376,28 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   (Erich Jaeger: reserviert, ISO 11446:2012). Korrigiert: Sichtprüfung der CNG-Zylinder nach dem geltenden Wortlaut der
   UN R110 (die frühere „zugelassene oder anerkannte Stelle“ steht dort nicht mehr).
 
+## Paket P13: Hochvolt vertiefen, Lücken aus P10 bis P12
+
+- **Sechs Hochvolt-Themen** in `inhalte/hochvolt.json` (Bereich 5, alle mit `"hv": true` und Sicherheitshinweis oben):
+  HV-Batterie und Batteriemanagement, HV-Schütze und Vorladung, E-Maschine/Wechselrichter/Rekuperation, DC/DC-Wandler und
+  HV-Nebenverbraucher, Laden AC/DC, Hybridantriebe. 67 Fälle, 190 Fachwerte mit wörtlichem Zitat (u. a. UN R100, AFIR in der
+  konsolidierten Fassung vom 08.01.2026, VO (EU) 2017/1151, UNECE M.R.2, Leitfaden Zentral-Arbeitsinspektorat/AUVA, BG Verkehr, TI, Infineon, Beckhoff, TU Darmstadt).
+  Schaltreihenfolge, Schwellen, Zellgrenzen und Wartezeiten eines Fahrzeugs stehen nur als „nach Herstellervorgabe“.
+- **Labor Vorladung** (`vorladung`, im Thema HV-Schütze): RC-Ladung über den Vorladewiderstand, mit und ohne Vorladung, Leckpfad
+  als Fehler (`K.vorladung`, `K.vorladeZeit`; Ersatzspannungsquelle U·Rp/(R+Rp), τ = (R ∥ Rp)·C). Alle Bauteilwerte und die
+  Schwelle 95 % sind Rechenbeispiele; Zweck der Vorladung nach TI SLVAFB0.
+- **Labor Ladesignal** (`ladesignal`, im Thema Laden): Control Pilot mit Zuständen A bis E, Tastgrad → höchstzulässiger Strom,
+  Kabelkodierung am Proximity Pilot, Fehler „Diode fehlt“ und „CP gegen PE“ (`K.cpPegel`, `K.cpStrom`, `K.ppStrom`,
+  `K.acLeistung`). Werte aus TI TIDUFE6A und Beckhoff EL6761 (Status sekundär, IEC 61851-1 selbst nicht eingesehen);
+  Diodenspannung 0,7 V und Ladeleistung sind Rechenbeispiele. Die Tastgradtabelle springt bei 85 % von 51 A auf über 52,5 A;
+  die Bereichsangabe „51 A to 80 A“ der Quellen ist dort ungenau.
+- **Inhaltsthemen mit Labor:** Ein Thema in `inhalte/*.json` kann `"animation": "<name>"` tragen; dann zeigt es den Reiter
+  Animation mit `LABORE[name]`.
+- **Lücken aus P10 bis P12 geschlossen:** Thema „E-Gas und Glühanlage“ (Bereich 3, EGAS-Überwachungskonzept, BERU, Hella,
+  Pierburg) und „Elektrische Parkbremse und Sitzheizung“ (Bereich 7, UN R13-H, TRW/ZF, Hella). Kupplung mit Rechenfall
+  übertragbares Moment (TU Darmstadt). Noch offen laut [docs/LEHRPLAN.md](docs/LEHRPLAN.md): eigene Themen zu Luftmassen-,
+  Saugrohrdruck- und Klopfsensor, Infotainment/Antennen/Lautsprecher, Innenraumüberwachung.
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
@@ -395,13 +425,18 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
       Fahrwerk, Elektronik, Sicherheit/Umwelt), unabhängig gegengeprüft
 - [x] **Paket M8** Fachgespräch-Trainer (Modul 2), Probeprüfungen Modul 3 mit Zeichenaufgabe, Aufgabentyp
       „Wo misst du als Nächstes?“
-- [ ] **Pakete 11–13** Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
-      (die frühere Trainer-`index.html` mit 14 Fällen ist nicht mehr vorhanden; die Inhalte entstehen neu)
+- [x] **Paket P13** Hochvolt vertiefen (sechs Themen, Labore Vorladung und Ladesignal), E-Gas/Glühanlage,
+      elektrische Parkbremse/Sitzheizung, Kupplungs-Rechenfall
+- [ ] **Restliche Lücken P10/P12** (Luftmassen-, Saugrohrdruck-, Klopfsensor; Infotainment; Innenraumüberwachung) und weiterer Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
 
 ## Offene Punkte und Grenzen
 
 Seit Paket M8 steht in FACTS kein TODO-PRÜFEN mehr (ein Test erzwingt das). Bekannte Grenzen:
 - Reihenfolge der HV-Schütze und Vorladeschwellen: herstellerabhängig.
+- Ladesignal: Toleranzfenster der Pegelauswertung stehen in IEC 61851-1 (kostenpflichtig, nicht eingesehen) und sind nicht
+  nachgebildet; CP- und PP-Werte stammen aus Herstellerunterlagen (Status sekundär).
+- UN R13-H (elektrische Parkbremse): Wortlaut aus der australischen Übernahme ADR 31/03 (Status sekundär); EUR-Lex und UNECE
+  waren beim Prüfen nicht erreichbar.
 - Generator: Grenzwert der Restwelligkeit herstellerabhängig.
 - OVE R 19:2024: Den Detailwortlaut der Stufen enthält nur der kostenpflichtige Volltext; die App zeigt die
   Kurzbeschreibungen mit Quelle.

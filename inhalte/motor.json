@@ -35,7 +35,21 @@
   "bgs9669": "BGS technic, Bedienungsanleitung Kompressionstester 9669 (Kopie auf Händlerseite) : https://media.contorion.de/content/pdf/bgs/de/9669_d_e_f_s.pdf",
   "motometer": "MOTOMETER, Bedienungsanleitung Kompressionsdruckschreiber KPS : https://motometer.de/wp-content/uploads/2025/01/KPS_Bedienungsanleitung_manual.pdf",
   "europa": "Europa-Lehrmittel, Praxisorientiertes Rechnen Kraftfahrzeugtechnik, Leseprobe (Hubraum, Verdichtung, Leistung) : https://www.europa-lehrmittel.de/leseprobe/22307-1.pdf",
-  "r110rev7": "UN Regulation No. 110, Revision 7 (E/ECE/TRANS/505/Rev.2/Add.109/Rev.7, 17.05.2024, konsolidiert bis zur 05-Änderungsserie), Anhang 3A Abs. 4.1.4.1, englisch, selbst gelesen am 07.12.2026; seither gilt die 06-Änderungsserie: https://documents.un.org/doc/undoc/gen/g24/083/48/pdf/g2408348.pdf"
+  "r110rev7": "UN Regulation No. 110, Revision 7 (E/ECE/TRANS/505/Rev.2/Add.109/Rev.7, 17.05.2024, konsolidiert bis zur 05-Änderungsserie), Anhang 3A Abs. 4.1.4.1, englisch, selbst gelesen am 07.12.2026; seither gilt die 06-Änderungsserie: https://documents.un.org/doc/undoc/gen/g24/083/48/pdf/g2408348.pdf",
+  "mtDegas": "Arbeitskreis EGAS (Audi, BMW, Daimler, Porsche, VW), Standardisiertes E-Gas Überwachungskonzept für Benzin und Diesel Motorsteuerungen, Version 5.5 vom 05.07.2013 (Kopie auf autotec.ch gehostet) : https://www.autotec.ch/technik/pdf/ms_E-GAS_Ueberwachung.pdf",
+  "mtDhellaPwg": "HELLA, Technische Information Fahrpedalsensor (Pedalwertgeber), 15.07.2002 : https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_fahrpedalsensor1.pdf",
+  "mtDhellaDk": "HELLA, Technische Information Drosselklappenstutzen, 06.05.2010 : https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_drosselklappenstutzen.pdf",
+  "mtDpierburg": "Pierburg (MSI Motor Service International), Service Information SI 0074 E-Gas-Klappenstutzen EDR-E (TecDoc-Dokument, auf Händlerseite gehostet) : https://www.lott.de/media/documents/tecdoc_service_informationen/20329029_service_information_154571332413955.pdf",
+  "mtDboschDk": "Bosch Mobility, Produktdatenblatt Elektronische Drosselklappe DV-E/RKL-E (2019) : https://www.bosch-mobility.com/media/global/solutions/commercial-vehicles/powertrain-solutions/natural-gas/electronic-throttle-valve/ds_productdatasheet_elektronischedrosselklappe.pdf",
+  "mtDvw173": "Volkswagen AG, Selbststudienprogramm 173 Drosselklappen-Steuereinheit, Technischer Stand 01/95 (Kopie in einem Forum gehostet) : https://hobbielektronika.hu/forum/getfile.php?id=186879",
+  "mtDberu": "BorgWarner (BERU), Technische Informationen „Alles über Glühkerzen – Dieselkaltstarttechnologie“ (auf Portal qualitaet-ist-mehrwert.de gehostet) : https://qualitaet-ist-mehrwert.de/wp-content/uploads/Technical-Info-Glow-Plugs-DE.pdf",
+  "mtDhellaGk": "HELLA, Technische Information Stabglühkerzen, 10.09.2001 : https://www.hella.com/tibi/ti/de/electrics/ti_d_electrics_gluehkerzen1.pdf",
+  "mtDboschGk": "Bosch Aftermarket, Magazinartikel „Glühkerzenwechsel leicht gemacht“, Mai 2024 : https://www.boschaftermarket.com/xrm/media/images/parts/glow_plugs_3/pdf_33/de_7/magazinartikel_bosch_gluehkerzenwechsel.pdf",
+  "mtDboschGzs": "Bosch Mobility, Zusammenfassung Glühzeitsteuergerät (2018) : https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/glow-systems/glow-time-control-unit/zusammenfassung_gluehzeitsteuergeraet.pdf",
+  "mtDngk": "NGK Spark Plug Europe, Blog „Winter glow plugs: what every diesel driver should know“ : https://ngkntk.com/newsroom/blog/emea/winter-glow-plugs-what-every-diesel-driver-should-know",
+  "mtDngkPwm": "NGK Ignition Parts, Pressemitteilung 2026 zur Drucksensor-Glühkerze : https://www.ngkntk.com/newsroom/press-release/emea/2026/ngk-ignition-parts-launches-intelligent-sensor-technology-glow-plug/",
+  "mtDika": "IKA Industrie- und Kraftfahrzeugausrüstung GmbH, Technik-Tipp 08 Glühanlage : https://www.ika-germany.de/wp-content/uploads/Tech-Tip-08-DE-Gluehzeitsteuerung-GEBE.pdf",
+  "mtDpatEff": "Europäische Patentanmeldung EP 2 302 200 A1, BorgWarner BERU Systems GmbH, Verfahren zum Betreiben einer Glühkerze bei laufendem Motor (2011) : https://data.epo.org/publication-server/rest/v1.2/patents/EP2302200NWA1/document.pdf"
  },
  "werte": [
   {
@@ -674,6 +688,383 @@
    "s": "herstellerabhaengig",
    "q": "hellaZk",
    "zitat": "Je höher der Index, desto kühler die Zündkerze"
+  },
+  {
+   "key": "mtDdoppel",
+   "t": "Pedalwertgeber und Drosselklappensensorik doppelt",
+   "v": null,
+   "u": null,
+   "text": "Doppel-Sensor mit physikalisch getrennten Signalpfaden; beim Pedal zwei bis ins Steuergerät getrennte Sensor-Massen",
+   "s": "belegt",
+   "q": "mtDegas",
+   "zitat": "Doppel-Sensor mit physikalisch getrennten Signalpfaden",
+   "n": "Für Pedalwertgeber zusätzlich: „zwei bis ins Steuergerät getrennte Sensor-Massen“."
+  },
+  {
+   "key": "mtDkennlPwg",
+   "t": "Kennlinien des Pedalwertgebers",
+   "v": null,
+   "u": null,
+   "text": "zwei steigende Kennlinien mit unterschiedlicher Steigung",
+   "s": "belegt",
+   "q": "mtDegas",
+   "zitat": "Derzeitiger Standard ist eine Ausführung mit steigenden Kennlinien unterschiedlicher Steigung"
+  },
+  {
+   "key": "mtDkennlDk",
+   "t": "Kennlinien der Drosselklappensensorik",
+   "v": null,
+   "u": null,
+   "text": "gegenläufige Kennlinien mit gleichem Spannungshub",
+   "s": "belegt",
+   "q": "mtDegas",
+   "zitat": "Derzeitiger Standard ist eine Ausführung mit gegenläufigem Kennlinienverlauf und gleichem Spannungshub"
+  },
+  {
+   "key": "mtDminAusw",
+   "t": "Fahrpedalvorgabe im Normalbetrieb",
+   "v": null,
+   "u": null,
+   "text": "Kanal 2 wird auf Kennlinie 1 umgerechnet, dann gilt der kleinere Wert (Minimalwert-Auswahl)",
+   "s": "belegt",
+   "q": "mtDegas",
+   "zitat": "Die Berechnung der Fahrpedalvorgabe in Ebene 1 im Normalbetrieb erfolgt anschließend mittels Minimalwert-Auswahl zwischen den beiden Sensorkanälen.",
+   "n": "Davor: „Die Sensorkennlinie von Kanal 2 wird zunächst auf die Kennlinie von Sensor 1 umnormiert.“"
+  },
+  {
+   "key": "mtDunplausPwg",
+   "t": "Reaktion bei unplausiblen Pedalkanälen",
+   "v": null,
+   "u": null,
+   "text": "Ersatzbetrieb mit dem kleineren Wert, begrenzt in Höchstwert und Anstieg; bei betätigter Bremse oder Bremssignalfehler Leerlaufvorgabe",
+   "s": "belegt",
+   "q": "mtDegas",
+   "zitat": "Ersatzbetrieb mit Minimum aus Sollwert 1 und Sollwert 2 mit Begrenzung max. Wert und max. Gradient,",
+   "n": "Tabelle im Anhang 11.1.1, Zeile „Unplausibilität zwischen Sollwert 1 und Sollwert 2“; dort zusätzlich „Bremse betätigt / Bremssignalfehler = Leerlaufvorgabe“."
+  },
+  {
+   "key": "mtDtoleranz",
+   "t": "Plausibilisierungs-Toleranzen",
+   "v": null,
+   "u": null,
+   "text": "herstellerabhängig",
+   "s": "herstellerabhaengig",
+   "q": "mtDegas",
+   "zitat": "Die notwendigen Plausibilisierungs-Toleranzen sind fahrzeughersteller- und projektspezifisch"
+  },
+  {
+   "key": "mtDgasBremse",
+   "t": "Gas-Bremse-Plausibilität",
+   "v": null,
+   "u": null,
+   "text": "Gas und Bremse gleichzeitig bei fahrendem Fahrzeug: Antriebsleistung wird auf eine beherrschbare Grenze reduziert",
+   "s": "belegt",
+   "q": "mtDegas",
+   "zitat": "Eine Reduzierung der Antriebsleistung auf eine beherrschbare Maximalgrenze wird vorgenommen, wenn der Fahrer über das Gaspedal eine Antriebsleistung vorgibt und bei sich bewegendem Fahrzeug die Betriebsbremse mit einer Mindestpedalkraft betätigt."
+  },
+  {
+   "key": "mtDdkErsatz",
+   "t": "Ausfall eines Drosselklappensensors",
+   "v": null,
+   "u": null,
+   "text": "Ersatzbetrieb mit dem anderen Sensor, Vergleich mit einem Ersatzwert aus Luftmasse bzw. Saugrohrdruck und Drehzahl, Begrenzung; beide unplausibel: Drosselklappe stromlos und Mengenbegrenzung",
+   "s": "belegt",
+   "q": "mtDegas",
+   "zitat": "Ersatzbetrieb mit DKS 2 und Vergleich mit DEW dabei Begrenzung des Maximalwertes DKS 2 als Funktion der Motordrehzahl (nist)",
+   "n": "„DEW (Drosselklappen-Ersatzwert) projektabhängig gebildet z. B. aus Luftmasse/Saugrohrdruck, Motordrehzahl“; bei DKS 1 und DKS 2 unplausibel zu DEW: „Irreversible EMB der Ebene 1, DK stromlos“."
+  },
+  {
+   "key": "mtDhellaA",
+   "t": "Beispiel Pedalwertgeber Mercedes A-Klasse (168) 1,7 laut Hella",
+   "v": null,
+   "u": "V",
+   "text": "Signal 1 (Pin C9): 0,15 V frei, 2,3 V getreten; Signal 2 (Pin C10): 0,23 V frei, 4,66 V getreten; Versorgung (Pin C5) 4,5 bis 5,5 V",
+   "s": "herstellerabhaengig",
+   "q": "mtDhellaPwg",
+   "zitat": "C9 blau-grau ¬ Fahrtstrom ein- 0,15 V Fahrpedal freigegeben C9 ¬ Fahrstrom ein- 2,3 V Fahrpedal getreten C10 violet-grün ¬ Fahrtstrom ein- 0,23 V Fahrpedal freigegeben C10 ¬ Fahrstrom ein- 4,66 V Fahrpedal getreten",
+   "n": "Tabelle „Tech. Daten: Steckerbelegung / Kabelfarben“ in Lesereihenfolge, Leerräume zusammengefasst; Versorgung Pin C5: „Fahrtstrom ein 4,5-5,5 V“. Gilt nur für dieses Fahrzeug."
+  },
+  {
+   "key": "mtDpwgAusfall",
+   "t": "Fahrpedalsensor: Auswirkung bei Ausfall und Prüfschritte (Hella)",
+   "v": null,
+   "u": null,
+   "text": "erhöhter Leerlauf, keine Reaktion auf das Pedal, Notlauf, Motorkontrollleuchte; Prüfung: Fehlercode, Sichtprüfung, Oszilloskop und Multimeter",
+   "s": "belegt",
+   "q": "mtDhellaPwg",
+   "zitat": "Fahrzeug reagiert nicht auf Fahrpedalbewegungen"
+  },
+  {
+   "key": "mtDinduktiv",
+   "t": "Sensorprinzip Fahrpedalsensor (Beispiel Hella)",
+   "v": null,
+   "u": null,
+   "text": "zunehmend berührungsloser Sensor nach induktivem Prinzip",
+   "s": "belegt",
+   "q": "mtDhellaPwg",
+   "zitat": "Für die Anwendung im Automobil kommt immer mehr ein berührungsloser Sensor zum Einsatz, der auf einem induktiven Prinzip basiert."
+  },
+  {
+   "key": "mtDdkAusfall",
+   "t": "Drosselklappenstutzen: Ausfall, Ursachen, Reparaturhinweis (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Leistungsverlust, Aussetzer, Notlauf, schwankender Leerlauf, Motorkontrollleuchte; Ursachen u. a. Ölkohle, Fremdkörper, Stellmotor, Potentiometer; nach Austausch an das Motorsteuergerät anpassen",
+   "s": "belegt",
+   "q": "mtDhellaDk",
+   "zitat": "Nach dem Austausch müssen die Drosselklappenstutzen an das Motorsteuergerät angepasst werden. In diesem Zusammenhang sind die Angaben des jeweiligen Fahrzeugherstellers zu beachten."
+  },
+  {
+   "key": "mtDnotfeder",
+   "t": "Notlauffeder der E-Gas-Drosselklappe",
+   "v": null,
+   "u": null,
+   "text": "Bei Ausfall der Versorgungsspannung stellt eine Feder die Drosselklappe in eine definierte Notlaufposition",
+   "s": "belegt",
+   "q": "mtDpierburg",
+   "zitat": "Bei einem Ausfall der Versorgungsspannung stellt eine Notlauffeder die Drosselklappe in eine definiert Notlaufposition.",
+   "n": "Merkmale laut Pierburg auch: „Drosselklappenpotentiometer in doppelter Ausführung“."
+  },
+  {
+   "key": "mtDschmutz",
+   "t": "Häufigste Störungsursache am E-Gas-Klappenstutzen (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "Schmutz, besonders im Zusammenhang mit AGR und ölhaltiger Ansaugluft; ein defekter Luftmassenmesser kann zu falscher Ansteuerung führen",
+   "s": "belegt",
+   "q": "mtDpierburg",
+   "zitat": "Falls es jedoch zu Funktionsstörungen kommt, ist meist Schmutz die Ursache, insbesondere im Zusammenhang mit Abgasrückführung (AGR).",
+   "n": "Weiter: „Ein defekter Luftmassenmesser kann falsche Eingangssignale an das Motorsteuergerät liefern, welches dadurch dann die Drosselklappe falsch ansteuert.“"
+  },
+  {
+   "key": "mtDhall",
+   "t": "Elektronische Drosselklappe (Bosch DV-E)",
+   "v": null,
+   "u": null,
+   "text": "DC-Elektromotor, Hall-Sensor für berührungslose Winkelmessung; Ansteuerung aus Fahrpedalstellung und Anforderungen z. B. von ESP",
+   "s": "belegt",
+   "q": "mtDboschDk",
+   "zitat": "Die Drosselvorrichtung besteht aus einer elektrisch angetriebenen Drosselklappe sowie einem Winkelsensor für die Lagerückmeldung."
+  },
+  {
+   "key": "mtDadapt",
+   "t": "Adaptionswerte der Drosselklappen-Steuereinheit (VW)",
+   "v": null,
+   "u": null,
+   "text": "Gelernte Abweichungen durch Verschleiß, Schmutzablagerungen und Leckluft",
+   "s": "belegt",
+   "q": "mtDvw173",
+   "zitat": "Die Adaptionswerte sind ein Maß für die Abweichungen von der Grundeinstellung durch ● Verschleiß ● Schmutzablagerungen ● und Leckluft des Motors",
+   "n": "Ältere Drosselklappen-Steuereinheit (1995); der konkrete Ablauf der Grundeinstellung ist fahrzeugabhängig."
+  },
+  {
+   "key": "mtDverd",
+   "t": "Verdichtung im Dieselmotor (BERU)",
+   "v": null,
+   "u": null,
+   "text": "30 bis 55 bar, dabei 700 bis 900 °C",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Diese wird auf 30 bis 55 bar komprimiert und erwärmt sich dabei auf 700 bis 900 °C."
+  },
+  {
+   "key": "mtDvorgl",
+   "t": "Vorglühdauer bei normalen Außentemperaturen (BERU)",
+   "v": null,
+   "u": "s",
+   "text": "ca. 2 bis 5 s bis zur Startbereitschaft",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Das elektronisch geregelte Vorglühen beginnt mit Betätigung des Zündschalters und dauert bei normalen Außentemperaturen ca. 2 bis 5 Sekunden, bis der Motor startbereit ist."
+  },
+  {
+   "key": "mtDnachgl",
+   "t": "Nachglühen (BERU)",
+   "v": null,
+   "u": null,
+   "text": "bis zu drei Minuten nach Motorstart; bis Kühlmittel 70 °C oder Kennfeldzeit; über 70 °C vor dem Start normalerweise kein Nachglühen",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Der Nachglühvorgang wird fortgeführt, bis das Kühlmittel eine Temperatur von 70 °C erreicht hat oder schaltet sich nach einer im Kennfeld festgelegten Sollzeit ab.",
+   "n": "Davor: „Die Nachglühzeit beträgt bis zu drei Minuten nach Motorstart, um Schadstoff- und Geräuschemissionen auf ein Minimum zu begrenzen.“ Konkrete Zeiten eines Fahrzeugs: nach Herstellervorgabe."
+  },
+  {
+   "key": "mtDrauch",
+   "t": "Weiß- und Blaurauch, Wirkung des Nachglühens (BERU)",
+   "v": 40,
+   "u": "% (bis zu, weniger Rauchgastrübung)",
+   "text": "Weiß-/Blaurauch zeigt unvollständige Verbrennung wegen zu niedriger Zündtemperatur",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Abgase dieser Art deuten auf eine unvollständige Verbrennung des Kraftstoffs aufgrund einer zu niedrigen Zündtemperatur hin. Durch das Nachglühen wird erreicht, dass der Dieselkraftstoff während der Warmlaufphase vollständig verbrennt und weniger Geräuschemissionen erzeugt werden. Die Rauchgastrübung wird um bis zu 40 % verringert."
+  },
+  {
+   "key": "mtDgn",
+   "t": "Nachglühfähige Glühkerzen (GN) und GV-Kerzen",
+   "v": null,
+   "u": null,
+   "text": "In GN-Systemen nur GN-Kerzen; GV-Kerzen glühen nur vor und während des Starts",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Wichtig: In einem für GN-Glühkerzen ausgelegten System dürfen auch nur GN-Glühkerzen verbaut werden – GV-Glühkerzen können hier sehr schnell beschädigt werden."
+  },
+  {
+   "key": "mtDregelw",
+   "t": "Selbstregelnde Metall-Stabglühkerze (Hella)",
+   "v": 850,
+   "u": "°C (ca., an der Spitze)",
+   "text": "Regelwendel in Reihe mit der Heizwendel, als PTC-Widerstand ausgelegt: Widerstand steigt mit der Temperatur, Strom sinkt",
+   "s": "belegt",
+   "q": "mtDhellaGk",
+   "zitat": "Die Temperatur an der Glühkerzenspitze steigt sehr stark an auf ca. 850°C. Durch den Temperaturanstieg erwärmt sich auch die Regelwendel, die mit dem Heizwendel in Reihe geschaltet ist und als PTC – Widerstand ausgelegt ist."
+  },
+  {
+   "key": "mtDkeramik",
+   "t": "Keramikglühkerze (BorgWarner)",
+   "v": 1300,
+   "u": "°C (temperaturbeständig bis)",
+   "text": "Siliziumnitrid mit elektrisch leitfähigem Molybdändisilicid; glüht nur an der Spitze",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Dieser Werkstoff widersteht Drücken bis 200 bar und ist temperaturbeständig bis 1300 °C"
+  },
+  {
+   "key": "mtDtausch",
+   "t": "Metall- und Keramikglühkerzen nicht austauschbar (NGK)",
+   "v": null,
+   "u": null,
+   "text": "Widerstand und Spannung unterschiedlich",
+   "s": "belegt",
+   "q": "mtDngk",
+   "zitat": "although both types look quite similar, in terms of resistance and voltage they are quite different, so not interchangeable."
+  },
+  {
+   "key": "mtDiss",
+   "t": "Elektronisches Glühsystem mit Leistungshalbleitern (BERU ISS)",
+   "v": null,
+   "u": null,
+   "text": "Leistungshalbleiter statt Relais; zuerst volle Bordnetzspannung, dann geringere Wirkspannung; jede Kerze einzeln überwacht und diagnostizierbar",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Dazu wird die Glühkerze für einen festgelegten Zeitraum mit der vollen Bordnetzspannung gespeist und erst dann mit der notwendigen Wirkspannung während des synchronisierten Betriebs gearbeitet.",
+   "n": "Ebenso: „Jede Kerze kann einzeln diagnostiziert werden.“"
+  },
+  {
+   "key": "mtDgzs",
+   "t": "Glühzeitsteuergerät (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Ansteuerung und Diagnose der Glühstiftkerzen; autonom oder vom Motorsteuergerät gesteuert; für Niedervolt-Kerzen aus Metall oder Keramik",
+   "s": "belegt",
+   "q": "mtDboschGzs",
+   "zitat": "Das Glühzeitsteuergerät kann autonom oder gesteuert vom Motorsteuergerät die optimale Glühzeit und -temperatur von Niedervolt-Glühstiftkerzen aus Metall oder Keramik festlegen."
+  },
+  {
+   "key": "mtDpwmIka",
+   "t": "PWM-Ansteuerung der Glühkerzen",
+   "v": null,
+   "u": null,
+   "text": "Glühzeitsteuergerät regelt pulsweitenmoduliert nach Kennfeld des Motorsteuergeräts",
+   "s": "belegt",
+   "q": "mtDika",
+   "zitat": "Das Steuergerät regelt pulsweitenmoduliert nach Vorgaben des Kennfeldes im Motorsteuergerät die Glühstiftkerzen in verschiedenen Phasen.",
+   "n": "NGK zur Drucksensor-Glühkerze: „The component is controlled via pulse width modulation (PWM).“"
+  },
+  {
+   "key": "mtDueff",
+   "t": "Effektivspannung bei PWM (BorgWarner BERU, Patent)",
+   "v": null,
+   "u": null,
+   "text": "U_eff = Wurzel(Tastgrad · U_Bordnetz²)",
+   "s": "belegt",
+   "q": "mtDpatEff",
+   "zitat": "Die Effektivspannung kann bei konstanter Bordnetzspannung als Quadratwurzel aus dem Produkt aus Tastgrad und Bordnetzspannungsquadrat berechnet werden.",
+   "n": "Tastgrad laut Patent: Zeitanteil der Periode, in dem die Bordnetzspannung an der Glühkerze anliegt."
+  },
+  {
+   "key": "mtDika",
+   "t": "Glühzeitsteuergerät: Ausfallursache Stecker (IKA)",
+   "v": null,
+   "u": null,
+   "text": "Steckverbindung der Hauptversorgung oft porös und verformt; Übergangswiderstand, hohe Temperatur, Steuergerät schmort",
+   "s": "belegt",
+   "q": "mtDika",
+   "zitat": "Sehr häufig ist die fahrzeugseitige Steckverbindung für die Hauptstromversorgung des Steuergeräts porös und verformt.",
+   "n": "Weiter: „Das Steuergerät schmort weg, es besteht Brandgefahr!“ und „Auch bei Glühzeitsteuergeräten gilt die Regel das die Ausfallursache festgestellt werden muss!“"
+  },
+  {
+   "key": "mtDhellaPruef",
+   "t": "Prüfschritte Glühanlage (Hella)",
+   "v": 60,
+   "u": "A (ca., Anfangsstrom aller Glühkerzen zusammen, Vierzylinder, Beispiel)",
+   "text": "1. Spannungsversorgung an den Glühkerzen zuerst; 2. Stromstärke messen; 3. Kerzen ausbauen und Heizstab begutachten",
+   "s": "belegt",
+   "q": "mtDhellaGk",
+   "zitat": "Spannungsversorgung an den Glühkerzen prüfen. Diese Prüfung sollte als erstes durchgeführt werden um andere Fehlerhafte Bauteile auszuschließen. 2. Stromstärke messen, der Anfangsstrom liegt für alle Glühkerzen zusammen bei ca. 60 Ampere(4 Zyl. – Motor, genaue Daten entnehmen Sie dem Hella Glühkerzen Ersatzteilkatalog)",
+   "n": "Sollwerte eines konkreten Fahrzeugs nach Herstellervorgabe."
+  },
+  {
+   "key": "mtDfalten",
+   "t": "Heizstab mit Beulen und Falten (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Wendelunterbrechung durch zu hohe Spannung (Starthilfe), hängendes Relais oder unzulässiges Nachglühen",
+   "s": "belegt",
+   "q": "mtDhellaGk",
+   "zitat": "Beulen und Falten treten bei einer Wendelunterbrechung auf. Dies tritt auf durch eine zu hohe Spannungsversorgung (Starthilfe), durch ein hängendes Relais (zu lange Stromzufuhr) oder durch unzulässiges Nachglühen."
+  },
+  {
+   "key": "mtDschmelz",
+   "t": "Heizstab abgebrochen oder angeschmolzen (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Überhitzung durch zu frühen Spritzbeginn oder tropfende Einspritzdüsen",
+   "s": "belegt",
+   "q": "mtDhellaGk",
+   "zitat": "Dieses kann als Ursache eine Überhitzung des Heizstabes infolge eines zu frühen Spritzbeginn, defekte und tropfende Einspritzdüsen haben."
+  },
+  {
+   "key": "mtDwarm",
+   "t": "Defekte Glühkerze fällt im Sommer kaum auf (BERU)",
+   "v": null,
+   "u": null,
+   "text": "Bei warmem, trockenem Wetter startet der Motor trotz defekter Kerze",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Bei warmen und trockenen Witterungsbedingungen startet ein Dieselmotor auch dann, wenn eine Glühkerze defekt ist und nur die restlichen Kerzen vorglühen."
+  },
+  {
+   "key": "mtDausbau",
+   "t": "Festsitzende Glühkerze: Dreipunkte-Programm (BERU)",
+   "v": null,
+   "u": null,
+   "text": "Anlösen (Synthetiköl, möglichst über Nacht) – Anheizen (Motor warmlaufen lassen; Fremdbestromung 4 bis 5 min nur bei Kerzen mit 11 bis 12 V Betriebsspannung) – Ausdrehen (Lösemoment nicht überschreiten, sonst erneut anheizen)",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Dann keinesfalls weiterdrehen – andernfalls kann die Glühkerze abbrechen. Stattdessen nach dem Dreipunkte-Programm vorgehen: „Anlösen – Anheizen – Ausdrehen:",
+   "n": "Anheizen laut BERU: „Motor warmlaufen lassen bzw. intakte Glühkerzen mit einem separaten Kabel für 4 bis 5 Minuten bestromen (nur möglich bei Glühkerzen mit 11 bis 12 V Betriebsspannung)“. Lösemomente und Sonderverfahren des Fahrzeugs: nach Herstellervorgabe."
+  },
+  {
+   "key": "mtDreinigen",
+   "t": "Nach dem Ausbau reinigen, beim Einbau Drehmoment (BERU)",
+   "v": null,
+   "u": null,
+   "text": "Gewinde, Kegeldichtsitz und Glühkerzenkanal reinigen; Anzugsdrehmoment nach Fahrzeughersteller",
+   "s": "belegt",
+   "q": "mtDberu",
+   "zitat": "Nach dem Ausschrauben der alten Glühkerzen immer Gewinde, Kegeldichtsitz und Glühkerzenkanal im Zylinderkopf mit dem entsprechenden Werkzeug reinigen.",
+   "n": "Weiter: „Beim Einschrauben der neuen Glühkerzen ist das vom Fahrzeughersteller vorgeschriebene Drehmoment zu beachten.“"
+  },
+  {
+   "key": "mtDboschTipp",
+   "t": "Glühkerzenwechsel (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Bei Verdacht Widerstandsprüfung; Los- und Anzugsdrehmomente des Herstellers beachten; Tausch im kompletten Satz empfohlen",
+   "s": "belegt",
+   "q": "mtDboschGk",
+   "zitat": "Hier ist in jedem Fall eine Widerstandsprüfung ratsam.",
+   "n": "Weiter: „Damit die Glühkerze nicht abreißt und im Motor zu Schäden führt, sind immer die vom Hersteller vorgegebenen Losdrehmomentwerte zu beachten.“ und „Es empfiehlt sich, Glühkerzen im kompletten Satz zu tauschen.“"
   }
  ],
  "themen": [
@@ -2300,6 +2691,406 @@
     }
    ],
    "bereich": "elektrik"
+  },
+  {
+   "id": "mt-egas-gluehen",
+   "titel": "E-Gas und Glühanlage",
+   "gebiet": "Motor",
+   "quellen": [
+    "mtDegas",
+    "mtDhellaPwg",
+    "mtDhellaDk",
+    "mtDpierburg",
+    "mtDboschDk",
+    "mtDvw173",
+    "mtDberu",
+    "mtDhellaGk",
+    "mtDboschGk",
+    "mtDboschGzs",
+    "mtDngk",
+    "mtDngkPwm",
+    "mtDika",
+    "mtDpatEff"
+   ],
+   "funktion": "<p><b>E-Gas</b> (elektronisches Gaspedal, „Drive by Wire“) heißt: Zwischen Fahrpedal und Motor gibt es keinen Seilzug mehr. Ein <b>Pedalwertgeber</b> (Fahrpedalsensor) meldet den Fahrerwunsch an das Motorsteuergerät. Beim Ottomotor berechnet das Steuergerät daraus und aus dem Betriebszustand (Drehzahl, Temperatur usw.) die nötige Drosselklappenöffnung und stellt sie über einen elektromotorischen <b>Drosselklappensteller</b> ein (Pierburg). Auch andere Systeme wie ESP oder die Abstands- und Geschwindigkeitsregelung greifen über diese Kette in das Motormoment ein (Bosch).</p><h3>Warum jedes Signal doppelt vorhanden ist</h3><p>Ein falsches Pedalsignal könnte das Fahrzeug ungewollt beschleunigen. Audi, BMW, Daimler, Porsche und VW haben deshalb im Arbeitskreis EGAS ein gemeinsames Überwachungskonzept festgelegt. Pedalwertgeber und Drosselklappensensorik sind als <b>Doppel-Sensor mit physikalisch getrennten Signalpfaden</b> ausgeführt, und das Steuergerät prüft ständig, ob beide Kanäle zueinander passen (<b>Plausibilisierung</b>). Beim Pedal steigen beide Kennlinien mit <b>unterschiedlicher Steigung</b>, bei der Drosselklappe laufen sie <b>gegenläufig</b> mit gleichem Spannungshub. Dadurch fällt auch ein Kurzschluss zwischen den beiden Signalleitungen auf: Beide Spannungen wären dann gleich, was bei diesen Kennlinien nicht vorkommen darf.</p><p>Im Normalbetrieb rechnet das Steuergerät Kanal 2 auf die Kennlinie von Kanal 1 um und verwendet den <b>kleineren</b> Wert (Minimalwert-Auswahl). Gibt der Fahrer bei fahrendem Fahrzeug Gas und bremst zugleich, wird die Antriebsleistung auf eine beherrschbare Grenze reduziert (Gas-Bremse-Plausibilität).</p><h3>Glühanlage beim Diesel</h3><p>Der Diesel ist ein Selbstzünder: Laut BorgWarner (BERU) wird die angesaugte Luft auf 30 bis 55 bar verdichtet und erwärmt sich dabei auf 700 bis 900 °C. Beim Kaltstart reicht das nicht sicher, weil die niedrige Starterdrehzahl und kalte Bauteile Wärme entziehen. Die <b>Glühkerze</b> bringt elektrisch erzeugte Wärme in den Brennraum. Moderne Anlagen glühen in Phasen: <b>Vorglühen</b> (bei normalen Außentemperaturen ca. 2 bis 5 s bis zur Startbereitschaft), <b>Startglühen</b> und <b>Nachglühen</b> bis zu drei Minuten nach dem Start, bis das Kühlmittel 70 °C erreicht oder eine Kennfeldzeit abgelaufen ist. Das Nachglühen sorgt in der Warmlaufphase für vollständigere Verbrennung, weniger Kaltstartnageln und laut BERU bis zu 40 % weniger Rauchgastrübung. Die genauen Glühzeiten eines Fahrzeugs gelten nach Herstellervorgabe.</p>",
+   "aufbau": "<h3>Fahrpedalmodul</h3><p>Pedal und zwei Sensoren bilden eine Baueinheit. Jeder Kanal hat eine eigene Signalleitung und eine eigene Masse bis ins Steuergerät (EGAS). Das Sensorprinzip ist herstellerabhängig; Hella beschreibt einen berührungslosen Sensor nach induktivem Prinzip, der eine Gleichspannung an das Steuergerät liefert. Beispiel aus der Hella-Information (Mercedes A-Klasse 168): Signal 1 steigt von 0,15 V (Pedal frei) auf 2,3 V (getreten), Signal 2 von 0,23 V auf 4,66 V – zwei Kennlinien mit deutlich unterschiedlicher Steigung. Sollwerte anderer Fahrzeuge: nach Herstellervorgabe.</p><h3>Drosselklappensteller</h3><ul><li><b>Antrieb:</b> Gleichstrommotor mit Getriebe, der die Klappenwelle dreht (Bosch).</li><li><b>Lagerückmeldung:</b> zwei Winkelsensoren, z. B. Potentiometer in doppelter Ausführung (Pierburg) oder ein berührungsloser Hall-Sensor (Bosch).</li><li><b>Notlauffeder:</b> Fällt die Versorgungsspannung aus, stellt sie die Klappe in eine definierte Notlaufposition (Pierburg). Der Motor bekommt dann noch eine begrenzte Luftmenge und das Fahrzeug bleibt eingeschränkt fahrbar.</li></ul><p>Fällt ein Drosselklappensensor aus, arbeitet das Steuergerät mit dem anderen weiter und vergleicht ihn mit einem Ersatzwert aus Luftmasse bzw. Saugrohrdruck und Drehzahl. Sind beide unplausibel, wird die Klappe stromlos geschaltet und die Einspritzmenge begrenzt (EGAS).</p><h3>Anpassung (Adaption)</h3><p>Das Steuergerät lernt Abweichungen durch Verschleiß, Schmutzablagerungen und Leckluft als <b>Adaptionswerte</b> (VW). Nach einem Tausch muss der Drosselklappenstutzen an das Motorsteuergerät angepasst werden (Hella). Ablauf, Bedingungen und Funktion im Diagnosegerät (oft „Grundeinstellung“): nach Herstellervorgabe.</p><h3>Glühkerzen</h3><table class='tab'><thead><tr><th>Bauart</th><th>Aufbau und Verhalten</th></tr></thead><tbody><tr><td>Metall-Stabglühkerze</td><td>Heizwendel an der Spitze, in Reihe eine <b>Regelwendel</b> als PTC-Widerstand (Widerstand steigt mit der Temperatur): Der Strom sinkt von selbst, die Spitze bleibt bei ca. 850 °C (Hella).</td></tr><tr><td>Keramikglühkerze</td><td>Leitfähige Keramik aus Siliziumnitrid und Molybdändisilicid, glüht nur an der Spitze, temperaturbeständig bis 1300 °C (BERU).</td></tr></tbody></table><p>Nachglühfähige Kerzen tragen bei BERU das Kürzel GN; in einem GN-System dürfen nur GN-Kerzen verbaut werden. Metall- und Keramikkerzen unterscheiden sich in Widerstand und Spannung und sind nicht austauschbar (NGK).</p><h3>Glühzeitsteuergerät</h3><p>Statt Relais schalten heute <b>Leistungshalbleiter</b>. Das Steuergerät regelt pulsweitenmoduliert (<b>PWM</b>: schnelles Ein- und Ausschalten, der <b>Tastgrad</b> ist der eingeschaltete Zeitanteil) nach dem Kennfeld des Motorsteuergeräts (IKA). Niedervolt-Glühkerzen bekommen kurz die volle Bordnetzspannung zum schnellen Aufheizen, danach eine niedrigere <b>Effektivspannung</b> (BERU). Diese ist nicht Tastgrad mal Spannung, sondern die Wurzel aus Tastgrad mal Bordnetzspannung zum Quadrat, weil die Heizleistung mit dem Quadrat der Spannung wächst. Jede Kerze kann einzeln überwacht und diagnostiziert werden.</p>",
+   "fehler": "<dl><dt>Motor nimmt kaum Gas an, erhöhter Leerlauf, Motorkontrollleuchte (Notlauf)</dt><dd>Pedalwertgeber oder Drosselklappe ist unplausibel. Fehlerspeicher lesen, dann beide Kanäle im Messwertblock vergleichen, Sensorversorgung und Sensormasse prüfen, Leitungen auf Durchgang und Kurzschluss, beide Signale mit dem Oszilloskop beim langsamen Durchtreten aufnehmen (Hella empfiehlt dafür zwei Personen). Erst danach das Bauteil tauschen.</dd><dt>Schwankender Leerlauf, Aussetzer beim Beschleunigen, Leistungsverlust</dt><dd>Typisch für eine verschmutzte oder schwergängige Drosselklappe (Ölkohle, AGR, ölhaltige Luft aus der Kurbelgehäuseentlüftung). Laut Pierburg ist meist Schmutz die Ursache. Aber auch an andere Ursachen denken: Ein defekter Luftmassenmesser liefert falsche Eingangswerte, dann steuert das Steuergerät die Klappe falsch an. Nach Reinigung oder Tausch Anpassung nach Herstellervorgabe, denn die alten Adaptionswerte passen nicht mehr.</dd><dt>Diesel springt bei Kälte schlecht an, Weiß- oder Blaurauch, Nageln</dt><dd>Glühanlage prüfen. Bei warmem Wetter startet der Motor auch mit einer defekten Kerze – das Problem zeigt sich erst bei Frost (BERU). Prüfreihenfolge nach Hella: zuerst Spannungsversorgung an den Kerzen, dann Stromstärke bzw. Widerstand je Kerze (Sollwerte nach Herstellervorgabe), dann Kerzen ausbauen und den Heizstab begutachten. Bei modernen Steuergeräten zusätzlich den Fehlerspeicher, weil jede Kerze einzeln überwacht wird.</dd><dt>Heizstab mit Beulen und Falten</dt><dd>Wendelunterbrechung durch zu hohe Spannung (Starthilfe), hängendes Relais oder unzulässiges Nachglühen. Die Ursache liegt in der Anlage – nur die Kerze tauschen reicht nicht.</dd><dt>Heizstab angeschmolzen oder abgebrochen</dt><dd>Überhitzung durch zu frühen Spritzbeginn oder tropfende Düsen: Einspritzanlage prüfen.</dd><dt>Glühzeitsteuergerät fällt nach Tausch erneut aus</dt><dd>Ausfallursache suchen. IKA nennt häufig einen porösen, verformten Stecker der Hauptversorgung: Übergangswiderstand, Hitze, das Steuergerät schmort, Brandgefahr. Stecker bzw. Leitung erneuern.</dd></dl><h3>Festsitzende Glühkerze</h3><p>Glühkerzen können im Gewinde festbacken. Wer über das zulässige Lösemoment hinaus dreht, reißt sie ab – das kann den Ausbau des Zylinderkopfs bedeuten. BorgWarner empfiehlt das Dreipunkte-Programm <b>Anlösen – Anheizen – Ausdrehen</b>. Das Freibrennen mit einem separaten Kabel ist nur bei Kerzen mit 11 bis 12 V Betriebsspannung möglich. Lösemomente, Anzugsdrehmomente und Sonderwerkzeuge gelten nach Herstellervorgabe; sie gehen jeder allgemeinen Empfehlung vor.</p>",
+   "faelle": [
+    {
+     "id": "mt-eg-01",
+     "titel": "Zwei Kennlinien am Pedal",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Im Messwertblock eines Pedalwertgebers steigen beide Signalspannungen beim Durchtreten an, Kanal 2 aber nur etwa halb so stark wie Kanal 1. Warum ist das so ausgelegt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kanal 2 ist schon halb verschlissen und sollte bald getauscht werden",
+       "warum": "Unterschiedliche Steigung ist laut EGAS-Konzept der Standard und kein Verschleißbild."
+      },
+      {
+       "id": "b",
+       "text": "Damit das Steuergerät beide Kanäle vergleichen und Fehler erkennen kann"
+      },
+      {
+       "id": "c",
+       "text": "Kanal 2 ist nur für den Tempomat da und wird vom Motor sonst nicht genutzt",
+       "warum": "Beide Kanäle erfassen den Fahrerwunsch; das Steuergerät vergleicht sie ständig."
+      },
+      {
+       "id": "d",
+       "text": "Weil das Steuergerät beide Werte addiert und so die doppelte Auflösung erreicht",
+       "warum": "Die Werte werden verglichen und im Normalbetrieb wird der kleinere verwendet, nicht die Summe."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Das standardisierte E-Gas-Überwachungskonzept verlangt beim Pedalwertgeber einen Doppel-Sensor mit getrennten Signalpfaden und als Standard steigende Kennlinien unterschiedlicher Steigung. So passt jede Pedalstellung zu genau einem Spannungspaar. Wären beide Leitungen kurzgeschlossen, hätten sie dieselbe Spannung – das ist bei diesen Kennlinien unplausibel und wird erkannt."
+    },
+    {
+     "id": "mt-eg-02",
+     "titel": "Messung am Pedalwertgeber",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Mercedes A-Klasse (168) mit Notlauf und Motorkontrollleuchte. Mit dem Oszilloskop misst du bei Zündung ein: Signal 1 von 0,15 V (Pedal frei) auf 2,3 V (getreten), Signal 2 bleibt beim Durchtreten konstant bei 0,23 V. Die Versorgung liegt im Sollbereich. Welche Bewertung passt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Alles in Ordnung, weil Signal 2 laut Kennlinie immer nahe null bleibt",
+       "warum": "Laut Hella muss Signal 2 beim Durchtreten auf 4,66 V steigen."
+      },
+      {
+       "id": "b",
+       "text": "Signal 1 ist defekt, weil es nicht bis 4,66 V ansteigt",
+       "warum": "Signal 1 erreicht mit 2,3 V genau seinen Sollwert; 4,66 V ist der Sollwert von Signal 2."
+      },
+      {
+       "id": "c",
+       "text": "Kanal 2 folgt dem Pedal nicht: Sensorkanal 2 oder seine Leitung prüfen"
+      },
+      {
+       "id": "d",
+       "text": "Die Drosselklappe ist verschmutzt und muss gereinigt werden",
+       "warum": "Die Messung zeigt den Fehler schon am Pedalwertgeber, bevor die Drosselklappe beteiligt ist."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Hella-Information steigt bei diesem Fahrzeug Signal 1 von 0,15 V auf 2,3 V und Signal 2 von 0,23 V auf 4,66 V. Hier bewegt sich Signal 2 nicht, das Steuergerät erkennt die Unplausibilität und schaltet in den Notlauf. Als Nächstes Leitung von Kanal 2 auf Durchgang und Kurzschluss prüfen, dann den Sensor; Sollwerte nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-eg-03",
+     "titel": "Gas und Bremse zugleich",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Eine Kundin berichtet: Wenn sie beim Fahren versehentlich Gaspedal und Bremspedal gleichzeitig tritt, „zieht der Motor nicht mehr“. Was steckt laut E-Gas-Überwachungskonzept dahinter?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein Fehler im Bremslichtschalter, der sofort getauscht werden muss",
+       "warum": "Die Reaktion ist eine gewollte Sicherheitsfunktion und kein Fehler."
+      },
+      {
+       "id": "b",
+       "text": "Die Antriebsleistung wird gezielt auf eine beherrschbare Grenze reduziert"
+      },
+      {
+       "id": "c",
+       "text": "Das Getriebe schaltet automatisch in den Leerlauf und kuppelt aus",
+       "warum": "Das EGAS-Konzept reduziert die Antriebsleistung des Motors, es schaltet nicht das Getriebe."
+      },
+      {
+       "id": "d",
+       "text": "Der Motor wird abgestellt, um das Fahrzeug sofort zum Stillstand zu bringen",
+       "warum": "Verlangt ist eine Leistungsreduzierung, kein Abstellen des Motors."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Das EGAS-Konzept sieht eine Gas-Bremse-Plausibilität vor: Gibt der Fahrer über das Gaspedal Leistung vor und betätigt bei fahrendem Fahrzeug die Betriebsbremse mit einer Mindestpedalkraft, wird die Antriebsleistung auf eine beherrschbare Maximalgrenze reduziert. So setzt sich die Bremse durch, auch wenn das Pedal klemmt oder falsch gemeldet wird."
+    },
+    {
+     "id": "mt-eg-04",
+     "titel": "Unruhiger Leerlauf nach Reinigung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Wegen schwankendem Leerlauf hat ein Kollege die stark verkokte E-Gas-Drosselklappe gereinigt. Danach ist der Leerlauf zu hoch und schwankt weiter, Fehlerspeicher leer. Was ist der nächste fachlich richtige Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Drosselklappe nach Herstellervorgabe neu anpassen (Grundeinstellung)"
+      },
+      {
+       "id": "b",
+       "text": "Die Drosselklappe sofort tauschen, weil die Reinigung sie beschädigt hat",
+       "warum": "Ohne Prüfung ist das ein Teiletausch auf Verdacht; zuerst müssen die Lernwerte zur sauberen Klappe passen."
+      },
+      {
+       "id": "c",
+       "text": "Leerlaufdrehzahl an einer Anschlagschraube mechanisch nachstellen",
+       "warum": "Beim E-Gas regelt das Steuergerät die Klappe elektrisch; ein mechanisches Verstellen ist nicht vorgesehen."
+      },
+      {
+       "id": "d",
+       "text": "Batterie abklemmen und abwarten, das Steuergerät lernt sicher von selbst",
+       "warum": "Ob und wie ein Steuergerät selbst lernt, ist herstellerabhängig; geregelt ist das in der Herstellervorgabe."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Das Steuergerät hat Abweichungen durch Verschleiß, Schmutzablagerungen und Leckluft als Adaptionswerte gespeichert (VW). Nach dem Reinigen passen diese Lernwerte nicht mehr zur sauberen Klappe. Hella verlangt nach einem Tausch die Anpassung an das Motorsteuergerät nach den Angaben des Fahrzeugherstellers; nach einer Reinigung gilt das sinngemäß, Ablauf und Bedingungen nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-eg-05",
+     "titel": "Fahrbar trotz Stellerausfall",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Bei einem Ottomotor mit E-Gas ist die Versorgung des Drosselklappenstellers ausgefallen. Der Motor läuft trotzdem mit erhöhtem Leerlauf und das Fahrzeug fährt stark eingeschränkt. Warum?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Fahrer öffnet die Klappe über einen Notseilzug am Gaspedal",
+       "warum": "Beim E-Gas gibt es keinen Seilzug zwischen Pedal und Drosselklappe."
+      },
+      {
+       "id": "b",
+       "text": "Der Stellmotor läuft aus der Batterie des Steuergeräts weiter",
+       "warum": "Ohne Versorgung kann der Stellmotor nicht arbeiten; die Stellung kommt mechanisch zustande."
+      },
+      {
+       "id": "c",
+       "text": "Die Klappe ist ohne Strom immer ganz offen, der Motor regelt über die Zündung",
+       "warum": "Die Feder stellt eine definierte Notlaufposition ein, keine volle Öffnung."
+      },
+      {
+       "id": "d",
+       "text": "Eine Notlauffeder stellt die Klappe in eine definierte Notlaufposition"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Laut Pierburg stellt beim E-Gas-Klappenstutzen eine Notlauffeder die Drosselklappe bei Ausfall der Versorgungsspannung in eine definierte Notlaufposition. Der Motor bekommt so noch eine begrenzte Luftmenge. Das ist bewusst so ausgelegt, damit das Fahrzeug weder unkontrolliert beschleunigt noch sofort liegen bleibt."
+    },
+    {
+     "id": "mt-eg-06",
+     "titel": "Welcher Pedalwert gilt?",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel mit vereinfachten, linearen Beispielwerten: Pedalkanal 1 liefert 0,50 V bei 0 % und 4,50 V bei 100 % Pedalweg. Kanal 2 hat die halbe Steigung: 0,25 V bei 0 % und 2,25 V bei 100 %. Gemessen werden Kanal 1 = 2,50 V und Kanal 2 = 1,75 V; das Steuergerät erkennt eine Unplausibilität. Mit welchem Pedalwert in Prozent arbeitet es laut EGAS-Konzept im Ersatzbetrieb (vor der zusätzlichen Begrenzung)? Auf ganze Prozent runden.",
+     "einheit": "%",
+     "wert": 50,
+     "fehlbilder": [
+      {
+       "wert": 75,
+       "warum": "Das ist der größere Wert; im Ersatzbetrieb gilt aber das Minimum beider Kanäle – sicherheitshalber der kleinere Fahrerwunsch."
+      },
+      {
+       "wert": 63,
+       "warum": "Der Mittelwert beider Kanäle (62,5 %) wird nicht verwendet; das Konzept wählt das Minimum."
+      },
+      {
+       "wert": 31,
+       "warum": "Kanal 2 wurde mit der Kennlinie von Kanal 1 bewertet ((1,75 − 0,50) / 4,0); jeder Kanal muss mit seiner eigenen Kennlinie umgerechnet werden."
+      }
+     ],
+     "erklaerung": "Kanal 1: (2,50 V − 0,50 V) / (4,50 V − 0,50 V) = 2,0 / 4,0 = 50 %. Kanal 2: (1,75 V − 0,25 V) / (2,25 V − 0,25 V) = 1,5 / 2,0 = 75 %. Die Differenz ist so groß, dass die Kanäle unplausibel sind. Laut EGAS-Konzept folgt Ersatzbetrieb mit dem Minimum beider Sollwerte, also 50 %, zusätzlich begrenzt in Höchstwert und Anstiegsgeschwindigkeit; bei betätigter Bremse gilt Leerlauf. Die echten Toleranzschwellen sind herstellerabhängig."
+    },
+    {
+     "id": "mt-eg-07",
+     "titel": "Diesel springt bei Frost schlecht an",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Common-Rail-Diesel springt bei starkem Frost erst nach mehreren Versuchen an und qualmt danach weiß. Im Herbst gab es keine Probleme. Batterie geladen, Startdrehzahl normal. Wie gehst du laut Hella-Prüfablauf vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sofort alle Injektoren tauschen, weil Weißrauch auf Einspritzfehler deutet",
+       "warum": "Weißrauch beim Kaltstart deutet zunächst auf zu niedrige Zündtemperatur; Injektoren erst nach geprüfter Glühanlage."
+      },
+      {
+       "id": "b",
+       "text": "Erst Spannung an den Glühkerzen, dann Strom bzw. Widerstand je Kerze prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Nichts tun, im Herbst lief er ja, es liegt nur am Winterdiesel",
+       "warum": "Eine defekte Glühkerze fällt bei warmem Wetter oft nicht auf und zeigt sich erst bei Frost."
+      },
+      {
+       "id": "d",
+       "text": "Kompression messen, weil Kaltstartprobleme immer mechanisch sind",
+       "warum": "Die Glühanlage ist bei diesem Bild die naheliegendere und einfachere Prüfung; mechanische Ursachen sind nicht immer der Grund."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Weiß- oder Blaurauch deutet laut BERU auf unvollständige Verbrennung wegen zu niedriger Zündtemperatur. Bei warmem Wetter startet ein Diesel auch mit einer defekten Kerze, erst bei Frost fällt sie auf. Hella empfiehlt zuerst die Spannungsversorgung an den Glühkerzen, dann die Strommessung und danach den Ausbau zur Begutachtung; Sollwerte nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-eg-08",
+     "titel": "Ausgebaute Glühkerze mit Falten",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Eine ausgebaute Metall-Glühkerze hat am Heizstab deutliche Beulen und Falten, die Wendel ist unterbrochen. Der Kunde erwähnt häufige Starthilfe. Was ist die wahrscheinlichste Ursache, die du in der Anlage suchst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zu früher Spritzbeginn oder tropfende und undichte Einspritzdüsen",
+       "warum": "Das passt zu einem angeschmolzenen oder abgebrochenen Heizstab, nicht zu Beulen und Falten."
+      },
+      {
+       "id": "b",
+       "text": "Zu hohes Anzugsdrehmoment beim letzten Einbau",
+       "warum": "Ein zugezogener Ringspalt schädigt laut Hella vor allem die Heizstabspitze, er erklärt keine Falten."
+      },
+      {
+       "id": "c",
+       "text": "Zu hohe Spannung, hängendes Relais oder unzulässiges Nachglühen"
+      },
+      {
+       "id": "d",
+       "text": "Normaler Verschleiß, ein Ursachensuchen ist nicht nötig",
+       "warum": "Falten zeigen eine Überlastung der Wendel; ohne Ursache fällt die neue Kerze genauso aus."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Hella treten Beulen und Falten bei einer Wendelunterbrechung auf, verursacht durch zu hohe Spannung (Starthilfe), ein hängendes Relais (zu lange Stromzufuhr) oder unzulässiges Nachglühen. Deshalb die Vorglühanlage prüfen und bei Nachglühsystemen sicherstellen, dass nachglühfähige Kerzen verbaut sind. Angeschmolzene Heizstäbe weisen dagegen auf die Einspritzung."
+    },
+    {
+     "id": "mt-eg-09",
+     "titel": "Freibrennen mit Fremdkabel",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Eine Keramik-Glühkerze eines modernen Diesels mit Glühzeitsteuergerät für Niedervolt-Kerzen sitzt fest. Ein Kollege will die intakten Kerzen „wie im BERU-Tipp“ mit einem separaten Kabel 5 Minuten direkt an die 12-V-Batterie legen. Wie entscheidest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einverstanden, denn Hitze löst jede Glühkerze, egal welcher Bauart",
+       "warum": "BERU schränkt das Bestromen ausdrücklich auf Kerzen mit 11 bis 12 V Betriebsspannung ein."
+      },
+      {
+       "id": "b",
+       "text": "Einverstanden, aber nur 2 Minuten, dann ist die Spannung egal",
+       "warum": "Auch kurzes Bestromen mit voller Bordnetzspannung ist bei Niedervolt-Kerzen nicht von der Empfehlung gedeckt."
+      },
+      {
+       "id": "c",
+       "text": "Ablehnen: Statt Bestromen den Motor warmfahren, Herstellervorgabe nutzen"
+      },
+      {
+       "id": "d",
+       "text": "Ablehnen und die Kerze mit einer langen Verlängerung kräftig losbrechen",
+       "warum": "Über das Lösemoment hinaus zu drehen kann die Kerze abreißen – genau das soll vermieden werden."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "BorgWarner empfiehlt Anlösen – Anheizen – Ausdrehen. Zum Anheizen den Motor warmlaufen lassen; das Bestromen mit separatem Kabel für 4 bis 5 Minuten ist laut BERU nur bei Glühkerzen mit 11 bis 12 V Betriebsspannung möglich. Niedervolt-Kerzen bekommen vom Steuergerät nur kurz die volle Bordnetzspannung und sonst eine niedrigere Wirkspannung. Lösemomente und Sonderverfahren nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-eg-10",
+     "titel": "Festsitzende Glühkerze ausbauen",
+     "typ": "reihenfolge",
+     "stufe": 3,
+     "symptom": "Eine Metall-Glühkerze mit 11 V Betriebsspannung lässt sich nicht lösen. Ordne die Arbeitsschritte nach der Empfehlung von BorgWarner (BERU). Fahrzeugspezifische Vorgaben des Herstellers gehen vor.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Anlösen: Synthetiköl an den Gewindeansatz geben, möglichst über Nacht einwirken lassen"
+      },
+      {
+       "id": "s2",
+       "text": "Anheizen: Motor warmlaufen lassen bzw. intakte Kerze kurzzeitig bestromen"
+      },
+      {
+       "id": "s3",
+       "text": "Ausdrehen: vorsichtig lösen, Lösemoment nicht überschreiten, sonst erneut anheizen"
+      },
+      {
+       "id": "s4",
+       "text": "Gewinde, Kegeldichtsitz und Glühkerzenkanal mit Werkzeug reinigen"
+      },
+      {
+       "id": "s5",
+       "text": "Neue Kerze mit dem vom Fahrzeughersteller vorgeschriebenen Drehmoment einschrauben"
+      }
+     ],
+     "erklaerung": "Das Öl braucht Zeit, um in das Gewinde zu kriechen; Wärme löst die Verbackung zusätzlich. Erst dann wird vorsichtig gedreht – beim Erreichen des Lösemoments abbrechen und erneut anheizen, damit die Kerze nicht abreißt. Verbrennungsrückstände müssen vor dem Einbau aus Gewinde, Dichtsitz und Kanal, sonst sitzt die neue Kerze nicht richtig. Bestromen mit Fremdkabel nur bei Kerzen mit 11 bis 12 V Betriebsspannung."
+    },
+    {
+     "id": "mt-eg-11",
+     "titel": "Günstige Kerzen vom Kunden",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde bringt für seinen Diesel mit Nachglühfunktion günstige Glühkerzen der Bauart GV (nicht nachglühfähig) mit, weil sie „genauso aussehen“. Wie berätst du ihn?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einbauen, denn Glühkerzen sind genormt und daher beliebig tauschbar",
+       "warum": "Nachglühfähigkeit, Widerstand und Spannung unterscheiden sich; gleiches Aussehen heißt nicht gleiche Funktion."
+      },
+      {
+       "id": "b",
+       "text": "Einbauen und das Nachglühen im Steuergerät einfach abschalten",
+       "warum": "Das Nachglühen gehört zur Abgas- und Geräuschauslegung; ein Abschalten ist kein zulässiger Ausweg."
+      },
+      {
+       "id": "c",
+       "text": "Einbauen, aber nur auf der Seite mit dem defekten Zylinder",
+       "warum": "Auch eine einzelne GV-Kerze wird im GN-System überlastet."
+      },
+      {
+       "id": "d",
+       "text": "Nicht einbauen: Im Nachglühsystem werden GV-Kerzen schnell beschädigt"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "BERU: In einem für GN-Glühkerzen ausgelegten System dürfen nur GN-Glühkerzen verbaut werden, GV-Glühkerzen können dort sehr schnell beschädigt werden. Hella nennt unzulässiges Nachglühen als Ursache für Wendelunterbrechungen. Dem Kunden erklärst du, dass die Teile zwar passen, aber elektrisch nicht für das Nachglühen ausgelegt sind; geeignete Kerzen nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-eg-12",
+     "titel": "Tastgrad für die Wirkspannung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein Glühzeitsteuergerät soll eine Niedervolt-Glühkerze im Nachglühen mit einer Effektivspannung von 7,0 V betreiben. Die Bordnetzspannung beträgt 14,0 V. Welcher Tastgrad in Prozent ist nötig? Auf ganze Prozent runden.",
+     "einheit": "%",
+     "wert": 25,
+     "fehlbilder": [
+      {
+       "wert": 50,
+       "warum": "Das gilt für den arithmetischen Mittelwert der Spannung. Für die Heizleistung zählt die Effektivspannung, und die wächst mit der Wurzel des Tastgrads."
+      },
+      {
+       "wert": 71,
+       "warum": "Wurzel aus 0,5 gerechnet statt das Spannungsverhältnis zu quadrieren."
+      }
+     ],
+     "erklaerung": "Laut BorgWarner BERU gilt U_eff = Wurzel(Tastgrad · U²). Umgestellt: Tastgrad = (U_eff / U)² = (7,0 V / 14,0 V)² = 0,5² = 0,25 = 25 %. Die Kerze bekommt also nur ein Viertel der Zeit Spannung und damit ein Viertel der Leistung, die sie bei Dauerbetrieb mit 14,0 V hätte."
+    },
+    {
+     "id": "mt-eg-13",
+     "titel": "Drittes Glühzeitsteuergerät?",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei einem Diesel ist das Glühzeitsteuergerät innerhalb eines Jahres zum zweiten Mal ausgefallen. Das Gehäuse ist am Hauptstromstecker angeschmort, der fahrzeugseitige Stecker wirkt spröde und verformt. Was tust du, bevor das nächste Steuergerät eingebaut wird?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein Steuergerät eines anderen Herstellers einbauen, das hält mehr aus",
+       "warum": "Die Ursache liegt im Stecker; jedes neue Steuergerät würde dort wieder überhitzen."
+      },
+      {
+       "id": "b",
+       "text": "Den Stecker mit Kontaktspray behandeln und das neue Gerät einstecken",
+       "warum": "Ein verformter, poröser Stecker bleibt ein Übergangswiderstand; Spray behebt das nicht."
+      },
+      {
+       "id": "c",
+       "text": "Hauptstromstecker bzw. Leitung erneuern und die Ausfallursache beheben"
+      },
+      {
+       "id": "d",
+       "text": "Die Glühkerzen ausbauen, weil sie das Steuergerät überlastet haben",
+       "warum": "Das Schadensbild am Stecker zeigt die Ursache; Kerzen prüft man zusätzlich, sie erklären die Schmorstelle aber nicht."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "IKA weist darauf hin, dass bei Glühzeitsteuergeräten die Ausfallursache festgestellt werden muss. Häufig ist der fahrzeugseitige Stecker der Hauptversorgung porös und verformt; die kleine Kontaktfläche bildet einen Übergangswiderstand, der hohe Temperaturen erzeugt – das Steuergerät schmort, es besteht Brandgefahr. Deshalb beim Tausch Stecker bzw. Leitung erneuern."
+    }
+   ]
   }
  ]
 }

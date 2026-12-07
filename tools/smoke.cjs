@@ -824,7 +824,7 @@ server.listen(0, "127.0.0.1", async () => {
     await p.$eval("[data-cp='d']", e => { e.value = "5"; e.dispatchEvent(new Event("input", { bubbles: true })); });
     pruefe(/digitale Kommunikation/.test(await txt(".cp-befund")) && !/undefined|NaN/.test(await txt(".labor")), "Ladesignal: 5 % = digitale Kommunikation");
     await shot("ladesignal.png");
-    for (const id of ["mt-egas-gluehen", "ek-parkbremse-sitzheizung"]) {
+    for (const id of ["mt-egas-gluehen", "ek-parkbremse-sitzheizung", "mt-motorsensoren", "ek-infotainment-dwa"]) {
       await p.goto(base + "index.html#/thema/" + id + "/funktion"); await p.waitForSelector(".tabinhalt");
       pruefe(!/undefined|NaN/.test(await txt("main")) && (await txt("main")).length > 1500, "Neues Thema " + id + " wird angezeigt");
     }

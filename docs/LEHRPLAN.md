@@ -49,10 +49,10 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ geplant (Paket in Klammern)
 | | Starterbatterie (Ruhespannung, Ladezustand, Batteriesensor) | ✅ (P7) |
 | Verbraucher, Bordnetz | Startsystem, Elektromotoren | ✅ |
 | | Leitungen (Querschnitt, Spannungsfall), Sicherungen | ✅ (P7) |
-| Beleuchtung, Leuchtmittel | Halogen/Xenon/LED, Scheinwerfereinstellung, Leuchtweitenregelung, Blinker, Anhängersteckdose | 🟡 (P9: Scheinwerfereinstellung, Leuchtweitenregelung, Blinker, Anhängersteckdose, Halogen-Datenblatt ✅; Xenon und LED-Scheinwerfer offen) |
+| Beleuchtung, Leuchtmittel | Halogen/Xenon/LED, Scheinwerfereinstellung, Leuchtweitenregelung, Blinker, Anhängersteckdose | ✅ (P9: Scheinwerfereinstellung, Leuchtweitenregelung, Blinker, Anhängersteckdose, Halogen-Datenblatt ✅; Xenon und LED im Thema „Xenon, LED und Licht nachrüsten“ ✅ seit Paket 10) |
 | Zündanlagen | Zündspule, Zündzeitpunkt, Zündoszillogramm | ✅ (P10: Thema Zündanlage) |
 | Kraftstoff-, Gemischaufbereitungs-, Einspritz- und Abgasanlagen (elektrischer Teil) | Sensoren (NTC, Hall, Induktivgeber, Lambdasonde), PWM-Aktoren | 🟡 |
-| | Einspritzventile, Luftmasse/Saugrohrdruck, Klopfsensor, E-Gas, Glühanlage | 🟡 (P10: Einspritzventile, E-Gas und Glühanlage ✅; Luftmassenmesser, Saugrohrdruck- und Klopfsensor nur am Rand, kein eigenes Thema) |
+| | Einspritzventile, Luftmasse/Saugrohrdruck, Klopfsensor, E-Gas, Glühanlage | ✅ (P10: Einspritzventile, E-Gas und Glühanlage, Luftmassenmesser, Saugrohrdruck- und Klopfsensor) |
 | Sicherheitselektronik | ABS/ESP-Raddrehzahlsensoren, Airbag, Reifendruckkontrolle, EPS, elektrische Parkbremse, Kalibrierung Fahrerassistenz | ✅ (P11: ABS/ESP, Airbag und ADAS, RDKS, Lenksysteme, elektrische Parkbremse) |
 | Komfort- und Kommunikationselektronik | Bussysteme CAN, LIN, FlexRay, CAN FD/XL, Ethernet | ✅ |
 | Diebstahlschutzsysteme | Wegfahrsperre, Diebstahlwarnanlage | ✅ (P12: Thema Komfortsysteme, Wegfahrsperre und eCall) |
@@ -65,10 +65,10 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ geplant (Paket in Klammern)
 |---|---|---|---|
 | 1 | Mess-, Steuer- und Regeltechnik | PWM, Generatorregler | 🟡 |
 | | | Regelkreis-Grundlagen (Soll, Ist, Stellgröße) am Beispiel Lambdaregelung und Klimaregelung | ✅ (Abgasnachbehandlung, Komfortsysteme, Sitzheizung) |
-| 2, 3 | Komfortelektronik: Klimatisierung und Heizung, Zentralverriegelung, Fensterheber, Sitzheizung, Navigation | Fensterheber (Elektromotoren) | 🟡 |
+| 2, 3 | Komfortelektronik: Klimatisierung und Heizung, Zentralverriegelung, Fensterheber, Sitzheizung, Navigation | Fensterheber (Elektromotoren), Komfortsysteme, Sitzheizung, Infotainment mit GNSS | ✅ |
 | | | Zentralverriegelung, Einklemmschutz, Klima- und Heizungselektrik, Sitzheizung | ✅ (P12) |
-| 4, 5 | Diebstahlschutz: Wegfahrsperre, Alarmanlage, Innenraumüberwachung | Komfortsysteme, Wegfahrsperre und eCall | 🟡 (P12: Wegfahrsperre und Alarmanlage ✅; Innenraumüberwachung offen) |
-| 6, 7 | Audiovisuelle Telekommunikation und Unterhaltungselektronik | Infotainment, Antennen, Lautsprecher, Ruhestrom durch Steuergeräte | 🟡 (Ruhestrom ✅ P7; Infotainment, Antennen, Lautsprecher offen) |
+| 4, 5 | Diebstahlschutz: Wegfahrsperre, Alarmanlage, Innenraumüberwachung | Komfortsysteme, Wegfahrsperre und eCall; Infotainment, Antennen, Lautsprecher und Innenraumüberwachung | ✅ (P12: Wegfahrsperre, Alarmanlage nach UN R116/R163, Innenraumüberwachung) |
+| 6, 7 | Audiovisuelle Telekommunikation und Unterhaltungselektronik | Infotainment, Antennen, Lautsprecher, Ruhestrom durch Steuergeräte | ✅ (P12: Thema Infotainment, Antennen, Lautsprecher; Ruhestrom P7) |
 | 8, 9 | On-Board-, Motormanagement- und BUS-Systeme; Anzeigen auswerten und reparieren | Bussysteme | ✅ |
 | | | Motormanagement, Fehlerspeicher | ✅ (P10) |
 | 10 | Kundenberatung zu Bedienung und Programmierung | (nicht als Fachwissen abbildbar) | – |
@@ -109,9 +109,9 @@ Cache-Version.
 | P7 ✅ | Starterbatterie, Ruhestrommessung, Spannungsfallmessung, Leitungen und Sicherungen | Bordnetz und Messen |
 | P8 ✅ | Kondensator, Spule, Transistor/MOSFET, Z-Diode/LED, Oszilloskop-Grundlagen, Rechentraining | Grundlagen |
 | P9 ✅ | Schaltplan lesen (Schaltzeichen, Stromlaufplan in aufgelöster Darstellung) am Beispiel Beleuchtung; Leuchtmittel, Scheinwerfer und Leuchtweitenregelung, Blinker, Anhängersteckdose | Grundlagen / Beleuchtung |
-| P10 🟡 | Zündanlage, Einspritzventile, Motorsensoren, E-Gas, Glühanlage, OBD und Fehlerspeicher (offen: Luftmassenmesser, Saugrohrdruck- und Klopfsensor als eigenes Thema) | Motormanagement |
+| P10 ✅ | Zündanlage, Einspritzventile, Motorsensoren (Luftmassenmesser, Saugrohrdruck, Klopfsensor), E-Gas, Glühanlage, OBD und Fehlerspeicher | Motormanagement |
 | P11 ✅ | Raddrehzahlsensoren ABS/ESP, Airbag, Reifendruckkontrolle, EPS, elektrische Parkbremse, Fahrerassistenz | Sicherheitselektronik |
-| P12 🟡 | Zentralverriegelung, Einklemmschutz, Klima/Heizung, Sitzheizung, Wegfahrsperre/DWA, Infotainment, Gateway (offen: Infotainment, Antennen, Lautsprecher, Innenraumüberwachung) | Komfort- und Systemelektronik |
+| P12 ✅ | Zentralverriegelung, Einklemmschutz, Klima/Heizung, Sitzheizung, Wegfahrsperre/DWA mit Innenraumüberwachung, Infotainment mit Antennen und Lautsprechern, Gateway | Komfort- und Systemelektronik |
 | P13 ✅ | HV-Batterie/BMS, Schütze und Vorladung, E-Maschine/Inverter, DC/DC, Laden AC/DC, Hybridarten | Hochvolt |
 
 „Schaltplan lesen“ wurde von P8 nach P9 verschoben: Schaltzeichen und Stromlaufpläne werden dort an den echten

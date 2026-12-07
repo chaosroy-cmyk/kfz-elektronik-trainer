@@ -48,7 +48,27 @@
   "ekDgentherm": "Gentherm, Mobility – Climate & Comfort (Sitzheizung CCS Heat) : https://gentherm.com/mobility/climate-comfort/",
   "ekDtdk": "TDK Electronics, NTC thermistors (SMD), Produktseite : https://www.tdk-electronics.tdk.com/en/ntc_smd",
   "ekDseat": "SEAT, Car Terms: Battery Energy Management : https://www.seat.com/car-terms/b/battery-energy-management",
-  "ekDtesla": "Tesla Service Manual Model S, Sensor - Occupant Classification - Front Passenger Seat - Calibration : https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-344A817B-2666-4C51-B2A4-B93009B7EB50.html"
+  "ekDtesla": "Tesla Service Manual Model S, Sensor - Occupant Classification - Front Passenger Seat - Calibration : https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-344A817B-2666-4C51-B2A4-B93009B7EB50.html",
+  "ekEr116": "UN-Regelung Nr. 116 (Schutz von Kraftfahrzeugen gegen unbefugte Benutzung), Teil II und III Alarmanlagen, englischer Wortlaut nach ABl. L 45 vom 16.02.2012 (konsolidiert bis Ergänzung 3), CELEX 42012X0216(01); Volltext bei Lexaris: https://lexaris.de/book/version/documentflat/head/2048789 ; EUR-Lex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:42012X0216(01)",
+  "ekEr163": "UN-Regelung Nr. 163 (Alarmanlagen), E/ECE/TRANS/505/Rev.3/Add.162 vom 21.10.2021, Kopie bei MarkLines: https://www.marklines.com/statics/unece/pdf_202204/R163e.pdf",
+  "ekEford": "Ford, Betriebsanleitung Tourneo Connect / Transit Connect, Teilenummer 2KF012705AH, Stand 08.08.2025 (Abschnitte Diebstahlwarnanlage, Infotainment-System und Antennen): https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2KF012705AH_202511_deDEU.pdf",
+  "ekEthitronik": "THITRONIK, Backup siren (Sirene mit eingebautem Pufferakku), Produktseite: https://thitronik.de/en/products/product/backup-siren",
+  "ekEinfineon": "Infineon, 60 GHz radar sensors for automotive interior sensing, Produktseite: https://www.infineon.com/cms/en/product/sensor/radar-sensors/radar-sensors-for-automotive/60ghz-radar/",
+  "ekEultraschall": "Offenlegungsschrift DE 38 38 150 A1, Kabelwerke Reinshagen GmbH, Vorrichtung zur Ultraschall-Überwachung von Räumen, insbesondere bei Kraftfahrzeugen: https://patents.google.com/patent/DE3838150A1/de",
+  "ekEherner": "Herner/Riehl, Kfz-Elektrik (Vogel Fachbuch), Leseprobe Kapitel 1 Datenbussysteme, Abschnitte 1.6.2 MOST-Bus und 1.6.3 Diagnose MOST-Bus: https://www.autofachmann.de/media/pdf/d1/0c/df/Seiten-aus-Herner_Riehl_Kfz-Elektrik_150dpi-RGB-2.pdf",
+  "ekEbmw": "BMW Technical Training ST043 (2002) System Diagnosis, Kapitel 6 MOST Bus (Archivkopie): https://archive.org/download/BMWTechnicalTrainingDocuments/ST043%202002%20System%20Diagnosis/6%20Most%20Bus.pdf",
+  "ekEbroadcom": "Broadcom, Datenblatt AFBR-1150L/AFBR-2150L Fiber Optic Transmitter and Receiver for 150 Mbit/s MOST (AV02-2343EN): https://docs.broadcom.com/doc/AV02-2343EN",
+  "ekErtr": "RTR/KommAustria, Erläuterungen zum Digitalisierungskonzept 2025 (GZ 2024-0.823.295): https://www.rtr.at/medien/aktuelles/veroeffentlichungen/Veroeffentlichungen/Verordnungen/GZ-2024-0.823.295-Erl.-Digitalisierungskonzept-2025.pdf",
+  "ekEnist": "NIST, CODATA 2022, speed of light in vacuum: https://physics.nist.gov/cgi-bin/cuu/Value?c",
+  "ekEgalileo": "ESA Navipedia, Galileo Signal Plan (Tabelle 1, Trägerfrequenzen): https://gssc.esa.int/navipedia/index.php/Galileo_Signal_Plan",
+  "ekEfakra": "Rosenberger, FAKRA Catalog (Produktübersicht, FAKRA Coding): https://rna.rosenberger.com/fileadmin/content/headquarter/Downloads/RF_Coaxial_Connectors/FAKRA_Catalog.pdf",
+  "ekEfakraCodes": "Rosenberger, FAKRA Codes (Nummernschlüssel mit Codierung und Farbe): https://rna.rosenberger.com/fileadmin/content/headquarter/Products_Services/AUT_Data/FAKRA/FAKRA_Codes.pdf",
+  "ekEtiAnt": "Texas Instruments, Datenblatt TPS7B770x-Q1 Automotive Single- and Dual-Channel Antenna LDO With Current Sense (SLVSCE8C, 2018): https://www.ti.com/lit/ds/symlink/tps7b7702-q1.pdf",
+  "ekEfuba": "Europäische Patentanmeldung EP 1 763 151 A2, FUBA Automotive GmbH & Co. KG, Antennendiversityanlage für den Funkempfang in Fahrzeugen (2007): https://data.epo.org/publication-server/rest/v1.2/patents/EP1763151NWA2/document.pdf",
+  "ekEtas": "Texas Instruments, Datenblatt TAS6424-Q1 4-Channel Automotive Class-D Audio Amplifier (SLOS870B, 2017): https://www.ti.com/lit/ds/symlink/tas6424-q1.pdf",
+  "ekEelv": "ELVjournal, Akustik-Serie „Lautsprecher 1x1“ (im Heft Teil 6, Datei teil7): https://media.elv.com/file/251239_akustik_serie_teil7.pdf",
+  "ekEtugraz": "D. Neussl, Bachelorarbeit „Entwurf von ventilierten Lautsprechersystemen“, TU Graz, Institut für Signalverarbeitung und Sprachkommunikation, 2019: https://download.spsc.tugraz.at/thesis/BA_Neussl.pdf",
+  "ekEtiGround": "Texas Instruments, Application Report SLOA143 „Ground Loop Break Circuits and Their Operation“ (2009): https://www.ti.com/lit/pdf/sloa143"
  },
  "werte": [
   {
@@ -1966,6 +1986,583 @@
    "s": "herstellerabhaengig",
    "q": "ekDtesla",
    "zitat": "Any service performed on a seat assembly with an occupancy sensor must be followed by a calibration procedure."
+  },
+  {
+   "key": "ekEr116Umfang",
+   "t": "Alarmanlage: Mindestumfang der Überwachung (UN R116, 6.3.1.1)",
+   "v": null,
+   "u": null,
+   "text": "Öffnen jeder Tür, der Motorhaube und des Kofferraums erkennen und melden",
+   "s": "belegt",
+   "q": "ekEr116",
+   "zitat": "The VAS shall at least detect and signal the opening of any vehicle door, engine bonnet and luggage compartment.",
+   "n": "Wortlaut der Fassung bis Ergänzung 3 (ABl. L 45/2012), Teil II Absatz 6.3; Teil III (Fahrzeug mit Alarmanlage) gleichlautend in 7.3. Spätere Ergänzungen bitte gegenprüfen; dieselben Anforderungen stehen in UN R163."
+  },
+  {
+   "key": "ekEr116Zusatz",
+   "t": "Zusatzsensoren: höchstens so oft Alarm je Scharfschaltperiode (UN R116, 6.3.1.1)",
+   "v": 10,
+   "u": "Alarmauslösungen je Scharfschaltperiode",
+   "text": null,
+   "s": "belegt",
+   "q": "ekEr116",
+   "zitat": "the alarm signal, activated by one of the abovementioned sensors, shall be activated not more than 10 times within the same activation period of the VAS.",
+   "n": "Zusatzsensoren laut Text z. B. Innenraumüberwachung, Glasbruch, Neigungssensor. Wortlaut der Fassung bis Ergänzung 3 (ABl. L 45/2012), Teil II Absatz 6.3; Teil III (Fahrzeug mit Alarmanlage) gleichlautend in 7.3. Spätere Ergänzungen bitte gegenprüfen; dieselben Anforderungen stehen in UN R163."
+  },
+  {
+   "key": "ekEr116Abschalten",
+   "t": "Innenraum- und Neigungssensor abschalten (UN R116, 6.3.1.1)",
+   "v": null,
+   "u": null,
+   "text": "abschalten erlaubt, aber jedes Mal vor dem Scharfschalten durch eine eigene bewusste Handlung; im scharfen Zustand nicht abschaltbar",
+   "s": "belegt",
+   "q": "ekEr116",
+   "zitat": "Some kinds of additional sensors, e.g. passenger compartment control (ultrasonic, infrared) or inclination sensor, etc., may be intentionally deactivated. In this case, separate deliberate action must be taken each time before the VAS is set. It must not be possible to deactivate the sensors while the alarm system is in a set state.",
+   "n": "Wortlaut der Fassung bis Ergänzung 3 (ABl. L 45/2012), Teil II Absatz 6.3; Teil III (Fahrzeug mit Alarmanlage) gleichlautend in 7.3. Spätere Ergänzungen bitte gegenprüfen; dieselben Anforderungen stehen in UN R163."
+  },
+  {
+   "key": "ekEr116Ton",
+   "t": "Dauer des akustischen Alarmsignals (UN R116, 6.3.2.2)",
+   "v": null,
+   "u": null,
+   "text": "mindestens 25 s, höchstens 30 s; erneut erst nach dem nächsten Eingriff am Fahrzeug; Entschärfen beendet das Signal sofort",
+   "s": "belegt",
+   "q": "ekEr116",
+   "zitat": "Duration of the audible signal Minimum : 25 s Maximum : 30 s",
+   "n": "Weiter heißt es: „The audible signal may sound again only after the next interference with the vehicle“. Wortlaut der Fassung bis Ergänzung 3 (ABl. L 45/2012), Teil II Absatz 6.3; Teil III (Fahrzeug mit Alarmanlage) gleichlautend in 7.3. Spätere Ergänzungen bitte gegenprüfen; dieselben Anforderungen stehen in UN R163."
+  },
+  {
+   "key": "ekEr116Optisch",
+   "t": "Dauer des optischen Alarmsignals (UN R116, 6.3.3.2)",
+   "v": null,
+   "u": null,
+   "text": "25 s bis 5 min (Blinken der Fahrtrichtungsanzeiger und/oder Innenleuchte)",
+   "s": "belegt",
+   "q": "ekEr116",
+   "zitat": "The optical signal shall have a duration between 25 s and 5 min after the alarm has been activated.",
+   "n": "Wortlaut der Fassung bis Ergänzung 3 (ABl. L 45/2012), Teil II Absatz 6.3; Teil III (Fahrzeug mit Alarmanlage) gleichlautend in 7.3. Spätere Ergänzungen bitte gegenprüfen; dieselben Anforderungen stehen in UN R163."
+  },
+  {
+   "key": "ekEr116Batterie",
+   "t": "Energieversorgung der Alarmanlage (UN R116, 6.3.10)",
+   "v": null,
+   "u": null,
+   "text": "Fahrzeugbatterie oder Akku; zusätzliche Batterie erlaubt, darf keine anderen Teile des Bordnetzes versorgen",
+   "s": "belegt",
+   "q": "ekEr116",
+   "zitat": "The source of power for the VAS shall either be the vehicle battery or a rechargeable battery. Where provided, an additional rechargeable or non-rechargeable battery may be used. These batteries shall by no means supply energy to other parts of the vehicle electrical system.",
+   "n": "Wortlaut der Fassung bis Ergänzung 3 (ABl. L 45/2012), Teil II Absatz 6.3; Teil III (Fahrzeug mit Alarmanlage) gleichlautend in 7.3. Spätere Ergänzungen bitte gegenprüfen; dieselben Anforderungen stehen in UN R163."
+  },
+  {
+   "key": "ekEr116Fehlalarm",
+   "t": "Fehlalarmprüfung der Innenraumüberwachung (UN R116, 6.4.2.15)",
+   "v": null,
+   "u": null,
+   "text": "Person, die das Fahrzeug bei geschlossenen Fenstern außen berührt oder umrundet, darf keinen Alarm auslösen",
+   "s": "belegt",
+   "q": "ekEr116",
+   "zitat": "The presence of a person touching or moving around the outside of the vehicle (windows closed) shall not cause any false alarm.",
+   "n": "Gefordert ist Fehlalarmsicherheit auch bei Stoß, elektromagnetischer Beeinflussung und langsamer Entladung der Batterie (6.3.1.2). Wortlaut der Fassung bis Ergänzung 3 (ABl. L 45/2012), Teil II Absatz 6.3; Teil III (Fahrzeug mit Alarmanlage) gleichlautend in 7.3. Spätere Ergänzungen bitte gegenprüfen; dieselben Anforderungen stehen in UN R163."
+  },
+  {
+   "key": "ekEr163",
+   "t": "UN R163 (Alarmanlagen) in Kraft seit",
+   "v": null,
+   "u": null,
+   "text": "30. September 2021; die Kernanforderungen (Mindestumfang, Zusatzsensoren, Abschalten, Signaldauer, Energieversorgung) stehen dort gleichlautend wie in UN R116",
+   "s": "belegt",
+   "q": "ekEr163",
+   "zitat": "Date of entry into force as an annex to the 1958 Agreement: 30 September 2021",
+   "n": "Gleichlautend z. B. Absatz 11.1.1, 11.2.2 und 11.10 von R163."
+  },
+  {
+   "key": "ekEfordGeschlossen",
+   "t": "Innenraumüberwachung nur bei geschlossenem Fahrzeug (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "einwandfreie Funktion nur bei vollständig geschlossenem Fahrzeug",
+   "s": "belegt",
+   "q": "ekEford",
+   "zitat": "Eine einwandfreie Funktion der Innenraumüberwachung ist nur bei vollständig geschlossenem Fahrzeug gegeben."
+  },
+  {
+   "key": "ekEfordFenster",
+   "t": "Fehlalarm: offene Fenster (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "Fenster ganz oder teilweise geöffnet",
+   "s": "belegt",
+   "q": "ekEford",
+   "zitat": "Wenn ein oder mehrere Fenster ganz oder teilweise geöffnet sind."
+  },
+  {
+   "key": "ekEfordGegenst",
+   "t": "Fehlalarm: bewegliche Gegenstände (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "lose Papierblätter, Spiegelanhänger",
+   "s": "belegt",
+   "q": "ekEford",
+   "zitat": "Wenn leicht bewegliche Gegenstände, z. B. lose Papierblätter oder Spiegelanhänger, im Fahrzeug verbleiben."
+  },
+  {
+   "key": "ekEfordHandy",
+   "t": "Fehlalarm: Vibrationsalarm eines Handys (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "Vibrationsalarm eines Mobiltelefons im Fahrzeug",
+   "s": "belegt",
+   "q": "ekEford",
+   "zitat": "Wenn der Vibrationsalarm eines Mobiltelefons eingeschaltet ist."
+  },
+  {
+   "key": "ekEfordTiere",
+   "t": "Innenraumüberwachung abschalten, wenn Personen oder Tiere im Fahrzeug bleiben (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "weitere Fälle: Verladen, Transport, Abschleppen, Waschstraße, Doppelstockgarage",
+   "s": "belegt",
+   "q": "ekEford",
+   "zitat": "Wenn sich Personen oder Tiere im Fahrzeuginnenraum aufhalten.",
+   "n": "Einleitung der Liste: „Um Fehlalarme zu vermeiden, die Innenraumüberwachung und den Abschleppschutz in folgenden Situationen deaktivieren“. Warnhinweis derselben Anleitung: „oder Tiere niemals unbeaufsichtigt im Fahrzeug zurück.“"
+  },
+  {
+   "key": "ekEfordTemporaer",
+   "t": "Innenraumüberwachung vorübergehend abschalten (Beispiel Ford)",
+   "v": 2,
+   "u": "s",
+   "text": "Verriegelungstaste zweimal innerhalb von 2 s; abgeschaltet bis zum nächsten Verriegeln (alternativ im Infotainment-Menü)",
+   "s": "herstellerabhaengig",
+   "q": "ekEford",
+   "zitat": "Dafür die Verriegelungstaste am Fahrzeugschlüssel zweimal innerhalb von 2 Sekunden drücken.",
+   "n": "Fortsetzung: „Die Innenraumüberwachung und der Abschleppschutz sind bis zum nächsten Verriegeln des Fahrzeugs deaktiviert.“ Andere Hersteller: nach deren Betriebsanleitung."
+  },
+  {
+   "key": "ekEfordDauerhaft",
+   "t": "Dauerhaftes Abschalten der Innenraumüberwachung (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "nicht möglich",
+   "s": "herstellerabhaengig",
+   "q": "ekEford",
+   "zitat": "Eine dauerhafte Deaktivierung der Innenraumüberwachung und des Abschleppschutzes ist nicht möglich."
+  },
+  {
+   "key": "ekEfordAbschlepp",
+   "t": "Abschleppschutz (Neigungsüberwachung) (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "Alarm beim Anheben oder Abschleppen",
+   "s": "belegt",
+   "q": "ekEford",
+   "zitat": "Wenn ein Anheben des Fahrzeugs erkannt wird, löst der Abschleppschutz Alarm aus."
+  },
+  {
+   "key": "ekEfordBatt",
+   "t": "Alarmauslöser: Abklemmen der Batterie (Beispiel Ford)",
+   "v": 12,
+   "u": "V (Fahrzeugbatterie)",
+   "text": "Abklemmen der 12-V-Fahrzeugbatterie löst bei aktiver Anlage Alarm aus",
+   "s": "herstellerabhaengig",
+   "q": "ekEford",
+   "zitat": "Beim Abklemmen der 12-Volt-Fahrzeugbatterie."
+  },
+  {
+   "key": "ekEfordDiag",
+   "t": "Alarmauslöser: Gerät an der Diagnosebuchse (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "Anstecken eines Geräts an die Diagnosebuchse bei aktiver Anlage",
+   "s": "herstellerabhaengig",
+   "q": "ekEford",
+   "zitat": "Wenn bei aktiver Diebstahlwarnanlage ein Gerät an die Diagnose-Anschlussbuchse angeschlossen ist."
+  },
+  {
+   "key": "ekEfordAntennen",
+   "t": "Einbauorte der Antennen (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "Außenspiegel, Fahrzeugdach, Innenseite der Heckscheibe und der hinteren Seitenscheiben",
+   "s": "herstellerabhaengig",
+   "q": "ekEford",
+   "zitat": "Antennen auf der Innenseite der Fensterscheiben sind als dünne Drähte zu erkennen."
+  },
+  {
+   "key": "ekEfordDiversity",
+   "t": "FM-Doppeltuner mit Antennendiversity und Antennenverstärker (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "Ausstattungsliste nennt FM-Doppeltuner (Antennendiversity), DAB/DAB+ und Antennenverstärker",
+   "s": "belegt",
+   "q": "ekEford",
+   "zitat": "FM-Doppeltuner (Antennendiversity)."
+  },
+  {
+   "key": "ekEfordNachruest",
+   "t": "Nachrüst-Infotainment und Antennenverstärker (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "nicht kompatibles Nachrüstgerät kann den serienmäßigen Antennenverstärker beschädigen",
+   "s": "belegt",
+   "q": "ekEford",
+   "zitat": "das nicht zum serienmäßig eingebauten Antennenverstärker kompatibel ist, kann den Antennenverstärker beschädigen."
+  },
+  {
+   "key": "ekEfordFolie",
+   "t": "Empfangsstörungen durch Folien und Zusatzgeräte (Beispiel Ford)",
+   "v": null,
+   "u": null,
+   "text": "metallbeschichtete Folien und Aufkleber (besonders bei Scheibenantennen), verchromte Spiegelkappen bei Spiegelantennen, zusätzlich angeschlossene Geräte",
+   "s": "belegt",
+   "q": "ekEford",
+   "zitat": "Zusätzlich im Fahrzeug angeschlossene elektrische Geräte können den Empfang des Radiosignals stören und Geräusche in den Lautsprechern verursachen.",
+   "n": "Weitere Stellen: „Folien oder metallbeschichtete Aufkleber an der Antenne und an den Fensterscheiben können insbesondere bei Fahrzeugen mit Scheibenantennen den Empfang beeinträchtigen.“"
+  },
+  {
+   "key": "ekEthitronik",
+   "t": "Sirene mit eingebautem Pufferakku (Beispiel THITRONIK)",
+   "v": null,
+   "u": null,
+   "text": "alarmiert auch bei Ausfall oder Sabotage der Versorgung; Notstromfunktion über Schlüsselschalter abschaltbar",
+   "s": "herstellerabhaengig",
+   "q": "ekEthitronik",
+   "zitat": "The THITRONIK® backup siren emits an alarm differently than conventional sirens: not just through a trigger signal, but also in the event of power supply failure or sabotage.",
+   "n": "Schlüsselschalter: „switch off the back-up function via a key switch on the rear side“."
+  },
+  {
+   "key": "ekEinfineon",
+   "t": "Radar zur Innenraumüberwachung (Infineon)",
+   "v": 60,
+   "u": "GHz",
+   "text": "erkennt z. B. eine Hand, die durch Fenster, Schiebedach oder Kofferraum greift",
+   "s": "herstellerabhaengig",
+   "q": "ekEinfineon",
+   "zitat": "60 GHz radar sensors enable alarm/alert systems to notify the user of unauthorized access such as when a hand is detected entering through a window, the sunroof, or the trunk."
+  },
+  {
+   "key": "ekEultraschall",
+   "t": "Ultraschall-Innenraumüberwachung nach dem Doppler-Prinzip",
+   "v": null,
+   "u": null,
+   "text": "an bewegten Gegenständen wird der Ultraschall anders reflektiert als an unbewegten; Phase und Frequenz ändern sich, der Auswerter löst Alarm aus",
+   "s": "belegt",
+   "q": "ekEultraschall",
+   "zitat": "wodurch sich Änderungen in der Phase und Frequenz ergaben, die im Auswerter erfaßt und den Alarmgeber im Störungsfall wirksam setzen.",
+   "n": "Beschreibung des bekannten Standes der Technik in der Offenlegungsschrift (Doppler-Effekt)."
+  },
+  {
+   "key": "ekEhernerMost",
+   "t": "MOST: Ringstruktur mit Lichtwellenleitern",
+   "v": null,
+   "u": null,
+   "text": "Steuerdaten und Audiosignale über Lichtwellenleiter im Ring",
+   "s": "sekundaer",
+   "q": "ekEherner",
+   "zitat": "Der MOST-Bus verbindet die Steuergeräte des Infotainment-Bereiches mit Lichtwellenleitern in einer Ringstruktur."
+  },
+  {
+   "key": "ekEhernerMaster",
+   "t": "MOST: Mastersteuergerät",
+   "v": null,
+   "u": null,
+   "text": "Mastersteuergerät, häufig die zentrale Bedien- und Anzeigeeinheit",
+   "s": "sekundaer",
+   "q": "ekEherner",
+   "zitat": "Jedoch gibt es im Unterschied zum CAN-Bus immer ein Mastersteuergerät, das die Steuerung der verschiedenen Funktionen koordiniert. Dies ist häufig die zentrale Bedien- und Anzeigeeinheit."
+  },
+  {
+   "key": "ekEhernerRing",
+   "t": "MOST: Folge einer Unterbrechung",
+   "v": null,
+   "u": null,
+   "text": "Totalausfall oder stark gestörte Funktion möglich",
+   "s": "sekundaer",
+   "q": "ekEherner",
+   "zitat": "Beim MOST-Bus kann aufgrund seiner Ringstruktur der Ausfall eines Steuergerätes, eines Lichtwellenleiters oder eines Steckers zum Totalausfall des gesamten Systems führen"
+  },
+  {
+   "key": "ekEhernerRingbruch",
+   "t": "MOST: Ablauf der Ringbruchdiagnose",
+   "v": null,
+   "u": null,
+   "text": "Versorgung aller MOST-Steuergeräte unterbrechen, wiederherstellen; Gerät ohne Lichtimpuls trägt Fehler ein; Fehler liegt zur Verbindung mit dem vorhergehenden Gerät",
+   "s": "sekundaer",
+   "q": "ekEherner",
+   "zitat": "Nach dem Wiederherstellen der Spannungsversorgung senden alle Steuergeräte einen Lichtimpuls zum nächsten Steuergerät. Das Steuergerät, das keinen Lichtimpuls empfängt, trägt dies im Fehlerspeicher ein.",
+   "n": "Weiter: Überbrücken mit Lichtwellenleiter-Koppler; „Das Mastersteuergerät zu überbrücken ergibt jedoch keinen Sinn“."
+  },
+  {
+   "key": "ekEhernerBiege",
+   "t": "Lichtwellenleiter: Mindestbiegeradius laut Herner/Riehl",
+   "v": 25,
+   "u": "mm",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "ekEherner",
+   "zitat": "Die Lichtwellenleiter dürfen nicht zu stark gebogen werden, Biegeradius minimal 25 mm.",
+   "n": "Allgemeine Fachbuchangabe; am Fahrzeug gilt die Herstellervorgabe (vergleiche BMW-Schulung: 50 mm)."
+  },
+  {
+   "key": "ekEbmwBiege",
+   "t": "Lichtwellenleiter: Mindestbiegeradius laut BMW-Schulung",
+   "v": 50,
+   "u": "mm",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "ekEbmw",
+   "zitat": "Defective optical wave guide, Harness twisted too tightly (Min. bend radius 50mm.)",
+   "n": "BMW-Schulungsunterlage 2002 (Beispiel E65); zeigt, dass der Wert herstellerabhängig ist."
+  },
+  {
+   "key": "ekEhernerEth",
+   "t": "Ethernet im Fahrzeug: Bilddaten",
+   "v": null,
+   "u": null,
+   "text": "Ethernet überträgt im Beispielfahrzeug Bilddaten (Kameras)",
+   "s": "sekundaer",
+   "q": "ekEherner",
+   "zitat": "Über die Ethernet-Verbindung werden Bilddaten übertragen."
+  },
+  {
+   "key": "ekEbroadcomRate",
+   "t": "MOST150: Datenrate",
+   "v": 150,
+   "u": "Mbit/s",
+   "text": null,
+   "s": "belegt",
+   "q": "ekEbroadcom",
+   "zitat": "Optical transmitter and receiver for MOST150 applications with a maximum data rate of 150 Mbit/s"
+  },
+  {
+   "key": "ekEbroadcomPof",
+   "t": "MOST150: LED-Wellenlänge und Faser",
+   "v": null,
+   "u": null,
+   "text": "LED mit 650 nm, Kunststofffaser (POF) mit 1 mm",
+   "s": "herstellerabhaengig",
+   "q": "ekEbroadcom",
+   "zitat": "The transmitter utilizes a 650 nm LED source with integrated optics for efficient coupling into 1 mm Polymer Optical Fiber (POF)",
+   "n": "Werte dieses Bauteils als Beispiel."
+  },
+  {
+   "key": "ekErtrDab",
+   "t": "DAB+ als Standard für digitalen terrestrischen Hörfunk in Österreich",
+   "v": null,
+   "u": null,
+   "text": "DAB+ im Band III",
+   "s": "belegt",
+   "q": "ekErtr",
+   "zitat": "Mit Abs. 1 wird DAB+ als Übertragungsstandard für digitalen terrestrischen Hörfunk im Band III festgelegt."
+  },
+  {
+   "key": "ekErtrGe06",
+   "t": "GE06-Abkommen: koordinierter Frequenzbereich",
+   "v": null,
+   "u": null,
+   "text": "174–230 MHz (und 470–862 MHz)",
+   "s": "belegt",
+   "q": "ekErtr",
+   "zitat": "Rundfunkdiensten im Frequenzbereich 174 - 230 MHz und 470 - 862 MHz",
+   "n": "Das GE06-Abkommen regelt u. a. die Koordinierung von Rundfunkdiensten in diesen Bereichen."
+  },
+  {
+   "key": "ekErtrUkw",
+   "t": "UKW-Abschaltung in Österreich",
+   "v": null,
+   "u": null,
+   "text": "derzeit nicht vorgesehen",
+   "s": "belegt",
+   "q": "ekErtr",
+   "zitat": "Ein Zeitpunkt für die Abschaltung von UKW ist derzeit nicht vorgehsehen.",
+   "n": "Schreibfehler „vorgehsehen“ im Original."
+  },
+  {
+   "key": "ekEnist",
+   "t": "Lichtgeschwindigkeit im Vakuum c",
+   "v": 299792458,
+   "u": "m/s",
+   "text": "exakt (definiert)",
+   "s": "belegt",
+   "q": "ekEnist",
+   "zitat": "speed of light in vacuum Numerical value 299 792 458 m s -1 Standard uncertainty (exact)"
+  },
+  {
+   "key": "ekEgalileo",
+   "t": "Trägerfrequenz Galileo E1",
+   "v": 1575.42,
+   "u": "MHz",
+   "text": null,
+   "s": "belegt",
+   "q": "ekEgalileo",
+   "zitat": "Signal Carrier Frequency (MHz) Receiver Reference Bandwidth (MHz) E1 1575.420"
+  },
+  {
+   "key": "ekEfakraEigensch",
+   "t": "Fakra: Impedanz und Frequenzbereich (Rosenberger)",
+   "v": null,
+   "u": null,
+   "text": "Impedanz 50 Ω, Frequenzbereich Gleichstrom bis 6 GHz",
+   "s": "herstellerabhaengig",
+   "q": "ekEfakra",
+   "zitat": "Frequency range DC up to 6 GHz",
+   "n": "Gleiche Merkmalliste: „Impedance 50 Ω“; Anwendungen u. a. Radioantenne, GPS/Navigation, Mobilfunk."
+  },
+  {
+   "key": "ekEfakraCodierung",
+   "t": "Fakra: Anzahl der Codierungen (Rosenberger)",
+   "v": 13,
+   "u": "Codierungen (plus eine neutrale)",
+   "text": null,
+   "s": "belegt",
+   "q": "ekEfakra",
+   "zitat": "Thirteen distinct mechanical and color codes enable easy identification and unique keying",
+   "n": "Satz geht weiter: plus eine neutrale Codierung; Merkmalliste: 13 mechanische und farbige Codierungen und eine neutrale."
+  },
+  {
+   "key": "ekEfakraFarben",
+   "t": "Fakra: Kennfarben A bis D (Rosenberger)",
+   "v": null,
+   "u": null,
+   "text": "A schwarz, B weiß, C blau, D bordeauxviolett (weitere bis Z)",
+   "s": "belegt",
+   "q": "ekEfakraCodes",
+   "zitat": "A Black B White C Blue D Bordeauxviolet",
+   "n": "Katalog nennt RAL-Nummern (A 9005, B 9001, C 5005, D 4004). Die Zuordnung zur Fahrzeugfunktion steht in den Unterlagen des Fahrzeugherstellers."
+  },
+  {
+   "key": "ekEtiAntStrom",
+   "t": "Versorgung aktiver Antennen über das Koaxialkabel (TI TPS7B770x-Q1)",
+   "v": 300,
+   "u": "mA je Kanal",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "ekEtiAnt",
+   "zitat": "These devices provide power to the low-noise amplifiers of the active antenna through a coax cable with 300 mA per channel current.",
+   "n": "Wert dieses Bauteils als Beispiel."
+  },
+  {
+   "key": "ekEtiAntDiag",
+   "t": "Diagnose der Antennenversorgung über Strommessung (TI)",
+   "v": null,
+   "u": null,
+   "text": "Unterbrechung, Normalbetrieb und Kurzschluss werden über den Strom erkannt",
+   "s": "belegt",
+   "q": "ekEtiAnt",
+   "zitat": "The accurate current sense allows detection of open, normal, and short-circuit conditions without the need for further calibration."
+  },
+  {
+   "key": "ekEfubaDiversity",
+   "t": "Schaltdiversity für UKW (FUBA)",
+   "v": null,
+   "u": null,
+   "text": "Auswerteschaltung bewertet die Empfangsqualität und schaltet bei Störungen auf ein anderes Antennensignal um",
+   "s": "belegt",
+   "q": "ekEfuba",
+   "zitat": "Antennendiversityanlagen mit einem Schaltdiversity dieser Art werden bevorzugt für den UKW-Rundfunkempfang eingesetzt",
+   "n": "Absatz [0001]: „um bei Auftreten von Störungen durch Umschaltung ein diversitätsmäßig anderes Empfangssignal zum Empfänger 1 herbeizuführen“."
+  },
+  {
+   "key": "ekEfubaMehrwege",
+   "t": "Mehrwegeausbreitung: Pegeleinbrüche (FUBA)",
+   "v": null,
+   "u": null,
+   "text": "Diversity verringert die Wahrscheinlichkeit von Pegeleinbrüchen durch Mehrwegeausbreitung",
+   "s": "belegt",
+   "q": "ekEfuba",
+   "zitat": "im Gebiet mit Mehrwegeausbreitung die Wahrscheinlichkeit von Pegeleinbrüchen zu reduzieren"
+  },
+  {
+   "key": "ekEfubaHeizfeld",
+   "t": "Heizfeld der Heckscheibe als Antenne (FUBA)",
+   "v": null,
+   "u": null,
+   "text": "Anschlüsse an den Sammelschienen des Heizfelds bilden Antennen; weitere Antennen als aufgedruckte Leiter",
+   "s": "belegt",
+   "q": "ekEfuba",
+   "zitat": "Die Antennen A1 und A4 sind durch Anschlüsse an die Sammelschienen des Heizfeldes mit den Zuleitungen 2a gebildet."
+  },
+  {
+   "key": "ekEfubaInnenleiter",
+   "t": "Gleichstromversorgung über den Innenleiter des Koaxialkabels (FUBA)",
+   "v": null,
+   "u": null,
+   "text": "Gleichstromversorgung des Antennenmoduls über den Innenleiter der Hochfrequenzleitung (Phantomspeisung)",
+   "s": "belegt",
+   "q": "ekEfuba",
+   "zitat": "Auch die Gleichstromversorgung für das Antennendiversitymodul 6 kann vorteilhaft über den Innenleiter der Hochfrequenzleitung 4 erfolgen."
+  },
+  {
+   "key": "ekEtasLeistung",
+   "t": "Verstärkerleistung an 4 Ω und 2 Ω (TI TAS6424-Q1)",
+   "v": null,
+   "u": null,
+   "text": "27 W an 4 Ω, 45 W an 2 Ω, je bei 10 % Klirrfaktor (THD+N) und 14,4 V",
+   "s": "herstellerabhaengig",
+   "q": "ekEtas",
+   "zitat": "The device provides four channels at 27 W into 4 Ω at 10% THD+N and 45 W into 2 Ω at 10% THD+N from a 14.4-V supply",
+   "n": "Werte dieses Bauteils als Beispiel."
+  },
+  {
+   "key": "ekEtasEinbau",
+   "t": "Einbauorte von Fahrzeug-Audioverstärkern (TI TAS6424-Q1)",
+   "v": null,
+   "u": null,
+   "text": "Headunit oder externes Verstärkermodul; Ausgänge in Brückenschaltung (Bridge-Tied Load, BTL)",
+   "s": "belegt",
+   "q": "ekEtas",
+   "zitat": "The TAS6424-Q1 Class-D audio amplifier is designed for use in automotive head units and external amplifier modules."
+  },
+  {
+   "key": "ekEtasDiag",
+   "t": "Lastdiagnose am Lautsprecherausgang (TI TAS6424-Q1)",
+   "v": null,
+   "u": null,
+   "text": "Tests auf Schluss nach Plus (S2P), Schluss nach Masse (S2G), offene Last (OL) und kurzgeschlossene Last (SL)",
+   "s": "belegt",
+   "q": "ekEtas",
+   "zitat": "The OL test reports if the select channel has a load impedance greater than the limits in the Specifications section.",
+   "n": "Zusätzlich: „Fortuitous open ground usually occurs when a speaker wire is shorted to ground“."
+  },
+  {
+   "key": "ekEelvReihe",
+   "t": "Reihenschaltung zweier Schwingspulen (ELV)",
+   "v": null,
+   "u": null,
+   "text": "Reihenschaltung zweier gleicher Spulen verdoppelt die Impedanz, z. B. 4 Ω auf 8 Ω",
+   "s": "sekundaer",
+   "q": "ekEelv",
+   "zitat": "Im Falle einer Reihenschaltung verdoppelt sich die elektrische Impedanz, z. B. von 4 Ω auf 8 Ω."
+  },
+  {
+   "key": "ekEelvKurzschluss",
+   "t": "Akustischer Kurzschluss (ELV)",
+   "v": null,
+   "u": null,
+   "text": "umso stärker, je tiefer die Frequenz",
+   "s": "sekundaer",
+   "q": "ekEelv",
+   "zitat": "Dieser Effekt tritt umso heftiger in Erscheinung, je tiefer die Frequenz bzw. je größer die Wellenlänge des Schalls ist, der abgestrahlt werden soll."
+  },
+  {
+   "key": "ekEtugrazGegenphase",
+   "t": "Gegenphasige Schallanteile: Auslöschung tiefer Frequenzen (TU Graz)",
+   "v": null,
+   "u": null,
+   "text": "destruktive Interferenz gegenphasiger Anteile löscht tiefe Frequenzen teilweise aus",
+   "s": "sekundaer",
+   "q": "ekEtugraz",
+   "zitat": "bei dem aufgrund der Beugung des gegenphasigen Signals der Rückseite der Membran destruktive Interferenzen zu einer teilweisen Auslöschung tieffrequenter Signalanteile führen können.",
+   "n": "Beschreibt den akustischen Kurzschluss. Dass zwei verpolte Lautsprecher denselben Effekt zeigen, ist die Übertragung des gleichen physikalischen Prinzips."
+  },
+  {
+   "key": "ekEtiGround",
+   "t": "Masseschleife (TI SLOA143)",
+   "v": null,
+   "u": null,
+   "text": "unterschiedliche Massepotenziale verbundener Geräte erscheinen auf dem Schirm der Audioleitung als Störsignal",
+   "s": "belegt",
+   "q": "ekEtiGround",
+   "zitat": "The difference between these potentials occurs along the audio cable shield (ground connection). It is indistinguishable from the normal signal, so it creates interference."
   }
  ],
  "themen": [
@@ -3989,6 +4586,504 @@
      ],
      "loesung": "c",
      "erklaerung": "NTC heißt Negative Temperature Coefficient: Der Widerstand sinkt, wenn die Temperatur steigt (TDK). Laut Bauerhin ist es Stand der Technik, einen Temperatursensor in die Heizmatte zu integrieren und über einen Soll-Istwert-Vergleich die Oberflächentemperatur zu regeln. Das Steuergerät passt dazu die Leistung an, etwa über den Tastgrad des PWM-Signals (TI)."
+    }
+   ]
+  },
+  {
+   "id": "ek-infotainment-dwa",
+   "titel": "Infotainment, Antennen, Lautsprecher und Innenraumüberwachung",
+   "gebiet": "Elektronik",
+   "quellen": [
+    "ekEr116",
+    "ekEr163",
+    "ekEford",
+    "ekEthitronik",
+    "ekEinfineon",
+    "ekEultraschall",
+    "ekEherner",
+    "ekEbmw",
+    "ekEbroadcom",
+    "ekErtr",
+    "ekEnist",
+    "ekEgalileo",
+    "ekEfakra",
+    "ekEfakraCodes",
+    "ekEtiAnt",
+    "ekEfuba",
+    "ekEtas",
+    "ekEelv",
+    "ekEtugraz",
+    "ekEtiGround"
+   ],
+   "funktion": "<h3>Aufgabe und Vernetzung</h3><p><b>Infotainment</b> (aus Information und Entertainment) umfasst Radio, Navigation, Telefon, Medien und Anzeigen. Zentrales Gerät ist meist die <b>Headunit</b>, die Bedien- und Anzeigeeinheit mit Radio. Die Endstufen für die Lautsprecher sitzen in der Headunit oder in einem <b>externen Verstärkermodul</b>; TI nennt für seinen Fahrzeug-Audioverstärker genau diese beiden Einbauorte. Wie die Geräte vernetzt sind, zeigt der Busstrukturplan des Herstellers. Beispiele aus Herner/Riehl:</p><ul><li><b>MOST</b> (Media Oriented Systems Transport) verbindet die Infotainment-Steuergeräte über <b>Lichtwellenleiter</b> in einer <b>Ringstruktur</b> und überträgt Steuerdaten und Audiosignale. Ein Mastersteuergerät, häufig die zentrale Bedien- und Anzeigeeinheit, koordiniert. Die Ausbaustufe MOST150 überträgt bis 150 Mbit/s mit einer LED (650 nm) über eine 1 mm dicke Kunststofffaser (Broadcom).</li><li><b>Ethernet</b> überträgt z. B. Bilddaten von Kameras. Busgrundlagen: siehe Labore CAN, LIN und Busvergleich.</li></ul><h3>Funkwellen</h3><p>Antennen nehmen elektromagnetische Wellen auf. Es gilt <b>λ = c / f</b>: Wellenlänge gleich Lichtgeschwindigkeit (c = 299 792 458 m/s, exakt) durch Frequenz. Je höher die Frequenz, desto kürzer die Welle und desto kleiner die Antennenstruktur. Eine Abschätzung mit der Viertelwellenlänge λ/4 zeigt die Größenordnung; die tatsächliche Antennenform legt der Hersteller fest.</p><p>In Österreich ist <b>DAB+</b> der festgelegte Standard für digitalen terrestrischen Hörfunk im Band III; eine Abschaltung von <b>UKW</b> (analoges FM-Radio) ist derzeit nicht vorgesehen (RTR). Navigationsempfänger nutzen <b>GNSS</b> (Satellitennavigation), z. B. Galileo E1 auf 1575,420 MHz.</p><h3>Diebstahlwarnanlage (DWA)</h3><p>Für die Genehmigung von Alarmanlagen gilt die UN-Regelung 116 (Teile II und III); seit 30. September 2021 gibt es zusätzlich die eigene UN-Regelung 163 mit gleichlautenden Kernanforderungen:</p><ul><li>Mindestens das Öffnen jeder Tür, der Motorhaube und des Kofferraums wird erkannt.</li><li>Zusatzsensoren wie <b>Innenraumüberwachung</b> (Ultraschall, Infrarot) oder <b>Neigungssensor</b> sind erlaubt, mit Maßnahmen gegen <b>Fehlalarm</b>. Ein solcher Sensor darf je Scharfschaltung höchstens 10-mal Alarm auslösen.</li><li>Innenraum- und Neigungssensor dürfen abgeschaltet werden, aber nur durch eine eigene, bewusste Handlung jedes Mal vor dem Scharfschalten, nie im scharfen Zustand.</li><li>Akustisches Signal 25 bis 30 s; optisches Signal 25 s bis 5 min.</li><li>Eine zusätzliche Batterie ist erlaubt, darf aber keine anderen Teile des Bordnetzes versorgen.</li></ul><p>Keyless, Wegfahrsperre und Komfortsteuergerät: siehe Thema Komfortsysteme, Wegfahrsperre und eCall.</p>",
+   "aufbau": "<h3>Antennen</h3><table class='tab'><thead><tr><th>Teil</th><th>Aufbau und Aufgabe</th></tr></thead><tbody><tr><td>Einbauorte</td><td>Beispiel Ford: Außenspiegel, Dach, Innenseite der Heckscheibe und der hinteren Seitenscheiben. Scheibenantennen sind als dünne Drähte zu erkennen.</td></tr><tr><td>Scheibenantenne</td><td>Aufgedruckte Leiter auf der Heckscheibe; auch Anschlüsse an den Sammelschienen des Heizfelds dienen als Antenne (FUBA).</td></tr><tr><td>Antennenverstärker</td><td>Verstärkt das schwache Signal nahe an der Antenne. Die Gleichstromversorgung läuft über den Innenleiter des Koaxialkabels mit (<b>Phantomspeisung</b>, FUBA). Der Spannungsregler im Empfänger erkennt am Strom Unterbrechung, Normalbetrieb und Kurzschluss (TI, Beispielbauteil bis 300 mA je Kanal).</td></tr><tr><td>Diversity</td><td>Mehrere Antennen; eine Auswerteschaltung bewertet die Empfangsqualität und schaltet bei Störungen um, bevorzugt für UKW. Das verringert Pegeleinbrüche durch <b>Mehrwegeausbreitung</b> (an Gebäuden reflektierte Wellen, FUBA). Ford nennt einen FM-Doppeltuner mit Antennendiversity.</td></tr><tr><td>Fakra-Stecker</td><td>Koaxial-Steckverbinder (50 Ω, bis 6 GHz) u. a. für Radio, GNSS und Mobilfunk; 13 mechanische und farbige Codierungen plus eine neutrale (Rosenberger).</td></tr></tbody></table><p><b>Fakra-Kennfarben</b> (Auszug): A schwarz, B weiß, C blau, D bordeauxviolett. Farbe und Form verhindern Fehlstecken; welche Funktion an welcher Codierung hängt, steht im Schaltplan des Fahrzeugherstellers.</p><h3>Verstärker und Lautsprecher</h3><ul><li><b>Brückenschaltung (BTL)</b>: Der Verstärker steuert beide Lautsprecheranschlüsse an. Moderne Verstärker erkennen offene Last, kurzgeschlossene Last sowie Schluss nach Masse oder Plus (TI TAS6424-Q1).</li><li><b>Impedanz</b> (Wechselstromwiderstand, in Ω): In Reihe addieren sich die Werte (zwei 4-Ω-Spulen ergeben 8 Ω, ELV), parallel gilt wie bei Widerständen Z = Z1 · Z2 / (Z1 + Z2).</li><li><b>Leistung</b>: vereinfacht P = U² / Z mit dem Effektivwert U. Kleinere Impedanz heißt mehr Strom und mehr Leistung: Der TAS6424-Q1 liefert an 14,4 V 27 W an 4 Ω, aber 45 W an 2 Ω (je 10 % Klirrfaktor).</li><li><b>Polung</b>: Plus an Plus. Gegenphasige Schallanteile löschen tiefe Frequenzen teilweise aus (TU Graz) – beim akustischen Kurzschluss zwischen Vorder- und Rückseite einer Membran ebenso wie bei einem verpolten Lautsprecher.</li></ul><h3>Diebstahlwarnanlage</h3><ul><li><b>Ultraschall-Innenraumüberwachung</b>: An bewegten Gegenständen wird der Schall anders reflektiert, Phase und Frequenz ändern sich (Doppler-Effekt) und der Auswerter löst Alarm aus (Patent Kabelwerke Reinshagen).</li><li><b>Radar</b>, z. B. 60 GHz (Infineon): erkennt etwa eine Hand durch Fenster, Schiebedach oder Kofferraum.</li><li><b>Neigungssensor</b> (Abschleppschutz): meldet Anheben oder Abschleppen (Ford).</li><li><b>Sirene mit eingebautem Pufferakku</b>: alarmiert auch bei unterbrochener oder sabotierter Versorgung (THITRONIK).</li></ul>",
+   "fehler": "<dl><dt>Radio rauscht auf allen Sendern</dt><dd>Fehlerspeicher lesen. Phantomspeisung prüfen: Gleichspannung am Koaxstecker zum Antennenverstärker bei eingeschaltetem Radio (Sollwert nach Herstellervorgabe). Spannung vorhanden, aber Meldung „Unterbrechung“: Es fließt kein Strom, also Leitung, Stecker oder Verstärker dahinter prüfen. Keine Spannung: Fehler davor (Empfänger, Leitung).</dd><dt>Empfang schlechter nach Folierung, Zubehör oder Radiotausch</dt><dd>Ford: Metallbeschichtete Folien und Aufkleber stören besonders Scheibenantennen, verchromte Spiegelkappen die Spiegelantennen; zusätzlich angeschlossene Geräte stören den Empfang und verursachen Geräusche in den Lautsprechern. Ein nicht kompatibles Nachrüstradio kann den Antennenverstärker beschädigen.</dd><dt>Ein Lautsprecher stumm</dt><dd>Fehlerspeicher (Lastdiagnose des Verstärkers). Dann Widerstand des abgeklemmten Lautsprechers (unendlich: Unterbrechung, nahe 0 Ω: Kurzschluss) und Leitungen auf Durchgang und Schluss gegen Karosserie, besonders an bewegten Stellen wie dem Türübergang. Sollwerte nach Herstellervorgabe.</dd><dt>Bass zu schwach nach Lautsprechertausch</dt><dd>Polung prüfen; Lautsprecher dicht einbauen, sonst akustischer Kurzschluss. Der Effekt ist umso stärker, je tiefer die Frequenz (ELV).</dd><dt>Brummen oder Störgeräusch über die Lautsprecher</dt><dd>Masseschleife: Unterschiedliche Massepotenziale verbundener Geräte liegen auf dem Schirm der Audioleitung und sind vom Nutzsignal nicht zu unterscheiden (TI). Massepunkte von Headunit und Verstärker, Spannungsfall unter Last (siehe Labor Spannungsfall), Nachrüstgeräte abstecken.</dd><dt>Gesamtes Infotainment ausgefallen</dt><dd>Beim MOST-Ring kann ein Steuergerät, Lichtwellenleiter oder Stecker alles lahmlegen. Fehlerspeicher, dann Ringbruchdiagnose. Lichtwellenleiter nicht knicken; Mindestbiegeradius nach Herstellervorgabe (Herner/Riehl: 25 mm, BMW-Schulung: 50 mm).</dd><dt>Batterie nach Standzeit leer</dt><dd>Ein Infotainment-Steuergerät, das nicht einschläft, erhöht den Ruhestrom. Messen und eingrenzen wie im Labor Ruhestrom und im Thema Steuergeräte.</dd><dt>Fehlalarme der DWA</dt><dd>Ford: Fenster ganz oder teilweise offen, leicht bewegliche Gegenstände (Papier, Spiegelanhänger), Vibrationsalarm eines Handys. Die Innenraumüberwachung arbeitet nur bei ganz geschlossenem Fahrzeug. Bleiben Personen oder Tiere im Auto, bei Transport oder Waschstraße die Überwachung vorher abschalten.</dd><dt>Alarm in der Werkstatt</dt><dd>Ford: Bei aktiver Anlage lösen auch das Abklemmen der 12-V-Batterie und ein Gerät an der Diagnosebuchse Alarm aus. Vorher mit gültigem Schlüssel entriegeln; eine Sirene mit Pufferakku nach Herstellervorgabe abschalten.</dd></dl>",
+   "faelle": [
+    {
+     "id": "ek-ia-01",
+     "titel": "Gleichspannung am Antennenkabel",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling misst am abgezogenen Koaxialstecker des Antennenverstärkers in der Heckscheibe bei eingeschaltetem Radio eine Gleichspannung zwischen Innen- und Außenleiter. Er hält das für einen Fehler im Antennenkabel. Was erklärst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das ist die Versorgung des Antennenverstärkers über das Koaxialkabel"
+      },
+      {
+       "id": "b",
+       "text": "Eine Antennenleitung darf nur Hochfrequenz führen, Gleichspannung ist ein Fehler",
+       "warum": "Laut FUBA und TI wird der Antennenverstärker gerade über das Koaxialkabel mit Gleichstrom versorgt."
+      },
+      {
+       "id": "c",
+       "text": "Die Spannung entsteht durch die Funkwellen, die die Antenne einfängt",
+       "warum": "Empfangene Funksignale sind winzige Wechselspannungen; die Gleichspannung kommt vom eingeschalteten Empfänger."
+      },
+      {
+       "id": "d",
+       "text": "Das ist eingekoppelte Spannung der eingeschalteten Heckscheibenheizung",
+       "warum": "Die Spannung liegt bei eingeschaltetem Radio am Antennenkabel an; sie stammt vom Empfänger, nicht vom Heizstromkreis."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Aktive Antennen haben einen Verstärker nahe an der Antenne. Er wird über das Koaxialkabel versorgt: Die Gleichstromversorgung läuft über den Innenleiter mit (FUBA), Hochfrequenzsignal und Versorgung teilen sich eine Leitung. Man nennt das Phantomspeisung. Antennen-Spannungsregler wie der TI TPS7B770x-Q1 liefern diesen Strom und überwachen ihn; den Sollwert entnimmst du der Herstellervorgabe."
+    },
+    {
+     "id": "ek-ia-02",
+     "titel": "Rauschen trotz Spannung am Stecker",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kundenbeanstandung: UKW-Radio rauscht auf allen Sendern. Fehlerspeicher Radio: „Antennenversorgung: Unterbrechung“. Am abgezogenen Fakra-Stecker der Leitung zum Antennenverstärker misst du radioseitig bei eingeschaltetem Radio die Gleichspannung laut Herstellervorgabe. Was ist der nächste sinnvolle Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Radio tauschen, weil es selbst die Unterbrechung gemeldet hat",
+       "warum": "Das Radio liefert die Versorgung bis zum Stecker; der gemeldete Fehler liegt hinter dieser Messstelle."
+      },
+      {
+       "id": "b",
+       "text": "Leitung, Stecker und Verstärker hinter der Messstelle prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Die Gleichspannung abschalten lassen, weil sie den Empfang stört",
+       "warum": "Ohne Versorgung arbeitet der Antennenverstärker gar nicht; die Spannung ist gewollt."
+      },
+      {
+       "id": "d",
+       "text": "Fehlerspeicher löschen und mit einer Probefahrt abwarten",
+       "warum": "Löschen beseitigt keine Unterbrechung; der Eintrag kommt wieder, der Kunde fährt umsonst."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Der Antennen-Spannungsregler misst den Strom zum Verstärker und erkennt daran Unterbrechung, Normalbetrieb und Kurzschluss (TI TPS7B770x-Q1). Spannung liegt an, aber es fließt kein Strom: Der Stromkreis ist hinter der Messstelle offen. Also Koaxleitung und Fakra-Stecker zum Verstärker (Durchgang, Korrosion, Steckersitz) und den Verstärker selbst prüfen. Erst nach dieser Eingrenzung Teile tauschen."
+    },
+    {
+     "id": "ek-ia-03",
+     "titel": "Türlautsprecher stumm",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Der Lautsprecher in der Fahrertür ist stumm. Der Verstärker (Brückenschaltung) meldet für diesen Kanal „Schluss nach Masse“. Messung bei abgezogenen Steckern (Beispielwerte): Lautsprecher allein 3,6 Ω; Leitung „+“ vom Verstärker zur Tür gegen Karosserie 0,2 Ω; Leitung „–“ gegen Karosserie unendlich. Was ist die Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Lautsprecherleitung „+“ hat Masseschluss, z. B. im Türübergang"
+      },
+      {
+       "id": "b",
+       "text": "Der Lautsprecher ist durchgebrannt und muss getauscht werden",
+       "warum": "Mit 3,6 Ω hat die Schwingspule Durchgang; eine Unterbrechung zeigte unendlich."
+      },
+      {
+       "id": "c",
+       "text": "Die Leitung „–“ fehlt an Masse und gehört an die Karosserie",
+       "warum": "In der Brückenschaltung führen beide Leitungen Signal; eine Leitung an Masse ist genau der gemeldete Fehler."
+      },
+      {
+       "id": "d",
+       "text": "Der Verstärker ist defekt, weil er überhaupt einen Fehler meldet",
+       "warum": "Die Messung zeigt den Fehler in der Leitung; der Verstärker hat ihn richtig erkannt."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "0,2 Ω von der Leitung „+“ zur Karosserie bedeutet eine direkte Verbindung: Masseschluss. Verstärker wie der TI TAS6424-Q1 prüfen den Ausgang auf Schluss nach Masse, Schluss nach Plus, offene und kurzgeschlossene Last. Eine mögliche Schadstelle ist der Leitungsübergang in die Tür, wo Leitungen beim Öffnen bewegt werden. Leitung nach Herstellervorgabe instand setzen, danach Fehlerspeicher löschen und Funktion prüfen. Der Widerstand des Lautsprechers ist ein Beispielwert, der Sollwert steht in der Herstellerunterlage."
+    },
+    {
+     "id": "ek-ia-04",
+     "titel": "Bass fehlt nach dem Tausch",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Tausch des linken Türlautsprechers klingt die Musik vorne „dünn“, der Bass fehlt – bei Radio und USB gleich. Mit dem Balance-Regler einzeln gehört, klingen beide Türlautsprecher für sich normal. Erst wenn beide zusammen spielen, fehlt der Bass. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der neue Lautsprecher ist für eine zu hohe Leistung ausgelegt",
+       "warum": "Eine höhere Belastbarkeit schadet nicht und erklärt nicht, warum der Bass nur im Zusammenspiel fehlt."
+      },
+      {
+       "id": "b",
+       "text": "Der Verstärkerkanal ist überlastet und begrenzt den Bass",
+       "warum": "Dann klänge auch der einzeln gehörte Lautsprecher verzerrt oder leise."
+      },
+      {
+       "id": "c",
+       "text": "Ein Lautsprecher ist verpolt und schwingt gegenphasig"
+      },
+      {
+       "id": "d",
+       "text": "Die Antenne koppelt Störungen in den Bassbereich ein",
+       "warum": "Bei USB tritt derselbe Fehler auf, der Empfang spielt also keine Rolle."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Einzeln funktionieren beide, also sind Lautsprecher und Kanäle in Ordnung. Ist einer verpolt, geht seine Membran nach innen, während die andere nach außen geht: Die Schallwellen überlagern sich gegenphasig. Gegenphasige Anteile führen zu destruktiver Interferenz und löschen tiefe Frequenzen teilweise aus – dasselbe Prinzip wie beim akustischen Kurzschluss (TU Graz). Polung am getauschten Lautsprecher prüfen (Plus an Plus) und korrigieren."
+    },
+    {
+     "id": "ek-ia-05",
+     "titel": "Alles still nach der Verkleidungsarbeit",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Aus- und Einbau der Seitenverkleidung im Kofferraum, hinter der ein MOST-Steuergerät sitzt, bleiben Radio, Navigation und Telefon stumm. Der Fehlerspeicher des Gateways meldet einen Fehler im optischen Ring. Was prüfst du zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Lichtwellenleiter dort auf Knick und Steckersitz prüfen"
+      },
+      {
+       "id": "b",
+       "text": "Die Lichtwellenleiter mit dem Multimeter auf Durchgang messen",
+       "warum": "Ein Lichtwellenleiter überträgt Licht, keinen Strom; ein Multimeter kann ihn nicht prüfen."
+      },
+      {
+       "id": "c",
+       "text": "Die Abschlusswiderstände des Rings wie beim CAN-Bus messen",
+       "warum": "Das ist eine Prüfung für den elektrischen CAN-Bus; im optischen Ring gibt es diese Widerstände nicht."
+      },
+      {
+       "id": "d",
+       "text": "Alle Steuergeräte im Ring nacheinander auf Verdacht tauschen",
+       "warum": "Teiletausch auf Verdacht ist teuer; der zeitliche Zusammenhang mit der Arbeit weist auf Leitung oder Stecker."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Beim MOST-Ring kann laut Herner/Riehl schon ein unterbrochener Lichtwellenleiter oder Stecker zum Totalausfall des gesamten Systems führen. Der letzte Eingriff ist der wahrscheinlichste Verursacher: Leitung eingeklemmt, geknickt oder Stecker nicht eingerastet. Lichtwellenleiter dürfen nicht zu stark gebogen werden; den Mindestbiegeradius gibt der Hersteller vor (Herner/Riehl nennen 25 mm, eine BMW-Schulung 50 mm). Ist dort nichts zu finden, folgt die Ringbruchdiagnose mit dem Tester."
+    },
+    {
+     "id": "ek-ia-06",
+     "titel": "Ringbruch eingrenzen",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein MOST-Ring ist unterbrochen, die Stelle ist noch unbekannt. Bringe die Schritte der Eingrenzung nach Herner/Riehl in die richtige Reihenfolge. Die Bedienung des Testers erfolgt nach Herstellervorgabe.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Fehlerspeicher über das Master- bzw. Gateway-Steuergerät auslesen"
+      },
+      {
+       "id": "s2",
+       "text": "Ringbruchdiagnose starten: Spannungsversorgung aller MOST-Steuergeräte unterbrechen"
+      },
+      {
+       "id": "s3",
+       "text": "Versorgung wiederherstellen: Jedes Steuergerät sendet einen Lichtimpuls zum nächsten"
+      },
+      {
+       "id": "s4",
+       "text": "Steuergerät ermitteln, das keinen Lichtimpuls empfangen hat"
+      },
+      {
+       "id": "s5",
+       "text": "Verbindung zum vorhergehenden Steuergerät prüfen: Lichtwellenleiter, Stecker, Sender"
+      },
+      {
+       "id": "s6",
+       "text": "Verdächtiges Steuergerät mit Lichtwellenleiter-Koppler überbrücken und Funktion prüfen"
+      }
+     ],
+     "erklaerung": "Zuerst wird genutzt, was schon vorliegt: Das Master-Steuergerät ist meist auch Gateway und mit anderen Bussen verbunden, sein Fehlerspeicher grenzt oft schon ein. Bei der Ringbruchdiagnose wird die Versorgung unterbrochen und wiederhergestellt; dann sendet jedes Steuergerät einen Lichtimpuls, und das Gerät ohne Empfang trägt das ein. Der Fehler liegt in der Verbindung zum vorhergehenden Gerät. Erst danach lohnt das Überbrücken mit einem Koppler, um ein defektes Steuergerät herauszufiltern; das Mastersteuergerät zu überbrücken ist sinnlos (Herner/Riehl)."
+    },
+    {
+     "id": "ek-ia-07",
+     "titel": "Alarm in warmen Nächten",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde (Beispiel Ford Tourneo Connect mit Innenraumüberwachung) beklagt nächtliche Alarme. Er lässt im Sommer die Seitenfenster einen Spalt offen, am Innenspiegel hängt ein Duftbaum. Einbruchsspuren gibt es keine, der Fehlerspeicher ist leer. Was rätst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Den Innenraumsensor tauschen, er ist offensichtlich zu empfindlich",
+       "warum": "Ohne Fehlereintrag und bei bekannten Fehlalarmursachen ist ein Tausch auf Verdacht nicht begründet."
+      },
+      {
+       "id": "b",
+       "text": "Fenster ganz schließen, Anhänger weg oder Überwachung abschalten"
+      },
+      {
+       "id": "c",
+       "text": "Den Neigungssensor abschalten, weil er auf Wind reagiert",
+       "warum": "Der Neigungssensor meldet Anheben oder Abschleppen; offene Fenster und bewegte Gegenstände betreffen die Innenraumüberwachung."
+      },
+      {
+       "id": "d",
+       "text": "Die Dauer des Hupsignals auf wenige Sekunden kürzen",
+       "warum": "Das ändert nichts an der Auslösung; die Dauer von 25 bis 30 s ist zudem in UN R116 vorgeschrieben."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Ford-Betriebsanleitung arbeitet die Innenraumüberwachung nur bei vollständig geschlossenem Fahrzeug einwandfrei. Fehlalarme entstehen, wenn Fenster ganz oder teilweise offen sind oder leicht bewegliche Gegenstände wie Spiegelanhänger im Fahrzeug bleiben. Will der Kunde lüften, schaltet er Innenraumüberwachung und Abschleppschutz vor dem Verriegeln vorübergehend ab; bei Ford gilt das bis zum nächsten Verriegeln."
+    },
+    {
+     "id": "ek-ia-08",
+     "titel": "Hund bleibt im Auto",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Eine Hundebesitzerin möchte, dass du die Innenraumüberwachung ihrer werkseitigen Alarmanlage per Codierung dauerhaft abschaltest. Ihr Hund bleibt bei kurzen Einkäufen im Auto und löst jedes Mal Alarm aus. Wie berätst du sie richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Dauerhaft wegcodieren, das ist nur eine Komforteinstellung",
+       "warum": "Nach UN R116 ist Abschalten nur durch eine bewusste Handlung jedes Mal vor dem Scharfschalten vorgesehen; bei Ford ist dauerhaftes Abschalten nicht möglich."
+      },
+      {
+       "id": "b",
+       "text": "Den Innenraumsensor abstecken, der Rest der Anlage bleibt aktiv",
+       "warum": "Ein abgesteckter Sensor erzeugt Fehler und verändert eine genehmigte Anlage; das ist keine fachgerechte Lösung."
+      },
+      {
+       "id": "c",
+       "text": "Vor jedem Verriegeln bewusst abschalten; Tier nie unbeaufsichtigt"
+      },
+      {
+       "id": "d",
+       "text": "Nur den Neigungssensor abschalten, denn der Hund löst ihn aus",
+       "warum": "Bewegung im Innenraum erfasst die Innenraumüberwachung; der Neigungssensor meldet Anheben oder Abschleppen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "UN R116 erlaubt, Innenraum- oder Neigungssensor abzuschalten, aber nur durch eine eigene, bewusste Handlung jedes Mal vor dem Scharfschalten und nicht im scharfen Zustand. Bei Ford geht das über das Infotainment oder durch zweimaliges Drücken der Verriegelungstaste innerhalb von 2 s, bis zum nächsten Verriegeln; dauerhaft ist es nicht möglich. Ford nennt Personen oder Tiere im Innenraum ausdrücklich als Grund zum Abschalten und warnt, Tiere nie unbeaufsichtigt im Fahrzeug zu lassen, weil im geschlossenen Auto gefährliche Temperaturen entstehen können."
+    },
+    {
+     "id": "ek-ia-09",
+     "titel": "Batterietausch bei scharfer Alarmanlage",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei einem Fahrzeug mit werkseitiger Diebstahlwarnanlage soll die 12-V-Batterie getauscht werden. Das Fahrzeug steht verriegelt auf dem Hof; zusätzlich ist eine nachgerüstete Sirene mit eingebautem Pufferakku verbaut. Wie planst du den Arbeitsbeginn?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Verriegelt lassen und die Batterie zügig abklemmen, dann bleibt es still",
+       "warum": "Bei aktiver Anlage löst gerade das Abklemmen Alarm aus (Beispiel Ford), und die Pufferakku-Sirene arbeitet ohne Bordnetz weiter."
+      },
+      {
+       "id": "b",
+       "text": "Mit Schlüssel entriegeln, Pufferakku-Sirene nach Anleitung abschalten"
+      },
+      {
+       "id": "c",
+       "text": "Zuerst die Sicherung der Hupe ziehen, dann ist jeder Alarm stumm",
+       "warum": "Eine Sirene mit eigenem Akku alarmiert auch ohne Versorgung aus dem Bordnetz."
+      },
+      {
+       "id": "d",
+       "text": "Diagnosegerät anstecken und die Anlage über die Buchse abschalten",
+       "warum": "Bei Ford löst schon das Anstecken eines Geräts an die Diagnosebuchse bei aktiver Anlage Alarm aus."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Ford-Betriebsanleitung nennt als Alarmauslöser bei aktiver Anlage unter anderem das Abklemmen der 12-V-Batterie und ein Gerät an der Diagnosebuchse. Deshalb zuerst mit gültigem Schlüssel entriegeln, damit die Anlage entschärft ist. Eine Backup-Sirene alarmiert laut THITRONIK auch bei Ausfall oder Sabotage der Versorgung; ihre Notstromfunktion wird nach Herstelleranleitung abgeschaltet, bei THITRONIK über einen Schlüsselschalter. Danach Batterietausch nach Herstellervorgabe."
+    },
+    {
+     "id": "ek-ia-10",
+     "titel": "Zweiter Lautsprecher am selben Kanal",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde möchte an den Verstärkerkanal hinten links zusätzlich einen zweiten, gleichen Lautsprecher parallel anklemmen lassen. Beide haben 4 Ω (Beispielwerte). Was musst du vor der Zusage klären?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts, parallele Lautsprecher teilen sich die Leistung einfach auf",
+       "warum": "Parallel halbiert sich die Impedanz auf 2 Ω; der Verstärker muss mehr Strom und Leistung liefern."
+      },
+      {
+       "id": "b",
+       "text": "Ob der Kanal 2 Ω verträgt, weil parallel die Impedanz halbiert"
+      },
+      {
+       "id": "c",
+       "text": "Ob der Kanal 8 Ω verträgt, weil parallel die Impedanz verdoppelt",
+       "warum": "Verdoppeln würde sich die Impedanz bei Reihenschaltung, nicht bei Parallelschaltung."
+      },
+      {
+       "id": "d",
+       "text": "Nur die Leitungsfarben, die Polung ist bei zwei Lautsprechern egal",
+       "warum": "Gerade bei zwei Lautsprechern zählt die Polung, sonst löschen sich tiefe Töne teilweise aus."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Zwei gleiche 4-Ω-Lautsprecher parallel ergeben 4 Ω · 4 Ω / (4 Ω + 4 Ω) = 2 Ω. Bei gleicher Spannung fließt mehr Strom, und der Verstärker gibt mehr Leistung ab: Der TI TAS6424-Q1 liefert an 14,4 V zum Beispiel 45 W an 2 Ω statt 27 W an 4 Ω. Ob ein Kanal das darf, steht in den Angaben des Verstärker- bzw. Fahrzeugherstellers. Ist er nicht dafür ausgelegt, droht Überlastung; dann eigener Kanal oder Auftrag ablehnen. Polung beachten."
+    },
+    {
+     "id": "ek-ia-11",
+     "titel": "Störgeräusch mit Nachrüstverstärker",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Einbau eines Nachrüstverstärkers, der über eine abgeschirmte Audioleitung an der Headunit hängt, hört man bei laufendem Motor ein Störgeräusch in allen Lautsprechern. Ist die Audioleitung am Verstärker abgesteckt, ist es still. Was ist die naheliegende Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Masseschleife durch ungleiche Masse der Geräte"
+      },
+      {
+       "id": "b",
+       "text": "Alle Lautsprecher sind defekt, weil sie gleichzeitig stören",
+       "warum": "Ohne Audioleitung ist es still; die Lautsprecher geben nur wieder, was ankommt."
+      },
+      {
+       "id": "c",
+       "text": "Der Schirm muss an möglichst vielen Stellen an die Karosserie",
+       "warum": "Zusätzliche Masseverbindungen über den Schirm schaffen weitere Schleifen, statt sie zu vermeiden."
+      },
+      {
+       "id": "d",
+       "text": "Der Verstärker ist zu schwach und verzerrt schon im Leerlauf",
+       "warum": "Ein zu schwacher Verstärker verzerrt bei hoher Lautstärke; ohne Eingangssignal erzeugt er kein Störgeräusch."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "TI beschreibt die Masseschleife so: Verbindet eine Audioleitung zwei geerdete Geräte mit unterschiedlichem Massepotenzial, liegt die Differenz auf dem Schirm und ist vom Nutzsignal nicht zu unterscheiden. Im Fahrzeug entstehen solche Differenzen, wenn Ströme über Masseverbindungen mit Übergangswiderstand fließen (U = R · I). Prüfen: Massepunkte von Headunit und Verstärker, Spannungsfall auf der Masseleitung unter Last (siehe Labor Spannungsfall), Anschluss nach Einbauanleitung des Verstärkers."
+    },
+    {
+     "id": "ek-ia-12",
+     "titel": "Zwei Koaxstecker hinter dem Radio",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Hinter dem Radio stecken zwei Fakra-Koaxstecker mit verschiedener Gehäusefarbe, einer schwarz, einer blau. Ein Kollege will sie zum Test vertauschen. Was stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Farbe ist nur Zierde, beide Stecker passen in jede Buchse",
+       "warum": "Fakra-Stecker haben farbige und mechanische Codierungen, damit sie nur in die passende Buchse gehen."
+      },
+      {
+       "id": "b",
+       "text": "Farbe und Form codieren den Stecker; Zuordnung laut Schaltplan"
+      },
+      {
+       "id": "c",
+       "text": "Schwarz ist bei allen Herstellern immer die Navigationsantenne",
+       "warum": "Rosenberger nennt nur Codierung und Farbe (A schwarz); die Funktion legt der Fahrzeughersteller fest."
+      },
+      {
+       "id": "d",
+       "text": "Blau bedeutet Gleichstrom, schwarz bedeutet Hochfrequenz",
+       "warum": "Fakra ist ein Hochfrequenz-Koaxsystem; die Farbe kennzeichnet die Codierung, nicht die Stromart."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Rosenberger gibt es bei Fakra 13 mechanische und farbige Codierungen plus eine neutrale, z. B. A schwarz und C blau. Sie verhindern Fehlstecken. Welche Antenne oder Funktion an welcher Codierung hängt, steht im Schaltplan des Fahrzeugherstellers. Ein Stecker, der nur mit Gewalt in eine Buchse geht, gehört nicht dorthin."
+    },
+    {
+     "id": "ek-ia-13",
+     "titel": "Alarm hört von selbst auf",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde beschwert sich: Bei einem Einbruchsversuch hat seine werkseitige Alarmanlage nur etwa eine halbe Minute gehupt und dann aufgehört. Er hält das für einen Defekt. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Defekt: Die Hupe muss bis zum Entschärfen ununterbrochen tönen",
+       "warum": "UN R116 begrenzt das akustische Signal auf 25 bis 30 s je Auslösung."
+      },
+      {
+       "id": "b",
+       "text": "Vorgeschrieben: 25 bis 30 s, neuer Alarm erst bei neuem Eingriff"
+      },
+      {
+       "id": "c",
+       "text": "Die Batterie ist zu schwach, deshalb bricht der Alarm vorzeitig ab",
+       "warum": "Die Dauer entspricht genau der Vorgabe; ein Spannungsproblem ist daraus nicht abzuleiten."
+      },
+      {
+       "id": "d",
+       "text": "Die Hupe hat sich überhitzt und eine Schutzschaltung hat ausgelöst",
+       "warum": "Nach etwa einer halben Minute endet das Signal planmäßig; das ist keine Schutzabschaltung."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "UN R116 schreibt für das akustische Signal mindestens 25 s und höchstens 30 s vor. Es darf erst nach dem nächsten Eingriff am Fahrzeug erneut ertönen; über Zusatzsensoren wie die Innenraumüberwachung höchstens 10-mal je Scharfschaltung. Optische Signale (Blinker, Innenlicht) dürfen 25 s bis 5 min dauern. Dieselben Werte stehen in UN R163."
+    },
+    {
+     "id": "ek-ia-14",
+     "titel": "Zwei Lautsprecher parallel",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein 4-Ω-Lautsprecher und ein 8-Ω-Lautsprecher werden parallel an einen Verstärkerkanal angeschlossen. Rechne die Impedanzen vereinfacht wie ohmsche Widerstände. Wie groß ist die Gesamtimpedanz in Ω? Auf zwei Nachkommastellen runden.",
+     "einheit": "Ω",
+     "wert": 2.67,
+     "fehlbilder": [
+      {
+       "wert": 12,
+       "warum": "Addiert wie bei einer Reihenschaltung; parallel wird die Gesamtimpedanz kleiner als der kleinste Einzelwert."
+      },
+      {
+       "wert": 6,
+       "warum": "Mittelwert gebildet; das ist keine Rechenregel für Parallelschaltungen."
+      },
+      {
+       "wert": 0.38,
+       "warum": "Nur 1/4 + 1/8 = 0,375 gerechnet und vergessen, den Kehrwert zu bilden."
+      }
+     ],
+     "erklaerung": "Parallelschaltung: Z = Z1 · Z2 / (Z1 + Z2) = 4 Ω · 8 Ω / (4 Ω + 8 Ω) = 32 Ω² / 12 Ω = 2,67 Ω. Kontrolle über Leitwerte: 1/4 + 1/8 = 0,375 pro Ω, Kehrwert 2,67 Ω. Das Ergebnis liegt unter dem kleinsten Einzelwert – deshalb muss der Verstärker für diese Last ausgelegt sein."
+    },
+    {
+     "id": "ek-ia-15",
+     "titel": "Leistung am Lautsprecher",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: An einem 4-Ω-Lautsprecher misst du bei einem Sinuston eine Effektivspannung von 9 V. Rechne die Impedanz vereinfacht wie einen ohmschen Widerstand. Welche Leistung in W nimmt der Lautsprecher auf? Auf eine Nachkommastelle runden.",
+     "einheit": "W",
+     "wert": 20.3,
+     "fehlbilder": [
+      {
+       "wert": 2.3,
+       "warum": "Das ist der Strom I = U / Z in Ampere, nicht die Leistung."
+      },
+      {
+       "wert": 36,
+       "warum": "U · Z gerechnet; richtig ist P = U² / Z."
+      },
+      {
+       "wert": 81,
+       "warum": "Nur U² gebildet und vergessen, durch die Impedanz zu teilen."
+      }
+     ],
+     "erklaerung": "P = U² / Z = (9 V)² / 4 Ω = 81 V² / 4 Ω = 20,25 W, gerundet 20,3 W. Kontrolle: I = U / Z = 9 V / 4 Ω = 2,25 A; P = U · I = 9 V · 2,25 A = 20,25 W. An 2 Ω wäre die Leistung bei gleicher Spannung doppelt so groß."
+    },
+    {
+     "id": "ek-ia-16",
+     "titel": "Viertelwelle für Galileo",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Das Galileo-Signal E1 hat die Trägerfrequenz 1575,420 MHz, die Lichtgeschwindigkeit beträgt c = 299 792 458 m/s. Berechne die Viertelwellenlänge λ/4 in cm. Auf eine Nachkommastelle runden.",
+     "einheit": "cm",
+     "wert": 4.8,
+     "fehlbilder": [
+      {
+       "wert": 19.0,
+       "warum": "Das ist die ganze Wellenlänge λ, nicht λ/4."
+      },
+      {
+       "wert": 9.5,
+       "warum": "Durch 2 statt durch 4 geteilt (halbe Wellenlänge)."
+      },
+      {
+       "wert": 0.048,
+       "warum": "Ergebnis in Meter angegeben, gefragt sind Zentimeter."
+      }
+     ],
+     "erklaerung": "λ = c / f = 299 792 458 m/s / 1 575 420 000 Hz = 0,1903 m. λ/4 = 0,1903 m / 4 = 0,0476 m = 4,76 cm, gerundet 4,8 cm. Zum Vergleich: Bei 100 MHz (Rechenbeispiel im UKW-Bereich) ergibt sich λ/4 = 75 cm. Deshalb sind GNSS-Antennen viel kleiner als Rundfunkantennen; die tatsächliche Bauform legt der Hersteller fest."
     }
    ]
   }

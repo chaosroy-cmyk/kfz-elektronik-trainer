@@ -92,8 +92,8 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 | M1 ✅ | Service und Inspektion, Kostenvoranschlag, Fach- und Schadenskalkulation, Versicherung | Bereich 1, Modul 3 |
 | M2 ✅ | Fahrwerk: Bremsen, Lenkung und Geometrie, Reifen/Felgen/RDKS, § 57a | Bereiche 4 und 6 |
 | M3 ✅ | Antriebsstrang: Kupplung, Getriebe, Antriebswellen, Differenzial | Bereich 4 |
-| M4 ✅ | Motortechnik, Kraftstoffsysteme, Abgasnachbehandlung, Zündung, Einspritzung, E-Gas und Glühanlage, OBD (P10; offen: eigene Themen zu Luftmassen-, Saugrohrdruck- und Klopfsensor) | Bereiche 3, 5, 7 |
-| M5 ✅ | Komfortelektronik, Fahrerassistenz, eCall, Codierung, elektrische Parkbremse, Sitzheizung (P11; P12 offen: Infotainment, Innenraumüberwachung) | Bereich 7 |
+| M4 ✅ | Motortechnik, Kraftstoffsysteme, Abgasnachbehandlung, Zündung, Einspritzung, E-Gas und Glühanlage, Luftmassenmesser, Saugrohrdruck- und Klopfsensor, OBD (P10) | Bereiche 3, 5, 7 |
+| M5 ✅ | Komfortelektronik, Fahrerassistenz, eCall, Codierung, elektrische Parkbremse, Sitzheizung, Infotainment, Antennen, Lautsprecher, Alarmanlage mit Innenraumüberwachung (P11, P12) | Bereich 7 |
 | M6 ✅ | Karosserie, Werkstoffe und Verbindungstechnik, Verglasung, Umbauten und Typisierung | Bereich 2, Modul 1 B |
 | M7 ✅ | Arbeitssicherheit, Umweltschutz, Recht (ASchG, AWG, Altfahrzeuge, Klimagase) | Bereich 8 |
 | M8 ✅ | Fachgespräch-Trainer Modul 2 und Probeprüfungen Modul 3 mit den Zeiten der MPO | Module 2 und 3 |

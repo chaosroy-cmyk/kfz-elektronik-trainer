@@ -297,7 +297,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   BGBl. I Nr. 79/2026, Next Generation eCall nach VO (EU) 2024/1180, Euro 7).
 - **HV-Hinweis:** Wissensthemen, die HV-Systeme behandeln, tragen `"hv": true` und zeigen oben auf Themen- und Fallseite den
   Sicherheitshinweis; ein Test erzwingt das.
-- **Umfang:** 48 Themen, 480 Fälle, 812 Fachwerte mit Quelle.
+- **Umfang:** 50 Themen, 511 Fälle, 905 Fachwerte mit Quelle.
 
 | Bereich | Thema | Fälle | davon Rechnen | davon Reihenfolge |
 |---|---|---|---|---|
@@ -319,6 +319,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 3 Motortechnik und Kraftstoffsysteme | Manipulation an emissionsrelevanten Bauteilen: Recht und Folgen | 9 | 1 | 1 |
 | 3 Motortechnik und Kraftstoffsysteme | Gasantriebe (CNG, LPG) und Brennstoffzellenfahrzeuge (HV-Hinweis oben) | 9 | 2 | 1 |
 | 3 Motortechnik und Kraftstoffsysteme | E-Gas und Glühanlage | 13 | 2 | 1 |
+| 3 Motortechnik und Kraftstoffsysteme | Luftmassenmesser, Saugrohrdruck- und Klopfsensor | 15 | 3 | 1 |
 | 4 Antriebsstrang und Kraftübertragung | Kupplung, Zweimassenschwungrad und Doppelkupplung | 11 | 1 | 1 |
 | 4 Antriebsstrang und Kraftübertragung | Schalt- und Automatikgetriebe, Übersetzung und Getriebediagnose | 10 | 3 | 1 |
 | 4 Antriebsstrang und Kraftübertragung | Gelenkwellen, Antriebswellen, Ausgleichsgetriebe und Allrad | 9 | 1 | 1 |
@@ -344,6 +345,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 7 KFZ-Elektronik | Airbag, Gurtstraffer und Fahrerassistenzsysteme (ADAS) (HV-Hinweis oben) | 11 | 1 | 2 |
 | 7 KFZ-Elektronik | Komfortsysteme, Wegfahrsperre und eCall | 11 | 1 | 1 |
 | 7 KFZ-Elektronik | Elektrische Parkbremse und Sitzheizung | 14 | 2 | 1 |
+| 7 KFZ-Elektronik | Infotainment, Antennen, Lautsprecher und Innenraumüberwachung | 16 | 3 | 1 |
 | 8 Sicherheit, Gesundheit, Umwelt | Arbeitnehmerschutz im Betrieb: Pflichten, Evaluierung, Unterweisung | 9 | 1 | 1 |
 | 8 Sicherheit, Gesundheit, Umwelt | Arbeitsmittel und Arbeitsstoffe sicher einsetzen (HV-Hinweis oben) | 9 | 1 | 1 |
 | 8 Sicherheit, Gesundheit, Umwelt | Kältemittel, Klimaservice und Fahrzeuge mit Gas- oder HV-Antrieb (HV-Hinweis oben) | 9 | 1 | 1 |
@@ -396,7 +398,18 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - **Lücken aus P10 bis P12 geschlossen:** Thema „E-Gas und Glühanlage“ (Bereich 3, EGAS-Überwachungskonzept, BERU, Hella,
   Pierburg) und „Elektrische Parkbremse und Sitzheizung“ (Bereich 7, UN R13-H, TRW/ZF, Hella). Kupplung mit Rechenfall
   übertragbares Moment (TU Darmstadt). Noch offen laut [docs/LEHRPLAN.md](docs/LEHRPLAN.md): eigene Themen zu Luftmassen-,
-  Saugrohrdruck- und Klopfsensor, Infotainment/Antennen/Lautsprecher, Innenraumüberwachung.
+  Saugrohrdruck- und Klopfsensor, Infotainment/Antennen/Lautsprecher, Innenraumüberwachung (inzwischen erledigt, siehe unten).
+
+## Restlücken P10 und P12
+
+- **Luftmassenmesser, Saugrohrdruck- und Klopfsensor** (Bereich 3): Verfahren der Lasterfassung (α-n, p-n, Luftmassenmessung),
+  Heißfilm-Luftmassenmesser mit analogem, Frequenz- oder digitalem Ausgang, ratiometrischer Drucksensor (Kennlinie am Beispiel
+  NXP MPX4250A), Klopfsensor und Klopfregelung, Diagnose nach Hella und Pierburg. 15 Fälle, 3 Rechenfälle.
+- **Infotainment, Antennen, Lautsprecher und Innenraumüberwachung** (Bereich 7): Headunit und Verstärker, MOST-Ring mit
+  Ringbruchdiagnose, Antennenverstärker mit Versorgung über das Koaxialkabel, Diversity, Fakra-Codierung, Impedanz und
+  Leistung, Masseschleife, Diebstahlwarnanlage nach UN R116/R163 (Signaldauer, Abschalten der Innenraumüberwachung,
+  höchstens 10 Alarme je Scharfschaltung). 16 Fälle, 3 Rechenfälle.
+- Damit sind P10 bis P13 laut [docs/LEHRPLAN.md](docs/LEHRPLAN.md) abgeschlossen.
 
 ## Stand der Arbeitspakete
 
@@ -427,12 +440,15 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
       „Wo misst du als Nächstes?“
 - [x] **Paket P13** Hochvolt vertiefen (sechs Themen, Labore Vorladung und Ladesignal), E-Gas/Glühanlage,
       elektrische Parkbremse/Sitzheizung, Kupplungs-Rechenfall
-- [ ] **Restliche Lücken P10/P12** (Luftmassen-, Saugrohrdruck-, Klopfsensor; Infotainment; Innenraumüberwachung) und weiterer Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
+- [x] **Restlücken P10/P12** Luftmassenmesser, Saugrohrdruck- und Klopfsensor; Infotainment, Antennen, Lautsprecher, Innenraumüberwachung
+- [ ] **Weiterer Ausbau**, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
 
 ## Offene Punkte und Grenzen
 
 Seit Paket M8 steht in FACTS kein TODO-PRÜFEN mehr (ein Test erzwingt das). Bekannte Grenzen:
 - Reihenfolge der HV-Schütze und Vorladeschwellen: herstellerabhängig.
+- UN R116: Wortlaut bis Ergänzung 3 (2012), Kernanforderungen gegen UN R163 abgeglichen. Mindestbiegeradius von
+  Lichtwellenleitern und Fakra-Funktionszuordnung: herstellerabhängig.
 - Ladesignal: Toleranzfenster der Pegelauswertung stehen in IEC 61851-1 (kostenpflichtig, nicht eingesehen) und sind nicht
   nachgebildet; CP- und PP-Werte stammen aus Herstellerunterlagen (Status sekundär).
 - UN R13-H (elektrische Parkbremse): Wortlaut aus der australischen Übernahme ADR 31/03 (Status sekundär); EUR-Lex und UNECE

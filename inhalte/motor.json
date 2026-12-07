@@ -49,7 +49,24 @@
   "mtDngk": "NGK Spark Plug Europe, Blog „Winter glow plugs: what every diesel driver should know“ : https://ngkntk.com/newsroom/blog/emea/winter-glow-plugs-what-every-diesel-driver-should-know",
   "mtDngkPwm": "NGK Ignition Parts, Pressemitteilung 2026 zur Drucksensor-Glühkerze : https://www.ngkntk.com/newsroom/press-release/emea/2026/ngk-ignition-parts-launches-intelligent-sensor-technology-glow-plug/",
   "mtDika": "IKA Industrie- und Kraftfahrzeugausrüstung GmbH, Technik-Tipp 08 Glühanlage : https://www.ika-germany.de/wp-content/uploads/Tech-Tip-08-DE-Gluehzeitsteuerung-GEBE.pdf",
-  "mtDpatEff": "Europäische Patentanmeldung EP 2 302 200 A1, BorgWarner BERU Systems GmbH, Verfahren zum Betreiben einer Glühkerze bei laufendem Motor (2011) : https://data.epo.org/publication-server/rest/v1.2/patents/EP2302200NWA1/document.pdf"
+  "mtDpatEff": "Europäische Patentanmeldung EP 2 302 200 A1, BorgWarner BERU Systems GmbH, Verfahren zum Betreiben einer Glühkerze bei laufendem Motor (2011) : https://data.epo.org/publication-server/rest/v1.2/patents/EP2302200NWA1/document.pdf",
+  "mtEboschOm": "Konrad Reif (Hrsg.), Ottomotor-Management – Steuerung, Regelung und Überwachung, Bosch Fachinformation Automobil, 4. Aufl., Springer Vieweg (ISBN 978-3-8348-1416-6), Leseprobe Kapitel „Grundlagen des Ottomotors“ : https://content.e-bookshelf.de/media/reading/L-3940024-de9c224ba5.pdf",
+  "mtEkrafthand": "Gerald Schneehage, Motormanagement Sensoren – Aufbau, Funktion und Prüfung mit dem Oszilloskop, 6. Aufl., Krafthand Medien, Leseprobe (Kapitel 2 und 3.3) : https://krafthand-shop.de/wp-content/uploads/2023/04/Leseprobe_Motormanagement_Sensoren_Aufl_6.pdf",
+  "mtEhellaLmm": "HELLA, Technische Information Luftmassensensor, 29.08.2000 : https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_luftmassensensor1.pdf",
+  "mtEhellaKi": "HELLA, Kurz-Info Luftmassenmesser (J02168/08.23) : https://www.hella.com/partnerworld/assets/documents/2168_KI_Air_Mass_Sensor_HELLA_DE.pdf",
+  "mtEboschHfm": "Bosch Mobility, Produktseite Hot-film air-mass meter (englisch), abgerufen am 07.12.2026 : https://www.bosch-mobility.com/en/solutions/sensors/hotfilm-airflow-sensor/",
+  "mtEboschAm": "Bosch Automotive Aftermarket UK, Air Mass Meters – Overview, features and benefits (08/2017) : https://www.boschaftermarket.com/xrm/media/images/country_specific/gb/parts_1/parts_pdfs/air_mass_meters_2pp_aug_2017_lr.pdf",
+  "mtEpierburg79": "MS Motorservice (Pierburg), Service Information SI 0079 Air mass sensors – Troubleshooting, defects and testing (05/05, englisch; Kopie auf techtips.ie) : https://www.techtips.ie/Pierburg/testing-air-mass-sensors.pdf",
+  "mtEpierburg99": "MS Motorservice (Pierburg), Service Information SI 0099 „Air mass too high or too low“ (01/09, englisch; Kopie auf techtips.ie) : https://www.techtips.ie/Pierburg/air-mass-too-high-or-too-low-diagnostics.pdf",
+  "mtEpierburg105": "MS Motorservice (Pierburg), Service Information SI 0105 Luftmassensensor mit Frequenzausgang – Prüfung und Prüfwerte (03/10; TecDoc-Dokument, auf Händlerseite gehostet) : https://www.lott.de/media/documents/tecdoc_service_informationen/20326477_service_information_154579562639833.pdf",
+  "mtEhellaVwTdi": "HELLA, Blitz-Info VW TDI Motoren 66/81 kW – Luftmassenmesser, 10.09.2001 : https://www.hella.com/tibi/bi/de/electronics/bi_d_electronics_vw_tdi1.pdf",
+  "mtEhellaMap": "HELLA, Technical Information Manifold air pressure sensor (MAP), 12.04.2005 (englisch) : https://www.hella.com/tibi/ti/en/electronics/ti_en_electronics_map_sensor.pdf",
+  "mtEhellaMapIat": "HELLA TECH WORLD, Technische Information Saugrohrdrucksensor mit integriertem Ansauglufttemperatursensor : https://hella.com/techworld/de/ti/pdf/saugrohrdrucksensor-mit-integriertem-ansauglufttemperatursensor/saugrohrdrucksensor_mit_integriertem_ansauglufttemperatursensor.pdf",
+  "mtEboschMap": "Bosch Mobility, Produktseite Intake manifold and boost-pressure sensor (englisch), abgerufen am 07.12.2026 : https://www.bosch-mobility.com/en/solutions/sensors/intake-manifold-and-boost-pressure-sensor/",
+  "mtEmpx": "Freescale Semiconductor (heute NXP), Datenblatt MPX4250A/MPXA4250A Manifold Absolute Pressure Sensor, Rev 6, 12/2006 (Kopie bei Farnell) : https://www.farnell.com/datasheets/9703.pdf",
+  "mtEhellaKs": "HELLA TECH WORLD, Klopfsensor (Funktion, Symptome, Fehlersuche), abgerufen am 07.12.2026 : https://www.hella.com/techworld/de/technik/sensoren-und-aktuatoren/klopfsensor/",
+  "mtEboschKs": "Bosch Mobility, Produktdatenblatt Engine management – Knock sensor (2016, englisch) : https://www.bosch-mobility.com/media/global/solutions/commercial-vehicles/powertrain-solutions/natural-gas/knock-sensor/product_data_sheet_knock_sensor.pdf",
+  "mtEks4p": "Bosch Engineering (Bosch Motorsport), Datenblatt Knock Sensor KS4-P, 27.01.2026 : https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20Sheet_69010059_Knock_Sensor_KS4-P.pdf"
  },
  "werte": [
   {
@@ -1065,6 +1082,414 @@
    "q": "mtDboschGk",
    "zitat": "Hier ist in jedem Fall eine Widerstandsprüfung ratsam.",
    "n": "Weiter: „Damit die Glühkerze nicht abreißt und im Motor zu Schäden führt, sind immer die vom Hersteller vorgegebenen Losdrehmomentwerte zu beachten.“ und „Es empfiehlt sich, Glühkerzen im kompletten Satz zu tauschen.“"
+  },
+  {
+   "key": "mtEverfahren",
+   "t": "Drei Verfahren der Füllungserfassung beim Ottomotor (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "α-n: Kennfeld aus Drosselklappenwinkel und Drehzahl; p-n: Modell aus Saugrohrdruck, Drehzahl, Temperatur und weiteren Einflüssen; drittes Verfahren: HFM misst den ins Saugrohr einströmenden Luftmassenstrom",
+   "s": "belegt",
+   "q": "mtEboschOm",
+   "zitat": "Die auf diesem Prinzip arbeitenden Systeme heißen α-n-Systeme.",
+   "n": "Weiter: „Nach diesem Prinzip arbeitende Systeme werden p-n-Systeme genannt.“ und „Das dritte Verfahren besteht darin, dass ein Heißfilm-Luftmassenmesser (HFM) direkt den in das Saugrohr einströmenden Luftmassenstrom misst.“"
+  },
+  {
+   "key": "mtEstationaer",
+   "t": "HFM und Drosselklappenmodell nur stationär gültig (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Bei Lastwechseln ändert sich die Zylinderfüllung erst mit dem Saugrohrdruck; deshalb p-n-System oder zusätzliches Saugrohrmodell",
+   "s": "belegt",
+   "q": "mtEboschOm",
+   "zitat": "liefern diese beiden Systeme nur im stationären Motorbetrieb einen gültigen Wert für die Zylinderfüllung.",
+   "n": "Weiter: „Daher muss für die richtige Abbildung transienter Vorgänge entweder das p-n-System verwendet oder eine zusätzliche Modellierung des Speicherverhaltens im Saugrohr (Saugrohrmodell) erfolgen.“"
+  },
+  {
+   "key": "mtEkraftstoffLuft",
+   "t": "Kraftstoffmenge nach Luftmasse (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Beim Ottomotor wird die Kraftstoffmenge abhängig von der angesaugten Luftmasse eingestellt",
+   "s": "belegt",
+   "q": "mtEboschOm",
+   "zitat": "Beim Ottomotor wird die zugeführte Kraftstoffmenge in Abhängigkeit der angesaugten Luftmasse eingestellt."
+  },
+  {
+   "key": "mtEliefergrad",
+   "t": "Liefergrad (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Verhältnis der nach Einlass-Schließen im Zylinder verbliebenen Frischladung zur theoretisch maximal möglichen Ladung; mit Aufladung größer als eins möglich",
+   "s": "belegt",
+   "q": "mtEboschOm",
+   "zitat": "Der Liefergrad hingegen stellt das Verhältnis der im Zylinder tatsächlich verbliebenen Frischladung nach Einlass-Schließen zur theoretisch maximal möglichen",
+   "n": "Zitat endet im Original mit dem getrennten Wort La-dung (Seitenumbruch). Weiter: „Mit der Aufladung kann der Liefergrad, bezogen auf Normbedingungen, auf Werte größer als eins erhöht werden.“"
+  },
+  {
+   "key": "mtEarbeitsspiel",
+   "t": "Viertakt-Arbeitsspiel (Bosch)",
+   "v": 2,
+   "u": "Kurbelwellenumdrehungen je Arbeitsspiel",
+   "text": "Jeder Zylinder saugt einmal je zwei Kurbelwellenumdrehungen an",
+   "s": "belegt",
+   "q": "mtEboschOm",
+   "zitat": "Nach zwei Kurbelwellenumdrehungen beginnt ein neues Arbeitsspiel."
+  },
+  {
+   "key": "mtElambda",
+   "t": "Luftverhältnis λ (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "λ = angesaugte Luftmasse / für stöchiometrische Verbrennung erforderliche Luftmasse",
+   "s": "belegt",
+   "q": "mtEboschOm",
+   "zitat": "berechnet man das Luftverhältnis λ als Quotient aus der aktuellen pro Arbeitsspiel angesaugten Luftmasse",
+   "n": "Fortsetzung: „mL und der für eine stöchiometrische Verbrennung des Kraftstoffs erforderliche Luftmasse mLs“."
+  },
+  {
+   "key": "mtElastKh",
+   "t": "Lastsensoren im Vergleich (Krafthand)",
+   "v": null,
+   "u": null,
+   "text": "α-n: theoretische Luftmenge ohne Undichtigkeiten; Saugrohrdruckfühler: berücksichtigt Undichtigkeiten, weil sie den Saugrohrdruck ändern; Luftmassenmesser: genaueste Lasterfassung, berücksichtigt auch die Luftdichte",
+   "s": "belegt",
+   "q": "mtEkrafthand",
+   "zitat": "Dabei handelt es sich um eine theoretisch angesaugte Luftmenge, da Störeinflüsse wie Undichtigkeiten im Ansaugsystem oder Kompressionsverluste nicht berücksichtigt werden können.",
+   "n": "Zum Saugrohrdruckfühler: „unter Berücksichtigung von Undichtigkeiten im Ansaugsystem und Kompressionsverlusten, da dies auch zu Druckänderungen im Ansaugsystem führen würde.“ Zum Luftmassenmesser: „Dabei handelt es sich um die genauste Ermittlung der Motorlast.“"
+  },
+  {
+   "key": "mtEfalschluftKh",
+   "t": "Falschluft beim Luftmassenmesser-System (Krafthand)",
+   "v": null,
+   "u": null,
+   "text": "Falschluft kann über eine Plausibilitätsprüfung mit dem α-n-Ersatzwert erkannt werden",
+   "s": "belegt",
+   "q": "mtEkrafthand",
+   "zitat": "Störeinflüsse wie Falschluft und Kompressionsverluste könnten bei zu hohen Abweichungen über eine Plausibilitätsprüfung mittels der α/n-Steuerung erkannt werden."
+  },
+  {
+   "key": "mtEmapKh",
+   "t": "Saugrohrdruckfühler als Alternative (Krafthand)",
+   "v": null,
+   "u": null,
+   "text": "kostengünstige Alternative zum Luftmassenmesser; Siliziummembran mit Dehnwiderständen; Signal analog oder digital",
+   "s": "belegt",
+   "q": "mtEkrafthand",
+   "zitat": "Von vielen Herstellern wird als kostengünstige Alternative zum Luftmassenmesser der Saugrohrdruckfühler zur Lasterfassung eingesetzt.",
+   "n": "Weiter: „in Form eines analogen oder digitalen Spannungssignals an das Motorsteuergerät weitergeleitet.“"
+  },
+  {
+   "key": "mtEatm",
+   "t": "Mittlerer Luftdruck auf Meereshöhe (Krafthand)",
+   "v": 101.325,
+   "u": "kPa",
+   "text": "101,325 kPa = 1013,25 hPa (Mittelwert auf Meereshöhe; nimmt mit der Höhe ab)",
+   "s": "belegt",
+   "q": "mtEkrafthand",
+   "zitat": "Der mittlere Luftdruck der Atmosphäre auf Meereshöhe beträgt 101.325 Pa",
+   "n": "Dass der Luftdruck mit der Höhe sinkt, ist physikalisches Grundwissen; der konkrete Umgebungsdruck am Ort wird gemessen."
+  },
+  {
+   "key": "mtEhfmPrinzip",
+   "t": "Messprinzip Heißfilm-Luftmassensensor (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Zwei Metallfilmwiderstände auf einer Glasmembran: RT misst die Lufttemperatur, RS wird vom Luftstrom gekühlt; der Heizstrom, der den Temperaturunterschied konstant hält, ist die Messgröße; Einbau zwischen Luftfiltergehäuse und Ansaugkrümmer",
+   "s": "belegt",
+   "q": "mtEhellaLmm",
+   "zitat": "Dieser Heizstrom dient als Meßgröße für die jeweilige Luftmasse die vom Motor angesaugt wird.",
+   "n": "Einbau: „Er wird in das Ansaugrohr zwischen dem Luftfiltergehäuse und dem Ansaugkrümmer montiert.“"
+  },
+  {
+   "key": "mtEhellaPruef",
+   "t": "Prüfschritte und allgemeine Prüfwerte Luftmassensensor (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Versorgung bei Zündung ein 7,5 bis 14 V; Ausgangsspannung bei laufendem Motor 0 bis 5 V; Leitungen Steuergerät–Sensor ca. 0 Ohm; Schaltplan nötig",
+   "s": "belegt",
+   "q": "mtEhellaLmm",
+   "zitat": "Sollwert: 7,5 ...14 V",
+   "n": "Ausgang: „Sollwert: 0... 5 V“; Leitungen: „Sollwert: ca. 0 Ohm“. Allgemeine Hella-Angabe für analoge Sensoren; Sollwerte eines Fahrzeugs nach Herstellervorgabe."
+  },
+  {
+   "key": "mtEhellaLmmAusfall",
+   "t": "Luftmassensensor: Ausfallfolgen und Ursachen (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Motorstillstand oder Notlauf, Motorkontrollleuchte; Ursachen: Kontaktfehler, beschädigte Messelemente, mechanische Schäden, Drift",
+   "s": "belegt",
+   "q": "mtEhellaLmm",
+   "zitat": "Drift der Meßelemente (Verlassen des Meßrahmens)"
+  },
+  {
+   "key": "mtEsignalart",
+   "t": "Ausgangssignal Heißfilm-Luftmassenmesser (Hella)",
+   "v": null,
+   "u": null,
+   "text": "analog oder digital, je nach Ausführung",
+   "s": "belegt",
+   "q": "mtEhellaKi",
+   "zitat": "Heißfilm – Ausgangssignal je nach Ausführung analog oder digital",
+   "n": "Hella nennt dort auch: Wechsel des Luftfilters in festgelegten Intervallen verlängert die Lebensdauer des Luftmassensensors."
+  },
+  {
+   "key": "mtEboschHfm",
+   "t": "Heißfilm-Luftmassenmesser: Prinzip und Schnittstellen (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Beheizte Sensormembran mit zwei Messfeldern; Elektronik berechnet die Luftmasse aus dem Temperaturunterschied; Schnittstellen SENT, FAS, LIN; Versorgung 5 V oder 12 V; optional Feuchte-, Druck- und Temperaturmessung",
+   "s": "belegt",
+   "q": "mtEboschHfm",
+   "zitat": "If a stronger air current passes over the membrane, the temperature difference between the measurement fields increases.",
+   "n": "Technische Daten auf der Seite: „SENT, FAS, LIN“ (Interfaces), „5 V, 12 V“ (Power supply)."
+  },
+  {
+   "key": "mtEkalib",
+   "t": "Luftmassenmesser als kalibrierte Einheit (Bosch Aftermarket)",
+   "v": null,
+   "u": null,
+   "text": "Sensorelement und Gehäuse werden als Einheit kalibriert; wird das Element ausgebaut oder verändert, ist die Kalibrierung beeinträchtigt",
+   "s": "belegt",
+   "q": "mtEboschAm",
+   "zitat": "Once the element is removed or altered calibration is compromised"
+  },
+  {
+   "key": "mtEuebertemp",
+   "t": "Übertemperatur des Heißfilms (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "ca. 120 bis 180 °C über Ansauglufttemperatur, je nach Fahrzeughersteller; berücksichtigt die Dichte der Luft; neuere Sensoren mit zwei Messbrücken erkennen Pulsationen und Rückströmung",
+   "s": "belegt",
+   "q": "mtEpierburg79",
+   "zitat": "The heat-film sensor is heated to a temperature of approx. 120°C - 180°C above induction temperature",
+   "n": "Weiter: „This method takes into account the density of the air passing by. Newer models with 2 seperate measuring bridges are also able to recognize pulsations and back-flow.“"
+  },
+  {
+   "key": "mtEschaden",
+   "t": "Schadensursachen am Luftmassenmesser (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "Schmutzpartikel durch poröses Ansaugrohr, Ölnebel aus der Kurbelgehäuseentlüftung, unsauberer Luftfilterwechsel oder minderwertige Filter, Spritzwasser, Öl aus geölten Sportluftfiltern",
+   "s": "belegt",
+   "q": "mtEpierburg79",
+   "zitat": "Excessive oil spray from the crankcase ventilator can lead to fouling-up of the sensor."
+  },
+  {
+   "key": "mtEfremd",
+   "t": "Andere Ursachen für ein falsches Luftmassensignal (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "defektes AGR-Ventil, defektes Tankentlüftungsventil, undichter (poröser) Ansaugtrakt, verstopfter Luftfilter",
+   "s": "belegt",
+   "q": "mtEpierburg79",
+   "zitat": "Other sources can also cause an intact air mass sensor to deliver a false signal:",
+   "n": "Aufzählung im Original (je eine Zeile): defective exhaust-gas recirculation valves / defective fuel tank ventilation valves / porosity of induction tract / clogged air filters."
+  },
+  {
+   "key": "mtEobd",
+   "t": "OBD erkennt den Fehler, nicht unbedingt die Ursache (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "Fehlercodes P0100 bis P0104 für den Luftmassenmesser; Gemischfehler P0171/P0172 können auch auf ihn hinweisen; vor dem Tausch den eingebauten Sensor prüfen",
+   "s": "belegt",
+   "q": "mtEpierburg79",
+   "zitat": "The OBD will recognise a defective part or defective function, but will not necessarily recognise the actual cause of malfunction or error.",
+   "n": "Weiter: „Before installing a new air mass sensor, testing of the already installed air mass sensor should have priority.“"
+  },
+  {
+   "key": "mtEanalogNull",
+   "t": "Beispiel analoger Pierburg-Luftmassensensor: Nullpunkt",
+   "v": null,
+   "u": null,
+   "text": "1,00 ± 0,02 V ohne Luftstrom (nur für die dort genannten Pierburg-Teile); bei Anblasen muss die Spannung steigen",
+   "s": "herstellerabhaengig",
+   "q": "mtEpierburg79",
+   "zitat": "If the output voltage is 1.00 +/- 0.02 Volt when air current is zero",
+   "n": "Gilt nur für die in SI 0079 genannten Sensoren; andere Sensoren nach Herstellervorgabe."
+  },
+  {
+   "key": "mtEagr",
+   "t": "AGR-Ventil als Ursache für „Luftmasse zu hoch/zu niedrig“ (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "AGR-Ventil hängt offen: weniger Frischluft, LMM misst weniger als berechnet; AGR-Ventil bleibt zu: LMM misst mehr als berechnet",
+   "s": "belegt",
+   "q": "mtEpierburg99",
+   "zitat": "The air mass sensor measures less air than calculated by the engine control unit",
+   "n": "Überschrift der SI: „Frequently this fault is not due to the air mass sensor“. Fehlercodes: „P0102 air mass too low“, „P0103 air mass too high“."
+  },
+  {
+   "key": "mtEfreq",
+   "t": "Luftmassensensor mit Frequenzausgang (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "Luftmassenstrom als frequenzmoduliertes Rechtecksignal; Prüfung mit Oszilloskop oder Multimeter mit Frequenzmessbereich; integrierter Temperaturfühler für die Ansauglufttemperatur",
+   "s": "belegt",
+   "q": "mtEpierburg105",
+   "zitat": "frequenzmoduliertes Rechtecksignal",
+   "n": "Satz: „Bei diesem Luftmassensensor wird der gemessene Luftmassenstrom als frequenzmoduliertes Rechtecksignal ausgegeben.“"
+  },
+  {
+   "key": "mtEfreqNull",
+   "t": "Prüfung bei stehendem Motor und Gasstoß (Pierburg SI 0105)",
+   "v": null,
+   "u": null,
+   "text": "Zündung ein, Motor aus: 5000 ± 10 Hz; beim Gasstoß muss die Frequenz bei diesem Sensor sinken",
+   "s": "herstellerabhaengig",
+   "q": "mtEpierburg105",
+   "zitat": "dient der Messwert bei stehendem Motor, d.h. Luftmasse = 0, als Hilfsgröße.",
+   "n": "Gilt für Pierburg 7.28342.06.0 (1,6-l-Diesel Citroen/Ford/Peugeot): „Sollwert: 5000 ±10 Hz“, „Die Frequenz muss nun sinken“. Davor: „Da in der Werkstatt keine Methode zur Verfügung steht, die tatsächlich durchgesetzte Luftmasse als Referenz zu bestimmen“."
+  },
+  {
+   "key": "mtEvwTdi",
+   "t": "Luftmasse im Messwertblock nur unter Last prüfen (Hella, VW TDI)",
+   "v": null,
+   "u": null,
+   "text": "Messwertblock auch ohne gespeicherten Fehler; im 3. Gang von 1500 auf 3000 1/min mit Vollgas beschleunigen, bei 3000 1/min ablesen; vorher Luftfilter und Ansaugschlauch auf Verschmutzung prüfen",
+   "s": "herstellerabhaengig",
+   "q": "mtEhellaVwTdi",
+   "zitat": "Diese Messung muss unbedingt unter Last des Motors ausgeführt werden, da die Werte im Leerlauf oder bei der freien Beschleunigung nicht Aussage kräftig sind.",
+   "n": "Ablauf und Sollwerte gelten für VW TDI 66/81 kW; andere Fahrzeuge nach Herstellervorgabe. „Dazu das Fahrzeug im 3. Gang von 1500 1/min auf 3000 1/min mit Vollgas beschleunigen.“"
+  },
+  {
+   "key": "mtEmapPrinzip",
+   "t": "Aufbau MAP-Sensor (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Membran mit Referenzdruckkammer, vier Dehnwiderstände in Brückenschaltung: zwei Messwiderstände in der Membranmitte, zwei Referenzwiderstände außen zur Temperaturkompensation; Auswerteelektronik im Gehäuse",
+   "s": "belegt",
+   "q": "mtEhellaMap",
+   "zitat": "carrying four bridge-connected strain resistors"
+  },
+  {
+   "key": "mtEmapFehler",
+   "t": "MAP-Sensor: Ausfallfolgen, Ursachen, Prüfung (Hella)",
+   "v": null,
+   "u": null,
+   "text": "starker Leistungsverlust, Aussetzer beim Beschleunigen, instabiler Leerlauf, Motorkontrollleuchte; Ursachen: beschädigte Messelemente, interne Kurzschlüsse, Versorgung/Masse, verstopfter Unterdruckanschluss oder beschädigter Schlauch; Prüfung: Sichtprüfung, Fehlerspeicher, Soll-Ist-Vergleich, Versorgung und Masse",
+   "s": "belegt",
+   "q": "mtEhellaMap",
+   "zitat": "Vacuum connector clogged up; vacuum pipe ripped or damaged.",
+   "n": "Prüfung: „check the error memory and perform a comparison of target and actual values (if possible).“"
+  },
+  {
+   "key": "mtEmapRuhe",
+   "t": "MAP-Sensor in Ruhe und 5-V-Bezugsspannung (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Bei stehendem Motor entspricht das Signal dem Außenluftdruck; Bezugsspannung 5 V; Ausgangsspannung proportional zur Widerstandsänderung; oft integrierter NTC für die Ansauglufttemperatur",
+   "s": "belegt",
+   "q": "mtEhellaMapIat",
+   "zitat": "Im Ruhezustand biegt sich die Membran entsprechend dem Außenluftdruck.",
+   "n": "Weiter: „Da die Bezugsspannung absolut konstant (5V) ist, ändert sich die Ausgangsspannung proportional zur Widerstandsänderung.“"
+  },
+  {
+   "key": "mtEboschMap",
+   "t": "Saugrohr- und Ladedrucksensor (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Siliziummembran verformt sich und ändert piezoresistive Widerstände; Gel schützt vor Ablagerungen; Druck und Temperatur über SENT auf einer Leitung oder über zwei Analogleitungen; Ladedrucksensor sitzt zwischen Turbolader und Motor und misst den Absolutdruck",
+   "s": "belegt",
+   "q": "mtEboschMap",
+   "zitat": "changes the value of the pressure-sensitive (piezo-resistive) resistors",
+   "n": "„The boost pressure sensor with temperature sensor is installed in the air inlet pipe (\"inlet manifold\") between the turbocharger and engine, and measures the absolute pressure.“"
+  },
+  {
+   "key": "mtEmpxKenn",
+   "t": "Kennlinie MPX4250A (Beispiel eines Datenblatts)",
+   "v": null,
+   "u": null,
+   "text": "U_aus = U_V · (0,004 · p − 0,04), p in kPa; U_V = 5,1 V (4,85 bis 5,35 V); Messbereich 20 bis 250 kPa absolut; Empfindlichkeit 20 mV/kPa; Ausgang ratiometrisch zur Versorgung",
+   "s": "herstellerabhaengig",
+   "q": "mtEmpx",
+   "zitat": "VOUT = VS (P × 0.004 - 0.04)",
+   "n": "Gilt nur für dieses Bauteil. „Device is ratiometric within this specified excitation range.“ Versorgung: „VS 4.85 5.1 5.35 VDC“; Empfindlichkeit: „Sensitivity ∆V/∆Ρ — 20 — mV/kPa“."
+  },
+  {
+   "key": "mtEmpxAnw",
+   "t": "MPX4250A: piezoresistiver MAP-Sensor, auch für Ladedruck (Datenblatt)",
+   "v": null,
+   "u": null,
+   "text": "piezoresistiver Silizium-Drucksensor für den Saugrohr-Absolutdruck; typische Anwendung auch Turbo-Ladedruck",
+   "s": "belegt",
+   "q": "mtEmpx",
+   "zitat": "Specifically Designed for Intake Manifold Absolute Pressure Sensing in Engine Control Systems",
+   "n": "„The MPX4250A/MPXA4250A series piezoresistive transducer“; Anwendung: „Turbo Boost Engine Control“."
+  },
+  {
+   "key": "mtEksFunktion",
+   "t": "Klopfsensor: Funktion und Klopfregelung (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Körperschall des Motorblocks wird in Spannung gewandelt, im Steuergerät gefiltert, dem Zylinder zugeordnet; bei Klopfen wird die Zündung dieses Zylinders nach spät verstellt",
+   "s": "belegt",
+   "q": "mtEhellaKs",
+   "zitat": "Das Klopfsignal wird dem jeweiligen Zylinder zugeordnet.",
+   "n": "Weiter: „Beim Auftreten von Klopfen wird das Zündsignal für den jeweiligen Zylinder so weit in Richtung „spät“ verstellt, bis keine klopfende Verbrennung mehr auftritt.“"
+  },
+  {
+   "key": "mtEksAusfall",
+   "t": "Klopfsensor: Symptome und Ausfallursachen (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Motorkontrollleuchte, Fehlercode, geringere Leistung, höherer Verbrauch; Ursachen: innere Kurzschlüsse, Leitungsunterbrechung, Leitungskurzschluss, mechanische Beschädigung, fehlerhafte Befestigung, Korrosion",
+   "s": "belegt",
+   "q": "mtEhellaKs",
+   "zitat": "Fehlerhafte Befestigung"
+  },
+  {
+   "key": "mtEksPruef",
+   "t": "Klopfsensor: Leitungsprüfung (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Durchgang Sensorstecker–abgezogener Steuergerätestecker unter 1 Ohm; jede Leitung gegen Masse mindestens 30 MOhm; ein Pin kann als Abschirmung Durchgang zur Masse haben",
+   "s": "belegt",
+   "q": "mtEhellaKs",
+   "zitat": "Sollwert: mindestens 30MOhm.",
+   "n": "Durchgang: „Sollwert: <1Ohm“. Abschirmung: „Ein Anschlusspin kann als Abschirmung dienen und somit einen Durchgang zur Masse aufweisen.“"
+  },
+  {
+   "key": "mtEksOszi",
+   "t": "Klopfsensor: Prüfung mit dem Oszilloskop (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Warmer Motor, Messung zwischen Steuergerätepin und Masse, Drosselklappe kurz aufstoßen; bei unklarem Signal leicht neben dem Sensor gegen den Block klopfen; keine Reaktion: Sensor oder Schaltkreis fehlerhaft",
+   "s": "belegt",
+   "q": "mtEhellaKs",
+   "zitat": "Das Oszillogramm muss ein Signal mit beträchtlicher Amplitudenvergrößerung ergeben."
+  },
+  {
+   "key": "mtEksMontage",
+   "t": "Klopfsensor: Montagehinweis (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Anzugsdrehmoment nach Herstellervorgabe; keine Federringe oder Unterlegscheiben",
+   "s": "belegt",
+   "q": "mtEhellaKs",
+   "zitat": "Anzugsdrehmoment bei der Montage beachten. Keine Federringe oder Unterlegscheiben verwenden."
+  },
+  {
+   "key": "mtEboschKs",
+   "t": "Klopfen und Klopfsensor (Bosch-Datenblatt)",
+   "v": null,
+   "u": null,
+   "text": "Klopfen = vorzeitige Selbstzündung des Gemisches; Dauerklopfen schädigt vor allem Zylinderkopfdichtung und Zylinderkopf; Spätverstellung senkt die Klopfgefahr; Zündung so früh wie möglich für hohe Energieausbeute; piezoelektrisches Messelement (ringförmige Piezokeramik), Klopfen an höheren Schallfrequenzen erkennbar",
+   "s": "belegt",
+   "q": "mtEboschKs",
+   "zitat": "Sustained knocking combustion causes damage primarily to the cylinder head gasket and cylinder head.",
+   "n": "Weitere Sätze: „The risk of knocking can be reduced by moving the ignition point toward “late”.“, „Knocking is discernible by its higher sound frequencies.“"
+  },
+  {
+   "key": "mtEks4p",
+   "t": "Klopfsensor KS4-P: Prinzip und Einbau (Beispiel eines Datenblatts)",
+   "v": null,
+   "u": null,
+   "text": "Seismische Masse drückt durch ihre Trägheit auf die Piezokeramik, die Kraft wird in Spannung gewandelt; Frequenzbereich 3 bis 25 kHz; Anschlüsse Sig+ und Sig−; Sensor muss direkt auf der Messing-Druckhülse aufliegen; Anlagefläche sauber und plan; Anzugsmoment im Datenblatt 20 ± 5 Nm",
+   "s": "herstellerabhaengig",
+   "q": "mtEks4p",
+   "zitat": "To ensure low-resonance coupling of the sensor to the measurement location, the contact surface must be clean and properly machined to provide a secure flush mounting.",
+   "n": "Werte gelten nur für dieses Motorsport-Bauteil; am Fahrzeug gilt das Anzugsmoment nach Herstellervorgabe. „Installation torque 20±5 Nm“, „Range of frequency 3 to 25 kHz“, „The sensor must rest directly on the brass compression sleeve during operation.“"
   }
  ],
  "themen": [
@@ -3089,6 +3514,467 @@
      ],
      "loesung": "c",
      "erklaerung": "IKA weist darauf hin, dass bei Glühzeitsteuergeräten die Ausfallursache festgestellt werden muss. Häufig ist der fahrzeugseitige Stecker der Hauptversorgung porös und verformt; die kleine Kontaktfläche bildet einen Übergangswiderstand, der hohe Temperaturen erzeugt – das Steuergerät schmort, es besteht Brandgefahr. Deshalb beim Tausch Stecker bzw. Leitung erneuern."
+    }
+   ]
+  },
+  {
+   "id": "mt-motorsensoren",
+   "titel": "Luftmassenmesser, Saugrohrdruck- und Klopfsensor",
+   "gebiet": "Motor",
+   "quellen": [
+    "mtEboschOm",
+    "mtEkrafthand",
+    "mtEhellaLmm",
+    "mtEhellaKi",
+    "mtEboschHfm",
+    "mtEboschAm",
+    "mtEpierburg79",
+    "mtEpierburg99",
+    "mtEpierburg105",
+    "mtEhellaVwTdi",
+    "mtEhellaMap",
+    "mtEhellaMapIat",
+    "mtEboschMap",
+    "mtEmpx",
+    "mtEhellaKs",
+    "mtEboschKs",
+    "mtEks4p"
+   ],
+   "funktion": "<p>Das Motorsteuergerät muss wissen, wie viel Luft im Zylinder ist (die <b>Füllung</b>). Danach richten sich Einspritzmenge und Zündwinkel: Beim Ottomotor wird die Kraftstoffmenge abhängig von der angesaugten Luftmasse eingestellt (Bosch). Für diese <b>Lasterfassung</b> beschreibt Bosch drei Verfahren:</p><table class='tab'><thead><tr><th>Verfahren</th><th>Grundlage</th><th>Grenze</th></tr></thead><tbody><tr><td><b>α-n</b></td><td>Kennfeld aus Drosselklappenwinkel α und Drehzahl n</td><td>nur eine theoretische Luftmenge: Undichtigkeiten und Kompressionsverluste bleiben unberücksichtigt (Krafthand)</td></tr><tr><td><b>p-n</b></td><td>Saugrohrdruck p, Drehzahl n, Temperatur und ein Motormodell</td><td>bei variablem Ventiltrieb aufwendige Modelle nötig</td></tr><tr><td><b>Luftmassenmessung</b></td><td>Heißfilm-Luftmassenmesser (HFM) misst die ins Saugrohr strömende Luftmasse</td><td>gleich der Zylinderfüllung nur im stationären Betrieb</td></tr></tbody></table><p>Warum diese Grenze? Der HFM misst, was <i>in</i> das Saugrohr strömt. Öffnet die Drosselklappe plötzlich, füllt sich zuerst das Saugrohr; die Zylinderfüllung ändert sich erst, wenn der Saugrohrdruck gestiegen ist. Für Lastwechsel braucht das Steuergerät deshalb das p-n-Verfahren oder ein zusätzliches <b>Saugrohrmodell</b> (Bosch). Laut Krafthand ist der Saugrohrdrucksensor eine kostengünstige Alternative, der Luftmassenmesser die genaueste Lasterfassung, weil er auch die Luftdichte erfasst.</p><h3>Füllung und Luftmasse</h3><p>Der <b>Liefergrad</b> ist das Verhältnis der Frischladung, die nach „Einlass schließt“ im Zylinder bleibt, zur theoretisch möglichen Ladung; mit Aufladung kann er größer als eins werden (Bosch). Ein Viertakt-Arbeitsspiel dauert zwei Kurbelwellenumdrehungen, jeder Zylinder saugt also bei jeder zweiten Umdrehung an. Vereinfacht gilt: Luftmassenstrom = Hubraum · Luftdichte · Liefergrad · Drehzahl / 2. Das Luftverhältnis <b>λ</b> ist die angesaugte Luftmasse geteilt durch die für eine vollständige (stöchiometrische) Verbrennung nötige Luftmasse (Bosch).</p><h3>Klopfen und Klopfregelung</h3><p><b>Klopfen</b> ist eine vorzeitige Selbstzündung des Gemisches; anhaltendes Klopfen schädigt laut Bosch vor allem Zylinderkopfdichtung und Zylinderkopf. Für hohe Energieausbeute soll so früh wie möglich gezündet werden, die Spätverstellung senkt die Klopfgefahr. Der <b>Klopfsensor</b> „hört“ den Körperschall des Motorblocks ab. Das Steuergerät filtert das Signal, ordnet es dem Zylinder zu und verstellt bei Klopfen dessen Zündung so weit nach „spät“, bis die Verbrennung nicht mehr klopft (Hella). Zündwinkel und Zündung: siehe Thema „Zündanlage, Zündkerze und Zündoszillogramm“.</p>",
+   "aufbau": "<h3>Heißfilm-Luftmassenmesser</h3><p>Er sitzt im Ansaugrohr zwischen Luftfiltergehäuse und Ansaugkrümmer (Hella). Auf einer dünnen Membran liegen zwei temperaturabhängige Widerstände: Einer misst die Lufttemperatur, der zweite wird beheizt und von der vorbeiströmenden Luft gekühlt. Die Elektronik regelt den Heizstrom so, dass der Temperaturunterschied gleich bleibt; dieser Heizstrom ist das Maß für die Luftmasse (Hella). Pierburg nennt eine Übertemperatur von ca. 120 bis 180 °C über der Ansauglufttemperatur, je nach Fahrzeughersteller. Weil die Kühlwirkung von der Dichte der Luft abhängt, misst der Sensor Masse, nicht Volumen. Neuere Sensoren mit zwei Messbrücken erkennen auch Pulsationen und <b>Rückströmung</b> (Pierburg).</p><table class='tab'><thead><tr><th>Ausgangssignal</th><th>Prüfung</th></tr></thead><tbody><tr><td>analoge Spannung (allgemeine Hella-Angabe: 0 bis 5 V bei laufendem Motor)</td><td>Multimeter oder Oszilloskop</td></tr><tr><td>frequenzmoduliertes Rechtecksignal (Pierburg)</td><td>Oszilloskop oder Multimeter mit Frequenzmessbereich</td></tr><tr><td>digitales Protokoll; Bosch nennt SENT, FAS und LIN</td><td>Messwertblock bzw. Prüfanleitung des Herstellers</td></tr></tbody></table><p>Viele Luftmassenmesser haben einen integrierten Fühler für die <b>Ansauglufttemperatur</b>, der als Widerstand gemessen wird (Pierburg); Prüfung wie beim NTC, siehe Thema „Sensoren: NTC, Hall, induktiv, Lambdasonde“. Bosch kalibriert Sensorelement und Gehäuse als Einheit; wird das Element ausgebaut oder verändert, leidet die Kalibrierung.</p><h3>Saugrohr- und Ladedrucksensor</h3><p>Der Saugrohrdrucksensor (<b>MAP</b>, manifold absolute pressure) misst den Absolutdruck hinter der Drosselklappe. Eine Siliziummembran verformt sich unter Druck und ändert den Wert <b>piezoresistiver</b> Widerstände, deren Widerstand sich bei Dehnung ändert (Bosch). Hella beschreibt vier Dehnwiderstände in Brückenschaltung: zwei messen in der Membranmitte, zwei außen gleichen die Temperatur aus. Bei Motoren mit Abgasturbolader sitzt ein gleichartiger <b>Ladedrucksensor</b> zwischen Turbolader und Motor (Bosch). Bezugsspannung 5 V, Signal analog oder über SENT; je nach System ist ein NTC für die Lufttemperatur integriert (Hella, Bosch).</p><p>Kennlinie am Beispiel des Datenblatts MPX4250A: U_aus = U_V · (0,004 · p − 0,04), p in kPa absolut, Messbereich 20 bis 250 kPa, U_V = 5,1 V. Der Ausgang ist <b>ratiometrisch</b>: Er ändert sich im Verhältnis zur Versorgungsspannung. Andere Sensoren: Kennlinie nach Herstellervorgabe.</p><h3>Klopfsensor</h3><p>Ein piezoelektrischer <b>Körperschallsensor</b>: Eine seismische Masse drückt durch ihre Trägheit auf eine ringförmige Piezokeramik, die daraus eine Spannung erzeugt (Bosch). Er wird direkt ans Kurbelgehäuse geschraubt und muss plan auf einer sauberen Fläche aufliegen, damit der Körperschall gut übertragen wird. Das Datenblatt des Bosch KS4-P nennt als Beispiel 3 bis 25 kHz Frequenzbereich und zwei Signalanschlüsse; am Fahrzeug gilt das Anzugsmoment nach Herstellervorgabe.</p>",
+   "fehler": "<dl><dt>Leistungsmangel, Notlauf, Fehler „Luftmasse zu niedrig/zu hoch“</dt><dd>Nicht sofort den Luftmassenmesser tauschen. Laut Pierburg liefert auch ein intakter Sensor ein falsches Signal bei defektem AGR-Ventil, defektem Tankentlüftungsventil, undichtem Ansaugtrakt oder verstopftem Luftfilter. Hängt das AGR-Ventil offen, misst der Sensor weniger Luft, als das Steuergerät berechnet. Die OBD erkennt den Fehler, aber nicht unbedingt seine Ursache.</dd><dt>Unruhiger Leerlauf, Gemisch zu mager, starke Gemischkorrektur</dt><dd><b>Falschluft hinter dem Luftmassenmesser</b> (z. B. poröser oder rissiger Ansaugtrakt hinter dem Sensor): Diese Luft wird nicht gemessen, das Steuergerät spritzt zu wenig ein, die Lambdaregelung korrigiert in Richtung fett. Im Leerlauf ist der Anteil der Falschluft an der Gesamtluft am größten. Steuergeräte können das über den Vergleich mit dem α-n-Wert erkennen (Krafthand). Bei reiner Saugrohrdruckmessung erhöht ein Leck den Saugrohrdruck und wird mit erfasst.</dd><dt>Verschmutzter Luftmassenmesser</dt><dd>Ursachen laut Pierburg: Ölnebel aus der Kurbelgehäuseentlüftung, Schmutz durch einen porösen Ansaugschlauch, unsauberer Filterwechsel, Wasser, geölte Sportluftfilter. Prüfung: Luftfilter und Ansaugschlauch ansehen, dann die Luftmasse im <b>Messwertblock unter Last</b> mit dem Sollwert vergleichen; Leerlaufwerte sind nicht aussagekräftig (Hella). Ablauf und Sollwerte nach Herstellervorgabe.</dd><dt>Elektrische Prüfung Luftmassenmesser</dt><dd>Stecker, Versorgung, Masse und Leitungen (ca. 0 Ohm) nach Schaltplan prüfen (Hella). Weil die echte Luftmasse in der Werkstatt nicht messbar ist, dient der Wert bei stehendem Motor (Luftmasse null) als Bezug, dann ein Gasstoß (Pierburg).</dd><dt>MAP- oder Ladedrucksensor unplausibel</dt><dd>Hella nennt Leistungsverlust, Aussetzer, instabilen Leerlauf; Ursachen auch ein verstopfter oder abgerissener Unterdruckschlauch. Plausibilisierung: Zündung ein, Motor aus – im Ruhezustand entspricht das Signal dem Außenluftdruck, also müssen Saugrohrdruck, Ladedruck und – falls angezeigt – Umgebungsdruck im Messwertblock nahezu gleich sein. Dann Versorgung (5 V), Masse und Signal messen; bei ratiometrischen Sensoren immer die Versorgung mitmessen.</dd><dt>Klopfsensor</dt><dd>Symptome: Motorkontrollleuchte, weniger Leistung, mehr Verbrauch; Ursachen auch fehlerhafte Befestigung und Korrosion (Hella). Prüfung: Fehlerspeicher, Sitz und Anzugsmoment, Stecker; Leitungen zum abgezogenen Steuergerätestecker unter 1 Ohm, gegen Masse mindestens 30 MOhm (Schirmpin beachten); bei warmem Motor mit dem Oszilloskop: Gasstoß muss die Amplitude deutlich vergrößern. Keine Federringe oder Unterlegscheiben, Anzugsmoment nach Herstellervorgabe.</dd></dl>",
+   "faelle": [
+    {
+     "id": "mt-ms-01",
+     "titel": "Was der Heißfilm eigentlich misst",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt, wie ein Heißfilm-Luftmassenmesser aus der vorbeiströmenden Luft ein Signal macht. Welche Größe dient laut Hella als eigentliche Messgröße für die Luftmasse?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Widerstand des Temperaturfühlers RT in der Ansaugluft",
+       "warum": "RT misst nur die Lufttemperatur; er ist die Bezugsgröße, nicht die Messgröße für die Luftmasse."
+      },
+      {
+       "id": "b",
+       "text": "Der Heizstrom, der den Temperaturunterschied konstant hält"
+      },
+      {
+       "id": "c",
+       "text": "Der Druckabfall, den der Strömungsgleichrichter im Rohr erzeugt",
+       "warum": "Der Gleichrichter beruhigt nur die Strömung; ein Druckabfall wird hier nicht gemessen."
+      },
+      {
+       "id": "d",
+       "text": "Die Auslenkung einer Stauklappe, die ein Potentiometer dreht",
+       "warum": "Das ist der ältere Luftmengenmesser mit Stauklappe, nicht der Heißfilm-Luftmassenmesser."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Hella kühlt der Luftstrom den beheizten Widerstand RS mehr oder weniger stark. Die Elektronik regelt den Strom durch RS so nach, dass der Temperaturunterschied zu RT konstant bleibt. Dieser Heizstrom ist die Messgröße für die angesaugte Luftmasse. Weil die Kühlung von der Dichte der Luft abhängt, wird Masse und nicht Volumen gemessen (Pierburg)."
+    },
+    {
+     "id": "mt-ms-02",
+     "titel": "Mager im Leerlauf, normal unter Last",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ottomotor mit Heißfilm-Luftmassenmesser, Leerlauf unruhig, Fehler „Gemisch zu mager“. Beispielwerte im Messwertblock: Langzeit-Gemischkorrektur im Leerlauf +18 %, bei 3000 1/min nur +3 %. Luftmassenmesser elektrisch in Ordnung, Einspritzventile und Kraftstoffdruck in Ordnung. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein undichtes Einspritzventil, das nach dem Abstellen ständig nachtropft",
+       "warum": "Ein tropfendes Ventil bringt zusätzlichen Kraftstoff und macht das Gemisch fett, nicht mager."
+      },
+      {
+       "id": "b",
+       "text": "Ein Kühlmittelsensor, der dauernd „kalt“ meldet",
+       "warum": "Eine falsche Kaltmeldung führt zu Anreicherung, also eher zu fettem Gemisch."
+      },
+      {
+       "id": "c",
+       "text": "Falschluft zwischen Luftmassenmesser und Einlassventilen"
+      },
+      {
+       "id": "d",
+       "text": "Ein defekter Klopfsensor, der die Zündung verstellt",
+       "warum": "Der Klopfsensor beeinflusst den Zündwinkel, nicht die Luftmasse, mit der die Einspritzmenge berechnet wird."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Luft, die hinter dem Luftmassenmesser eindringt, wird nicht gemessen. Das Steuergerät berechnet die Einspritzmenge für zu wenig Luft, das Gemisch wird mager und die Lambdaregelung korrigiert in Richtung fett. Im Leerlauf ist die Gesamtluftmenge klein, deshalb macht dieselbe Falschluft dort einen großen Anteil aus; unter Last fällt sie kaum ins Gewicht. Krafthand nennt die Plausibilisierung mit dem α-n-Wert als Weg, solche Falschluft zu erkennen; finden lässt sie sich z. B. durch Sichtprüfung der Schläuche und Dichtungen."
+    },
+    {
+     "id": "mt-ms-03",
+     "titel": "Wie mager durch Falschluft?",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Im Leerlauf strömen tatsächlich 12,0 kg/h Luft in die Zylinder. Der Luftmassenmesser misst davon nur 10,0 kg/h, der Rest kommt als Falschluft hinter dem Sensor. Das Steuergerät dosiert den Kraftstoff (noch ohne Korrektur der Lambdaregelung) genau für λ = 1 bei der gemessenen Luftmasse. Welches Luftverhältnis λ stellt sich tatsächlich ein? Auf zwei Nachkommastellen runden.",
+     "einheit": "λ",
+     "wert": 1.2,
+     "fehlbilder": [
+      {
+       "wert": 0.83,
+       "warum": "Verhältnis verkehrt herum gebildet (10,0 / 12,0). Mehr Luft als berechnet heißt Luftüberschuss, also λ größer als 1."
+      },
+      {
+       "wert": 1.17,
+       "warum": "Den Falschluftanteil an der Gesamtluft (2,0 / 12,0 = 0,17) zu 1 addiert; λ ist aber tatsächliche Luft geteilt durch die für den Kraftstoff nötige Luft."
+      }
+     ],
+     "erklaerung": "λ = tatsächlich angesaugte Luftmasse / für stöchiometrische Verbrennung nötige Luftmasse (Bosch). Der Kraftstoff reicht genau für 10,0 kg/h Luft. Tatsächlich sind 12,0 kg/h da: λ = 12,0 / 10,0 = 1,20. Das Gemisch ist also 20 % zu mager; die Lambdaregelung muss entsprechend anreichern und speichert das als Gemischkorrektur."
+    },
+    {
+     "id": "mt-ms-04",
+     "titel": "Spannung in Druck umrechnen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit der Datenblatt-Kennlinie des Drucksensors MPX4250A: U_aus = U_V · (0,004 · p − 0,04), p in kPa absolut. Versorgung U_V = 5,10 V. Unter Last misst du am Ladedrucksensor U_aus = 3,366 V. Wie groß ist der Absolutdruck in kPa? Auf ganze kPa runden.",
+     "einheit": "kPa",
+     "wert": 175,
+     "fehlbilder": [
+      {
+       "wert": 165,
+       "warum": "Den Offset −0,04 vergessen: 3,366 / 5,10 / 0,004 = 165. Die Kennlinie beginnt nicht bei 0 V."
+      },
+      {
+       "wert": 841.5,
+       "warum": "Die Spannung direkt durch 0,004 geteilt, ohne vorher durch die Versorgungsspannung zu teilen."
+      },
+      {
+       "wert": 74,
+       "warum": "Das ist der Überdruck gegenüber 101,3 kPa Umgebungsdruck; gefragt ist der Absolutdruck, den der Sensor misst."
+      }
+     ],
+     "erklaerung": "Umstellen: p = (U_aus / U_V + 0,04) / 0,004. U_aus / U_V = 3,366 V / 5,10 V = 0,660. Plus 0,04 ergibt 0,700. Geteilt durch 0,004: p = 175 kPa absolut. Gegenüber dem mittleren Luftdruck auf Meereshöhe von 101,325 kPa sind das rund 74 kPa Überdruck. Die Kennlinie gilt nur für dieses Bauteil; im Fahrzeug nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-ms-05",
+     "titel": "Luftmasse aus Hubraum und Drehzahl",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein Vierzylinder-Viertakt-Ottomotor hat 2,0 l Hubraum und läuft mit 3000 1/min. Liefergrad 0,85, Luftdichte 1,20 kg/m³. Jeder Zylinder saugt einmal je zwei Kurbelwellenumdrehungen an. Welchen Luftmassenstrom in kg/h erwartest du im Messwertblock? Auf ganze kg/h runden.",
+     "einheit": "kg/h",
+     "wert": 184,
+     "fehlbilder": [
+      {
+       "wert": 367,
+       "warum": "Nicht durch 2 geteilt: Beim Viertakter saugt jeder Zylinder nur bei jeder zweiten Umdrehung an."
+      },
+      {
+       "wert": 216,
+       "warum": "Den Liefergrad vergessen; die tatsächliche Füllung ist kleiner als die theoretisch mögliche."
+      },
+      {
+       "wert": 3.06,
+       "warum": "Das ist der Wert in kg/min; für kg/h noch mit 60 multiplizieren."
+      }
+     ],
+     "erklaerung": "Hubraum 2,0 l = 0,0020 m³. Luftmasse je Arbeitsspiel aller Zylinder: 0,0020 m³ · 1,20 kg/m³ · 0,85 = 0,00204 kg. Arbeitsspiele pro Minute: 3000 / 2 = 1500. Massenstrom: 0,00204 kg · 1500 = 3,06 kg/min · 60 = 183,6 kg/h, gerundet 184 kg/h. Solche Überschlagsrechnungen helfen, einen Messwert grob zu plausibilisieren; die Sollwerte eines Fahrzeugs gelten nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-ms-06",
+     "titel": "Drei Drücke bei stehendem Motor",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Turbo-Ottomotor mit Leistungsmangel und Motorkontrollleuchte. Zündung ein, Motor aus. Messwertblock (Beispielwerte): Umgebungsdruck 965 hPa, Ladedruck 968 hPa, Saugrohrdruck 620 hPa. Wie bewertest du das, und was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Saugrohr undicht: Rauchtest am Ansaugtrakt durchführen",
+       "warum": "Bei stehendem Motor herrscht im Saugrohr ohnehin Umgebungsdruck; ein Leck kann diese Abweichung nicht erklären."
+      },
+      {
+       "id": "b",
+       "text": "Saugrohrdrucksignal unplausibel: Versorgung, Masse und Signal messen"
+      },
+      {
+       "id": "c",
+       "text": "Turbolader liefert zu wenig Ladedruck: Lader prüfen",
+       "warum": "Ohne laufenden Motor gibt es keinen Ladedruck; der Ladedrucksensor zeigt hier richtig den Umgebungsdruck."
+      },
+      {
+       "id": "d",
+       "text": "Alles in Ordnung, weil der Motor auch ohne Drehzahl einen Unterdruck hält",
+       "warum": "Ein stehender Motor saugt nicht an; das Saugrohr hat Umgebungsdruck."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Hella biegt sich die Membran des Saugrohrdrucksensors im Ruhezustand entsprechend dem Außenluftdruck. Bei stehendem Motor müssen Saugrohr-, Lade- und Umgebungsdruck deshalb nahezu gleich sein. Zwei Werte passen zusammen, der Saugrohrdruck weicht stark ab: Das Signal ist unplausibel. Als Nächstes Versorgung, Masse und Signal am Sensor messen (Hella), dann Leitungen; Sollwerte nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-ms-07",
+     "titel": "TDI ohne Fehlerspeichereintrag zu schwach",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "VW TDI (81 kW) erreicht die Höchstgeschwindigkeit nicht und beschleunigt schlecht. Motorkontrollleuchte aus, Fehlerspeicher leer. Die Luftmasse im Leerlauf sieht im Messwertblock unauffällig aus. Wie gehst du laut Hella vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Luftmassenmesser tauschen, weil das bei TDI ein bekannter Fehler ist",
+       "warum": "Teiletausch auf Verdacht; erst messen, denn auch andere Ursachen senken die Luftmasse."
+      },
+      {
+       "id": "b",
+       "text": "Kein Befund, weil der Leerlaufwert stimmt und kein Fehler gespeichert ist",
+       "warum": "Laut Hella sind Werte im Leerlauf nicht aussagekräftig, und ein Defekt setzt nicht immer einen Fehler."
+      },
+      {
+       "id": "c",
+       "text": "Sensorelement mit Bremsenreiniger säubern und danach neu anlernen lassen",
+       "warum": "Element und Gehäuse sind als Einheit kalibriert; Eingriffe am Element beeinträchtigen laut Bosch die Kalibrierung."
+      },
+      {
+       "id": "d",
+       "text": "Filter und Ansaugschlauch prüfen, dann Luftmasse unter Volllast messen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Hella beschreibt bei diesen Motoren einen defekten Luftmassenmesser, der nicht immer die Motorkontrollleuchte setzt. Vor der Messung Luftfilter und Ansaugschlauch auf Verschmutzung prüfen. Dann die Luftmasse im Messwertblock unter Last messen: im 3. Gang von 1500 auf 3000 1/min mit Vollgas beschleunigen und bei 3000 1/min mit dem Sollwert vergleichen, weil Leerlaufwerte nicht aussagekräftig sind. Sollwerte nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-ms-08",
+     "titel": "Frequenz fällt beim Gasstoß",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Peugeot 1,6 HDi mit Pierburg-Luftmassensensor 7.28342.06.0 (Frequenzausgang). Zündung ein, Motor aus: 5000 Hz am Signalpin. Beim Gasstoß wird das Rechteck im Oszilloskop breiter, die Frequenz sinkt. Ein Kollege meint: „Mehr Luft muss mehr Hertz geben, der Sensor ist kaputt.“ Wie bewertest du das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sensor tauschen, weil die Frequenz mit der Luftmasse steigen muss",
+       "warum": "Die Richtung der Kennlinie ist bauteilabhängig; für diesen Sensor verlangt Pierburg eine sinkende Frequenz."
+      },
+      {
+       "id": "b",
+       "text": "Das Verhalten entspricht der Pierburg-Prüfanleitung dieses Sensors"
+      },
+      {
+       "id": "c",
+       "text": "Die Messung ist ungültig, weil man Frequenzsensoren nur im Messwertblock prüft",
+       "warum": "Pierburg sieht ausdrücklich Oszilloskop oder Multimeter mit Frequenzmessbereich vor."
+      },
+      {
+       "id": "d",
+       "text": "Der Sensor ist verschmutzt, weil der Wert bei stehendem Motor zu hoch ist",
+       "warum": "5000 Hz bei stehendem Motor ist für diesen Sensor genau der Sollwert."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Pierburg SI 0105 gibt dieser Sensor den Luftmassenstrom als frequenzmoduliertes Rechtecksignal aus. Weil die echte Luftmasse in der Werkstatt nicht messbar ist, dient der Wert bei stehendem Motor (Luftmasse null) als Hilfsgröße: Sollwert 5000 ± 10 Hz. Beim Gasstoß muss die Frequenz sinken, das Bild wird auseinandergezogen. Merke: Immer mit der Kennlinie des konkreten Sensors vergleichen, nie mit einer Annahme."
+    },
+    {
+     "id": "mt-ms-09",
+     "titel": "Kunde will neuen Luftmassenmesser",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Dieselkunde kommt mit dem Fehlercode P0102 „Luftmasse zu niedrig“ aus einem Handy-Diagnosestecker und will „einfach einen neuen Luftmassenmesser“. Das Fahrzeug hat Abgasrückführung (AGR). Was empfiehlst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Den Luftmassenmesser tauschen, denn der Code nennt ihn ja eindeutig",
+       "warum": "Der Code beschreibt das Symptom; Pierburg weist darauf hin, dass der Fehler häufig nicht am Sensor liegt."
+      },
+      {
+       "id": "b",
+       "text": "Fehler löschen und abwarten, ob er wiederkommt",
+       "warum": "Ohne Ursache kommt der Fehler wieder; dem Kunden ist damit nicht geholfen."
+      },
+      {
+       "id": "c",
+       "text": "Erst AGR-Ventil und Ansaugtrakt prüfen, dann entscheiden"
+      },
+      {
+       "id": "d",
+       "text": "Einen Luftmassenmesser mit größerem Messbereich nachrüsten",
+       "warum": "Ein anderer Sensor passt nicht zur Kalibrierung des Steuergeräts und behebt keine Ursache."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Pierburg SI 0099: Hängt das AGR-Ventil offen, gelangt mehr Abgas und weniger Frischluft in die Zylinder; der Luftmassenmesser misst weniger als das Steuergerät berechnet und es meldet „Luftmasse zu niedrig“. Auch ein undichter Ansaugtrakt oder ein verstopfter Luftfilter verfälschen das Signal eines intakten Sensors (SI 0079). Die OBD erkennt den Fehler, nicht unbedingt die Ursache – deshalb erst prüfen, dann dem Kunden die Reparatur begründen."
+    },
+    {
+     "id": "mt-ms-10",
+     "titel": "Klopfsensor bleibt stumm",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Fehler Klopfsensor gespeichert. Sitz und Anzugsmoment sind nach Herstellervorgabe in Ordnung, Leitungen zum abgezogenen Steuergerätestecker unter 1 Ohm, gegen Masse über 30 MOhm. Bei warmem Motor zeigt das Oszilloskop am Steuergerätepin beim Gasstoß und beim leichten Klopfen neben dem Sensor keine Amplitudenzunahme. Was ist der nächste richtige Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kraftstoff mit höherer Oktanzahl tanken, dann klopft der Motor nicht",
+       "warum": "Der Kraftstoff ändert nichts daran, dass der Sensor keinen Körperschall meldet."
+      },
+      {
+       "id": "b",
+       "text": "Den Sensor fester als vorgeschrieben anziehen, damit er mehr hört",
+       "warum": "Das Anzugsmoment gilt nach Herstellervorgabe; mehr Moment ist kein Prüfschritt, und fehlerhafte Befestigung ist laut Hella selbst eine Ausfallursache."
+      },
+      {
+       "id": "c",
+       "text": "Den Zündzeitpunkt mechanisch nach früh verstellen",
+       "warum": "Bei moderner Motorsteuerung stellt das Steuergerät den Zündwinkel; mechanisches Verstellen ist nicht vorgesehen."
+      },
+      {
+       "id": "d",
+       "text": "Klopfsensor erneuern und nach Herstellervorgabe montieren"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Laut Hella muss das Oszillogramm bei warmem Motor beim Aufstoßen der Drosselklappe eine deutliche Amplitudenvergrößerung zeigen; bei unklarem Signal leicht neben dem Sensor gegen den Block klopfen. Wird das Klopfen nicht erkannt, deutet das auf einen fehlerhaften Sensor oder Schaltkreis. Leitungen und Befestigung sind hier bereits geprüft, also bleibt der Sensor. Einbau ohne Federring oder Unterlegscheibe, Anzugsmoment nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-ms-11",
+     "titel": "Klopfsensor mit Federring",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kollege montiert einen neuen Klopfsensor mit Federring und Unterlegscheibe, „damit er sich nicht lockert“, und zieht ihn nach Gefühl kräftig an. Wie beurteilst du das als Werkstattleiter?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Richtig so, denn der Federring dämpft die Motorvibrationen vom Sensor weg",
+       "warum": "Der Sensor soll genau diese Schwingungen messen; Dämpfung verfälscht das Signal."
+      },
+      {
+       "id": "b",
+       "text": "Ändern: ohne Federring und Scheibe, Moment nach Herstellervorgabe"
+      },
+      {
+       "id": "c",
+       "text": "Richtig, solange zusätzlich Dichtmasse unter den Sensor kommt",
+       "warum": "Eine Zwischenschicht verschlechtert die Übertragung des Körperschalls zusätzlich."
+      },
+      {
+       "id": "d",
+       "text": "Egal, weil das Steuergerät jede Montage über Lernwerte ausgleicht",
+       "warum": "Eine falsche Montage ändert die Signalübertragung; laut Hella ist fehlerhafte Befestigung eine Ausfallursache."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Hella: Anzugsdrehmoment beachten, keine Federringe oder Unterlegscheiben verwenden; fehlerhafte Befestigung ist eine typische Ausfallursache. Bosch verlangt im Datenblatt des KS4-P eine saubere, plane Anlagefläche für eine resonanzarme Ankopplung, und der Sensor muss direkt auf seiner Druckhülse aufliegen. Der Klopfsensor misst Körperschall – alles zwischen Sensor und Block verfälscht, was er hört. Das Anzugsmoment gilt nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-ms-12",
+     "titel": "Klopfsensor systematisch prüfen",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Motorkontrollleuchte, Fehler im Klopfregelkreis. Ordne die Prüfschritte nach der Fehlersuche von Hella so, dass du vom Einfachen zum Aufwendigen gehst und elektrische Messungen bei abgezogenem Steuergerätestecker vor der Signalmessung am laufenden Motor kommen.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Fehlerspeicher auslesen"
+      },
+      {
+       "id": "s2",
+       "text": "Sitz und Anzugsmoment des Sensors prüfen"
+      },
+      {
+       "id": "s3",
+       "text": "Stecker und Leitungen auf Verbindung, Bruch und Korrosion ansehen"
+      },
+      {
+       "id": "s4",
+       "text": "Steuergerätestecker abziehen, Leitungen auf Durchgang messen"
+      },
+      {
+       "id": "s5",
+       "text": "Jeden Pin am Kabelbaumstecker gegen Masse messen, Schirmpin beachten"
+      },
+      {
+       "id": "s6",
+       "text": "Stecker aufstecken, bei warmem Motor Signal mit Oszilloskop beim Gasstoß prüfen"
+      }
+     ],
+     "erklaerung": "Der Fehlerspeicher zeigt, wo das Steuergerät das Problem sieht. Befestigung und Sichtprüfung kosten kaum Zeit und finden häufige Ursachen wie lockere Sensoren oder Korrosion. Die Widerstandsmessungen brauchen den abgezogenen Steuergerätestecker (Sollwerte: unter 1 Ohm Durchgang, mindestens 30 MOhm gegen Masse). Erst wenn die Leitungen stimmen, zeigt das Oszillogramm am warmen Motor, ob der Sensor selbst reagiert."
+    },
+    {
+     "id": "mt-ms-13",
+     "titel": "Luftmassen-Spitze beim Gasstoß",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beim schnellen Öffnen der Drosselklappe zeigt die Luftmasse des Heißfilm-Luftmassenmessers kurz eine Spitze, die deutlich über dem späteren stationären Wert liegt. Warum ist das kein Sensorfehler?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zuerst füllt sich das Saugrohr, die Zylinderfüllung folgt später"
+      },
+      {
+       "id": "b",
+       "text": "Der Sensor misst beim Gasstoß kurzzeitig das Volumen statt der Masse",
+       "warum": "Das Messprinzip bleibt gleich; der Heizstrom misst immer die Luftmasse."
+      },
+      {
+       "id": "c",
+       "text": "Die Rückströmerkennung addiert kurzzeitig die zurückströmende Luft",
+       "warum": "Die Rückstromerkennung soll zurückströmende Luft erkennen; sie erklärt keine Spitze beim Füllen des Saugrohrs."
+      },
+      {
+       "id": "d",
+       "text": "Der Turbolader schiebt beim Gasstoß sofort die volle Luftmasse nach",
+       "warum": "Die Spitze tritt auch bei Saugmotoren auf; sie entsteht durch das Füllen des Saugrohrs."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Bosch: Der HFM misst den in das Saugrohr einströmenden Massenstrom. Bei einem plötzlichen Lastwechsel ändert sich dieser sofort, die Zylinderfüllung aber erst, wenn der Saugrohrdruck gestiegen ist. Deshalb liefert der HFM nur im stationären Betrieb direkt die Zylinderfüllung, und das Steuergerät braucht für Lastwechsel ein Saugrohrmodell oder das p-n-Verfahren."
+    },
+    {
+     "id": "mt-ms-14",
+     "titel": "Leck im Saugrohr beim Drucksensor-Motor",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Zwei Motoren haben dasselbe Leck im Saugrohr hinter der Drosselklappe. Motor A erfasst die Last mit einem Luftmassenmesser vor der Drosselklappe, Motor B nur mit einem Saugrohrdrucksensor (p-n). Welche Aussage zur Lasterfassung ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Bei B bleibt die Falschluft unerfasst, bei A wird sie gemessen",
+       "warum": "Umgekehrt: Der Luftmassenmesser vor der Drosselklappe sieht Luft, die erst dahinter eindringt, nicht."
+      },
+      {
+       "id": "b",
+       "text": "Bei beiden Motoren wird die Falschluft vollständig mitgemessen",
+       "warum": "Bei A strömt die Falschluft am Sensor vorbei; sie wird nicht gemessen."
+      },
+      {
+       "id": "c",
+       "text": "Bei keinem Motor wirkt sich ein Leck auf die Lasterfassung aus",
+       "warum": "Das Leck verändert entweder den Saugrohrdruck (B) oder die Luftbilanz hinter dem Sensor (A)."
+      },
+      {
+       "id": "d",
+       "text": "Bei B steigt der Saugrohrdruck und wird erfasst, bei A nicht"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Krafthand: Der Saugrohrdruckfühler ermittelt die Luftmenge unter Berücksichtigung von Undichtigkeiten, weil diese den Saugrohrdruck ändern. Beim Luftmassenmesser gelangt die Luft hinter dem Sensor ungemessen in den Motor; Krafthand nennt dafür die Plausibilisierung mit dem α-n-Wert. Ein Leck bleibt auch bei B ein Fehler, der behoben werden muss; in der Füllungsberechnung wird die zusätzliche Luft dort aber mit erfasst."
+    },
+    {
+     "id": "mt-ms-15",
+     "titel": "Niedrige Versorgung am Drucksensor",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Prüfaufbau mit dem Beispielsensor MPX4250A (Kennlinie U_aus = U_V · (0,004 · p − 0,04), Datenblatt-Versorgung 4,85 bis 5,35 V). Umgebungsdruck laut Wetterdienst ca. 100 kPa. Gemessen: Versorgung 4,85 V, Signal 1,75 V. Ein Kollege rechnet mit 5,1 V, erhält 96 kPa und will den Sensor tauschen. Welche Bewertung ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sensor tauschen, weil er gegenüber dem Wetterdienst 4 kPa zu wenig anzeigt",
+       "warum": "Mit der tatsächlichen Versorgung gerechnet zeigt der Sensor ca. 100 kPa; der Fehler liegt in der Rechnung."
+      },
+      {
+       "id": "b",
+       "text": "Versorgung zu niedrig, der Sensor arbeitet außerhalb des Datenblatts",
+       "warum": "4,85 V ist der untere Grenzwert des Datenblatts, also noch innerhalb des Bereichs."
+      },
+      {
+       "id": "c",
+       "text": "Ausgang ist ratiometrisch: mit 4,85 V gerechnet ergibt das ca. 100 kPa"
+      },
+      {
+       "id": "d",
+       "text": "Das Signal muss unabhängig von der Versorgung immer 1,84 V sein",
+       "warum": "Der Ausgang ändert sich laut Datenblatt im Verhältnis zur Versorgung; ein fester Wert gilt nur bei 5,1 V."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Das Datenblatt nennt den MPX4250A im angegebenen Versorgungsbereich ratiometrisch: Das Signal ist proportional zur Versorgung. Richtig gerechnet: p = (1,75 V / 4,85 V + 0,04) / 0,004 = (0,361 + 0,04) / 0,004 ≈ 100 kPa – passt zum Umgebungsdruck. Mit 5,1 V gerechnet kommen fälschlich ca. 96 kPa heraus. Deshalb bei Drucksensoren immer Versorgung und Signal gemeinsam messen. Im Fahrzeug gelten Kennlinie und Grenzwerte nach Herstellervorgabe."
     }
    ]
   }

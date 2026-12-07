@@ -415,6 +415,26 @@
    "zitat": "i) bei Kraftfahrzeugen mit Saugmotor 2,5 m -1 … ii) bei Kraftfahrzeugen mit Turbomotor 3,0 m -1 … iii) … ab EURO 4 … oder bei Kraftfahrzeugen mit einer erstmaligen Zulassung nach dem 1. Juli 2008 1,5 m –1 … iv) … (Euro 6) … (Euro VI) … 0,7 m –1"
   },
   {
+   "key": "ma33Entfernen",
+   "t": "Verbot: emissionsmindernde Einrichtungen deaktivieren oder entfernen (§ 33 Abs. 6a KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "Deaktivieren oder Entfernen emissionsmindernder Einrichtungen und Veränderungen, die deren Wirkung herabsetzen könnten, sind unzulässig",
+   "s": "belegt",
+   "q": "kfg",
+   "zitat": "sowie das Deaktivieren oder Entfernen von emissionsmindernden Einrichtungen oder eine Veränderung, die deren Wirkung herabsetzen könnte, nicht zulässig."
+  },
+  {
+   "key": "ma33Anbieten",
+   "t": "Verbot: Durchführung solcher Änderungen anbieten oder bewerben (§ 33 Abs. 6a KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "auch das Anbieten oder Bewerben der Durchführung ist unzulässig",
+   "s": "belegt",
+   "q": "kfg",
+   "zitat": "Ebenso unzulässig ist das Anbieten oder Bewerben der Durchführung solcher Änderungen"
+  },
+  {
    "key": "maStrafe",
    "t": "Strafrahmen KFG 1967 § 134 Abs. 1",
    "v": 10000,

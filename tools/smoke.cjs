@@ -856,10 +856,48 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(!/undefined|NaN/.test(await txt("main")), "Meisterarbeit: Auswertung ohne undefined/NaN");
     await p.goto(base + "index.html#/meisterarbeit/3"); await p.waitForSelector(".ma-karte");
     pruefe(await p.isDisabled(".ma-karte textarea"), "Nach dem Beenden gesperrt");
+    const lsP = async () => JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1")));
+    pruefe((await lsP()).meisterarbeit.art === "m1b2" && (await lsP()).meisterarbeit.fertig === true, "Meisterarbeit steht im Fortschritt (Export, Import, Löschen)");
+    await p.setViewportSize({ width: 360, height: 800 });
+    await p.goto(base + "index.html#/meisterarbeit/ende"); await p.waitForSelector(".ma-druck");
+    pruefe(await p.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1), "Meisterarbeit-Auswertung bei 360 px ohne waagrechtes Scrollen");
+    await p.setViewportSize({ width: 400, height: 860 });
+    await p.emulateMedia({ media: "print" });
+    pruefe(await p.evaluate(() => [...document.querySelectorAll(".ma-druck .karte-block")].filter((e) => e.offsetParent !== null).length) === 1, "Druckansicht: nur ausgefüllte Arbeitskarten");
+    pruefe(await p.evaluate(() => getComputedStyle(document.body).color) === "rgb(0, 0, 0)", "Druckansicht: schwarze Schrift");
+    await p.emulateMedia({ media: "screen" });
     await p.goto(base + "index.html#/meisterarbeit"); await p.waitForSelector("#maA");
+    await p.click("#maA"); await p.waitForTimeout(200);   // Rückfrage ohne Zustimmung: nichts wird ersetzt
+    pruefe(!(await p.$(".ma-plan")) && (await lsP()).meisterarbeit.art === "m1b2", "Neue Meisterarbeit ersetzt eine ausgefüllte erst nach Rückfrage");
+    p.once("dialog", (d) => d.accept());
     await p.click("#maA"); await p.waitForSelector(".ma-plan");
     pruefe((await p.$$(".ma-plan .ma-min")).length === 2 && /§ 7 Abs\. 1 Z 2/.test(await txt(".ma-plan")), "Meisterarbeit Verarbeitungs- und Verbindungstechniken: 2 Lernergebnisse nach § 7");
-    await p.evaluate(() => localStorage.removeItem("kfz-elektronik-trainer.meisterarbeit"));
+    pruefe((await p.getAttribute(".ma-min", "max")) === "540", "§ 7: Minutenfeld höchstens bis zum Ende nach 9 h");
+    await p.fill(".ma-min", "5000"); await p.press(".ma-min", "Tab");
+    pruefe((await p.inputValue(".ma-plan .ma-min")) === "540" && /Knapp/.test(await txt("#maZeit")) && /1 Auftrag noch ohne Zeit/.test(await txt("#maZeit")), "§ 7: Eingabe 5000 wird auf 540 min gekappt und so angezeigt; offener Auftrag genannt");
+    await p.goto(base + "index.html#/meisterarbeit/1"); await p.waitForSelector(".ma-karte");
+    pruefe(!/§ 8 Abs/.test(await txt(".ma-karte")) && /Anlage 1, Endabnahme/.test(await txt(".ma-karte")), "§ 7-Auftrag: keine Fundstellen aus § 8, Endabnahme ohne Doppelklammer");
+    await p.fill("[data-feld='kunde']", "Schweißnaht <prüfen> & dokumentieren");
+    await p.reload(); await p.waitForSelector(".ma-karte");
+    pruefe((await p.inputValue("[data-feld='kunde']")) === "Schweißnaht <prüfen> & dokumentieren", "Arbeitskarte: Text mit < und & bleibt unverändert");
+    // Kaputter oder fremder Stand stürzt nicht ab
+    await p.evaluate(() => { const d = JSON.parse(localStorage.getItem("kfz-elektronik-trainer.v1")); d.meisterarbeit = { art: "constructor", les: [] }; localStorage.setItem("kfz-elektronik-trainer.v1", JSON.stringify(d)); });
+    await p.evaluate(() => history.replaceState(null, "", "#/meisterarbeit/plan")); await p.reload(); await p.waitForSelector("#maB");
+    pruefe(!(await p.$(".ma-plan")), "Unbrauchbarer Meisterarbeit-Stand wird verworfen, Startseite erscheint");
+    const maLes = await p.evaluate(() => window.KERN.leAufbauen("m1b1", window.KERN.MEISTERARBEIT.m1b1, 0, 0).map((l) => l.id));
+    await p.evaluate((id) => { const d = JSON.parse(localStorage.getItem("kfz-elektronik-trainer.v1")); d.meisterarbeit = { art: "m1b1", les: [{ id: id }, { id: "gibtsnicht" }], plan: "x", karte: null }; localStorage.setItem("kfz-elektronik-trainer.v1", JSON.stringify(d)); }, maLes[0]);
+    await p.evaluate(() => history.replaceState(null, "", "#/meisterarbeit/plan")); await p.reload(); await p.waitForSelector(".ma-plan");
+    pruefe((await p.$$(".ma-plan .ma-min")).length === 1 && !/undefined|NaN/.test(await txt("main")), "Teilweise kaputter Stand: nur bekannte Lernergebnisse, ohne Plan und Karten, kein Absturz");
+    // Erste Fassung von M9 speicherte getrennt: einmalige Übernahme
+    await p.evaluate((id) => {
+      const d = JSON.parse(localStorage.getItem("kfz-elektronik-trainer.v1")); delete d.meisterarbeit; localStorage.setItem("kfz-elektronik-trainer.v1", JSON.stringify(d));
+      localStorage.setItem("kfz-elektronik-trainer.meisterarbeit", JSON.stringify({ art: "m1b1", les: [{ id: id }], plan: {}, karte: {}, bewertung: {}, anlass: {}, start: 1 }));
+    }, maLes[1]);
+    await p.reload(); await p.waitForSelector("main h2");
+    pruefe((await lsP()).meisterarbeit.les[0].id === maLes[1] && (await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.meisterarbeit"))) === null, "Alte, getrennt gespeicherte Meisterarbeit wird übernommen");
+    await p.goto(base + "index.html#/meisterarbeit"); await p.waitForSelector("#maVerwerfen");
+    p.once("dialog", (d) => d.accept()); await p.click("#maVerwerfen"); await p.waitForSelector("#maB");
+    pruefe((await lsP()).meisterarbeit === null && (await p.evaluate(() => document.activeElement && document.activeElement.id)) === "app", "Verwerfen löscht die Meisterarbeit, Fokus bleibt im Inhalt");
 
     // M10: Lange Prüfungsfälle Modul 3
     await p.goto(base + "index.html#/langfall"); await p.waitForSelector(".karten");
@@ -908,6 +946,17 @@ server.listen(0, "127.0.0.1", async () => {
     await p.goto(base + "index.html#/langfall/gibtsnicht"); await p.waitForSelector("main h2");
     pruefe(/nicht gefunden/.test(await txt("main")), "Langfall: unbekannte ID");
     await p.evaluate(() => sessionStorage.clear());
+    // M10: Stand prüfen, gesperrter sessionStorage, Fokus
+    const lfVorher = JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1"))).langfaelle["lf-laden"];
+    await p.evaluate(() => sessionStorage.setItem("kfz-elektronik-trainer.langfall", JSON.stringify({ faelle: { "lf-laden": { i: 99, antworten: { "fremd": "a", "lf-laden-1": 5 } } } })));
+    await p.evaluate(() => history.replaceState(null, "", "#/langfall/lf-laden")); await p.reload(); await p.waitForSelector("#pruefen");
+    const lfNachher = JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1"))).langfaelle["lf-laden"];
+    pruefe(/Schritt 1 von 5/.test(await txt("main")) && JSON.stringify(lfVorher) === JSON.stringify(lfNachher), "Langfall: manipulierter Stand springt nicht zur Auswertung und überschreibt kein Ergebnis");
+    await p.evaluate(() => { sessionStorage.clear(); Storage.prototype._set = Storage.prototype.setItem; Storage.prototype.setItem = function (k, v) { if (this === window.sessionStorage) throw new Error("gesperrt"); return this._set(k, v); }; });
+    await p.goto(base + "index.html#/langfall/lf-ruhestrom"); await p.waitForSelector("#pruefen");
+    await lfSchritt(true); await p.click("#lfWeiter"); await p.waitForSelector(".lf-verlauf");
+    pruefe(/Schritt 2 von/.test(await txt("main")) && (await p.evaluate(() => document.activeElement && document.activeElement.id)) === "app", "Langfall läuft ohne sessionStorage weiter, Fokus nach „Weiter“ im Inhalt");
+    await p.evaluate(() => { Storage.prototype.setItem = Storage.prototype._set; delete Storage.prototype._set; sessionStorage.clear(); });
 
 
     await p.goto(base + "index.html#/fortschritt");

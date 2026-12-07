@@ -1448,6 +1448,12 @@ test("Paket M9: Meisterarbeit – Lernergebnisse nach §§ 7, 8, Wahl 4 bis 7, Z
   assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: 300, [y]: 200 }).status, "ueberPlan");
   assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: 300, [y]: 300 }).status, "ueberEnde");
   assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: -5, [y]: NaN }).offen, 2, "ungültige Minuten zählen als offen");
+  // Grenzen: genau 480 min passt, genau 540 min ist knapp (Ende erreicht, nicht überschritten), 541 min zu lang
+  assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: 240, [y]: 240 }).status, "passt");
+  assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: 270, [y]: 270 }).status, "ueberPlan");
+  assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: 270, [y]: 271 }).status, "ueberEnde");
+  assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: 600 }).status, "ueberEnde", "zu lang, auch wenn ein Auftrag noch offen ist");
+  assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: 600 }).offen, 1);
   // Selbsteinschätzung: gleiche Auswertung wie beim Fachgespräch
   const r = K.selbstAuswerten(["A", "B"], ["x", "y"], { x: { A: 2, B: 1 }, y: { A: 0 } });
   assert.deepEqual(j(r), { A: { n: 2, sicher: 1, teilweise: 0, unsicher: 1, offen: 0 }, B: { n: 2, sicher: 0, teilweise: 1, unsicher: 0, offen: 1 } });
@@ -1499,6 +1505,22 @@ test("Paket M10: Lange Prüfungsfälle – Belege lösen auf, Rechenwerte stimme
   assert.deepEqual([r.n, r.richtig, r.offen], [s.length, 2, s.length - 3]);
   assert.equal(r.phasen.reduce((x, p) => x + p.n, 0), s.length);
   assert.equal(K.langfallAuswerten(lf, {}).offen, s.length);
+  // Nur Text-Antworten zu eigenen Schritten zählen; fremde IDs und andere Typen bleiben offen
+  const r2 = K.langfallAuswerten(lf, { [s[0].id]: 5, [s[1].id]: null, [s[2].id]: "", fremd: "a", [s[3].id]: s[3].loesung });
+  assert.deepEqual([r2.richtig, r2.offen], [1, s.length - 1]);
+  assert.deepEqual(r2.phasen.map((p) => p.richtig), lf.schritte.map((f, k) => (k === 3 ? 1 : 0)).reduce((a, v, k) => {
+    const i = r2.phasen.findIndex((p) => p.phase === lf.schritte[k].phase); a[i] += v; return a; }, r2.phasen.map(() => 0)), "richtig je Phase");
+  const alle = Object.fromEntries(s.map((f) => [f.id, f.typ === "zahl" ? String(f.wert).replace(".", ",") : f.loesung]));
+  assert.deepEqual([K.langfallAuswerten(lf, alle).richtig, K.langfallAuswerten(lf, alle).offen], [s.length, 0], "alle Lösungen richtig");
+  // Bremsenfall: Bezugsmasse und Anmerkung „keine Hochrechnung“ (PBStV Anlage 6 Pos. 1.2.2) sind belegt
+  const br3 = L.flatMap((l) => l.schritte).find((f) => f.id === "lf-br-3");
+  ["bereich_fahrwerk.zBezug", "bereich_fahrwerk.zOhneHochrechnung"].forEach((k) => assert.ok(br3.belege.includes(k), "lf-br-3 belegt " + k));
+  assert.match(F.bereich_fahrwerk.zOhneHochrechnung.zitat, /M1, N1, O1 und O2/);
+  // Partikelfilter: Verbot nach § 33 Abs. 6a KFG als Beleg dort, wo es in Antwort oder Erklärung steht
+  for (const f of L.flatMap((l) => l.schritte)) {
+    const txt = f.erklaerung + " " + (f.antworten || []).map((x) => x.text + " " + (x.warum || "")).join(" ");
+    if (/§ 33 Abs\. 6a/.test(txt)) assert.ok(f.belege.includes("bereich_motor.ma33Entfernen"), f.id + ": § 33 Abs. 6a belegt");
+  }
 });
 
 test("Paket M8: Zeichenaufgaben – Prüfpunkte nach § 14 Abs. 2, Zahlen aus FACTS", () => {

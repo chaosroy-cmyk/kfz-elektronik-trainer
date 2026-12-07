@@ -297,7 +297,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   BGBl. I Nr. 79/2026, Next Generation eCall nach VO (EU) 2024/1180, Euro 7).
 - **HV-Hinweis:** Wissensthemen, die HV-Systeme behandeln, tragen `"hv": true` und zeigen oben auf Themen- und Fallseite den
   Sicherheitshinweis; ein Test erzwingt das.
-- **Umfang:** 50 Themen, 511 Fälle, 905 Fachwerte mit Quelle; dazu 5 lange Prüfungsfälle mit 29 Schritten (Paket M10).
+- **Umfang:** 50 Themen, 511 Fälle, 909 Fachwerte mit Quelle; dazu 5 lange Prüfungsfälle mit 29 Schritten (Paket M10).
 
 | Bereich | Thema | Fälle | davon Rechnen | davon Reihenfolge |
 |---|---|---|---|---|
@@ -422,7 +422,9 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   wählbar oder zufällig 4 bis 7). Zeitplan je Auftrag mit Prüfung gegen die Aufgabenzeit und das späteste Ende
   (`zeitplanPruefen`), Arbeitskarte je Auftrag (Kundenauftrag, Befund, Gutachten/Kostenvoranschlag, Leistungen,
   Endkontrolle, Übergabe), Leitfragen und Selbstkontrolle nach den sechs Bewertungskriterien von § 7 Abs. 2 bzw. § 8 Abs. 3.
-  Der Stand bleibt auf dem Gerät gespeichert; nach dem Beenden gibt es eine Auswertung ohne Note und eine Druckansicht der
+  Der Stand gehört zum Fortschritt (Export, Import und „Fortschritt löschen“ schließen ihn ein) und wird beim Laden
+  geprüft: nur Lernergebnisse aus dem Kern, bekannte Felder, Minuten höchstens bis zum Prüfungsende. Eine ausgefüllte
+  Meisterarbeit wird erst nach Rückfrage ersetzt; schreibt ein zweites Fenster, übernimmt dieses Fenster dessen Stand. Nach dem Beenden gibt es eine Auswertung ohne Note und eine Druckansicht der
   Arbeitskarten. Aufträge mit HV-Bezug zeigen den Sicherheitshinweis oben.
 - **Grenze:** Die Meisterarbeit ist eine praktische Prüfung am Fahrzeug. Der Trainer übt Planung, Zeiteinteilung und
   Dokumentation, nicht die Arbeit selbst; Herstellervorgaben und Sollwerte kommen aus den Unterlagen des Fahrzeugs.
@@ -440,9 +442,22 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   Thementexte, es gibt keine neuen Fachaussagen.
 - **Tests:** Jeder Beleg löst in FACTS auf, Schritt-IDs kollidieren nicht mit Themenfällen, alle Rechenwerte werden
   unabhängig aus FACTS bzw. den Modellen nachgerechnet (z. B. Tastgrad über `cpStrom`, Ladeleistung über `acLeistung`).
-  Das Ergebnis je Fall steht im Fortschritt und in der Exportdatei.
+  Das Ergebnis je Fall steht im Fortschritt und in der Exportdatei, aber nur für vollständig bearbeitete Fälle. Der
+  Bearbeitungsstand liegt im Speicher der Seite und zusätzlich in sessionStorage; er wird beim Laden geprüft (kein Sprung
+  über unbeantwortete Schritte).
 - **Grenze:** Echte Prüfungsaufgaben in Modul 3 sind offen gestellt. Die App gibt Antworten zur Auswahl vor und empfiehlt,
   vorher die eigene Lösung mit Rechenweg aufzuschreiben.
+
+## Nachbesserung nach dem Rat (Dezember 2026)
+
+- **Meisterarbeit und Langfälle:** die elf Befunde der Code-Prüfung behoben (Stand im Fortschritt, Rückfrage vor dem
+  Ersetzen, Prüfung beschädigter Daten, Fokus nach dem Weiterschalten, Druckansicht schwarz auf weiß ohne leere Karten,
+  Fundstellen aus § 8 nur bei der Meisterarbeit KFZ-Technik, breite Tabellen scrollen auf dem Handy waagrecht).
+- **Bremsprüfung:** PBStV Anlage 6 Pos. 1.2.2 im Wortlaut nachgelesen. Bezugsmasse ist die zulässige Höchstmasse
+  („wenn durchführbar“); laut Anmerkung ist bei M1, N1, O1 und O2 keine Hochrechnung oder Ballastierung erforderlich.
+  Beides steht jetzt als Fachwert mit Zitat in der App und in den Erklärungen. Die nicht belegte Ursache „Bremsschlauch
+  beult aus“ ist aus den Texten entfernt.
+- **Partikelfilter:** § 33 Abs. 6a KFG 1967 (Entfernen und Anbieten unzulässig) ist als Fachwert belegt.
 
 ## Stand der Arbeitspakete
 

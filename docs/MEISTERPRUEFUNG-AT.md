@@ -71,12 +71,14 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ fehlt
 | 7 KFZ-Elektronik | eCall, Schnittstellen und PIN-Belegung von Steuergeräten, OBD-Diagnose, Protokolle, Telematik, Komfortsysteme (Keyless, Klima …), Codierung, ADAS (ABS, ESP, Airbag, Spurwechsel …) | ✅ Bussysteme, Sensoren/Aktoren, OBD, Steuergeräte/Codierung, ABS/ESP, Airbag/ADAS, Komfort/Wegfahrsperre/eCall |
 | 8 Sicherheit, Gesundheit, Umwelt | ASchG, Unfallverhütung, AUVA, Arbeitsplatzevaluierung, Betriebsmittel (HV, Klimagase, Gas), betriebsanlagenrechtliche Maßnahmen (z. B. Feuerlöscher, Fluchtwege), AWG, Altfahrzeugverordnung, Ölabscheider, Altstoffe | ✅ ASchG/AUVA/Evaluierung, Arbeitsmittel und -stoffe, Kältemittel/Gas/HV-Fahrzeuge, Brandschutz/Erste Hilfe, Abfall/Gewässerschutz |
 | Modul 3 Rechnen/Kalkulation | Angewandte Mathematik, Fachkalkulation, Schadenskalkulation | ✅ Rechentraining Elektrik, Fach- und Schadenskalkulation, Rechenfälle mit Zahleneingabe in allen Bereichen |
-| Modul 3 Zeichnen | Schaltpläne, Planskizzen für Umbauten | 🟡 Schaltplan lesen (P9) und Planskizzen verstehen ✅; selbst zeichnen ⬜ |
-| Modul 2 Fachgespräch | Mündliche Prüfung mit 10–18 Lernergebnissen | ⬜ |
+| Modul 3 Zeichnen | Schaltpläne, Planskizzen für Umbauten | ✅ Schaltplan lesen (P9), Planskizzen verstehen, Zeichenaufgaben mit Selbstkontrolle nach § 14 Abs. 2 (M8) |
+| Modul 2 Fachgespräch | Mündliche Prüfung mit 10–18 Lernergebnissen | ✅ Fachgespräch-Trainer Teil A und B mit Gesprächsuhr und Selbsteinschätzung (M8) |
+| Modul 3 Probeprüfungen | Vier Gegenstände mit Zeiten der MPO | ✅ Fälle je Lernergebnis, geplante Zeit und spätestes Ende, Auswertung je Lernergebnis (M8) |
 
 **Fazit (Stand 07.12.2026):** Alle acht Qualifikationsbereiche haben geprüfte Lerninhalte mit Quellen (siehe README,
-Abschnitt Paket 10). Es fehlen noch das Zeichnen von Plänen, der Fachgespräch-Trainer (Modul 2) und Probeprüfungen im
-Format von Modul 3 (Paket M8).
+Abschnitt Paket 10). Mit Paket M8 gibt es den Fachgespräch-Trainer für Modul 2, Probeprüfungen für alle vier Gegenstände
+von Modul 3 und Zeichenaufgaben. Grenzen: Ein mündliches Gespräch und eine Zeichnung kann die App nicht bewerten (nur
+Selbsteinschätzung), und die Fälle sind kürzer als echte Prüfungsaufgaben.
 
 ## Vorschlag: Ausbau zur Meister-Lern-App
 
@@ -94,7 +96,7 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 | M5 ✅ | Komfortelektronik, Fahrerassistenz, eCall, Codierung (P11, P12) | Bereich 7 |
 | M6 ✅ | Karosserie, Werkstoffe und Verbindungstechnik, Verglasung, Umbauten und Typisierung | Bereich 2, Modul 1 B |
 | M7 ✅ | Arbeitssicherheit, Umweltschutz, Recht (ASchG, AWG, Altfahrzeuge, Klimagase) | Bereich 8 |
-| M8 | Fachgespräch-Trainer Modul 2 und Probeprüfungen Modul 3 mit den Zeiten der MPO | Module 2 und 3 |
+| M8 ✅ | Fachgespräch-Trainer Modul 2 und Probeprüfungen Modul 3 mit den Zeiten der MPO | Module 2 und 3 |
 | P13 | Hochvolt vertiefen | Bereich 5 |
 
 Modul 4 (Ausbilderprüfung) und Modul 5 (Unternehmerprüfung) haben eigene Prüfungsordnungen und sind nicht
@@ -102,7 +104,7 @@ fahrzeugspezifisch. Sie kommen erst nach den fachlichen Modulen in Frage.
 
 **Umgesetzt in M0:** Die Zeitlimits der MPO kommen nicht in den bestehenden Auswahltest. Modul 3 besteht aus offenen
 Aufgaben; ein Auswahltest mit 140 Minuten wäre keine realistische Simulation. Die Zeiten stehen auf der Meister-Seite und
-kommen mit den Probeprüfungen in M8. Zu § 19: Bei angerechnetem Teil A (Abs. 8, 9) und bei ganz angerechnetem Modul 3
+gelten seit M8 in den Probeprüfungen, die nach Lernergebnissen ziehen und je Lernergebnis auswerten. Zu § 19: Bei angerechnetem Teil A (Abs. 8, 9) und bei ganz angerechnetem Modul 3
 (Abs. 10) regelt die Verordnung nur „mit Auszeichnung“. Der Notenrechner zeigt dann konservativ „bestanden“ mit Hinweis auf
 die Meisterprüfungsstelle.
 

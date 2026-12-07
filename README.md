@@ -279,7 +279,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   sichert das. Titel, die die Lösung verrieten, sind neutral. Verständnisfragen stehen vor den Labor-Fällen.
 - **Code:** Scheinwerfer-Fall bei 0,8–1,0 m zeigt beide Wertepaare, Blinkerlabor in Sekunden mit Textalternative,
   Tastaturfokus im Anhängerlabor, breite Schaltpläne seitlich verschiebbar, Messwerte der neuen Netzfälle im Test.
-- **Vorschläge des Rats** sind mit Paket 10 umgesetzt (siehe unten); offen bleibt „Wo misst du als Nächstes?“ als eigener Aufgabentyp.
+- **Vorschläge des Rats** sind mit Paket 10 umgesetzt (siehe unten); „Wo misst du als Nächstes?“ ist seit Paket M8 ein eigener Aufgabentyp.
 
 ## Paket 10 und geprüfte Lerninhalte aller Qualifikationsbereiche
 
@@ -342,6 +342,32 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 8 Sicherheit, Gesundheit, Umwelt | Brandschutz, Fluchtwege und Erste Hilfe (HV-Hinweis oben) | 9 | 2 | 1 |
 | 8 Sicherheit, Gesundheit, Umwelt | Abfall und Gewässerschutz in der Kfz-Werkstatt (HV-Hinweis oben) | 9 | 1 | 1 |
 
+## Paket M8: Fachgespräch-Trainer, Probeprüfungen Modul 3, Zeichenaufgabe, Messstrategie
+
+- **Lernergebnisse als Daten** (`LE_2A`, `LE_2B`, `PROBE` im Kern): wörtlich aus der Prüfungsordnung (§ 10 Abs. 2, § 11 Abs. 3,
+  §§ 13–16), automatisch gegen den PDF-Text geprüft. Zeiten und Anzahlen (20–30, 45–60, 120/140, 60/90, 45/60 Minuten;
+  10–18 Lernergebnisse; 3 von 6 Wahl-Lernergebnissen) stehen in `FACTS.meister.gegenstaende`. Die Zuordnung der
+  Lernergebnisse zu App-Themen ist eine Lernhilfe der App.
+- **Fachgespräch-Trainer** (`#/fachgespraech`): Teil A mit allen 5 Lernergebnissen, Teil B mit 10 bis 18 zufällig gezogenen.
+  Je Lernergebnis ein Gesprächsanlass aus einem geprüften Fall, Leitfragen je Bewertungskriterium (ohne eigene
+  Fachaussagen), in Teil B eine Zusatzfrage zu Konflikt- und Stresssituationen, Gesprächsuhr mit Mindestdauer und Ende,
+  Selbsteinschätzung je Kriterium. Die App vergibt keine Note (§ 19: Schulnoten durch die Kommission).
+- **Probeprüfungen Modul 3** (`#/probe`): Fachtechnologie, Planung und Technisches Zeichnen, Fachkalkulation,
+  Schadenskalkulation. Fälle je Lernergebnis ohne Doppel (`probeZiehen`), Fachkalkulation nur Rechenfälle, Uhr mit
+  geplanter Zeit und spätestem Ende nach der Prüfungsordnung, Auswertung in Prozent je Lernergebnis, kein Notenschlüssel.
+- **Zeichenaufgabe** (`#/zeichnen/<id>`, auch als Teil der Probeprüfung Planung und Zeichnen): auf Papier zeichnen, danach
+  Selbstkontrolle mit Prüfpunkten je Kriterium nach § 14 Abs. 2. Die Prüfpunkte stammen aus dem Thema „Planskizze und
+  Schaltplan“ und aus § 11 KDV 1967.
+- **„Wo misst du als Nächstes?“** (`typ: "naechste"`, Fälle `gsk-w1` bis `gsk-w3`): Messpunkte selbst wählen, jeder Wert
+  kommt aus dem Schaltungsmodell. Richtig ist nur der richtige Befund mit den beweisenden Messungen und höchstens so vielen
+  Messungen, wie die Halbierungsmethode im ungünstigsten Fall braucht. Ein geratener Befund zählt nicht.
+- **Export im Artefakt-Viewer:** Dort speichert die Fähigkeit `downloads` die Fortschrittsdatei (der Betrachter bestätigt);
+  im Browser bleibt der normale Download.
+- **Offene TODO-PRÜFEN erledigt:** OVE R 19 (Stufen-Kurzbeschreibungen aus dem Vorwort der Ausgabe 2021, Stufen der Ausgabe
+  2024 laut Inhaltsverzeichnis, Zusätze der AUVA M 410), CAN-Pegel (NXP TJA1042, Microchip MCP2561/2), Anhänger-Pin 12
+  (Erich Jaeger: reserviert, ISO 11446:2012). Korrigiert: Sichtprüfung der CNG-Zylinder nach dem geltenden Wortlaut der
+  UN R110 (die frühere „zugelassene oder anerkannte Stelle“ steht dort nicht mehr).
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
@@ -367,18 +393,18 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
       Planaufgaben, Thema Xenon/LED nachrüsten
 - [x] **Pakete M1–M7** Lerninhalte für alle acht Qualifikationsbereiche (Service, Karosserie, Motor, Antriebsstrang, Zündung,
       Fahrwerk, Elektronik, Sicherheit/Umwelt), unabhängig gegengeprüft
-- [ ] **Pakete 11–13 und M8** Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
+- [x] **Paket M8** Fachgespräch-Trainer (Modul 2), Probeprüfungen Modul 3 mit Zeichenaufgabe, Aufgabentyp
+      „Wo misst du als Nächstes?“
+- [ ] **Pakete 11–13** Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
       (die frühere Trainer-`index.html` mit 14 Fällen ist nicht mehr vorhanden; die Inhalte entstehen neu)
 
-## Offene Punkte (TODO-PRUEFEN)
+## Offene Punkte und Grenzen
 
-- CAN-High/CAN-Low gegen Masse: als „typisch, am Fahrzeug messen“ markiert. Eigene Oszi-Bilder lassen sich seit Paket 4
-  im CAN- und LIN-Thema als Referenz speichern.
-- OVE R 19:2024: Wortlaut von HV-1, HV-A und HV-3 aus dem Originaltext übernehmen. Die Stufen stehen im Thema
-  „Hochvolt: Freischalten“ (Aufbau) mit sichtbarem TODO-PRÜFEN.
+Seit Paket M8 steht in FACTS kein TODO-PRÜFEN mehr (ein Test erzwingt das). Bekannte Grenzen:
 - Reihenfolge der HV-Schütze und Vorladeschwellen: herstellerabhängig.
 - Generator: Grenzwert der Restwelligkeit herstellerabhängig.
-- Anhängersteckdose Pin 12: Die Sekundärquelle nennt Anhängererkennung, vor 2012 so vergeben; ältere Fahrzeuge können
-  ihn anders nutzen. Normtext ISO 11446-1:2012 prüfen.
+- OVE R 19:2024: Den Detailwortlaut der Stufen enthält nur der kostenpflichtige Volltext; die App zeigt die
+  Kurzbeschreibungen mit Quelle.
+- Anhängersteckdose Pin 12: Belegung in Normausgaben vor 2012 nicht frei zugänglich belegt.
 
 Deploy: siehe [DEPLOY.md](DEPLOY.md).

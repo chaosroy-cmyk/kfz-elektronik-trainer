@@ -4,7 +4,7 @@
    CACHE bei jeder Änderung an gecachten Dateien erhöhen. */
 "use strict";
 
-var CACHE = "kfz-trainer-v18-2026-12-07";
+var CACHE = "kfz-trainer-v19-2026-12-07";
 var ASSETS = [
   "./",
   "./index.html",

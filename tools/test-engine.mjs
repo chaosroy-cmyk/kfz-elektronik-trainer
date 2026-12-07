@@ -67,15 +67,18 @@ test("FACTS: Vorgabewerte (Dezember 2026) exakt", () => {
   assert.equal(F.hv.entladeU.v, 60); assert.equal(F.hv.entladeT.v, 5);
   assert.equal(F.ove.ausgabe.text, "2024-12-01");
   assert.equal(F.ove.stufen[0].id, "HV-0");
-  assert.match(F.ove.stufen.find(s => s.id === "HV-2").text, /Freischalten.*keine Arbeiten unter Spannung/);
-  assert.equal(F.ove.stufen.find(s => s.id === "HV-3").s, "TODO-PRUEFEN");
+  assert.match(F.ove.stufen.find(s => s.id === "HV-2").text, /Spannungsfreischaltung.*keine Arbeiten unter Spannung/);
+  assert.match(F.ove.stufen.find(s => s.id === "HV-3").text, /^Produktspezifische Kenntnisse/);
+  assert.equal(F.ove.stufen.map(s => s.id).sort().join(","), "HV-0,HV-1,HV-2,HV-3,HV-A");
+  // Paket M8: keine offenen TODO-PRÜFEN mehr in FACTS (OVE R 19, CAN-Pegel und Anhänger-Pin 12 belegt)
+  assert.ok(!JSON.stringify(F).includes("TODO-PRUEFEN"), "FACTS ohne TODO-PRÜFEN");
   const c = F.can.hs;
   assert.equal(c.rezessiv.v, 2.5); assert.equal(c.domHigh.v, 3.5); assert.equal(c.domLow.v, 1.5);
   assert.equal(c.diff.v, c.domHigh.v - c.domLow.v);
   assert.equal(c.abschluss.v, 120); assert.equal(c.messGesamt.v, 60); assert.equal(c.messEinFehlt.v, 120);
   assert.equal(c.messGesamt.v, c.abschluss.v / 2, "2 × 120 Ω parallel = 60 Ω");
   assert.equal(c.vwZentral.v, 66); assert.equal(c.vwZentral.s, "herstellerabhaengig");
-  assert.match(c.domHigh.n, /TODO-PRUEFEN/);
+  assert.match(c.domHigh.n, /zulässig 2,75 bis 4,5 V/); assert.match(c.domHigh.q, /TJA1042/);
   assert.deepEqual([F.can.klassisch.bytes.v, F.can.klassisch.rate.v], [8, 1]);
   assert.deepEqual([F.can.fd.bytes.v, F.can.fd.rate.v], [64, 8]);
   assert.deepEqual([F.can.xl.bytes.v, F.can.xl.rate.v], [2048, 20]);
@@ -1354,4 +1357,98 @@ test("Xenon/LED: Rechenfälle stimmen mit den Fachwerten überein", () => {
   assert.ok(fall("xl-2").fehlbilder.some(b => Math.abs(b.wert - X.d2sLeistung.v / X.d3sSpannung.v) < 1e-9), "D3S-Spannung als Fehlbild");
   assert.ok(X.xenonLichtstrom.v > X.reinigung2000.v, "D2S liegt über der 2000-lm-Grenze der Scheinwerferreinigung");
   assert.ok(K.MEISTER_BEREICHE.find(b => b.id === "elektrik").themen.includes("xenonled"));
+});
+
+/** Objekt aus dem VM-Kontext in ein normales Objekt umwandeln (für deepEqual) */
+const j = (x) => JSON.parse(JSON.stringify(x));
+
+test("Paket M8: Lernergebnisse, Zeiten und Themen-Zuordnung der Module 2 und 3", () => {
+  assert.equal(K.LE_2A.length, 5); assert.equal(K.LE_2B.length, 28);
+  [K.LE_2A, K.LE_2B].forEach((les) => les.forEach((x, i) => { assert.equal(x.nr, i + 1); assert.ok(x.text.length > 30 && !/[,;.]$|\sund$/.test(x.text), "LE " + x.nr + ": Text ohne Satzrest"); }));
+  const bekannt = new Set(K.MEISTER_BEREICHE.flatMap((b) => b.themen));
+  [...K.LE_2A, ...K.LE_2B].forEach((x) => { assert.ok(x.themen.length, "LE " + x.nr + " ohne Thema"); x.themen.forEach((t) => assert.ok(bekannt.has(t), "LE " + x.nr + ": Thema " + t + " unbekannt")); });
+  // Zeiten und Anzahlen kommen aus FACTS.meister (MPO §§ 10, 11, 13–16)
+  assert.deepEqual(j(K.meisterZeit("m2a")), { minuten: 20, ende: 30, leAuswahl: null, wahl: 0 });
+  assert.deepEqual(j(K.meisterZeit("m2b")), { minuten: 45, ende: 60, leAuswahl: [10, 18], wahl: 0 });
+  assert.deepEqual([["m3ft", 120, 140], ["m3pz", 120, 140], ["m3fk", 60, 90], ["m3sk", 45, 60]].map(([k]) => { const z = K.meisterZeit(k); return [k, z.minuten, z.ende]; }),
+    [["m3ft", 120, 140], ["m3pz", 120, 140], ["m3fk", 60, 90], ["m3sk", 45, 60]]);
+  assert.equal(K.PROBE.m3ft.le.length, 12); assert.equal(K.PROBE.m3ft.wahl.length, 6); assert.equal(K.meisterZeit("m3ft").wahl, 3);
+  // Kriterien: jedes Fachgespräch-Kriterium hat eine Leitfrage
+  Object.values(K.FACHGESPRAECH).forEach((f) => f.kriterien.forEach((k) => assert.ok(K.FG_LEITFRAGEN[k], f.key + ": Leitfrage für " + k)));
+  assert.equal(K.FACHGESPRAECH.m2a.kriterien.length, 3); assert.equal(K.FACHGESPRAECH.m2b.kriterien.length, 5);
+  // Probeprüfung Fachkalkulation: jedes Lernergebnis hat Rechenfälle in seinen Themen
+  K.probeLEs("m3fk", 1).forEach((le) => {
+    const zahl = le.themen.flatMap((t) => (K.AUFGABEN[t] || []).filter((f) => f.typ === "zahl"));
+    assert.ok(zahl.length >= K.PROBE.m3fk.jeLE, le.ref + ": nur " + zahl.length + " Rechenfälle");
+  });
+});
+
+test("Paket M8: Lernergebnisse ziehen, Fälle ohne Doppel, Selbsteinschätzung", () => {
+  const a = K.probeLEs("m3ft", 42), b = K.probeLEs("m3ft", 42);
+  assert.equal(a.length, 15); assert.equal(a.filter((x) => x.wahl).length, 3); assert.deepEqual(j(a), j(b));
+  assert.equal(new Set(a.map((x) => x.id)).size, 15);
+  const wahlen = new Set(); for (let s = 0; s < 40; s++) wahlen.add(K.probeLEs("m3ft", s).filter((x) => x.wahl).map((x) => x.ref).join("|"));
+  assert.ok(wahlen.size > 3, "Wahl-Lernergebnisse wechseln mit dem Seed");
+  assert.equal(K.probeLEs("m3pz", 1).length, 1);
+  // überlappende Gruppen: kein Fall doppelt, höchstens jeLE je Gruppe
+  const z = K.probeZiehen([{ id: "a", ids: ["1", "2", "3"] }, { id: "b", ids: ["2", "3", "4"] }, { id: "c", ids: ["1"] }], 2, 9);
+  const ids = z.map((x) => x.id);
+  assert.equal(new Set(ids).size, ids.length);
+  assert.ok(z.filter((x) => x.gebiet === "a").length === 2 && z.filter((x) => x.gebiet === "b").length >= 1 && z.filter((x) => x.gebiet === "b").length <= 2);
+  assert.ok(z.filter((x) => x.gebiet === "c").length <= 1);
+  // Fachgespräch: Teil A alle, Teil B 10 bis 18, sortiert, ohne Doppel
+  assert.deepEqual(j(K.fachgespraechZiehen("m2a", 3, 1)), [1, 2, 3, 4, 5]);
+  assert.equal(K.fachgespraechZiehen("m2b", 5, 1).length, 10);
+  assert.equal(K.fachgespraechZiehen("m2b", 30, 1).length, 18);
+  const le = K.fachgespraechZiehen("m2b", 14, 3);
+  assert.equal(le.length, 14); assert.equal(new Set(le).size, 14); assert.deepEqual([...le], [...le].sort((x, y) => x - y));
+  const r = K.fachgespraechAuswerten("m2a", [1, 2, 3], { 1: { "kundengerechte Kommunikation": 2 }, 2: { "kundengerechte Kommunikation": 0 } });
+  assert.deepEqual(j(r["kundengerechte Kommunikation"]), { n: 3, sicher: 1, teilweise: 0, unsicher: 1, offen: 1 });
+  assert.deepEqual(j(r["fachliche Kompetenz und Richtigkeit"]), { n: 3, sicher: 0, teilweise: 0, unsicher: 0, offen: 3 }, "nicht bewertet = offen, nicht unsicher");
+});
+
+test("Paket M8: Zeichenaufgaben – Prüfpunkte nach § 14 Abs. 2, Zahlen aus FACTS", () => {
+  const krit = K.PROBE.m3pz.kriterien, F = K.FACTS;
+  assert.ok(K.ZEICHENAUFGABEN.length >= 2);
+  for (const z of K.ZEICHENAUFGABEN) {
+    assert.equal(new Set(K.ZEICHENAUFGABEN.map((x) => x.id)).size, K.ZEICHENAUFGABEN.length);
+    z.pruefpunkte.forEach((p) => assert.ok(krit.includes(p.k), z.id + ": Kriterium " + p.k));
+    krit.forEach((k) => assert.ok(z.pruefpunkte.some((p) => p.k === k), z.id + ": kein Prüfpunkt für " + k));
+    assert.ok(z.themen.includes("ka-planskizze"));
+  }
+  // Grenzwerte im Prüfpunkt stammen aus den belegten Fachwerten (KDV § 11 Abs. 1)
+  const w = Object.fromEntries(F.bereich_karosserie ? Object.entries(F.bereich_karosserie) : []);
+  const txt = K.ZEICHENAUFGABEN[0].pruefpunkte.map((p) => p.text).join(" ");
+  assert.ok(w.kdv11Candela && w.kennzahlSumme, "Fachwerte kdv11Candela/kennzahlSumme vorhanden");
+  assert.ok(txt.includes(String(w.kdv11Candela.v).replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " cd"), "Lichtstärke wie in FACTS");
+  assert.ok(txt.includes("höchstens " + w.kennzahlSumme.v), "Kennzahlsumme wie in FACTS");
+  // Rechenbeispiel der Aufgabe passt zum Fall ka-p-4 (55 W, 12 V)
+  assert.match(K.ZEICHENAUFGABEN[0].aufgabe, /Rechenbeispiel/);
+});
+
+test("Paket M8: Wo misst du als Nächstes? – Werte aus dem Modell, Beweis, Halbierung, Bewertung", () => {
+  const faelle = Object.values(K.AUFGABEN).flat().filter((f) => f.typ === "naechste");
+  assert.ok(faelle.length >= 3);
+  for (const f of faelle) {
+    const hoch = (id) => K.naechsteWert(f, id).wert > 1, punkte = f.messpunkte.map((m) => m.id);
+    // Beweis: Punkt vor der Fehlerstelle hat Spannung, Punkt dahinter 0 V (bei einem Beweispunkt ist Batterie-Minus der zweite)
+    assert.ok(hoch(f.beweis[0]), f.id + ": erster Beweispunkt muss Spannung haben");
+    if (f.beweis[1]) assert.ok(!hoch(f.beweis[1]), f.id + ": zweiter Beweispunkt 0 V");
+    // Unterbrechung: alle Punkte vor der Fehlerstelle hoch, danach 0 V (monoton entlang der Messpunktreihe)
+    const w = punkte.map(hoch), grenze = w.indexOf(false) < 0 ? w.length : w.indexOf(false);
+    assert.ok(w.every((x, i) => x === i < grenze), f.id + ": Spannungsverlauf monoton");
+    // Halbierungsmethode findet die Grenze in höchstens maxMessungen; maxMessungen = ⌈log2(Abschnitte)⌉
+    let lo = 0, hi = punkte.length, n = 0;
+    while (lo < hi) { const m = Math.floor((lo + hi) / 2); n++; if (w[m]) lo = m + 1; else hi = m; }
+    assert.equal(lo, grenze); assert.ok(n <= f.maxMessungen, f.id + ": Halbierung braucht " + n);
+    assert.equal(f.maxMessungen, Math.ceil(Math.log2(punkte.length + 1)), f.id + ": maxMessungen = Halbierung im ungünstigsten Fall");
+    f.antworten.forEach((o) => { if (o.id !== f.loesung) assert.ok(o.warum, f.id + ": warum für " + o.id); });
+    // Bewertung
+    const bew = (mess, b) => K.fallBewerten(f, "m:" + mess.join(",") + "|b:" + b);
+    assert.ok(bew(f.beweis, f.loesung).ok, f.id + ": Beweis + richtiger Befund");
+    assert.equal(bew([], f.loesung).ok, false, f.id + ": geraten ohne Messung zählt nicht");
+    assert.equal(bew(punkte, f.loesung).ok, punkte.length <= f.maxMessungen, f.id + ": alle Punkte messen ist zu viel");
+    assert.equal(bew(f.beweis, f.antworten.find((o) => o.id !== f.loesung).id).ok, false);
+    assert.equal(K.fallBewerten(f, "m:" + f.beweis.join(",") + "|b:").offen, true, "ohne Befund offen");
+  }
 });

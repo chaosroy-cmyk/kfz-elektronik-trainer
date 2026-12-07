@@ -34,7 +34,8 @@
   "bgs62646": "BGS technic, Bedienungsanleitung Druckverlusttester 62646 (Kopie auf Händlerseite) : https://media.contorion.de/content/pdf/bgs_technic/de/62646_d_e_f_s_i.pdf",
   "bgs9669": "BGS technic, Bedienungsanleitung Kompressionstester 9669 (Kopie auf Händlerseite) : https://media.contorion.de/content/pdf/bgs/de/9669_d_e_f_s.pdf",
   "motometer": "MOTOMETER, Bedienungsanleitung Kompressionsdruckschreiber KPS : https://motometer.de/wp-content/uploads/2025/01/KPS_Bedienungsanleitung_manual.pdf",
-  "europa": "Europa-Lehrmittel, Praxisorientiertes Rechnen Kraftfahrzeugtechnik, Leseprobe (Hubraum, Verdichtung, Leistung) : https://www.europa-lehrmittel.de/leseprobe/22307-1.pdf"
+  "europa": "Europa-Lehrmittel, Praxisorientiertes Rechnen Kraftfahrzeugtechnik, Leseprobe (Hubraum, Verdichtung, Leistung) : https://www.europa-lehrmittel.de/leseprobe/22307-1.pdf",
+  "r110rev7": "UN Regulation No. 110, Revision 7 (E/ECE/TRANS/505/Rev.2/Add.109/Rev.7, 17.05.2024, konsolidiert bis zur 05-Änderungsserie), Anhang 3A Abs. 4.1.4.1, englisch, selbst gelesen am 07.12.2026; seither gilt die 06-Änderungsserie: https://documents.un.org/doc/undoc/gen/g24/083/48/pdf/g2408348.pdf"
  },
  "werte": [
   {
@@ -447,10 +448,11 @@
    "t": "Sichtprüfung CNG-Zylinder",
    "v": 48,
    "u": "Monate",
-   "text": "mindestens alle 48 Monate und bei jedem Wiedereinbau, durch zugelassene oder anerkannte Stelle nach Herstellerangaben",
+   "text": "mindestens alle 48 Monate nach Inbetriebnahme am Fahrzeug und bei jedem Wiedereinbau, nach Herstellerangaben",
    "s": "belegt",
-   "q": "r110",
-   "zitat": "mindestens alle 48 Monate und bei einem Wiedereinbau visuell auf äußere Schäden zu prüfen"
+   "q": "r110rev7",
+   "zitat": "Each cylinder shall be visually inspected at least every 48 months after the date of its entry into service on the vehicle (vehicle registration), and at the time of any reinstallation, for external damage and deterioration.",
+   "n": "Die frühere Vorgabe einer von der Behörde zugelassenen oder anerkannten Stelle steht in der geltenden Fassung nicht mehr."
   },
   {
    "key": "gsLpg80",
@@ -1759,10 +1761,11 @@
     "dguv5109",
     "omv",
     "dinG95",
-    "aschg"
+    "aschg",
+    "r110rev7"
    ],
    "funktion": "<p>Gasfahrzeuge nutzen Kraftstoffe, die bei Umgebungsbedingungen gasförmig sind. Daraus folgen zwei Kernthemen für die Werkstatt: <b>hoher Druck</b> im Speicher und das <b>Verhalten des Gases</b> bei einem Austritt.</p><dl><dt>CNG (Compressed Natural Gas, verdichtetes Erdgas)</dt><dd>Erdgas besteht hauptsächlich aus Methan und wird auf ca. 200 bar verdichtet. UN R110 definiert den Arbeitsdruck eines CNG-Zylinders mit 20 MPa bei 15 °C; der maximale Fülldruck beträgt 26 MPa. Erdgas ist leichter als Luft; sein Zünd- und Explosionsbereich liegt bei etwa 5 bis 15 Vol.-% in Luft.</dd><dt>LPG (Liquefied Petroleum Gas, Flüssiggas, Autogas)</dt><dd>Gemisch aus Propan und Butan, im Tank flüssig. Bei 20 °C stellt sich ein Tankdruck von ca. 8 bar ein, bei 50 °C ca. das Doppelte. LPG ist im gasförmigen Zustand <b>schwerer als Luft</b> und sammelt sich in Gruben, Schächten und Kellern.</dd><dt>CGH2 (Druckwasserstoff) und Brennstoffzelle</dt><dd>Wasserstoff wird mit einem Tankdruck bis 700 bar (bei 15 °C) gespeichert und ist leichter als Luft. Im <b>Brennstoffzellensystem</b> wird Wasserstoff mit Luft umgesetzt, als Abgas entsteht Wasserdampf. Die Brennstoffzelle liefert elektrische Energie für einen elektrischen Antrieb mit <b>Hochvoltsystem</b>; Arbeiten daran nur mit Qualifikation und nach Herstellervorgabe.</dd></dl><h3>Rechtsrahmen und Regeln</h3><ul><li>Bauteile und Einbau: UN R110 (CNG), UN R67 (LPG), UN R134 (Wasserstoff).</li><li>In Österreich behandelt die ÖVGW-Richtlinie G 95 „CNG-Kraftstoffanlagen für Kraftfahrzeuge und Arbeitsfahrzeuge“ Ausführung, Einbau, Genehmigung und Betrieb; maßgeblich ist die jeweils aktuelle Ausgabe der ÖVGW. Tankstellen verweisen darauf: Die OMV-Tankanleitung erlaubt keine Selbstbedienung für Fahrzeuge, deren CNG-System nicht ECE-R 110 oder ÖVGW G 95 entspricht.</li><li>Arbeitsschutz: Der Arbeitgeber muss die Gefahren ermitteln und beurteilen (§ 4 ASchG) und die Arbeitnehmer nachweislich unterweisen, unter anderem vor Aufnahme der Tätigkeit und bei Einführung neuer Arbeitsmittel (§ 14 ASchG).</li></ul>",
-   "aufbau": "<h3>CNG-Anlage</h3><p>Druckzylinder mit Ventilen und Sicherheitseinrichtungen, Hochdruckleitungen, Druckregler und Gaseinblasventile. Jeder Zylinder ist nach UN R110 nach Inbetriebnahme mindestens alle 48 Monate und bei jedem Wiedereinbau visuell auf äußere Schäden zu prüfen, auch unter den Halterungen, und zwar durch eine von der Behörde zugelassene oder anerkannte Stelle nach Angaben des Herstellers.</p><h3>LPG-Anlage</h3><p>Behälter mit Mehrventil, darin das <b>80-%-Füllstoppventil</b>, das die Füllmenge auf 80 % des Rauminhalts begrenzt. Elektrisch betätigte Ventile müssen nach UN R67 bei abgeschalteter Energieversorgung geschlossen sein. Dazu kommen Verdampfer-Druckregler und Einblasventile.</p><h3>Wasserstoff-Brennstoffzellenfahrzeug</h3><ul><li><b>Speichersystem:</b> nach UN R134 Nennbetriebsdruck (NWP, bezogen auf 15 °C) höchstens 70 MPa; Lebensdauer nach Herstellerangabe (Außerbetriebnahmedatum am Behälter, höchstens 25 Jahre nach Herstellung); der höchstzulässige Betankungsdruck (MFP), also der maximale Druck beim Betanken, beträgt 125 % des NWP.</li><li><b>TPRD</b> (thermisch ausgelöste Druckentlastungseinrichtung): öffnet bei einer bestimmten Temperatur und lässt das Gas ab; sie schließt danach nicht wieder.</li><li><b>Absperrventil</b> am Behälter: ist ohne Stromversorgung standardmäßig geschlossen.</li><li>Brennstoffzellenstapel, Hochvoltbatterie, Leistungselektronik und Elektromotor. Arbeiten daran nur mit Qualifikation und nach Herstellervorgabe.</li></ul><table class='tab'><thead><tr><th>Gas</th><th>Speicherung</th><th>Dichte im Vergleich zu Luft</th></tr></thead><tbody><tr><td>Erdgas (CNG)</td><td>ca. 200 bar</td><td>leichter, steigt auf</td></tr><tr><td>Flüssiggas (LPG)</td><td>flüssig, ca. 8 bar bei 20 °C</td><td>schwerer, sinkt ab</td></tr><tr><td>Wasserstoff (CGH2)</td><td>bis 700 bar bei 15 °C</td><td>leichter, steigt auf</td></tr></tbody></table>",
+   "aufbau": "<h3>CNG-Anlage</h3><p>Druckzylinder mit Ventilen und Sicherheitseinrichtungen, Hochdruckleitungen, Druckregler und Gaseinblasventile. Jeder Zylinder ist nach UN R110 mindestens alle 48 Monate nach Inbetriebnahme am Fahrzeug und bei jedem Wiedereinbau visuell auf äußere Schäden und Verschlechterung zu prüfen, nach den Angaben des Herstellers.</p><h3>LPG-Anlage</h3><p>Behälter mit Mehrventil, darin das <b>80-%-Füllstoppventil</b>, das die Füllmenge auf 80 % des Rauminhalts begrenzt. Elektrisch betätigte Ventile müssen nach UN R67 bei abgeschalteter Energieversorgung geschlossen sein. Dazu kommen Verdampfer-Druckregler und Einblasventile.</p><h3>Wasserstoff-Brennstoffzellenfahrzeug</h3><ul><li><b>Speichersystem:</b> nach UN R134 Nennbetriebsdruck (NWP, bezogen auf 15 °C) höchstens 70 MPa; Lebensdauer nach Herstellerangabe (Außerbetriebnahmedatum am Behälter, höchstens 25 Jahre nach Herstellung); der höchstzulässige Betankungsdruck (MFP), also der maximale Druck beim Betanken, beträgt 125 % des NWP.</li><li><b>TPRD</b> (thermisch ausgelöste Druckentlastungseinrichtung): öffnet bei einer bestimmten Temperatur und lässt das Gas ab; sie schließt danach nicht wieder.</li><li><b>Absperrventil</b> am Behälter: ist ohne Stromversorgung standardmäßig geschlossen.</li><li>Brennstoffzellenstapel, Hochvoltbatterie, Leistungselektronik und Elektromotor. Arbeiten daran nur mit Qualifikation und nach Herstellervorgabe.</li></ul><table class='tab'><thead><tr><th>Gas</th><th>Speicherung</th><th>Dichte im Vergleich zu Luft</th></tr></thead><tbody><tr><td>Erdgas (CNG)</td><td>ca. 200 bar</td><td>leichter, steigt auf</td></tr><tr><td>Flüssiggas (LPG)</td><td>flüssig, ca. 8 bar bei 20 °C</td><td>schwerer, sinkt ab</td></tr><tr><td>Wasserstoff (CGH2)</td><td>bis 700 bar bei 15 °C</td><td>leichter, steigt auf</td></tr></tbody></table>",
    "fehler": "<h3>Gefahren erkennen</h3><ul><li><b>LPG-Austritt:</b> Das Gas fließt in Vertiefungen wie Gruben und Schächte und verdrängt dort die Luft; es entstehen zündfähige Gemische und Erstickungsgefahr. Fahrzeug mit Gasgeruch nicht über eine Grube stellen, tiefer gelegene Bereiche kontrollieren.</li><li><b>CNG- oder H2-Austritt:</b> Das Gas steigt auf. Zündquellen können sich weit über der Austrittsstelle befinden, etwa Hallenbeleuchtung, Heizstrahler oder Lüfter.</li><li><b>Hoher Druck:</b> Beschädigte Leitungen oder Zylinder können schlagartig versagen. Bei jedem Wiedereinbau wird ein CNG-Zylinder visuell geprüft; nach einer Kollision ist er zusätzlich von einer vom Hersteller autorisierten Stelle erneut zu prüfen (UN R110).</li><li><b>Hochvolt (Brennstoffzellenfahrzeug):</b> Zusätzlich zur Gas-Qualifikation ist eine Hochvolt-Qualifizierung nötig. Freischalten und alle Arbeiten am HV-System nur mit Qualifikation und nach Herstellervorgabe.</li></ul><h3>Typische Kundenanliegen</h3><dl><dt>„Der LPG-Tank wird nie ganz voll.“</dt><dd>Normal: Das 80-%-Füllstoppventil begrenzt auf 80 % des Rauminhalts. Kein Fehler, kein Eingriff.</dd><dt>Gasgeruch nach dem Tanken</dt><dd>Fahrzeug ins Freie, Zündquellen fernhalten, Dichtheitsprüfung nur durch qualifiziertes Personal nach Herstellervorgabe.</dd><dt>Unfallschaden am Unterboden eines CNG-Fahrzeugs</dt><dd>Nach einer Kollision die Zylinder von einer vom Hersteller autorisierten Stelle erneut prüfen lassen (UN R110), sofern die Behörde nichts anderes anordnet; beschädigte Zylinder gehen zur Begutachtung an den Hersteller. Werden Zylinder aus- und wieder eingebaut, kommt die Sichtprüfung beim Wiedereinbau hinzu.</dd></dl><h3>Organisation im Betrieb</h3><p>Nach § 4 ASchG Gefahren ermitteln und beurteilen, daraus Maßnahmen festlegen (Abstellplatz für Fahrzeuge mit Gasaustritt, Lüftung, Zündquellen, Gasmessgeräte), nach § 14 ASchG nachweislich unterweisen. Die deutsche Fachinformation FBHM-099 beschreibt dazu abgestufte Qualifizierungen vom Bedienen bis zu Arbeiten am Gassystem; sie ist eine fachliche Orientierung, für Österreich gelten ASchG und die Herstellervorgaben.</p>",
    "faelle": [
     {
@@ -1869,12 +1872,12 @@
       },
       {
        "id": "b",
-       "text": "Sichtprüfung durch eine zugelassene oder anerkannte Stelle"
+       "text": "Sichtprüfung auf äußere Schäden nach Herstellerangaben"
       },
       {
        "id": "c",
        "text": "Ein Wasserdruckversuch durch den Lehrling nach Augenmaß",
-       "warum": "Die Prüfung ist einer zugelassenen oder anerkannten Stelle nach Herstellerangaben vorbehalten."
+       "warum": "Verlangt ist beim Wiedereinbau eine Sichtprüfung auf äußere Schäden nach den Angaben des Herstellers, kein improvisierter Druckversuch."
       },
       {
        "id": "d",
@@ -1883,7 +1886,7 @@
       }
      ],
      "loesung": "b",
-     "erklaerung": "Nach UN R110 ist jeder Zylinder mindestens alle 48 Monate und bei einem Wiedereinbau visuell auf äußere Schäden zu prüfen, auch unter den Halterungen. Die Sichtprüfung ist von einer zugelassenen oder anerkannten Stelle nach den Angaben des Herstellers durchzuführen. Als Meister plant man diese Prüfung bei der Reparatur gleich ein."
+     "erklaerung": "Nach UN R110 (Anhang 3A Abs. 4.1.4.1) ist jeder Zylinder mindestens alle 48 Monate nach Inbetriebnahme am Fahrzeug und bei jedem Wiedereinbau visuell auf äußere Schäden und Verschlechterung zu prüfen, nach den Angaben des Herstellers. Als Meister plant man diese Prüfung bei der Reparatur gleich ein."
     },
     {
      "id": "mt-gs-05",

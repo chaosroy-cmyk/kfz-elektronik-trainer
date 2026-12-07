@@ -236,7 +236,7 @@ server.listen(0, "127.0.0.1", async () => {
     }
     pruefe(!fehler.some(f => f.startsWith("HV-Hinweis")), "HV-Sicherheitshinweis auf allen 20 HV-Seiten oben sichtbar");
     await p.goto(base + "index.html#/thema/hv-freischalten/aufbau"); await p.waitForSelector(".tabinhalt");
-    pruefe((await p.$$(".tabinhalt .st-TODO-PRUEFEN")).length === 3, "OVE R 19: HV-1, HV-A, HV-3 als TODO-PRÜFEN gekennzeichnet");
+    pruefe((await p.$$(".tabinhalt .st-TODO-PRUEFEN")).length === 0 && /HV-3: Produktspezifische Kenntnisse/.test(await txt(".tabinhalt")), "OVE R 19: Stufen mit Wortlaut, kein TODO-PRÜFEN mehr");
     await p.goto(base + "index.html#/thema/hv-freischalten/animation"); await p.waitForSelector(".fs-opt");
     await p.click("[data-schritt='beruehrungslos']");
     pruefe(/berührungslose Prüfer sind zum Nachweis/i.test(await txt(".fs-meldung")), "Freischalten: berührungsloser Prüfer wird abgelehnt");
@@ -749,8 +749,50 @@ server.listen(0, "127.0.0.1", async () => {
 
     await p.goto(base + "index.html#/fakten");
     pruefe((await p.$$(".fakt")).length > 50, "Fachwerte-Seite listet alle FACTS");
-    pruefe((await p.$$(".st-TODO-PRUEFEN")).length >= 3, "TODO-PRÜFEN sichtbar gekennzeichnet");
+    pruefe((await p.$$(".fakt .st-TODO-PRUEFEN")).length === 0 && (await p.$$(".fakt .st-nominal")).length > 0, "Keine offenen TODO-PRÜFEN mehr bei den Fachwerten (Legende ausgenommen)");
     await shot("fakten.png");
+
+    // Paket M8: Fachgespräch-Trainer, Probeprüfungen Modul 3, Zeichenaufgabe, „Wo misst du als Nächstes?“
+    const prWeg = () => p.evaluate(() => sessionStorage.setItem("kfz-elektronik-trainer.pruefung", "null"));
+    await p.goto(base + "index.html#/fachgespraech"); await p.waitForSelector("#fgB");
+    await p.selectOption("#fgAnzahl", "10"); await p.click("#fgB"); await p.waitForSelector(".le-text");
+    pruefe(/Lernergebnis § 11 Abs\. 3 Z \d+/.test(await txt("h2")) && /Gesprächszeit 0:0\d · mindestens 45 min/.test(await txt("#fgUhr")), "Fachgespräch B: Lernergebnis nach § 11 Abs. 3 und Gesprächsuhr");
+    pruefe((await p.$$(".fg-krit")).length === 5 && /Zusatzfrage:/.test(await txt(".fg-fragen")), "Fachgespräch B: fünf Kriterien mit Konflikt-Zusatzfrage");
+    await p.check(".fg-krit:nth-of-type(1) input[value='2']");
+    await p.click("#fgEnde"); await p.waitForSelector("table");
+    pruefe(/kürzer als die Mindestdauer von 45 Minuten/.test(await txt("main")) && /keine Note/.test(await txt("main")), "Fachgespräch: Auswertung mit Zeitprüfung, keine Note");
+    await shot("fachgespraech.png");
+    await p.goto(base + "index.html#/fachgespraech"); await p.click("#fgA"); await p.waitForSelector(".le-text");
+    pruefe((await p.$$(".fg-krit")).length === 3 && / von 5/.test(await txt(".pr-kopf")), "Fachgespräch A: fünf Lernergebnisse, drei Kriterien");
+    await prWeg();
+    await p.goto(base + "index.html#/probe"); await p.reload(); await p.waitForSelector(".probe-start");
+    pruefe((await p.$$(".probe-start")).length === 4, "Probeprüfungen: vier Gegenstände von Modul 3");
+    await p.click(".probe-start[data-probe='m3ft']"); await p.waitForSelector("#weiter");
+    const prFt = await p.evaluate(() => JSON.parse(sessionStorage.getItem("kfz-elektronik-trainer.pruefung")));
+    pruefe(prFt.les.length === 15 && prFt.les.filter(l => l.wahl).length === 3 && new Set(prFt.fragen.map(f => f.id)).size === prFt.fragen.length,
+      "Fachtechnologie: 12 + 3 Lernergebnisse, kein Fall doppelt");
+    pruefe(/Restzeit 1(40:00|39:5\d) · geplant 120 min/.test(await txt("#uhr")), "Fachtechnologie: Ende nach 140 min, geplant 120 min");
+    await p.goto(base + "index.html#/pruefung/abgabe"); await p.click("#abgeben"); await p.waitForSelector("h2");
+    pruefe(/Nach Lernergebnis \(§ 13\)/.test(await txt("main")) && /rechnet Prozent nicht in Noten um/.test(await txt("main")), "Probeprüfung: Auswertung je Lernergebnis, kein Notenschlüssel");
+    await prWeg();
+    await p.goto(base + "index.html#/probe"); await p.reload(); await p.waitForSelector(".probe-start");
+    await p.click(".probe-start[data-probe='m3pz']"); await p.waitForSelector(".le-text");
+    pruefe(/Zeichenaufgabe:/.test(await txt("h2")), "Planung und Zeichnen: beginnt mit der Zeichenaufgabe");
+    await p.click("text=Weiter zu Frage 1"); await p.waitForSelector("#zurueck");
+    await p.goto(base + "index.html#/pruefung/abgabe"); await p.click("#abgeben"); await p.waitForSelector("#zCheck");
+    await p.check("#zCheck input[data-pp='0']");
+    pruefe(/1 von \d+ Prüfpunkten erfüllt/.test(await txt("#zStand")), "Zeichenaufgabe: Selbstkontrolle nach § 14 Abs. 2 nach der Abgabe");
+    const pz = await p.evaluate(() => JSON.parse(localStorage.getItem("kfz-elektronik-trainer.v1")).pruefungen[0]);
+    pruefe(pz.art === "m3pz" && pz.zeichnen && pz.zeichnen.erfuellt === 1, "Probeprüfung und Zeichen-Selbstkontrolle gespeichert");
+    await shot("probe-zeichnen.png");
+    await prWeg();
+    await p.goto(base + "index.html#/fall/gsk-w1"); await p.reload(); await p.waitForSelector("[data-mp='N2']");
+    await p.click("[data-mp='N2']"); await p.click("[data-mp='N1']"); await p.check("input[value='s1']"); await p.click("#pruefen");
+    pruefe(/Richtig!/.test(await txt("#rueck")) && /12,60 V/.test(await txt("#nxProt")), "Wo misst du als Nächstes? N2 → N1 findet S1, Werte aus dem Modell");
+    await p.goto(base + "index.html#/fall/gsk-w2"); await p.waitForSelector("[data-mp='N1']");
+    await p.click("[data-mp='N1']"); await p.check("input[value='h1']"); await p.click("#pruefen");
+    pruefe(/nicht bewiesen/.test(await txt("#rueck")), "Wo misst du als Nächstes? Richtiger Befund ohne Beweismessung zählt nicht");
+
 
     await p.goto(base + "index.html#/fortschritt");
     const [dl] = await Promise.all([p.waitForEvent("download"), p.click("#exp")]);

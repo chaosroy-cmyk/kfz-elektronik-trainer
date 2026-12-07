@@ -1452,3 +1452,26 @@ test("Paket M8: Wo misst du als Nächstes? – Werte aus dem Modell, Beweis, Hal
     assert.equal(K.fallBewerten(f, "m:" + f.beweis.join(",") + "|b:").offen, true, "ohne Befund offen");
   }
 });
+
+test("P13: Vorladung des Zwischenkreises (RC mit Leckpfad)", () => {
+  // Rechenbeispiel 400 V, 50 Ω, 1000 µF: τ = 50 ms, Spitzenstrom 8 A, nach 5 τ 99,3 % (FACTS.kondensator.laden5)
+  const v0 = K.vorladung(400, 50, 1000e-6, Infinity, 0);
+  nah(v0.tau, 0.05); nah(v0.iSpitze, 8); nah(v0.u, 0); nah(v0.i, 8); nah(v0.uEnd, 400);
+  assert.ok(Math.abs(K.vorladung(400, 50, 1000e-6, Infinity, 0.25).anteil * 100 - K.FACTS.kondensator.laden5.v) < 0.05);
+  // gleicher Verlauf wie rcLaden ohne Leckpfad
+  nah(K.vorladung(400, 50, 1000e-6, Infinity, 0.03).u, K.rcLaden(400, 50, 1000e-6, 0.03).u);
+  // Schwelle 95 %: t = −τ · ln(0,05)
+  nah(K.vorladeZeit(400, 50, 1000e-6, Infinity, 0.95), -0.05 * Math.log(0.05));
+  // Leckpfad 500 Ω: Endspannung 400 · 500/550 = 363,6 V < 380 V (95 %) → Schwelle nie erreicht; τ = (50 ∥ 500) · C
+  const v1 = K.vorladung(400, 50, 1000e-6, 500, 1e9);
+  nah(v1.uEnd, 400 * 500 / 550); nah(v1.u, v1.uEnd); nah(v1.tau, 50 * 500 / 550 * 1e-3);
+  nah(v1.i, (400 - v1.uEnd) / 50, 1e-6, "Dauerstrom durch den Leckpfad");
+  assert.equal(K.vorladeZeit(400, 50, 1000e-6, 500, 0.95), Infinity);
+  // Leckpfad 1 kΩ: 380,95 V liegt knapp über der Schwelle – erreicht, aber spät
+  assert.ok(K.vorladeZeit(400, 50, 1000e-6, 1000, 0.95) > 5 * 0.05 * 1000 / 1050);
+  // Leckpfad 5 kΩ: 396 V ≥ 380 V → Schwelle wird erreicht, aber später als ohne Leck
+  assert.ok(K.vorladeZeit(400, 50, 1000e-6, 5000, 0.95) > K.vorladeZeit(400, 50, 1000e-6, Infinity, 0.95));
+  // Fachwerte mit Quelle, Reihenfolge herstellerabhängig
+  assert.equal(K.FACTS.hv.vorladeZweck.s, "belegt"); assert.match(K.FACTS.hv.vorladeZweck.q, /SLVAFB0/);
+  assert.equal(K.FACTS.hv.vorladeBeispiel.s, "herstellerabhaengig");
+});

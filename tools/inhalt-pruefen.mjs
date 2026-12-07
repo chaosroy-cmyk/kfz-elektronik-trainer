@@ -33,6 +33,8 @@ for (const t of d.themen || []) {
   const wo = "Thema " + t.id;
   if (!/^[a-z0-9-]+$/.test(t.id || "")) F(wo + ": id ungültig");
   if (!t.titel || !t.gebiet) F(wo + ": titel/gebiet fehlt");
+  if (t.animation !== undefined && !/^[a-z]+$/.test(t.animation)) F(wo + ": animation ungültig (Name eines Labors im Kern)");
+  if (!t.hv && /\bHV\b|Hochvolt/.test(t.titel + t.funktion + t.aufbau)) W(wo + ": behandelt Hochvolt, aber \"hv\": true fehlt");
   for (const q of t.quellen || []) if (!qk.has(q)) F(wo + ": Quelle unbekannt " + q);
   if (!(t.quellen || []).length) F(wo + ": keine quellen");
   for (const k of ["funktion", "aufbau", "fehler"]) html(t[k], wo + "." + k);

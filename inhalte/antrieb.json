@@ -32,7 +32,8 @@
   "tuw-gelenk": "Stachel (TU Wien): Das Gleichlauf-Kugelgelenk, Tagungsband SDG-Symposium Dresden 2000 : https://www.geometrie.tuwien.ac.at/stachel/087_Gleichlauf.pdf",
   "rial": "RIAL (Leichtmetallräder-Hersteller): Einpresstiefe – what is ET? : https://rial.de/en/2020/03/04/einpresstiefe/",
   "conti-tpms": "Continental Aftermarket, TPMS PRO Bedienungsanleitung (RDKS-Servicegerät) : https://www.continental-aftermarket.com/media/3428/continental_tpms_pro_bedienungsanleitung_de.pdf",
-  "haw-rdks": "Jaganjac: Untersuchung zur Kundenakzeptanz und Wirksamkeit von Reifendruckkontrollsystemen, Bachelorarbeit HAW Hamburg 2025 : https://reposit.haw-hamburg.de/bitstream/20.500.12738/19329/1/BA_Untersuchung%20zur%20Kundenakzeptanz%20und%20Wirksamkeit%20von%20Reifendruckkontrollsystemen_geschw%c3%a4rzt.pdf"
+  "haw-rdks": "Jaganjac: Untersuchung zur Kundenakzeptanz und Wirksamkeit von Reifendruckkontrollsystemen, Bachelorarbeit HAW Hamburg 2025 : https://reposit.haw-hamburg.de/bitstream/20.500.12738/19329/1/BA_Untersuchung%20zur%20Kundenakzeptanz%20und%20Wirksamkeit%20von%20Reifendruckkontrollsystemen_geschw%c3%a4rzt.pdf",
+  "tud-kupplung": "TU Darmstadt, Fachgebiet Produktentwicklung und Maschinenelemente (Prof. Dr.-Ing. E. Kirchner), Lehrmodell „Nass laufende Lamellen-Schaltkupplung mit Hebelbetätigung“, 12.09.2018 : https://www.pmd.tu-darmstadt.de/media/fachgebietpmd_1/lehre_7/im_i_lehrmodelle/mechanische_Lamellen_Schaltkupplung.pdf"
  },
  "werte": [
   {
@@ -637,6 +638,17 @@
    "s": "belegt",
    "q": "conti-tpms",
    "zitat": "Sie beträgt in der Regel 433 MHz für Europa und 315 MHz für die USA und Japan."
+  },
+  {
+   "key": "akKupplMoment",
+   "t": "Übertragbares Moment einer Reibkupplung",
+   "v": null,
+   "u": null,
+   "text": "Moment = Anpresskraft · Zahl der Reibflächen · Reibwert · mittlerer Reibradius",
+   "s": "belegt",
+   "q": "tud-kupplung",
+   "zitat": "Übertragbares Moment Tk = Fax ⋅ zc ⋅ μ ⋅ rm",
+   "n": "Die Einscheiben-Trockenkupplung hat zwei Reibflächen, weil die Kupplungsscheibe beidseitig belegt ist."
   }
  ],
  "themen": [
@@ -652,7 +664,8 @@
     "luk-dkg",
     "schaeffler-kol14",
     "vw-dsg",
-    "abgb1168a"
+    "abgb1168a",
+    "tud-kupplung"
    ],
    "funktion": "<p>Die <b>Kupplung</b> verbindet den Motor mit dem Getriebe und kann diese Verbindung trennen. Sie macht das <b>Anfahren</b> möglich (der laufende Motor wird über eine gezielt rutschende Kupplung – <i>Schlupf</i> = Drehzahlunterschied zwischen den Reibpartnern – an das stehende Fahrzeug angekoppelt), sie unterbricht beim <b>Schalten</b> den Kraftfluss, damit das Getriebe ohne Last den Gang wechseln kann, und sie hilft, Drehschwingungen des Motors vom Getriebe fernzuhalten.</p>\n<h3>Prinzip Reibschluss</h3>\n<p>Die <b>Einscheiben-Trockenkupplung</b> überträgt das Drehmoment durch Reibung: Eine <i>Tellerfeder</i> (kegelförmige Ringfeder) in der Kupplungsdruckplatte presst die beidseitig belegte Kupplungsscheibe zwischen Schwungrad und Anpressplatte. Das übertragbare Moment steigt mit der Anpresskraft, dem Reibwert der Beläge und dem wirksamen Reibradius. Sinkt der Reibwert (Öl oder Fett auf dem Belag) oder die Anpresskraft (Verschleiß, Fehler in der Betätigung), rutscht die Kupplung. LuK betont, dass schon geringe Fett- oder Ölspuren die Funktion erheblich beeinträchtigen.</p>\n<h3>Zweimassenschwungrad (ZMS)</h3>\n<p>Beim ZMS ist das Schwungrad in eine Primärmasse (am Motor) und eine Sekundärmasse (an der Kupplung) geteilt; dazwischen arbeitet ein Feder-Dämpfer-System mit Bogenfedern. Laut LuK wird die gute Schwingungsisolation erreicht, weil die große Sekundärmasse die <b>Resonanzfrequenz unter die Leerlaufdrehzahl</b> verschiebt; beim Motorstart muss diese Resonanz allerdings durchlaufen werden. Weil das ZMS selbst dämpft, wird laut Schaeffler normalerweise eine starre Kupplungsscheibe ohne Torsionsdämpfer verwendet.</p>\n<h3>Doppelkupplung</h3>\n<p>Ein Doppelkupplungsgetriebe (DKG) besteht aus zwei voneinander unabhängigen Teilgetrieben mit je einer Kupplung. Im Fahrbetrieb ist immer eine Kupplung geschlossen; im anderen Teilgetriebe ist der nächste Gang schon vorgewählt. Beim Gangwechsel öffnet die eine Kupplung, gleichzeitig schließt die andere – fast ohne Zugkraftunterbrechung (Schaeffler). Nach LuK ist bei Trockenkupplungen die begrenzte thermische Belastbarkeit die Grenze, bei Nasskupplungen der durch die Ölpumpe verringerte Wirkungsgrad und die höheren Kosten; die Beläge nasser Kupplungen verschleißen kaum, das Öl wird aber stark beansprucht, Ölwechsel sind nötig (Intervall nach Herstellervorgabe).</p>\n<h3>Elektronisch betätigte Kupplung</h3>\n<p>Ein Kupplungssteuergerät steuert einen Aktor. Es verarbeitet Daten vom Fahrzeug (CAN-Bus), den Fahrerwunsch (Pedalstellung) und Sensoren wie Drehzahlen; damit lassen sich z. B. Missbrauch oder Abwürgen beim Anfahren verhindern. Bei Clutch-by-Wire wirkt die Ausrückkraft nicht mehr auf das Pedal, deshalb braucht es eine Pedalkraftemulation (Schaeffler Kolloquium 2014).</p>",
    "aufbau": "<h3>Bauteile der Einscheiben-Trockenkupplung</h3>\n<ul>\n<li><b>Schwungrad</b> (einteilig oder ZMS): Reibpartner der Kupplungsscheibe.</li>\n<li><b>Kupplungsdruckplatte</b> mit Gehäuse, Anpressplatte, Tellerfeder und Tangentialblattfedern; geknickte Tangentialblattfedern verursachen laut LuK Trennprobleme.</li>\n<li><b>Kupplungsscheibe</b> mit Reibbelägen und Belagfederung, bei einteiligem Schwungrad mit <i>Torsionsdämpfer</i> (Federn in der Scheibe, die Drehschwingungen dämpfen); die Nabe sitzt verschiebbar auf dem Profil der Getriebeeingangswelle.</li>\n<li><b>Ausrücklager</b> auf einer Führungshülse oder als <b>Zentralausrücker</b>.</li>\n<li><b>Pilotlager</b> (wo vorhanden): Ein fehlendes Pilotlager lässt laut LuK die Getriebeeingangswelle taumeln und zerstört Torsionsdämpfer und Lager.</li>\n</ul>\n<h3>Betätigungsarten</h3>\n<table class='tab'><thead><tr><th>Art</th><th>Aufbau</th><th>Werkstatthinweis</th></tr></thead><tbody>\n<tr><td>Seilzug</td><td>Pedal, Kupplungszug, Ausrückhebel, Ausrücklager</td><td>Zug ist Verschleißteil, laut LuK bei jedem Kupplungswechsel erneuern, nicht knicken, korrekt verlegen.</td></tr>\n<tr><td>Hydraulisch</td><td>Geberzylinder am Pedal, Leitung, Nehmerzylinder, Ausrückhebel</td><td>Fehler im hydraulischen Ausrücksystem verursachen Trenn- oder Rupfprobleme; entlüften nach Herstellervorgabe.</td></tr>\n<tr><td>Zentralausrücker</td><td>Nehmerzylinder und Ausrücklager als ein Bauteil, konzentrisch zur Getriebeeingangswelle in der Kupplungsglocke</td><td>Verschleiß laut LuK optisch nicht immer sicher erkennbar, Überholung nicht vorgesehen; LuK: Druckplatte, Scheibe und Zentralausrücker gemeinsam erneuern.</td></tr>\n<tr><td>Elektronisch</td><td>Steuergerät und Aktor</td><td>Anlern- oder Grundeinstellroutinen nach Herstellervorgabe.</td></tr>\n</tbody></table>\n<h3>Trockene und nasse Doppelkupplung</h3>\n<p>VW setzt trockene Doppelkupplungen in DSG für niedrigere Drehmomente ein, nasse Doppelkupplungen im Ölbad für höhere Drehmomente. Die trockene Doppelkupplung von Schaeffler ist „normally open“, also ohne Betätigung offen, und gleicht den Belagverschleiß durch eine integrierte Selbstnachstellung aus. Das vorgeschaltete ZMS hat statt einer Reibfläche einen Flansch mit Innenverzahnung. Arbeiten am trockenen Doppelkupplungssystem sind immer mit geeigneten Spezialwerkzeugen durchzuführen.</p>\n<h3>Automatisierte Betätigung beim Handschalter</h3>\n<p>Beim elektronischen Kupplungsmanagement (EKM) schaltet der Fahrer selbst, muss aber nicht mehr kuppeln. Clutch-by-Wire behält das Pedal, trennt es aber mechanisch von der Kupplung. Bei MTplus wird parallel zum vorhandenen Ausrücksystem ein Aktor angeordnet. Solche Teilautomatisierungen ermöglichen Fahrstrategien wie das „Segeln“ (Schaeffler Kolloquium 2014).</p>",
@@ -957,6 +970,31 @@
      ],
      "loesung": "a",
      "erklaerung": "Schaeffler beschreibt: Bei dieser Anordnung wirkt die Ausrückkraft der Kupplung nicht mehr auf das Pedal, womit eine Pedalkraftemulation notwendig ist. Der Fahrer braucht das gewohnte Pedalgefühl zum Dosieren. Das Steuergerät setzt die Pedalstellung über den Aktor in Kupplungsweg um."
+    },
+    {
+     "id": "ak-ku-11",
+     "titel": "Reicht die Kupplung für den Motor?",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Eine Einscheiben-Trockenkupplung (Kupplungsscheibe beidseitig belegt) hat eine Anpresskraft der Tellerfeder von 4 000 N, einen Reibwert der Beläge von 0,27 und einen mittleren Reibradius von 100 mm. Welches Moment kann sie höchstens übertragen? Runde auf ganze Nm.",
+     "einheit": "Nm",
+     "wert": 216,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 108,
+       "warum": "Nur eine Reibfläche gerechnet; die beidseitig belegte Scheibe reibt am Schwungrad und an der Anpressplatte, also an zwei Flächen."
+      },
+      {
+       "wert": 432,
+       "warum": "Mit dem Durchmesser statt mit dem mittleren Radius gerechnet; der Hebelarm der Reibkraft ist der Radius."
+      },
+      {
+       "wert": 216000,
+       "warum": "Den Radius in Millimetern eingesetzt; für Nm muss er in Metern stehen (100 mm = 0,1 m)."
+      }
+     ],
+     "erklaerung": "Übertragbares Moment = Anpresskraft · Zahl der Reibflächen · Reibwert · mittlerer Reibradius (TU Darmstadt, Lehrmodell Lamellenkupplung). Die Einscheibenkupplung hat 2 Reibflächen. 4 000 N · 2 · 0,27 · 0,1 m = 216 Nm. Liegt das Motormoment darüber oder sinkt der Reibwert (z. B. Öl auf dem Belag) oder die Anpresskraft, rutscht die Kupplung."
     }
    ]
   },

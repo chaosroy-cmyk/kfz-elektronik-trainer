@@ -29,6 +29,8 @@ durch Verständnis lösbar sein: Ursache → Wirkung erklären, nicht Auswendigl
 Ein Thema kann mit `"bereich": "<id>"` einem anderen Qualifikationsbereich zugeordnet werden als die Datei.
 Ein Thema, das Hochvolt-Systeme behandelt (Text enthält „HV“ oder „Hochvolt“), trägt `"hv": true`; die App zeigt dann
 den HV-Sicherheitshinweis oben auf der Themen- und jeder Fallseite.
+Ein Thema kann mit `"animation": "<name>"` ein Labor aus dem Kern zeigen (Reiter „Labor“), z. B. `"vorladung"`; der Name muss
+in `LABORE` in index.html stehen (der Rauchtest öffnet jedes Labor).
 
 ```json
 {

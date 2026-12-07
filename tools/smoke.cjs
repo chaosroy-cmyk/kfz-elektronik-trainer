@@ -772,7 +772,7 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(prFt.les.length === 15 && prFt.les.filter(l => l.wahl).length === 3 && new Set(prFt.fragen.map(f => f.id)).size === prFt.fragen.length,
       "Fachtechnologie: 12 + 3 Lernergebnisse, kein Fall doppelt");
     pruefe(/Restzeit 1(40:00|39:5\d) · geplant 120 min/.test(await txt("#uhr")), "Fachtechnologie: Ende nach 140 min, geplant 120 min");
-    await p.goto(base + "index.html#/pruefung/abgabe"); await p.click("#abgeben"); await p.waitForSelector("h2");
+    await p.goto(base + "index.html#/pruefung/abgabe"); await p.click("#abgeben"); await p.waitForSelector("text=Nach Lernergebnis");
     pruefe(/Nach Lernergebnis \(§ 13\)/.test(await txt("main")) && /rechnet Prozent nicht in Noten um/.test(await txt("main")), "Probeprüfung: Auswertung je Lernergebnis, kein Notenschlüssel");
     await prWeg();
     await p.goto(base + "index.html#/probe"); await p.reload(); await p.waitForSelector(".probe-start");

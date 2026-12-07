@@ -735,7 +735,7 @@ server.listen(0, "127.0.0.1", async () => {
     await p.goto(base + "index.html#/meister/fahrwerk"); await p.waitForSelector("#b-fahrwerk");
     pruefe(!!(await p.$("#b-fahrwerk a[href='#/thema/fw-57a']")), "Direktlink auf einen Bereich mit seinen Themen");
     const mnorm = await p.evaluate(() => window.TRAINER.normalisiere({ app: "kfz-elektronik-trainer", version: 1, meister: { anrechnung: "toString", noten: { m1a: 6, m1b1: 2, m3ft: "1", m4: "ja", m5: "nicht", fremd: 1 } } }).meister);
-    pruefe(JSON.stringify(mnorm) === '{"anrechnung":"keine","noten":{"m1b1":2,"m5":"nicht"}}', "Import prüft Meister-Daten");
+    pruefe(JSON.stringify(mnorm) === '{"anrechnung":"keine","noten":{"m1b1":2,"m5":"nicht"},"termin":null}', "Import prüft Meister-Daten");
     for (const w of [360, 390]) {
       await p.setViewportSize({ width: w, height: 800 });
       for (const r of ["meister", "", "lernen", "fortschritt"]) {
@@ -925,6 +925,73 @@ server.listen(0, "127.0.0.1", async () => {
     await p.goto(base + "index.html#/offen/gibtsnicht"); await p.waitForSelector("main h2");
     pruefe(/nicht gefunden/.test(await txt("main")), "Offene Frage: unbekannte ID");
 
+    // P17: strenge Probeprüfung mit offenen Aufgaben, Seite „Meine Prüfung“
+    await p.goto(base + "index.html#/probe"); await p.waitForSelector(".probe-start");
+    pruefe(await p.isChecked("#probeStreng"), "Probeprüfung: streng ist voreingestellt");
+    await p.click(".probe-start[data-probe='m3sk']"); await p.waitForSelector("#antwort, .pr-kopf");
+    const prS = await p.evaluate(() => JSON.parse(sessionStorage.getItem("kfz-elektronik-trainer.pruefung")));
+    const stufen = await p.evaluate((ids) => ids.map((id) => { const x = window.KERN.INHALTE.flatMap((d) => d.themen).flatMap((t) => t.faelle).find((f) => f.id === id); return x ? (x.stufe || 2) : 2; }), prS.fragen.map((q) => q.id));
+    pruefe(prS.streng === true && Array.isArray(prS.offen) && prS.offen.length <= 1 && /\(streng\)/.test(await txt("nav.brot")), "Streng: Kennzeichen und höchstens eine offene Aufgabe (Schadenskalkulation)");
+    pruefe(stufen.filter((s) => s >= 2).length >= stufen.length / 2, "Streng: überwiegend Stufe 2 und 3 (" + stufen.join(",") + ")");
+    // zwei offene Aufgaben fest einsetzen, um den Ablauf zu prüfen
+    await p.evaluate(() => { const k = "kfz-elektronik-trainer.pruefung", x = JSON.parse(sessionStorage.getItem(k)); x.offen = window.KERN.OFFEN.slice(0, 2).map((o) => o.id); sessionStorage.setItem(k, JSON.stringify(x)); });
+    await p.evaluate(() => history.replaceState(null, "", "#/pruefung/" + JSON.parse(sessionStorage.getItem("kfz-elektronik-trainer.pruefung")).fragen.length)); await p.reload();
+    await p.waitForSelector("#weiter"); await p.click("#weiter"); await p.waitForSelector("#offText");
+    pruefe(/Offene Aufgabe 1 von 2/.test(await txt(".pr-kopf")) && !(await p.$(".off-haken, .off-pr-haken")), "Streng: nach der letzten Frage folgt die offene Aufgabe, ohne Musterlösung");
+    await p.fill("#offText", "Meine Antwort mit Fachbegriffen und Begründung, ausführlich formuliert.");
+    pruefe(/Fachbegriffen/.test(await p.evaluate(() => JSON.parse(sessionStorage.getItem("kfz-elektronik-trainer.pruefung")).offenText[window.KERN.OFFEN[0].id])), "Streng: offene Antwort wird laufend gesichert");
+    await p.click("#weiter"); await p.waitForSelector("#offText"); await p.click("#weiter"); await p.waitForSelector("#abgeben");
+    pruefe(/Offene Aufgabe 1 geschrieben/.test(await txt("main")) && /Offene Aufgabe 2 leer/.test(await txt("main")), "Abgabe: offene Aufgaben mit Stand");
+    await p.click("#abgeben"); await p.waitForSelector("#strengBox");
+    const secs = await p.$$(".off-pr");
+    pruefe(secs.length === 2 && /nicht erreicht/.test(await txt("#strengBox")) && /keine Note/.test(await txt("#strengBox")), "Ergebnis: strenger Maßstab der App mit Hinweis keine Note");
+    pruefe(await p.evaluate(() => { const s = document.querySelectorAll(".off-pr")[1]; return s.querySelector(".off-pr-haken").disabled && /0 von/.test(s.textContent) && !s.querySelector(".off-pr-speichern"); }), "Ergebnis: leere offene Antwort zählt sofort als 0 Punkte");
+    await p.evaluate(() => document.querySelectorAll(".off-pr")[0].querySelectorAll(".off-pr-haken").forEach((c) => { c.checked = true; }));
+    await p.click(".off-pr-speichern");
+    const pS = JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1")));
+    const o0 = await p.evaluate(() => window.KERN.OFFEN[0]);
+    pruefe(pS.offen[o0.id] && pS.offen[o0.id].erfuellt === o0.erwartung.length && pS.pruefungen[0].streng === true && pS.pruefungen[0].erreicht === false && /vollständig/.test(await txt(".off-pr")), "Ergebnis: Selbstbewertung gespeichert, Prüfung als streng vermerkt");
+    pruefe(!/undefined|NaN/.test(await txt("main")), "Strenge Probeprüfung: ohne undefined/NaN");
+    await p.goto(base + "index.html#/fortschritt"); await p.waitForSelector("main h2");
+    pruefe(/\(streng\)/.test(await txt("main")) && /Strenger Maßstab: nicht erreicht/.test(await txt("main")), "Fortschritt: strenge Probeprüfung gekennzeichnet");
+    await p.evaluate(() => { const k = "kfz-elektronik-trainer.v1", x = JSON.parse(localStorage.getItem(k)); x.meister.anrechnung = "keine"; localStorage.setItem(k, JSON.stringify(x)); });
+    await p.evaluate(() => history.replaceState(null, "", "#/meinepruefung")); await p.reload(); await p.waitForSelector("details.mp-gegenstand");
+    const mpN = (await p.$$("details.mp-gegenstand")).length;
+    pruefe(mpN === 9 && /Jetzt üben/.test(await txt("main")) && (await p.$$(".ampel")).length >= 9 && /keine Note/.test(await txt("main")), "Meine Prüfung: 9 Gegenstände mit Ampel, Jetzt üben, Hinweis keine Note (" + mpN + ")");
+    pruefe(!/undefined|NaN/.test(await txt("main")), "Meine Prüfung: ohne undefined/NaN");
+    await p.evaluate(() => { const k = "kfz-elektronik-trainer.v1", x = JSON.parse(localStorage.getItem(k)); x.meister.anrechnung = "lap"; localStorage.setItem(k, JSON.stringify(x)); });
+    await p.reload(); await p.waitForSelector("main h2");
+    pruefe((await p.$$("details.mp-gegenstand")).length === 7 && /angerechnet/.test(await txt("main")), "Meine Prüfung: Anrechnung LAP blendet 1 A und 2 A aus");
+    await p.evaluate(() => { const k = "kfz-elektronik-trainer.v1", x = JSON.parse(localStorage.getItem(k)); x.meister.anrechnung = "lap"; localStorage.setItem(k, JSON.stringify(x)); });   // Stand wie vor dem Block
+    // P18: Lernplan, Formelsammlung, Glossar, Suche, erst selbst formulieren, nächster Fall
+    await p.goto(base + "index.html#/meinepruefung"); await p.waitForSelector("#mpTermin");
+    const inT = await p.evaluate(() => { const d = new Date(Date.now() + 40 * 864e5); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); });
+    await p.fill("#mpTermin", inT); await p.dispatchEvent("#mpTermin", "change");
+    pruefe(/Noch 40 Tage/.test(await txt("#mpPlan")) && /täglich \d+ neue/.test(await txt("#mpPlan")) && JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1"))).meister.termin === inT, "Lernplan: Termin gespeichert, Tage und Fälle je Tag");
+    await p.goto(base + "index.html#/"); await p.waitForSelector("main h2");
+    pruefe(/Heute/.test(await txt(".heute")) && /Noch 40 Tage/.test(await txt(".heute")), "Startseite: Karte Heute mit Tagen bis zur Prüfung");
+    await p.goto(base + "index.html#/formeln"); await p.waitForSelector("dl.formeln");
+    pruefe((await p.$$("dl.formeln dt")).length === await p.evaluate(() => window.KERN.FORMELN.length) && /Rechenbeispiel/.test(await txt("main")), "Formelsammlung: alle Formeln mit Rechenbeispiel");
+    await p.goto(base + "index.html#/glossar"); await p.waitForSelector("#glListe dt");
+    const glN = (await p.$$("#glListe dt")).length; await p.fill("#glFilter", "Thermostat");
+    pruefe(glN === await p.evaluate(() => window.KERN.BEGRIFFE.length) && (await p.$$("#glListe dt")).length >= 1 && (await p.$$("#glListe dt")).length < glN, "Glossar: alle Begriffe, Filter wirkt");
+    await p.goto(base + "index.html#/suche/D-Wert"); await p.waitForSelector("#suErg h3");
+    pruefe(/Formeln/.test(await txt("#suErg")) && /Fälle/.test(await txt("#suErg")) && !/undefined|NaN/.test(await txt("main")), "Suche: D-Wert findet Formeln und Fälle");
+    await p.fill("#suFeld", "x"); pruefe(/Mindestens zwei Zeichen/.test(await txt("#suErg")), "Suche: zu kurze Eingabe");
+    await p.fill("#suFeld", "qqqzzz"); pruefe(/Nichts gefunden/.test(await txt("#suErg")), "Suche: kein Treffer");
+    pruefe(await p.$("header.top a[href='#/suche']") !== null, "Kopfzeile: Suche");
+    // erst selbst formulieren
+    await p.goto(base + "index.html#/lernen"); await p.waitForSelector("#selbstZuerst");
+    await p.check("#selbstZuerst");
+    const svFall = await p.evaluate(() => window.KERN.INHALTE.flatMap((d) => d.themen).find((t) => t.id === "sv-wartung").faelle.find((f) => !f.typ || f.typ === "auswahl").id);
+    await p.goto(base + "index.html#/fall/" + svFall); await p.waitForSelector("#selbstText");
+    pruefe(await p.evaluate(() => document.querySelector("fieldset.wahl#antwort").hidden && document.getElementById("pruefen").hidden), "Erst selbst: Antworten verdeckt");
+    await p.click("#selbstZeigen"); pruefe(await p.evaluate(() => document.querySelector("fieldset.wahl#antwort").hidden), "Erst selbst: ohne eigenen Text bleiben die Antworten verdeckt");
+    await p.fill("#selbstText", "Ich würde zuerst prüfen und dann nach Herstellervorgabe entscheiden."); await p.click("#selbstZeigen");
+    pruefe(await p.evaluate(() => !document.querySelector("fieldset.wahl#antwort").hidden && document.getElementById("selbstText").readOnly), "Erst selbst: nach eigener Antwort sichtbar, Text gesperrt");
+    await p.check("fieldset.wahl#antwort input"); await p.click("#pruefen"); await p.waitForSelector("#rueck .rueck");
+    pruefe(/Nächster Fall/.test(await txt("#rueck")), "Training: Knopf Nächster Fall");
+    await p.goto(base + "index.html#/lernen"); await p.waitForSelector("#selbstZuerst"); await p.uncheck("#selbstZuerst");
     // M10: Lange Prüfungsfälle Modul 3
     await p.goto(base + "index.html#/langfall"); await p.waitForSelector(".karten");
     pruefe((await p.$$("a.karte[href^='#/langfall/']")).length === 5, "Lange Prüfungsfälle: 5 Fälle in der Liste");

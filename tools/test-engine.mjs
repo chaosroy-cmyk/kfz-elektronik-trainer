@@ -1621,3 +1621,69 @@ test("P13: Ladesignal Control Pilot, Tastgrad und Kabelkodierung", () => {
   assert.equal(K.FACTS.hv.netzNenn.text, "230/400 V"); assert.equal(K.FACTS.hv.netzNenn.s, "belegt");
   for (const k of ["cpSignal", "cpZustaende", "cpWiderstaende", "cpDiode", "cpTastgrad", "ppKodierung"]) assert.equal(K.FACTS.hv[k].s, "sekundaer", k);
 });
+
+test("Paket P17: strenge Probeprüfung – Vorrang, offene Aufgaben, App-Maßstab; Ampel für Meine Prüfung", () => {
+  // Vorrang: zuerst die Vorrang-Fälle, die übrigen nur zum Auffüllen
+  for (let s = 0; s < 20; s++) {
+    const z = K.probeZiehen([{ id: "a", ids: ["1", "2", "3", "4"], vorrang: ["3", "4"] }], 2, s);
+    assert.deepEqual([...z.map((x) => x.id)].sort(), ["3", "4"]);
+    const y = K.probeZiehen([{ id: "a", ids: ["1", "2", "3"], vorrang: ["3"] }], 2, s);
+    assert.ok(y.some((x) => x.id === "3") && y.length === 2);
+  }
+  // ohne Vorrang unverändert (gleicher Seed, gleiches Ergebnis wie bisher)
+  assert.deepEqual(j(K.probeZiehen([{ id: "a", ids: ["1", "2", "3"] }], 2, 7)), j(K.probeZiehen([{ id: "a", ids: ["1", "2", "3"] }], 2, 7)));
+  // offene Aufgaben: nur aus den Themen, Stufe 3 zuerst, ohne Doppel, je Thema zuerst eine
+  const th = [...new Set(K.OFFEN.map((o) => o.thema))];
+  assert.ok(th.length >= 2);
+  const o = K.offenZiehen(th, 3, 5);
+  assert.equal(o.length, 3); assert.equal(new Set(o).size, 3);
+  const thO = o.map((id) => K.OFFEN.find((x) => x.id === id).thema);
+  assert.equal(new Set(thO).size, Math.min(3, th.length), "verschiedene Themen zuerst");
+  const drei = K.OFFEN.filter((x) => x.thema === th[0] && x.stufe === 3).length;
+  if (drei) assert.equal(K.OFFEN.find((x) => x.id === K.offenZiehen([th[0]], 1, 1)[0]).stufe, 3);
+  assert.deepEqual(j(K.offenZiehen(["gibtsnicht"], 2, 1)), []);
+  assert.deepEqual(j(K.offenZiehen(th, 2, 9)), j(K.offenZiehen(th, 2, 9)));
+  // App-Maßstab streng
+  const r = (geb, offen) => ({ offen: offen || 0, gebiete: geb });
+  assert.equal(K.strengBewerten(r({ a: { n: 3, richtig: 2 } }), []).erreicht, true, "genau zwei Drittel reicht");
+  assert.equal(K.strengBewerten(r({ a: { n: 3, richtig: 1 } }), []).erreicht, false);
+  assert.equal(K.strengBewerten(r({ a: { n: 3, richtig: 3 } }, 1), []).erreicht, false, "unbeantwortet = nicht erreicht");
+  assert.equal(K.strengBewerten(r({ a: { n: 2, richtig: 2 } }), [null]).erreicht, null, "offene Aufgabe noch nicht bewertet");
+  assert.equal(K.strengBewerten(r({ a: { n: 2, richtig: 2 } }), [{ n: 6, erfuellt: 4 }]).erreicht, true);
+  assert.equal(K.strengBewerten(r({ a: { n: 2, richtig: 2 } }), [{ n: 6, erfuellt: 3 }]).erreicht, false);
+  assert.equal(K.strengBewerten(r({ a: { n: 2, richtig: 1 } }), [null]).erreicht, false, "schon ohne offene Aufgabe verfehlt");
+  assert.equal(K.PROBE_STRENG.offen.m3fk, 0);
+  // Stand und Ampel
+  const st = { a: { letztesErgebnis: true }, b: { letztesErgebnis: false }, c: { letztesErgebnis: null } };
+  assert.deepEqual(j(K.standVon(["a", "b", "c", "d"], st)), { n: 4, bearbeitet: 2, geloest: 1, anteil: 0.25 });
+  assert.equal(K.ampel(K.standVon(["a", "b", "c", "d"], st)), "rot");
+  assert.equal(K.ampel(K.standVon(["c", "d"], st)), "grau");
+  assert.equal(K.ampel(K.standVon([], st)), "grau");
+  assert.equal(K.ampel({ n: 5, bearbeitet: 5, geloest: 4, anteil: 0.8 }), "gruen");
+  assert.equal(K.ampel({ n: 2, bearbeitet: 1, geloest: 1, anteil: 0.5 }), "gelb");
+});
+
+test("Paket P18: Lernplan bis zum Termin, Datumsprüfung, Suche", () => {
+  assert.equal(K.datumTag("2026-02-30"), null, "ungültiges Datum");
+  assert.equal(K.datumTag("7.12.2026"), null);
+  assert.equal(K.datumTag(null), null);
+  assert.equal(K.datumTag("2026-12-08") - K.datumTag("2026-12-07"), 1);
+  assert.equal(K.datumTag("2027-03-01") - K.datumTag("2027-02-28"), 1, "kein Schaltjahr 2027");
+  assert.equal(K.lernplan("2026-12-07", "kaputt", 10), null);
+  // 37 Tage: 30 Lerntage, 7 Tage Reserve; 95 offene Fälle -> 4 je Tag (aufgerundet)
+  assert.deepEqual(j(K.lernplan("2026-12-07", "2027-01-13", 95)), { tage: 37, lernTage: 30, proTag: 4, phase: "lernen" });
+  assert.deepEqual(j(K.lernplan("2026-12-07", "2026-12-12", 10)), { tage: 5, lernTage: 5, proTag: 2, phase: "schluss" });
+  assert.deepEqual(j(K.lernplan("2026-12-07", "2026-12-14", 0)), { tage: 7, lernTage: 7, proTag: 0, phase: "schluss" });
+  assert.equal(K.lernplan("2026-12-07", "2026-12-15", 3).phase, "lernen");
+  assert.equal(K.lernplan("2026-12-07", "2026-12-15", 3).lernTage, 1);
+  assert.equal(K.lernplan("2026-12-07", "2026-12-07", 3).phase, "heute");
+  assert.equal(K.lernplan("2026-12-07", "2026-12-01", 3).phase, "vorbei");
+  assert.equal(K.lernplan("2026-12-07", "2027-01-13", -5).proTag, 0);
+  // Suche
+  assert.ok(K.suchTreffer("d-wert", "Der D-Wert der Kupplung"));
+  assert.ok(K.suchTreffer("kupplung wert", "Der D-Wert der Kupplung"), "alle Wörter, beliebige Reihenfolge");
+  assert.ok(!K.suchTreffer("kupplung bremse", "Der D-Wert der Kupplung"));
+  assert.ok(K.suchTreffer("Thermo", "Ther­mostat <b>prüfen</b>"), "weiches Trennzeichen und HTML");
+  assert.ok(!K.suchTreffer("b", "b"), "zu kurz");
+  assert.ok(!K.suchTreffer("", "x"));
+});

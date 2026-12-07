@@ -1,0 +1,1851 @@
+{
+ "bereich": "karosserie",
+ "quellen": {
+  "ka-nf-kfg": "KFG 1967 (Kraftfahrgesetz), §§ 2, 3, 4, 13, 24, 24a, 57a und 101, RIS, Fassung vom 07.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384",
+  "ka-nf-eu858": "Verordnung (EU) 2018/858, Art. 4 (Fahrzeugklassen) und Anhang I Teil C (Aufbauarten), ABl. L 151 vom 14.6.2018, deutsche Fassung beim Amt für Veröffentlichungen der EU : http://publications.europa.eu/resource/celex/32018R0858",
+  "ka-nf-eu165": "Verordnung (EU) Nr. 165/2014 über Fahrtenschreiber im Straßenverkehr, Art. 22 und 23, ABl. L 60 vom 28.2.2014, deutsche Fassung beim Amt für Veröffentlichungen der EU : http://publications.europa.eu/resource/celex/32014R0165",
+  "ka-nf-r55": "UN-Regelung Nr. 55 (mechanische Verbindungseinrichtungen), Änderungsserie 01 bis Ergänzung 7, ABl. L 153 vom 15.6.2018, S. 179; Abs. 2.6, 2.11, 2.13, Anhang 5 und Anhang 8 (Formeln dort als Bild, gespeichert unter src/r55/formeln) : http://publications.europa.eu/resource/celex/42018X0862",
+  "ka-nf-amvo": "Arbeitsmittelverordnung (AM-VO), §§ 7, 8, 15 und 20, RIS, Fassung vom 07.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000727",
+  "ka-nf-ggbg": "Gefahrgutbeförderungsgesetz (GGBG), §§ 2, 6 und 13, RIS, Fassung vom 07.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012852",
+  "ka-nf-adr": "ADR 2025, Kapitel 8.1 und 9.1, deutsche Übersetzung (Textwiedergabe des Verlags ecomed-Storck, Gefahrgutshop; Schweizer Schreibweise). Verbindlich ist die im Bundesgesetzblatt kundgemachte Fassung (§ 2 Z 1 GGBG) : https://www.gefahrgutshop.de/fileadmin/pdfs/ADR_2025/Gefahrgutshop_ADR_2025_Teil-9_Vorschriften-fuer-Bau-und-Zulassung-der-Fahrzeuge.pdf und https://www.gefahrgutshop.de/fileadmin/pdfs/ADR_2025/Gefahrgutshop_ADR_2025_Kapitel_8-1_Vorschriften-Befoerderungseinheit-und-Bordgeraet.pdf",
+  "ka-nf-dguv": "DGUV Regel 109-009 „Fahrzeuginstandhaltung“, Ausgabe März 2023, Abschnitte 4.9 und 6.1 (Fachregel der deutschen gesetzlichen Unfallversicherung, kein österreichisches Recht) : https://cdn.vbg.de/media/e6cc02a486044a6f8602fe7c27afad8b/dld:attachment/109-009%20VBG%20web.pdf",
+  "ka-nf-pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV), § 11 (Prüfung von Fahrtschreibern oder Kontrollgeräten), RIS, Fassung vom 07.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794",
+  "ka-nf-daf": "DAF Trucks N.V., Aufbaurichtlinien DAF LF, CF und XF105, Aktualisierung 2012-22 (Herstellerbeispiel; Kapitel 1.6, 2.2, 2.3, 3.1, 4.3 bis 4.5, 6.3) : https://www.dafbbi.com/-/media/files/bbi/euro-3-5/bodybuilder-guidelines/de/bbg201222de.pdf?rev=-1"
+ },
+ "werte": [
+  {
+   "key": "ka-nf-klM1",
+   "t": "Klasse M1 (Pkw): Sitzplätze außer dem Fahrersitz höchstens",
+   "v": 8,
+   "u": "Sitzplätze",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-eu858",
+   "zitat": "Kraftfahrzeuge mit höchstens acht Sitzplätzen zusätzlich zum Fahrersitz und ohne Stehplätze",
+   "n": "Art. 4 Abs. 1 lit. a; ebenso § 3 Abs. 1 Z 2.1.1 KFG 1967."
+  },
+  {
+   "key": "ka-nf-klM23",
+   "t": "Grenze zwischen Klasse M2 und M3 (Omnibusse, mehr als acht Sitzplätze außer dem Fahrersitz)",
+   "v": 5000,
+   "u": "kg",
+   "text": "M2 bis 5 000 kg, M3 über 5 000 kg zulässige Gesamtmasse",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Fahrzeuge zur Personenbeförderung mit mehr als acht Sitzplätzen außer dem Fahrersitz und einer zulässigen Gesamtmasse von mehr als 5 000 kg (Klasse M3)",
+   "n": "§ 3 Abs. 1 Z 2.1.2 KFG 1967."
+  },
+  {
+   "key": "ka-nf-klN1",
+   "t": "Klasse N1: zulässige Gesamtmasse höchstens",
+   "v": 3500,
+   "u": "kg",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Fahrzeuge zur Güterbeförderung mit einer zulässigen Gesamtmasse von nicht mehr als 3 500 kg (Klasse N1)",
+   "n": "§ 3 Abs. 1 Z 2.2.1 KFG 1967."
+  },
+  {
+   "key": "ka-nf-klN2",
+   "t": "Klasse N2: zulässige Gesamtmasse über 3 500 kg bis",
+   "v": 12000,
+   "u": "kg",
+   "text": "N3: mehr als 12 000 kg",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Fahrzeuge zur Güterbeförderung mit einer zulässigen Gesamtmasse von mehr als 3 500 kg und nicht mehr als 12 000 kg (Klasse N2)",
+   "n": "§ 3 Abs. 1 Z 2.2.2 und 2.2.3 KFG 1967; gleich in Art. 4 der Verordnung (EU) 2018/858."
+  },
+  {
+   "key": "ka-nf-klO",
+   "t": "Anhängerklassen O1 bis O4",
+   "v": null,
+   "u": null,
+   "text": "O1 bis 750 kg; O2 über 750 kg bis 3 500 kg; O3 über 3 500 kg bis 10 000 kg; O4 über 10 000 kg",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Klasse O3: Anhänger mit einer zulässigen Gesamtmasse von mehr als 3 500 kg und nicht mehr als 10 000 kg",
+   "n": "§ 3 Abs. 1 Z 4 KFG 1967."
+  },
+  {
+   "key": "ka-nf-pkwAufbau",
+   "t": "Aufbauarten der Klasse M1 nach Anhang I Teil C der Verordnung (EU) 2018/858",
+   "v": null,
+   "u": null,
+   "text": "AA Limousine, AB Schräghecklimousine, AC Kombilimousine, AD Coupé, AE Cabrio-Limousine, AF Mehrzweckfahrzeug, AG Pkw-Pick-up",
+   "s": "belegt",
+   "q": "ka-nf-eu858",
+   "zitat": "Limousine gemäß 2.1, jedoch mit Schrägheck."
+  },
+  {
+   "key": "ka-nf-bx",
+   "t": "Fahrgestell mit Führerhaus (Code BX)",
+   "v": null,
+   "u": null,
+   "text": "unvollständiges Fahrzeug mit Führerhaus, Fahrgestell-Längsträgern, Getriebe und Achsen, das durch einen Aufbau vervollständigt wird",
+   "s": "belegt",
+   "q": "ka-nf-eu858",
+   "zitat": "Unvollständiges Fahrzeug mit lediglich Führerhaus (vollständig oder unvollständig), Fahrgestell-Längsträgern, Getriebe, Achsen"
+  },
+  {
+   "key": "ka-nf-eigengewicht",
+   "t": "Eigengewicht (§ 2 Abs. 1 Z 31 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "vollständig ausgestattetes, betriebsbereites Fahrzeug ohne Ladung, mit vollgefülltem Kraftstoffbehälter",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Eigengewicht das Gewicht eines vollständig ausgestatteten, betriebsbereiten, auf waagrechter, ebener Fahrbahn stehenden Fahrzeuges ohne Ladung, bei Kraftfahrzeugen einschließlich des vollgefüllten Kraftstoffbehälters"
+  },
+  {
+   "key": "ka-nf-gesamtgewicht",
+   "t": "Gesamtgewicht (§ 2 Abs. 1 Z 32 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "fahrbereites Fahrzeug samt Ladung, Lenker und allen gleichzeitig beförderten Personen",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Gesamtgewicht das Gewicht des fahrbereiten Fahrzeuges samt der Ladung, dem Lenker und allen gleichzeitig beförderten Personen"
+  },
+  {
+   "key": "ka-nf-hzg",
+   "t": "Höchstes zulässiges Gesamtgewicht (§ 2 Abs. 1 Z 33 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "das höchste Gesamtgewicht, das ein bestimmtes Fahrzeug erreichen darf",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "höchstes zulässiges Gesamtgewicht das höchste Gesamtgewicht, das ein bestimmtes Fahrzeug erreichen darf"
+  },
+  {
+   "key": "ka-nf-belastung",
+   "t": "Höchste zulässige Belastung (§ 2 Abs. 1 Z 36 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "höchstes zulässiges Gesamtgewicht minus Eigengewicht",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "höchste zulässige Belastung das höchste zulässige Gesamtgewicht, vermindert um das Eigengewicht"
+  },
+  {
+   "key": "ka-nf-nutzlast",
+   "t": "Höchste zulässige Nutzlast (§ 2 Abs. 1 Z 37 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "das höchste Gewicht, das die Ladung erreichen darf",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "höchste zulässige Nutzlast das höchste Gewicht, das die Ladung eines bestimmten Fahrzeuges erreichen darf",
+   "n": "Lenker und beförderte Personen gehören zum Gesamtgewicht (Z 32), aber nicht zur Ladung."
+  },
+  {
+   "key": "ka-nf-achslast",
+   "t": "Achslast (§ 2 Abs. 1 Z 34 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "Summe aller Radlasten einer Achse (oder zweier Achsen mit einem Radstand bis zu 1 m)",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Achslast die Summe aller auf eine waagrechte, ebene Fahrbahn wirkenden Radlasten einer Achse"
+  },
+  {
+   "key": "ka-nf-sattellast",
+   "t": "Sattellast (§ 2 Abs. 1 Z 35a KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "lotrechte Last, die der Sattelanhänger auf das Sattelzugfahrzeug überträgt",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Sattellast die bei einem auf waagrechter, ebener Fahrbahn stehenden Sattelkraftfahrzeug vom Sattelanhänger auf das Sattelzugfahrzeug übertragene lotrechte Last"
+  },
+  {
+   "key": "ka-nf-stuetzlast",
+   "t": "Stützlast (Kennwert S der UN-Regelung Nr. 55, Abs. 2.11.3)",
+   "v": null,
+   "u": null,
+   "text": "lotrechte Last, die ein Zentralachsanhänger im Stand auf die Kupplung überträgt, in Kilogramm",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Der Wert S ist ein Leistungskennwert für die vertikale Last in Kilogramm, die von einem Zentralachsanhänger unter statischen Bedingungen auf die Kupplung übertragen wird.",
+   "n": "§ 2 Abs. 1 Z 33b KFG 1967 spricht von der „tatsächlichen Stützlast am Kupplungspunkt“."
+  },
+  {
+   "key": "ka-nf-hoehe",
+   "t": "Größte Höhe (§ 4 Abs. 6 Z 1 KFG 1967)",
+   "v": 4,
+   "u": "m",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "eine größte Höhe von 4 m"
+  },
+  {
+   "key": "ka-nf-breite",
+   "t": "Größte Breite (§ 4 Abs. 6 Z 2 KFG 1967)",
+   "v": 2.55,
+   "u": "m",
+   "text": "klimatisierte Fahrzeuge 2,6 m",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "bei allen anderen Kraftfahrzeugen und Anhängern 2,55 m"
+  },
+  {
+   "key": "ka-nf-laenge",
+   "t": "Größte Länge eines einzelnen Kraftfahrzeugs oder Anhängers (§ 4 Abs. 6 Z 3 lit. a KFG 1967)",
+   "v": 12,
+   "u": "m",
+   "text": "ausgenommen Sattelanhänger, Omnibusse und Gelenkkraftfahrzeuge",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "ausgenommen Sattelanhänger, Omnibusse und Gelenkkraftfahrzeuge 12,00 m"
+  },
+  {
+   "key": "ka-nf-laengeZug",
+   "t": "Größte Länge von Fahrzeugkombinationen (§ 4 Abs. 7a KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "Kraftwagen mit Anhänger 18,75 m; Sattelkraftfahrzeug 16,5 m",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Die größte Länge von Kraftwagen mit Anhängern darf 18,75 m, von Sattelkraftfahrzeugen jedoch 16,5 m nicht überschreiten."
+  },
+  {
+   "key": "ka-nf-gg2",
+   "t": "Gesamtgewicht eines Fahrzeugs mit zwei Achsen höchstens (§ 4 Abs. 7 Z 1 KFG 1967)",
+   "v": 18000,
+   "u": "kg",
+   "text": "ausgenommen Omnibusse, Sattelanhänger und Starrdeichselanhänger",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Sattelanhänger und Starrdeichselanhänger, 18 000 kg",
+   "n": "Ausnahmen, z. B. alternative Antriebe: § 4 Abs. 7 Z 1a und 1b."
+  },
+  {
+   "key": "ka-nf-gg3",
+   "t": "Gesamtgewicht eines Kraftfahrzeugs mit mehr als zwei Achsen (§ 4 Abs. 7 Z 2 und 3 KFG 1967)",
+   "v": 25000,
+   "u": "kg",
+   "text": "26 000 kg, wenn die Antriebsachse Doppelbereifung und Luftfederung (oder gleichwertige Federung) hat oder jede Antriebsachse doppelt bereift ist und höchstens 9 500 kg trägt",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "ausgenommen Z 3 und Z 4 25 000 kg"
+  },
+  {
+   "key": "ka-nf-gg4",
+   "t": "Gesamtgewicht eines Kraftfahrzeugs mit mehr als drei Achsen unter den Bedingungen des § 4 Abs. 7 Z 4 KFG 1967",
+   "v": 32000,
+   "u": "kg",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "nicht überschritten wird 32 000 kg"
+  },
+  {
+   "key": "ka-nf-ggSumme",
+   "t": "Summe der Gesamtgewichte bei Kraftwagen mit Anhängern (§ 4 Abs. 7a KFG 1967)",
+   "v": 40000,
+   "u": "kg",
+   "text": "im Vorlauf- und Nachlaufverkehr 44 000 kg",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Bei Kraftwagen mit Anhängern darf die Summe der Gesamtgewichte sowie die Summe der Achslasten 40 000 kg"
+  },
+  {
+   "key": "ka-nf-achsMax",
+   "t": "Höchste Achslast (§ 4 Abs. 8 KFG 1967)",
+   "v": 10000,
+   "u": "kg",
+   "text": "Antriebsachse 11 500 kg",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Die Achslast (§ 2 Z 34) darf 10 000 kg, die der Antriebsachse jedoch 11 500 kg nicht überschreiten"
+  },
+  {
+   "key": "ka-nf-antrieb25",
+   "t": "Mindestanteil des Gewichts auf den Antriebsachsen bei Lastkraftwagen, Sattelkraftfahrzeugen und Lastkraftwagen mit Anhängern (§ 4 Abs. 9 lit. a KFG 1967)",
+   "v": 25,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "nicht weniger als 25 vH des Gesamtgewichtes des Fahrzeuges oder der Fahrzeugkombination betragen"
+  },
+  {
+   "key": "ka-nf-vierachs",
+   "t": "Vierachsige Kraftfahrzeuge: höchstes zulässiges Gesamtgewicht in Tonnen höchstens das Fünffache des Abstands zwischen erster und letzter Achse in Metern (§ 4 Abs. 9 lit. c KFG 1967)",
+   "v": 5,
+   "u": "t je m",
+   "text": "gilt nicht für Kraftfahrzeuge mit zwei Doppelachsen, deren Mitten mindestens 4 m voneinander entfernt sind",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Das höchste zulässige Gesamtgewicht (in Tonnen) eines vierachsigen Kraftfahrzeuges darf das Fünffache des Abstandes in Metern zwischen den Mitten der vordersten und der letzten Achse nicht überschreiten."
+  },
+  {
+   "key": "ka-nf-abstand3m",
+   "t": "Abstand zwischen letzter Achse des Lastkraftwagens und erster Achse des Anhängers, beide über 3 500 kg (§ 4 Abs. 9 lit. b KFG 1967)",
+   "v": 3,
+   "u": "m",
+   "text": "mindestens 3 m",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "muß mindestens 3 m betragen"
+  },
+  {
+   "key": "ka-nf-doppelachse",
+   "t": "Doppelachse eines Kraftfahrzeugs mit 1,3 m bis unter 1,8 m Achsabstand (§ 4 Abs. 8 lit. a KFG 1967)",
+   "v": 18000,
+   "u": "kg",
+   "text": "19 000 kg, wenn die Antriebsachse Doppelbereifung und Luftfederung (oder gleichwertige Federung) hat oder jede Antriebsachse doppelt bereift ist und höchstens 9,5 t trägt",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Die Summe der Achslasten zweier Achsen (Doppelachse) darf bei nachstehenden Radständen (Achsabständen) jeweils folgende Werte nicht übersteigen"
+  },
+  {
+   "key": "ka-nf-beladung",
+   "t": "Beladung nur zulässig, wenn Gesamtgewicht und Achslasten eingehalten sind (§ 101 Abs. 1 lit. a KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "höchstes zulässiges Gesamtgewicht, höchste zulässige Achslasten und größte Breite dürfen durch die Beladung nicht überschritten werden",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "das höchste zulässige Gesamtgewicht, die höchsten zulässigen Achslasten und die größte Breite des Fahrzeuges"
+  },
+  {
+   "key": "ka-nf-ladungssicherung",
+   "t": "Ladungssicherung (§ 101 Abs. 1 lit. e KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "Ladung so verwahren oder sichern, dass sie den Kräften im normalen Fahrbetrieb standhält",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "die Ladung und auch einzelne Teile dieser, auf dem Fahrzeug so verwahrt oder durch geeignete Mittel gesichert sind, dass sie den im normalen Fahrbetrieb auftretenden Kräften standhalten"
+  },
+  {
+   "key": "ka-nf-anhaengewagen",
+   "t": "Anhängewagen (Deichselanhänger), § 2 Abs. 1 Z 25 KFG 1967",
+   "v": null,
+   "u": null,
+   "text": "mindestens zwei Achsen, mindestens eine gelenkt; senkrecht bewegliche Zugeinrichtung, die weniger als 100 daN auf das Zugfahrzeug überträgt",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "die keine wesentliche Last auf das Zugfahrzeug überträgt (weniger als 100 daN)"
+  },
+  {
+   "key": "ka-nf-zentralachs",
+   "t": "Zentralachsanhänger: höchste Stützlast (§ 2 Abs. 1 Z 26b KFG 1967; UN-Regelung Nr. 55, Abs. 2.13)",
+   "v": 10,
+   "u": "%",
+   "text": "10 % des Gesamtgewichts des Anhängers oder 1 000 daN (UN R55: 1 000 kg), es gilt der kleinere Wert",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "dass nur eine geringfügige statische vertikale Last, die 10% des Gesamtgewichts des Anhängers nicht übersteigt, oder eine Belastung von 1000 daN auf das Zugfahrzeug übertragen wird, wobei der jeweils niedrigere Wert berücksichtigt wird"
+  },
+  {
+   "key": "ka-nf-zentralachsR55",
+   "t": "Zentralachsanhänger: Stützlastgrenze in der UN-Regelung Nr. 55, Abs. 2.13",
+   "v": 1000,
+   "u": "kg",
+   "text": "10 % der Gesamtmasse oder 1 000 kg, es gilt der kleinere Wert",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Die auf die Kupplung des Zugfahrzeugs übertragene Stützlast darf 10 % der Gesamtmasse des Anhängers oder 1 000 kg (es gilt der kleinere Wert) nicht überschreiten."
+  },
+  {
+   "key": "ka-nf-sattelanhaenger",
+   "t": "Sattelanhänger (§ 2 Abs. 1 Z 12 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "belastet das Sattelzugfahrzeug mit einem wesentlichen Teil seines Gewichts",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Sattelanhänger ein Anhänger, der nach seiner Bauart und Ausrüstung dazu bestimmt ist, so mit einem Sattelzugfahrzeug (Z. 11) gezogen zu werden, daß er dieses mit einem wesentlichen Teil seines Eigengewichtes"
+  },
+  {
+   "key": "ka-nf-selbsttaetig",
+   "t": "Kuppeln von Anhängern über 3 500 kg höchstem zulässigem Gesamtgewicht (§ 13 Abs. 3 KFG 1967)",
+   "v": 3500,
+   "u": "kg",
+   "text": "nur selbsttätige Kupplungen zulässig (Ausnahme: land- oder forstwirtschaftliche Anhänger)",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Für das Kuppeln von Anhängern mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg sind nur selbsttätige Kupplungen zulässig"
+  },
+  {
+   "key": "ka-nf-klasseA",
+   "t": "Kupplungskugel (Klasse A der UN-Regelung Nr. 55): Durchmesser",
+   "v": 50,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Kupplungskugeln und Halterungen, die ein kugelförmiges Aufnahmeteil (50 mm Durchmesser) und Halterungen am Zugfahrzeug verwenden"
+  },
+  {
+   "key": "ka-nf-klasseC",
+   "t": "Bolzenkupplung mit Fangmaul (Klasse C der UN-Regelung Nr. 55): Bolzendurchmesser",
+   "v": 50,
+   "u": "mm",
+   "text": "wird über eine Zugöse (Klasse D) mit dem Anhänger verbunden",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Bolzenkupplungen mit einem Bolzen (50 mm Durchmesser), einem Fangmaul sowie einem selbsttätig schließenden und sich verriegelnden Bolzen am Zugfahrzeug, die durch Zugösen mit dem Anhänger verbunden werden"
+  },
+  {
+   "key": "ka-nf-klasseG",
+   "t": "Sattelkupplung (Klasse G) und Zugsattelzapfen (Klasse H) der UN-Regelung Nr. 55: Zapfendurchmesser",
+   "v": 50,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Sattelkupplungen sind plattenförmige Kupplungen mit einem selbsttätigen Verschluss, die an einem Zugfahrzeug sitzen und mit einem an einem Sattelanhänger sitzenden Zugsattelzapfen (50 mm Durchmesser) verbunden werden",
+   "n": "Der Zugsattelzapfen heißt in der Werkstatt meist Königszapfen."
+  },
+  {
+   "key": "ka-nf-sattelSicherung",
+   "t": "Sicherung der Sattelkupplung (UN-Regelung Nr. 55, Anhang 5 Abs. 7.4)",
+   "v": 2,
+   "u": "Sicherungen",
+   "text": "zwei formschlüssige Sicherungen; Anzeige sichtbar und ertastbar",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Die Sattelkupplung muss in der eingekuppelten Stellung von zwei formschlüssigen mechanischen Sicherungen verschlossen werden, die bei Versagen der jeweils anderen auch einzeln wirksam bleiben."
+  },
+  {
+   "key": "ka-nf-sattelAnzeige",
+   "t": "Anzeige des gesicherten Zustands an der Sattelkupplung (UN-Regelung Nr. 55, Anhang 5 Abs. 7.4)",
+   "v": null,
+   "u": null,
+   "text": "geschlossene und gesicherte Stellung muss sichtbar angezeigt werden und ertastbar sein",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Befindet sich die Kupplung in geschlossener und gesicherter Stellung, so muss dies durch eine mechanische Vorrichtung sichtbar angezeigt werden, und es muss möglich sein, die Stellung der Anzeige zu ertasten"
+  },
+  {
+   "key": "ka-nf-dwert",
+   "t": "D-Wert nach UN-Regelung Nr. 55, Anhang 8 Abs. 2.1 (Verbindung ohne Stützlast)",
+   "v": null,
+   "u": null,
+   "text": "D = g · T · R / (T + R) in kN; T und R in Tonnen",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Für mechanische Verbindungseinrichtungen und Bauteile einer mechanischen Verbindungseinrichtung, die nicht dafür konstruiert sind, Stützlasten zu übertragen, gilt:",
+   "n": "Die Formel folgt im Amtsblatt als Bild (gespeichert: src/r55/formeln/anhang8-formel-1.jpg). T: „ist die technisch zulässige Gesamtmasse des Zugfahrzeugs in Tonnen.“ R: technisch zulässige Gesamtmasse des Anhängers in Tonnen."
+  },
+  {
+   "key": "ka-nf-g",
+   "t": "Erdbeschleunigung g in den Formeln der UN-Regelung Nr. 55",
+   "v": 9.81,
+   "u": "m/s²",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Beschleunigung aufgrund der Schwerkraft (es werden 9,81 m/s2 angenommen)"
+  },
+  {
+   "key": "ka-nf-dcwert",
+   "t": "Dc-Wert für Zentralachsanhänger (UN-Regelung Nr. 55, Anhang 8 Abs. 2.1)",
+   "v": null,
+   "u": null,
+   "text": "Dc = g · T · C / (T + C) in kN; C = von den Achsen des beladenen Zentralachsanhängers auf den Boden übertragene Masse in Tonnen",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Für mechanische Verbindungseinrichtungen und Bauteile einer mechanischen Verbindungseinrichtung für Zentralachsanhänger nach Absatz 2.13 gilt:",
+   "n": "Formel als Bild gespeichert: src/r55/formeln/anhang8-formel-2.jpg."
+  },
+  {
+   "key": "ka-nf-dsattel",
+   "t": "D-Wert für Sattelkupplungen (UN-Regelung Nr. 55, Anhang 8 Abs. 2.1)",
+   "v": 0.6,
+   "u": null,
+   "text": "D = g · 0,6 · T · R / (T + R − U) in kN; U = Sattellast in Tonnen",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Für Sattelkupplungen der Klasse G, Zugsattelzapfen der Klasse H und Montageplatten der Klasse J nach Absatz 2.6 gilt:",
+   "n": "Formel als Bild gespeichert: src/r55/formeln/anhang8-formel-3.jpg."
+  },
+  {
+   "key": "ka-nf-dbedeutung",
+   "t": "Bedeutung des D-Werts (UN-Regelung Nr. 55, Anhang 6)",
+   "v": null,
+   "u": null,
+   "text": "rechnerisch ermittelte Vergleichskraft für die waagrechte Kraft in Fahrzeuglängsrichtung",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Die horizontale Kraftkomponente in der Fahrzeuglängsachse wird durch eine rechnerisch ermittelte Vergleichskraft, den D- oder Dc-Wert, dargestellt."
+  },
+  {
+   "key": "ka-nf-dkriterium",
+   "t": "Annahmekriterium für die Kennwerte (UN-Regelung Nr. 55, Anhang 8 Abs. 1.1)",
+   "v": null,
+   "u": null,
+   "text": "der berechnete Wert darf nicht höher sein als der Kennwert der Verbindungseinrichtung",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "wenn die berechneten Anforderungen für Leistungswerte nicht höher sind als die Leistungskennwerte der Verbindungseinrichtung"
+  },
+  {
+   "key": "ka-nf-aufschrift",
+   "t": "Aufschrift auf Verbindungseinrichtungen (UN-Regelung Nr. 55, Anhang 4)",
+   "v": null,
+   "u": null,
+   "text": "Klasse und Kennwerte (z. B. D, Dc, S, V, U) stehen auf der Kupplung",
+   "s": "belegt",
+   "q": "ka-nf-r55",
+   "zitat": "Zusätzlich ist eine Aufschrift vorzusehen, die die Kapazität entsprechend den Kennwerten nach Absatz 2.11 dieser Regelung angibt."
+  },
+  {
+   "key": "ka-nf-fsEinbau",
+   "t": "Einbau und Reparatur von Fahrtenschreibern (Art. 22 Abs. 1 der Verordnung (EU) Nr. 165/2014)",
+   "v": null,
+   "u": null,
+   "text": "nur durch zugelassene Einbaubetriebe, Werkstätten oder Fahrzeughersteller",
+   "s": "belegt",
+   "q": "ka-nf-eu165",
+   "zitat": "Einbau und Reparaturen von Fahrtenschreibern dürfen nur von Einbaubetrieben, Werkstätten oder Fahrzeugherstellern vorgenommen werden, die von den zuständigen Behörden der Mitgliedstaaten gemäß Artikel 24 dafür zugelassen worden sind.",
+   "n": "Stammfassung der Verordnung."
+  },
+  {
+   "key": "ka-nf-fsFrist",
+   "t": "Regelmäßige Nachprüfung des Fahrtenschreibers (Art. 23 Abs. 1 der Verordnung (EU) Nr. 165/2014)",
+   "v": 2,
+   "u": "Jahre",
+   "text": "mindestens alle zwei Jahre durch zugelassene Werkstätten",
+   "s": "belegt",
+   "q": "ka-nf-eu165",
+   "zitat": "Die regelmäßigen Nachprüfungen finden mindestens alle zwei Jahre statt."
+  },
+  {
+   "key": "ka-nf-fsKfg",
+   "t": "Prüfung der Fahrtschreiberanlage in Österreich (§ 24 Abs. 4 KFG 1967)",
+   "v": 2,
+   "u": "Jahre",
+   "text": "nach jedem Einbau, jeder Reparatur und jeder Änderung der Wegdrehzahl oder des wirksamen Reifenumfangs, sonst mindestens einmal innerhalb von zwei Jahren; durch Sachverständige nach § 125 oder nach § 24 Abs. 5 Ermächtigte",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "nach jedem Einbau und jeder Reparatur dieser Anlage und nach jeder Änderung der Wegdrehzahl oder des wirksamen Reifenumfanges des Kraftfahrzeuges, sonst mindestens einmal innerhalb von zwei Jahren seit der letzten Prüfung"
+  },
+  {
+   "key": "ka-nf-gbBus",
+   "t": "Geschwindigkeitsbegrenzer bei Fahrzeugen der Klassen M2 und M3 (§ 24a Abs. 1 KFG 1967)",
+   "v": 100,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Bei Fahrzeugen der Klassen M2 und M3 muss der Geschwindigkeitsbegrenzer so eingestellt sein, dass eine Geschwindigkeit von 100 km/h nicht überschritten werden kann."
+  },
+  {
+   "key": "ka-nf-gbLkw",
+   "t": "Geschwindigkeitsbegrenzer bei Fahrzeugen der Klassen N2 und N3 (§ 24a Abs. 1 KFG 1967)",
+   "v": 90,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Bei den anderen Fahrzeugen muss der Geschwindigkeitsbegrenzer so eingestellt sein, dass eine Geschwindigkeit von 90 km/h nicht überschritten werden kann.",
+   "n": "Pflicht für M2, M3, N2 und N3 mit einer Bauartgeschwindigkeit über 25 km/h; Ausnahmen in § 24a Abs. 2."
+  },
+  {
+   "key": "ka-nf-gbEinbau",
+   "t": "Geschwindigkeitsbegrenzer: Eingriff und Einbau (§ 24a Abs. 3 und 6 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "darf nicht ausschaltbar sein; nachträglicher Einbau nur durch eine vom Landeshauptmann ermächtigte Stelle",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Der nachträgliche Einbau von Geschwindigkeitsbegrenzern darf nur von einer vom Landeshauptmann hiezu ermächtigten Stelle vorgenommen werden."
+  },
+  {
+   "key": "ka-nf-57aKfz",
+   "t": "Wiederkehrende Begutachtung von Kraftfahrzeugen, die nicht unter § 57a Abs. 3 Z 3 oder 4 KFG 1967 fallen (z. B. Lastkraftwagen, Omnibusse)",
+   "v": 1,
+   "u": "Jahr",
+   "text": "jährlich",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "bei Kraftfahrzeugen, ausgenommen solche nach Z 3 und historische Kraftfahrzeuge gemäß Z 4, jährlich",
+   "n": "Einzelheiten und die Rechtsänderung 2027: Thema fw-57a."
+  },
+  {
+   "key": "ka-nf-57aAnh",
+   "t": "Wiederkehrende Begutachtung von Anhängern, die nicht unter § 57a Abs. 3 Z 3 bis 5 KFG 1967 fallen (z. B. über 3 500 kg)",
+   "v": 1,
+   "u": "Jahr",
+   "text": "jährlich",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "bei Anhängern, ausgenommen solche nach Z 3, Z 5 und historische Fahrzeuge gemäß Z 4, jährlich"
+  },
+  {
+   "key": "ka-nf-ggbgAdr",
+   "t": "Geltung des ADR in Österreich (§ 2 Z 1 GGBG)",
+   "v": null,
+   "u": null,
+   "text": "für die Beförderung gefährlicher Güter auf der Straße gilt das ADR samt Anlagen",
+   "s": "belegt",
+   "q": "ka-nf-ggbg",
+   "zitat": "das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR)"
+  },
+  {
+   "key": "ka-nf-ggbg6",
+   "t": "Fahrzeuge für Gefahrgut (§ 6 Z 2 GGBG)",
+   "v": null,
+   "u": null,
+   "text": "Bauart, Ausrüstung und Ausstattung müssen den Vorschriften (ADR) entsprechen",
+   "s": "belegt",
+   "q": "ka-nf-ggbg",
+   "zitat": "wenn sie hinsichtlich ihrer Bauart, Ausrüstung und Ausstattung den gemäß § 2 in Betracht kommenden Vorschriften entsprechen"
+  },
+  {
+   "key": "ka-nf-ggbgTafeln",
+   "t": "Kennzeichnung der Fahrzeuge (§ 13 Abs. 1a Z 6 GGBG)",
+   "v": null,
+   "u": null,
+   "text": "der Beförderer vergewissert sich, dass Großzettel (Placards), Kennzeichen und orangefarbene Tafeln angebracht sind",
+   "s": "belegt",
+   "q": "ka-nf-ggbg",
+   "zitat": "sich zu vergewissern, dass die für die Fahrzeuge vorgeschriebenen Großzettel (Placards), Kennzeichen und orangefarbenen Tafeln angebracht sind"
+  },
+  {
+   "key": "ka-nf-adrZul",
+   "t": "ADR-Zulassungsbescheinigung (ADR 9.1.3.1)",
+   "v": null,
+   "u": null,
+   "text": "für Fahrzeuge EX/II, EX/III, FL und AT sowie MEMU; von der Behörde des Zulassungsstaates erteilt",
+   "s": "sekundaer",
+   "q": "ka-nf-adr",
+   "zitat": "in einer von der zuständigen Behörde des Zulassungsstaates erteilten Zulassungsbescheinigung (ADR-Zulassungsbescheinigung)",
+   "n": "Wortlaut der deutschen Übersetzung, gelesen in einer Verlagswiedergabe (src/adr/adr2025-teil9.flach.txt)."
+  },
+  {
+   "key": "ka-nf-adrJahr",
+   "t": "Gültigkeit der ADR-Zulassungsbescheinigung (ADR 9.1.3.4)",
+   "v": 1,
+   "u": "Jahr",
+   "text": "endet spätestens ein Jahr nach der technischen Untersuchung; jährliche technische Untersuchung nach ADR 9.1.2.3",
+   "s": "sekundaer",
+   "q": "ka-nf-adr",
+   "zitat": "Die Gültigkeit der Zulassungsbescheinigungen endet spätestens ein Jahr nach dem Tag der technischen Untersuchung des Fahrzeugs, die der Erteilung der Bescheinigung vorausging.",
+   "n": "Datei: src/adr/adr2025-teil9.flach.txt."
+  },
+  {
+   "key": "ka-nf-adrAblauf",
+   "t": "Folge einer abgelaufenen ADR-Zulassungsbescheinigung (ADR 9.1.3.4)",
+   "v": null,
+   "u": null,
+   "text": "keine Gefahrgutbeförderung, bis wieder eine gültige Bescheinigung vorliegt",
+   "s": "sekundaer",
+   "q": "ka-nf-adr",
+   "zitat": "Das Fahrzeug darf nach Ablauf des Gültigkeitszeitraums erst wieder für die Beförderung gefährlicher Güter verwendet werden, wenn das Fahrzeug über eine gültige Zulassungsbescheinigung verfügt.",
+   "n": "Datei: src/adr/adr2025-teil9.flach.txt."
+  },
+  {
+   "key": "ka-nf-adrLoescher",
+   "t": "Feuerlöschgeräte nach ADR 8.1.4.1 für Beförderungseinheiten über 7,5 t höchstzulässiger Masse",
+   "v": 12,
+   "u": "kg",
+   "text": "mindestens 2 tragbare Geräte, zusammen mindestens 12 kg Pulver; eines mit mindestens 2 kg für Motor oder Führerhaus, mindestens eines mit 6 kg",
+   "s": "sekundaer",
+   "q": "ka-nf-adr",
+   "zitat": "> 7,5 Tonnen 2 12 kg 2 kg 6 kg",
+   "n": "Tabellenzeile; Datei: src/adr/adr2025-kap8-1.flach.txt. Gilt nicht für Beförderungen nach 1.1.3.6 (dort 8.1.4.2)."
+  },
+  {
+   "key": "ka-nf-adrPlombe",
+   "t": "Feuerlöschgeräte: Plombierung und Prüfdatum (ADR 8.1.4.4)",
+   "v": null,
+   "u": null,
+   "text": "plombiert; Kennzeichen mit Datum der nächsten Prüfung",
+   "s": "sekundaer",
+   "q": "ka-nf-adr",
+   "zitat": "müssen mit einer Plombierung versehen sein, mit der nachgewiesen werden kann, dass die Geräte nicht verwendet wurden",
+   "n": "Datei: src/adr/adr2025-kap8-1.flach.txt."
+  },
+  {
+   "key": "ka-nf-amvo15",
+   "t": "Arbeiten unter angehobenen Teilen (§ 15 Abs. 5 AM-VO)",
+   "v": null,
+   "u": null,
+   "text": "nur wenn die Teile gegen unbeabsichtigtes Bewegen gesichert sind",
+   "s": "belegt",
+   "q": "ka-nf-amvo",
+   "zitat": "Arbeiten unter beweglichen oder an gehobenen Arbeitsmitteln oder unter Teilen derselben dürfen nur durchgeführt werden, wenn diese Arbeitsmittel oder Teile in geeigneter Weise gegen unbeabsichtigtes Bewegen gesichert sind."
+  },
+  {
+   "key": "ka-nf-amvo8",
+   "t": "Wiederkehrende Prüfung von Ladekranen auf Fahrzeugen und Ladebordwänden (§ 8 Abs. 1 Z 1 und 6 AM-VO): längster Abstand",
+   "v": 15,
+   "u": "Monate",
+   "text": "mindestens einmal im Kalenderjahr, längstens im Abstand von 15 Monaten",
+   "s": "belegt",
+   "q": "ka-nf-amvo",
+   "zitat": "Folgende Arbeitsmittel sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, einer wiederkehrenden Prüfung zu unterziehen"
+  },
+  {
+   "key": "ka-nf-amvo7",
+   "t": "Abnahmeprüfung von Ladekranen auf Fahrzeugen und Ladebordwänden (§ 7 Abs. 1 Z 1 und 5 AM-VO)",
+   "v": null,
+   "u": null,
+   "text": "vor der ersten Inbetriebnahme",
+   "s": "belegt",
+   "q": "ka-nf-amvo",
+   "zitat": "Folgende Arbeitsmittel sind vor der ersten Inbetriebnahme einer Abnahmeprüfung zu unterziehen"
+  },
+  {
+   "key": "ka-nf-amvo20",
+   "t": "Ladebordwand im Betrieb (§ 20 Abs. 3 Z 3 AM-VO)",
+   "v": null,
+   "u": null,
+   "text": "nicht mit geöffneter Ladebordwand fahren (ausgenommen Positionieren an der Ladestelle mit unbeladener Ladebordwand)",
+   "s": "belegt",
+   "q": "ka-nf-amvo",
+   "zitat": "Fahrzeuge dürfen nicht mit geöffneter Ladebordwand verfahren werden."
+  },
+  {
+   "key": "ka-nf-dguvFormschluss",
+   "t": "Angehobene, kraftbetätigte Fahrzeugteile (DGUV Regel 109-009, Abs. 4.9.3)",
+   "v": null,
+   "u": null,
+   "text": "formschlüssig gegen unbeabsichtigte Bewegungen sichern; als Beispiele nennt die Regel gekippte Führerhäuser und Pritschen",
+   "s": "belegt",
+   "q": "ka-nf-dguv",
+   "zitat": "Kraftbetätigte Fahrzeugteile sind in angehobener Stellung mindestens in einer Stellung formschlüssig gegen unbeabsichtigte Bewegungen zu sichern.",
+   "n": "Deutsche Fachregel; in Österreich gilt § 15 Abs. 5 AM-VO."
+  },
+  {
+   "key": "ka-nf-dguvBremse",
+   "t": "Fahrzeug vor Arbeitsbeginn sichern (DGUV Regel 109-009, Abs. 4.9.1 und 4.9.2)",
+   "v": null,
+   "u": null,
+   "text": "gegen unbeabsichtigte Bewegungen sichern, Feststellbremse betätigen",
+   "s": "belegt",
+   "q": "ka-nf-dguv",
+   "zitat": "Fahrzeuge sind durch Betätigen der Feststellbremse gegen Fortbewegen zu sichern."
+  },
+  {
+   "key": "ka-nf-dguvTank",
+   "t": "Tankfahrzeuge für entzündbare Stoffe in der Werkstatt (DGUV Regel 109-009, Abs. 6.1.1)",
+   "v": null,
+   "u": null,
+   "text": "grundsätzlich nur mit entgasten Behältern und gültigem Gasfreiheitsattest in die Werkstatt",
+   "s": "belegt",
+   "q": "ka-nf-dguv",
+   "zitat": "Grundsätzlich dürfen nur Behälterfahrzeuge mit zuvor entgasten und mit gültigem Gasfreiheitsattest versehenen Behältern in Werkstätten eingebracht werden.",
+   "n": "Deutsche Fachregel der Unfallversicherung, hier als Stand der Sicherheitstechnik zitiert."
+  },
+  {
+   "key": "ka-nf-fsPflicht",
+   "t": "Ausrüstungspflicht mit Fahrtschreiber (§ 24 Abs. 2 KFG 1967)",
+   "v": 3500,
+   "u": "kg",
+   "text": "Lastkraftwagen und Sattelzugfahrzeuge mit einem Eigengewicht über 3 500 kg und Omnibusse; ein eingebautes Kontrollgerät nach der Verordnung (EU) Nr. 165/2014 ersetzt den Fahrtschreiber",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Lastkraftwagen und Sattelzugfahrzeuge mit einem Eigengewicht von mehr als 3 500 kg und Omnibusse müssen mit geeigneten Fahrtschreibern und Wegstreckenmessern ausgerüstet sein",
+   "n": "Ausnahmen (z. B. Feuerwehr) in § 24 Abs. 2 Z 1 bis 3; Ersatz durch Kontrollgerät: „Ein in das Fahrzeug eingebautes Kontrollgerät (Verordnung (EU) Nr. 165/2014) ersetzt den Fahrtschreiber.“"
+  },
+  {
+   "key": "ka-nf-fsErsetzt",
+   "t": "Kontrollgerät ersetzt den Fahrtschreiber (§ 24 Abs. 2 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "ein eingebautes Kontrollgerät nach der Verordnung (EU) Nr. 165/2014 ersetzt den Fahrtschreiber",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Ein in das Fahrzeug eingebautes Kontrollgerät (Verordnung (EU) Nr. 165/2014) ersetzt den Fahrtschreiber."
+  },
+  {
+   "key": "ka-nf-fsPlombe",
+   "t": "Plombierung nach jeder Tätigkeit an der Fahrtschreiberanlage (§ 24 Abs. 5 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "der Ermächtigte sichert die Anlage mit seinem Plombierungszeichen so, dass es bei Eingriffen zwangsläufig zerstört wird",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Der Ermächtigte hat nach jeder Tätigkeit an der Fahrtschreiberanlage diese mit seinem Plombierungszeichen so zu sichern, daß dieses bei Eingriffen in die Fahrtschreiberanlage zwangsläufig zerstört wird (Verschlußsicherheit)."
+  },
+  {
+   "key": "ka-nf-fsDaten",
+   "t": "Daten beim Austausch oder bei der Reparatur eines digitalen Kontrollgeräts (§ 24 Abs. 4 KFG 1967)",
+   "v": 2,
+   "u": "Jahre",
+   "text": "alle Daten durch einen Ermächtigten speichern und mindestens zwei Jahre aufbewahren",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Beim Austausch oder der Reparatur eines digitalen Kontrollgerätes sind alle Daten des Kontrollgerätes von einem gemäß Abs. 5 Ermächtigten zu speichern und mindestens zwei Jahre lang aufzubewahren."
+  },
+  {
+   "key": "ka-nf-fsNachweis",
+   "t": "Nachweis der letzten Fahrtschreiberprüfung bei der Begutachtung (§ 24 Abs. 4 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "bei einer Überprüfung nach § 56 oder Begutachtung nach § 57a vorzulegen",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Ein Nachweis über das Ergebnis der letzten durchgeführten Überprüfung der Fahrtschreiberanlage/des Kontrollgerätes ist bei einer Überprüfung (§ 56) oder Begutachtung (§ 57a) des Fahrzeuges vorzulegen."
+  },
+  {
+   "key": "ka-nf-wegdrehzahl",
+   "t": "Wegdrehzahl w (PBStV § 11 Abs. 1 Z 3)",
+   "v": null,
+   "u": null,
+   "text": "Anzahl der Umdrehungen oder Impulse am Eingang der Fahrtschreiber- bzw. Kontrollgeräteanlage auf 1 km Wegstrecke",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "Wegdrehzahl „w“ (Anzahl der Umdrehungen oder Impulse am Eingang der Fahrtschreiberanlage/Kontrollgeräteanlage auf einer Wegstrecke von 1 km)"
+  },
+  {
+   "key": "ka-nf-konstanteK",
+   "t": "Gerätekonstante k (PBStV § 11 Abs. 3 Z 2.1.1)",
+   "v": null,
+   "u": null,
+   "text": "Anzahl der Umdrehungen oder Impulse am Eingang des Geräts, die es für 1 km Wegstrecke erwartet",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "Gerätekonstante „k“ (Anzahl der Umdrehungen oder Impulse am Eingang des Fahrtschreibers/Kontrollgerätes auf einer Wegstrecke von 1 km)"
+  },
+  {
+   "key": "ka-nf-angleich",
+   "t": "Zulässige Abweichung bei der Angleichung von k an w (PBStV § 11 Abs. 3 Z 2.2.2)",
+   "v": 2,
+   "u": "%",
+   "text": "höchstens ±2 % (elektronisch angeglichene Geräte; bei mechanisch angeglichenen Geräten w an k ebenfalls ±2 %)",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "Die Gerätekonstante „k“ muss an die Wegdrehzahl „w“ mit einer Abweichung von höchstens ±2 vH angeglichen sein."
+  },
+  {
+   "key": "ka-nf-messbed",
+   "t": "Messbedingungen für die Bestimmung von w (PBStV § 11 Abs. 3 Z 3)",
+   "v": null,
+   "u": null,
+   "text": "unbeladen, fahrbereit, nur mit Fahrer; Reifen mit dem vom Fahrzeughersteller empfohlenen Innendruck; geradlinig auf ebener Straße mit 3 bis 15 km/h oder auf dem Rollenprüfstand",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "mit unbeladenem Fahrzeug in fahrbereitem Zustand nur mit einem Fahrer besetzt"
+  },
+  {
+   "key": "ka-nf-messV",
+   "t": "Geschwindigkeit bei der Messfahrt auf ebener Straße (PBStV § 11 Abs. 3 Z 3.3)",
+   "v": null,
+   "u": null,
+   "text": "mindestens 3 km/h und höchstens 15 km/h",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "mit einer Geschwindigkeit von mindestens 3 km/h und nicht mehr als 15 km/h"
+  },
+  {
+   "key": "ka-nf-reifendruck",
+   "t": "Reifen bei der Messung (PBStV § 11 Abs. 3 Z 3.2)",
+   "v": null,
+   "u": null,
+   "text": "verkehrssichere Reifen mit dem vom Fahrzeughersteller empfohlenen Innendruck",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "verkehrssichere Fahrzeugreifen mit dem vom Fahrzeughersteller empfohlenen Innendruck"
+  },
+  {
+   "key": "ka-nf-messstrecke",
+   "t": "Messstrecke der Prüfstelle (PBStV § 11 Abs. 1 Z 1)",
+   "v": 20,
+   "u": "m",
+   "text": "geeichter Rollenprüfstand oder mindestens 20 m lange gerade und ebene Messstrecke",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "eine mindestens 20 m lange gerade und ebene Meßstrecke"
+  },
+  {
+   "key": "ka-nf-plombenPruef",
+   "t": "Prüfumfang: Einbauplakette und Plomben (PBStV § 11 Abs. 3 Z 1)",
+   "v": null,
+   "u": null,
+   "text": "Vorhandensein der Einbauplakette und Unversehrtheit der Plomben von Gerät und Einbauteilen prüfen",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "Das Vorhandensein der Einbauplakette und die Unversehrtheit der Plomben des Fahrtschreibers/Kontrollgerätes und der anderen Einbauteile sind zu überprüfen."
+  },
+  {
+   "key": "ka-nf-sensorVergleich",
+   "t": "Digitales Kontrollgerät: Bewegungssensor abgleichen (PBStV § 11 Abs. 3a)",
+   "v": null,
+   "u": null,
+   "text": "Seriennummer und Genehmigungsnummer des Bewegungssensors mit dem Massenspeicher des Kontrollgeräts vergleichen",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "Vergleich der Seriennummer und der Genehmigungsnummer des Bewegungssensors auf Übereinstimmung mit den im Massenspeicher des Kontrollgerätes gespeicherten Informationen"
+  },
+  {
+   "key": "ka-nf-reifenumfang",
+   "t": "Digitales Kontrollgerät: Reifenumfang ermitteln (PBStV § 11 Abs. 3a)",
+   "v": 5,
+   "u": "Radumdrehungen",
+   "text": "tatsächlicher Reifenumfang aus mindestens fünf Radumdrehungen oder mit gleichwertigem Messgerät",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "die Reifengröße und der tatsächliche Reifenumfang, ermittelt aus mindestens fünf Radumdrehungen oder mit einem gleichwertigen Messgerät"
+  },
+  {
+   "key": "ka-nf-fsPersonal",
+   "t": "Prüfpersonal für Fahrtschreiber (PBStV § 11 Abs. 2)",
+   "v": 16,
+   "u": "Stunden",
+   "text": "Aufbaulehrgang mindestens 16 Stunden, danach mindestens alle zwei Jahre Fortbildung von mindestens 8 Stunden; für digitale Kontrollgeräte zusätzlich mindestens 24 Stunden (Abs. 2a)",
+   "s": "belegt",
+   "q": "ka-nf-pbstv",
+   "zitat": "Sie müssen nachweislich an einem mindestens 16-stündigen Lehrgang (Aufbaulehrgang) eines Fahrtschreiber- oder Kontrollgeräteherstellers oder eines Herstellers von Prüfgeräten für Fahrtschreiber oder Kontrollgeräte mit Erfolg teilgenommen haben."
+  },
+  {
+   "key": "ka-nf-gbTeil",
+   "t": "Geschwindigkeitsbegrenzer als Teil der Fahrtschreiberanlage (§ 24a Abs. 4 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "Prüfung nach § 24 Abs. 4 und Verschlusssicherheit nach § 24 Abs. 5 und 6 gelten auch für den Geschwindigkeitsbegrenzer",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Der Geschwindigkeitsbegrenzer gilt sowohl als Teil der Fahrtschreiberanlage als auch als Teil der Gesamtanlage des Kontrollgerätes."
+  },
+  {
+   "key": "ka-nf-gbAus",
+   "t": "Geschwindigkeitsbegrenzer nicht ausschaltbar (§ 24a Abs. 3 KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "nicht ausschaltbar, beständig gegen Abnutzung und missbräuchliche Eingriffe, ohne Einfluss auf die Betriebsbremsanlage",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Der Geschwindigkeitsbegrenzer darf nicht ausschaltbar sein und muß so beschaffen sein, daß er Abnutzungserscheinungen sowie mißbräuchlichen Eingriffen standhält."
+  },
+  {
+   "key": "ka-nf-gbPflicht",
+   "t": "Pflicht zum Geschwindigkeitsbegrenzer (§ 24a Abs. 1 KFG 1967)",
+   "v": 25,
+   "u": "km/h",
+   "text": "Klassen M2, M3, N2 und N3 mit einer Bauartgeschwindigkeit über 25 km/h",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Fahrzeuge der Klassen M2, M3, N2 und N3 jeweils mit einer Bauartgeschwindigkeit von mehr als 25 km/h"
+  },
+  {
+   "key": "ka-nf-fsNachweis5",
+   "t": "Elektronische Prüfnachweise der ermächtigten Stellen (§ 24 Abs. 5b KFG 1967)",
+   "v": 5,
+   "u": "Jahre",
+   "text": "Prüfnachweise elektronisch erstellen, Daten speichern und fünf Jahre aufbewahren",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Die ermächtigten Stellen haben die Prüfnachweise in elektronischer Form zu erstellen und die erfassten Daten zu speichern und fünf Jahre lang aufzubewahren."
+  },
+  {
+   "key": "ka-nf-eu165Art3",
+   "t": "Einbaupflicht für Fahrtenschreiber nach EU-Recht (Art. 3 Abs. 1 der Verordnung (EU) Nr. 165/2014)",
+   "v": null,
+   "u": null,
+   "text": "in Fahrzeugen, für die die Verordnung (EG) Nr. 561/2006 (Lenk- und Ruhezeiten) gilt",
+   "s": "belegt",
+   "q": "ka-nf-eu165",
+   "zitat": "Der Fahrtenschreiber ist in Fahrzeugen einzubauen und zu benutzen, die in einem Mitgliedstaat zugelassen sind, der Personen- oder Güterbeförderung im Straßenverkehr dienen und für die die Verordnung (EG) Nr. 561/2006 gilt.",
+   "n": "Stammfassung der Verordnung."
+  },
+  {
+   "key": "ka-nf-dguvKeile",
+   "t": "Vorlegekeile (DGUV Regel 109-009, Abs. 4.9.2)",
+   "v": null,
+   "u": null,
+   "text": "bei Arbeiten am Bremssystem oder unwirksamer Feststellbremse Vorlegekeile verwenden",
+   "s": "belegt",
+   "q": "ka-nf-dguv",
+   "zitat": "Bei Arbeiten am Bremssystem oder bei unwirksamer Feststellbremse müssen Vorlegekeile verwendet werden."
+  },
+  {
+   "key": "ka-nf-dguvGaswarn",
+   "t": "Nicht entgaste Behälterfahrzeuge in der Werkstatt (DGUV Regel 109-009, Abs. 6.1.2)",
+   "v": null,
+   "u": null,
+   "text": "geeignete Gaswarngeräte mit optischer und akustischer Warnung vor Erreichen der unteren Explosionsgrenze",
+   "s": "belegt",
+   "q": "ka-nf-dguv",
+   "zitat": "müssen geeignete Gaswarngeräte vorhanden sein, die optisch und akustisch das Auftreten explosionsfähiger Atmosphäre vor Erreichen der unteren Explosionsgrenze anzeigen"
+  },
+  {
+   "key": "ka-nf-lsMittel",
+   "t": "Mittel der Ladungssicherung (§ 101 Abs. 1 lit. e KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "erforderlichenfalls z. B. Zurrgurte, Klemmbalken, Transportschutzkissen, rutschhemmende Unterlagen oder Kombinationen",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Die Ladung oder einzelne Teile sind erforderlichenfalls zB durch Zurrgurte, Klemmbalken, Transportschutzkissen, rutschhemmende Unterlagen oder Kombinationen geeigneter Ladungssicherungsmittel zu sichern."
+  },
+  {
+   "key": "ka-nf-lsLage",
+   "t": "Lage der Ladungsteile (§ 101 Abs. 1 lit. e KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "Ladungsteile dürfen ihre Lage zueinander und zu den Wänden nur geringfügig verändern können",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "dass sie ihre Lage zueinander sowie zu den Wänden des Fahrzeuges nur geringfügig verändern können"
+  },
+  {
+   "key": "ka-nf-lsVoll",
+   "t": "Vollständig ausgefüllte Ladefläche (§ 101 Abs. 1 lit. e KFG 1967)",
+   "v": null,
+   "u": null,
+   "text": "ausreichend, wenn die Ladefläche in jeder Lage vollständig ausgefüllt ist und feste Abgrenzungen Herabfallen und Durchdringen verhindern",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "Eine ausreichende Ladungssicherung liegt auch vor, wenn die gesamte Ladefläche in jeder Lage mit Ladegütern vollständig ausgefüllt ist, sofern ausreichend feste Abgrenzungen des Laderaumes ein Herabfallen des Ladegutes oder Durchdringen der Laderaumbegrenzung verhindern."
+  },
+  {
+   "key": "ka-nf-ueberhang",
+   "t": "Überschreiten der Fahrzeuglänge durch die Ladung (§ 101 Abs. 1 lit. c KFG 1967)",
+   "v": 25,
+   "u": "%",
+   "text": "höchstens um ein Viertel der Fahrzeuglänge",
+   "s": "belegt",
+   "q": "ka-nf-kfg",
+   "zitat": "die größte Länge des Fahrzeuges durch die Beladung um nicht mehr als ein Viertel der Länge des Fahrzeuges überschritten wird"
+  },
+  {
+   "key": "ka-nf-dafBohren",
+   "t": "Bohren am Rahmen (DAF-Aufbaurichtlinie, Kap. 2.2, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "keine Bohrungen in den Gurten der Längsträger; überzählige Bohrungen nicht zuschweißen",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "AUF KEINEN FALL in den Längsträgergurten bohren."
+  },
+  {
+   "key": "ka-nf-dafFuell",
+   "t": "Überzählige Bohrungen im Rahmen (DAF-Aufbaurichtlinie, Kap. 2.2, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "keine Füllstücke einschweißen",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "In die nicht benötigten Bohrungen dürfen KEINE Füllstücke eingeschweißt werden."
+  },
+  {
+   "key": "ka-nf-dafSchweissen",
+   "t": "Schweißen am Fahrgestell (DAF-Aufbaurichtlinie, Kap. 2.3, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "ohne schriftliche Genehmigung des Herstellers nicht zulässig (Ausnahme bei DAF: Verlängerung des hinteren Überhangs)",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Schweißen am Fahrgestell ist ohne schriftliche Genehmigung von DAF nicht zulässig."
+  },
+  {
+   "key": "ka-nf-dafVA20",
+   "t": "Mindest-Vorderachslast (DAF-Aufbaurichtlinie, Kap. 1.6, Herstellerbeispiel)",
+   "v": 20,
+   "u": "%",
+   "text": "mindestens 20 % des zulässigen Fahrzeuggesamtgewichts, mit Zentralachsanhänger 30 %",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "mindestens 20 % des zulässigen",
+   "n": "Zweispaltiger Satz der Richtlinie: „Die Vorderachslast muss … jederzeit mindestens 20 % des zulässigen Fahrzeuggesamtgewichts betragen, bzw. 30 % in Kombination mit Zentralachs-Anhängern.“"
+  },
+  {
+   "key": "ka-nf-dafVA30",
+   "t": "Mindest-Vorderachslast mit Zentralachsanhänger (DAF-Aufbaurichtlinie, Kap. 2.11, Herstellerbeispiel)",
+   "v": 30,
+   "u": "%",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Die Vorderachslast muss mindestens 30 % des zulässigen Fahrzeuggesamtgewichts betragen."
+  },
+  {
+   "key": "ka-nf-dafSchwerpunkt",
+   "t": "Lage des Schwerpunkts von Aufbau und Ladung (DAF-Aufbaurichtlinie, Kap. 1.6, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "muss innerhalb des theoretischen Radstands liegen",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "theoretischen Radstands liegen, weil sonst"
+  },
+  {
+   "key": "ka-nf-dafWiegen",
+   "t": "Wiegen vor dem Aufbau (DAF-Aufbaurichtlinie, Kap. 1.6, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "Fahrzeug samt Anbauten vor Beginn der Aufbauarbeiten wiegen",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Aufbauarbeiten gewogen wird."
+  },
+  {
+   "key": "ka-nf-dafEntgraten",
+   "t": "Neue Bohrungen im Rahmen (DAF-Aufbaurichtlinie, Kap. 2.2, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "zur Vermeidung von Rissbildung entgraten, beidseitig ansenken und grundieren bzw. lackieren",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Angebrachte Bohrungen zur Vermeidung von Rissbildung grundsätzlich entgraten"
+  },
+  {
+   "key": "ka-nf-dafWiegenGrund",
+   "t": "Grund für das Wiegen vor dem Aufbau (DAF-Aufbaurichtlinie, Kap. 1.6, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "nur dann werden Folgen für die Lage des Fahrzeugschwerpunkts rechtzeitig erkannt",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "des Fahrzeugschwerpunktes rechtzeitig"
+  },
+  {
+   "key": "ka-nf-dafHilfsrahmen",
+   "t": "Zweck des Hilfsrahmens (DAF-Aufbaurichtlinie, Kap. 3.1, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "gleichmäßige Lastverteilung, Abstand über den Rädern",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Die Verwendung eines Hilfsrahmens sorgt für eine gleichmäßige Lastverteilung"
+  },
+  {
+   "key": "ka-nf-dafRahmen",
+   "t": "Fahrgestellrahmen aus Längs- und Querträgern (DAF-Aufbaurichtlinie, Kap. 2.2 und 2.11, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "Längsträger mit Gurten und Steg, verbunden durch Querträger",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Maße für in den Längsträgern anzubringende Bohrungen",
+   "n": "Querträger: „Der hintere Fahrgestell-Querträger kann als“ Schlussquerträger ausgeführt sein."
+  },
+  {
+   "key": "ka-nf-dafVerwindung",
+   "t": "Verwindung des Fahrgestells (DAF-Aufbaurichtlinie, Kap. 3.2, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "die Befestigung verwindungssteifer Aufbauten (z. B. Tank) darf die Verwindung des Fahrgestells auf unebener Strecke nicht behindern",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Die Befestigung muss so ausgeführt sein, dass die Verwindung des Fahrgestells bei der Fahrt auf unebener Strecke nicht behindert"
+  },
+  {
+   "key": "ka-nf-dafKran",
+   "t": "Ladekran (DAF-Aufbaurichtlinie, Kap. 4.3, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "grundsätzlich mit Hilfsrahmen am Fahrgestellrahmen befestigen",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Der Kranaufbau ist grundsätzlich mit Hilfsrahmen am Fahrgestellrahmen zu befestigen."
+  },
+  {
+   "key": "ka-nf-dafKipper",
+   "t": "Kipper: Hubzylinder und Kippgelenk (DAF-Aufbaurichtlinie, Kap. 4.4, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "Hubzylinder (vorn oder zentral) und hinteres Gelenk der Kippbrücke am Hilfsrahmen befestigen",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Das Gelenk hinten an der Kippbrücke muss am Hilfsrahmen befestigt werden."
+  },
+  {
+   "key": "ka-nf-dafKippStab",
+   "t": "Stabilität beim Kippen (DAF-Aufbaurichtlinie, Kap. 4.4, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "unter anderem einwandfreie Bedienung und fester, ebener Untergrund; Luftfederung beim Kippen bis zum Anschlag absenken",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "einwandfreie Bedienung und fester, ebener Untergrund",
+   "n": "Luftfederung: „Luftfederung bis zum Anschlag abgesenkt“."
+  },
+  {
+   "key": "ka-nf-dafTank",
+   "t": "Tankaufbau (DAF-Aufbaurichtlinie, Kap. 4.5, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "Schwerpunkt so niedrig wie möglich; Längs- und Querschwallbleche prüfen",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Der Schwerpunkt des Tankaufbaus muss so niedrig wie möglich liegen, um die Kippgefahr des Fahrzeugs zu verringern.",
+   "n": "Schwallbleche: „ist der Einbau von Längs- und Querschwallblechen zu prüfen“."
+  },
+  {
+   "key": "ka-nf-dafPtoMotor",
+   "t": "Motorabhängiger Nebenantrieb (DAF-Aufbaurichtlinie, Kap. 6.3, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "kupplungsunabhängig; für Antriebe, die während der Fahrt oder beim Rangieren laufen",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Ein motorabhängiger Nebenantrieb ist kupplungsunabhängig und wird meist für Antriebe eingesetzt, die während der Fahrt oder beim Rangieren verwendet werden."
+  },
+  {
+   "key": "ka-nf-dafPtoGetriebe",
+   "t": "Getriebe-Nebenantrieb einschalten (DAF-Aufbaurichtlinie, Kap. 6.3, Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "nur bei stehendem Fahrzeug und Leerlaufdrehzahl",
+   "s": "herstellerabhaengig",
+   "q": "ka-nf-daf",
+   "zitat": "Der Nebenantrieb, insbesondere der Getriebeabtrieb, darf nur bei stehendem Fahrzeug und Leerlaufdrehzahl eingeschaltet werden."
+  }
+ ],
+ "themen": [
+  {
+   "id": "ka-nutzfahrzeuge",
+   "titel": "Nutzfahrzeuge und Anhänger: Klassen, Gewichte, Kupplungen, Aufbauten",
+   "gebiet": "Karosserie und Umbau",
+   "bereich": "karosserie",
+   "quellen": [
+    "ka-nf-kfg",
+    "ka-nf-eu858",
+    "ka-nf-r55",
+    "ka-nf-eu165",
+    "ka-nf-pbstv",
+    "ka-nf-amvo",
+    "ka-nf-ggbg",
+    "ka-nf-adr",
+    "ka-nf-dguv",
+    "ka-nf-daf"
+   ],
+   "funktion": "<p>Lastkraftwagen, Sattelzugfahrzeuge, Omnibusse und Anhänger bewegen ein Vielfaches der Masse eines Pkw. Fehler bei Beladung, Kupplung oder Aufbau wirken sich deshalb viel stärker aus. Wer daran arbeitet, muss Fahrzeugklassen, Gewichtsbegriffe und Grenzwerte des KFG 1967 sicher anwenden.</p><h3>Fahrzeugklassen (§ 3 KFG 1967, Verordnung (EU) 2018/858)</h3><table class='tab'><thead><tr><th>Klasse</th><th>Zweck</th><th>zulässige Gesamtmasse</th></tr></thead><tbody><tr><td>M2 / M3</td><td>Personen, mehr als 8 Sitzplätze außer dem Fahrersitz (Omnibus)</td><td>M2 bis 5 000 kg, M3 darüber</td></tr><tr><td>N1</td><td>Güter</td><td>bis 3 500 kg</td></tr><tr><td>N2</td><td>Güter</td><td>über 3 500 kg bis 12 000 kg</td></tr><tr><td>N3</td><td>Güter</td><td>über 12 000 kg</td></tr><tr><td>O1 / O2</td><td>Anhänger</td><td>bis 750 kg / über 750 kg bis 3 500 kg</td></tr><tr><td>O3 / O4</td><td>Anhänger</td><td>über 3 500 kg bis 10 000 kg / über 10 000 kg</td></tr></tbody></table><h3>Gewichtsbegriffe (§ 2 Abs. 1 KFG 1967)</h3><p><b>Eigengewicht</b>: vollständig ausgestattetes, betriebsbereites Fahrzeug ohne Ladung, bei Kraftfahrzeugen mit vollem Kraftstoffbehälter. <b>Gesamtgewicht</b>: fahrbereites Fahrzeug samt Ladung, Lenker und Mitfahrern. <b>Höchstes zulässiges Gesamtgewicht</b>: was dieses Fahrzeug höchstens erreichen darf. <b>Höchste zulässige Belastung</b>: höchstes zulässiges Gesamtgewicht minus Eigengewicht. <b>Nutzlast</b>: Gewicht der Ladung. <b>Achslast</b>: Summe der Radlasten einer Achse. <b>Sattellast</b>: lotrechte Last vom Sattelanhänger auf das Sattelzugfahrzeug. <b>Stützlast</b>: lotrechte Last eines Zentralachsanhängers auf die Kupplung.</p><h3>Gesetzliche Höchstwerte (§ 4 KFG 1967, Auswahl)</h3><p>Höhe 4 m, Breite 2,55 m, Einzelfahrzeug 12 m lang (ausgenommen Sattelanhänger, Omnibusse, Gelenkfahrzeuge), Kraftwagen mit Anhänger 18,75 m, Sattelkraftfahrzeug 16,5 m. Achslast 10 000 kg, Antriebsachse 11 500 kg. Zweiachser 18 000 kg Gesamtgewicht. Kraftwagen mit Anhängern: Summe der Gesamtgewichte 40 000 kg (Vor- und Nachlaufverkehr 44 000 kg). Auf den Antriebsachsen müssen mindestens 25 % des Gesamtgewichts liegen. Beim Beladen gelten zusätzlich die höchsten zulässigen Werte des einzelnen Fahrzeugs (§ 101 Abs. 1 lit. a KFG 1967).</p><h3>Ladungssicherung – Grundprinzip</h3><p>Die Ladung muss so verwahrt oder gesichert sein, dass sie den Kräften im normalen Fahrbetrieb standhält; ihre Teile dürfen die Lage zueinander und zu den Wänden nur geringfügig verändern (§ 101 Abs. 1 lit. e KFG 1967). Mittel sind etwa Zurrgurte, Klemmbalken, Transportschutzkissen und rutschhemmende Unterlagen. Ausreichend ist auch eine in jeder Lage vollständig ausgefüllte Ladefläche mit ausreichend festen Abgrenzungen.</p><h3>Kurz gemerkt</h3><ul><li>N2 beginnt über 3 500 kg, N3 über 12 000 kg zulässiger Gesamtmasse.</li><li>Belastung = höchstes zulässiges Gesamtgewicht minus Eigengewicht.</li><li>Der Lenker zählt zum Gesamtgewicht, nicht zur Ladung.</li><li>Achslast höchstens 10 000 kg, Antriebsachse 11 500 kg – sofern das Fahrzeug nicht weniger zulässt.</li></ul>",
+   "aufbau": "<h3>Rahmen und Hilfsrahmen</h3><p>Das Fahrgestell trägt einen Rahmen aus Längsträgern (mit Gurten und Steg), die Querträger verbinden. Ein <b>Hilfsrahmen</b> zwischen Rahmen und Aufbau sorgt für gleichmäßige Lastverteilung und Abstand über den Rädern. Regeln für Aufbauten stehen in der <b>Aufbaurichtlinie</b> des Fahrzeugherstellers; als Beispiel die von DAF: keine Bohrungen in den Gurten der Längsträger, überzählige Bohrungen nicht zuschweißen, Schweißen am Fahrgestell nur mit schriftlicher Genehmigung, Fahrzeug vor den Aufbauarbeiten wiegen, Schwerpunkt von Aufbau und Ladung innerhalb des theoretischen Radstands, Vorderachslast mindestens 20 % des zulässigen Gesamtgewichts (mit Zentralachsanhänger 30 %). Andere Hersteller: nach Herstellervorgabe.</p><h3>Aufbauarten (Beispiele)</h3><table class='tab'><thead><tr><th>Aufbau</th><th>Worauf achten</th></tr></thead><tbody><tr><td>Kipper</td><td>Hubzylinder und hinteres Kippgelenk am Hilfsrahmen; kippen nur auf festem, ebenem Untergrund (DAF)</td></tr><tr><td>Ladekran, Ladebordwand</td><td>Abnahmeprüfung vor der ersten Inbetriebnahme, wiederkehrend mindestens einmal im Kalenderjahr, längstens alle 15 Monate (§§ 7, 8 AM-VO); Kran grundsätzlich mit Hilfsrahmen (DAF)</td></tr><tr><td>Tankaufbau</td><td>Schwerpunkt möglichst niedrig, Schwallbleche; Befestigung darf die Rahmenverwindung nicht behindern (DAF)</td></tr><tr><td>Nebenantrieb</td><td>motorabhängig: kupplungsunabhängig, auch während der Fahrt nutzbar; Getriebe-Nebenantrieb nur bei stehendem Fahrzeug und Leerlaufdrehzahl einschalten (DAF)</td></tr></tbody></table><h3>Anhänger und Kupplungen</h3><p><b>Anhängewagen</b> (Deichselanhänger): mindestens zwei Achsen, eine davon gelenkt, weniger als 100 daN Last auf das Zugfahrzeug. <b>Sattelanhänger</b>: stützt einen wesentlichen Teil seines Gewichts auf das Sattelzugfahrzeug. <b>Zentralachsanhänger</b>: Stützlast höchstens 10 % seines Gesamtgewichts oder 1 000 kg, der kleinere Wert gilt. Anhänger über 3 500 kg dürfen nur mit <b>selbsttätigen Kupplungen</b> gekuppelt werden (§ 13 Abs. 3 KFG 1967).</p><p>Klassen nach UN-Regelung Nr. 55: A Kupplungskugel 50 mm; C Bolzenkupplung mit Fangmaul und 50-mm-Bolzen, verbunden über eine Zugöse (D); G Sattelkupplung mit selbsttätigem Verschluss für den Zugsattelzapfen (H, 50 mm, „Königszapfen“). Auf jeder Einrichtung stehen Klasse und <b>Kennwerte</b> (D, Dc, S, U, V). Der D-Wert ist eine rechnerische Vergleichskraft für die Längskraft. Die Kupplung passt, wenn der für das Gespann berechnete Wert nicht höher ist als ihr Kennwert.</p><h3>Fahrtschreiber und Geschwindigkeitsbegrenzer</h3><p>Lkw und Sattelzugfahrzeuge mit mehr als 3 500 kg <b>Eigengewicht</b> und Omnibusse brauchen einen Fahrtschreiber; ein Kontrollgerät nach Verordnung (EU) Nr. 165/2014 ersetzt ihn (§ 24 Abs. 2 KFG 1967). Der Geber liefert je km eine Zahl von Impulsen, die <b>Wegdrehzahl w</b>; das Gerät rechnet mit seiner <b>Gerätekonstante k</b>. Der Geschwindigkeitsbegrenzer (M2, M3: 100 km/h; N2, N3: 90 km/h) gilt als Teil der Fahrtschreiberanlage (§ 24a KFG 1967).</p><h3>Kurz gemerkt</h3><ul><li>Aufbauten nach der Aufbaurichtlinie des Herstellers, meist mit Hilfsrahmen.</li><li>Über 3 500 kg Anhänger-Gesamtgewicht nur selbsttätige Kupplungen.</li><li>Berechneter D-Wert darf den Kennwert der Kupplung nicht übersteigen.</li><li>Ladekran und Ladebordwand: Abnahmeprüfung, dann längstens alle 15 Monate.</li></ul>",
+   "fehler": "<dl><dt>Fahrtschreiber zeigt falsche Strecke oder Geschwindigkeit</dt><dd>Typische Ursache: geänderter wirksamer Reifenumfang (andere Reifengröße) oder geänderte Wegdrehzahl. Nach jedem Einbau, jeder Reparatur und jeder Änderung von Wegdrehzahl oder Reifenumfang muss die Anlage geprüft werden, sonst mindestens alle zwei Jahre – durch Sachverständige oder vom Landeshauptmann ermächtigte Stellen (§ 24 Abs. 4 und 5 KFG 1967). Prüfung nach § 11 PBStV: Einbauplakette und Plomben kontrollieren; w bestimmen mit unbeladenem Fahrzeug, nur mit Fahrer, Reifendruck nach Herstellerangabe, geradlinig mit 3 bis 15 km/h oder am Rollenprüfstand; k muss auf höchstens ±2 % an w angeglichen sein. Beim digitalen Kontrollgerät Serien- und Genehmigungsnummer des Bewegungssensors mit dem Massenspeicher vergleichen, Reifenumfang aus mindestens fünf Radumdrehungen ermitteln. Danach plombiert der Ermächtigte mit seinem Plombierungszeichen.</dd><dt>Plombe nach Getriebe- oder Sensortausch beschädigt</dt><dd>Das ist eine Reparatur an der Anlage: Prüfung durch eine ermächtigte Stelle veranlassen, nicht selbst verschließen. Wird ein digitales Kontrollgerät getauscht, speichert der Ermächtigte alle Daten und bewahrt sie mindestens zwei Jahre auf.</dd><dt>Anzeige an der Sattelkupplung nicht „gesichert“</dt><dd>Eingekuppelt muss die Sattelkupplung von zwei formschlüssigen Sicherungen verschlossen sein; der gesicherte Zustand wird sichtbar und ertastbar angezeigt (UN-Regelung Nr. 55, Anhang 5). Fehlt die Anzeige: nicht abfahren, Verschluss und Zugsattelzapfen prüfen.</dd><dt>Kupplung zu schwach für das Gespann</dt><dd>D-Wert aus T und R berechnen und mit der Aufschrift vergleichen; bei Zentralachsanhängern Dc und Stützlast S.</dd><dt>Beladen und Fahrverhalten</dt><dd>Achsen einzeln wiegen und mit Genehmigungsdokument und § 4 KFG 1967 vergleichen. Liegt der Schwerpunkt außerhalb des theoretischen Radstands, kann die Straßenlage beeinträchtigt werden (DAF).</dd><dt>Aufbauarbeit kontrollieren</dt><dd>Neue Bohrungen nicht in den Gurten, entgratet; keine eingeschweißten Füllstücke; Schweißnähte nur mit Herstellergenehmigung (DAF).</dd><dt>Sicher arbeiten</dt><dd>Unter angehobenen Teilen wie gekipptem Fahrerhaus oder Kippbrücke nur arbeiten, wenn sie gegen unbeabsichtigtes Bewegen gesichert sind (§ 15 Abs. 5 AM-VO); die DGUV Regel 109-009 verlangt formschlüssige Sicherung, Feststellbremse und bei Bremsarbeiten Vorlegekeile. Behälterfahrzeuge für entzündbare Stoffe grundsätzlich nur entgast mit gültigem Gasfreiheitsattest in die Werkstatt. ADR-Fahrzeuge (EX/II, EX/III, FL, AT, MEMU) brauchen eine ADR-Zulassungsbescheinigung, die spätestens ein Jahr nach der technischen Untersuchung endet.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Neue Reifengröße oder Reparatur: Fahrtschreiberprüfung durch Ermächtigte.</li><li>k darf höchstens ±2 % von w abweichen.</li><li>Sattelkupplung nur mit Anzeige „gesichert“ abfahren.</li><li>Angehobene Teile formschlüssig sichern, Tankfahrzeuge nur entgast in die Halle.</li></ul>",
+   "faelle": [
+    {
+     "id": "ka-nf-1",
+     "titel": "Einstufung eines Verteiler-Lkw",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Verteiler-Lkw zur Güterbeförderung hat laut Zulassungsschein ein höchstes zulässiges Gesamtgewicht von 7 490 kg. In welche Fahrzeugklasse gehört er?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Klasse N1",
+       "warum": "N1 endet bei 3 500 kg zulässiger Gesamtmasse."
+      },
+      {
+       "id": "b",
+       "text": "Klasse N2"
+      },
+      {
+       "id": "c",
+       "text": "Klasse N3",
+       "warum": "N3 beginnt erst über 12 000 kg."
+      },
+      {
+       "id": "d",
+       "text": "Klasse M2",
+       "warum": "Klassen M sind für die Personenbeförderung, nicht für Güter."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach § 3 Abs. 1 Z 2.2 KFG 1967 gehören Fahrzeuge zur Güterbeförderung mit mehr als 3 500 kg und nicht mehr als 12 000 kg zulässiger Gesamtmasse zur Klasse N2. 7 490 kg liegen in diesem Bereich."
+    },
+    {
+     "id": "ka-nf-2",
+     "titel": "Kupplung für einen schweren Anhänger",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde will an seinen Lkw einen Anhänger (kein land- oder forstwirtschaftlicher Anhänger) mit 8 000 kg höchstem zulässigem Gesamtgewicht kuppeln. Welche Kupplungsart verlangt das KFG 1967?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Eine Bolzenkupplung, die von Hand verriegelt wird",
+       "warum": "Von Hand zu verriegeln heißt nicht selbsttätig; das ist über 3 500 kg nicht zulässig."
+      },
+      {
+       "id": "b",
+       "text": "Jede Bauart, solange der D-Wert reicht",
+       "warum": "Der D-Wert muss zusätzlich passen, ersetzt aber nicht die vorgeschriebene selbsttätige Bauart."
+      },
+      {
+       "id": "c",
+       "text": "Eine Kupplung, die selbsttätig kuppelt"
+      },
+      {
+       "id": "d",
+       "text": "Eine Kugelkupplung mit verstärktem Halter",
+       "warum": "Ein stärkerer Halter macht aus der Kugelkupplung keine selbsttätige Kupplung."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "§ 13 Abs. 3 KFG 1967: Für das Kuppeln von Anhängern mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg sind nur selbsttätige Kupplungen zulässig (Ausnahme: land- oder forstwirtschaftliche Anhänger). Zusätzlich müssen die Kennwerte der Kupplung zum Gespann passen."
+    },
+    {
+     "id": "ka-nf-3",
+     "titel": "Verbindung von Sattelzugfahrzeug und Auflieger",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein neuer Mitarbeiter fragt, wie ein Sattelanhänger mit dem Sattelzugfahrzeug verbunden wird. Welche Antwort ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Eine Zugöse greift in eine Bolzenkupplung mit Fangmaul",
+       "warum": "Zugöse und Bolzenkupplung (Klassen D und C) verbinden Anhänger mit Zugeinrichtung, keinen Sattelanhänger."
+      },
+      {
+       "id": "b",
+       "text": "Ein 50-mm-Kugelkopf trägt die Kupplung des Aufliegers",
+       "warum": "Das ist die Kugelkupplung der Klasse A, keine Sattelkupplung."
+      },
+      {
+       "id": "c",
+       "text": "Eine Deichsel mit Drehschemel liegt auf der Hinterachse",
+       "warum": "Ein Sattelanhänger hat keine Deichsel; er stützt sich mit einem wesentlichen Teil seines Gewichts auf die Zugmaschine."
+      },
+      {
+       "id": "d",
+       "text": "Der Zugsattelzapfen rastet in der Sattelkupplung ein"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Nach UN-Regelung Nr. 55 sind Sattelkupplungen (Klasse G) plattenförmige Kupplungen mit selbsttätigem Verschluss am Zugfahrzeug. Sie werden mit dem Zugsattelzapfen (Klasse H, 50 mm Durchmesser, in der Werkstatt „Königszapfen“) des Sattelanhängers verbunden. Über die Sattelkupplung wird auch die Sattellast übertragen."
+    },
+    {
+     "id": "ka-nf-4",
+     "titel": "Wie viel darf zugeladen werden?",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Ein zweiachsiger Lkw hat laut Zulassungsschein ein höchstes zulässiges Gesamtgewicht von 18 000 kg und ein Eigengewicht von 9 350 kg. Wie groß ist die höchste zulässige Belastung nach § 2 Abs. 1 Z 36 KFG 1967? Angabe in kg als ganze Zahl.",
+     "einheit": "kg",
+     "wert": 8650,
+     "toleranz": 0.001,
+     "fehlbilder": [
+      {
+       "wert": 27350,
+       "warum": "Eigengewicht addiert statt abgezogen."
+      },
+      {
+       "wert": 9350,
+       "warum": "Das ist das Eigengewicht, nicht die Belastung."
+      }
+     ],
+     "erklaerung": "Höchste zulässige Belastung = höchstes zulässiges Gesamtgewicht − Eigengewicht = 18 000 kg − 9 350 kg = 8 650 kg. Das Eigengewicht enthält den vollen Kraftstoffbehälter, aber keine Ladung; Lenker und Mitfahrer zählen zum Gesamtgewicht und gehen daher von den 8 650 kg ebenfalls ab."
+    },
+    {
+     "id": "ka-nf-5",
+     "titel": "Andere Reifengröße am Sattelzugfahrzeug",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Sattelzugfahrzeug mit digitalem Kontrollgerät bekommt auf der Antriebsachse Reifen einer anderen, zulässigen Größe mit größerem Abrollumfang. Sonst wird nichts verändert. Was gilt für die Kontrollgeräteanlage?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sie muss nun von einer ermächtigten Stelle geprüft werden"
+      },
+      {
+       "id": "b",
+       "text": "Geprüft wird erst zum nächsten regulären Zweijahrestermin",
+       "warum": "§ 24 Abs. 4 KFG 1967 verlangt die Prüfung nach jeder Änderung des wirksamen Reifenumfangs, nicht erst am Fristende."
+      },
+      {
+       "id": "c",
+       "text": "Die Werkstatt stellt k selbst um und verplombt das Gerät",
+       "warum": "Plombieren darf nur der Ermächtigte mit seinem eigenen Plombierungszeichen (§ 24 Abs. 5 KFG 1967)."
+      },
+      {
+       "id": "d",
+       "text": "Keine Prüfung nötig, solange die Abweichung unter 2 % liegt",
+       "warum": "Ob die Abweichung innerhalb von ±2 % liegt, zeigt erst die Prüfung; die Pflicht entsteht schon durch die Änderung."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach § 24 Abs. 4 KFG 1967 ist die Anlage nach jedem Einbau, jeder Reparatur und jeder Änderung der Wegdrehzahl oder des wirksamen Reifenumfangs prüfen zu lassen, sonst mindestens alle zwei Jahre. Das gilt ausdrücklich auch für Kontrollgeräte nach Verordnung (EU) Nr. 165/2014. Ein größerer Abrollumfang bedeutet weniger Radumdrehungen je km – das Gerät würde ohne Anpassung zu wenig Strecke und Geschwindigkeit anzeigen."
+    },
+    {
+     "id": "ka-nf-6",
+     "titel": "Impulse auf der Messstrecke",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Der unbeladene Lkw, nur mit dem Fahrer besetzt, fährt geradlinig über die 20 m lange, ebene Messstrecke. Der Geber liefert dabei 166 Impulse. Wie groß ist die Wegdrehzahl w in Impulsen je km? Ganze Zahl.",
+     "einheit": "Imp/km",
+     "wert": 8300,
+     "toleranz": 0.001,
+     "fehlbilder": [
+      {
+       "wert": 8.3,
+       "warum": "Durch 20 statt durch 0,020 km geteilt – das sind Impulse je Meter."
+      },
+      {
+       "wert": 3320,
+       "warum": "Impulse mit der Strecke multipliziert statt durch sie geteilt."
+      }
+     ],
+     "erklaerung": "w ist die Zahl der Impulse auf 1 km Wegstrecke (§ 11 Abs. 1 Z 3 PBStV). 20 m = 0,020 km. w = 166 Impulse : 0,020 km = 8 300 Impulse je km."
+    },
+    {
+     "id": "ka-nf-7",
+     "titel": "Beurteilung nach der Messfahrt",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Die Messung nach § 11 PBStV ergab w = 8 300 Impulse je km. Im Gerät ist die Gerätekonstante k = 8 000 Impulse je km eingestellt. Wie beurteilst du das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "In Ordnung, weil k kleiner ist als w",
+       "warum": "Die Grenze gilt in beide Richtungen: ±2 %."
+      },
+      {
+       "id": "b",
+       "text": "In Ordnung, die Grenze liegt bei ±5 %",
+       "warum": "§ 11 Abs. 3 PBStV erlaubt höchstens ±2 %."
+      },
+      {
+       "id": "c",
+       "text": "Nicht beurteilbar ohne Messung mit Ladung",
+       "warum": "Vorgeschrieben ist gerade die Messung mit unbeladenem Fahrzeug, nur mit Fahrer."
+      },
+      {
+       "id": "d",
+       "text": "Nicht in Ordnung, k ist an w anzugleichen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Der Unterschied beträgt 300 Impulse je km, das sind rund 3,6 % von w (3,75 % von k) – in jedem Fall mehr als die nach § 11 Abs. 3 Z 2 PBStV zulässigen ±2 %. Das Gerät muss angeglichen und danach vom Ermächtigten plombiert werden."
+    },
+    {
+     "id": "ka-nf-8",
+     "titel": "Stützlast eines schweren Zentralachsanhängers",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Zentralachsanhänger hat ein Gesamtgewicht von 12 500 kg. Wie groß darf die Stützlast auf die Kupplung des Zugfahrzeugs nach UN-Regelung Nr. 55, Abs. 2.13 höchstens sein? Angabe in kg als ganze Zahl.",
+     "einheit": "kg",
+     "wert": 1000,
+     "toleranz": 0.001,
+     "fehlbilder": [
+      {
+       "wert": 1250,
+       "warum": "10 % gerechnet, aber übersehen, dass der kleinere der beiden Werte gilt."
+      },
+      {
+       "wert": 125,
+       "warum": "1 % statt 10 % gerechnet."
+      }
+     ],
+     "erklaerung": "Die Stützlast darf 10 % der Gesamtmasse des Anhängers oder 1 000 kg nicht überschreiten, es gilt der kleinere Wert. 10 % von 12 500 kg = 1 250 kg; der kleinere Wert ist 1 000 kg. § 2 Abs. 1 Z 26b KFG 1967 nennt dieselbe Grenze mit 1 000 daN."
+    },
+    {
+     "id": "ka-nf-9",
+     "titel": "Nach dem Aufsatteln",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Aufsatteln zeigt die mechanische Anzeige der Sattelkupplung nicht die Stellung „geschlossen und gesichert“. Der Fahrer sagt, er habe das Einrasten deutlich gehört. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Abfahren, das Einrastgeräusch reicht als Nachweis",
+       "warum": "Die Regelung verlangt eine sichtbare und ertastbare Anzeige; ein Geräusch ersetzt sie nicht."
+      },
+      {
+       "id": "b",
+       "text": "Nicht abfahren, Verschluss prüfen und neu kuppeln"
+      },
+      {
+       "id": "c",
+       "text": "Kurz ruckartig anfahren, damit der Verschluss nachrastet",
+       "warum": "Ein Ruck ist keine Prüfung; ist der Verschluss offen, kann sich der Auflieger lösen."
+      },
+      {
+       "id": "d",
+       "text": "Weiterfahren, eine der zwei Sicherungen genügt",
+       "warum": "Beide formschlüssigen Sicherungen müssen verschlossen sein; die zweite ist die Reserve, falls die erste versagt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach UN-Regelung Nr. 55, Anhang 5 Abs. 7.4 muss die Sattelkupplung eingekuppelt von zwei formschlüssigen mechanischen Sicherungen verschlossen sein. Der geschlossene und gesicherte Zustand muss durch eine mechanische Vorrichtung sichtbar angezeigt und ertastbar sein. Zeigt sie ihn nicht, gilt die Verbindung als nicht gesichert."
+    },
+    {
+     "id": "ka-nf-10",
+     "titel": "Erforderlicher D-Wert eines Gliederzugs",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Lkw mit technisch zulässiger Gesamtmasse T = 18 t, Anhänger mit Deichsel (senkrecht frei beweglicher Zugeinrichtung) mit R = 18 t. Berechne den erforderlichen D-Wert nach UN-Regelung Nr. 55, Anhang 8 mit g = 9,81 m/s². Angabe in kN auf eine Nachkommastelle.",
+     "einheit": "kN",
+     "wert": 88.3,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 9,
+       "warum": "g vergessen – ohne Erdbeschleunigung kommt keine Kraft in kN heraus."
+      },
+      {
+       "wert": 353.2,
+       "warum": "g · (T + R) gerechnet statt g · T · R / (T + R)."
+      }
+     ],
+     "erklaerung": "D = g · T · R / (T + R) = 9,81 · 18 · 18 / (18 + 18) = 9,81 · 324 / 36 = 9,81 · 9 ≈ 88,3 kN. Die Kupplung passt, wenn ihr aufgeschriebener D-Kennwert mindestens 88,3 kN beträgt (Annahmekriterium: berechneter Wert nicht höher als der Kennwert)."
+    },
+    {
+     "id": "ka-nf-11",
+     "titel": "Wiegeschein nach dem Beladen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein zweiachsiger Lkw wird nach dem Beladen gewogen: Vorderachse 6 900 kg, Antriebsachse 11 800 kg, gesamt 18 700 kg. Im Zulassungsschein stehen ein höchstes zulässiges Gesamtgewicht von 18 000 kg und eine höchste zulässige Achslast der Antriebsachse von 11 500 kg. Was stellst du fest?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur das höchste zulässige Gesamtgewicht ist überschritten",
+       "warum": "Auch die Antriebsachse trägt mit 11 800 kg mehr als die zulässigen 11 500 kg."
+      },
+      {
+       "id": "b",
+       "text": "Nichts, eine Antriebsachse darf 13 000 kg tragen",
+       "warum": "§ 4 Abs. 8 KFG 1967 begrenzt die Antriebsachse auf 11 500 kg, hier auch das Genehmigungsdokument."
+      },
+      {
+       "id": "c",
+       "text": "Gesamtgewicht und Antriebsachslast sind überschritten"
+      },
+      {
+       "id": "d",
+       "text": "Nur die zulässige Achslast der Antriebsachse ist zu hoch",
+       "warum": "18 700 kg liegen auch über dem höchsten zulässigen Gesamtgewicht von 18 000 kg."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "§ 101 Abs. 1 lit. a KFG 1967: Durch die Beladung dürfen das höchste zulässige Gesamtgewicht und die höchsten zulässigen Achslasten nicht überschritten werden. 18 700 kg > 18 000 kg und 11 800 kg > 11 500 kg. Vor der Fahrt muss Ladung abgeladen und danach neu gewogen werden."
+    },
+    {
+     "id": "ka-nf-12",
+     "titel": "Ladekran hinter dem Fahrerhaus",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde lässt hinter dem Fahrerhaus seines DAF-Lkw einen Ladekran aufbauen und will ihn sofort im Betrieb einsetzen. Welche Aussage ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Vor der ersten Inbetriebnahme ist eine Abnahmeprüfung nötig"
+      },
+      {
+       "id": "b",
+       "text": "Der Kran wird ohne Hilfsrahmen in die Gurte geschraubt",
+       "warum": "DAF verbietet Bohrungen in den Längsträgergurten und verlangt für Krane grundsätzlich einen Hilfsrahmen."
+      },
+      {
+       "id": "c",
+       "text": "Eine Prüfung ist erst nach 15 Monaten Betrieb des Krans fällig",
+       "warum": "15 Monate ist die Höchstfrist der wiederkehrenden Prüfung; davor steht die Abnahmeprüfung."
+      },
+      {
+       "id": "d",
+       "text": "Gewogen wird erst nach dem Aufbau, vorher ist es sinnlos",
+       "warum": "DAF verlangt das Wiegen vor den Aufbauarbeiten, damit Folgen für den Schwerpunkt rechtzeitig erkannt werden."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Ladekrane auf Fahrzeugen sind nach § 7 Abs. 1 Z 1 AM-VO vor der ersten Inbetriebnahme einer Abnahmeprüfung zu unterziehen, danach nach § 8 Abs. 1 mindestens einmal im Kalenderjahr, längstens im Abstand von 15 Monaten. Für den Aufbau gilt die Aufbaurichtlinie des Herstellers (bei DAF: Kran grundsätzlich mit Hilfsrahmen, vorher wiegen). Ob die Änderung anzuzeigen ist, siehe Thema Umbauten und Änderungen."
+    },
+    {
+     "id": "ka-nf-13",
+     "titel": "Kontrolle eines Kipperaufbaus",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Du kontrollierst die Arbeit eines Mitarbeiters, der einen Kipperaufbau mit Hilfsrahmen auf ein DAF-Fahrgestell gesetzt hat. Welcher Punkt widerspricht der Aufbaurichtlinie des Herstellers?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das hintere Kippgelenk ist am Hilfsrahmen befestigt",
+       "warum": "Genau das verlangt die Richtlinie für das Gelenk hinten an der Kippbrücke."
+      },
+      {
+       "id": "b",
+       "text": "Überzählige Bohrungen im Rahmen sind zugeschweißt"
+      },
+      {
+       "id": "c",
+       "text": "Das Fahrgestell wurde vor Arbeitsbeginn gewogen",
+       "warum": "Das Wiegen vor den Aufbauarbeiten schreibt die Richtlinie ausdrücklich vor."
+      },
+      {
+       "id": "d",
+       "text": "Der vorn ansetzende Hubzylinder sitzt im Hilfsrahmen",
+       "warum": "Vorn wie zentral ansetzende Hubzylinder sind im Hilfsrahmen zu befestigen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die DAF-Aufbaurichtlinie (Kap. 2.2) verbietet ausdrücklich, in nicht benötigte Bohrungen Füllstücke einzuschweißen; Schweißen am Fahrgestell ist ohne schriftliche Genehmigung des Herstellers ohnehin unzulässig. Die anderen Punkte entsprechen der Richtlinie. Bei anderen Fabrikaten gilt deren Aufbaurichtlinie."
+    },
+    {
+     "id": "ka-nf-14",
+     "titel": "Tankfahrzeug zur Bremsreparatur",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Tankfahrzeug für Benzin soll in der Halle neue Bremsbeläge bekommen. Der Fahrer sagt: „Der Tank ist leer, aber nicht gereinigt.“ Wie entscheidest du, und mit welcher Begründung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Leerer Tank ist ungefährlich, also normal in die Halle",
+       "warum": "Ein leerer, nicht entgaster Tank kann entzündbare Dämpfe enthalten."
+      },
+      {
+       "id": "b",
+       "text": "In die Halle, wenn die orangefarbenen Tafeln abgedeckt sind",
+       "warum": "Die Tafeln kennzeichnen die Gefahr, sie verringern sie nicht."
+      },
+      {
+       "id": "c",
+       "text": "Grundsätzlich erst entgast mit gültigem Gasfreiheitsattest"
+      },
+      {
+       "id": "d",
+       "text": "In die Halle, wenn ein 12-kg-Feuerlöscher bereitsteht",
+       "warum": "Ein Löscher bekämpft einen Brand, er verhindert keine explosionsfähige Atmosphäre."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Nach DGUV Regel 109-009, Abs. 6.1.1 dürfen grundsätzlich nur Behälterfahrzeuge mit zuvor entgasten und mit gültigem Gasfreiheitsattest versehenen Behältern in Werkstätten. Sollen nicht entgaste Fahrzeuge hinein, verlangt Abs. 6.1.2 Gaswarngeräte, die vor Erreichen der unteren Explosionsgrenze optisch und akustisch warnen. Die Regel ist eine deutsche Fachregel und hier als Stand der Sicherheitstechnik herangezogen."
+    },
+    {
+     "id": "ka-nf-15",
+     "titel": "Abgelaufene ADR-Bescheinigung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei der Annahme eines Tankfahrzeugs der Bauart FL fällt auf: Die ADR-Zulassungsbescheinigung ist seit zwei Wochen abgelaufen. Der Kunde will nach der Reparatur sofort wieder Gefahrgut befördern. Was sagst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einen Monat nach Ablauf darf er noch weiterfahren",
+       "warum": "Die Monatsregel betrifft nur den Beginn des nächsten Gültigkeitszeitraums, kein Weiterfahren ohne gültige Bescheinigung."
+      },
+      {
+       "id": "b",
+       "text": "Die Bescheinigung gilt drei Jahre, das Ablaufdatum ist egal",
+       "warum": "Sie endet spätestens ein Jahr nach der technischen Untersuchung."
+      },
+      {
+       "id": "c",
+       "text": "Die Werkstatt kann die Gültigkeit selbst verlängern",
+       "warum": "Die Bescheinigung erteilt die zuständige Behörde des Zulassungsstaates."
+      },
+      {
+       "id": "d",
+       "text": "Gefahrgut erst wieder mit gültiger Zulassungsbescheinigung"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Nach ADR 9.1.3.4 endet die Gültigkeit spätestens ein Jahr nach der technischen Untersuchung; danach darf das Fahrzeug erst wieder Gefahrgut befördern, wenn es eine gültige Zulassungsbescheinigung hat. Fahrzeuge EX/II, EX/III, FL und AT sind jährlich technisch zu untersuchen (ADR 9.1.2.3). In Österreich gilt das ADR über § 2 Z 1 GGBG."
+    },
+    {
+     "id": "ka-nf-16",
+     "titel": "Ablauf der Fahrtschreiberprüfung",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte einer Fahrtschreiberprüfung nach § 24 KFG 1967 und § 11 PBStV in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Einbauplakette und Unversehrtheit der Plomben prüfen"
+      },
+      {
+       "id": "s2",
+       "text": "Fahrzeug unbeladen, nur mit Fahrer, Reifendruck nach Herstellerangabe"
+      },
+      {
+       "id": "s3",
+       "text": "Wegdrehzahl w auf der Messstrecke oder am Rollenprüfstand bestimmen"
+      },
+      {
+       "id": "s4",
+       "text": "Gerätekonstante k an w angleichen, Abweichung höchstens ±2 %"
+      },
+      {
+       "id": "s5",
+       "text": "Anlage mit dem eigenen Plombierungszeichen sichern"
+      },
+      {
+       "id": "s6",
+       "text": "Prüfnachweis elektronisch erstellen und Daten speichern"
+      }
+     ],
+     "erklaerung": "Zuerst wird der vorgefundene Zustand festgestellt (Plakette, Plomben), bevor etwas geöffnet wird. Die Messbedingungen müssen vor der Messung hergestellt sein, sonst stimmt w nicht. Angleichen kann man erst mit gemessenem w. Plombiert wird nach der letzten Tätigkeit an der Anlage (§ 24 Abs. 5 KFG 1967), und erst dann ist das Ergebnis für den Prüfnachweis endgültig (§ 24 Abs. 5b)."
+    },
+    {
+     "id": "ka-nf-17",
+     "titel": "Wunsch eines Frächters",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Frächter bittet: „Stellt den Geschwindigkeitsbegrenzer meines Sattelzugfahrzeugs (Klasse N3) auf 100 km/h, wie beim Reisebus.“ Wie antwortest du fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Geht, wenn der Begrenzer abschaltbar bleibt",
+       "warum": "§ 24a Abs. 3 KFG 1967: Der Begrenzer darf nicht ausschaltbar sein."
+      },
+      {
+       "id": "b",
+       "text": "Geht nicht, bei N2 und N3 gilt 90 km/h"
+      },
+      {
+       "id": "c",
+       "text": "Geht, 100 km/h gelten für alle Fahrzeuge über 3,5 t",
+       "warum": "100 km/h gelten nur für Omnibusse der Klassen M2 und M3."
+      },
+      {
+       "id": "d",
+       "text": "Geht, wenn danach eine Begutachtung erfolgt",
+       "warum": "Die Grenze steht im Gesetz; eine Begutachtung macht eine falsche Einstellung nicht zulässig."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "§ 24a Abs. 1 KFG 1967: Bei M2 und M3 darf der Begrenzer höchstens 100 km/h zulassen, bei den anderen Fahrzeugen (N2, N3) höchstens 90 km/h. Er ist Teil der Fahrtschreiberanlage, unterliegt deren Prüfung und Verschlusssicherheit (§ 24a Abs. 4) und darf nicht ausschaltbar sein."
+    },
+    {
+     "id": "ka-nf-18",
+     "titel": "Vierachser und Achsabstand",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Ein vierachsiges Kraftfahrzeug (nicht mit zwei Doppelachsen) erfüllt die Bedingungen des § 4 Abs. 7 Z 4 KFG 1967 (32 000 kg). Zwischen den Mitten der vordersten und der letzten Achse liegen 5,9 m. Welches höchste zulässige Gesamtgewicht ist nach § 4 KFG 1967 höchstens möglich? Angabe in Tonnen auf eine Nachkommastelle.",
+     "einheit": "t",
+     "wert": 29.5,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 32,
+       "warum": "Nur § 4 Abs. 7 Z 4 beachtet; § 4 Abs. 9 lit. c begrenzt zusätzlich über den Achsabstand."
+      },
+      {
+       "wert": 1.2,
+       "warum": "Achsabstand durch 5 geteilt statt mit 5 multipliziert."
+      }
+     ],
+     "erklaerung": "§ 4 Abs. 9 lit. c KFG 1967: Das höchste zulässige Gesamtgewicht in Tonnen darf das Fünffache des Abstands in Metern zwischen vorderster und letzter Achse nicht überschreiten: 5 · 5,9 = 29,5 t. Das liegt unter den 32 t nach § 4 Abs. 7 Z 4; es gilt der kleinere Wert, also 29,5 t."
+    }
+   ],
+   "offen": [
+    {
+     "id": "ka-nf-o1",
+     "stufe": 2,
+     "frage": "Ein Kunde ohne Fachkenntnis fragt, was die Angaben Eigengewicht, höchstes zulässiges Gesamtgewicht und höchste zulässige Belastung in seinem Zulassungsschein bedeuten und in welche Klasse sein Lkw mit 11 990 kg höchstem zulässigem Gesamtgewicht fällt. Erkläre es ihm.",
+     "erwartung": [
+      "Das Eigengewicht ist das Gewicht des vollständig ausgestatteten, betriebsbereiten Fahrzeugs ohne Ladung, bei Kraftfahrzeugen mit vollem Kraftstoffbehälter.",
+      "Das höchste zulässige Gesamtgewicht ist das höchste Gesamtgewicht, das dieses Fahrzeug samt Ladung, Lenker und Mitfahrern erreichen darf.",
+      "Die höchste zulässige Belastung ist das höchste zulässige Gesamtgewicht vermindert um das Eigengewicht.",
+      "Der Lenker und die Mitfahrer zählen zum Gesamtgewicht, nicht zur Ladung.",
+      "Ein Güterfahrzeug mit mehr als 3 500 kg und nicht mehr als 12 000 kg zulässiger Gesamtmasse gehört zur Klasse N2."
+     ]
+    },
+    {
+     "id": "ka-nf-o2",
+     "stufe": 3,
+     "frage": "Beschreibe, wann die Fahrtschreiber- bzw. Kontrollgeräteanlage eines Lkw geprüft werden muss, wer prüfen darf und was die Prüfung nach § 11 PBStV mindestens umfasst.",
+     "erwartung": [
+      "Geprüft werden muss nach jedem Einbau, jeder Reparatur und jeder Änderung der Wegdrehzahl oder des wirksamen Reifenumfangs, sonst mindestens einmal innerhalb von zwei Jahren.",
+      "Prüfen dürfen Sachverständige nach § 125 KFG 1967 oder vom Landeshauptmann dazu ermächtigte Stellen.",
+      "Einbauplakette und Unversehrtheit der Plomben von Gerät und Einbauteilen werden kontrolliert.",
+      "Die Wegdrehzahl w wird mit unbeladenem Fahrzeug, nur mit Fahrer und mit dem vom Hersteller empfohlenen Reifendruck bestimmt, auf ebener Strecke mit 3 bis 15 km/h oder am Rollenprüfstand.",
+      "Die Gerätekonstante k muss mit höchstens ±2 % Abweichung an die Wegdrehzahl w angeglichen sein.",
+      "Nach der Tätigkeit sichert der Ermächtigte die Anlage mit seinem Plombierungszeichen so, dass es bei Eingriffen zwangsläufig zerstört wird."
+     ]
+    },
+    {
+     "id": "ka-nf-o3",
+     "stufe": 3,
+     "frage": "Ein Kunde will auf sein Lkw-Fahrgestell einen Kipperaufbau mit Ladekran setzen lassen. Erkläre, welche technischen und rechtlichen Punkte du als Meister vor und nach dem Aufbau beachtest.",
+     "erwartung": [
+      "Maßgeblich ist die Aufbaurichtlinie des Fahrzeugherstellers; herstellerabhängige Werte gelten nur nach dessen Vorgabe.",
+      "Das Fahrzeug wird vor Beginn der Aufbauarbeiten gewogen, damit Folgen für die Lage des Schwerpunkts rechtzeitig erkannt werden.",
+      "Der Schwerpunkt von Aufbau und Ladung muss nach der DAF-Richtlinie innerhalb des theoretischen Radstands liegen.",
+      "In die Gurte der Längsträger wird nicht gebohrt, überzählige Bohrungen werden nicht zugeschweißt, und am Fahrgestell wird ohne schriftliche Herstellergenehmigung nicht geschweißt.",
+      "Kran und Kipper werden über einen Hilfsrahmen befestigt, der für gleichmäßige Lastverteilung sorgt.",
+      "Ein Ladekran auf einem Fahrzeug braucht vor der ersten Inbetriebnahme eine Abnahmeprüfung und danach mindestens einmal im Kalenderjahr, längstens alle 15 Monate, eine wiederkehrende Prüfung."
+     ]
+    },
+    {
+     "id": "ka-nf-o4",
+     "stufe": 2,
+     "frage": "Ein Sattelkraftfahrzeug mit Tankauflieger für Benzin kommt zur Reparatur an der Zugmaschine; dafür muss das Fahrerhaus gekippt werden. Beschreibe die Sicherheitsmaßnahmen und die Prüfpunkte an Kupplung und Gefahrgutausrüstung.",
+     "erwartung": [
+      "Ein Behälterfahrzeug für entzündbare Stoffe kommt grundsätzlich nur entgast und mit gültigem Gasfreiheitsattest in die Werkstatt.",
+      "Das Fahrzeug wird mit der Feststellbremse gesichert, bei Arbeiten an der Bremse oder unwirksamer Feststellbremse zusätzlich mit Vorlegekeilen.",
+      "Unter dem gekippten Fahrerhaus wird nur gearbeitet, wenn es gegen unbeabsichtigtes Bewegen gesichert ist; die DGUV Regel verlangt dafür eine formschlüssige Sicherung.",
+      "Die Sattelkupplung muss eingekuppelt von zwei formschlüssigen Sicherungen verschlossen sein, und der gesicherte Zustand muss sichtbar und ertastbar angezeigt werden.",
+      "Für das FL-Fahrzeug muss eine gültige ADR-Zulassungsbescheinigung vorliegen, die spätestens ein Jahr nach der technischen Untersuchung endet."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Achslast",
+     "kurz": "Summe aller Radlasten einer Achse auf waagrechter, ebener Fahrbahn (§ 2 Abs. 1 Z 34 KFG 1967)."
+    },
+    {
+     "wort": "Höchste zulässige Belastung",
+     "kurz": "Höchstes zulässiges Gesamtgewicht minus Eigengewicht."
+    },
+    {
+     "wort": "Sattellast",
+     "kurz": "Lotrechte Last, die der Sattelanhänger auf das Sattelzugfahrzeug überträgt."
+    },
+    {
+     "wort": "Stützlast",
+     "kurz": "Lotrechte Last, die ein Zentralachsanhänger im Stand auf die Kupplung des Zugfahrzeugs überträgt."
+    },
+    {
+     "wort": "Zentralachsanhänger",
+     "kurz": "Anhänger mit starrer Zugeinrichtung und Achsen nahe dem Schwerpunkt, der höchstens 10 % seines Gesamtgewichts oder 1 000 kg auf das Zugfahrzeug stützt."
+    },
+    {
+     "wort": "Zugsattelzapfen (Königszapfen)",
+     "kurz": "Zapfen mit 50 mm Durchmesser am Sattelanhänger, der in der Sattelkupplung verriegelt wird."
+    },
+    {
+     "wort": "D-Wert",
+     "kurz": "Rechnerische Vergleichskraft in kN für die Längskraft zwischen Zugfahrzeug und Anhänger; steht als Kennwert auf der Kupplung."
+    },
+    {
+     "wort": "Hilfsrahmen",
+     "kurz": "Zwischenrahmen zwischen Fahrgestellrahmen und Aufbau für gleichmäßige Lastverteilung und Abstand über den Rädern."
+    },
+    {
+     "wort": "Wegdrehzahl w",
+     "kurz": "Zahl der Umdrehungen oder Impulse am Eingang des Fahrtschreibers auf 1 km Wegstrecke, gemessen am Fahrzeug."
+    },
+    {
+     "wort": "Gerätekonstante k",
+     "kurz": "Zahl der Umdrehungen oder Impulse je km, mit der das Gerät rechnet; sie muss auf ±2 % an w angeglichen sein."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Höchste zulässige Belastung",
+     "formel": "Belastung = höchstes zulässiges Gesamtgewicht − Eigengewicht",
+     "einheiten": "kg",
+     "beispiel": "Rechenbeispiel: 18 000 kg − 9 350 kg = 8 650 kg."
+    },
+    {
+     "name": "D-Wert (Anhänger ohne Stützlast)",
+     "formel": "D = g · T · R / (T + R)",
+     "einheiten": "D in kN; T, R in t; g = 9,81 m/s²",
+     "beispiel": "Rechenbeispiel: 9,81 · 18 · 18 / 36 ≈ 88,3 kN."
+    },
+    {
+     "name": "Dc-Wert (Zentralachsanhänger)",
+     "formel": "Dc = g · T · C / (T + C)",
+     "einheiten": "Dc in kN; T, C in t (C = von den Achsen des beladenen Anhängers auf den Boden übertragene Masse)",
+     "beispiel": "Rechenbeispiel: T = 12 t, C = 8 t: 9,81 · 12 · 8 / 20 ≈ 47,1 kN."
+    },
+    {
+     "name": "D-Wert Sattelkupplung",
+     "formel": "D = g · 0,6 · T · R / (T + R − U)",
+     "einheiten": "D in kN; T, R, U (Sattellast) in t",
+     "beispiel": "Rechenbeispiel: T = 18 t, R = 34 t, U = 10 t: 9,81 · 0,6 · 18 · 34 / 42 ≈ 85,8 kN."
+    },
+    {
+     "name": "Wegdrehzahl",
+     "formel": "w = Impulse auf der Messstrecke / Messstrecke in km",
+     "einheiten": "Impulse je km",
+     "beispiel": "Rechenbeispiel: 166 Impulse / 0,020 km = 8 300 Impulse je km."
+    },
+    {
+     "name": "Vierachser: Gesamtgewicht aus dem Achsabstand",
+     "formel": "höchstes zulässiges Gesamtgewicht (t) ≤ 5 · Abstand erste bis letzte Achse (m)",
+     "einheiten": "t, m",
+     "beispiel": "Rechenbeispiel: 5 · 5,9 m = 29,5 t."
+    }
+   ]
+  }
+ ]
+}

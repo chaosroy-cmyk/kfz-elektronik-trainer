@@ -1,0 +1,1564 @@
+{
+ "bereich": "antrieb",
+ "quellen": {
+  "ak-kr-kfg": "Kraftfahrgesetz 1967 (KFG) § 2 Begriffsbestimmungen (Z 4 Kraftrad, Z 14 Motorfahrrad, Z 15 Motorrad), RIS, tagesaktuelle Fassung abgerufen am 07.12.2026: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=2",
+  "ak-kr-kdv": "Kraftfahrgesetz-Durchführungsverordnung 1967 (KDV) § 4 (Reifen: Abs. 3d, 4, 6), RIS, tagesaktuelle Fassung abgerufen am 07.12.2026: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385&Paragraf=4",
+  "ak-kr-eu168": "Verordnung (EU) Nr. 168/2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, konsolidierte Fassung vom 14.11.2020 (Art. 3 Begriffe, Art. 18, Anhang I Fahrzeugeinstufung, Anhang VIII verbesserte Bremssysteme), EUR-Lex: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02013R0168-20201114",
+  "ak-kr-pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV), BGBl. II Nr. 78/1998, Anlage 6 Katalog der Prüfpositionen (1.1.13, 1.1.14, 1.2.2, 5.2.2, 5.2.3, 6.1.7), RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794",
+  "ak-kr-ktm": "KTM Sportmotorcycle, Bedienungsanleitung Freeride 350, Modelljahr 2013, Art.-Nr. 3211874de (Kap. 11.34 bis 11.36 Kette, 12 Bremsanlage, 13.7 Speichenspannung; Werte gelten nur für dieses Fahrzeug): https://www.tekom.de/fileadmin/tekom.de/Die_tekom/tekom-Dokupreis/Dokupreis/Dokupreis_2012_32_KTM_Freeride350_13_3211874_de_OM_23538.pdf",
+  "ak-kr-regina": "Regina Catene Calibrate, Manutenzione / Maintenance (Kettenwartung, Spannen, Verschleißmessung, Nietschloss, Kettenräder), 2024: https://www.reginachain.net/motorcycle/catalogues/Manutenzione_2024.pdf",
+  "ak-kr-did": "D.I.D (Daido Kogyo), FAQ – Chain maintenance, replacement and connecting links: https://www.didchain.com/pages/faq-frequently-asked-questions",
+  "ak-kr-tsubaki": "Tsubaki Motorcycle Chains, Support – Maintenance FAQ: https://rider.tsubaki.eu/support",
+  "ak-kr-at": "alpha Technik, Ratgeber Antrieb „Antriebsketten, Ritzel und Kettenräder – Wartung und Montage“ (ENUMA-Ketten), 2021: https://alphatechnik.de/media/35/d9/ba/1630054343/aT_Ratgeber_Antrieb.pdf",
+  "ak-kr-conti-faq": "Continental Reifen, Motorradreifen FAQs (Laufrichtungspfeil, mehrspurige Fahrzeuge, roter Punkt, Nachschneiden): https://www.continental-tires.com/ch/de/tire-knowledge/motorcycle-tires-faqs/",
+  "ak-kr-conti-tttl": "Continental Reifen, Kombination von Schlauch- und Schlauchlos-Reifen mit Felgen und Schläuchen: https://www.continental-tires.com/ch/de/tire-knowledge/how-to-combine-tubeless-and-tube-type-motorcycle-tires-with-rims/",
+  "ak-kr-mrd-speichen1": "MOTORRAD (Motor Presse Stuttgart), Ratgeber Motorrad-Speichenräder reparieren Teil 1, 08.09.2016 (Fachzeitschrift, Werkstattreportage): https://www.motorradonline.de/ratgeber/ratgeber-speichenraeder-reparieren-teil-1-ein-profi-zeigt-wie-s-geht/",
+  "ak-kr-mrd-speichen2": "MOTORRAD (Motor Presse Stuttgart), Ratgeber Motorrad-Speichenräder reparieren Teil 2: Höhen- und Seitenschläge beheben, 06.10.2016 (Fachzeitschrift, Werkstattreportage): https://www.motorradonline.de/ratgeber/ratgeber-speichenraeder-reparieren-teil-2-hoehen-und-seitenschlaege-beheben/",
+  "ak-kr-tudd": "TU Dresden, Institut für Maschinenelemente, Vorlesungsmanuskript Antriebselemente, Abschnitt 3.4 Zugmittelgetriebe/Hülltriebe Teil 1, Ausgabe 2010 (Übersetzungsverhältnis): https://tu-dresden.de/ing/maschinenwesen/fernstudium/ressourcen/dateien/downloads/ae/Riemen_T1.pdf"
+ },
+ "werte": [
+  {
+   "key": "ak-kr-kraftrad",
+   "t": "Kraftrad nach KFG",
+   "v": null,
+   "u": null,
+   "text": "Kraftfahrzeug mit zwei Rädern oder mit drei Rädern, mit oder ohne Doppelrad (§ 2 Abs. 1 Z 4 KFG)",
+   "s": "belegt",
+   "q": "ak-kr-kfg",
+   "zitat": "Kraftrad ein Kraftfahrzeug mit zwei Rädern oder ein Kraftfahrzeug mit drei Rädern, mit oder ohne Doppelrad"
+  },
+  {
+   "key": "ak-kr-mofa",
+   "t": "Motorfahrrad nach KFG: Bauartgeschwindigkeit",
+   "v": 45,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-kr-kfg",
+   "zitat": "einen Hubraum von nicht mehr als 50 cm 3 hat, oder ein Fahrzeug der Klasse L1e",
+   "n": "§ 2 Abs. 1 Z 14 KFG: Kraftrad mit einer Bauartgeschwindigkeit von nicht mehr als 45 km/h, Hubkolbenmotor höchstens 50 cm³, oder Fahrzeug der Klasse L1e."
+  },
+  {
+   "key": "ak-kr-motorrad",
+   "t": "Motorrad nach KFG",
+   "v": null,
+   "u": null,
+   "text": "einspuriges Kraftrad der Klasse L3e, das kein Motorfahrrad ist (§ 2 Abs. 1 Z 15 KFG)",
+   "s": "belegt",
+   "q": "ak-kr-kfg",
+   "zitat": "Motorrad ein nicht unter Z 14 fallendes einspuriges Kraftrad (Z 4) der Klasse L3e"
+  },
+  {
+   "key": "ak-kr-l1e",
+   "t": "Klasse L1e: Grenzen",
+   "v": null,
+   "u": null,
+   "text": "zwei Räder, Fremdzündungsmotor höchstens 50 cm³, bauartbedingt höchstens 45 km/h, Nenndauer- oder Nutzleistung höchstens 4 000 W",
+   "s": "belegt",
+   "q": "ak-kr-eu168",
+   "zitat": "ein Hubvolumen von ≤ 50 cm 3 , falls ein PI-Verbrennungsmotor Teil der Antriebskonfiguration des Fahrzeugs ist",
+   "n": "Anhang I: „bauartbedingte Höchstgeschwindigkeit des Fahrzeugs ≤ 45 km/h“ und „maximale Nenndauerleistung oder Nutzleistung ( 1 ) ≤ 4 000 W“."
+  },
+  {
+   "key": "ak-kr-a1",
+   "t": "Unterklasse L3e-A1",
+   "v": null,
+   "u": null,
+   "text": "Hubraum höchstens 125 cm³, Leistung höchstens 11 kW, Leistung/Gewicht höchstens 0,1 kW/kg",
+   "s": "belegt",
+   "q": "ak-kr-eu168",
+   "zitat": "Hubvolumen ≤ 125 cm 3 und (8) maximale Nenndauerleistung oder Nutzleistung ( 1 ) ≤ 11 kW und (9) Verhältnis von Leistung ( 1 )/Gewicht ≤ 0,1 kW/kg"
+  },
+  {
+   "key": "ak-kr-a2",
+   "t": "Unterklasse L3e-A2",
+   "v": null,
+   "u": null,
+   "text": "Leistung höchstens 35 kW, Leistung/Gewicht höchstens 0,2 kW/kg, nicht abgewandelt von einem Fahrzeug mit mehr als doppelter Leistung; L3e-A3 ist jedes andere L3e-Fahrzeug",
+   "s": "belegt",
+   "q": "ak-kr-eu168",
+   "zitat": "≤ 35 kW und (8) Verhältnis Leistung ( 1 )/Gewicht ≤ 0,2 kW/kg und (9) nicht abgewandelt von einem Fahrzeug, dessen Motorleistung ( 1 ) mehr als doppelt so hoch ist"
+  },
+  {
+   "key": "ak-kr-abs",
+   "t": "Pflicht zu verbesserten Bremssystemen (neue Krafträder)",
+   "v": null,
+   "u": null,
+   "text": "L3e-A1: ABS oder kombiniertes Bremssystem oder beides nach Wahl des Herstellers; L3e-A2 und L3e-A3: ABS; Enduro (L3e-AxE) und Trial (L3e-AxT) ausgenommen",
+   "s": "belegt",
+   "q": "ak-kr-eu168",
+   "zitat": "Neue Krafträder der Unterklassen L3e-A2 und L3e-A3, die auf dem Markt bereitgestellt, zugelassen oder in Betrieb genommen werden, sind mit einem Anti-Blockier-System auszurüsten.",
+   "n": "Anhang VIII; für L3e-A1: „nach Wahl des Herstellers entweder mit einem Anti-Blockier-System oder einem kombinierten Bremssystem oder beiden Typen verbesserter Bremssysteme auszurüsten“."
+  },
+  {
+   "key": "ak-kr-cbs",
+   "t": "Kombinierte Bremsanlage bei L1e und L3e",
+   "v": null,
+   "u": null,
+   "text": "eine Betätigungseinrichtung aktiviert mindestens zwei Bremsen an verschiedenen Rädern",
+   "s": "belegt",
+   "q": "ak-kr-eu168",
+   "zitat": "bei den Fahrzeugklassen L1e und L3e: ein Betriebsbremssystem, bei dem mindestens zwei Bremsen, die auf verschiedene Räder wirken, mittels einer einzigen Betätigungseinrichtung aktiviert werden"
+  },
+  {
+   "key": "ak-kr-manipschutz",
+   "t": "Schutz gegen Eingriffe in den Antriebsstrang",
+   "v": null,
+   "u": null,
+   "text": "Fahrzeuge der Klasse L außer L3e-A3 und L4e-A3 haben vom Hersteller Merkmale gegen unbefugte Eingriffe in den Antriebsstrang",
+   "s": "belegt",
+   "q": "ak-kr-eu168",
+   "zitat": "Merkmalen zur Verhinderung unbefugter Eingriffe in den Antriebsstrang des Fahrzeugs ausgestattet"
+  },
+  {
+   "key": "ak-kr-profil",
+   "t": "Mindestprofiltiefe Kraftfahrzeuge über 25 km/h (ausgenommen Motorfahrräder)",
+   "v": 1.6,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-kr-kdv",
+   "zitat": "bei Kraftfahrzeugen mit einer Bauartgeschwindigkeit von mehr als 25 km/h, ausgenommen Motorfahrräder, und bei Anhängern, mit denen eine Geschwindigkeit von 25 km/h überschritten werden darf, am gesamten Umfang mindestens 1,6 mm",
+   "n": "§ 4 Abs. 4 Z 1 KDV; gemessen im mittleren Bereich der Lauffläche (etwa drei Viertel der Breite)."
+  },
+  {
+   "key": "ak-kr-profil-mofa",
+   "t": "Mindestprofiltiefe Motorfahrräder",
+   "v": 1,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-kr-kdv",
+   "zitat": "bei Motorfahrrädern mindestens 1 mm",
+   "n": "§ 4 Abs. 4 Z 3 KDV"
+  },
+  {
+   "key": "ak-kr-nachschnitt",
+   "t": "Nachschneiden von Kraftradreifen",
+   "v": null,
+   "u": null,
+   "text": "Kraftradreifen dürfen nicht nachgeschnitten sein (§ 4 Abs. 6 KDV)",
+   "s": "belegt",
+   "q": "ak-kr-kdv",
+   "zitat": "Reifen, die nach ihrer Bauart für Krafträder oder für Personenkraftwagen bestimmt sind, nicht nachträglich vertieft (nachgeschnitten) worden sein"
+  },
+  {
+   "key": "ak-kr-gv-profil",
+   "t": "Profiltiefe: Gefahr im Verzug",
+   "v": 80,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-kr-pbstv",
+   "zitat": "GV ab < 80% des gesetzlich geforderten Wertes",
+   "n": "Anlage 6 Pos. 5.2.3: „Profiltiefe der Reifen nicht ausreichend oder vorschriftsmäßig SM, GV, VM“."
+  },
+  {
+   "key": "ak-kr-pb-speichen",
+   "t": "Speichen locker oder fehlend",
+   "v": null,
+   "u": null,
+   "text": "Mängelgruppe SM oder GV (Anlage 6 Pos. 5.2.2)",
+   "s": "belegt",
+   "q": "ak-kr-pbstv",
+   "zitat": "Speichen offensichtlich locker oder fehlen SM, GV"
+  },
+  {
+   "key": "ak-kr-pb-schlag",
+   "t": "Felgenhorn deformiert, starker Schlag",
+   "v": null,
+   "u": null,
+   "text": "Mängelgruppe SM oder GV (Anlage 6 Pos. 5.2.2)",
+   "s": "belegt",
+   "q": "ak-kr-pbstv",
+   "zitat": "erhebliche Deformation des Felgenhornes, starker Schlag SM, GV"
+  },
+  {
+   "key": "ak-kr-pb-l3e",
+   "t": "Abbremsung Klasse L3e, beide Bremsanlagen",
+   "v": 50,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-kr-pbstv",
+   "zitat": "Klasse L3e:………………………………………………………………………………. 50 %",
+   "n": "Anlage 6 Pos. 1.2.2 Wirksamkeit: Abbremswirkung, bezogen auf die zulässige Höchstmasse; Unterschreitung = SM. Weitere Werte dort: L1e 42 %, L4e 46 %."
+  },
+  {
+   "key": "ak-kr-pb-hr",
+   "t": "Abbremsung Klasse L, Hinterradbremsanlage",
+   "v": 25,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-kr-pbstv",
+   "zitat": "Klassen L (Hinterradbremsanlage):……………………………………………………….25 %"
+  },
+  {
+   "key": "ak-kr-pb-halb",
+   "t": "Weniger als die Hälfte der Mindestwirkung",
+   "v": null,
+   "u": null,
+   "text": "Gefahr im Verzug (Anlage 6 Pos. 1.2.2)",
+   "s": "belegt",
+   "q": "ak-kr-pbstv",
+   "zitat": "von weniger als der Hälfte der für die Betriebsbremsanlage geforderten Mindestbremswirksamkeit GV"
+  },
+  {
+   "key": "ak-kr-pb-belag",
+   "t": "Bremsbelag übermäßig abgenutzt",
+   "v": null,
+   "u": null,
+   "text": "nahe der Verschleißgrenze LM; übermäßig abgenutzt SM oder GV (Anlage 6 Pos. 1.1.13)",
+   "s": "belegt",
+   "q": "ak-kr-pbstv",
+   "zitat": "Belag oder Klotz übermäßig abgenutzt SM, GV"
+  },
+  {
+   "key": "ak-kr-pb-antrieb",
+   "t": "Unzulässige Veränderung am Antriebssystem",
+   "v": null,
+   "u": null,
+   "text": "Mängelgruppe SM (Anlage 6 Pos. 6.1.7)",
+   "s": "belegt",
+   "q": "ak-kr-pbstv",
+   "zitat": "offensichtlich unzulässige Veränderung am Antriebssystem SM"
+  },
+  {
+   "key": "ak-kr-ktm-spannung",
+   "t": "Folgen falscher Kettenspannung",
+   "v": null,
+   "u": null,
+   "text": "zu straff: Kette, Ritzel, Kettenrad und Lager in Getriebe und Hinterrad zusätzlich belastet, im Extremfall Kettenriss oder Bruch der Abtriebswelle; zu locker: Kette kann abfallen, Hinterrad blockieren, Motor beschädigen",
+   "s": "belegt",
+   "q": "ak-kr-ktm",
+   "zitat": "Ist die Kette hingegen zu locker, kann sie vom Kettenritzel bzw. Kettenrad fallen und das Hinterrad blockieren oder den Motor beschädigen.",
+   "n": "Davor: „Ist die Kette zu stark gespannt, werden die Komponenten der Sekundär-Kraftübertragung (Kette, Kettenritzel, Kettenrad, Lager im Getriebe und im Hinterrad) zusätzlich belastet.“"
+  },
+  {
+   "key": "ak-kr-ktm-stellen",
+   "t": "Kette an mehreren Stellen messen",
+   "v": null,
+   "u": null,
+   "text": "Ketten verschleißen ungleichmäßig; Messung an mehreren Stellen wiederholen",
+   "s": "belegt",
+   "q": "ak-kr-ktm",
+   "zitat": "Ketten nutzen sich nicht immer gleichmäßig ab, die Messung an verschiedenen Stellen der Kette wiederholen."
+  },
+  {
+   "key": "ak-kr-ktm-durchhang",
+   "t": "Beispiel KTM Freeride 350: Kettenspannung",
+   "v": null,
+   "u": null,
+   "text": "36 bis 40 mm, gemessen am Ende des Kettengleitstücks, Motorrad auf Hubständer, unterer Kettenteil gespannt (nur dieses Modell)",
+   "s": "herstellerabhaengig",
+   "q": "ak-kr-ktm",
+   "zitat": "Kette am Ende des Kettengleitstückes nach oben drücken und die Kettenspannung A ermitteln.",
+   "n": "Vorgabe in der Quelle: „36… 40 mm“."
+  },
+  {
+   "key": "ak-kr-ktm-verschleiss",
+   "t": "Beispiel KTM Freeride 350: Verschleißmessung",
+   "v": null,
+   "u": null,
+   "text": "oberen Kettenteil mit 10 bis 15 kg belasten, Abstand über 18 Kettenrollen messen, höchstens 272 mm an der längsten Stelle (nur dieses Modell)",
+   "s": "herstellerabhaengig",
+   "q": "ak-kr-ktm",
+   "zitat": "Den Abstand B von 18 Kettenrollen am unteren Kettenteil messen.",
+   "n": "Weiter: „Gewicht Kettenverschleißmessung – 10… 15 kg“ und „Maximaler Abstand B an der längsten Stelle der Kette » 272 mm“."
+  },
+  {
+   "key": "ak-kr-ktm-satz",
+   "t": "Kettensatz gemeinsam wechseln",
+   "v": null,
+   "u": null,
+   "text": "Kettenritzel, Kettenrad und Kette nur zusammen wechseln",
+   "s": "belegt",
+   "q": "ak-kr-ktm",
+   "zitat": "Neue Ketten nutzen sich auf einem alten, eingelaufenen Kettenrad bzw. Kettenritzel schneller ab.",
+   "n": "Ebenso: „Kettenritzel, Kettenrad und Kette sollten nur zusammen gewechselt werden.“"
+  },
+  {
+   "key": "ak-kr-ktm-flucht",
+   "t": "Hinterrad ausrichten über Markierungen",
+   "v": null,
+   "u": null,
+   "text": "Markierungen am linken und rechten Kettenspanner müssen gleich stehen",
+   "s": "belegt",
+   "q": "ak-kr-ktm",
+   "zitat": "linken und rechten Kettenspanner in derselben Position zu den Referenzmarken A stehen. Damit ist das Hinterrad korrekt ausgerichtet."
+  },
+  {
+   "key": "ak-kr-ktm-speiche",
+   "t": "Lockere und zu feste Speichen",
+   "v": null,
+   "u": null,
+   "text": "lockere Speiche: Unwucht, weitere Speichen lockern sich; zu fest gespannt: Riss durch lokale Überlastung",
+   "s": "belegt",
+   "q": "ak-kr-ktm",
+   "zitat": "Durch eine lockere Speiche wird das Rad unwuchtig und es lockern sich innerhalb kurzer Zeit andere Speichen.",
+   "n": "Weiter: „Sind die Speichen zu fest gespannt, können sie durch lokale Überlastung reißen.“"
+  },
+  {
+   "key": "ak-kr-ktm-klang",
+   "t": "Klangprobe an Speichen",
+   "v": null,
+   "u": null,
+   "text": "unterschiedliche Tonhöhe bei gleich langen und gleich dicken Speichen zeigt unterschiedliche Spannung",
+   "s": "belegt",
+   "q": "ak-kr-ktm",
+   "zitat": "Kommt es zu unterschiedlichen Tonfrequenzen an den einzelnen gleichlangen und gleichdicken Speichen, deutet das auf eine unterschiedliche Speichenspannung hin."
+  },
+  {
+   "key": "ak-kr-ktm-bfl",
+   "t": "Sinkender Bremsflüssigkeitsstand",
+   "v": null,
+   "u": null,
+   "text": "Hinweis auf Undichtheit oder völlig abgenutzte Bremsbeläge",
+   "s": "belegt",
+   "q": "ak-kr-ktm",
+   "zitat": "Sinkt der Bremsflüssigkeitsstand unter die angegebene Markierung bzw. den angegebenen Wert, deutet dies auf Undichtheit in der Bremsanlage bzw. total abgenutzte Bremsbeläge hin."
+  },
+  {
+   "key": "ak-kr-ktm-belag",
+   "t": "Beispiel KTM Freeride 350: Mindestbelagstärke",
+   "v": null,
+   "u": null,
+   "text": "mindestens 1 mm (nur dieses Modell); allgemein nach Herstellervorgabe",
+   "s": "herstellerabhaengig",
+   "q": "ak-kr-ktm",
+   "zitat": "Bremsbeläge auf ihre Mindestbelagstärke A kontrollieren.",
+   "n": "Vorgabe in der Quelle: „≥ 1 mm“."
+  },
+  {
+   "key": "ak-kr-ktm-scheibe",
+   "t": "Bremsscheibe an mehreren Stellen messen",
+   "v": null,
+   "u": null,
+   "text": "Scheibenstärke an mehreren Stellen im Bereich der Belaganlage messen, mit der Verschleißgrenze des Herstellers vergleichen",
+   "s": "belegt",
+   "q": "ak-kr-ktm",
+   "zitat": "Durch Verschleiß reduziert sich die Stärke der Bremsscheibe im Bereich der Anlagefläche der Bremsbeläge."
+  },
+  {
+   "key": "ak-kr-rg-strecklage",
+   "t": "Durchhang in Strecklage einstellen",
+   "v": null,
+   "u": null,
+   "text": "Kette in den Zustand größter Spannung bringen: Mitte Ritzel, Schwingendrehpunkt und Hinterachse auf einer Linie",
+   "s": "belegt",
+   "q": "ak-kr-regina",
+   "zitat": "until the centers of the engine sprocket, the swing arm pivot and the rear wheel axle are on the same axis"
+  },
+  {
+   "key": "ak-kr-rg-durchhang",
+   "t": "Regina: freies Spiel in Strecklage",
+   "v": null,
+   "u": null,
+   "text": "10 bis 15 mm in der Mitte des unteren Trums bei Strecklage (Anleitung des Kettenherstellers; die Fahrzeugvorgabe hat Vorrang)",
+   "s": "herstellerabhaengig",
+   "q": "ak-kr-regina",
+   "zitat": "can move freely up and down (by hand with a low pressure) from 10 to 15 mm"
+  },
+  {
+   "key": "ak-kr-rg-dreipunkte",
+   "t": "Durchhang an drei Stellen prüfen",
+   "v": null,
+   "u": null,
+   "text": "an drei verschiedenen Stellen der Kette prüfen",
+   "s": "belegt",
+   "q": "ak-kr-regina",
+   "zitat": "Check once more in three different points the slack of the chain"
+  },
+  {
+   "key": "ak-kr-rg-messen",
+   "t": "Verschleißmessung über N Teilungen",
+   "v": null,
+   "u": null,
+   "text": "Kette spannen (am Fahrzeug niedriger Gang und Hinterrad drehen, ausgebaut etwa 20 kg Zug), dann Bolzenmitte zu Bolzenmitte über N Teilungen messen und mit der Tabelle vergleichen",
+   "s": "belegt",
+   "q": "ak-kr-regina",
+   "zitat": "measure the distance between two pins center at a number (N) of links a part",
+   "n": "Vorher: „If the chain is disassembled, place the chain on table, securing it at one end and applying a tension load of approx. 20 kg (45 lbs) at the opposite end“."
+  },
+  {
+   "key": "ak-kr-rg-tab520",
+   "t": "Regina-Tabelle Teilung 5/8 Zoll (520 bis 532)",
+   "v": null,
+   "u": null,
+   "text": "Teilung 15,875 mm, N = 16 Teilungen, größte zulässige Länge 259,00 mm ohne O-Ring, 256,50 mm mit O-Ring",
+   "s": "belegt",
+   "q": "ak-kr-regina",
+   "zitat": "520-525-530-532 15,875 5/8” 16 259,00 10.197” 256,50 10.098”",
+   "n": "Tabellenspalten: Kettengröße, Teilung, N, Höchstlänge ohne O-Ring, Höchstlänge mit O-Ring. 16 · 15,875 mm = 254,0 mm Neumaß."
+  },
+  {
+   "key": "ak-kr-rg-niet",
+   "t": "Nietschloss nicht wiederverwenden",
+   "v": null,
+   "u": null,
+   "text": "altes Nietschloss oder alte Außenlasche nie wiederverwenden",
+   "s": "belegt",
+   "q": "ak-kr-regina",
+   "zitat": "Never re-use an old rivet link or old outer plate previously disassembled from the chain."
+  },
+  {
+   "key": "ak-kr-rg-kontrolle",
+   "t": "Kontrolle nach dem Vernieten",
+   "v": null,
+   "u": null,
+   "text": "Gelenk muss leicht beweglich sein, O-Ringe richtig sitzend und unbeschädigt",
+   "s": "belegt",
+   "q": "ak-kr-regina",
+   "zitat": "Check for smooth flexing of the link and that the O-Rings are correctly positioned and not damaged or cut."
+  },
+  {
+   "key": "ak-kr-rg-flucht",
+   "t": "Flucht Ritzel zu Kettenrad (Regina)",
+   "v": 1,
+   "u": "mm",
+   "text": "gerades Lineal am Kettenrad anlegen, Spalt zum Ritzel kleiner als 1 mm",
+   "s": "belegt",
+   "q": "ak-kr-regina",
+   "zitat": "Check that the gap between the bar and the front sprocket is lower 1mm/0,04”"
+  },
+  {
+   "key": "ak-kr-rg-locker",
+   "t": "Zu lockere Kette",
+   "v": null,
+   "u": null,
+   "text": "peitscht beim Beschleunigen, kann über die Zähne springen",
+   "s": "belegt",
+   "q": "ak-kr-regina",
+   "zitat": "An excessively loose chain is subjected to hard whiplash (shocks) during acceleration."
+  },
+  {
+   "key": "ak-kr-rg-straff",
+   "t": "Zu straffe Kette",
+   "v": null,
+   "u": null,
+   "text": "höhere Last zwischen Bolzen und Hülsen, Überhitzung, Schmierstoff wird verbraucht",
+   "s": "belegt",
+   "q": "ak-kr-regina",
+   "zitat": "Excessive chain tensioning increases the working loads between pins and bushings, overheating the chain thus consuming the lubricant."
+  },
+  {
+   "key": "ak-kr-did-grenze",
+   "t": "Längungsgrenze D.I.D",
+   "v": null,
+   "u": null,
+   "text": "1 % bei gedichteten Ketten (O- oder X-Ring), 2 % bei ungedichteten Ketten",
+   "s": "belegt",
+   "q": "ak-kr-did",
+   "zitat": "D.I.D's recommended wear & elongation replacement time is 1% for sealed chains and 2% for non-sealed chain."
+  },
+  {
+   "key": "ak-kr-did-reiniger",
+   "t": "Ungeeignete Reiniger für gedichtete Ketten",
+   "v": null,
+   "u": null,
+   "text": "kein Petroleum, kein Dampfstrahler, keine Verdünnung, kein Benzin, keine Drahtbürste; nur O- und X-Ring-taugliche Reiniger und Schmierstoffe",
+   "s": "belegt",
+   "q": "ak-kr-did",
+   "zitat": "never use steam, thinner or such volatile solvents as gasoline or benzene, and a wire bush as well.",
+   "n": "Auch: „Cleaning a sealed chain with kerosene would cause deformation of the seal ring“."
+  },
+  {
+   "key": "ak-kr-did-schloss",
+   "t": "Kettenschloss-Bauarten",
+   "v": null,
+   "u": null,
+   "text": "RJ: Clipschloss mit loser Lasche; FJ: Clipschloss mit eingepresster Lasche (Werkzeug nötig); ZJ: Nietschloss, Lasche aufpressen und Bolzenköpfe vernieten",
+   "s": "belegt",
+   "q": "ak-kr-did",
+   "zitat": "ZJ type links are rivet-styled links in which the pin heads will have to be peened or riveted to secure the side plate in place.",
+   "n": "Weiter: Schlösser sind modellspezifisch, „purchasing model specific connecting links is necessary“."
+  },
+  {
+   "key": "ak-kr-did-modell",
+   "t": "Schloss passend zum Kettenmodell",
+   "v": null,
+   "u": null,
+   "text": "Kettenschloss muss zum jeweiligen Kettenmodell passen",
+   "s": "belegt",
+   "q": "ak-kr-did",
+   "zitat": "purchasing model specific connecting links is necessary"
+  },
+  {
+   "key": "ak-kr-tsu-500",
+   "t": "Durchhang nach Neumontage nachprüfen",
+   "v": 500,
+   "u": "km",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-kr-tsubaki",
+   "zitat": "We recommend checking your chain slack ca. 500 kilometers (300 miles) after first installation.",
+   "n": "Tsubaki: Ketten sind werkseitig vorgereckt und setzen sich mit den neuen Kettenrädern."
+  },
+  {
+   "key": "ak-kr-tsu-1",
+   "t": "Längungsgrenze Tsubaki",
+   "v": 1,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-kr-tsubaki",
+   "zitat": "We recommend replacing your chain when it has reached 1% elongation or beyond."
+  },
+  {
+   "key": "ak-kr-at-laschen",
+   "t": "Was sich bei der Kette längt",
+   "v": null,
+   "u": null,
+   "text": "die Laschen längen sich nicht; das Spiel zwischen Bolzen, Hülsen und Rollen wächst und addiert sich über die Kette",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "Die hochfesten Laschen einer Kette längen sich nicht.",
+   "n": "Im zweispaltigen PDF-Text unterbrochen; Satz im Original: „Lediglich das Spiel zwischen den Bolzen, Hülsen und Rollen vergrößert und addiert sich während der Betriebsdauer.“"
+  },
+  {
+   "key": "ak-kr-at-abheben",
+   "t": "Abhebetest am Kettenrad",
+   "v": null,
+   "u": null,
+   "text": "Kette am hinteren Umfang des Kettenrads anheben: höchstens ein Drittel der Zahnhöhe",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "Dies darf nur zu einem Drittel der Zahnhöhe möglich sein."
+  },
+  {
+   "key": "ak-kr-at-haifisch",
+   "t": "Haifischzähne",
+   "v": null,
+   "u": null,
+   "text": "hakenförmig verformte Zähne am Kettenrad zeigen fälligen Kettensatzwechsel",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "erkennbare Verformungen – so genannte „Haifischzähne“ – am Kettenrad"
+  },
+  {
+   "key": "ak-kr-at-satz",
+   "t": "Kompletter Satz bei Verschleiß",
+   "v": null,
+   "u": null,
+   "text": "Kette, Ritzel, Kettenrad, Sicherungsbleche und selbstsichernde Muttern gemeinsam tauschen",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "ist der komplette Satz (Kette, Kettenritzel, Kettenrad, Sicherungsbleche, selbstsichernde Muttern, usw.) auszutauschen"
+  },
+  {
+   "key": "ak-kr-at-clip",
+   "t": "Einbaulage Federclip",
+   "v": null,
+   "u": null,
+   "text": "geschlossenes, rundes Ende des Federclips zeigt in Laufrichtung der Kette, sonst kann er sich einhaken und öffnen",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "geschlossene und runde Ende des Federclips in Fahrtrichtung"
+  },
+  {
+   "key": "ak-kr-at-teilung",
+   "t": "Teilung 520, 525, 530",
+   "v": null,
+   "u": null,
+   "text": "Teilung (Nietbolzenabstand) 5/8 Zoll",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "520 • 525 • 530 (= Nietbolzenabstand 5/8)"
+  },
+  {
+   "key": "ak-kr-at-gerade",
+   "t": "Gerade Anzahl Kettenglieder",
+   "v": null,
+   "u": null,
+   "text": "eine Kette hat immer eine gerade Anzahl an Gliedern einschließlich Schlossglied",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "Eine Kette hat immer eine gerade",
+   "n": "Im zweispaltigen Text unterbrochen; Satz im Original: „Eine Kette hat immer eine gerade Anzahl an Kettengliedern (inkl. Kettenschloß-Glied).“"
+  },
+  {
+   "key": "ak-kr-at-druckluft",
+   "t": "Ritzelmutter nicht mit Schlagschrauber",
+   "v": null,
+   "u": null,
+   "text": "kein Druckluftschrauber an der Ritzelmutter, weil die im Eingriff stehenden Zahnflanken der Gangräder beschädigt werden können; neue Sicherungsbleche verwenden",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "Druckluftschraubers, denn die auf den Getriebewellen im",
+   "n": "Zweispaltiger Text; Satz im Original: „Vermeiden Sie hierbei den Einsatz eines Druckluftschraubers, denn die auf den Getriebewellen im Eingriff befindlichen Zahnflanken der Gangräder können dabei beschädigt werden.“"
+  },
+  {
+   "key": "ak-kr-at-standard",
+   "t": "Allgemeiner Standardwert Kettenspiel (Zubehörratgeber)",
+   "v": null,
+   "u": null,
+   "text": "20 bis 30 mm in der Mitte des Leertrums, ausdrücklich nur Standardwert; Enduros brauchen mehr; maßgeblich ist die Bedienungsanleitung",
+   "s": "sekundaer",
+   "q": "ak-kr-at",
+   "zitat": "Allgemein – jedoch nur als Standardwert – werden für ein Straßenmotorrad ein Kettenspiel in der Mitte des Leer-Trums zwischen 20–30 mm empfohlen."
+  },
+  {
+   "key": "ak-kr-at-probefahrt",
+   "t": "Nach Probefahrt Durchhang erneut prüfen",
+   "v": null,
+   "u": null,
+   "text": "nach der Probefahrt Durchhang erneut kontrollieren und korrigieren",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "Danach erneut den Kettendurchhang kontrollieren, da sich dieser nach den ersten Belastungen etwas vergrößern wird."
+  },
+  {
+   "key": "ak-kr-at-schraeg",
+   "t": "Schräg sitzende Hinterachse",
+   "v": null,
+   "u": null,
+   "text": "sitzt die Hinterachse schräg in der Schwinge, läuft die Kette im Bogen und verschleißt stark; seitliche Anlaufspuren an Ritzel und Kettenrad",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "Schwinge sitzt. Dadurch wird die Kette einen Bogen laufen, was den Verschleiß extrem beschleunigt.",
+   "n": "Zweispaltiger Text: „Auch muss man beachten, dass die Hinterachse nicht schräg in der Schwinge sitzt.“"
+  },
+  {
+   "key": "ak-kr-at-peitschen",
+   "t": "Kettenpeitschen durch Resonanz",
+   "v": null,
+   "u": null,
+   "text": "Resonanzschwingung führt bei zu großem Durchhang und Verschleiß zum Kettenpeitschen",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "kann im Kettentrieb eine Resonanzschwingung entstehen, die bei zu hohem Kettendurchhang und fortgeschrittenem Ver- schleiß zum Kettenpeitschen führt."
+  },
+  {
+   "key": "ak-kr-ct-pfeil",
+   "t": "Laufrichtungspfeil",
+   "v": null,
+   "u": null,
+   "text": "in angegebener Drehrichtung montieren, sonst schlechteres Abrieb- und Fahrverhalten",
+   "s": "belegt",
+   "q": "ak-kr-conti-faq",
+   "zitat": "Reifen mit Laufrichtungspfeil sind grundsätzlich in der auf den Reifen angegebenen Drehrichtung zu montieren"
+  },
+  {
+   "key": "ak-kr-ct-punkt",
+   "t": "Roter Punkt am Motorradreifen",
+   "v": null,
+   "u": null,
+   "text": "leichteste Stelle des Reifens, zum Ventil ausrichten (dort meist schwerste Stelle der Felge); weniger Ausgleichsgewicht",
+   "s": "belegt",
+   "q": "ak-kr-conti-faq",
+   "zitat": "Die Position des roten Punktes zeigt den leichtesten Punkt des Reifens und sollte bei der Montage zum Ventil in der Felge ausgerichtet werden"
+  },
+  {
+   "key": "ak-kr-ct-nachschnitt",
+   "t": "Nachschneiden laut Continental",
+   "v": null,
+   "u": null,
+   "text": "verboten",
+   "s": "belegt",
+   "q": "ak-kr-conti-faq",
+   "zitat": "Das Nachschneiden von Motorradreifen ist grundsätzlich verboten."
+  },
+  {
+   "key": "ak-kr-ct-mehrspur",
+   "t": "Motorradreifen auf mehrspurigen Fahrzeugen",
+   "v": null,
+   "u": null,
+   "text": "nur mit Freigabe des Fahrzeugherstellers",
+   "s": "belegt",
+   "q": "ak-kr-conti-faq",
+   "zitat": "Für eine Verwendung auf mehrspurigen Fahrzeugen (Trikes, Quads, Gespannen etc.) ist eine Freigabe vom Fahrzeughersteller notwendig."
+  },
+  {
+   "key": "ak-kr-ct-tt",
+   "t": "TT-Reifen",
+   "v": null,
+   "u": null,
+   "text": "TT-Reifen nur auf Schlauchtyp-Felge mit passendem Schlauch, nie auf schlauchloser Felge",
+   "s": "belegt",
+   "q": "ak-kr-conti-tttl",
+   "zitat": "Schlauchreifen von Continental müssen auf Schlauchtyp-Felgen mit Schläuchen in der richtigen Größe montiert werden, dürfen aber nicht auf schlauchlosen Felgen montiert werden, weder mit noch ohne Schlauch."
+  },
+  {
+   "key": "ak-kr-ct-tl",
+   "t": "TL-Reifen",
+   "v": null,
+   "u": null,
+   "text": "TL-Reifen auf TL-Felge ohne Schlauch oder auf Schlauchtyp-Felge mit passendem Schlauch",
+   "s": "belegt",
+   "q": "ak-kr-conti-tttl",
+   "zitat": "Continental Schlauchlos-Reifen können auf Schlauchlos-Felgen montiert werden (nur ohne Schlauch!), jedoch auch auf Schlauchtyp-Felgen, wenn sie mit einem Schlauch der richtigen Größe montiert werden."
+  },
+  {
+   "key": "ak-kr-ct-felge",
+   "t": "Felgenarten Motorrad",
+   "v": null,
+   "u": null,
+   "text": "Schlauchtyp-Felgen (z. B. WM) mit Schlauch, üblich bei Speichenrädern; Schlauchlos-Felgen (z. B. MT H2 mit Humps) ohne Schlauch, üblich bei Gussrädern",
+   "s": "belegt",
+   "q": "ak-kr-conti-tttl",
+   "zitat": "Schlauchtyp-Felgen müssen mit Schlauch verwendet werden! z.B. WM-Typ üblich bei Speichenrädern"
+  },
+  {
+   "key": "ak-kr-ct-schlauch",
+   "t": "Schlauch beim Reifenwechsel",
+   "v": null,
+   "u": null,
+   "text": "Schlauch immer erneuern",
+   "s": "belegt",
+   "q": "ak-kr-conti-tttl",
+   "zitat": "Beim Reifenwechsel immer den Schlauch erneuern!"
+  },
+  {
+   "key": "ak-kr-ct-felgenband",
+   "t": "Felgenband",
+   "v": null,
+   "u": null,
+   "text": "schützt den Schlauch vor den Speichennippeln; bei Reifen- oder Schlauchwechsel prüfen, ggf. erneuern",
+   "s": "belegt",
+   "q": "ak-kr-conti-tttl",
+   "zitat": "Sie dienen dem Schutz des Schlauches vor Beschädigung durch insbesondere die Nippel der Speichen, welche innen in der Felge montiert sind."
+  },
+  {
+   "key": "ak-kr-ct-bez",
+   "t": "Beispiel Bezeichnung TL-Motorradreifen",
+   "v": null,
+   "u": null,
+   "text": "Beispiele aus der Quelle: 120/70 ZR 17 M/C 58W TL und 90/90-21 M/C 54S TT",
+   "s": "belegt",
+   "q": "ak-kr-conti-tttl",
+   "zitat": "120/70 ZR 17 M/C 58W TL"
+  },
+  {
+   "key": "ak-kr-mrd-zuerst",
+   "t": "Zentrieren: zuerst Seitenschlag",
+   "v": null,
+   "u": null,
+   "text": "Reihenfolge beim Ausrichten: erst Seitenschlag, dann Höhenschlag, dann Mittigkeit Nabe zu Felge, zuletzt gleichmäßige Spannung; zwischendurch Höhenschlag kontrollieren",
+   "s": "sekundaer",
+   "q": "ak-kr-mrd-speichen2",
+   "zitat": "beginnt man stets mit dem Herausarbeiten eines Seitenschlags"
+  },
+  {
+   "key": "ak-kr-mrd-seiten",
+   "t": "Seitenschlag korrigieren",
+   "v": null,
+   "u": null,
+   "text": "Schlag nach rechts: dort Speichen zum rechten Flansch lösen, Speichen zum linken Flansch gleichmäßig anziehen",
+   "s": "sekundaer",
+   "q": "ak-kr-mrd-speichen2",
+   "zitat": "Schlägt die Felge beispielsweise nach rechts aus, werden im Bereich des Seitenschlags alle Speichen gelöst, die zum rechten Nabenflansch gehen. Anschließend zieht man jene Speichen leicht an, die zum linken Nabenflansch gehen."
+  },
+  {
+   "key": "ak-kr-mrd-hoehen",
+   "t": "Höhenschlag korrigieren",
+   "v": null,
+   "u": null,
+   "text": "an der höchsten Stelle Speichen anziehen, gegenüberliegende Speichen um denselben Betrag lösen",
+   "s": "sekundaer",
+   "q": "ak-kr-mrd-speichen2",
+   "zitat": "Befindet er sich mittig zwischen zwei Speichen, werden diese beiden Speichen jeweils um eine halbe Umdrehung angezogen. Anschließend das Rad um 180 Grad drehen und die genau gegenüberliegenden Speichen ebenfalls um eine halbe Umdrehung öffnen."
+  },
+  {
+   "key": "ak-kr-mrd-nurspannen",
+   "t": "Korrektur nur durch Spannen und Lockern",
+   "v": null,
+   "u": null,
+   "text": "Seiten- und Höhenschlag lassen sich nur durch Spannen und Lockern von Speichen korrigieren",
+   "s": "sekundaer",
+   "q": "ak-kr-mrd-speichen2",
+   "zitat": "dass dies nur durch Spannen und Lockern von Speichen möglich ist"
+  },
+  {
+   "key": "ak-kr-mrd-torsion",
+   "t": "Speichentorsion",
+   "v": null,
+   "u": null,
+   "text": "verdrehte Speiche liegt am Kopf nicht voll an und kann brechen",
+   "s": "sekundaer",
+   "q": "ak-kr-mrd-speichen2",
+   "zitat": "Was letztlich zum Bruch dieser Speiche führen kann"
+  },
+  {
+   "key": "ak-kr-mrd-fett",
+   "t": "Gewinde und Nippel schmieren",
+   "v": null,
+   "u": null,
+   "text": "Speichengewinde und Speichenlöcher der Felge vor dem Einspeichen mit Fett oder Öl schmieren, damit das Gefühl für die Spannung stimmt",
+   "s": "sekundaer",
+   "q": "ak-kr-mrd-speichen1",
+   "zitat": "Vor allem die Speichennippel müssen sich leicht drehen lassen, damit beim Festziehen der Speichen das Gefühl für die Spannung nicht verfälscht wird."
+  },
+  {
+   "key": "ak-kr-tudd-i",
+   "t": "Übersetzungsverhältnis Zugmittelgetriebe",
+   "v": null,
+   "u": null,
+   "text": "i = n1 / n2 (treibend durch getrieben); i größer 1 übersetzt ins Langsame; bei der Kette gilt wegen gleicher Kettengeschwindigkeit z1 · n1 = z2 · n2, also i = z2 / z1",
+   "s": "belegt",
+   "q": "ak-kr-tudd",
+   "zitat": "i >1 ins Langsame i <1 ins Schnelle",
+   "n": "Vorher in der Quelle: „d2/d1 = ω1/ω2 = n1/ n2 = i“ (Polygoneffekt vernachlässigt). Die Form mit Zähnezahlen folgt daraus, weil an jedem Rad je Zahn ein Kettenglied einläuft."
+  },
+  {
+   "key": "ak-kr-at-abstand",
+   "t": "Größter Abstand Ritzel zu Kettenrad",
+   "v": null,
+   "u": null,
+   "text": "beim Einfedern wächst der Abstand, bis Getriebewelle, Schwingendrehpunkt und Radachse auf einer Linie liegen; dort ist er am größten",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "Diese Position stellt den größten Abstand dar.",
+   "n": "Davor: „Beim Einfedern des Stoßdämpfers vergrößert sich der Abstand, bis Getriebewelle, Schwingendrehpunkt und Radachse eine Linie ergeben.“ Ursache laut Ratgeber: Schwingendrehpunkt und Getriebeausgangswelle liegen üblicherweise nicht koaxial."
+  },
+  {
+   "key": "ak-kr-at-oval",
+   "t": "Eingelaufene Zähne",
+   "v": null,
+   "u": null,
+   "text": "der ursprünglich kreisrunde Zahngrund wird oval, die Zähne verformen sich",
+   "s": "belegt",
+   "q": "ak-kr-at",
+   "zitat": "Zahngrund wird oval.",
+   "n": "Zweispaltiger Text; Satz im Original: „Der ursprünglich kreisrunde Zahngrund wird oval.“"
+  },
+  {
+   "key": "ak-kr-tsu-anleitung",
+   "t": "Durchhang je Motorrad verschieden",
+   "v": null,
+   "u": null,
+   "text": "der richtige Durchhang ist je Motorrad verschieden; Bedienungs- oder Werkstatthandbuch des Motorrads verwenden",
+   "s": "belegt",
+   "q": "ak-kr-tsubaki",
+   "zitat": "The recommended amount of chain slack is different for every bike."
+  },
+  {
+   "key": "ak-kr-tsu-schmier",
+   "t": "Schmierung gedichteter Ketten",
+   "v": null,
+   "u": null,
+   "text": "Fett zwischen Bolzen und Hülsen hält bei X-Ring-Ketten die ganze Lebensdauer; die Rollen müssen regelmäßig nachgeschmiert werden",
+   "s": "belegt",
+   "q": "ak-kr-tsubaki",
+   "zitat": "However, the lubrication for the rollers (the part that engages with the sprockets) wears off over time and needs to be re-applied regularly"
+  },
+  {
+   "key": "ak-kr-pb-schwerste",
+   "t": "Einstufung bei mehreren Mängeln",
+   "v": null,
+   "u": null,
+   "text": "maßgeblich ist der schwerste Mangel (§ 10 Abs. 3 PBStV)",
+   "s": "belegt",
+   "q": "ak-kr-pbstv",
+   "zitat": "richtet sich die Einstufung des Fahrzeuges in eine der Mängelgruppen nach dem schwersten Mangel"
+  }
+ ],
+ "themen": [
+  {
+   "id": "ak-kraftrad",
+   "titel": "Krafträder: Kettenantrieb, Speichenräder, Reifen und Bremsen",
+   "gebiet": "Antriebsstrang",
+   "bereich": "antrieb",
+   "quellen": [
+    "ak-kr-kfg",
+    "ak-kr-kdv",
+    "ak-kr-eu168",
+    "ak-kr-pbstv",
+    "ak-kr-ktm",
+    "ak-kr-regina",
+    "ak-kr-did",
+    "ak-kr-tsubaki",
+    "ak-kr-at",
+    "ak-kr-conti-faq",
+    "ak-kr-conti-tttl",
+    "ak-kr-mrd-speichen1",
+    "ak-kr-mrd-speichen2",
+    "ak-kr-tudd"
+   ],
+   "funktion": "<p>Ein <b>Kraftrad</b> ist nach § 2 Abs. 1 Z 4 KFG ein Kraftfahrzeug mit zwei Rädern oder mit drei Rädern, mit oder ohne Doppelrad. Die Einstufung in Klassen regelt die Verordnung (EU) Nr. 168/2013 (Anhang I). Sie entscheidet zum Beispiel, welche Bremsausrüstung ein neues Fahrzeug haben muss. Die Begutachtungsfristen der Klasse L stehen im Thema fw-57a.</p><table class='tab'><thead><tr><th>Begriff</th><th>Grenzen</th></tr></thead><tbody><tr><td>Motorfahrrad (§ 2 Z 14 KFG), Klasse L1e</td><td>Bauartgeschwindigkeit höchstens 45 km/h; Hubkolbenmotor höchstens 50 cm³; L1e zusätzlich höchstens 4 000 W</td></tr><tr><td>Motorrad (§ 2 Z 15 KFG), Klasse L3e</td><td>einspuriges Kraftrad, das kein Motorfahrrad ist</td></tr><tr><td>L3e-A1</td><td>höchstens 125 cm³, 11 kW und 0,1 kW/kg</td></tr><tr><td>L3e-A2</td><td>höchstens 35 kW und 0,2 kW/kg, nicht abgewandelt von einem Fahrzeug mit mehr als doppelter Leistung</td></tr><tr><td>L3e-A3</td><td>jedes andere L3e-Fahrzeug</td></tr></tbody></table><h3>Bremsen</h3><p>Neue L3e-A1 brauchen nach Wahl des Herstellers ABS oder eine <b>kombinierte Bremsanlage</b> (CBS: eine Betätigung wirkt auf mindestens zwei Bremsen an verschiedenen Rädern) oder beides; neue L3e-A2 und L3e-A3 brauchen ABS. Enduro- und Trialmaschinen sind ausgenommen.</p><h3>Kettenantrieb</h3><p>Die Kette ist der <b>Sekundärantrieb</b>: Sie verbindet das Getriebe mit dem Hinterrad, das in der Schwinge ein- und ausfedert. Weil Ritzel und Schwingendrehpunkt üblicherweise nicht auf einer Achse liegen, ändert sich beim Federn der Abstand zwischen Ritzel und Kettenrad. Am größten ist er, wenn Ritzel, Schwingendrehpunkt und Hinterachse auf einer Linie liegen (<b>Strecklage</b>). Die Kette braucht deshalb <b>Durchhang</b> (Spiel im unbelasteten Trum, dem Leertrum). Zu straff belastet sie Kette, Ritzel, Kettenrad sowie die Lager in Getriebe und Hinterrad bis zum Kettenriss oder Bruch der Abtriebswelle; zu locker peitscht sie beim Beschleunigen, kann abspringen und das Hinterrad blockieren. Die Übersetzung ist i = z(Kettenrad) / z(Ritzel), weil an beiden Rädern dieselbe Zahl Glieder je Zeiteinheit einläuft.</p><h3>Reifen</h3><p>Mindestprofiltiefe nach § 4 Abs. 4 KDV: 1,6 mm am ganzen Umfang für Krafträder über 25 km/h, 1 mm für Motorfahrräder. Kraftradreifen dürfen nicht nachgeschnitten sein (§ 4 Abs. 6 KDV).</p><h3>Kurz gemerkt</h3><ul><li>Motorfahrrad: höchstens 45 km/h und 50 cm³; die Bauartgeschwindigkeit gehört zur Begriffsbestimmung.</li><li>L3e-A2 und L3e-A3 neu nur mit ABS, L3e-A1 mit ABS oder CBS.</li><li>Der Durchhang muss die Strecklage beim Einfedern abdecken.</li><li>Profil mindestens 1,6 mm (Motorfahrrad 1 mm), Nachschneiden verboten.</li></ul>",
+   "aufbau": "<h3>Rollenkette</h3><p>Glieder aus Innenlaschen mit Hülsen und Rollen und Außenlaschen mit Bolzen. Gedichtete Ketten (O- oder X-Ring) halten das Fett zwischen Bolzen und Hülse; nachgeschmiert werden die Rollen, die in die Zähne greifen (Tsubaki). Die Kennzahl nennt die <b>Teilung</b> (Bolzenabstand): 520, 525 und 530 haben 5/8 Zoll = 15,875 mm. Eine Kette hat immer eine gerade Anzahl Glieder, das Schlossglied mitgezählt. Reinigen nur mit O- und X-Ring-tauglichen Mitteln: kein Petroleum, kein Dampfstrahler, kein Benzin, keine Drahtbürste (D.I.D).</p><table class='tab'><thead><tr><th>Schloss (D.I.D)</th><th>Montage</th></tr></thead><tbody><tr><td>RJ, Clipschloss</td><td>Lasche lose, Federclip; geschlossenes, rundes Clipende zeigt in Laufrichtung</td></tr><tr><td>FJ, Clipschloss mit Presssitz</td><td>Lasche mit Werkzeug aufpressen, dann Clip</td></tr><tr><td>ZJ, Nietschloss</td><td>O-Ringe einlegen, Lasche aufpressen, Bolzenköpfe vernieten; Gelenk muss danach leicht beweglich sein, O-Ringe unbeschädigt</td></tr></tbody></table><p>Ein Schloss muss zum Kettenmodell passen; altes Nietschloss oder alte Außenlasche nie wiederverwenden (Regina).</p><h3>Durchhang und Verschleiß messen</h3><p>Messort, Messzustand und Sollwert gibt der <b>Fahrzeughersteller</b> vor. Beispiel KTM Freeride 350: Motorrad auf Hubständer, Kette am Ende des Gleitstücks hochdrücken, 36 bis 40 mm. Regina beschreibt die Messung in Strecklage, an drei Stellen. Beide Spanner auf dieselbe Markierung stellen, sonst steht das Hinterrad schräg. Verschleiß: Die Laschen längen sich nicht, das Spiel in den Gelenken summiert sich. Kette unter Zug setzen, Bolzenmitte bis Bolzenmitte über N Teilungen messen:</p><table class='tab'><thead><tr><th>Regina, Teilung 15,875 mm</th><th>Wert</th></tr></thead><tbody><tr><td>N (Teilungen)</td><td>16 (Neumaß 254,0 mm)</td></tr><tr><td>höchstens, ohne O-Ring</td><td>259,00 mm</td></tr><tr><td>höchstens, mit O-Ring</td><td>256,50 mm</td></tr></tbody></table><p>Das entspricht etwa den Grenzen von D.I.D: 1 % Längung bei gedichteten, 2 % bei ungedichteten Ketten.</p><h3>Speichenrad</h3><p>Die Felge hängt an vorgespannten Speichen zwischen Nabenflanschen. Beim <b>Zentrieren</b> zuerst den Seitenschlag, dann den Höhenschlag, dann die Mittigkeit der Nabe zur Felge, zuletzt die gleichmäßige Spannung (Klangprobe). Schlauchtyp-Felgen (z. B. WM, bei Speichenrädern üblich) brauchen einen Schlauch und ein <b>Felgenband</b> gegen die Nippel.</p><h3>Kurz gemerkt</h3><ul><li>Schlosstyp, Teilung und Kettenmodell müssen zusammenpassen.</li><li>Durchhang immer nach Fahrzeugvorgabe, an mehreren Stellen, beide Spanner gleich.</li><li>Längung über N Teilungen unter Zug messen, gegen Tabelle oder Prozentgrenze prüfen.</li><li>Zentrieren: Seitenschlag vor Höhenschlag.</li></ul>",
+   "fehler": "<p>Strategie: erst beobachten (Geräusch, Laufbild, Spuren), dann messen, dann gegen Herstellervorgabe oder Prüfkatalog bewerten.</p><dl><dt>Kette klickt, läuft ruckartig, lässt sich am Kettenrad weit abheben</dt><dd>Verschleiß. Abhebetest: höchstens ein Drittel der Zahnhöhe. Hakenförmige „Haifischzähne“ am Kettenrad. Längung messen. Befund: kompletter Satz (Kette, Ritzel, Kettenrad, Sicherungsbleche, Muttern), weil eine neue Kette auf eingelaufenen Rädern schneller verschleißt.</dd><dt>Seitliche Anlaufspuren an Ritzel und Kettenrad, Kette läuft schräg</dt><dd>Hinterachse sitzt schräg (Spanner ungleich) oder Bauteile verzogen. Markierungen links und rechts vergleichen, Flucht mit geradem Lineal am Kettenrad prüfen (Regina: Spalt zum Ritzel unter 1 mm).</dd><dt>Kette schlägt, peitscht beim Gasgeben</dt><dd>Zu viel Durchhang, oft zusammen mit Verschleiß; Resonanz verstärkt das Schlagen. Durchhang nach Vorgabe einstellen, Längung prüfen.</dd><dt>Speichen klingen unterschiedlich, Rad läuft unrund</dt><dd>Lockere Speiche erzeugt Unwucht, andere lockern sich bald; zu straffe reißt. Seiten- und Höhenschlag nur durch Spannen und Lösen korrigieren: Schlag nach rechts, dort Speichen zum rechten Flansch lösen und zum linken anziehen; hohe Stelle, dort anziehen und gegenüber lösen.</dd><dt>Bremsflüssigkeitsstand im Schauglas unter der Marke</dt><dd>Hinweis auf Undichtheit oder völlig abgenutzte Beläge. Erst Beläge messen und Anlage auf Dichtheit prüfen, nicht einfach auffüllen.</dd></dl><h3>Begutachtung (PBStV Anlage 6)</h3><table class='tab'><thead><tr><th>Position</th><th>Mangel</th></tr></thead><tbody><tr><td>1.2.2 Abbremsung, bezogen auf die zulässige Höchstmasse</td><td>L3e unter 50 % (beide Bremsanlagen) oder Hinterradbremse unter 25 %: SM; unter der Hälfte der Mindestwirkung: GV</td></tr><tr><td>1.1.13 Beläge</td><td>nahe Verschleißgrenze LM, übermäßig abgenutzt SM oder GV</td></tr><tr><td>5.2.2 Räder</td><td>Speichen offensichtlich locker oder fehlend: SM oder GV; starker Schlag: SM oder GV</td></tr><tr><td>5.2.3 Reifen</td><td>Profil zu gering: SM; unter 80 % des gesetzlichen Werts: GV</td></tr><tr><td>6.1.7 Kraftübertragung</td><td>offensichtlich unzulässige Veränderung am Antriebssystem: SM</td></tr></tbody></table><p>Die Abbremsung z = Summe der Bremskräfte / (m · g) erklärt das Thema fw-bremspruefung.</p><h3>Kurz gemerkt</h3><ul><li>Verschlissene Kette: ganzen Satz tauschen.</li><li>Schräger Lauf: Spannermarkierungen und Flucht prüfen.</li><li>Sinkender Bremsflüssigkeitsstand: Beläge und Dichtheit prüfen, nicht nur auffüllen.</li><li>Profil unter 80 % der Mindesttiefe ist Gefahr im Verzug.</li></ul>",
+   "faelle": [
+    {
+     "id": "ak-kr-1",
+     "titel": "Leichtmotorrad einstufen",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Beispielwerte: Ein Kunde bringt ein neues Leichtmotorrad: Hubraum 124 cm³, Leistung 11 kW, Leistungsgewicht laut Hersteller 0,08 kW/kg, Bauartgeschwindigkeit über 100 km/h. In welche Klasse nach Verordnung (EU) Nr. 168/2013 gehört es?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "L1e, weil der Hubraum unter 125 cm³ und die Leistung bei 11 kW liegt",
+       "warum": "L1e verlangt höchstens 50 cm³ und höchstens 45 km/h; beides ist hier überschritten."
+      },
+      {
+       "id": "b",
+       "text": "L3e-A1, weil Hubraum, Leistung und Leistungsgewicht darunter liegen"
+      },
+      {
+       "id": "c",
+       "text": "L3e-A2, weil die Leistung über 4 kW und das Tempo über 45 km/h liegt",
+       "warum": "Über 4 kW schließt nur L1e aus; die Grenzen von L3e-A1 (125 cm³, 11 kW, 0,1 kW/kg) sind eingehalten."
+      },
+      {
+       "id": "d",
+       "text": "L4e, weil es zweirädrig ist und mehr als 45 km/h erreichen kann",
+       "warum": "L4e ist das zweirädrige Kraftrad mit Beiwagen, nicht eine Geschwindigkeitsklasse."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Anhang I der Verordnung (EU) Nr. 168/2013: L3e-A1 hat höchstens 125 cm³, 11 kW und 0,1 kW/kg. Alle drei Werte sind eingehalten. L1e scheidet wegen Hubraum und Geschwindigkeit aus. Die Klasse bestimmt zum Beispiel, dass ein neues L3e-A1 ABS oder CBS braucht."
+    },
+    {
+     "id": "ak-kr-2",
+     "titel": "Was eine Kette länger macht",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt: „Die Kette ist doch aus hochfestem Stahl. Wieso wird sie mit der Zeit länger?“ Welche Erklärung stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Laschen dehnen sich unter der Zugkraft bleibend",
+       "warum": "Laut Ratgeber längen sich die hochfesten Laschen nicht; das Maß ändert sich in den Gelenken."
+      },
+      {
+       "id": "b",
+       "text": "In den Gelenken wächst das Spiel zwischen Bolzen und Hülsen"
+      },
+      {
+       "id": "c",
+       "text": "Die Rollen werden durch das Abrollen am Zahn dünner",
+       "warum": "Abgenutzte Rollen ändern nicht den Abstand der Bolzen, also nicht die Teilung."
+      },
+      {
+       "id": "d",
+       "text": "Die O-Ringe werden flach und schieben die Glieder auseinander",
+       "warum": "Die O-Ringe dichten nur das Fett ab; sie bestimmen nicht den Bolzenabstand."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Laschen längen sich nicht. Gelenkverschleiß vergrößert das Spiel zwischen Bolzen, Hülsen und Rollen, und dieses Spiel addiert sich über alle Glieder (alpha Technik). Deshalb misst man die Längung über viele Teilungen unter Zug."
+    },
+    {
+     "id": "ak-kr-3",
+     "titel": "Neuer Reifen auf Speichenrad",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Auf ein Enduro-Speichenrad mit Schlauchtyp-Felge soll ein Reifen „90/90-21 M/C 54S TT“ montiert werden. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ohne Schlauch montieren, weil der Reifen das Rad selbst abdichtet",
+       "warum": "TT heißt Schlauchtyp; Schlauchtyp-Felgen müssen laut Continental mit Schlauch verwendet werden."
+      },
+      {
+       "id": "b",
+       "text": "Alten Schlauch weiterverwenden, wenn er dicht ist",
+       "warum": "Continental verlangt, beim Reifenwechsel immer den Schlauch zu erneuern."
+      },
+      {
+       "id": "c",
+       "text": "Neuen passenden Schlauch, Felgenband prüfen oder erneuern"
+      },
+      {
+       "id": "d",
+       "text": "Felgenband entfernen, damit der Schlauch besser anliegt",
+       "warum": "Das Felgenband schützt den Schlauch vor den Speichennippeln und muss bleiben."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "TT (Tube Type) muss auf eine Schlauchtyp-Felge mit Schlauch der richtigen Größe. Beim Reifenwechsel wird der Schlauch immer erneuert, das Felgenband wird auf Beschädigung geprüft und bei Bedarf ersetzt, weil es den Schlauch vor den Nippeln schützt (Continental)."
+    },
+    {
+     "id": "ak-kr-4",
+     "titel": "Federclip am Kettenschloss",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Du verschließt eine Kette mit einem Clipschloss. Wie muss der Federclip sitzen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Offenes Ende in Laufrichtung, damit er sich anlegt",
+       "warum": "Das offene Ende vorn kann sich an Gleitschiene oder Zähnen einhaken und den Clip aufziehen."
+      },
+      {
+       "id": "b",
+       "text": "Geschlossenes, rundes Ende in Laufrichtung der Kette"
+      },
+      {
+       "id": "c",
+       "text": "Beliebig, solange er in beiden Nuten einrastet",
+       "warum": "Die Einbaulage ist nicht beliebig; falsch herum kann sich der Clip öffnen."
+      },
+      {
+       "id": "d",
+       "text": "Quer zur Kette, damit er nicht in Laufrichtung zeigt",
+       "warum": "Der Clip sitzt in den Nuten beider Bolzen und kann nicht quer montiert werden."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Das geschlossene, runde Ende zeigt in Fahrt- bzw. Laufrichtung. Sonst kann sich der Clip einhaken, öffnen und die Kette sich während der Fahrt lösen (alpha Technik)."
+    },
+    {
+     "id": "ak-kr-5",
+     "titel": "Längung in Prozent",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: An einer O-Ring-Kette der Größe 520 (Teilung 15,875 mm) misst du unter Zug über 16 Teilungen von Bolzenmitte zu Bolzenmitte 257,3 mm. Wie groß ist die Längung in Prozent des Neumaßes? Runde auf zwei Nachkommastellen.",
+     "einheit": "%",
+     "wert": 1.3,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 3.3,
+       "warum": "Das ist der Unterschied in Millimeter, nicht in Prozent."
+      },
+      {
+       "wert": 1.28,
+       "warum": "Du hast durch das gemessene Maß geteilt; Bezug ist das Neumaß 254,0 mm."
+      },
+      {
+       "wert": 101.3,
+       "warum": "Das ist das Verhältnis gemessen zu neu, nicht die Zunahme."
+      }
+     ],
+     "erklaerung": "Neumaß = 16 · 15,875 mm = 254,0 mm. Zunahme = 257,3 − 254,0 = 3,3 mm. Längung = 3,3 / 254,0 · 100 = 1,30 %. Für gedichtete Ketten nennen D.I.D und Tsubaki 1 % als Tauschgrenze; auch die Regina-Höchstlänge mit O-Ring von 256,50 mm ist überschritten. Die Kette ist mit Ritzel und Kettenrad zu tauschen."
+    },
+    {
+     "id": "ak-kr-6",
+     "titel": "Grenze für Gefahr im Verzug am Reifen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Bei der Begutachtung eines Motorrads (Bauartgeschwindigkeit über 25 km/h) misst du die Profiltiefe. Berechne als Beispiel die Grenze: Ab welcher Profiltiefe (darunter) ist der Reifenmangel nach PBStV Gefahr im Verzug? Runde auf zwei Nachkommastellen.",
+     "einheit": "mm",
+     "wert": 1.28,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 0.8,
+       "warum": "1 mm gilt nur für Motorfahrräder; ein Motorrad braucht 1,6 mm."
+      },
+      {
+       "wert": 0.32,
+       "warum": "Das sind 20 % von 1,6 mm; maßgeblich sind 80 % des gesetzlichen Werts."
+      },
+      {
+       "wert": 1.6,
+       "warum": "Unter 1,6 mm liegt bereits ein Mangel vor; GV beginnt erst unter 80 % davon."
+      }
+     ],
+     "erklaerung": "§ 4 Abs. 4 Z 1 KDV verlangt bei Krafträdern über 25 km/h (ausgenommen Motorfahrräder) mindestens 1,6 mm. PBStV Anlage 6 Pos. 5.2.3 stuft zu geringe Profiltiefe als SM ein, GV ab weniger als 80 % des gesetzlichen Werts: 0,8 · 1,6 mm = 1,28 mm."
+    },
+    {
+     "id": "ak-kr-7",
+     "titel": "Abbremsung am Prüfstand",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Motorrad der Klasse L3e hat laut Zulassungsschein eine zulässige Höchstmasse von 380 kg, Leergewicht 210 kg. Auf dem Rollenbremsprüfstand misst du vorne 1 150 N und hinten 650 N Bremskraft. Wie groß ist die Abbremsung beider Bremsanlagen in Prozent? Rechne mit g = 9,81 m/s² und runde auf eine Nachkommastelle.",
+     "einheit": "%",
+     "wert": 48.3,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 87.4,
+       "warum": "Du hast auf das Leergewicht bezogen; die PBStV bezieht die Abbremsung auf die zulässige Höchstmasse."
+      },
+      {
+       "wert": 30.9,
+       "warum": "Das ist nur das Vorderrad; gefragt ist die Summe beider Bremsanlagen."
+      },
+      {
+       "wert": 473.7,
+       "warum": "Ohne g erhältst du N je kg statt eines Anteils der Gewichtskraft."
+      }
+     ],
+     "erklaerung": "Summe der Bremskräfte = 1 150 + 650 = 1 800 N. Gewichtskraft = 380 kg · 9,81 m/s² = 3 727,8 N. z = 1 800 / 3 727,8 · 100 = 48,3 %. Die PBStV verlangt für L3e (beide Bremsanlagen) 50 %, das Ergebnis liegt darunter (Anlage 6 Pos. 1.2.2: SM). Die Hinterradbremse allein erreicht 650 / 3 727,8 = 17,4 % und liegt damit auch unter den 25 % für die Hinterradbremsanlage. Hinweis: Die Rechnung bezieht die gemessenen Kräfte wie Pos. 1.2.2 auf die zulässige Höchstmasse. Die Anmerkung, dass keine Hochrechnung oder Ballastierung nötig ist, nennt nur M1, N1, O1 und O2; für Krafträder gilt das Prüfverfahren der Begutachtungsstelle."
+    },
+    {
+     "id": "ak-kr-8",
+     "titel": "Klicken im Kettentrieb",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kunde: „Die Kette klickt und ruckelt beim Rollen.“ Durchhang ist nach Vorgabe eingestellt. Am hinteren Umfang des Kettenrads lässt sich die Kette etwa bis zur halben Zahnhöhe abheben, die Zähne sind hakenförmig verformt. Was ist der richtige Befund?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur Kette tauschen, die Kettenräder sind noch gut",
+       "warum": "Hakenförmige Zähne zeigen eingelaufene Räder; eine neue Kette verschleißt darauf schneller."
+      },
+      {
+       "id": "b",
+       "text": "Kette nachspannen, dann läuft sie wieder ruhig",
+       "warum": "Der Durchhang stimmt bereits; Nachspannen überspannt die Kette in der Strecklage."
+      },
+      {
+       "id": "c",
+       "text": "Kompletten Satz aus Kette, Ritzel und Kettenrad tauschen"
+      },
+      {
+       "id": "d",
+       "text": "Kettenrad wenden, damit die unverbrauchte Flanke trägt",
+       "warum": "Das behebt weder die gelängte Kette noch das Ritzel; der Satz ist am Ende."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut alpha Technik darf sich die Kette nur bis zu einem Drittel der Zahnhöhe abheben lassen; klickender, ruckartiger Lauf und „Haifischzähne“ zeigen, dass der komplette Satz samt Sicherungsblechen und Muttern zu tauschen ist. KTM: Neue Ketten nutzen sich auf eingelaufenen Rädern schneller ab."
+    },
+    {
+     "id": "ak-kr-9",
+     "titel": "Anlaufspuren an den Kettenrädern",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kettensatz ist nach kurzer Zeit verschlissen. Ritzel und Kettenrad zeigen auf einer Seite blanke Anlaufspuren. Die Markierung am linken Kettenspanner steht zwei Kerben weiter hinten als rechts. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zu wenig Schmierung, die Kette läuft trocken",
+       "warum": "Trockenlauf verschleißt rundum, erklärt aber keine einseitigen Spuren und ungleiche Spanner."
+      },
+      {
+       "id": "b",
+       "text": "Hinterrad steht schräg, die Kette läuft im Bogen"
+      },
+      {
+       "id": "c",
+       "text": "Falsche Teilung des Kettenrads",
+       "warum": "Eine falsche Teilung würde nicht zu einseitigen Anlaufspuren und ungleichen Markierungen passen."
+      },
+      {
+       "id": "d",
+       "text": "Zu großer Durchhang, die Kette schlägt seitlich",
+       "warum": "Durchhang lässt die Kette auf und ab schlagen; die Ursache passt nicht zu den ungleichen Spannern."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Stehen die Spanner ungleich, sitzt die Hinterachse schräg; die Kette läuft im Bogen und verschleißt extrem (alpha Technik). Abhilfe: beide Spanner auf dieselbe Markierung stellen (KTM) und die Flucht mit einem geraden Lineal am Kettenrad prüfen; Regina nennt als Grenze einen Spalt zum Ritzel unter 1 mm. Danach den Kettensatz ersetzen."
+    },
+    {
+     "id": "ak-kr-10",
+     "titel": "Rad schlägt nach rechts",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beim Zentrieren eines Speichenrads zeigt der Dorn an einer Stelle einen Seitenschlag nach rechts. Der Höhenschlag ist noch nicht bearbeitet. Was tust du an dieser Stelle?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Alle Speichen dort gleichmäßig anziehen",
+       "warum": "Gleichmäßiges Anziehen beider Seiten zieht die Felge zur Nabe (Höhe), nicht zur Seite."
+      },
+      {
+       "id": "b",
+       "text": "Speichen zum rechten Flansch lösen, zum linken anziehen"
+      },
+      {
+       "id": "c",
+       "text": "Speichen zum linken Flansch lösen, zum rechten anziehen",
+       "warum": "Das zieht die Felge noch weiter nach rechts."
+      },
+      {
+       "id": "d",
+       "text": "Die Felge mit dem Gummihammer zurückklopfen",
+       "warum": "Seitenschlag lässt sich nur durch Spannen und Lösen von Speichen korrigieren."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Speichen zum linken Flansch ziehen die Felge nach links. Deshalb werden im Bereich des Schlags die Speichen zum rechten Flansch gelöst und die zum linken gleichmäßig angezogen, um gleiche Beträge (MOTORRAD, Werkstattreportage). Man beginnt immer mit dem Seitenschlag."
+    },
+    {
+     "id": "ak-kr-11",
+     "titel": "Schauglas vorne zu niedrig",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beim Service steht die Bremsflüssigkeit im Schauglas des Vorderradbremsbehälters unter der Markierung. Außen sind keine nassen Stellen zu sehen. Was machst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Bis zur Markierung auffüllen, das ist normale Verdunstung",
+       "warum": "Ein sinkender Stand ist laut KTM ein Hinweis auf Undichtheit oder abgenutzte Beläge, nicht auf Verdunstung."
+      },
+      {
+       "id": "b",
+       "text": "Belagstärke messen und Anlage auf Dichtheit prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Bremse entlüften, weil Luft die Flüssigkeit verdrängt",
+       "warum": "Luft in der Anlage senkt den Stand im Behälter nicht; Entlüften klärt die Ursache nicht."
+      },
+      {
+       "id": "d",
+       "text": "Hauptbremszylinder tauschen, er leckt innen",
+       "warum": "Ein Tausch ohne Befund ist geraten; zuerst kommen Beläge und Dichtheit."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "KTM: Sinkt der Stand unter die Markierung, deutet das auf Undichtheit oder völlig abgenutzte Beläge hin. Mit dünneren Belägen rücken die Kolben nach und brauchen mehr Flüssigkeit im Sattel (siehe Thema fw-bremshydraulik). Also zuerst Belagstärke gegen die Herstellervorgabe messen und die Anlage auf Dichtheit prüfen, dann entscheiden."
+    },
+    {
+     "id": "ak-kr-12",
+     "titel": "Kettensatz mit Nietschloss tauschen",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ordne die Arbeitsschritte beim Tausch eines Kettensatzes mit offener Kette und Nietschloss (ohne Ausbau der Schwinge).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Motorrad sicher auf Montageständer, Hinterrad frei drehbar"
+      },
+      {
+       "id": "s2",
+       "text": "Ritzelmutter lösen (ohne Schlagschrauber), alte Kette mit Trennwerkzeug öffnen"
+      },
+      {
+       "id": "s3",
+       "text": "Ritzel und Kettenrad mit neuen Sicherungsblechen nach Herstellervorgabe montieren"
+      },
+      {
+       "id": "s4",
+       "text": "Neue Kette auflegen, Nietschloss mit O-Ringen einsetzen, Lasche aufpressen"
+      },
+      {
+       "id": "s5",
+       "text": "Bolzenköpfe vernieten, Gelenk und O-Ringe prüfen"
+      },
+      {
+       "id": "s6",
+       "text": "Durchhang und Flucht einstellen, Hinterachse festziehen"
+      },
+      {
+       "id": "s7",
+       "text": "Probefahrt, Durchhang erneut prüfen und korrigieren"
+      }
+     ],
+     "erklaerung": "Laut alpha Technik wird die Ritzelmutter vor dem Ausbau weiterer Teile gelöst, ohne Druckluftschrauber, und neue Sicherungsbleche werden verwendet. Das Nietschloss wird erst aufgepresst, dann vernietet; danach muss das Gelenk leicht beweglich sein und die O-Ringe unbeschädigt (Regina). Erst bei geschlossener Kette lässt sich der Durchhang einstellen. Nach der Probefahrt wird er erneut geprüft, weil er sich nach den ersten Belastungen vergrößert; Tsubaki empfiehlt eine weitere Kontrolle nach etwa 500 km."
+    },
+    {
+     "id": "ak-kr-13",
+     "titel": "Drei Durchhangwerte",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kollege findet drei Angaben: ein Zubehörratgeber nennt 20 bis 30 mm in der Mitte des Leertrums, der Kettenhersteller Regina 10 bis 15 mm in Strecklage, die Bedienungsanleitung des Motorrads 36 bis 40 mm am Ende des Kettengleitstücks auf dem Hubständer. Er will den Mittelwert nehmen. Wie beurteilst du das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Mittelwert ist richtig, damit ist man auf der sicheren Seite",
+       "warum": "Die Werte gelten für verschiedene Messorte und Federzustände; ein Mittelwert ist für keinen davon richtig."
+      },
+      {
+       "id": "b",
+       "text": "Den kleinsten Wert nehmen, eine straffe Kette springt nicht ab",
+       "warum": "Zu straff wird die Kette in der Strecklage überspannt und belastet Lager und Abtriebswelle."
+      },
+      {
+       "id": "c",
+       "text": "Fahrzeugvorgabe mit ihrem Messort und Messzustand verwenden"
+      },
+      {
+       "id": "d",
+       "text": "Den Wert des Kettenherstellers, weil er die Kette kennt",
+       "warum": "Der Kettenhersteller kennt die Schwingengeometrie nicht; Regina misst zudem in anderem Zustand."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Das Spiel hängt davon ab, wo und in welcher Federstellung gemessen wird: in Strecklage ist die Kette am straffsten, auf dem Hubständer hängt das Rad aus. Der Ratgeber nennt seinen Wert ausdrücklich nur als Standardwert; Tsubaki verweist auf die Anleitung des Motorrads. Maßgeblich ist deshalb die Vorgabe des Fahrzeugherstellers mit genau ihrem Messverfahren, gemessen an mehreren Stellen."
+    },
+    {
+     "id": "ak-kr-14",
+     "titel": "Geschlossene Kette aus Restteilen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei der Endkontrolle siehst du: Ein Mitarbeiter hat eine neue X-Ring-Kette mit dem Nietschloss der ausgebauten alten Kette verschlossen, weil die neue Schlosslasche verloren ging. Die Nietköpfe sind sauber gestaucht. Wie entscheidest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "In Ordnung, weil die Vernietung sauber und gleichmäßig aussieht",
+       "warum": "Regina verbietet die Wiederverwendung alter Nietschlösser und Laschen unabhängig vom Aussehen."
+      },
+      {
+       "id": "b",
+       "text": "In Ordnung, wenn Teilung und Breite der beiden Ketten übereinstimmen",
+       "warum": "Gleiche Teilung genügt nicht; Schlösser sind laut D.I.D modellspezifisch."
+      },
+      {
+       "id": "c",
+       "text": "Kunde über die Lage informieren und ihn selbst entscheiden lassen",
+       "warum": "Es geht um eine sicherheitsrelevante Montage; ein bekannter Fehler wird nicht ausgeliefert."
+      },
+      {
+       "id": "d",
+       "text": "Nicht freigeben: neues Schloss des Kettenmodells einbauen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Regina: Ein altes Nietschloss oder eine alte Außenlasche nie wiederverwenden. D.I.D: Kettenschlösser sind zwischen Modellen nicht austauschbar, es braucht das Schloss genau dieses Kettenmodells. Löst sich ein Schloss, kann die Kette reißen oder abfallen. Die Arbeit wird mit einem neuen, passenden Nietschloss wiederholt und danach Gelenk und O-Ringe geprüft."
+    },
+    {
+     "id": "ak-kr-15",
+     "titel": "Begutachtung mit zwei Befunden",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Bei der wiederkehrenden Begutachtung eines Motorrads (L3e) findest du am Hinterrad zwei offensichtlich lockere Speichen. Die Profiltiefe hinten beträgt an der tiefsten Stelle im mittleren Bereich 1,2 mm. Wie ist das Fahrzeug einzustufen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Gefahr im Verzug, weil das Profil unter 1,28 mm liegt"
+      },
+      {
+       "id": "b",
+       "text": "Leichter Mangel, Plakette mit Hinweis",
+       "warum": "Zu geringes Profil ist mindestens SM; lockere Speichen sind SM oder GV, nie LM."
+      },
+      {
+       "id": "c",
+       "text": "Schwerer Mangel, weil 1,2 mm über 1 mm liegt",
+       "warum": "1 mm gilt nur für Motorfahrräder; für Motorräder gelten 1,6 mm."
+      },
+      {
+       "id": "d",
+       "text": "Vorschriftsmangel, Reparatur in der nächsten Werkstatt",
+       "warum": "VM betrifft den nicht genehmigten Zustand; hier geht es um Verschleiß und Lockerung."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Für Motorräder gilt 1,6 mm (§ 4 Abs. 4 KDV). PBStV Anlage 6 Pos. 5.2.3: GV ab weniger als 80 % des gesetzlichen Werts, also unter 1,28 mm. Die lockeren Speichen sind nach Pos. 5.2.2 SM oder GV. Die Einstufung richtet sich nach dem schwersten Mangel: GV, keine Plakette."
+    },
+    {
+     "id": "ak-kr-16",
+     "titel": "Schneller mit anderem Ritzel",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Jugendlicher bittet dich, an seinem Moped (Motorfahrrad, L1e) ein größeres Ritzel zu montieren, „damit es endlich 60 fährt“. Er sagt, das sei keine Motoränderung. Wie antwortest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zulässig, weil nur ein Teil der Kraftübertragung geändert wird",
+       "warum": "Entscheidend ist die Wirkung: die Bauartgeschwindigkeit, die das Motorfahrrad definiert."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig mit schriftlicher Zustimmung der Eltern",
+       "warum": "Eine Zustimmung macht eine unzulässige Veränderung nicht zulässig."
+      },
+      {
+       "id": "c",
+       "text": "Ablehnen: höchstens 45 km/h gehört zur Einstufung"
+      },
+      {
+       "id": "d",
+       "text": "Zulässig, wenn ein Originalritzel des Herstellers verwendet wird",
+       "warum": "Auch ein Originalteil ändert nichts an der überschrittenen Bauartgeschwindigkeit."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Nach § 2 Abs. 1 Z 14 KFG ist ein Motorfahrrad ein Kraftrad mit einer Bauartgeschwindigkeit von höchstens 45 km/h; L1e hat dieselbe Grenze. Ein Umbau auf 60 km/h verlässt diese Einstufung. Die Verordnung (EU) Nr. 168/2013 verlangt für L-Fahrzeuge (außer L3e-A3 und L4e-A3) sogar Merkmale gegen unbefugte Eingriffe in den Antriebsstrang. Bei der Begutachtung wäre das eine offensichtlich unzulässige Veränderung am Antriebssystem (SM)."
+    },
+    {
+     "id": "ak-kr-17",
+     "titel": "Kürzere Übersetzung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Motorrad hat ein Ritzel mit 15 Zähnen und ein Kettenrad mit 45 Zähnen. Der Kunde lässt ein Ritzel mit 14 Zähnen montieren. Um wie viel Prozent sinkt die Fahrgeschwindigkeit bei gleicher Motordrehzahl im gleichen Gang? Runde auf eine Nachkommastelle.",
+     "einheit": "%",
+     "wert": 6.7,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 7.1,
+       "warum": "Das ist die Zunahme der Übersetzung; die Geschwindigkeit sinkt im Kehrwert."
+      },
+      {
+       "wert": 2.2,
+       "warum": "Du hast einen Zahn auf das Kettenrad bezogen; geändert wurde das Ritzel."
+      },
+      {
+       "wert": 93.3,
+       "warum": "Das ist die neue Geschwindigkeit in Prozent der alten, nicht die Abnahme."
+      }
+     ],
+     "erklaerung": "i alt = 45 / 15 = 3,000; i neu = 45 / 14 = 3,214. Die Raddrehzahl ist Ritzeldrehzahl / i, die Geschwindigkeit ändert sich also mit 3,000 / 3,214 = 0,9333. Abnahme = (1 − 0,9333) · 100 = 6,7 %. Ob die Kette mit der kleineren Zähnezahl noch im Verstellbereich der Spanner liegt, ist zu prüfen; Durchhang danach neu einstellen."
+    },
+    {
+     "id": "ak-kr-18",
+     "titel": "Markierung an der Reifenflanke",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Auf der Seitenwand eines neuen Motorradreifens sind ein Laufrichtungspfeil und ein roter Punkt. Wie montierst du richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Pfeil in Drehrichtung, roter Punkt zum Ventil"
+      },
+      {
+       "id": "b",
+       "text": "Pfeil in Drehrichtung, roter Punkt gegenüber dem Ventil",
+       "warum": "Der rote Punkt markiert die leichteste Stelle des Reifens und gehört zum Ventil, wo die Felge meist am schwersten ist."
+      },
+      {
+       "id": "c",
+       "text": "Pfeil am Vorderrad gegen die Drehrichtung, Punkt beliebig",
+       "warum": "Continental verlangt die Montage in der angegebenen Drehrichtung; der Punkt hat eine feste Lage."
+      },
+      {
+       "id": "d",
+       "text": "Pfeil beliebig, der Punkt zeigt die Drehrichtung",
+       "warum": "Der Punkt ist eine Gewichtsmarkierung, keine Laufrichtung."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Reifen mit Laufrichtungspfeil werden in der angegebenen Drehrichtung montiert, sonst leiden Abrieb- und Fahrverhalten. Der rote Punkt zeigt den leichtesten Punkt des Reifens und wird zum Ventil ausgerichtet; das spart Ausgleichsgewicht beim Auswuchten (Continental)."
+    },
+    {
+     "id": "ak-kr-19",
+     "titel": "Höhenschlag in der Lehrlingsarbeit",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Ein Lehrling soll an einem neu eingespeichten Rad einen Höhenschlag beheben. Die Felge steht zwischen zwei Speichen 2 mm zu weit außen (Radius zu groß). Er lockert genau dort die beiden Speichen um eine halbe Umdrehung. Wie beurteilst du die Arbeit?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Richtig, gelockerte Speichen lassen die Felge zurückfedern",
+       "warum": "Gelockerte Speichen ziehen weniger; die Felge geht dort eher noch weiter nach außen."
+      },
+      {
+       "id": "b",
+       "text": "Falsch, dort anziehen und gegenüber um gleich viel lösen"
+      },
+      {
+       "id": "c",
+       "text": "Falsch, zuerst muss die Nabe zur Felge mittig stehen",
+       "warum": "Man beginnt mit dem Seitenschlag; die Mittigkeit kommt danach. Der Fehler liegt in der Drehrichtung."
+      },
+      {
+       "id": "d",
+       "text": "Richtig, wenn danach die Klangprobe gleich ausfällt",
+       "warum": "Die Klangprobe prüft die Spannung, nicht ob der Höhenschlag in die richtige Richtung korrigiert wurde."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Speichen ziehen die Felge zur Nabe. Steht die Felge zu weit außen, werden die Speichen an dieser Stelle angezogen und die genau gegenüberliegenden um denselben Betrag gelöst, damit die Spannung im Rad gleich bleibt (MOTORRAD, Werkstattreportage). Seiten- und Höhenschlag lassen sich nur durch Spannen und Lösen korrigieren."
+    }
+   ],
+   "offen": [
+    {
+     "id": "ak-kr-o1",
+     "stufe": 2,
+     "frage": "Ein Kunde fragt, ob seine O-Ring-Kette noch gut ist. Beschreibe, wie du den Verschleiß prüfst und nach welchen Grenzen du entscheidest.",
+     "erwartung": [
+      "Die Laschen längen sich nicht, sondern das Spiel in den Gelenken zwischen Bolzen, Hülsen und Rollen summiert sich.",
+      "Die Kette wird unter Zug gesetzt und von Bolzenmitte zu Bolzenmitte über eine festgelegte Zahl von Teilungen gemessen, an mehreren Stellen.",
+      "Das Messergebnis wird mit der Vorgabe des Herstellers oder einer Tabelle verglichen, bei Regina für Teilung 15,875 mm über 16 Teilungen höchstens 256,50 mm mit O-Ring.",
+      "Als Prozentgrenze nennen D.I.D und Tsubaki 1 % Längung für gedichtete Ketten, D.I.D 2 % für ungedichtete.",
+      "Zusätzlich wird geprüft, ob sich die Kette am Kettenrad um mehr als ein Drittel der Zahnhöhe abheben lässt und ob Haifischzähne sichtbar sind.",
+      "Ist die Grenze überschritten, wird der ganze Satz aus Kette, Ritzel und Kettenrad getauscht."
+     ]
+    },
+    {
+     "id": "ak-kr-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde will aus Kostengründen nur die Kette tauschen lassen und Ritzel und Kettenrad behalten. Begründe deine Empfehlung so, dass er sie versteht.",
+     "erwartung": [
+      "Ritzel und Kettenrad laufen sich mit der alten Kette ein, ihre Zähne verformen sich und der Zahngrund wird oval.",
+      "Eine neue Kette verschleißt auf eingelaufenen Kettenrädern deutlich schneller, wie KTM und alpha Technik schreiben.",
+      "Deshalb empfehlen Fahrzeug- und Kettenhersteller, Kette, Ritzel und Kettenrad nur gemeinsam zu wechseln.",
+      "Eine verschlissene Kette kann bei zu großem Durchhang peitschen, abspringen und das Hinterrad blockieren.",
+      "Die Ersparnis ist kurzfristig, weil die neue Kette auf den alten Rädern schneller verschleißt und der Wechsel früher wieder fällig wird."
+     ]
+    },
+    {
+     "id": "ak-kr-o3",
+     "stufe": 2,
+     "frage": "Beschreibe, wie du ein neu eingespeichtes Motorrad-Speichenrad zentrierst und wie du am Ende die Speichenspannung prüfst.",
+     "erwartung": [
+      "Vor dem Einspeichen werden Speichengewinde und Speichenlöcher der Felge geschmiert, damit das Gefühl für die Spannung beim Anziehen stimmt.",
+      "Man beginnt mit dem Seitenschlag: Schlägt die Felge nach rechts, werden dort die Speichen zum rechten Flansch gelöst und die zum linken angezogen.",
+      "Beim Höhenschlag werden an der hohen Stelle die Speichen angezogen und die gegenüberliegenden um denselben Betrag gelöst.",
+      "Danach wird die Mittigkeit der Nabe zur Felge geprüft und zwischendurch immer wieder der Höhenschlag kontrolliert.",
+      "Die Spannung wird mit der Klangprobe geprüft: Gleich lange und gleich dicke Speichen müssen gleich klingen.",
+      "Lockere Speichen machen das Rad unwuchtig und lockern weitere, zu straffe können durch Überlastung reißen."
+     ]
+    },
+    {
+     "id": "ak-kr-o4",
+     "stufe": 3,
+     "frage": "Du führst bei einem Motorrad der Klasse L3e die wiederkehrende Begutachtung durch. Erkläre, wie du Bremswirkung, Räder und Reifen nach der PBStV beurteilst.",
+     "erwartung": [
+      "Die Abbremsung ist die Summe der Bremskräfte geteilt durch die Gewichtskraft aus der zulässigen Höchstmasse.",
+      "Für L3e verlangt die PBStV mit beiden Bremsanlagen 50 % und mit der Hinterradbremsanlage 25 %, darunter liegt ein schwerer Mangel vor.",
+      "Liegt die Wirkung unter der Hälfte der Mindestwirkung, ist das Gefahr im Verzug.",
+      "Offensichtlich lockere oder fehlende Speichen sowie ein starker Schlag der Felge sind schwere Mängel oder Gefahr im Verzug.",
+      "Die Profiltiefe muss bei Motorrädern 1,6 mm betragen; unter 80 % davon, also unter 1,28 mm, ist es Gefahr im Verzug.",
+      "Bei mehreren Mängeln richtet sich die Einstufung nach dem schwersten Mangel."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Teilung",
+     "kurz": "Abstand von Bolzenmitte zu Bolzenmitte einer Kette, bei 520, 525 und 530 sind es 5/8 Zoll = 15,875 mm."
+    },
+    {
+     "wort": "Kettenlängung",
+     "kurz": "Zunahme der Kettenlänge durch Spiel in den Gelenken, gemessen in Prozent des Neumaßes über mehrere Teilungen."
+    },
+    {
+     "wort": "Durchhang",
+     "kurz": "Spiel der Kette im unbelasteten Trum, das beim Einfedern bis zur Strecklage verbraucht wird."
+    },
+    {
+     "wort": "Strecklage",
+     "kurz": "Federstellung, in der Ritzelmitte, Schwingendrehpunkt und Hinterachse auf einer Linie liegen und die Kette am straffsten ist."
+    },
+    {
+     "wort": "Nietschloss",
+     "kurz": "Kettenschloss, dessen Lasche aufgepresst und dessen Bolzenköpfe vernietet werden; nie wiederverwenden."
+    },
+    {
+     "wort": "Clipschloss",
+     "kurz": "Kettenschloss mit Federclip; das geschlossene, runde Ende zeigt in Laufrichtung der Kette."
+    },
+    {
+     "wort": "Seitenschlag",
+     "kurz": "Seitliches Taumeln der Felge beim Drehen; wird durch Lösen und Anziehen der Speichen zu den beiden Flanschen korrigiert."
+    },
+    {
+     "wort": "Höhenschlag",
+     "kurz": "Schwankung des Felgenradius beim Drehen; an der hohen Stelle Speichen anziehen, gegenüber lösen."
+    },
+    {
+     "wort": "Felgenband",
+     "kurz": "Band in der Schlauchtyp-Felge, das den Schlauch vor den Speichennippeln schützt."
+    },
+    {
+     "wort": "Kombinierte Bremsanlage (CBS)",
+     "kurz": "Betriebsbremse, bei der eine Betätigung mindestens zwei Bremsen an verschiedenen Rädern aktiviert."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Neumaß über N Teilungen",
+     "formel": "L_neu = N · p",
+     "einheiten": "N Anzahl Teilungen (ohne Einheit), p Teilung in mm, L_neu in mm",
+     "beispiel": "Rechenbeispiel: 16 · 15,875 mm = 254,0 mm."
+    },
+    {
+     "name": "Kettenlängung",
+     "formel": "Längung = (L_gemessen − L_neu) / L_neu · 100",
+     "einheiten": "Längen in mm, Ergebnis in %",
+     "beispiel": "Rechenbeispiel: (256,5 mm − 254,0 mm) / 254,0 mm · 100 = 0,98 %."
+    },
+    {
+     "name": "Übersetzung Kettentrieb",
+     "formel": "i = z_Kettenrad / z_Ritzel = n_Ritzel / n_Hinterrad",
+     "einheiten": "Zähnezahlen und Drehzahlen; i hat keine Einheit",
+     "beispiel": "Rechenbeispiel: 45 / 15 = 3,0; bei 3 000 1/min am Ritzel dreht das Hinterrad mit 1 000 1/min."
+    },
+    {
+     "name": "Abbremsung",
+     "formel": "z = ΣF_B / (m · g) · 100",
+     "einheiten": "ΣF_B Summe der Bremskräfte in N, m zulässige Höchstmasse in kg, g = 9,81 m/s², z in %",
+     "beispiel": "Rechenbeispiel: 1 800 N / (380 kg · 9,81 m/s²) · 100 = 48,3 %."
+    }
+   ]
+  }
+ ]
+}

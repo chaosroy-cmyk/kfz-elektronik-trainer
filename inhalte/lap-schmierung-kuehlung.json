@@ -1,0 +1,1726 @@
+{
+ "bereich": "motor",
+ "quellen": {
+  "mt-sk-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, Anlage 2 (Lernergebnisse auf LAP-Niveau, Modul 1 Teil A und Modul 2 Teil A), Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+  "mt-sk-liqui-oel": "Liqui Moly, Technische Information „Aufgaben des Motoröls“, selbst gelesen am 07.12.2026 : https://www.liqui-moly.com/fileadmin/user_upload/Downloads/Technische_Informationen/Oel/51344_Motoroele_Aufgaben_view.pdf",
+  "mt-sk-ks-filter": "MS Motorservice (Kolbenschmidt), Technische Filterbroschüre, Kapitel 11 Ölfilter (Anordnung, Bypass-Ventil, Rücklaufsperre, Montagehinweise), selbst gelesen am 07.12.2026 : https://www.ms-motorservice.com/MediaAssets/technische-filterbroschuere_3035934.pdf",
+  "mt-sk-ks-oel": "MS Motorservice (Kolbenschmidt), Broschüre „Ölverbrauch und Ölverlust“, Kapitel 1 und 2, selbst gelesen am 07.12.2026 : https://www.ms-motorservice.com/MediaAssets/oelverbrauch-und-oelverlust_51733.pdf",
+  "mt-sk-pierburg": "MS Motorservice (Pierburg), Flyer „Pumpenkompetenz – Öl-, Wasser- und Vakuumpumpen aus einer Hand“, selbst gelesen am 07.12.2026 : https://www.ms-motorservice.com/MediaAssets/1723347_pg_fl_1913-01_web.pdf",
+  "mt-sk-patent": "Deutsches Patentamt, Offenlegungsschrift DE 41 02 588 A1 „Trockensumpf-Schmiersystem“ (Beschreibung des Stands der Technik), Volltext bei Google Patents : https://patents.google.com/patent/DE4102588A1/de",
+  "mt-sk-adac-oel": "ADAC e.V., Test und Technik, Merkblatt „Motoröl – Klassifikationen und Spezifikationen“ (aktualisiert 02/2026) mit Tabelle der SAE-Viskositätsklassen nach SAE J300 und Übersicht der ACEA-Klassen (Sekundärquelle zu SAE J300 und ACEA) : https://assets.adac.de/image/upload/v1738767728/ADAC-eV/KOR/Text/PDF/31608_fktpt2.pdf",
+  "mt-sk-acea": "ACEA (European Automobile Manufacturers Association), ACEA Oil Sequences – General requirements, Ausgabe Dezember 2026 : https://www.acea.auto/files/2027-ACEA_Oil_Sequences-General_requirements.pdf",
+  "mt-sk-hella-oeldruck": "HELLA Tech World, Technische Information „Öldruckschalter“ : https://www.hella.com/techworld/de/ti/pdf/oeldruckschalter/oeldruckschalter.pdf",
+  "mt-sk-oeldrucktester": "Stahlmaxx (Werkzeuganbieter), Anwendungshinweis Universal-Öldrucktester 0–10 bar, Art.-Nr. 117914 (Angabe eines Prüfgeräteanbieters) : https://www.xxl-automotive.de/media/pdf_anleitung/117914.pdf",
+  "mt-sk-oeldruck-erw": "Stahlmaxx (Werkzeuganbieter), Anwendungshinweis Erweiterungs-Set für Öldruckprüfer zur Prüfung mit angeschlossenem Öldruckschalter, Art.-Nr. 123376 (Angabe eines Prüfgeräteanbieters) : https://www.xxl-automotive.de/media/pdf_anleitung/123376.pdf",
+  "mt-sk-behr": "Behr Hella Service, Technikbroschüre „Motorkühlung und Fahrzeugklimatisierung – Land- und Baumaschinen“ (Stand 01.15), Kapitel Kühlsysteme sowie Diagnose, Wartung und Reparatur (S. 46–71), selbst gelesen am 07.12.2026 : https://www.hella.com/press/assets/media_global/Technikbroschure_fur_Land_und_Baumaschinen_von_Behr_Hella_Service.pdf",
+  "mt-sk-mahle-thermostat": "MAHLE Aftermarket, Broschüre „Thermomanagement Regeleinheiten“ (03/2017): Thermostat, Kennfeldthermostat, Ausfallursachen : https://mpulse.mahle.com/assets/Artikelbilder/Thermostate/thermostat_broschuere_2017_de.pdf",
+  "mt-sk-mahle-schaden": "MAHLE Aftermarket, Schadensbroschüre „Thermomanagement – Schadensbilder, Ursachen, Abhilfe und Vermeidung“ (Stand 09.2025), Kapitel 1 Kühlsystem : https://www.mahle-aftermarket.com/media/homepage/facelift/media-center/workshop/damage-brochure/update-2026/de_mah-schadensbroschuere-thermomanagement_web_doppelseiten.pdf",
+  "mt-sk-adac-kuehl": "ADAC, Ratgeber „Kühlerfrostschutz: Das braucht der Motor im Winter“, abgerufen am 07.12.2026 : https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/kuehlerfrostschutz/",
+  "mt-sk-liqui-kuehl": "Liqui Moly, Tipps und Themen „Aufgaben des Kühlerfrostschutzes“, abgerufen am 07.12.2026 : https://www.liqui-moly.com/de/at/produkte/tipps-und-themen/aufgaben-des-kuehlerfrostschutzes.html",
+  "mt-sk-btu": "Brandenburgische Technische Universität Cottbus-Senftenberg, Physikalisches Praktikum, Versuchsanleitung W03 „Spezifische Wärmekapazität“ (2019) : https://www-docs.b-tu.de/ag-experimentalphysik/public/versuchsanleitungen/W03-Spezifische-Waermekapazitaet.pdf"
+ },
+ "werte": [
+  {
+   "key": "mt-sk-anlage2",
+   "t": "Prüfungsordnung, Anlage 2: Kenntnisse über Betriebs- und Hilfsstoffe",
+   "v": null,
+   "u": null,
+   "text": "Betriebsstoffe (Kraftstoffe) und Hilfsstoffe wie Schmieröle, Schmierstoffe, Gefrierschutzmittel, Kältemittel, Bremsflüssigkeit kennen; Betriebsmittel prüfen, beurteilen, anwenden und austauschen",
+   "s": "belegt",
+   "q": "mt-sk-mpo",
+   "zitat": "Betriebsstoffe (Kraftstoffe) und Hilfsstoffe",
+   "n": "Anlage 2 nennt die Stoffe als Beispiele (z. B.) bei den Kenntnissen und bei den Fertigkeiten."
+  },
+  {
+   "key": "mt-sk-oel-schmieren",
+   "t": "Wichtigste Aufgabe des Motoröls",
+   "v": null,
+   "u": null,
+   "text": "Schmieren: geschlossener Schmierfilm verhindert Metall-Metall-Kontakt",
+   "s": "belegt",
+   "q": "mt-sk-liqui-oel",
+   "zitat": "Das Schmieren der mechanischen Motorkomponenten ist die wichtigste Aufgabe des Motoröls."
+  },
+  {
+   "key": "mt-sk-oel-kuehlen",
+   "t": "Motoröl kühlt",
+   "v": null,
+   "u": null,
+   "text": "Wärmeabfuhr im Motor",
+   "s": "belegt",
+   "q": "mt-sk-liqui-oel",
+   "zitat": "Motoröl trägt zur Kühlung der Motorkomponenten bei."
+  },
+  {
+   "key": "mt-sk-oel-reinigen",
+   "t": "Motoröl reinigt",
+   "v": null,
+   "u": null,
+   "text": "Rückstände, Abrieb und Ablagerungen werden zum Ölfilter getragen",
+   "s": "belegt",
+   "q": "mt-sk-liqui-oel",
+   "zitat": "Verbrennungsrückstände, metallischer Abrieb und Ablagerungen werden vom Öl aufgenommen und zum Ölfilter transportiert."
+  },
+  {
+   "key": "mt-sk-oel-abdichten",
+   "t": "Motoröl dichtet ab",
+   "v": null,
+   "u": null,
+   "text": "unterstützt die Abdichtung der Kolbenringe zum Brennraum",
+   "s": "belegt",
+   "q": "mt-sk-liqui-oel",
+   "zitat": "Motoröl unterstützt das Abdichten der Kolbenringe zum Brennraum"
+  },
+  {
+   "key": "mt-sk-oel-korrosion",
+   "t": "Motoröl schützt vor Korrosion",
+   "v": null,
+   "u": null,
+   "text": "Schutzfilm über den Metalloberflächen",
+   "s": "belegt",
+   "q": "mt-sk-liqui-oel",
+   "zitat": "Motoröl bildet einen Schutzfilm über den Metalloberflächen."
+  },
+  {
+   "key": "mt-sk-oel-sekunden",
+   "t": "Motor ohne Öl",
+   "v": null,
+   "u": null,
+   "text": "ohne Öl innerhalb von Sekunden schwerer Schaden",
+   "s": "belegt",
+   "q": "mt-sk-liqui-oel",
+   "zitat": "Ohne das Öl würde der Motor innerhalb von Sekunden schweren Schaden nehmen."
+  },
+  {
+   "key": "mt-sk-oel-falsch",
+   "t": "Folgen eines falschen Öls (Liqui Moly)",
+   "v": null,
+   "u": null,
+   "text": "kein korrekter Öldruck, Motorschäden; außerdem Garantieverlust und Zerstörung von Partikelfilter und Katalysator",
+   "s": "belegt",
+   "q": "mt-sk-liqui-oel",
+   "zitat": "Bei Verwendung des falschen Öls mit der falschen Viskosität kann sich nicht der korrekte Öldruck aufbauen, was zu Motorschäden führt.",
+   "n": "Im selben Text: „Zerstörung des Partikelfilters und Katalysators“."
+  },
+  {
+   "key": "mt-sk-oel-alterung",
+   "t": "Warum Öl gewechselt wird",
+   "v": null,
+   "u": null,
+   "text": "Öl verbraucht und verunreinigt sich: Verdünnung mit Kraftstoff oder Kondenswasser, Alterung, Abrieb",
+   "s": "belegt",
+   "q": "mt-sk-liqui-oel",
+   "zitat": "durch Verdünnung mit Kraftstoff oder Kondenswasser, natürliche Ölalterung und mechanischen Abrieb"
+  },
+  {
+   "key": "mt-sk-kreislauf",
+   "t": "Versorgung der Schmierstellen über den Hauptölkanal",
+   "v": null,
+   "u": null,
+   "text": "Gleitlager, über die Kurbelwelle Pleuellager und Kolben; außerdem Zylinderkopf (Nockenwelle, Ventilbetätigung) und bei aufgeladenen Motoren der Turbolader",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Über den Hauptölkanal werden die Gleitlager, über die Kurbelwelle die Pleuellager und Kolben mit Öl versorgt."
+  },
+  {
+   "key": "mt-sk-hauptstrom",
+   "t": "Hauptstromölfilter",
+   "v": null,
+   "u": null,
+   "text": "gesamter Ölstrom geht durch das Filterelement; Bypass-Ventil nötig; Anordnung hinter dem Druckregulierventil",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Hauptstromölfilter müssen ein Bypass-Ventil haben und sollen im Ölkreislauf grundsätzlich hinter dem Druckregulierventil angeordnet werden."
+  },
+  {
+   "key": "mt-sk-bypass-zweck",
+   "t": "Umgehungsventil (Bypass): Zweck",
+   "v": null,
+   "u": null,
+   "text": "öffnet bei erhöhtem Öldruck den direkten Durchgang: lieber ungefiltertes Öl als keine Ölversorgung",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Hierbei wird zwar ungefiltertes Öl dem Kreislauf zugeführt, dies ist jedoch besser, als die Schmierölversorgung ganz zu unterbrechen."
+  },
+  {
+   "key": "mt-sk-bypass-wann",
+   "t": "Umgehungsventil: wann es öffnet",
+   "v": null,
+   "u": null,
+   "text": "in der Kaltlaufphase (zähflüssiges Öl) oder bei sehr verschmutztem Filter",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Eine Überschreitung des eingestellten Wertes kann während der Kaltlaufphase des Motors auftreten (zähflüssiges Öl) oder wenn der Filter sehr verschmutzt ist"
+  },
+  {
+   "key": "mt-sk-bypass-druck",
+   "t": "Umgehungsventil: Öffnungsdruck (Angabe Kolbenschmidt)",
+   "v": null,
+   "u": null,
+   "text": "je nach Anwendung ca. 1 bis 2 bar",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "In der Praxis liegt der Einstellwert des Öffnungsdruckes je nach Anwendung bei ca. 1-2 bar.",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-ruecklaufsperre",
+   "t": "Rücklaufsperre im Ölfilter",
+   "v": null,
+   "u": null,
+   "text": "verhindert das Leerlaufen des Ölfilters bei Motorstillstand",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Sie verhindert, dass der Ölfilter während des Motorstillstandes leerläuft."
+  },
+  {
+   "key": "mt-sk-druckregel",
+   "t": "Druckregelventil",
+   "v": null,
+   "u": null,
+   "text": "hält den Druck im Schmiersystem auf einem bestimmten Wert; meist in der Ölpumpe integriert",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Das Druckregelventil hat die Aufgabe, den Druck im Schmiersystem auf einem bestimmten Wert zu halten.",
+   "n": "Im selben Abschnitt: „Die Fehlerquelle ist häufig das Druckregelventil, das meist in der Ölpumpe integriert ist.“"
+  },
+  {
+   "key": "mt-sk-filter-deformiert",
+   "t": "Eingeknickter oder aufgeblähter Ölfilter",
+   "v": null,
+   "u": null,
+   "text": "Zeichen für Überdruck im Ölkreislauf, häufig durch ein klemmendes Druckregelventil; selten ein Filtermangel",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Der deformierte Filter ist vielmehr Symptom für Probleme im Ölkreislauf."
+  },
+  {
+   "key": "mt-sk-pumpe-umlauf",
+   "t": "Ölumlauf (Angabe Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "gesamtes Ölvolumen 4- bis 6-mal pro Minute durch den Motor",
+   "s": "belegt",
+   "q": "mt-sk-pierburg",
+   "zitat": "muss das gesamte Ölvolumen 4 bis 6 mal pro Minute durch den Motor gepumpt werden.",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-pumpe-variabel",
+   "t": "Variable Ölpumpe",
+   "v": null,
+   "u": null,
+   "text": "Förderleistung wird an Temperatur, Drehzahl und Lastzustand angepasst",
+   "s": "belegt",
+   "q": "mt-sk-pierburg",
+   "zitat": "Die Förderleistung der variablen Ölpumpen kann – abhängig von Temperatur, Drehzahl und Lastzustand des Motors – flexibel an den benötigten Ölvolumenstrom angepasst werden."
+  },
+  {
+   "key": "mt-sk-oelkuehler",
+   "t": "Kühlmittelgekühlter Ölkühler",
+   "v": null,
+   "u": null,
+   "text": "wärmt das kalte Öl an und kühlt das heiße Öl",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Bei kaltem Motor erwärmt sich das Kühlmittel schneller als das Öl und führt somit dem Öl Wärme zu."
+  },
+  {
+   "key": "mt-sk-trockensumpf",
+   "t": "Trockensumpfschmierung: Prinzip",
+   "v": null,
+   "u": null,
+   "text": "eine Pumpe fördert das ablaufende Öl aus der flachen Ölwanne in einen eigenen Ölbehälter; aus diesem saugt die Hauptpumpe",
+   "s": "belegt",
+   "q": "mt-sk-patent",
+   "zitat": "In das Kurbelgehäuse 2 zur Ölwanne 1 ablaufendes Öl wird in den Trockensumpf T geleitet und von dort über die Ölpumpe P in den Ölbehälter 14 gefördert."
+  },
+  {
+   "key": "mt-sk-trockensumpf-vorteil",
+   "t": "Trockensumpfschmierung: Vorteil",
+   "v": null,
+   "u": null,
+   "text": "flache Ölwanne, niedrige Motorbauhöhe, sichere Schmierung bei Schräglage und hoher Querbeschleunigung",
+   "s": "belegt",
+   "q": "mt-sk-patent",
+   "zitat": "hohe Querbeschleunigungen, niedrigen und hohen Temperaturen eine zuverlässige Schmierung garantieren."
+  },
+  {
+   "key": "mt-sk-viskositaet",
+   "t": "Viskosität",
+   "v": null,
+   "u": null,
+   "text": "Maß für die innere Reibung einer Flüssigkeit",
+   "s": "belegt",
+   "q": "mt-sk-adac-oel",
+   "zitat": "Die „Viskosität“ ist das Maß für die innere Reibung einer Flüssigkeit."
+  },
+  {
+   "key": "mt-sk-sae-w",
+   "t": "SAE: Zahl vor dem W",
+   "v": null,
+   "u": null,
+   "text": "Fließeigenschaften bei Kälte; je kleiner, desto besser fließt das Öl kalt",
+   "s": "sekundaer",
+   "q": "mt-sk-adac-oel",
+   "zitat": "Die Zahl vor dem „W“ beschreibt die Fließeigenschaften des Motoröls bei Kälte."
+  },
+  {
+   "key": "mt-sk-sae-100",
+   "t": "SAE: Zahl nach dem W",
+   "v": 100,
+   "u": "°C",
+   "text": "Bezugstemperatur der zweiten Zahl",
+   "s": "sekundaer",
+   "q": "mt-sk-adac-oel",
+   "zitat": "Die Zahl nach „W“ beschreibt die Viskosität bei 100 °C."
+  },
+  {
+   "key": "mt-sk-sae-0w",
+   "t": "SAE J300, Klasse 0W: Tieftemperatur-Viskosität höchstens",
+   "v": 6200,
+   "u": "mPa·s",
+   "text": "bei −35 °C (1 cP = 1 mPa·s)",
+   "s": "sekundaer",
+   "q": "mt-sk-adac-oel",
+   "zitat": "0W 6.200 bei -35 °C 60.000 bei -40 °C 3,8",
+   "n": "Tabelle im ADAC-Merkblatt; Primärnorm SAE J300 nicht frei zugänglich."
+  },
+  {
+   "key": "mt-sk-sae-5w",
+   "t": "SAE J300, Klasse 5W: Tieftemperatur-Viskosität höchstens",
+   "v": 6600,
+   "u": "mPa·s",
+   "text": "bei −30 °C",
+   "s": "sekundaer",
+   "q": "mt-sk-adac-oel",
+   "zitat": "5W 6.600 bei -30 °C 60.000 bei -35 °C 3,8"
+  },
+  {
+   "key": "mt-sk-sae-30",
+   "t": "SAE J300, Klasse 30: kinematische Viskosität bei 100 °C",
+   "v": null,
+   "u": null,
+   "text": "9,3 bis unter 12,5 mm²/s (1 cSt = 1 mm²/s)",
+   "s": "sekundaer",
+   "q": "mt-sk-adac-oel",
+   "zitat": "30 - - 9,3 < 12,5"
+  },
+  {
+   "key": "mt-sk-sae-40",
+   "t": "SAE J300, Klasse 40: kinematische Viskosität bei 100 °C",
+   "v": null,
+   "u": null,
+   "text": "12,5 bis unter 16,3 mm²/s",
+   "s": "sekundaer",
+   "q": "mt-sk-adac-oel",
+   "zitat": "40 - - 12,5 < 16,3"
+  },
+  {
+   "key": "mt-sk-mehrbereich",
+   "t": "Mehrbereichsöl",
+   "v": null,
+   "u": null,
+   "text": "zwei Zahlen (z. B. SAE 10W-40); Viskositätsverbesserer erhalten die Schmierfähigkeit bei tiefen und hohen Temperaturen",
+   "s": "sekundaer",
+   "q": "mt-sk-adac-oel",
+   "zitat": "Bei den heute üblichen Mehrbereichsölen werden zwei Zahlen angegeben"
+  },
+  {
+   "key": "mt-sk-acea-klassen",
+   "t": "ACEA-Klassen (Buchstaben)",
+   "v": null,
+   "u": null,
+   "text": "A = Pkw-Ottomotoren, B = Dieselmotoren in Pkw, Vans und Kleintransportern, C = Pkw-Otto- und -Dieselmotoren mit neuen Abgasnachbehandlungssystemen, E/F = Lkw-Dieselmotoren",
+   "s": "sekundaer",
+   "q": "mt-sk-adac-oel",
+   "zitat": "C = Pkw-Otto und -Dieselmotoren mit neuen Abgasnachbehandlungssystemen"
+  },
+  {
+   "key": "mt-sk-acea-hersteller",
+   "t": "ACEA: Anwendung legt der Motorhersteller fest",
+   "v": null,
+   "u": null,
+   "text": "Welche Kategorie für einen Motor gilt, liegt in der Verantwortung des jeweiligen Motorherstellers",
+   "s": "belegt",
+   "q": "mt-sk-acea",
+   "zitat": "Specific applications of each category are the responsibility of the individual motor manufacturer for their own vehicles and engines."
+  },
+  {
+   "key": "mt-sk-freigabe",
+   "t": "Ölauswahl nach Herstellerfreigabe",
+   "v": null,
+   "u": null,
+   "text": "Freigaben bzw. Empfehlungen des Fahrzeugherstellers einhalten; manche Hersteller stellen zusätzlich eigene Anforderungen (firmenspezifische Normen)",
+   "s": "belegt",
+   "q": "mt-sk-adac-oel",
+   "zitat": "sollte man sich daher grundsätzlich an die Freigaben bzw. Empfehlungen der Fahrzeughersteller halten.",
+   "n": "Im selben Merkblatt: „stellen zusätzlich herstellerspezifische Anforderungen“."
+  },
+  {
+   "key": "mt-sk-schalter",
+   "t": "Öldruckschalter: Ruhezustand",
+   "v": null,
+   "u": null,
+   "text": "im Ruhezustand geschlossen; öffnet bei Öldruck, die Kontrollleuchte erlischt",
+   "s": "belegt",
+   "q": "mt-sk-hella-oeldruck",
+   "zitat": "Der Öldruckschalter ist im Ruhezustand geschlossen."
+  },
+  {
+   "key": "mt-sk-schalter-ausfall",
+   "t": "Öldruckschalter: Auswirkung bei Ausfall",
+   "v": null,
+   "u": null,
+   "text": "Kontrollleuchte leuchtet ständig oder überhaupt nicht",
+   "s": "belegt",
+   "q": "mt-sk-hella-oeldruck",
+   "zitat": "Kontrollleuchte leuchtet ständig oder überhaupt nicht"
+  },
+  {
+   "key": "mt-sk-druck-messen",
+   "t": "Öldruck messen (Anwendungshinweis Prüfgeräteanbieter)",
+   "v": null,
+   "u": null,
+   "text": "Manometer über Adapter am Anschluss des Öldruckschalters bzw. -sensors anschließen und Öldruck ablesen",
+   "s": "sekundaer",
+   "q": "mt-sk-oeldrucktester",
+   "zitat": "Öldrucksensor aus dem Motorblock herausschrauben um den passenden Adapter zu lokalisieren und in die Öffnung einzuschrauben."
+  },
+  {
+   "key": "mt-sk-druck-temp",
+   "t": "Öldruck-Sollwerte und Prüfbedingungen (Drehzahl, Öltemperatur)",
+   "v": null,
+   "u": null,
+   "text": "nach Herstellervorgabe",
+   "s": "herstellerabhaengig",
+   "q": "mt-sk-oeldrucktester",
+   "zitat": "Beachten Sie stets die Motoröltemperatur sowie Herstellerangaben!"
+  },
+  {
+   "key": "mt-sk-druck-ursachen",
+   "t": "Leuchtende Öldruckwarnleuchte: mögliche Ursachen",
+   "v": null,
+   "u": null,
+   "text": "Ölstand zu niedrig, Ölleitung oder -kanal beschädigt, Öldruckschalter oder Zuleitung beschädigt, Ölpumpe defekt",
+   "s": "sekundaer",
+   "q": "mt-sk-oeldrucktester",
+   "zitat": "Um die Ursache zu lokalisieren, ist ein Öldruckmanometer unabdingbar."
+  },
+  {
+   "key": "mt-sk-druck-geregelt",
+   "t": "Öldruckmessung bei elektronisch geregelter Ölpumpe",
+   "v": null,
+   "u": null,
+   "text": "Schalter bzw. Sensor muss über ein T-Stück angeschlossen bleiben, weil das Steuergerät seine Werte für die Öldruckregelung braucht",
+   "s": "sekundaer",
+   "q": "mt-sk-oeldruck-erw",
+   "zitat": "Bei nicht angeschlossenem Öldruckschalter wird die Öldruckmessung nicht zum gewünschten Ergebnis führen."
+  },
+  {
+   "key": "mt-sk-oelverlust",
+   "t": "Ölverbrauch und Ölverlust unterscheiden",
+   "v": null,
+   "u": null,
+   "text": "Ölverbrauch = Öl gelangt in den Verbrennungsraum und verbrennt; Ölverlust = Öl tritt durch Undichtigkeiten aus",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "Ein Ölverlust liegt vor, wenn das Motorenöl durch Undichtigkeiten aus dem Motor austritt und ins Freie gelangt."
+  },
+  {
+   "key": "mt-sk-verbrauch-max",
+   "t": "Höchstzulässiger Ölverbrauch moderner Pkw-Motoren (Angabe Kolbenschmidt), bezogen auf den Kraftstoffverbrauch",
+   "v": 0.5,
+   "u": "%",
+   "text": "in der Regel liegt der Verbrauch unter 0,05 %",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "der maximal zulässige Ölverbrauch aber bei 0,5 % (alle Prozent-Werte beziehen sich auf den tatsächlichen Kraftstoffverbrauch).",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-verbrauch-bsp",
+   "t": "Rechenbeispiel der Quelle",
+   "v": null,
+   "u": null,
+   "text": "0,5 % von 80 Litern Kraftstoff auf 1 000 km sind 0,4 Liter Öl je 1 000 km",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "0,5 % von 80 Litern Kraftstoff sind 0,4"
+  },
+  {
+   "key": "mt-sk-verbrauch-messen",
+   "t": "Ölverbrauchsmessung auf der Straße",
+   "v": 1000,
+   "u": "km",
+   "text": "Ölstand richtig messen, bis Maximum auffüllen, 1 000 km fahren und Kraftstoffverbrauch dokumentieren, wieder bis Maximum auffüllen",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "Die nachgefüllte Menge ist dann der Ölverbrauch auf 1.000 km."
+  },
+  {
+   "key": "mt-sk-oelstand-eben",
+   "t": "Ölstand messen: Fahrzeug steht eben",
+   "v": null,
+   "u": null,
+   "text": "ebene Fläche",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "Zur korrekten Messung des Ölstands muss das Fahrzeug auf einer ebenen Fläche stehen."
+  },
+  {
+   "key": "mt-sk-oelstand-warten",
+   "t": "Ölstand messen: Wartezeit nach dem Abstellen des warmen Motors",
+   "v": 5,
+   "u": "Minuten",
+   "text": "damit das Öl in die Ölwanne zurückfließt",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "fünf Minuten Zeit bekommen",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-erstbefuellung",
+   "t": "Erstbefüllmenge und Wechselmenge",
+   "v": null,
+   "u": null,
+   "text": "Wird beim Ölwechsel die Erstbefüllmenge (trockener Motor) statt der Wechselmenge eingefüllt, ist der Ölstand zu hoch",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "befüllmenge eingefüllt wird, ist der Ölstand zu hoch."
+  },
+  {
+   "key": "mt-sk-oelstand-hoch",
+   "t": "Gründe für zu hohen Ölstand",
+   "v": null,
+   "u": null,
+   "text": "Kraftstoffeintrag ins Öl (fehlerhafte Gemischaufbereitung, unvollständige Verbrennung, häufiger Kurzstreckenbetrieb), falsche Ölwechselmenge, unnötiges Nachfüllen, Messfehler",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "falsche Ölwechselmenge (zu viel Motorenöl eingefüllt)",
+   "n": "Im selben Abschnitt: „unvollständige Verbrennung oder häufigen Kurzstreckenbetrieb“."
+  },
+  {
+   "key": "mt-sk-oelverduennung",
+   "t": "Ölverdünnung durch Kurzstrecke",
+   "v": null,
+   "u": null,
+   "text": "häufige Kurzstreckenfahrten mit nicht betriebswarmem Motor führen zu Ölverdünnung und Viskositätsverlust",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "häufige Kurzstreckenfahrten mit nicht betriebswarmem Motor (Ölverdünnung und Viskositätsverlust des"
+  },
+  {
+   "key": "mt-sk-wechsel-minimal",
+   "t": "Befüllen nach dem Ölwechsel",
+   "v": null,
+   "u": null,
+   "text": "zunächst nur bis zur Minimalmarke füllen, Motor starten bis der Öldruck aufgebaut ist, abstellen, einige Minuten warten, messen und bis zur Maximalmarke auffüllen",
+   "s": "belegt",
+   "q": "mt-sk-ks-oel",
+   "zitat": "Nach einem Ölwechsel sollte nicht sofort die angegebene Ölmenge eingefüllt werden, sondern nur bis zur",
+   "n": "Fortsetzung: „Erst dann wird der Ölstand erneut gemessen und die Differenz bis zur Maximalmarke aufgefüllt.“"
+  },
+  {
+   "key": "mt-sk-wechsel-warm",
+   "t": "Öl warm ablassen",
+   "v": null,
+   "u": null,
+   "text": "bei betriebswarmem Motor ablassen",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Lassen Sie das Motorenöl bei betriebswarmem Motor ab, damit die Ölwanne vollständig entleert und möglichst viele Fremdkörper mit dem Öl herausgeschwemmt werden."
+  },
+  {
+   "key": "mt-sk-wechsel-filter",
+   "t": "Ölfilter bei jedem Ölwechsel",
+   "v": null,
+   "u": null,
+   "text": "kein Ölwechsel ohne Filterwechsel",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Wechseln Sie bei jedem Ölwechsel unbedingt auch den Ölfilter."
+  },
+  {
+   "key": "mt-sk-wechsel-flaeche",
+   "t": "Anlagefläche des Ölfilters",
+   "v": null,
+   "u": null,
+   "text": "Dichtungsreste entfernen, Anlagefläche reinigen",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Entfernen Sie alle Dichtungsreste vollständig von der Anlagefläche am Motor und reinigen Sie diese gründlich."
+  },
+  {
+   "key": "mt-sk-wechsel-dichtung",
+   "t": "Filterdichtung",
+   "v": null,
+   "u": null,
+   "text": "neue Dichtung mit Motoröl bestreichen, kein Schmierfett",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Bestreichen Sie die Dichtungen mit Motoröl. Verwenden Sie hierzu kein Schmierfett."
+  },
+  {
+   "key": "mt-sk-wechsel-handfest",
+   "t": "Anschraubfilter anziehen",
+   "v": null,
+   "u": null,
+   "text": "nur handfest, ohne Hilfsmittel",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Schrauben Sie den Filter nur handfest an, verwenden Sie keine Hilfsmittel.",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-wechsel-leck",
+   "t": "Kontrolle nach dem Filterwechsel",
+   "v": null,
+   "u": null,
+   "text": "Ölstand prüfen, Motor starten, im Leerlauf auf Leckagen prüfen",
+   "s": "belegt",
+   "q": "mt-sk-ks-filter",
+   "zitat": "Starten Sie den Motor und prüfen Sie den Kreislauf im Leerlauf auf Leckagen."
+  },
+  {
+   "key": "mt-sk-temp-verbrennung",
+   "t": "Temperaturen bei der Verbrennung (Behr Hella Service)",
+   "v": 2000,
+   "u": "°C",
+   "text": "bis 2 000 °C",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "(bis 2.000 °C) sind für den Betrieb des Motors schädlich."
+  },
+  {
+   "key": "mt-sk-systemdruck",
+   "t": "Druck im geschlossenen Kühlsystem (Behr Hella Service)",
+   "v": null,
+   "u": null,
+   "text": "1,0 bis 1,5 bar",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Der Kühlkreislauf steht dabei unter einem Druck von 1,0 - 1,5 bar.",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-siedebeginn",
+   "t": "Siedebeginn von Wasser unter diesem Druck",
+   "v": null,
+   "u": null,
+   "text": "erst bei 115 °C bis 130 °C statt bei 100 °C",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "erst bei 115 °C bis 130 °C zu sieden beginnt."
+  },
+  {
+   "key": "mt-sk-kuehlmittel",
+   "t": "Kühlmittel: Zusammensetzung und Aufgabe",
+   "v": null,
+   "u": null,
+   "text": "Gemisch aus Wasser und Frostschutz (Glykol) mit Additiven; schützt vor Frost, Rost und Überhitzung und schmiert",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Kühlmittel schützt vor Frost, Rost, Überhitzung und schmiert."
+  },
+  {
+   "key": "mt-sk-siedepunkt",
+   "t": "Frostschutz hebt den Siedepunkt",
+   "v": null,
+   "u": null,
+   "text": "Kühlerfrostschutz erhöht den Siedepunkt des Kühlwassers",
+   "s": "belegt",
+   "q": "mt-sk-liqui-kuehl",
+   "zitat": "Der Kühlerfrostschutz erhöht den Siedepunkt des Kühlwassers"
+  },
+  {
+   "key": "mt-sk-kleiner-kreis",
+   "t": "Kleiner Kreislauf (Kurzschlusskreislauf)",
+   "v": null,
+   "u": null,
+   "text": "bei kaltem Motor strömt das Kühlmittel nicht durch den Kühler, der Motor erwärmt sich schneller",
+   "s": "belegt",
+   "q": "mt-sk-mahle-thermostat",
+   "zitat": "Das Kühlmittel strömt nicht durch den Kühler, sondern nur durch den kleinen Kreislauf, den sogenannten Kurzschlusskreislauf"
+  },
+  {
+   "key": "mt-sk-grosser-kreis",
+   "t": "Großer Kreislauf (maximale Kühlleistung)",
+   "v": null,
+   "u": null,
+   "text": "das gesamte Kühlmittel geht durch den Kühler, der Kurzschlusskreislauf wird geschlossen",
+   "s": "belegt",
+   "q": "mt-sk-mahle-thermostat",
+   "zitat": "wird das gesamte Kühlmittel durch den Kühler geleitet und gleichzeitig der Kurzschlusskreislauf geschlossen"
+  },
+  {
+   "key": "mt-sk-dehnstoff",
+   "t": "Thermostat mit Dehnstoffelement",
+   "v": null,
+   "u": null,
+   "text": "ein Wachselement ändert je nach Temperatur sein Volumen und wirkt als Regler",
+   "s": "belegt",
+   "q": "mt-sk-mahle-thermostat",
+   "zitat": "ändert ein eingebautes Wachselement sein Volumen und fungiert so als Regler."
+  },
+  {
+   "key": "mt-sk-kennfeld",
+   "t": "Kennfeldthermostat",
+   "v": null,
+   "u": null,
+   "text": "integriertes Heizelement, vom Motorsteuergerät nach Kennfeld zugeschaltet; höheres Temperaturniveau im Normalbetrieb, reduzierte Kühlmitteltemperatur bei Volllast",
+   "s": "belegt",
+   "q": "mt-sk-mahle-thermostat",
+   "zitat": "Ein integriertes Heizelement wird bei Bedarf elektronisch zugeschaltet",
+   "n": "Im selben Text: „Das Kennfeld ist ein Datensatz im Motorsteuergerät.“ und „Höhere Leistung bei Volllast durch reduzierte Kühlmitteltemperatur“."
+  },
+  {
+   "key": "mt-sk-thermostat-folgen",
+   "t": "Folgen einer Thermostatstörung (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Überhitzung bis zum Motorschaden, höherer Verschleiß, unzureichende Heizung, erhöhter Kraftstoffverbrauch",
+   "s": "belegt",
+   "q": "mt-sk-mahle-thermostat",
+   "zitat": "Höherer Verschleiß und ineffizienter Betrieb durch falsche Betriebstemperatur"
+  },
+  {
+   "key": "mt-sk-thermostat-offen",
+   "t": "Thermostat klemmt offen: Befund",
+   "v": null,
+   "u": null,
+   "text": "Motor erreicht seine Betriebstemperatur nicht oder erst nach sehr langer Fahrt, Heizung wird nicht warm; klemmt er geschlossen, überhitzt der Motor",
+   "s": "belegt",
+   "q": "mt-sk-mahle-schaden",
+   "zitat": "Thermostat in „offener“ Position eingeklemmt"
+  },
+  {
+   "key": "mt-sk-thermostat-pruefen",
+   "t": "Thermostat prüfen (Behr Hella Service)",
+   "v": null,
+   "u": null,
+   "text": "Temperatur vor und hinter dem Thermostat abgreifen, ggf. ausbauen und im Wasserbad prüfen",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "ggf. Thermostat ausbauen und im Wasserbad überprüfen"
+  },
+  {
+   "key": "mt-sk-pumpe-antrieb",
+   "t": "Kühlmittelpumpe: Antrieb",
+   "v": null,
+   "u": null,
+   "text": "mechanisch (z. B. Riemen) oder elektrisch",
+   "s": "belegt",
+   "q": "mt-sk-mahle-schaden",
+   "zitat": "Der Antrieb erfolgt mechanisch (z. B. über einen Riemen) vom Verbrennungsmotor oder elektrisch über einen separaten Elektromotor."
+  },
+  {
+   "key": "mt-sk-pumpe-trocken",
+   "t": "Kühlmittelpumpe nicht trocken drehen",
+   "v": null,
+   "u": null,
+   "text": "die Dichtung der Pumpe braucht Kühlmittel mit Frostschutz zur Schmierung",
+   "s": "belegt",
+   "q": "mt-sk-mahle-schaden",
+   "zitat": "Die Kühlmittelpumpe darf nicht trocken gedreht werden."
+  },
+  {
+   "key": "mt-sk-pumpe-rad",
+   "t": "Kühlmittelpumpe prüfen",
+   "v": null,
+   "u": null,
+   "text": "prüfen, ob das Pumpenrad lose auf der Antriebswelle sitzt",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Prüfen, ob das Pumpenrad nicht lose auf der Antriebswelle sitzt)"
+  },
+  {
+   "key": "mt-sk-ausgleich",
+   "t": "Ausgleichsbehälter",
+   "v": null,
+   "u": null,
+   "text": "nimmt das sich ausdehnende Kühlmittel auf, sitzt in der Regel am höchsten Punkt, nur etwa zur Hälfte befüllt",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "In der Regel ist er so angebaut, dass er den höchsten Punkt im Kühlsystem darstellt."
+  },
+  {
+   "key": "mt-sk-deckel",
+   "t": "Verschlussdeckel",
+   "v": null,
+   "u": null,
+   "text": "Unterdruck- und Überdruckventil; ein defektes Überdruckventil kann Ausgleichsbehälter oder Schläuche platzen lassen",
+   "s": "belegt",
+   "q": "mt-sk-mahle-schaden",
+   "zitat": "Im Deckel befinden sich ein Unterdruck- und ein Überdruckventil."
+  },
+  {
+   "key": "mt-sk-deckel-funktion",
+   "t": "Deckelventile: Funktion",
+   "v": null,
+   "u": null,
+   "text": "Überdruckventil begrenzt den Druck beim Erwärmen; beim Abkühlen lässt das Unterdruckventil Luft einströmen, bis der Druck ausgeglichen ist",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Das Überdruckventil im Verschlussdeckel öffnet sich und lässt Luft entweichen."
+  },
+  {
+   "key": "mt-sk-oeffnen",
+   "t": "Kühlsystem öffnen: Kühlmitteltemperatur unter",
+   "v": 90,
+   "u": "°C",
+   "text": "Deckel bis in die Vorraste bzw. eine halbe Umdrehung öffnen und Überdruck ablassen; Schutzhandschuhe, Schutzbrille, Schutzkleidung",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Kühlsystem abkühlen lassen auf Kühlmitteltemperatur unter 90 °C",
+   "n": "Im selben Abschnitt: „Kühlmittelverschlussdeckel bis in die Vorraste“."
+  },
+  {
+   "key": "mt-sk-visco",
+   "t": "Visco-Kupplung: Einschaltpunkt (Behr Hella Service)",
+   "v": 80,
+   "u": "°C",
+   "text": "Silikonöl überträgt das Antriebsmoment; ein Bimetall an der Kühlerabluft steuert das Ventil",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Der Einschaltpunkt liegt bei ca. 80 °C.",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-visco-pruefen",
+   "t": "Visco-Kupplung von Hand prüfen",
+   "v": null,
+   "u": null,
+   "text": "bei ausgeschaltetem Motor: kalt leicht, warm schwer drehbar",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Bei kaltem Motor sollte das Lüfterrad sich leicht und bei warmem Motor schwer drehen lassen"
+  },
+  {
+   "key": "mt-sk-eluefter",
+   "t": "Elektrolüfter: wann er zuschaltet",
+   "v": null,
+   "u": null,
+   "text": "im Stand oder bei zu wenig Fahrtwind; Thermoschalter bzw. Steuergerät und die Druckschalter der Klimaanlage schalten und regeln ihn",
+   "s": "belegt",
+   "q": "mt-sk-mahle-schaden",
+   "zitat": "Im Stand oder wenn der Fahrtwind nicht ausreicht, um Kühlmittelkühler und Kondensator zu kühlen, wird der Lüfter zugeschaltet."
+  },
+  {
+   "key": "mt-sk-eluefter-stau",
+   "t": "Elektrolüfter defekt: Befund",
+   "v": null,
+   "u": null,
+   "text": "ansteigende Motortemperatur im Stau bzw. bei langsamer Fahrt; Elektrik (Sicherung, Leitungen, Thermoschalter, Ansteuerung) prüfen",
+   "s": "belegt",
+   "q": "mt-sk-mahle-schaden",
+   "zitat": "Ansteigende Motortemperatur im Stau"
+  },
+  {
+   "key": "mt-sk-mischung",
+   "t": "Mischungsverhältnis Wasser zu Frostschutz (Behr Hella Service)",
+   "v": null,
+   "u": null,
+   "text": "60:40 bis 50:50",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Das Mischungsverhältnis Wasser/Frostschutz sollte bei 60:40 bis 50:50 liegen.",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-frostbereich",
+   "t": "Frostschutz bei diesem Mischungsverhältnis",
+   "v": null,
+   "u": null,
+   "text": "in der Regel −25 °C bis −40 °C",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Dies entspricht in der Regel einem Frostschutz von -25 °C bis -40 °C.",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-mischgrenzen",
+   "t": "Grenzen des Mischungsverhältnisses Wasser zu Frostschutz",
+   "v": null,
+   "u": null,
+   "text": "mindestens 70:30, höchstens 40:60",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "70:30 und das maximale Mischungsverhältnis 40:60 betragen.",
+   "n": "Angabe des Herstellers bzw. Zulieferers; für das konkrete Fahrzeug gilt die Herstellervorgabe."
+  },
+  {
+   "key": "mt-sk-unverduennt",
+   "t": "Unverdünntes Frostschutzmittel gefriert bereits bei ca.",
+   "v": -13,
+   "u": "°C",
+   "text": "und leitet nicht genügend Motorwärme ab",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "gefriert bereits bei ca. -13 °C",
+   "n": "Liqui Moly nennt für unverdünntes Konzentrat „bereits ab -15 °C“; produktabhängig."
+  },
+  {
+   "key": "mt-sk-frost-min",
+   "t": "Frostschutz vor dem Winter mindestens (ADAC)",
+   "v": -25,
+   "u": "°C",
+   "text": "Prüfung mit Frostschutzprüfer bei kaltem Motor und Füllstand zwischen Min und Max",
+   "s": "belegt",
+   "q": "mt-sk-adac-kuehl",
+   "zitat": "Bis minus 25 Grad sollte der Schutz mindestens reichen",
+   "n": "Im selben Text: „Diese Überprüfung sollte bei kaltem Motor und ausreichendem Füllstand“."
+  },
+  {
+   "key": "mt-sk-nicht-mischen",
+   "t": "Silikathaltige und silikatfreie Kühlmittel",
+   "v": null,
+   "u": null,
+   "text": "nicht vermengen: geringerer Korrosionsschutz, Verklumpen, Schäden an der Kühlmittelpumpe möglich",
+   "s": "belegt",
+   "q": "mt-sk-adac-kuehl",
+   "zitat": "Die zwei Varianten dürfen nicht vermengt werden, da es dabei zu chemischen Reaktionen kommen kann."
+  },
+  {
+   "key": "mt-sk-farbe",
+   "t": "Farbe des Kühlmittels",
+   "v": null,
+   "u": null,
+   "text": "die Farbe ist kein Beweis für den Typ; maßgeblich ist die Herstellerspezifikation",
+   "s": "belegt",
+   "q": "mt-sk-adac-kuehl",
+   "zitat": "Die Farbe des Frostschutzes ist übrigens kein konkreter Beweis für den Typ des Mittels"
+  },
+  {
+   "key": "mt-sk-wechsel-vollstaendig",
+   "t": "Falsches Kühlmittel im System",
+   "v": null,
+   "u": null,
+   "text": "Kühlflüssigkeit vollständig austauschen und das Kühlsystem vor der Neubefüllung reinigen",
+   "s": "belegt",
+   "q": "mt-sk-liqui-kuehl",
+   "zitat": "muss beim Wechsel darauf geachtet werden, dass die Kühlflüssigkeit vollständig ausgetauscht wird"
+  },
+  {
+   "key": "mt-sk-kuehl-hersteller",
+   "t": "Kühlmittel: Spezifikation, Wechselintervall, Mischungsverhältnis und Mischbarkeit",
+   "v": null,
+   "u": null,
+   "text": "nach Herstellervorgabe",
+   "s": "herstellerabhaengig",
+   "q": "mt-sk-behr",
+   "zitat": "sind unbedingt die Angaben der Fahrzeughersteller zu beachten."
+  },
+  {
+   "key": "mt-sk-gleitring",
+   "t": "Kühlmittel schmiert die Pumpendichtung",
+   "v": null,
+   "u": null,
+   "text": "die Gleitringdichtung der Pumpe verschleißt ohne Frostschutzmittel nach kurzer Zeit",
+   "s": "belegt",
+   "q": "mt-sk-adac-kuehl",
+   "zitat": "Besonders wichtig ist dies für die Gleitringdichtung der Wasserpumpe, die ohne Frostschutzmittel nach kurzer Zeit verschleißt."
+  },
+  {
+   "key": "mt-sk-abdruecken",
+   "t": "Kühlsystem abdrücken",
+   "v": null,
+   "u": null,
+   "text": "mit Handpumpe unter Druck setzen; ein Druckabfall am Manometer zeigt eine Undichtigkeit; Prüfdruck nach Herstellervorgabe",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Mit Hilfe einer Handpumpe wird das Kühlsystem unter Druck gesetzt.",
+   "n": "Fortsetzung: „Durch Beobachten des Druckmanometers kann bei einem Druckabfall auf eine Undichtigkeit des Kühlsystems geschlossen werden.“"
+  },
+  {
+   "key": "mt-sk-dichtmittel",
+   "t": "Dichtmittel im Kühlsystem",
+   "v": null,
+   "u": null,
+   "text": "kann Kühler und Wärmetauscher verstopfen und die Kühlleistung verringern",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Dichtmittel darf nicht verwendet werden",
+   "n": "Mahle: „Bei Undichtheiten im Kühlsystem keinesfalls Dichtmittel ins Kühlsystem füllen.“"
+  },
+  {
+   "key": "mt-sk-waermetauscher",
+   "t": "Undichter Wärmetauscher: Anzeichen",
+   "v": null,
+   "u": null,
+   "text": "mangelhafte Heizleistung, Kühlwasserverlust, süßlicher Geruch, beschlagene Scheiben",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Geruchsbildung (süßlich)"
+  },
+  {
+   "key": "mt-sk-diagnose-zuerst",
+   "t": "Diagnose Kühlsystem: erste Prüfungen",
+   "v": null,
+   "u": null,
+   "text": "zuerst Kühlmittelstand, Verunreinigungen, Frostschutz, Undichtigkeiten und Riemenspannung",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Als Erstes sollte das Kühlsystem auf einen ausreichenden Kühlflüssigkeitsstand, Verunreinigungen, Frostschutz und Undichtigkeiten hin untersucht werden."
+  },
+  {
+   "key": "mt-sk-diagnose-anzeige",
+   "t": "Diagnose „Motor überhitzt“: Reihenfolge der Prüffragen",
+   "v": null,
+   "u": null,
+   "text": "Anzeige realistisch? – Kühler und Kondensator außen frei? – Lüfter? – Thermostat? – Kühler verstopft? – Kühlmittelpumpe? – Deckelventil?",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Ist die angezeigte Temperatur realistisch?"
+  },
+  {
+   "key": "mt-sk-luft",
+   "t": "Luft im Kühlsystem",
+   "v": null,
+   "u": null,
+   "text": "verringert die Zirkulation und kann zur Überhitzung führen; nach Vorgabe des Fahrzeugherstellers entlüften",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Im Kühlsystem verbliebene Luft verringert deutlich die Zirkulation des Kühlmittels"
+  },
+  {
+   "key": "mt-sk-oel-im-kuehlmittel",
+   "t": "Öl im Kühlmittel: Ursachen (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Zylinderkopfdichtung defekt, Ölkühler (Motor) undicht oder Ölkühler (Getriebe) undicht; Abhilfe: Undichtheit beheben, Kühlsystem spülen, Motoröl wechseln",
+   "s": "belegt",
+   "q": "mt-sk-mahle-schaden",
+   "zitat": "Ölkühler (Motor) undicht",
+   "n": "Befund beim undichten Ölkühler: „Im Ausgleichsbehälter des Kühlmittels schwimmen Öltropfen“ und „Heller Schleim innen am Öleinfülldeckel“."
+  },
+  {
+   "key": "mt-sk-entsorgung",
+   "t": "Altes Kühlmittel",
+   "v": null,
+   "u": null,
+   "text": "gesondert auffangen und entsorgen, nicht über den Ölabscheider",
+   "s": "belegt",
+   "q": "mt-sk-behr",
+   "zitat": "Kühlmittel darf nicht in das Grundwasser gelangen oder über den Ölabscheider abgeleitet werden."
+  },
+  {
+   "key": "mt-sk-waermeformel",
+   "t": "Wärmemenge",
+   "v": null,
+   "u": null,
+   "text": "Q = m · c · ΔT",
+   "s": "belegt",
+   "q": "mt-sk-btu",
+   "zitat": "Δ𝑄 = 𝑐 · 𝑚 · Δ𝜗"
+  },
+  {
+   "key": "mt-sk-c-wasser",
+   "t": "Spezifische Wärmekapazität von Wasser",
+   "v": 4.19,
+   "u": "kJ/(kg·K)",
+   "text": "gerundet; 4,1868 J erwärmen 1 g Wasser um 1 K",
+   "s": "belegt",
+   "q": "mt-sk-btu",
+   "zitat": "die der Energie entspricht, um 1 g Wasser um 1 K zu erwärmen. Sie ist jetzt durch die Umrechnungsbeziehung 1 cal = 4,1868 J gegeben.",
+   "n": "Tabellenwert im selben Skript: 4,186 kJ/(kg·K)."
+  }
+ ],
+ "themen": [
+  {
+   "id": "mt-schmierung-kuehlung",
+   "titel": "Motorschmierung und Motorkühlung",
+   "gebiet": "Motortechnik",
+   "quellen": [
+    "mt-sk-mpo",
+    "mt-sk-liqui-oel",
+    "mt-sk-ks-filter",
+    "mt-sk-ks-oel",
+    "mt-sk-pierburg",
+    "mt-sk-patent",
+    "mt-sk-adac-oel",
+    "mt-sk-acea",
+    "mt-sk-hella-oeldruck",
+    "mt-sk-oeldrucktester",
+    "mt-sk-oeldruck-erw",
+    "mt-sk-behr",
+    "mt-sk-mahle-thermostat",
+    "mt-sk-mahle-schaden",
+    "mt-sk-adac-kuehl",
+    "mt-sk-liqui-kuehl",
+    "mt-sk-btu"
+   ],
+   "funktion": "<p>Ein Verbrennungsmotor braucht zwei Hilfskreisläufe, ohne die er in kürzester Zeit zerstört wäre: <b>Schmierung</b> und <b>Kühlung</b>. Motoröl und Kühlmittel gehören zu den Betriebs- und Hilfsstoffen, die du laut Anlage 2 der Prüfungsordnung kennen, prüfen, beurteilen und austauschen können musst.</p><h3>Aufgaben des Motoröls</h3><p>Liqui Moly nennt fünf Aufgaben: <b>Schmieren</b> (ein geschlossener Schmierfilm trennt die Metallflächen – die wichtigste Aufgabe), <b>Kühlen</b>, <b>Reinigen</b> (Rückstände und Abrieb zum Ölfilter tragen), <b>Abdichten</b> (unterstützt die Kolbenringe) und <b>Korrosionsschutz</b>. Bei der <b>Druckumlaufschmierung</b> saugt die Ölpumpe das Öl aus der Ölwanne und drückt es durch den Ölfilter in den Hauptölkanal. Von dort werden laut Kolbenschmidt die Gleitlager, über die Kurbelwelle die Pleuellager und Kolben, der Zylinderkopf und bei aufgeladenen Motoren der Turbolader versorgt. Danach läuft das Öl in die Ölwanne zurück.</p><h3>Viskosität und Ölqualität</h3><p><b>Viskosität</b> ist das Maß für die innere Reibung einer Flüssigkeit, vereinfacht: wie zäh das Öl fließt. Die <b>SAE-Klasse</b> (Norm SAE J300) beschreibt nur diese Zähigkeit. Bei einem Mehrbereichsöl wie SAE 5W-30 steht die Zahl vor dem „W“ für das Fließverhalten bei Kälte (je kleiner, desto besser fließt das kalte Öl), die Zahl danach für die Viskosität bei 100 °C. Was das Öl leistet, sagen die <b>ACEA-Klassen</b> und die <b>Herstellerfreigaben</b>. Ausgewählt wird immer nach Herstellervorgabe.</p><h3>Kühlung</h3><p>Bei der Verbrennung entstehen laut Behr Hella Service bis 2 000 °C. Bei der <b>Flüssigkeitskühlung</b> nimmt das Kühlmittel die Motorwärme auf, die Kühlmittelpumpe fördert es zum Kühler, dort geht die Wärme an die Luft. Der <b>Thermostat</b> lässt den kalten Motor schnell warm werden (<b>kleiner Kreislauf</b> ohne Kühler) und hält den warmen Motor auf Betriebstemperatur (<b>großer Kreislauf</b> über den Kühler). Das System ist geschlossen und steht unter einem Druck von 1,0 bis 1,5 bar; dadurch beginnt Wasser erst bei 115 bis 130 °C zu sieden. Das <b>Kühlmittel</b> ist ein Gemisch aus Wasser, Frostschutz (Glykol) und Additiven: Es schützt vor Frost, hebt den Siedepunkt und schützt vor Korrosion.</p><p>Wie viel Wärme eine Flüssigkeit aufnimmt, berechnet man mit Q = m · c · ΔT (Masse mal spezifische Wärmekapazität mal Temperaturunterschied). Wasser hat rund 4,19 kJ/(kg·K).</p><h3>Kurz gemerkt</h3><ul><li>Öl schmiert, kühlt, reinigt, dichtet ab und schützt vor Korrosion.</li><li>SAE sagt nur etwas über die Viskosität; ACEA-Klasse und Herstellerfreigabe beschreiben die Leistung.</li><li>Thermostat: kalt kleiner Kreislauf, warm großer Kreislauf über den Kühler.</li><li>Der Druck im geschlossenen Kühlsystem hebt den Siedepunkt.</li><li>Kühlmittel = Wasser + Glykol + Additive: Frost-, Siede- und Korrosionsschutz.</li></ul>",
+   "aufbau": "<h3>Ölkreislauf der Druckumlaufschmierung</h3><table class='tab'><thead><tr><th>Bauteil</th><th>Aufgabe</th></tr></thead><tbody><tr><td>Ölpumpe</td><td>Pumpt laut Pierburg das gesamte Ölvolumen 4- bis 6-mal pro Minute um. Variable Pumpen passen die Fördermenge an Temperatur, Drehzahl und Last an.</td></tr><tr><td>Druckregelventil (Überdruckventil)</td><td>Hält den Öldruck auf einem bestimmten Wert; sitzt meist in der Ölpumpe.</td></tr><tr><td>Hauptstromölfilter</td><td>Der gesamte Ölstrom geht durch das Filterelement. Das <b>Umgehungsventil</b> (Bypass) öffnet bei kaltem, zähem Öl oder stark verschmutztem Filter: lieber ungefiltertes Öl als keines. Öffnungsdruck laut Kolbenschmidt je nach Anwendung ca. 1 bis 2 bar. Die <b>Rücklaufsperre</b> verhindert, dass der Filter im Stand leerläuft.</td></tr><tr><td>Ölkühler</td><td>Kühlmittelgekühlt: wärmt das kalte Öl an, kühlt das heiße.</td></tr><tr><td>Öldruckschalter</td><td>Im Ruhezustand geschlossen; bei Öldruck öffnet er, die Kontrollleuchte erlischt.</td></tr></tbody></table><p>Bei der <b>Trockensumpfschmierung</b> fördert eine zusätzliche Pumpe das ablaufende Öl aus der flachen Ölwanne in einen eigenen Ölbehälter; daraus saugt die Hauptpumpe. Das sichert die Schmierung bei Schräglage und hoher Querbeschleunigung.</p><h3>SAE J300 (Auszug) und ACEA</h3><table class='tab'><thead><tr><th>Klasse</th><th>Grenzwert</th></tr></thead><tbody><tr><td>0W</td><td>Tieftemperatur-Viskosität höchstens 6 200 mPa·s bei −35 °C</td></tr><tr><td>5W</td><td>höchstens 6 600 mPa·s bei −30 °C</td></tr><tr><td>30</td><td>9,3 bis unter 12,5 mm²/s bei 100 °C</td></tr><tr><td>40</td><td>12,5 bis unter 16,3 mm²/s bei 100 °C</td></tr></tbody></table><p>ACEA-Klassen: A = Pkw-Ottomotoren, B = Pkw-Dieselmotoren, C = Motoren mit neuen Abgasnachbehandlungssystemen, E/F = Lkw-Dieselmotoren. Welche Klasse und Freigabe ein Motor braucht, legt der Fahrzeughersteller fest.</p><h3>Kühlkreislauf</h3><ul><li><b>Thermostat:</b> Ein Dehnstoffelement (Wachs) ändert mit der Temperatur sein Volumen und öffnet den Weg zum Kühler; bei voller Öffnung schließt es den Kurzschlusskreislauf. Der <b>Kennfeldthermostat</b> hat zusätzlich ein Heizelement, das das Motorsteuergerät nach Kennfeld zuschaltet: im Normalbetrieb höhere Temperatur, bei Volllast abgesenkte Kühlmitteltemperatur.</li><li><b>Kühlmittelpumpe:</b> mechanisch (Riemen) oder elektrisch angetrieben; nie trocken drehen.</li><li><b>Ausgleichsbehälter und Deckel:</b> Der Behälter nimmt das sich ausdehnende Kühlmittel auf. Im Deckel sitzen ein Überdruck- und ein Unterdruckventil.</li><li><b>Lüfter:</b> Die <b>Visco-Kupplung</b> überträgt das Antriebsmoment über Silikonöl, ein Bimetall schaltet sie zu (Einschaltpunkt laut Behr Hella Service ca. 80 °C). Elektrolüfter schalten über Thermoschalter oder Steuergerät zu, wenn der Fahrtwind nicht reicht.</li></ul><h3>Kühlmittel</h3><p>Behr Hella Service nennt Wasser zu Frostschutz 60:40 bis 50:50, das entspricht in der Regel −25 °C bis −40 °C; Grenzen 70:30 und 40:60. Unverdünntes Mittel gefriert bei ca. −13 °C und führt zu wenig Wärme ab. Silikathaltige und silikatfreie Mittel nicht vermengen; die Farbe beweist den Typ nicht. Frostschutz mit Refraktometer oder Spindel prüfen (siehe Thema sv-pruefmethoden). Sonst gilt die Herstellervorgabe.</p><h3>Kurz gemerkt</h3><ul><li>Ölweg: Ölwanne, Pumpe mit Druckregelventil, Filter mit Umgehungsventil, Hauptölkanal, Schmierstellen, Ölwanne.</li><li>Das Umgehungsventil sichert die Ölversorgung, die Rücklaufsperre hält den Filter gefüllt.</li><li>Der Deckel hat zwei Ventile: Überdruck und Unterdruck.</li><li>Mehr Frostschutz ist nicht besser; gemischt wird nach Herstellervorgabe.</li></ul>",
+   "fehler": "<dl><dt>Öldruckkontrolle leuchtet bei laufendem Motor</dt><dd>Motor abstellen: Ohne Öl nimmt er laut Liqui Moly innerhalb von Sekunden schweren Schaden. Zuerst den Ölstand prüfen, dann den Öldruck mit einem Manometer am Anschluss des Öldruckschalters messen; Motoröltemperatur und Sollwerte nach Herstellervorgabe. Bei elektronisch geregelter Ölpumpe bleibt der Schalter bzw. Sensor über ein T-Stück angeschlossen. Erst wenn der Druck stimmt, sind Schalter und Leitung verdächtig.</dd><dt>Ölstand zu hoch</dt><dd>Falsch befüllt (Erstbefüllmenge statt Wechselmenge) oder <b>Ölverdünnung</b>: Kraftstoff gelangt durch häufigen Kurzstreckenbetrieb, fehlerhafte Gemischaufbereitung oder unvollständige Verbrennung ins Öl. Ölverdünnung durch die Regeneration des Partikelfilters: siehe Thema mt-abgas.</dd><dt>Kunde meldet „Ölverbrauch“</dt><dd>Unterscheiden: <b>Ölverbrauch</b> (Öl verbrennt im Brennraum) oder <b>Ölverlust</b> (Öl tritt durch Undichtigkeiten aus). Messen: Ölstand korrekt prüfen (ebene Fläche, warmen Motor abstellen, fünf Minuten warten), bis Maximum auffüllen, 1 000 km fahren, Nachfüllmenge und Kraftstoffverbrauch festhalten. Kolbenschmidt nennt für moderne Pkw-Motoren höchstens 0,5 % des Kraftstoffverbrauchs; Vorrang hat die Herstellerangabe.</dd><dt>Ölfilter eingeknickt oder aufgebläht</dt><dd>Zeichen für Überdruck im Ölkreislauf, häufig durch ein klemmendes Druckregelventil – selten ein Filtermangel.</dd><dt>Motor überhitzt</dt><dd>Reihenfolge nach Behr Hella Service: zuerst Kühlmittelstand, Verunreinigung, Frostschutz, Dichtheit und Riemenspannung. Dann: Ist die Anzeige realistisch? Kühler und Kondensator außen frei? Arbeitet der Lüfter (steigt die Temperatur nur im Stau, die Lüfterelektrik prüfen)? Öffnet der Thermostat (Temperatur davor und dahinter, ggf. Wasserbad)? Kühler verstopft? Pumpenrad lose? Arbeitet das Deckelventil? Luft im System verringert die Zirkulation: nach Herstellervorgabe entlüften.</dd><dt>Motor wird nicht warm, Heizung schwach</dt><dd>Thermostat klemmt offen oder der Lüfter läuft dauernd. Folgen: höherer Verschleiß und Kraftstoffverbrauch.</dd><dt>Kühlmittelverlust</dt><dd>System mit der Handpumpe <b>abdrücken</b>: Fällt der Druck am Manometer, ist es undicht. Süßlicher Geruch und beschlagene Scheiben weisen auf den Wärmetauscher. Ohne äußere Spuren an die Zylinderkopfdichtung denken: CO2-Test, siehe Thema sv-pruefmethoden. Kein Dichtmittel einfüllen, es kann Kühler und Wärmetauscher verstopfen.</dd><dt>Öl im Kühlmittel, heller Schleim am Öleinfülldeckel</dt><dd>Laut Mahle Zylinderkopfdichtung oder undichter Ölkühler. Ursache beheben, Kühlsystem spülen, Motoröl wechseln.</dd></dl><h3>Sicherheit und Umwelt</h3><p>Das warme Kühlsystem steht unter Druck: unter 90 °C abkühlen lassen, Deckel nur bis zur Vorraste öffnen, Druck ablassen, Schutzbrille und Handschuhe tragen. Altöl und altes Kühlmittel getrennt sammeln, Kühlmittel nicht über den Ölabscheider ableiten (siehe Thema us-umwelt).</p><h3>Kurz gemerkt</h3><ul><li>Öldruckkontrolle an: Motor aus, Ölstand prüfen, Druck messen – erst dann Teile tauschen.</li><li>Ölverbrauch und Ölverlust unterscheiden und über 1 000 km messen.</li><li>Überhitzung: vom Einfachen zum Aufwendigen prüfen.</li><li>Kühlsystem abdrücken statt Dichtmittel einfüllen.</li><li>Heißes Kühlsystem nie schlagartig öffnen.</li></ul>",
+   "faelle": [
+    {
+     "id": "mt-sk-1",
+     "titel": "Aufdruck auf dem Ölgebinde",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Auf einem Ölgebinde steht „SAE 5W-30“. Was sagen die beiden Zahlen aus?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die 5 ist die Wechselfrist in Jahren, die 30 die Laufleistung in tausend Kilometern",
+       "warum": "Die SAE-Klasse beschreibt nur die Viskosität; Wechselintervalle legt der Fahrzeughersteller fest."
+      },
+      {
+       "id": "b",
+       "text": "Die 5 steht für das Fließverhalten bei Kälte, die 30 für die Viskosität bei 100 °C"
+      },
+      {
+       "id": "c",
+       "text": "Das Öl ist für Außentemperaturen von 5 °C bis 30 °C geeignet und sonst nicht",
+       "warum": "Die Zahlen sind Klassenbezeichnungen und keine Temperaturen in Grad Celsius."
+      },
+      {
+       "id": "d",
+       "text": "Die 5 nennt die Qualität für Benzinmotoren, die 30 die Qualität für Dieselmotoren",
+       "warum": "Die Leistung für Otto- und Dieselmotoren beschreiben ACEA-Klassen und Herstellerfreigaben, nicht die SAE-Klasse."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut ADAC-Merkblatt beschreibt die Zahl vor dem „W“ die Fließeigenschaften des Motoröls bei Kälte: Je kleiner sie ist, desto besser fließt das kalte Öl und desto schneller erreicht es die Schmierstellen. Die Zahl nach dem „W“ beschreibt die Viskosität bei 100 °C. Über die Leistung des Öls sagt die SAE-Klasse nichts aus."
+    },
+    {
+     "id": "mt-sk-2",
+     "titel": "Warmer Motor, kalter Kühler",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Kurz nach dem Kaltstart ist der Motorblock schon handwarm, der Kühler aber noch völlig kalt. Der Kunde fragt, ob etwas defekt ist. Welche Erklärung ist fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Kühler wird nur durchströmt, solange der Lüfter eingeschaltet ist",
+       "warum": "Ob Kühlmittel durch den Kühler fließt, bestimmt der Thermostat; der Lüfter bewegt nur Luft."
+      },
+      {
+       "id": "b",
+       "text": "Im Kühler ist Luft eingeschlossen, das System muss sofort entlüftet werden",
+       "warum": "Ein kalter Kühler in der Warmlaufphase ist der Normalzustand und kein Hinweis auf Luft."
+      },
+      {
+       "id": "c",
+       "text": "Der Thermostat ist noch zu, das Kühlmittel läuft nur im kleinen Kreislauf"
+      },
+      {
+       "id": "d",
+       "text": "Der Kühler ist innen verstopft und muss gespült oder erneuert werden",
+       "warum": "Ein verstopfter Kühler zeigt sich bei warmem Motor durch Überhitzung, nicht in der Warmlaufphase."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Bei kaltem Motor bleibt laut Mahle der Weg zum Kühler geschlossen: Das Kühlmittel strömt nur durch den kleinen Kreislauf (Kurzschlusskreislauf), damit sich der Motor schnell erwärmt. Erst wenn die Betriebstemperatur fast erreicht ist, öffnet der Thermostat den Zufluss zum Kühler."
+    },
+    {
+     "id": "mt-sk-3",
+     "titel": "Ventil im Ölfilter",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Hauptstromölfilter hat ein Umgehungsventil (Bypass-Ventil). Wann öffnet es und wozu?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Bei zähem Öl oder verstopftem Filter, damit weiter Öl zu den Lagern kommt"
+      },
+      {
+       "id": "b",
+       "text": "Bei zu hohem Ölstand, damit das überschüssige Öl in die Ölwanne zurückfließt",
+       "warum": "Das Ventil reagiert auf den Druckunterschied am Filter, nicht auf den Ölstand."
+      },
+      {
+       "id": "c",
+       "text": "Nach dem Abstellen, damit das Öl aus dem Filter in die Ölwanne ablaufen kann",
+       "warum": "Das Leerlaufen soll gerade verhindert werden – dafür gibt es die Rücklaufsperre."
+      },
+      {
+       "id": "d",
+       "text": "Bei heißem Öl, damit es am Filter vorbei schneller zum Ölkühler gelangt",
+       "warum": "Heißes Öl ist dünnflüssig und passiert den Filter leicht; das Ventil öffnet bei zähem Öl oder verschmutztem Filter."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Durch den Hauptstromfilter fließt der gesamte Ölstrom. Ist das Öl in der Kaltlaufphase zähflüssig oder der Filter sehr verschmutzt, steigt der Druck vor dem Filter und das Umgehungsventil öffnet. Kolbenschmidt: Es gelangt dann zwar ungefiltertes Öl in den Kreislauf, das ist aber besser, als die Schmierölversorgung zu unterbrechen."
+    },
+    {
+     "id": "mt-sk-4",
+     "titel": "Druck im Kühlsystem",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Warum arbeitet die Flüssigkeitskühlung eines Pkw als geschlossenes System unter Druck?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Weil der Druck das Kühlmittel auch ohne Pumpe durch den Motor drückt",
+       "warum": "Die Umwälzung übernimmt die Kühlmittelpumpe; der Systemdruck wirkt überall gleich und fördert nichts."
+      },
+      {
+       "id": "b",
+       "text": "Weil das Kühlmittel unter Druck bei Frost nicht mehr gefrieren kann",
+       "warum": "Den Frostschutz liefert der Glykolanteil im Kühlmittel, nicht der Systemdruck."
+      },
+      {
+       "id": "c",
+       "text": "Weil der Druck die Schläuche abdichtet und die Schellen entlastet",
+       "warum": "Druck belastet Schläuche und Schellen zusätzlich; er dichtet nichts ab."
+      },
+      {
+       "id": "d",
+       "text": "Weil das Kühlmittel unter Druck erst bei höherer Temperatur siedet"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Behr Hella Service: Unter Druck gesetztes Wasser beginnt nicht bei 100 °C, sondern erst bei 115 °C bis 130 °C zu sieden; der Kühlkreislauf steht dabei unter 1,0 bis 1,5 bar. So bleibt das Kühlmittel auch an heißen Stellen flüssig und kann Wärme abführen. Den Druck begrenzt das Überdruckventil im Verschlussdeckel."
+    },
+    {
+     "id": "mt-sk-5",
+     "titel": "Öldruckkontrolle im Leerlauf",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei einem Pkw flackert bei betriebswarmem Motor im Leerlauf die Öldruckkontrollleuchte, beim Gasgeben erlischt sie. Der Ölstand liegt zwischen Min und Max, Öl und Filter wurden kürzlich nach Herstellervorgabe gewechselt. Was ist der nächste fachlich richtige Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Öldruckschalter erneuern, weil er bei dieser Anzeige meistens defekt ist",
+       "warum": "Teiletausch auf Verdacht: Ohne Messung weiß man nicht, ob der Druck wirklich fehlt oder der Schalter falsch meldet."
+      },
+      {
+       "id": "b",
+       "text": "Dickflüssigeres Öl einfüllen, dann steigt der Öldruck im Leerlauf wieder",
+       "warum": "Das überdeckt nur das Symptom und verlässt die Herstellervorgabe; die Ursache bleibt ungeklärt."
+      },
+      {
+       "id": "c",
+       "text": "Öldruck mit dem Manometer messen und mit den Sollwerten vergleichen"
+      },
+      {
+       "id": "d",
+       "text": "Den Kunden beruhigen, bei warmem Öl ist ein Flackern im Leerlauf normal",
+       "warum": "Die Leuchte meldet fehlenden Öldruck; ohne Schmierfilm drohen Lagerschäden."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Die Leuchte zeigt nur, dass der Schalter geschlossen ist – nicht, warum. Ob der Druck wirklich zu niedrig ist, klärt nur die Messung mit einem Manometer am Anschluss des Öldruckschalters, bei definierter Motoröltemperatur und im Vergleich mit den Herstellerwerten. Stimmt der Druck, sind Schalter und Leitung zu prüfen; ist er zu niedrig, liegt die Ursache im Ölkreislauf (z. B. Ölpumpe oder Druckregelventil)."
+    },
+    {
+     "id": "mt-sk-6",
+     "titel": "Heizung bleibt lau",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kundenbeanstandung im Winter: Die Heizung wird kaum warm, die Temperaturanzeige bleibt auch nach langer Fahrt deutlich unter dem gewohnten Wert, der Kraftstoffverbrauch ist gestiegen. Der Kühlmittelstand stimmt. Nach dem Kaltstart wird der Schlauch zum Kühler sofort mit warm. Welche Ursache passt zu allen Beobachtungen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Thermostat klemmt zu, das Kühlmittel erreicht den Kühler gar nicht",
+       "warum": "Dann bliebe der Kühlerschlauch kalt und der Motor würde überhitzen."
+      },
+      {
+       "id": "b",
+       "text": "Der Thermostat klemmt offen, Kühlmittel läuft ständig über den Kühler"
+      },
+      {
+       "id": "c",
+       "text": "Der Wärmetauscher der Heizung ist verstopft und gibt keine Wärme ab",
+       "warum": "Dann wäre nur die Heizung schwach; die Motortemperatur wäre normal."
+      },
+      {
+       "id": "d",
+       "text": "Die Kühlmittelpumpe fördert nicht, deshalb bleibt der Motor zu kalt",
+       "warum": "Ohne Umwälzung überhitzt der Motor, er bleibt nicht zu kalt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Wird der Kühlerschlauch schon kurz nach dem Kaltstart warm, fließt das Kühlmittel von Anfang an durch den Kühler – der kleine Kreislauf fehlt. Mahle nennt als Befund beim offen eingeklemmten Thermostat: Der Motor erreicht seine Betriebstemperatur nicht oder erst nach sehr langer Fahrt, die Heizung wird nicht warm. Bestätigen lässt sich das laut Behr Hella Service über die Temperatur vor und hinter dem Thermostat, ggf. durch Ausbau und Prüfung im Wasserbad."
+    },
+    {
+     "id": "mt-sk-7",
+     "titel": "Zu heiß nur im Stau",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei einem Pkw mit Elektrolüfter steigt die Kühlmitteltemperatur im Stau und im Stand stark an, auf der Landstraße ist sie normal. Kühlmittelstand und Frostschutz stimmen, der Kühler ist außen sauber. Auch bei heißem Motor läuft der Lüfter nicht an; von Hand lässt er sich frei drehen. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Den Thermostat, weil er bei langsamer Fahrt nicht weit genug öffnet",
+       "warum": "Ein Thermostat öffnet nach Temperatur, nicht nach Fahrgeschwindigkeit; bei schneller Fahrt wäre der Motor dann ebenfalls zu heiß."
+      },
+      {
+       "id": "b",
+       "text": "Die Zylinderkopfdichtung mit dem CO2-Test auf Abgas im Kühlmittel",
+       "warum": "Dafür fehlt jeder Hinweis; der stehende Lüfter erklärt das Fehlerbild bereits."
+      },
+      {
+       "id": "c",
+       "text": "Die Kühlmittelpumpe, weil sie bei Leerlaufdrehzahl zu wenig fördert",
+       "warum": "Eine Pumpe ohne Förderung ließe den Motor auch bei Fahrt überhitzen."
+      },
+      {
+       "id": "d",
+       "text": "Die Ansteuerung des Lüfters: Sicherung, Thermoschalter, Leitungen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Im Stand fehlt der Fahrtwind, dann muss der Lüfter für den Luftdurchsatz sorgen. Läuft er trotz hoher Temperatur nicht an und dreht mechanisch frei, liegt der Fehler in der Elektrik. Mahle nennt bei ansteigender Motortemperatur im Stau: Kabel, Thermoschalter, Druckschalter der Klimasteuerung, Ansteuerung; Behr Hella Service: Einschaltpunkt, Sicherung, Thermoschalter, Lüftersteuergerät prüfen."
+    },
+    {
+     "id": "mt-sk-8",
+     "titel": "Ölstand nach dem Service",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Zwei Tage nach einem Ölservice in einem anderen Betrieb kommt ein Kunde: Der Ölstand liegt deutlich über Maximum. Das Öl ist sauber und riecht nicht nach Kraftstoff, am Öleinfülldeckel sitzt kein heller Schleim. Auf der Rechnung steht als Füllmenge der Wert, den das Werkstatthandbuch für den trockenen, neu aufgebauten Motor nennt. Welche Bewertung passt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kraftstoff verdünnt das Öl, deshalb ist der Ölstand angestiegen",
+       "warum": "Dagegen sprechen der fehlende Kraftstoffgeruch und der kurze Zeitraum seit dem Wechsel."
+      },
+      {
+       "id": "b",
+       "text": "Es wurde die Erstbefüllmenge statt der Wechselmenge eingefüllt"
+      },
+      {
+       "id": "c",
+       "text": "Kühlmittel gelangt ins Öl und hebt den Ölstand über das Maximum",
+       "warum": "Dann wäre eine helle Öl-Wasser-Emulsion am Öleinfülldeckel zu erwarten."
+      },
+      {
+       "id": "d",
+       "text": "Der Messstab zeigt nach jedem Ölwechsel einige Tage lang zu viel an",
+       "warum": "Einen solchen Effekt gibt es nicht; richtig gemessen stimmt die Anzeige sofort."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Beim Ölwechsel bleibt Öl im Motor zurück (Leitungen, Kanäle, Ölkühler, Pumpe). Kolbenschmidt: Wird die Erstbefüllmenge für den trockenen Motor eingefüllt, ist der Ölstand zu hoch. Folge: Die Kurbelwelle taucht in den Ölsumpf, es entsteht zusätzlicher Ölnebel, Öl gelangt über die Kurbelgehäuseentlüftung in den Ansaugtrakt und wird verbrannt. Der Stand muss auf das richtige Maß korrigiert werden. Vorbeugend: zunächst nur bis zur Minimalmarke füllen, Motor laufen lassen, nachmessen und auffüllen."
+    },
+    {
+     "id": "mt-sk-9",
+     "titel": "Kühlmittel fehlt, Motorraum trocken",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Pkw verliert langsam Kühlmittel, im Motorraum sind keine Leckspuren. Beim Abdrücken des kalten Systems fällt der Druck am Manometer langsam ab. Der Kunde berichtet von beschlagenen Scheiben und süßlichem Geruch bei eingeschalteter Heizung. Wo suchst du die Undichtheit zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "An der Zylinderkopfdichtung, weil außen keine Leckstelle zu sehen ist",
+       "warum": "Geruch und beschlagene Scheiben zeigen, dass Kühlmittel in den Innenraum gelangt – das erklärt eine Kopfdichtung nicht."
+      },
+      {
+       "id": "b",
+       "text": "Am Verschlussdeckel, dessen Überdruckventil zu früh Druck ablässt",
+       "warum": "Beim Abdrücken sitzt statt des Deckels der Prüfadapter auf dem Stutzen; der Druckabfall kommt also nicht vom Deckel."
+      },
+      {
+       "id": "c",
+       "text": "Am Wärmetauscher der Heizung und an seinen Anschlüssen im Innenraum"
+      },
+      {
+       "id": "d",
+       "text": "An der Kühlmittelpumpe, deren Gleitringdichtung verschlissen ist",
+       "warum": "Eine undichte Pumpe hinterlässt Spuren im Motorraum, nicht im Innenraum."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Der Druckabfall beim Abdrücken beweist eine Undichtheit. Behr Hella Service nennt für den defekten Wärmetauscher genau diese Anzeichen: Kühlwasserverlust, süßliche Geruchsbildung und beschlagene Scheiben. Der Wärmetauscher sitzt im Heizungskasten im Innenraum, deshalb bleibt der Motorraum trocken. Erst wenn sich dort nichts findet, wird in Richtung Zylinderkopfdichtung (CO2-Test) weitergesucht."
+    },
+    {
+     "id": "mt-sk-10",
+     "titel": "Wärmemenge im Wasserbad",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: 6,0 kg Wasser werden von 20 °C auf 90 °C erwärmt. Welche Wärmemenge nimmt das Wasser dabei auf? Rechne mit c = 4,19 kJ/(kg·K) und runde auf ganze kJ.",
+     "einheit": "kJ",
+     "wert": 1760,
+     "fehlbilder": [
+      {
+       "wert": 2263,
+       "warum": "Mit der Endtemperatur 90 °C statt mit dem Temperaturunterschied von 70 K gerechnet."
+      },
+      {
+       "wert": 293,
+       "warum": "Die Masse von 6,0 kg wurde nicht eingesetzt; das ist die Wärmemenge für 1 kg."
+      },
+      {
+       "wert": 420,
+       "warum": "Die spezifische Wärmekapazität fehlt: nur Masse mal Temperaturunterschied gerechnet."
+      }
+     ],
+     "erklaerung": "ΔT = 90 °C − 20 °C = 70 K. Q = m · c · ΔT = 6,0 kg · 4,19 kJ/(kg·K) · 70 K = 1 759,8 kJ, gerundet 1 760 kJ. Ein Temperaturunterschied in °C und in K hat denselben Zahlenwert."
+    },
+    {
+     "id": "mt-sk-11",
+     "titel": "Kraft am Ventilkolben",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Der Kolben eines Öldruckregelventils hat 12 mm Durchmesser. Das Ventil soll bei einem Öldruck von 4,5 bar öffnen. Welche Kraft übt das Öl bei diesem Druck auf den Kolben aus (gleich der nötigen Federkraft)? Runde auf ganze Newton.",
+     "einheit": "N",
+     "wert": 51,
+     "fehlbilder": [
+      {
+       "wert": 509,
+       "warum": "Der Druck wurde nicht umgerechnet: 4,5 bar sind 0,45 N/mm², nicht 4,5 N/mm²."
+      },
+      {
+       "wert": 204,
+       "warum": "Fläche mit π · d² statt π · d² / 4 gerechnet – das ergibt die vierfache Fläche."
+      }
+     ],
+     "erklaerung": "Kolbenfläche A = π · d² / 4 = π · (12 mm)² / 4 ≈ 113,1 mm². Druck p = 4,5 bar = 0,45 N/mm² (1 bar = 0,1 N/mm²). Kraft F = p · A = 0,45 N/mm² · 113,1 mm² ≈ 50,9 N, gerundet 51 N. Ist die Feder schwächer oder gebrochen, öffnet das Ventil zu früh und der Öldruck bleibt zu niedrig; klemmt der Kolben, steigt der Druck zu hoch. Echte Werte: nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-sk-12",
+     "titel": "Auswertung einer Ölverbrauchsmessung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Bei einer Ölverbrauchsmessung werden nach 1 000 km genau 0,6 Liter Öl bis zur Maximalmarke nachgefüllt. Der dokumentierte Kraftstoffverbrauch beträgt 7,5 Liter je 100 km. Wie groß ist der Ölverbrauch in Prozent des Kraftstoffverbrauchs? Runde auf eine Nachkommastelle.",
+     "einheit": "%",
+     "wert": 0.8,
+     "fehlbilder": [
+      {
+       "wert": 8,
+       "warum": "Die Ölmenge von 1 000 km wurde durch den Kraftstoffverbrauch von nur 100 km geteilt; beide Werte müssen sich auf 1 000 km beziehen."
+      },
+      {
+       "wert": 0.6,
+       "warum": "Das ist die Nachfüllmenge in Litern je 1 000 km, nicht der Anteil am Kraftstoffverbrauch."
+      }
+     ],
+     "erklaerung": "Kraftstoffverbrauch auf 1 000 km: 7,5 l · 10 = 75 l. Ölverbrauch = 0,6 l / 75 l = 0,008 = 0,8 %. Kolbenschmidt nennt für moderne Pkw-Motoren höchstens 0,5 % als zulässig (üblich unter 0,05 %). Der Wert ist also erhöht: mit der Herstellerangabe vergleichen und die Ursache suchen – zuerst klären, ob Öl verbrennt (Ölverbrauch) oder durch Undichtigkeiten austritt (Ölverlust)."
+    },
+    {
+     "id": "mt-sk-13",
+     "titel": "Ölwechsel mit Anschraubfilter",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ordne die Arbeitsschritte eines Motorölwechsels mit Anschraubfilter (Ablauf nach den Hinweisen von Kolbenschmidt; fahrzeugspezifische Herstellervorgaben gehen vor).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Motoröl bei betriebswarmem Motor vollständig ablassen"
+      },
+      {
+       "id": "s2",
+       "text": "Alten Ölfilter lösen, Dichtungsreste entfernen und Anlagefläche am Motor reinigen"
+      },
+      {
+       "id": "s3",
+       "text": "Neue Filterdichtung mit Motoröl bestreichen, Filter handfest anschrauben, Ablassschraube nach Herstellervorgabe verschließen"
+      },
+      {
+       "id": "s4",
+       "text": "Freigegebenes Öl zunächst nur bis zur Minimalmarke einfüllen"
+      },
+      {
+       "id": "s5",
+       "text": "Motor starten, bis der Öldruck aufgebaut ist, und im Leerlauf auf Leckagen prüfen"
+      },
+      {
+       "id": "s6",
+       "text": "Motor abstellen, einige Minuten warten, Ölstand messen und bis zur Maximalmarke auffüllen"
+      }
+     ],
+     "erklaerung": "Warmes Öl läuft vollständig ab und schwemmt Fremdkörper mit aus. Der Filter wird bei jedem Ölwechsel getauscht; die Anlagefläche muss sauber sein und die neue Dichtung wird mit Motoröl (nicht mit Fett) bestrichen, sonst dichtet der Filter nicht sicher. Befüllt wird erst nur bis zur Minimalmarke: Der Motor füllt beim ersten Lauf Filter und Kanäle, erst danach zeigt der Messstab den wahren Stand, und es wird bis Maximum ergänzt. So wird weder zu wenig noch zu viel eingefüllt. Das Altöl wird getrennt gesammelt (siehe Thema us-umwelt)."
+    },
+    {
+     "id": "mt-sk-14",
+     "titel": "Öl nach dem Etikett gewählt",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Lehrling hat für einen Diesel-Pkw mit Partikelfilter ein Öl „SAE 5W-30“ aus dem Regal genommen. Auf dem Gebinde steht ACEA A3/B4; die vom Fahrzeughersteller verlangte Freigabe fehlt. Er sagt: „5W-30 ist vorgeschrieben, also passt es.“ Wie beurteilst du diese Überlegung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Richtig: Bei gleicher SAE-Klasse sind Motoröle untereinander frei austauschbar",
+       "warum": "Gleiche Viskosität heißt nicht gleiche Leistung; Additive und Eignung für die Abgasnachbehandlung unterscheiden sich."
+      },
+      {
+       "id": "b",
+       "text": "Falsch gelesen: Für Dieselmotoren zählt nur die Zahl nach dem W, also die 30",
+       "warum": "Beide Zahlen gelten für jeden Motor; sie beschreiben Kälte- und Heißviskosität, keine Motorart."
+      },
+      {
+       "id": "c",
+       "text": "Unwichtig: Die Freigabe ist nur für die Garantie da und technisch ohne Bedeutung",
+       "warum": "Hinter der Freigabe stehen Prüfläufe des Herstellers mit Filtersystem und Motorbauteilen; sie ist technisch begründet."
+      },
+      {
+       "id": "d",
+       "text": "Fehler: SAE nennt nur die Viskosität; Klasse und Freigabe müssen auch passen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Die SAE-Klasse ist eine reine Viskositätseinteilung. Was ein Öl leistet, beschreiben die ACEA-Klassen (C für Motoren mit neuen Abgasnachbehandlungssystemen) und die Herstellerfreigaben; laut ACEA liegt die Zuordnung in der Verantwortung des Motorherstellers. Liqui Moly nennt als Folgen eines falschen Öls unter anderem Garantieverlust und die Zerstörung von Partikelfilter und Katalysator. Eingefüllt wird daher nur ein Öl mit der vorgeschriebenen Freigabe."
+    },
+    {
+     "id": "mt-sk-15",
+     "titel": "Öltropfen im Ausgleichsbehälter",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Im Ausgleichsbehälter eines Pkw schwimmen Öltropfen, am Öleinfülldeckel sitzt heller Schleim. Der Motor hat einen kühlmittelgekühlten Ölkühler. Der CO2-Test am Ausgleichsbehälter bleibt ohne Farbumschlag, die Kompression ist auf allen Zylindern gleichmäßig im Soll. Ein Kollege will sofort den Zylinderkopf abbauen. Wie gehst du fachlich richtig vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zylinderkopf abbauen, denn Öl im Kühlmittel beweist eine defekte Kopfdichtung",
+       "warum": "Öl im Kühlmittel hat laut Mahle mehrere mögliche Ursachen; die Messungen sprechen hier gegen den Brennraum."
+      },
+      {
+       "id": "b",
+       "text": "Zuerst den Ölkühler als zweite mögliche Ursache auf Undichtheit prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Nur Kühlmittel und Motoröl wechseln, weil beide Messungen unauffällig waren",
+       "warum": "Die Vermischung von Öl und Kühlmittel ist ein Befund; ohne Ursachenbehebung kommt sie wieder."
+      },
+      {
+       "id": "d",
+       "text": "Dichtmittel ins Kühlsystem geben, damit sich die undichte Stelle verschließt",
+       "warum": "Dichtmittel kann Kühler und Wärmetauscher verstopfen und behebt keine innere Undichtheit."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Mahle nennt für Öl im Kühlmittel als Ursachen die defekte Zylinderkopfdichtung und den undichten Ölkühler; Öltropfen im Ausgleichsbehälter und heller Schleim am Öleinfülldeckel sind genau das Befundbild des undichten Ölkühlers. CO2-Test und Kompression geben keinen Hinweis auf eine Verbindung zum Brennraum. Also wird zuerst das Bauteil mit dem geringeren Aufwand geprüft, bevor ein Kostenvoranschlag für den Zylinderkopf entsteht. Nach der Reparatur: Kühlsystem gründlich spülen und Motoröl wechseln."
+    },
+    {
+     "id": "mt-sk-16",
+     "titel": "Nachgefüllt nach Farbe",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Nach einem Kühlertausch fehlt Kühlmittel. Ein Kollege füllt großzügig ein Konzentrat aus dem Regal nach: „Ist auch rosa, passt schon.“ Laut Herstellerunterlage ist ein silikathaltiges Mittel einer bestimmten Spezifikation vorgeschrieben; das nachgefüllte ist silikatfrei. Wie beurteilst du die Arbeit?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Fehlerhaft: Es zählt die Spezifikation; entleeren, reinigen, neu befüllen"
+      },
+      {
+       "id": "b",
+       "text": "In Ordnung: Gleiche Farbe bedeutet gleiche Additive, die Mittel sind mischbar",
+       "warum": "Die Farbe dürfen die Anbieter frei wählen; sie ist kein Beweis für den Typ des Mittels."
+      },
+      {
+       "id": "c",
+       "text": "In Ordnung, solange der Frostschutz bei der Messung bis −25 °C reicht",
+       "warum": "Der Frostschutzwert sagt nichts über die Verträglichkeit der Additive und den Korrosionsschutz."
+      },
+      {
+       "id": "d",
+       "text": "Fehlerhaft nur wegen des Konzentrats; mit Wasser verdünnt wäre es zulässig",
+       "warum": "Auch verdünnt bleibt es das falsche Mittel; silikathaltige und silikatfreie Mittel dürfen nicht vermengt werden."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut ADAC dürfen silikathaltige und silikatfreie Kühlerfrostschutzmittel nicht vermengt werden: Chemische Reaktionen können den Korrosionsschutz mindern und durch Verklumpen die Kühlmittelpumpe schädigen. Die Farbe ist kein Beweis für den Typ. Liqui Moly verlangt bei falschem Kühlmittel, die Flüssigkeit vollständig auszutauschen und das System vor der Neubefüllung zu reinigen. Danach mit dem freigegebenen Mittel im vorgeschriebenen Mischungsverhältnis befüllen und entlüften."
+    },
+    {
+     "id": "mt-sk-17",
+     "titel": "Kunde will keine Fehlersuche",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde mit Kühlmittelverlust möchte keine Fehlersuche bezahlen: „Schütten Sie einfach ein Kühlerdichtmittel hinein.“ Mit welcher Begründung berätst du ihn fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Dichtmittel ist die übliche Dauerreparatur, es muss nur doppelt dosiert werden",
+       "warum": "Dichtmittel ist keine fachgerechte Reparatur; mehr davon erhöht nur die Verstopfungsgefahr."
+      },
+      {
+       "id": "b",
+       "text": "Dichtmittel ist gesetzlich verboten, die Werkstatt würde sich strafbar machen",
+       "warum": "Ein solches Verbot gibt es nicht; die Begründung muss technisch sein und stimmen."
+      },
+      {
+       "id": "c",
+       "text": "Dichtmittel kann den Kühler verstopfen; zuerst abdrücken und das Leck orten"
+      },
+      {
+       "id": "d",
+       "text": "Dichtmittel wirkt nur in reinem Wasser, zuerst muss der Frostschutz heraus",
+       "warum": "Reines Wasser ohne Frost- und Korrosionsschutz schadet dem System zusätzlich."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Behr Hella Service und Mahle warnen: Dichtmittel kann zu Verstopfungen führen und die Kühlleistung verringern; bei Undichtheiten keinesfalls Dichtmittel ins Kühlsystem füllen. Die Ursache des Verlusts bleibt außerdem unbekannt – vom losen Schlauch bis zur Zylinderkopfdichtung. Fachgerecht ist das Abdrücken mit Handpumpe und Manometer, um das Leck zu orten. Dem Kunden wird das Risiko eines Motorschadens durch Überhitzung erklärt; lehnt er ab, wird das im Auftrag vermerkt."
+    },
+    {
+     "id": "mt-sk-18",
+     "titel": "Frostschutz richtigstellen",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Ein Kühlsystem fasst 6,0 Liter. Die Messung ergibt nur 30 % Frostschutzanteil, vorgesehen sind 50 %. Wie viele Liter des vorhandenen Gemisches musst du ablassen und durch unverdünntes, freigegebenes Konzentrat ersetzen, damit genau 50 % erreicht werden? Runde auf eine Nachkommastelle.",
+     "einheit": "l",
+     "wert": 1.7,
+     "fehlbilder": [
+      {
+       "wert": 1.2,
+       "warum": "Nur die fehlenden 20 % von 6,0 Litern gerechnet. Mit dem abgelassenen Gemisch geht aber auch Frostschutz verloren, deshalb muss mehr getauscht werden."
+      },
+      {
+       "wert": 3.0,
+       "warum": "Die Hälfte der Füllung zu tauschen ergäbe 65 % Frostschutz – mehr als das zulässige Höchstverhältnis."
+      },
+      {
+       "wert": 2.4,
+       "warum": "Durch den Sollanteil 0,5 statt durch den Wasseranteil des alten Gemisches (0,7) geteilt."
+      }
+     ],
+     "erklaerung": "Sollmenge Frostschutz: 50 % von 6,0 l = 3,0 l; vorhanden: 30 % von 6,0 l = 1,8 l. Wird die Menge x abgelassen und durch Konzentrat ersetzt, gilt (6,0 − x) · 0,3 + x = 3,0, also 1,8 + 0,7 · x = 3,0 und x = 1,2 / 0,7 ≈ 1,71 l, gerundet 1,7 l. Probe: 4,29 l · 0,3 + 1,71 l = 3,0 l. Danach den Motor laufen lassen, bis sich das Kühlmittel durchmischt hat, und den Frostschutz nachmessen."
+    },
+    {
+     "id": "mt-sk-19",
+     "titel": "Prüfplan bei zu hoher Kühlmitteltemperatur",
+     "typ": "reihenfolge",
+     "stufe": 3,
+     "symptom": "Ein Pkw überhitzt wiederholt. Ordne die Prüfschritte nach der Diagnosereihenfolge von Behr Hella Service – vom Einfachen zum Aufwendigen.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Kühlmittelstand, Verunreinigung, Frostschutz, Dichtheit und Riemenspannung prüfen"
+      },
+      {
+       "id": "s2",
+       "text": "Anzeige auf Plausibilität prüfen: Temperaturfühler und Anzeigeinstrument"
+      },
+      {
+       "id": "s3",
+       "text": "Kühler und Kondensator außen auf freien Luftdurchsatz prüfen, dann die Lüfterfunktion"
+      },
+      {
+       "id": "s4",
+       "text": "Thermostat prüfen: Temperatur davor und dahinter, ggf. ausbauen und im Wasserbad testen"
+      },
+      {
+       "id": "s5",
+       "text": "Kühler auf innere Verstopfung prüfen: Temperatur an Ein- und Ausgang, Durchfluss"
+      },
+      {
+       "id": "s6",
+       "text": "Kühlmittelpumpe prüfen: Sitzt das Pumpenrad fest auf der Antriebswelle?"
+      }
+     ],
+     "erklaerung": "Behr Hella Service beginnt mit den Grundprüfungen, die ohne Demontage möglich sind und die häufigsten Ursachen abdecken. Dann wird geklärt, ob die Anzeige überhaupt stimmt – sonst sucht man einen Fehler, den es nicht gibt. Es folgen die Bauteile in der Reihenfolge des Aufwands: Luftseite und Lüfter von außen, Thermostat, Durchfluss des Kühlers und zuletzt die Pumpe, für die meist zerlegt werden muss. Am Ende steht das Ventil im Verschlussdeckel. Jeder Schritt wird dokumentiert, bevor Teile getauscht werden."
+    }
+   ],
+   "offen": [
+    {
+     "id": "mt-sk-o1",
+     "stufe": 2,
+     "frage": "Erkläre einem Lehrling den Weg des Motoröls bei der Druckumlaufschmierung von der Ölwanne bis zurück in die Ölwanne. Gehe dabei auf die Aufgabe von Druckregelventil, Umgehungsventil und Rücklaufsperre ein.",
+     "erwartung": [
+      "Die Ölpumpe saugt das Öl aus der Ölwanne an und drückt es in den Ölkreislauf.",
+      "Das Druckregelventil, das meist in der Ölpumpe sitzt, hält den Druck im Schmiersystem auf einem bestimmten Wert.",
+      "Im Hauptstromölfilter wird der gesamte Ölstrom durch das Filterelement geleitet.",
+      "Über den Hauptölkanal werden die Gleitlager, über die Kurbelwelle die Pleuellager und Kolben sowie der Zylinderkopf versorgt; danach läuft das Öl in die Ölwanne zurück.",
+      "Das Umgehungsventil öffnet bei kaltem, zähem Öl oder stark verschmutztem Filter, damit die Ölversorgung nicht unterbrochen wird, auch wenn das Öl dann ungefiltert ist.",
+      "Die Rücklaufsperre verhindert, dass der Ölfilter bei stehendem Motor leerläuft."
+     ]
+    },
+    {
+     "id": "mt-sk-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde bringt ein günstiges Motoröl „SAE 5W-30“ ohne die vorgeschriebene Herstellerfreigabe mit und verlangt, dass du es einfüllst. Erkläre ihm, was SAE-Klasse, ACEA-Klasse und Herstellerfreigabe aussagen, und begründe, wonach ein Motoröl ausgewählt wird.",
+     "erwartung": [
+      "Die SAE-Klasse beschreibt nur die Viskosität: die Zahl vor dem W das Fließverhalten bei Kälte, die Zahl danach die Viskosität bei 100 °C.",
+      "Die ACEA-Klasse beschreibt die Leistung für einen Einsatzzweck, zum Beispiel A für Pkw-Ottomotoren, B für Pkw-Dieselmotoren und C für Motoren mit neuen Abgasnachbehandlungssystemen.",
+      "Manche Fahrzeughersteller stellen zusätzlich eigene Anforderungen und vergeben dafür Herstellerfreigaben.",
+      "Ausgewählt wird nach der Vorgabe des Fahrzeugherstellers, denn er legt fest, welche Klasse und Freigabe sein Motor braucht.",
+      "Ein falsches Öl kann laut Liqui Moly zu Motorschäden, zum Garantieverlust und zur Zerstörung von Partikelfilter und Katalysator führen."
+     ]
+    },
+    {
+     "id": "mt-sk-o3",
+     "stufe": 3,
+     "frage": "Ein Kunde meldet, dass sein Motor im Stadtverkehr zu heiß wird. Beschreibe deine Diagnosestrategie Schritt für Schritt und begründe die Reihenfolge.",
+     "erwartung": [
+      "Zuerst werden Kühlmittelstand, Verunreinigung, Frostschutz, Dichtheit und Riemenspannung geprüft.",
+      "Dann wird geklärt, ob die angezeigte Temperatur realistisch ist (Temperaturfühler und Anzeigeinstrument).",
+      "Kühler und Kondensator müssen außen frei sein, und der Lüfter muss im Stand oder bei zu wenig Fahrtwind zuschalten; steigt die Temperatur nur im Stau, wird die Lüfterelektrik geprüft.",
+      "Der Thermostat wird über die Temperatur davor und dahinter geprüft und bei Verdacht ausgebaut und im Wasserbad getestet.",
+      "Danach folgen der Kühler auf Verstopfung, die Kühlmittelpumpe auf ein loses Pumpenrad und das Ventil im Verschlussdeckel.",
+      "Die Reihenfolge geht vom Einfachen zum Aufwendigen, damit keine Teile auf Verdacht getauscht werden."
+     ]
+    },
+    {
+     "id": "mt-sk-o4",
+     "stufe": 2,
+     "frage": "Du sollst vor dem Winter das Kühlmittel eines Pkw prüfen und beurteilen. Beschreibe, was du prüfst, welche Werte du erwartest und was du beim Öffnen des Systems und beim Nachfüllen beachtest.",
+     "erwartung": [
+      "Das warme Kühlsystem steht unter Druck: unter 90 °C abkühlen lassen, den Deckel nur bis zur Vorraste öffnen und den Druck ablassen, Schutzbrille und Handschuhe tragen.",
+      "Geprüft werden bei kaltem Motor der Füllstand zwischen Min und Max, Verunreinigungen und der Frostschutz mit Refraktometer oder Spindel.",
+      "Behr Hella Service nennt ein Mischungsverhältnis Wasser zu Frostschutz von 60:40 bis 50:50, das entspricht in der Regel einem Frostschutz von −25 °C bis −40 °C; maßgeblich ist die Vorgabe des Fahrzeugherstellers.",
+      "Unverdünntes Frostschutzmittel verbessert den Schutz nicht: Es gefriert bereits bei ca. −13 °C und führt zu wenig Wärme ab.",
+      "Nachgefüllt wird nur das vom Fahrzeughersteller vorgegebene Kühlmittel; silikathaltige und silikatfreie Mittel werden nicht vermengt, und die Farbe beweist den Typ nicht."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Viskosität",
+     "kurz": "Maß für die innere Reibung einer Flüssigkeit – vereinfacht: wie zäh das Öl fließt."
+    },
+    {
+     "wort": "Mehrbereichsöl",
+     "kurz": "Motoröl mit zwei SAE-Zahlen (z. B. 5W-30), das die Anforderung für Kälte und die für 100 °C erfüllt."
+    },
+    {
+     "wort": "Druckumlaufschmierung",
+     "kurz": "Schmiersystem, bei dem eine Ölpumpe das Öl aus der Ölwanne unter Druck über den Filter zu den Schmierstellen fördert."
+    },
+    {
+     "wort": "Druckregelventil",
+     "kurz": "Ventil, meist in der Ölpumpe, das den Öldruck im Schmiersystem auf einem bestimmten Wert hält."
+    },
+    {
+     "wort": "Umgehungsventil (Bypass)",
+     "kurz": "Ventil am Ölfilter, das bei zähem Öl oder verschmutztem Filter öffnet und das Öl ungefiltert am Filterelement vorbeiführt."
+    },
+    {
+     "wort": "Rücklaufsperre",
+     "kurz": "Ventil im Ölfilter, das verhindert, dass der Filter bei stehendem Motor leerläuft."
+    },
+    {
+     "wort": "Ölverdünnung",
+     "kurz": "Kraftstoff gelangt ins Motoröl, das dadurch dünner wird; der Ölstand kann steigen."
+    },
+    {
+     "wort": "Dehnstoffelement",
+     "kurz": "Mit Wachs gefülltes Arbeitselement im Thermostat, das sich bei Erwärmung ausdehnt und das Ventil bewegt."
+    },
+    {
+     "wort": "Kennfeldthermostat",
+     "kurz": "Thermostat mit Heizelement, das vom Motorsteuergerät nach Kennfeld bestromt wird und so die Kühlmitteltemperatur dem Betriebszustand anpasst."
+    },
+    {
+     "wort": "Visco-Kupplung",
+     "kurz": "Lüfterkupplung, die das Antriebsmoment temperaturabhängig über Silikonöl auf das Lüfterrad überträgt."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Wärmemenge",
+     "formel": "Q = m · c · ΔT",
+     "einheiten": "Q in kJ, m in kg, c in kJ/(kg·K), ΔT in K (gleicher Zahlenwert wie die Differenz in °C)",
+     "beispiel": "Rechenbeispiel: 6,0 kg Wasser von 20 °C auf 90 °C: Q = 6,0 kg · 4,19 kJ/(kg·K) · 70 K = 1 759,8 kJ ≈ 1 760 kJ."
+    },
+    {
+     "name": "Druck, Fläche und Kraft",
+     "formel": "p = F / A, umgestellt F = p · A; Kreisfläche A = π · d² / 4",
+     "einheiten": "F in N, A in mm², p in N/mm²; 1 bar = 0,1 N/mm²",
+     "beispiel": "Rechenbeispiel: Ventilkolben d = 12 mm, p = 4,5 bar = 0,45 N/mm²: A = π · 12² / 4 ≈ 113,1 mm², F = 0,45 · 113,1 ≈ 51 N."
+    },
+    {
+     "name": "Ölverbrauch in Prozent des Kraftstoffverbrauchs",
+     "formel": "Ölverbrauch in % = Nachfüllmenge Öl / Kraftstoffverbrauch · 100 (beide auf dieselbe Strecke bezogen)",
+     "einheiten": "Nachfüllmenge in l je 1 000 km, Kraftstoffverbrauch in l je 1 000 km",
+     "beispiel": "Rechenbeispiel: 0,6 l Öl auf 1 000 km bei 7,5 l/100 km Kraftstoff (= 75 l auf 1 000 km): 0,6 / 75 · 100 = 0,8 %."
+    },
+    {
+     "name": "Frostschutzanteil und Austauschmenge",
+     "formel": "Anteil = V Frostschutz / V gesamt; Austauschmenge x = V gesamt · (Anteil Soll − Anteil Ist) / (1 − Anteil Ist)",
+     "einheiten": "Volumen in l, Anteile als Dezimalzahl (50 % = 0,5); gilt beim Ersetzen durch unverdünntes Konzentrat",
+     "beispiel": "Rechenbeispiel: 6,0 l mit 30 % auf 50 % bringen: x = 6,0 · (0,5 − 0,3) / (1 − 0,3) = 1,2 / 0,7 ≈ 1,7 l ablassen und durch Konzentrat ersetzen."
+    }
+   ]
+  }
+ ]
+}

@@ -899,6 +899,32 @@ server.listen(0, "127.0.0.1", async () => {
     p.once("dialog", (d) => d.accept()); await p.click("#maVerwerfen"); await p.waitForSelector("#maB");
     pruefe((await lsP()).meisterarbeit === null && (await p.evaluate(() => document.activeElement && document.activeElement.id)) === "app", "Verwerfen löscht die Meisterarbeit, Fokus bleibt im Inhalt");
 
+    // P16: Offene Prüfungsfragen, Fachbegriffe und Formeln
+    await p.goto(base + "index.html#/offen"); await p.waitForSelector("#offZufall");
+    const offN = await p.evaluate(() => window.KERN.OFFEN.length);
+    pruefe(offN >= 12 && (await p.$$("a.karte[href^='#/offen/']")).length === offN, "Offene Fragen: alle " + offN + " Fragen in der Liste");
+    const offId = await p.evaluate(() => window.KERN.OFFEN.find((o) => o.thema === "sv-wartung").id);
+    await p.goto(base + "index.html#/offen/" + offId); await p.waitForSelector("#offText");
+    await p.click("#offZeigen");
+    pruefe(!(await p.$(".off-haken")) && /eigene Antwort/.test(await p.textContent("#toast")), "Offene Frage: Musterlösung erst nach eigener Antwort");
+    await p.fill("#offText", "Wartung erhält den Sollzustand, zum Beispiel Ölwechsel. Inspektion stellt den Istzustand fest.");
+    await p.click("#offZeigen"); await p.waitForSelector(".off-haken");
+    const offE = await p.evaluate((id) => window.KERN.OFFEN.find((o) => o.id === id).erwartung.length, offId);
+    pruefe((await p.$$(".off-haken")).length === offE && await p.evaluate(() => document.getElementById("offText").readOnly), "Offene Frage: Erwartungspunkte zum Abhaken, Antwort gesperrt");
+    const haken = await p.$$(".off-haken"); await haken[0].check(); await haken[1].check();
+    await p.click("#offSpeichern"); await p.waitForSelector("#offErgebnis");
+    const offP = JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1"))).offen[offId];
+    pruefe(offP && offP.erfuellt === 2 && offP.n === offE && /Ölwechsel/.test(offP.text) && new RegExp("2 von " + offE + " Punkten").test(await txt("#offErgebnis")), "Offene Frage: Selbstbewertung gespeichert");
+    pruefe(!/undefined|NaN/.test(await txt("main")), "Offene Frage: ohne undefined/NaN");
+    await p.goto(base + "index.html#/thema/sv-wartung/offen"); await p.waitForSelector(".tabinhalt .karten");
+    pruefe(/Prüfungsfragen/.test(await txt(".tabs")) && /zuletzt 2 von/.test(await txt(".tabinhalt")), "Thema: Reiter Prüfungsfragen mit Stand");
+    await p.goto(base + "index.html#/thema/sv-wartung/funktion"); await p.waitForSelector(".tabinhalt article");
+    pruefe(/Fachbegriffe \(\d+\)/.test(await txt(".tabinhalt")) && /Formeln \(\d+\)/.test(await txt(".tabinhalt")), "Thema: Fachbegriffe und Formeln");
+    await p.goto(base + "index.html#/thema/grundstromkreis/offen"); await p.waitForSelector(".tabinhalt");
+    pruefe(!/Prüfungsfragen/.test(await txt(".tabs")), "Thema ohne offene Fragen: kein Reiter");
+    await p.goto(base + "index.html#/offen/gibtsnicht"); await p.waitForSelector("main h2");
+    pruefe(/nicht gefunden/.test(await txt("main")), "Offene Frage: unbekannte ID");
+
     // M10: Lange Prüfungsfälle Modul 3
     await p.goto(base + "index.html#/langfall"); await p.waitForSelector(".karten");
     pruefe((await p.$$("a.karte[href^='#/langfall/']")).length === 5, "Lange Prüfungsfälle: 5 Fälle in der Liste");

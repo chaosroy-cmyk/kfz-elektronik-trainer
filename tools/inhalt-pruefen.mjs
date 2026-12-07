@@ -46,6 +46,30 @@ for (const t of d.themen || []) {
   if (typen.reihenfolge < 1) F(wo + ": kein Reihenfolge-Fall");
   if (s3 < 2) F(wo + ": weniger als 2 Fälle stufe 3");
   if (typen.zahl < 1) W(wo + ": kein Zahl-Fall");
+  // Optionale Zusatzfelder (Paket P16): offene Prüfungsaufgaben mit Erwartungspunkten, Fachbegriffe, Formeln
+  const praefix = ((fa[0] || {}).id || "").replace(/-\d+$/, "");
+  for (const o of t.offen || []) {
+    const ow = wo + " offen " + o.id;
+    if (!o.id || ids.has(o.id) || !/-o\d+$/.test(o.id) || (praefix && o.id.indexOf(praefix + "-o") !== 0)) F(ow + ": id fehlt/doppelt oder nicht „<präfix>-oN“"); ids.add(o.id);
+    if (![2, 3].includes(o.stufe)) F(ow + ": stufe 2 oder 3");
+    txt(o.frage, ow + ".frage");
+    const e = o.erwartung || [];
+    if (e.length < 3 || e.length > 7) F(ow + ": 3–7 Erwartungspunkte");
+    e.forEach((x, i) => txt(x, ow + " erwartung " + (i + 1)));
+    if (/'/.test(JSON.stringify(o))) F(ow + ": Apostroph ' im Text");
+  }
+  const bw = new Set();
+  for (const b of t.begriffe || []) {
+    txt(b.wort, wo + " begriff.wort"); txt(b.kurz, wo + " begriff " + b.wort + ".kurz");
+    if (bw.has(b.wort)) F(wo + ": Begriff doppelt " + b.wort); bw.add(b.wort);
+    if (/'/.test(JSON.stringify(b))) F(wo + " begriff " + b.wort + ": Apostroph ' im Text");
+  }
+  for (const x of t.formeln || []) {
+    const fw = wo + " formel " + x.name;
+    ["name", "formel", "einheiten", "beispiel"].forEach((k) => txt(x[k], fw + "." + k));
+    if (x.beispiel && !/^Rechenbeispiel/.test(x.beispiel)) F(fw + ": beispiel beginnt nicht mit „Rechenbeispiel“");
+    if (/'/.test(JSON.stringify(x))) F(fw + ": Apostroph ' im Text");
+  }
 }
 /** Ein Fall (auch ein Schritt eines langen Prüfungsfalls). Ergebnis: true bei stufe 3. */
 function pruefeFall(f, fw, typen) {

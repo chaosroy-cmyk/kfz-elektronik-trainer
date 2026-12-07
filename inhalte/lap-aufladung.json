@@ -1,0 +1,1373 @@
+{
+ "bereich": "motor",
+ "quellen": {
+  "mt-al-bosch": "Konrad Reif (Hrsg.), Ottomotor-Management – Steuerung, Regelung und Überwachung, Bosch Fachinformation Automobil, 4. Aufl., Springer Vieweg, Leseprobe Kapitel „Grundlagen des Ottomotors“ (Zylinderfüllung, Aufladung) : https://content.e-bookshelf.de/media/reading/L-3940024-de9c224ba5.pdf",
+  "mt-al-mahle": "MAHLE Aftermarket, Broschüre „Turbolader – Schadensbilder, Ursachen, Abhilfe und Vermeidung“ (mahled-309/03.2024) : https://www.mahle-aftermarket.com/media/homepage/facelift/media-center/engine-components_turbocharger/damage/vde_07_schadensbroschuere_turbolader_2024_web_doppelseiten.pdf",
+  "mt-al-mahle-check": "MAHLE Aftermarket, „Der MAHLE Turbo-Check“ (Diagnose-Matrix und Prüfliste vor, während und nach dem Einbau, 2024) : https://www.mahle-aftermarket.com/media/homepage/facelift/media-center/engine-components_turbocharger/turbo-check/2024_turbo_check_de_screen.pdf",
+  "mt-al-bw": "BorgWarner Aftermarket, „Fehlersuche bei Turboladern“ (Diagnose-Matrix, Wartung und Pflege), abgerufen am 07.12.2026 : https://www.borgwarner.com/de/aftermarket/boosting-technologies/troubleshooting",
+  "mt-al-garrett-ts": "Garrett Motion, „Turbo – Fehlerbehebung und Schadensanalyse“ (Checkliste und vier Schadenskategorien) : https://www.garrettmotion.com/wp-content/uploads/2018/07/troubleshooting-de.pdf",
+  "mt-al-garrett-inst1": "Garrett Motion Knowledge Center, „[Part 1] Garrett turbocharger installation guide – Rules to be strictly followed“ (englisch), abgerufen am 07.12.2026 : https://www.garrettmotion.com/knowledge-center-category/aftermarket/part-1-garrett-turbocharger-installation-guide",
+  "mt-al-garrett-inst2": "Garrett Motion Knowledge Center, „[Part 2] Garrett turbocharger installation guide – Steps to proper turbo installation“ (englisch), abgerufen am 07.12.2026 : https://www.garrettmotion.com/knowledge-center-category/aftermarket/part-2-garrett-turbocharger-installation-guide/",
+  "mt-al-garrett-pr": "Garrett Motion, Turbo Tech 103 (Expert): Compressor Mapping – Pressure Ratio (englisch) : https://www.garrettmotion.com/wp-content/uploads/2018/06/Turbo-Tech-103.pdf",
+  "mt-al-ms-oel": "MS Motorservice International (Kolbenschmidt, Pierburg), Broschüre „Ölverbrauch und Ölverlust“, Kap. 2.4 Ungünstige Betriebsbedingungen des Turboladers : https://www.ms-motorservice.com/MediaAssets/oelverbrauch-und-oelverlust_51733.pdf",
+  "mt-al-pb-epv": "MS Motorservice (Pierburg), Service Information SI 0087 „Elektropneumatische Ventile – Technische Information“ (03/21) : https://www.ms-motorservice.com/MediaAssets/elektropneumatische-ventile-technische-information_51139.pdf",
+  "mt-al-pb-suv": "MS Motorservice (Pierburg), Service Information SI 0103 „Elektrische Schubumluftventile – Technik gegen das Turboloch“ (11/21) : https://www.ms-motorservice.com/MediaAssets/elektrische-schubumluftventile-technik-gegen-das-turboloch_51617.pdf",
+  "mt-al-pb-umfeld": "MS Motorservice (Pierburg), Service Information SI 0089 „Bei Beanstandungen an Turboladern immer auch das Umfeld prüfen“ (02/07) : https://www.ms-motorservice.com/MediaAssets/bei-beanstandungen-an-turboladern-auch-das-umfeld-pruefen_51808.pdf",
+  "mt-al-hella-ldr": "HELLA TECH WORLD, „Elektronische Ladedruckregelung – Turboladeraktuator prüfen“, abgerufen am 07.12.2026 : https://www.hella.com/techworld/de/technik/elektrik-und-elektronik/elektronische-ladedruckregelung-turboladeraktuator-pruefen/",
+  "mt-al-hella-a6": "HELLA TECH WORLD, Reparaturhinweis „Audi A6 – Abgaskontrollleuchte ist aktiviert“ (1,9 TDI mit VTG-Turbolader, Baujahr 1998 bis 2003) : https://hella.com/techworld/de/bi/pdf/audi-a6-abgaskontrollleuchte-ist-aktiviert/audi_a6_abgaskontrollleuchte_ist_aktiviert.pdf",
+  "mt-al-vw190": "Volkswagen AG, Self-Study Programme 190 „Adjustable Turbocharger – Design and Function“ (englische Ausgabe des Selbststudienprogramms 190; Kopie auf vag-technique.fr) : https://www.vag-technique.fr/ext_files/ssp/vw/SSP_190_Adjustable_Turbocharger_English.pdf",
+  "mt-al-audi-v6": "AUDI AG, Medieninformation „V6-Diesel-Motor für Audi Q5 und Audi A6“ (elektrisch angetriebener Verdichter), abgerufen am 07.12.2026 : https://www.audi.com/de/medieninformationen/v6-diesel-motor-fuer-audi-q5-und-audi-a6-16913",
+  "mt-al-audi-sq7": "AUDI AG, Audi Technology Portal, „Audi SQ7 TDI – V8 TDI with electric powered compressor and 48 volt electrical subsystem“ (englisch), abgerufen am 07.12.2026 : https://audi-technology-portal.de/en/drivetrain/engine-efficiency-technologies/audi-sq7-tdi-v8-tdi-with-electric-powered-compressor-and-48-volt-electrical",
+  "mt-al-btu": "BTU Cottbus-Senftenberg, AG Experimentalphysik, Versuchsanleitung W06 „Gasgesetze“ (Hochschulskript) : https://www-docs.b-tu.de/ag-experimentalphysik/public/versuchsanleitungen/W06-Gasgesetze.pdf",
+  "mt-al-spektrum": "Spektrum Akademischer Verlag, Lexikon der Geowissenschaften, Stichwort „Luftdichte“, abgerufen am 07.12.2026 : https://www.spektrum.de/lexikon/geowissenschaften/luftdichte/9768",
+  "mt-al-autolex": "Mein Autolexikon (Lexikon der Teilehersteller-Initiative „Qualität ist Mehrwert“), Stichwort „Ladeluftkühler“ (Sekundärquelle) : https://www.mein-autolexikon.de/lexikon/antrieb/ladeluftkuehler.pdf",
+  "mt-al-bgs": "BGS technic, Bedienungsanleitung Art. 8959 „Turboladesystem-Abdrücksatz für LKW“ (Prüfgerätehersteller) : https://media.contorion.de/content/pdf/bgs_technic/de/8959_d_e.pdf",
+  "mt-al-laser": "Laser Tools (The Tool Connection Ltd.), Produktinformation 8831 „Diagnostischer Leckdetektor-Kit mit Rauchmaschine“ (Prüfgerätehersteller) : https://www.lasertools.co.uk/pis/8831_PIS_DE.pdf"
+ },
+ "werte": [
+  {
+   "key": "mt-al-fuellung",
+   "t": "Drehmoment und Füllung (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Das erreichbare Drehmoment ist proportional zur Frischgasfüllung; das Höchstdrehmoment lässt sich nur durch Verdichten der Luft vor dem Zylinder (Aufladung) steigern",
+   "s": "belegt",
+   "q": "mt-al-bosch",
+   "zitat": "ment ist proportional zu der Frischgasfül-",
+   "n": "Satz im Original (mit Zeilentrennungen): „Das bei homogener, stöchiometrischer Gemischverteilung erreichbare Drehmoment ist proportional zu der Frischgasfüllung. Daher kann das maximale Drehmoment lediglich durch die Verdichtung der Luft vor Eintritt in den Zylinder (Aufladung) gesteigert werden.“"
+  },
+  {
+   "key": "mt-al-liefergrad",
+   "t": "Liefergrad bei Aufladung (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Mit Aufladung kann der Liefergrad, bezogen auf Normbedingungen, größer als eins werden",
+   "s": "belegt",
+   "q": "mt-al-bosch",
+   "zitat": "gesteigert werden. Mit der Aufladung kann",
+   "n": "Weiter im Original: „der Liefergrad, bezogen auf Normbedingungen, auf Werte größer als eins erhöht werden.“ (über Zeilentrennungen)."
+  },
+  {
+   "key": "mt-al-mech",
+   "t": "Mechanische Aufladung (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Mechanisch angetriebene Verdichter werden von der Kurbelwelle des Motors angetrieben",
+   "s": "belegt",
+   "q": "mt-al-bosch",
+   "zitat": "bei der mechanischen Aufladung, welche von der Kurbelwelle des Motors angetrieben werden."
+  },
+  {
+   "key": "mt-al-atl",
+   "t": "Abgasturboaufladung (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Der Verdichter des Abgasturboladers wird nicht von der Kurbelwelle, sondern von einer Abgasturbine im Abgastrakt angetrieben, die die Enthalpie (den Energieinhalt) des Abgases nutzt",
+   "s": "belegt",
+   "q": "mt-al-bosch",
+   "zitat": "Verdichter des Abgasturboladers nicht von der Kurbelwelle angetrieben, sondern von einer Abgasturbine"
+  },
+  {
+   "key": "mt-al-vwprinzip",
+   "t": "Grundprinzip Abgasturbolader und Ladeluftkühler (VW)",
+   "v": null,
+   "u": null,
+   "text": "Das Abgas enthält Wärme- und Bewegungsenergie, die die Turbine antreibt; der Verdichter erwärmt die Ansaugluft beim Verdichten und senkt so ihre Dichte, der Ladeluftkühler kühlt sie wieder und erhöht die Dichte",
+   "s": "belegt",
+   "q": "mt-al-vw190",
+   "zitat": "The intake air is cooled down again in the air intercooler, thereby increasing its density.",
+   "n": "Davor: „The exhaust gas of an engine contains both thermal and kinetic energy.“ und „heating it up and thus reducing its density.“"
+  },
+  {
+   "key": "mt-al-downsizing",
+   "t": "Downsizing (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Ein turboaufgeladener Motor gleicher Leistung kann mit kleinerem Hubraum und geringerem Gewicht ausgelegt werden",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Hubraum und daher geringerem Gewicht ausgelegt werden (Downsizing)."
+  },
+  {
+   "key": "mt-al-pr",
+   "t": "Druckverhältnis des Verdichters (Garrett)",
+   "v": null,
+   "u": null,
+   "text": "Druckverhältnis = absoluter Druck am Verdichteraustritt geteilt durch absoluten Druck am Verdichtereintritt; beide Drücke als Absolutdruck",
+   "s": "belegt",
+   "q": "mt-al-garrett-pr",
+   "zitat": "is defined as the Absolute outlet pressure divided by the Absolute inlet pressure.",
+   "n": "Weiter: „It is important to use units of Absolute Pressure for both P1c and P2c.“"
+  },
+  {
+   "key": "mt-al-ueberdruck",
+   "t": "Ladedruckanzeige zeigt Überdruck (Garrett)",
+   "v": null,
+   "u": null,
+   "text": "Ladedruckanzeigen messen den Druck relativ zum Atmosphärendruck (Überdruck); Absolutdruck = Überdruck + Umgebungsdruck",
+   "s": "belegt",
+   "q": "mt-al-garrett-pr",
+   "zitat": "Boost gauges measure the manifold pressure relative to atmospheric pressure",
+   "n": "Rechenweg der Quelle: „12 psig + 14.7 psia = 26.7 psi absolute pressure in the manifold“."
+  },
+  {
+   "key": "mt-al-kelvin",
+   "t": "Absolute Temperatur",
+   "v": 273.15,
+   "u": "K",
+   "text": "T = Celsius-Temperatur + 273,15 K",
+   "s": "belegt",
+   "q": "mt-al-btu",
+   "zitat": "𝑇 = 𝜗 + 273,15 K"
+  },
+  {
+   "key": "mt-al-gasgesetz",
+   "t": "Zustandsgleichung idealer Gase",
+   "v": null,
+   "u": null,
+   "text": "p · V = m · R · T mit der spezifischen Gaskonstante R, deren Wert von der Gasart abhängt; daraus Dichte ρ = m / V = p / (R · T)",
+   "s": "belegt",
+   "q": "mt-al-btu",
+   "zitat": "Den Proportionalitätsfaktor bezeichnet man als spezifische Gaskonstante",
+   "n": "Gleichung (7) der Versuchsanleitung: p · V = m · R_S · T. Die Umstellung auf die Dichte steht wörtlich im Lexikon der Geowissenschaften: „spezifische Gasgleichung p = ρ·Rl·T“."
+  },
+  {
+   "key": "mt-al-rluft",
+   "t": "Spezifische Gaskonstante trockener Luft",
+   "v": 287.05,
+   "u": "J/(kg K)",
+   "text": null,
+   "s": "belegt",
+   "q": "mt-al-spektrum",
+   "zitat": "Rl = 287,05 J/(kg K) ist die spezifische Gaskonstante trockener Luft."
+  },
+  {
+   "key": "mt-al-rho20",
+   "t": "Dichte trockener Luft bei 20 °C und 1000 hPa",
+   "v": 1.188,
+   "u": "kg/m³",
+   "text": null,
+   "s": "belegt",
+   "q": "mt-al-spektrum",
+   "zitat": "den Wert ρ = 1,188 kg/m3",
+   "n": "Kontrollrechnung: 100 000 Pa / (287,05 J/(kg K) · 293,15 K) = 1,188 kg/m³."
+  },
+  {
+   "key": "mt-al-zweiprobleme",
+   "t": "Ungeregelter Lader: zwei Probleme (VW)",
+   "v": null,
+   "u": null,
+   "text": "Im oberen Drehzahlbereich ist die Turbinendrehzahl hoch und die Luft wird stärker verdichtet als nötig; im unteren Drehzahlbereich erreicht die Turbine die nötige Drehzahl nicht (Turboloch)",
+   "s": "belegt",
+   "q": "mt-al-vw190",
+   "zitat": "the engine is unable to deliver the desired power output (turbo lag)."
+  },
+  {
+   "key": "mt-al-begrenzung",
+   "t": "Zweck der Ladedruckregelung (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Der maximale Ladedruck wird meist über eine Ladedruckregelung begrenzt, um Turbolader und Motor nicht zu zerstören",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Um den Turbolader und den Motor nicht zu zerstören"
+  },
+  {
+   "key": "mt-al-kennfeld",
+   "t": "Ladedruckregelung nach Kennfeld (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Der benötigte Ladedruck wird nach einem Kennfeld im Motorsteuergerät geregelt; die Ladedruckregelung passt den Ladedruck an den Lastzustand an und schützt Motor und Turbolader",
+   "s": "belegt",
+   "q": "mt-al-hella-ldr",
+   "zitat": "Um den Ladedruck an den jeweiligen Lastzustand anzupassen und Motor und Turbolader zu schützen, wird eine Ladedruckregelung benötigt."
+  },
+  {
+   "key": "mt-al-laufzeug",
+   "t": "Laufzeug (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Laufzeug = Turbinenrad mit Welle und Verdichterrad; das Turbinenrad sitzt auf der Abgasseite",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Das Herzstück des Turboladers ist das Laufzeug, bestehend aus Turbinenrad mit Welle und Verdichterrad."
+  },
+  {
+   "key": "mt-al-drehzahl",
+   "t": "Drehzahl des Laufzeugs kleiner Turbolader",
+   "v": 300000,
+   "u": "1/min",
+   "text": "bis zu 300.000 Umdrehungen pro Minute",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "erreicht das Laufzeug bis zu 300.000 U/min.",
+   "n": "BorgWarner nennt ebenfalls „bis zu 300.000 Umdrehungen pro Minute“; MS Motorservice nennt „bis zu 330.000 U/min“."
+  },
+  {
+   "key": "mt-al-oelkuehlung",
+   "t": "Motoröl schmiert und kühlt den Lader (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Bei zu niedrigem Ölstand erhält der Turbolader nur unzureichende Ölschmierung und -kühlung",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "eine unzureichende Ölschmierung und -kühlung."
+  },
+  {
+   "key": "mt-al-dichtung",
+   "t": "Abdichtung des Laders (MS Motorservice)",
+   "v": null,
+   "u": null,
+   "text": "Keine Radialwellendichtringe aus Elastomer; hinter Turbinen- und Verdichterrad je eine Labyrinthdichtung; Öl, Luft und Abgas aus dem Lagergehäuse laufen über die Rücklaufleitung zur Ölwanne",
+   "s": "belegt",
+   "q": "mt-al-ms-oel",
+   "zitat": "Hinter dem Turbinen- und Verdichterrad befindet sich je eine Labyrinthdichtung",
+   "n": "Weiter: „werden über eine Rücklaufleitung zur Ölwanne zurückgeführt.“"
+  },
+  {
+   "key": "mt-al-oelaustritt-ms",
+   "t": "Gründe für Ölaustritt am Lader (MS Motorservice)",
+   "v": null,
+   "u": null,
+   "text": "Meist ist das Druckgleichgewicht wegen der Öl-/Gasrücklaufleitung gestört: Rücklauf verstopft, geknickt, eingeengt oder verkokt, Ölstand zu hoch, Kurbelgehäuseinnendruck zu hoch (Blow-by oder Entlüftung)",
+   "s": "belegt",
+   "q": "mt-al-ms-oel",
+   "zitat": "ist meistens das Druckgleichgewicht aufgrund von Problemen mit der Öl-/Gasrücklaufleitung gestört."
+  },
+  {
+   "key": "mt-al-bypass",
+   "t": "Lader mit Bypass (Wastegate) und Druckdose (VW)",
+   "v": null,
+   "u": null,
+   "text": "Im oberen Drehzahlbereich strömt ein Teil des Abgases am Turbolader vorbei; im unteren Drehzahlbereich ist das System wirkungslos; der Bypass wird über eine Druckdose geöffnet und geschlossen",
+   "s": "belegt",
+   "q": "mt-al-vw190",
+   "zitat": "The by-pass is opened or closed by means of a pressure box.",
+   "n": "Davor: „However, this system is ineffectual at the lower end of the speed range.“"
+  },
+  {
+   "key": "mt-al-vtg-vw",
+   "t": "VTG: Wirkung der Leitschaufeln (VW)",
+   "v": null,
+   "u": null,
+   "text": "Enger Querschnitt vor dem Turbinenrad: Abgas strömt schneller, Turbine dreht schneller, Ladedruck schon bei niedriger Motordrehzahl; bei hoher Drehzahl geben die Schaufeln einen größeren Querschnitt frei, der gesamte Abgasstrom geht durch die Turbine",
+   "s": "belegt",
+   "q": "mt-al-vw190",
+   "zitat": "The high turbine speed at low engine speed generates the required charge pressure.",
+   "n": "Weiter: „In contrast to the by-pass, the entire exhaust gas“ (Strom durch die Turbine)."
+  },
+  {
+   "key": "mt-al-vtg-notlauf",
+   "t": "VTG mit Unterdruckdose am VW 1,9 TDI: Stellung ohne Ansteuerung",
+   "v": null,
+   "u": null,
+   "text": "Beispiel VW 1,9 TDI: Magnetventil stromlos = Atmosphärendruck an der Dose = steile Schaufelstellung (größter Querschnitt, wenig Ladedruck); das ist zugleich die Notlaufstellung; voller Unterdruck = flache Stellung für schnellen Ladedruckaufbau",
+   "s": "herstellerabhaengig",
+   "q": "mt-al-vw190",
+   "zitat": "This position is also the adjustment used in emergency operation.",
+   "n": "Davor: „The solenoid valve is currentless. Atmospheric pressure is fed into the low- pressure box.“ Nur Beispiel dieses Motors; andere Systeme nach Herstellervorgabe."
+  },
+  {
+   "key": "mt-al-vtg-hella",
+   "t": "VTG: Verstellring und Leitschaufeln (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Der Aktuator bewegt den Verstellring, alle Leitschaufeln werden synchron verstellt und der Turbineneingangsbereich verkleinert oder vergrößert; VTG geschlossen: Strömungsgeschwindigkeit wird erhöht",
+   "s": "belegt",
+   "q": "mt-al-hella-ldr",
+   "zitat": "werden alle Leitschaufeln synchron verstellt und somit der Turbineneingangsbereich verkleinert oder vergrößert."
+  },
+  {
+   "key": "mt-al-aktuator",
+   "t": "Elektrischer Turboladeraktuator (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Elektromotor mit Getriebe und berührungslosem Positionssensor; Ansteuerung je nach Ausführung über CAN-Bus oder pulsweitenmoduliertes Signal (PWM)",
+   "s": "belegt",
+   "q": "mt-al-hella-ldr",
+   "zitat": "Die Kommunikation im Fahrzeug ist je nach Ausführung sowohl über CAN-Bus als auch über ein pulsweitenmoduliertes Signal (PWM) möglich."
+  },
+  {
+   "key": "mt-al-einheit",
+   "t": "Lader und Aktuator als abgestimmte Einheit (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Turbolader und elektromechanischer Aktuator werden vor dem Einbau exakt aufeinander abgestimmt; der Lader ist mit seinen Komponenten als Einheit zu diagnostizieren",
+   "s": "belegt",
+   "q": "mt-al-hella-ldr",
+   "zitat": "Der Turbolader mit seinen einzelnen Komponenten sollte immer als Einheit betrachtet und diagnostiziert werden."
+  },
+  {
+   "key": "mt-al-vtgruss",
+   "t": "Ruß macht die Leitschaufeln schwergängig (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Rußablagerungen verschlechtern die Gangbarkeit der Leitschaufeln; der Stellantrieb braucht mehr Drehmoment, am Ende Getriebeschaden am Aktuator und Fehlereintrag",
+   "s": "belegt",
+   "q": "mt-al-hella-ldr",
+   "zitat": "Durch diese Rußbildung wird die Gangbarkeit der Leitschaufeln verschlechtert."
+  },
+  {
+   "key": "mt-al-nichtverstellen",
+   "t": "Einstellungen des Laders nicht verändern (Garrett)",
+   "v": null,
+   "u": null,
+   "text": "Einstellungen und Kalibrierung des Laders nicht ändern; bei VTG-Ladern den Mindestanschlag der Leitschaufeln keinesfalls verstellen",
+   "s": "belegt",
+   "q": "mt-al-garrett-inst1",
+   "zitat": "Do not change any of the settings or calibration of a turbo",
+   "n": "Weiter: „For VNT turbos, do not adjust minimum vane open position under any circumstances“."
+  },
+  {
+   "key": "mt-al-epw",
+   "t": "Druckwandler (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "Der Druckwandler bildet aus Unterdruck und Atmosphärendruck einen Mischdruck (Steuerdruck) für die Unterdruckdose und wird durch Pulsweitenmodulation angesteuert; eingesetzt u. a. für VTG-Lader",
+   "s": "belegt",
+   "q": "mt-al-pb-epv",
+   "zitat": "Druckwandler werden durch Pulsweitenmodulation angesteuert.",
+   "n": "Davor: „Aus Unterdruck und Atmosphärendruck wird im Druckwandler ein Mischdruck (Steuerdruck) gebildet“."
+  },
+  {
+   "key": "mt-al-euv",
+   "t": "Umschaltventil und Unterdruck als Hilfsenergie (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "Umschaltventile schalten Druck oder Unterdruck zwischen zwei Anschlüssen um, u. a. an Ladedruckregelventilen (Wastegate); der Unterdruck kommt aus dem Saugrohr oder von der Vakuumpumpe",
+   "s": "belegt",
+   "q": "mt-al-pb-epv",
+   "zitat": "(durch Saugrohrunterdruck oder Vakuumpumpe).",
+   "n": "Aufzählung der Einsatzorte von Umschaltventilen: „Ladedruckregelventilen (Wastegate)“."
+  },
+  {
+   "key": "mt-al-obd",
+   "t": "OBD überwacht elektropneumatische Ventile nur elektrisch (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "Elektropneumatische Ventile werden von der OBD nicht auf Funktion, sondern nur auf Durchgang, Kurzschluss und Masseschluss überwacht; Dichtheit mit der Handunterdruckpumpe prüfbar",
+   "s": "belegt",
+   "q": "mt-al-pb-epv",
+   "zitat": "nicht auf Funktion, sondern nur auf Durchgang,",
+   "n": "Weiter: „Die Dichtheit eines elektropneumatischen Ventils kann sehr leicht mit einer Handunterdruckpumpe geprüft werden.“"
+  },
+  {
+   "key": "mt-al-umfeld",
+   "t": "Umfeld des Laders prüfen (Pierburg SI 0089)",
+   "v": null,
+   "u": null,
+   "text": "Bei Leistungsverlust, Rucken, Schwarzrauch und Notlauf wird der Fehler oft dem Lader zugeschrieben; mögliche Ursachen sind auch defekte elektropneumatische Ventile, eine Vakuumpumpe mit zu wenig Unterdruck und Leckagen im Unterdrucksystem",
+   "s": "belegt",
+   "q": "mt-al-pb-umfeld",
+   "zitat": "Leckagen im Unterdrucksystem",
+   "n": "Weiter: „defekte elektropneumatische Ventile“; Beanstandung: „Fahrzeug geht in Notlauf“."
+  },
+  {
+   "key": "mt-al-suv",
+   "t": "Schubumluftventil (Pierburg)",
+   "v": null,
+   "u": null,
+   "text": "Bei plötzlich schließender Drosselklappe entsteht hinter dem Verdichter ein Staudruck, der das Verdichterrad stark abbremst; das Schubumluftventil gibt im Schubbetrieb einen Bypass zur Saugseite frei und schließt beim erneuten Gasgeben",
+   "s": "belegt",
+   "q": "mt-al-pb-suv",
+   "zitat": "einen Bypass zur Saugseite frei und sorgt so für einen raschen",
+   "n": "Weiter: „Druckabfall auf der Verdichterseite.“ und „schließt das Schubumluftventil“."
+  },
+  {
+   "key": "mt-al-llk",
+   "t": "Ladeluftkühler: Bauarten (Mein Autolexikon)",
+   "v": null,
+   "u": null,
+   "text": "Wärmetauscher im Ansaugtrakt zwischen Verdichter und Einlassventil, luft- oder wassergekühlt; kühlere Ladeluft verringert beim Ottomotor die Klopfneigung",
+   "s": "sekundaer",
+   "q": "mt-al-autolex",
+   "zitat": "Sie sind entweder luft- oder wassergekühlt."
+  },
+  {
+   "key": "mt-al-eav",
+   "t": "Elektrisch angetriebener Verdichter am Beispiel Audi V6 TDI",
+   "v": 48,
+   "u": "V",
+   "text": "sitzt hinter Turbolader und Ladeluftkühler, wird aus dem 48-Volt-Bordsystem gespeist",
+   "s": "herstellerabhaengig",
+   "q": "mt-al-audi-v6",
+   "zitat": "Er wird über das 48-Volt-Bordsystem gespeist.",
+   "n": "Davor: „Der elektrisch angetriebene Verdichter befindet sich in der Ansaugluftstrecke hinter dem konventionellen Turbolader und dem Ladeluftkühler.“ Nur Beispiel dieses Motors."
+  },
+  {
+   "key": "mt-al-eav2",
+   "t": "Elektrischer Verdichter braucht keine Abgasenergie (Audi)",
+   "v": null,
+   "u": null,
+   "text": "Der elektrisch angetriebene Verdichter braucht keine Abgasenergie für den Ladedruckaufbau und kann deshalb jederzeit eingesetzt werden",
+   "s": "belegt",
+   "q": "mt-al-audi-sq7",
+   "zitat": "Because the EPC does not require any exhaust-gas energy to develop boost, it can be used at any time"
+  },
+  {
+   "key": "mt-al-register",
+   "t": "Registeraufladung am Beispiel Audi SQ7 TDI",
+   "v": null,
+   "u": null,
+   "text": "Bei niedriger Drehzahl arbeitet nur ein Abgasturbolader, bei höherer Last und Drehzahl wird der zweite zugeschaltet (sequential charging)",
+   "s": "herstellerabhaengig",
+   "q": "mt-al-audi-sq7",
+   "zitat": "only one turbocharger is used at low engine speeds. The second is activated additionally at higher loads and engine speeds.",
+   "n": "Nur Beispiel dieses Motors."
+  },
+  {
+   "key": "mt-al-90",
+   "t": "Anteil der Laderschäden mit vier vermeidbaren Ursachen (BorgWarner)",
+   "v": 90,
+   "u": "%",
+   "text": "Fremdkörper in Turbine oder Verdichter, Schmutz im Öl, mangelnde Ölversorgung, überhöhte Abgastemperaturen",
+   "s": "belegt",
+   "q": "mt-al-bw",
+   "zitat": "90 % aller Turboladerschäden entstehen durch folgende Ursachen:"
+  },
+  {
+   "key": "mt-al-vier",
+   "t": "Vier Schadenskategorien (Garrett)",
+   "v": null,
+   "u": null,
+   "text": "Fremdkörper; nicht ausreichende Schmierung; Verschmutzung des Schmieröls; Überschreitung der Höchstdrehzahl und Überhitzung",
+   "s": "belegt",
+   "q": "mt-al-garrett-ts",
+   "zitat": "Schäden am Turbolader lassen sich in die folgenden vier Kategorien unterteilen:"
+  },
+  {
+   "key": "mt-al-symptom",
+   "t": "Laderdefekt ist oft nur ein Symptom (Garrett, BorgWarner)",
+   "v": null,
+   "u": null,
+   "text": "Bei vermutetem Defekt den Lader nicht sofort wechseln; mit der Fehlersuche nicht beim Turbolader beginnen",
+   "s": "belegt",
+   "q": "mt-al-bw",
+   "zitat": "sollte man mit der Fehlersuche nicht beim Turbolader beginnen.",
+   "n": "Garrett: „Bei einem vermuteten Defekt des Turboladers sollte dieser nicht sofort ausgewechselt werden“."
+  },
+  {
+   "key": "mt-al-ursache",
+   "t": "Ausfallursache zuerst beheben (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Voraussetzung für eine erfolgreiche Reparatur sind Analyse und Beheben der Ausfallursache, sonst droht der erneute Ausfall des neuen Laders nach kurzer Zeit",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Voraussetzung für eine erfolgreiche Reparatur sind die Analyse und das Beheben der Ausfallursache."
+  },
+  {
+   "key": "mt-al-oelmangel",
+   "t": "Schmierungsmangel (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Schmierungsmangel zählt zu den häufigsten Ausfallursachen; bei zu wenig Öl tritt der Schaden innerhalb kürzester Zeit ein; Kennzeichen u. a. deutlich verfärbter Wellenschaft",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Wird der Turbolader mit zu wenig Öl versorgt, tritt der Schaden innerhalb kürzester Zeit ein.",
+   "n": "Weiter: „Der Wellenschaft weist eine deutliche Verfärbung auf“ … „Ursache ist Schmierungs- mangel.“"
+  },
+  {
+   "key": "mt-al-heiss",
+   "t": "Heiß abgestellter Motor (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Wird der Motor heiß abgestellt, kann die Ölzulaufbohrung verkoken; nach hoher Beanspruchung mit moderaten Drehzahlen kaltfahren",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Wurde der Motor heiß abgestellt, kann die Ölzulaufbohrung verkoken",
+   "n": "Abhilfe: „Der Motor muss warm- und kaltgefahren werden.“ und „immer unter moderaten Drehzahlen kaltgefahren werden.“"
+  },
+  {
+   "key": "mt-al-kalt",
+   "t": "Kalter Motor sofort hoch gedreht (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Wird der kalte Motor sofort auf hohe Drehzahlen gebracht, kann der Ölfilm im Turbolader abreißen",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "kann der Ölfilm im Turbolader abreißen."
+  },
+  {
+   "key": "mt-al-dichtmittel",
+   "t": "Flüssigdichtmittel am Ölanschluss (Mahle, Garrett)",
+   "v": null,
+   "u": null,
+   "text": "Eine falsche Flanschdichtung oder Flüssigdichtmittel kann den Querschnitt der Zulaufbohrung im Lagergehäuse verringern; Garrett rät von Flüssigdichtmittel am Öleinlass und Ölauslass ab",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "eine falsche Flanschdichtung oder durch Flüssigdichtmittel reduziert sein.",
+   "n": "Garrett: „We do not recommend using liquid gasket or sealants particularly for the oil inlet or outlet since excessive material may enter the turbo, reducing or stopping oil flow.“"
+  },
+  {
+   "key": "mt-al-schmutzoel",
+   "t": "Verunreinigtes Öl (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Schmutz, Ruß, Kraftstoff, Wasser, Verbrennungsrückstände oder Metallabrieb im Öl; Ursachen u. a. überschrittene Wartungsintervalle (Ölfilter-Bypass öffnet) und ein nach einem Vorschaden nicht erneuerter Ladeluftkühler",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Werden die Wartungsintervalle über- schritten, kann der Ölfilter nicht mehr ausreichend Schmutz aus dem Öl filtern."
+  },
+  {
+   "key": "mt-al-llk-neu",
+   "t": "Beim Ladertausch: neuer Ladeluftkühler, Luftfilter, Ölwechsel (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Beim Tausch des Turboladers sind grundsätzlich ein neuer Ladeluftkühler und ein neuer Luftfilter zu verbauen, dazu Ölwechsel mit Ölfilter; aus einem nicht erneuerten Ladeluftkühler gelangen Öl, Späne oder Bruchstücke meist zeitversetzt in den Motor",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Beim Tausch des Turboladers sind grundsätzlich ein neuer Ladeluftkühler und ein neuer Luftfilter zu verbauen. Darüber hinaus ist ein Ölwechsel inklusive Ölfilterwechsel durchzuführen.",
+   "n": "Ursache bei verunreinigtem Öl: „Angesammeltes Motoröl, Späne oder Bruchstücke aus dem vorange- gangenen Schaden gelangen meist zeitversetzt in den Motor.“"
+  },
+  {
+   "key": "mt-al-fremd",
+   "t": "Fremdkörperschäden (Mahle, Garrett)",
+   "v": null,
+   "u": null,
+   "text": "Fremdkörper auf der Ansaug- oder Abgasseite (Staub, Sand, Schrauben, Teile von Kolbenringen oder Ventilen) führen wegen der hohen Drehzahlen meist zum Totalausfall; Ursachen: undichter Ansaugtrakt, verschmutzter oder defekter Luftfilter, Motorvorschaden",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Sowohl eine Undichtheit im Ansaug- trakt als auch ein verschmutzter oder defekter Luftfilter können die Ursache für das Eindringen von Fremdkörpern in den Ansaugtrakt sein."
+  },
+  {
+   "key": "mt-al-ueberdreh",
+   "t": "Überdrehzahl und Übertemperatur (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Ursachen: Tuning, durch Verkokung in der Stellung für niedrige Drehzahlen blockierte VTG-Leitbleche, defekte oder undichte pneumatische oder elektrische Regelung, Verbrennungsstörungen; Schäden binnen Sekunden; technische Veränderungen am Lader sind unzulässig",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Werden dann die Motordrehzahlen erhöht, wird der Turbolader überdreht.",
+   "n": "Davor: „Durch Verkokung blockieren die VTG-Luftleitbleche in der Stellung für niedrige Drehzahlen.“ Abhilfe: „Technische Veränderungen sind unzulässig.“"
+  },
+  {
+   "key": "mt-al-schwarz",
+   "t": "Schwarzrauch bei zu wenig Ladedruck (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Bei zu geringem Ladedruck bekommt der Motor zu wenig Luft, das Gemisch ist zu fett: Leistungsmangel und schwarzer Rauch",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Der Motor bekommt zu wenig Luft"
+  },
+  {
+   "key": "mt-al-blau",
+   "t": "Ölaustritt, Blaurauch und Hochgehen (Mahle)",
+   "v": null,
+   "u": null,
+   "text": "Öl wird nur aus dem Lader gedrückt, wenn im Umfeld abweichende Bedingungen herrschen: Rücklauf verstopft oder geknickt, zu viel Öl (Ölschaum), Kurbelgehäusedruck zu hoch durch Blow-by oder verstopfte Entlüftung; Folgen: Blaurauch, Öl in Ansaugtrakt und Ladeluftkühler, unkontrollierte Überdrehzahl des Motors (Hochgehen), verkokte VTG-Leitschaufeln",
+   "s": "belegt",
+   "q": "mt-al-mahle",
+   "zitat": "Aus einem Turbolader wird nur dann Öl aus dem Gehäuse gedrückt, wenn in seinem Umfeld abweichende Betriebsbedingungen herrschen.",
+   "n": "Weiter: „das in die Ansaugung des Motors geblasen und verbrannt wird.“"
+  },
+  {
+   "key": "mt-al-matrix-niedrig",
+   "t": "Diagnose-Matrix: Ladedruck zu niedrig (BorgWarner)",
+   "v": null,
+   "u": null,
+   "text": "u. a. Saug- und Druckleitung deformiert oder undicht, Ladedruckregelklappe/Ventil schließt nicht, Steuerleitung defekt, Luftfilteranlage verschmutzt, Abgasanlage mit zu hohem Strömungswiderstand oder Undichtigkeit vor der Turbine",
+   "s": "belegt",
+   "q": "mt-al-bw",
+   "zitat": "Saug- und Druckleitung deformiert oder undicht"
+  },
+  {
+   "key": "mt-al-matrix-hoch",
+   "t": "Diagnose-Matrix: Ladedruck zu hoch (BorgWarner)",
+   "v": null,
+   "u": null,
+   "text": "Ladedruckregelklappe/Ventil öffnet nicht, Steuerleitung zu Regelklappe/Ventil defekt, Kraftstoff- bzw. Einspritzanlage defekt oder falsch eingestellt",
+   "s": "belegt",
+   "q": "mt-al-bw",
+   "zitat": "Ladedruckregelklappe/Ventil öffnet nicht"
+  },
+  {
+   "key": "mt-al-checkliste",
+   "t": "Checkliste vor dem Ladertausch (Garrett)",
+   "v": null,
+   "u": null,
+   "text": "Bei Leistungsverlust: Filter, Schläuche und Rohrleitungen, Einspritzsystem, Abgasanlage einschließlich Katalysator und Dieselpartikelfilter auf Verstopfung prüfen; bei Rauch oder Ölverbrauch: Luftfilter, Ölspezifikation, Ölablauf, Kurbelgehäusedruck und Motorentlüftung",
+   "s": "belegt",
+   "q": "mt-al-garrett-ts",
+   "zitat": "Prüfen Sie die Abgasanlage einschließlich Katalysator und Dieselpartikelfilter auf Verstopfungen und"
+  },
+  {
+   "key": "mt-al-messwerte",
+   "t": "Diagnosegerät: Messwerte und Stellgliedtest (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Nach der Steuergerätediagnose zuerst Sichtprüfung am Turbolader; im Diagnosegerät lassen sich Messwerte wie Atmosphärendruck und Ladedruck anzeigen und der Aktuator per Stellgliedtest ansteuern",
+   "s": "belegt",
+   "q": "mt-al-hella-ldr",
+   "zitat": "Im Rahmen der Fehlersuche sollte nach der Steuergerätediagnose zuerst eine Sichtprüfung am Turbolader im Motorraum durchgeführt werden."
+  },
+  {
+   "key": "mt-al-gestaenge",
+   "t": "VTG-Regelgestänge prüfen (Hella, Audi A6 1,9 TDI)",
+   "v": null,
+   "u": null,
+   "text": "Fehler Ladedruck-Regelgrenzwert nicht erreicht oder überschritten: zuerst Ladedruckventil und Unterdruckleitung prüfen; das Gestänge muss sich im Stellgliedtest im gesamten Arbeitsbereich von Anschlag zu Anschlag ruckfrei bewegen",
+   "s": "belegt",
+   "q": "mt-al-hella-a6",
+   "zitat": "Das Gestänge muss sich in seinem gesamten Arbeitsbereich, Anschlag zu Anschlag,",
+   "n": "Davor: „Als Vorab-Analyse sind das Ladedruckventil des Turboladers und die Unterdruckleitung zu überprüfen.“"
+  },
+  {
+   "key": "mt-al-abdruecken",
+   "t": "Ladeluftstrecke abdrücken (BGS technic)",
+   "v": null,
+   "u": null,
+   "text": "Druckschläuche, Ladeluftkühler und Turbolader werden bei abgeschaltetem Motor mit Druckluft über einen Druckminderer geprüft; Leckstellen mit Seifenlauge oder Lecksuchspray sichtbar machen",
+   "s": "belegt",
+   "q": "mt-al-bgs",
+   "zitat": "Überprüft werden Bauteile wie Druckschläuche, Ladeluftkühler, Turbolader bei abgeschaltetem Motor.",
+   "n": "Angabe eines Prüfgeräteherstellers; Prüfdruck und Trennstellen nach Geräte- und Fahrzeugherstellervorgabe."
+  },
+  {
+   "key": "mt-al-rauch",
+   "t": "Lecksuche mit Rauchgerät (Laser Tools)",
+   "v": null,
+   "u": null,
+   "text": "Ein Rauchgerät gibt Rauch kontrolliert in die Leitungen ab, um schwer zu findende Lecks sichtbar zu machen, u. a. an Ansaugkrümmern, Turborohren und Ladeluftkühlern",
+   "s": "belegt",
+   "q": "mt-al-laser",
+   "zitat": "Ideal für die Suche nach undichten Stellen in Ansaugkrümmern, Plenumleitungen, Turborohren, Ladeluftkühlern",
+   "n": "Angabe eines Prüfgeräteherstellers."
+  },
+  {
+   "key": "mt-al-vorausbau",
+   "t": "Alten Lader erst nach Ursachenbeseitigung ausbauen (Mahle Turbo-Check)",
+   "v": null,
+   "u": null,
+   "text": "Den alten Turbolader erst ausbauen, wenn die Schadens- bzw. Störungsursachen beseitigt worden sind",
+   "s": "belegt",
+   "q": "mt-al-mahle-check",
+   "zitat": "Wichtig: Bauen Sie den alten Turbolader erst aus, wenn die Schadens- bzw. Störungsursachen beseitigt worden sind."
+  },
+  {
+   "key": "mt-al-vorfuellen",
+   "t": "Lader vor dem Anschließen des Ölzulaufs befüllen (Mahle Turbo-Check)",
+   "v": null,
+   "u": null,
+   "text": "Vor Befestigung der Ölzulaufleitung den Turbolader durch die Öleinlassbohrung mit neuem Motoröl befüllen und dabei den Läufer von Hand leicht drehen",
+   "s": "belegt",
+   "q": "mt-al-mahle-check",
+   "zitat": "Vor Befestigung der Ölzulaufleitung: Turbolader mit neuem Motoröl durch die Öleinlassbohrung befüllt, dabei Läufer manuell leicht gedreht"
+  },
+  {
+   "key": "mt-al-leerlauf",
+   "t": "Leerlauf nach dem ersten Motorstart (Mahle Turbo-Check)",
+   "v": 120,
+   "u": "s",
+   "text": "ca. 120 Sekunden Leerlauf, dabei alle Anschlüsse auf festen Sitz und Dichtheit prüfen; erst mit aufgebautem Öldruck beschleunigen und belasten",
+   "s": "herstellerabhaengig",
+   "q": "mt-al-mahle-check",
+   "zitat": "Nach Motorstart: ca. 120 Sekunden Leerlauf",
+   "n": "Angabe von Mahle für seine Turbolader. Weiter: „Wenn Öldruck aufgebaut: Motor beschleunigt und belastet“. Garrett nennt 3 bis 4 Minuten. Es gilt die Vorgabe des Lader- und Fahrzeugherstellers."
+  },
+  {
+   "key": "mt-al-nachkontrolle",
+   "t": "Nachkontrolle der Verbindungen (Mahle Turbo-Check)",
+   "v": 1000,
+   "u": "km",
+   "text": "nach 20 Betriebsstunden bzw. 1000 km alle relevanten Verbindungen auf festen Sitz und Dichtheit prüfen",
+   "s": "herstellerabhaengig",
+   "q": "mt-al-mahle-check",
+   "zitat": "Nach 20 Betriebsstunden bzw. 1000 km: alle relevanten Verbindungen auf festen Sitz",
+   "n": "Angabe von Mahle für seine Turbolader."
+  },
+  {
+   "key": "mt-al-garrett-start",
+   "t": "Erstinbetriebnahme nach Garrett",
+   "v": null,
+   "u": null,
+   "text": "Garrett: Motor 10 bis 15 Sekunden durchdrehen, ohne ihn zu starten, um den Ölzulauf zu füllen; danach 3 bis 4 Minuten Leerlauf zur Dichtheitsprüfung",
+   "s": "herstellerabhaengig",
+   "q": "mt-al-garrett-inst2",
+   "zitat": "To test, crank the engine for 10 – 15 seconds to prime oil feed without starting the engine.",
+   "n": "Weiter: „Start the engine and let it idle for 3 to 4 minutes to allow for proper inspection of oil, gas and air leakage.“ Angabe von Garrett für seine Turbolader."
+  },
+  {
+   "key": "mt-al-drehmoment",
+   "t": "Anzugsdrehmomente beim Ladereinbau",
+   "v": null,
+   "u": null,
+   "text": "Anzugsdrehmomente nach den Vorgaben des Motor- bzw. Fahrzeugherstellers; nur fabrikneue, exakt passende Dichtungen",
+   "s": "herstellerabhaengig",
+   "q": "mt-al-mahle-check",
+   "zitat": "Anzugsdrehmomente gemäß den Motor- bzw. Fahrzeugherstellervorgaben eingehalten"
+  }
+ ],
+ "themen": [
+  {
+   "id": "mt-aufladung",
+   "titel": "Aufladung: Abgasturbolader, Ladedruckregelung und Ladeluftkühlung",
+   "gebiet": "Motortechnik",
+   "bereich": "motor",
+   "quellen": [
+    "mt-al-bosch",
+    "mt-al-mahle",
+    "mt-al-mahle-check",
+    "mt-al-bw",
+    "mt-al-garrett-ts",
+    "mt-al-garrett-inst1",
+    "mt-al-garrett-inst2",
+    "mt-al-garrett-pr",
+    "mt-al-ms-oel",
+    "mt-al-pb-epv",
+    "mt-al-pb-suv",
+    "mt-al-pb-umfeld",
+    "mt-al-hella-ldr",
+    "mt-al-hella-a6",
+    "mt-al-vw190",
+    "mt-al-audi-v6",
+    "mt-al-audi-sq7",
+    "mt-al-btu",
+    "mt-al-spektrum",
+    "mt-al-autolex",
+    "mt-al-bgs",
+    "mt-al-laser"
+   ],
+   "funktion": "<p>Wie viel Drehmoment ein Motor abgibt, hängt davon ab, wie viel Frischluft im Zylinder eingeschlossen ist (die <b>Füllung</b>): Nur mit mehr Luft kann mehr Kraftstoff verbrennen. Laut Bosch ist das erreichbare Drehmoment proportional zur Frischgasfüllung; das Höchstdrehmoment lässt sich deshalb nur steigern, wenn die Luft vor dem Zylinder verdichtet wird. Das ist <b>Aufladung</b>. Der <b>Liefergrad</b> (siehe Thema „Luftmassenmesser, Saugrohrdruck- und Klopfsensor“) kann damit, bezogen auf Normbedingungen, größer als eins werden. Ein aufgeladener Motor erreicht dieselbe Leistung mit kleinerem Hubraum und weniger Gewicht (<b>Downsizing</b>, Mahle).</p><h3>Wer treibt den Verdichter an?</h3><ul><li><b>Abgasturbolader:</b> Eine Turbine im Abgasstrom nutzt die Wärme- und Bewegungsenergie des Abgases und treibt über eine Welle das Verdichterrad an.</li><li><b>Mechanischer Lader (Kompressor):</b> Der Verdichter wird von der Kurbelwelle angetrieben (Bosch).</li><li><b>Elektrisch angetriebener Verdichter:</b> Ein Elektromotor treibt das Verdichterrad an; er braucht keine Abgasenergie.</li></ul><h3>Druck richtig lesen</h3><p>Eine Ladedruckanzeige zeigt den <b>Überdruck</b> gegenüber der Umgebung, der Ladedrucksensor misst den <b>Absolutdruck</b> (siehe Sensor-Thema). Es gilt: Absolutdruck = Überdruck + Umgebungsdruck. Das <b>Druckverhältnis</b> des Verdichters ist der absolute Druck am Austritt geteilt durch den absoluten Druck am Eintritt (Garrett). Rechenbeispiel: 1,0 bar Überdruck bei 1,0 bar Umgebungsdruck sind 2,0 bar absolut, das Druckverhältnis ist 2,0.</p><h3>Warum die Ladeluft gekühlt wird</h3><p>Beim Verdichten wird die Luft heiß, und heiße Luft ist weniger dicht. Für ideale Gase gilt p · V = m · R · T, umgestellt auf die Dichte: ρ = p / (R · T). T ist die absolute Temperatur in Kelvin (Celsius-Wert + 273,15), R die spezifische Gaskonstante, für trockene Luft 287,05 J/(kg K). Bei gleichem Druck verhalten sich die Dichten also umgekehrt wie die absoluten Temperaturen. Der <b>Ladeluftkühler</b> kühlt die verdichtete Luft und erhöht ihre Dichte: mehr Sauerstoff je Füllung.</p><h3>Warum geregelt werden muss</h3><p>Die Laderdrehzahl hängt von der Abgasmenge ab. Ohne Regelung würde der Lader im oberen Drehzahlbereich mehr verdichten als nötig; unten erreicht die Turbine die nötige Drehzahl nicht, der Motor zieht verzögert (<b>Turboloch</b>, VW). Die <b>Ladedruckregelung</b> begrenzt den Höchstdruck, damit Lader und Motor nicht zerstört werden (Mahle), und stellt den Ladedruck nach einem Kennfeld im Motorsteuergerät passend zum Lastzustand ein (Hella).</p><h3>Kurz gemerkt</h3><ul><li>Mehr Luftmasse im Zylinder erlaubt mehr Kraftstoff und damit mehr Drehmoment.</li><li>Absolutdruck = Überdruck + Umgebungsdruck; das Druckverhältnis wird mit Absolutdrücken gerechnet.</li><li>Dichte ρ = p / (R · T), Temperatur immer in Kelvin.</li><li>Der Ladeluftkühler erhöht die Dichte, die Ladedruckregelung schützt Lader und Motor.</li></ul>",
+   "aufbau": "<h3>Abgasturbolader</h3><p>Herzstück ist das <b>Laufzeug</b>: Turbinenrad mit Welle und Verdichterrad (Mahle). In kleinen Ladern erreicht es bis zu 300.000 Umdrehungen pro Minute. Die Welle läuft im Lagergehäuse in Radial- und Axiallagern; das Motoröl schmiert und kühlt sie. Es kommt über die <b>Ölzulaufleitung</b> und fließt über die <b>Ölrücklaufleitung</b> zur Ölwanne zurück. Abgedichtet wird nicht mit Wellendichtringen aus Gummi, sondern mit Labyrinthdichtungen. Dicht bleibt der Lader deshalb nur, wenn das Öl frei ablaufen kann und der Druck im Kurbelgehäuse stimmt (MS Motorservice).</p><h3>Ladedruckregelung</h3><table class='tab'><thead><tr><th>Bauart</th><th>Prinzip</th><th>Steller</th></tr></thead><tbody><tr><td><b>Wastegate</b> (Bypassklappe)</td><td>Im oberen Drehzahlbereich strömt ein Teil des Abgases an der Turbine vorbei. Unten hilft das nicht (VW).</td><td>Druckdose (pneumatischer Steller), geschaltet über ein Umschaltventil</td></tr><tr><td><b>VTG</b> (variable Turbinengeometrie)</td><td>Verstellbare Leitschaufeln vor dem Turbinenrad. Enger Querschnitt: Das Abgas strömt schneller, die Turbine dreht höher, Ladedruck schon bei niedriger Drehzahl. Weiter Querschnitt: Der Ladedruck wird nicht überschritten, obwohl das ganze Abgas durch die Turbine strömt (VW, Hella).</td><td>Unterdruckdose mit Druckwandler oder elektrischer Turboladeraktuator</td></tr></tbody></table><p>Der <b>Druckwandler</b> mischt aus Unterdruck und Atmosphärendruck einen Steuerdruck für die Dose und wird pulsweitenmoduliert angesteuert (Pierburg; PWM siehe Thema „Aktoren mit PWM-Ansteuerung“). Der Unterdruck kommt aus dem Saugrohr oder von der Vakuumpumpe. Der <b>elektrische Turboladeraktuator</b> verstellt die Leitschaufeln mit Elektromotor und Getriebe, meldet die Stellung über einen Positionssensor zurück und wird je nach Ausführung über CAN-Bus oder PWM angesteuert (Hella). Lader und Aktuator sind aufeinander abgestimmt; Anschläge und Einstellungen ab Werk werden nicht verändert (Garrett).</p><h3>Schubumluftventil</h3><p>Schließt beim Ottomotor die Drosselklappe bei hoher Laderdrehzahl, staut sich die Luft hinter dem Verdichter und bremst ihn stark ab. Das Schubumluftventil gibt im Schubbetrieb einen Bypass zur Saugseite frei: Der Druck fällt rasch ab, der Lader bleibt auf Drehzahl. Beim Gasgeben schließt es wieder (Pierburg).</p><h3>Ladeluftkühler</h3><p>Ein Wärmetauscher zwischen Verdichter und Einlass, luft- oder wassergekühlt. Kühlere Ladeluft senkt beim Ottomotor auch die Klopfneigung.</p><h3>Weitere Aufladearten im Grundsatz</h3><ul><li><b>Mechanischer Kompressor:</b> Antrieb von der Kurbelwelle, also unabhängig von der Abgasenergie; die Antriebsleistung nimmt er dem Motor ab.</li><li><b>Elektrisch angetriebener Verdichter:</b> Beispiel Audi V6 TDI: Er sitzt hinter Turbolader und Ladeluftkühler, wird aus dem 48-Volt-Bordnetz gespeist und verdichtet weiter, solange die Turbine wenig Abgasenergie bekommt.</li><li><b>Registeraufladung:</b> Beispiel Audi SQ7 TDI: Bei niedriger Drehzahl arbeitet nur ein Abgasturbolader, bei höherer Last und Drehzahl wird ein zweiter zugeschaltet.</li></ul><h3>Kurz gemerkt</h3><ul><li>Das Laufzeug dreht extrem schnell und lebt vom sauberen Ölfilm: Zulauf und Rücklauf müssen frei sein.</li><li>Wastegate leitet Abgas an der Turbine vorbei, VTG verändert den Querschnitt vor der Turbine.</li><li>Enge VTG-Stellung heißt viel Ladedruck, weite Stellung wenig.</li><li>Das Schubumluftventil entlastet den Verdichter, wenn die Drosselklappe schließt.</li></ul>",
+   "fehler": "<p>Laut BorgWarner entstehen 90 % aller Turboladerschäden durch vier Ursachen. Ein defekter Lader ist oft nur die Folge eines anderen Fehlers. Deshalb zuerst die Ausfallursache finden und beheben, sonst fällt der neue Lader nach kurzer Zeit wieder aus (Mahle).</p><table class='tab'><thead><tr><th>Ursache</th><th>Wie es dazu kommt</th></tr></thead><tbody><tr><td>Ölmangel</td><td>Ölstand zu niedrig, Zulauf verkokt (Motor heiß abgestellt), kalter Motor sofort hoch gedreht, Flüssigdichtmittel verengt die Zulaufbohrung. Der Schaden tritt in kürzester Zeit ein.</td></tr><tr><td>Verschmutztes Öl</td><td>Überzogene Wechselintervalle, Kraftstoff oder Wasser im Öl, Späne aus einem Vorschaden.</td></tr><tr><td>Fremdkörper</td><td>Undichter Ansaugtrakt, defekter Luftfilter, Bruchstücke aus dem Motor.</td></tr><tr><td>Überdrehzahl, Übertemperatur</td><td>Tuning, VTG in enger Stellung verkokt, Regelung defekt oder undicht, Verbrennungsstörungen.</td></tr></tbody></table><h3>Diagnosestrategie bei Leistungsmangel und Notlauf</h3><ol><li>Fehlerspeicher lesen, im Messwertblock Ladedruck-Sollwert und -Istwert vergleichen (Drucksensor plausibilisieren: siehe Sensor-Thema).</li><li>Sichtprüfung: Luftfilter, Schläuche, Schellen, Ölspuren, Gestänge.</li><li>Ladeluftstrecke bei stehendem Motor abdrücken (Prüfadapter mit Druckminderer, Lecksuchspray) oder mit einem Rauchgerät prüfen; Prüfdruck nach Herstellervorgabe.</li><li>Regelung prüfen: Unterdruckversorgung, Schläuche, Druckwandler oder Umschaltventil, Stellgliedtest. Das Gestänge muss von Anschlag zu Anschlag ruckfrei laufen (Hella). Die OBD überwacht elektropneumatische Ventile nur elektrisch, nicht auf Funktion (Pierburg).</li><li>Abgasanlage auf Verstopfung und Undichtheit vor der Turbine prüfen; AGR und Partikelfilter: siehe Thema „Abgasnachbehandlung und Abgasuntersuchung“.</li><li>Erst dann den Lader selbst beurteilen.</li></ol><dl><dt>Ladedruck zu niedrig</dt><dd>Saug- oder Druckleitung undicht, Regelklappe schließt nicht, Steuerleitung defekt, Luftfilter verschmutzt, Abgasgegendruck zu hoch (BorgWarner).</dd><dt>Ladedruck zu hoch</dt><dd>Regelklappe öffnet nicht, Steuerleitung defekt oder VTG klemmt eng: Der Lader kann überdrehen.</dd><dt>Schwarzer Rauch</dt><dd>Der Motor bekommt zu wenig Luft, das Gemisch ist zu fett.</dd><dt>Blauer Rauch, Ölverbrauch</dt><dd>Öl wird nur aus dem Lader gedrückt, wenn das Umfeld nicht stimmt: Rücklauf verstopft oder geknickt, Ölstand zu hoch, Kurbelgehäusedruck zu hoch (Blow-by, Entlüftung). Öl im Ladeluftkühler kann einen Diesel unkontrolliert hochdrehen lassen.</dd></dl><h3>Lader tauschen</h3><p>Ablauf nach Mahle: Ursache beheben, Ölzulauf, Rücklauf und Motorentlüftung sicherstellen, Luftwege reinigen, Ölwechsel mit Filter, neuer Luftfilter und Ladeluftkühler, neue Dichtungen (kein Flüssigdichtmittel am Öl). Vor dem Anschließen des Ölzulaufs den Lader mit frischem Öl füllen; nach dem Start ca. 120 Sekunden Leerlauf mit Dichtheitsprüfung, erst mit Öldruck belasten. Drehmomente, Öl und Zeiten nach Herstellervorgabe.</p><h3>Kurz gemerkt</h3><ul><li>Nie beim Lader anfangen: erst Soll und Ist, Dichtheit, Regelung, Abgasanlage.</li><li>Schwarzrauch heißt Luftmangel, Blaurauch heißt Öl.</li><li>Öl am Lader: zuerst Rücklauf, Ölstand und Kurbelgehäuseentlüftung prüfen.</li><li>Ohne behobene Ursache stirbt auch der neue Lader.</li></ul>",
+   "faelle": [
+    {
+     "id": "mt-al-1",
+     "titel": "Gleicher Hubraum, mehr Drehmoment",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt, warum ein aufgeladener Motor aus dem gleichen Hubraum mehr Drehmoment holt als ein Saugmotor. Welche Erklärung stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der höhere Druck im Saugrohr schiebt den Kolben im Ansaugtakt kräftig nach unten",
+       "warum": "Der Gewinn kommt aus der Verbrennung: Mehr Luftmasse erlaubt mehr Kraftstoff, nicht das Schieben im Ansaugtakt."
+      },
+      {
+       "id": "b",
+       "text": "Die dichtere Luft bringt mehr Sauerstoff in den Zylinder, mehr Kraftstoff kann verbrennen"
+      },
+      {
+       "id": "c",
+       "text": "Der Lader erhöht das Verdichtungsverhältnis ε, dadurch steigt der Wirkungsgrad stark an",
+       "warum": "Das Verdichtungsverhältnis ist durch Hubraum und Verdichtungsraum festgelegt; der Lader ändert die Füllung, nicht ε."
+      },
+      {
+       "id": "d",
+       "text": "Die Ladeluft ist heißer und entzündet das Gemisch früher und vollständiger als kalte Luft",
+       "warum": "Heiße Luft ist weniger dicht; deshalb wird die Ladeluft im Ladeluftkühler sogar gekühlt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Bosch ist das erreichbare Drehmoment proportional zur Frischgasfüllung. Aufladung verdichtet die Luft vor dem Zylinder, die Dichte steigt, und in den gleichen Hubraum passt mehr Luftmasse. Zu mehr Sauerstoff kann mehr Kraftstoff eingespritzt und verbrannt werden. Der Liefergrad kann so, bezogen auf Normbedingungen, größer als eins werden."
+    },
+    {
+     "id": "mt-al-2",
+     "titel": "Antrieb des Verdichterrads",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Woher bekommt das Verdichterrad eines Abgasturboladers seine Antriebsenergie?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Über einen Riementrieb direkt von der Kurbelwelle des Motors",
+       "warum": "So arbeitet der mechanische Kompressor; der Abgasturbolader hat keine mechanische Verbindung zur Kurbelwelle."
+      },
+      {
+       "id": "b",
+       "text": "Von einer Turbine, die der Abgasstrom des Motors antreibt"
+      },
+      {
+       "id": "c",
+       "text": "Vom Öldruck der Ölpumpe, der die Welle im Lager antreibt",
+       "warum": "Das Motoröl schmiert und kühlt die Lagerung, es treibt das Laufzeug nicht an."
+      },
+      {
+       "id": "d",
+       "text": "Von einem Elektromotor, den der Generator ständig speist",
+       "warum": "Das wäre ein elektrisch angetriebener Verdichter; beim Abgasturbolader sitzt das Verdichterrad auf einer Welle mit dem Turbinenrad."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Beim Abgasturbolader wird der Verdichter nicht von der Kurbelwelle angetrieben, sondern von einer Abgasturbine im Abgastrakt (Bosch). Turbinenrad, Welle und Verdichterrad bilden das Laufzeug. Die Turbine nutzt die Wärme- und Bewegungsenergie des Abgases. Der mechanische Kompressor wird dagegen von der Kurbelwelle angetrieben."
+    },
+    {
+     "id": "mt-al-3",
+     "titel": "Vom Manometer zum Sensorwert",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Ein Manometer am Ladeluftrohr zeigt 0,8 bar Überdruck. Der Umgebungsdruck beträgt 1,0 bar. Welchen Absolutdruck in bar meldet ein richtig arbeitender Ladedrucksensor an derselben Stelle? Auf eine Nachkommastelle runden.",
+     "einheit": "bar",
+     "wert": 1.8,
+     "fehlbilder": [
+      {
+       "wert": 0.8,
+       "warum": "Das ist der Überdruck. Der Sensor misst den Absolutdruck, also Überdruck plus Umgebungsdruck."
+      },
+      {
+       "wert": 0.2,
+       "warum": "Der Überdruck wurde vom Umgebungsdruck abgezogen; er muss addiert werden."
+      }
+     ],
+     "erklaerung": "Absolutdruck = Überdruck + Umgebungsdruck = 0,8 bar + 1,0 bar = 1,8 bar. Das Manometer zeigt den Druck gegenüber der Umgebung, der Ladedrucksensor den Absolutdruck. Wer beide Werte vergleicht, muss sie zuerst auf dieselbe Bezugsgröße bringen."
+    },
+    {
+     "id": "mt-al-4",
+     "titel": "Lader mit Bypassklappe",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Wie begrenzt ein Abgasturbolader mit Wastegate den Ladedruck im oberen Drehzahlbereich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Verstellbare Leitschaufeln verengen den Weg zum Turbinenrad",
+       "warum": "Leitschaufeln hat der VTG-Lader; ein engerer Querschnitt würde den Ladedruck außerdem erhöhen."
+      },
+      {
+       "id": "b",
+       "text": "Ein Teil der Ladeluft wird vor dem Motor ins Freie abgeblasen",
+       "warum": "Das Wastegate sitzt auf der Abgasseite und lässt Abgas an der Turbine vorbei, keine Ladeluft ins Freie."
+      },
+      {
+       "id": "c",
+       "text": "Ein Teil des Abgases wird an der Turbine vorbeigeleitet"
+      },
+      {
+       "id": "d",
+       "text": "Eine Drosselklappe vor dem Verdichter schließt teilweise",
+       "warum": "Die Begrenzung erfolgt über die Antriebsenergie der Turbine, nicht durch Drosseln der Ansaugluft."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Beim Lader mit Bypass strömt im oberen Drehzahlbereich ein Teil des Abgases an der Turbine vorbei. Die Turbine bekommt weniger Energie, Laderdrehzahl und Ladedruck steigen nicht weiter. Geöffnet und geschlossen wird die Klappe über eine Druckdose. Im unteren Drehzahlbereich hilft das Wastegate nicht (VW)."
+    },
+    {
+     "id": "mt-al-5",
+     "titel": "Druckverhältnis auf der Passstraße",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Bei einer Probefahrt im Gebirge zeigt der Messwertblock einen Umgebungsdruck von 960 hPa und unter Volllast einen Ladedruck von 2208 hPa (Absolutdruck). Ansaugverluste vor dem Verdichter werden vernachlässigt. Wie groß ist das Druckverhältnis des Verdichters? Auf zwei Nachkommastellen runden.",
+     "einheit": "(ohne Einheit)",
+     "wert": 2.3,
+     "fehlbilder": [
+      {
+       "wert": 1.3,
+       "warum": "Hier wurde der Überdruck (2208 − 960 = 1248 hPa) durch den Umgebungsdruck geteilt. Das Druckverhältnis wird mit Absolutdrücken gebildet."
+      },
+      {
+       "wert": 2.18,
+       "warum": "Gerechnet mit 1013 hPa statt mit dem gemessenen Umgebungsdruck; im Gebirge ist der Umgebungsdruck niedriger."
+      },
+      {
+       "wert": 0.43,
+       "warum": "Kehrwert: Eintritt durch Austritt statt Austritt durch Eintritt."
+      }
+     ],
+     "erklaerung": "Druckverhältnis = absoluter Druck am Austritt / absoluter Druck am Eintritt = 2208 hPa / 960 hPa = 2,30 (Garrett). Bei gleichem absoluten Ladedruck muss der Verdichter in der Höhe ein größeres Druckverhältnis liefern als auf Meereshöhe, der Lader dreht also höher. Deshalb gehört der Umgebungsdruck zur Beurteilung dazu."
+    },
+    {
+     "id": "mt-al-6",
+     "titel": "Was der Ladeluftkühler bringt",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Die Ladeluft verlässt den Verdichter mit 150 °C. Der Ladeluftkühler kühlt sie auf 50 °C; der Druck soll dabei gleich bleiben. Um wie viel Prozent steigt die Dichte der Ladeluft? Auf ganze Prozent runden.",
+     "einheit": "%",
+     "wert": 31,
+     "fehlbilder": [
+      {
+       "wert": 200,
+       "warum": "Mit Celsius-Werten gerechnet (150 / 50 = 3). Im Gasgesetz steht die absolute Temperatur in Kelvin."
+      },
+      {
+       "wert": 24,
+       "warum": "Kehrwert gebildet (323,15 / 423,15 = 0,76): Das wäre die Abnahme beim Erwärmen, nicht die Zunahme beim Kühlen."
+      },
+      {
+       "wert": 67,
+       "warum": "Temperaturdifferenz in Celsius durch die Anfangstemperatur geteilt (100 / 150); gerechnet wird mit Kelvin-Verhältnissen."
+      }
+     ],
+     "erklaerung": "ρ = p / (R · T). Bei gleichem Druck gilt ρ2 / ρ1 = T1 / T2. T1 = 150 + 273,15 = 423,15 K, T2 = 50 + 273,15 = 323,15 K. ρ2 / ρ1 = 423,15 / 323,15 = 1,309. Die Dichte steigt um rund 31 %; in jede Zylinderfüllung passt entsprechend mehr Luftmasse."
+    },
+    {
+     "id": "mt-al-7",
+     "titel": "Leitschaufeln bleiben stehen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Diesel mit VTG-Lader: Die Leitschaufeln sind verkokt und hängen in der Stellung für niedrige Drehzahlen (enger Querschnitt). Auf der Autobahn gibt der Fahrer bei hoher Drehzahl Vollgas. Was ist zu erwarten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Ladedruck bleibt zu niedrig, weil kaum Abgas zur Turbine gelangt",
+       "warum": "Der enge Querschnitt beschleunigt das Abgas; bei großer Abgasmenge entsteht zu viel, nicht zu wenig Ladedruck."
+      },
+      {
+       "id": "b",
+       "text": "Nichts, denn das Wastegate lässt den überschüssigen Druck sicher ab",
+       "warum": "Der VTG-Lader regelt über die Leitschaufeln anstelle des Bypasses; hängen sie, fehlt die Begrenzung."
+      },
+      {
+       "id": "c",
+       "text": "Der Ladedruck steigt über den Sollwert, der Lader kann überdrehen"
+      },
+      {
+       "id": "d",
+       "text": "Der Motor raucht blau, weil die Leitschaufeln Öl ins Abgas fördern",
+       "warum": "Die Leitschaufeln liegen im Abgasstrom und haben keine Verbindung zum Ölkreislauf; Blaurauch bedeutet Öl."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "In der engen Stellung strömt das Abgas schneller auf das Turbinenrad; das ist für niedrige Drehzahlen gedacht. Steigt die Abgasmenge, müssten die Schaufeln öffnen. Mahle nennt genau das als Ursache für Überdrehzahl: Die VTG blockiert verkokt in der Stellung für niedrige Drehzahlen, bei steigender Motordrehzahl wird der Lader überdreht. Schäden entstehen binnen Sekunden."
+    },
+    {
+     "id": "mt-al-8",
+     "titel": "Soll 2200, Ist 1300",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "VW 1,9 TDI mit VTG-Lader und Unterdruckdose: Leistungsmangel, Notlauf. Beispielwerte im Messwertblock unter Last: Ladedruck Soll 2200 hPa, Ist 1300 hPa. Die Ladeluftstrecke wurde abgedrückt und ist dicht. Mit der Handunterdruckpumpe direkt an der Dose läuft das Gestänge ruckfrei von Anschlag zu Anschlag, der Unterdruck hält. Im Stellgliedtest kommt am Schlauch zur Dose aber kaum Unterdruck an. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Turbolader ersetzen, weil die Leitschaufeln innen verkokt sind",
+       "warum": "Das Gestänge läuft mit der Handpumpe ruckfrei von Anschlag zu Anschlag; nichts deutet auf eine klemmende VTG."
+      },
+      {
+       "id": "b",
+       "text": "Ladedrucksensor ersetzen, weil er zu wenig Druck anzeigt",
+       "warum": "Der niedrige Istwert passt zur Dose ohne Unterdruck; der Sensor meldet hier sehr wahrscheinlich die Wahrheit."
+      },
+      {
+       "id": "c",
+       "text": "Unterdruckversorgung, Schläuche und Druckwandler prüfen"
+      },
+      {
+       "id": "d",
+       "text": "Ladeluftkühler ersetzen, weil er innen verstopft sein muss",
+       "warum": "Dafür gibt es keinen Befund; die Messung zeigt, dass an der Dose der Steuerdruck fehlt."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Die Dose selbst ist dicht und die VTG leichtgängig, aber der Steuerunterdruck kommt nicht an. Bei diesem Motor steht die VTG ohne Unterdruck in der steilen Stellung mit größtem Querschnitt, also mit wenig Ladedruck (Notlaufstellung, VW). Pierburg nennt als Ursachen im Umfeld defekte elektropneumatische Ventile, eine Vakuumpumpe mit zu wenig Unterdruck und Leckagen im Unterdrucksystem. Die OBD prüft solche Ventile nur elektrisch, deshalb muss gemessen werden."
+    },
+    {
+     "id": "mt-al-9",
+     "titel": "Gerissene Membran am Verdichter",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Turbo-Ottomotor mit Leistungsmangel, der Ladedruck erreicht den Sollwert nicht. Die Ladeluftstrecke ist nach außen dicht. Am Schubumluftventil ist die Membran gerissen, es schließt nicht mehr. Wie hängt das mit dem Leistungsmangel zusammen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Abgas strömt über das offene Ventil an der Turbine vorbei ins Abgasrohr",
+       "warum": "Das beschreibt ein offenes Wastegate; das Schubumluftventil sitzt auf der Verdichterseite."
+      },
+      {
+       "id": "b",
+       "text": "Verdichtete Luft strömt über den offenen Bypass zurück zur Saugseite"
+      },
+      {
+       "id": "c",
+       "text": "Vor dem Ventil bildet sich ein Staudruck, der das Verdichterrad abbremst",
+       "warum": "Staudruck entsteht bei geschlossener Drosselklappe und geschlossenem Bypass; hier steht der Bypass dauernd offen."
+      },
+      {
+       "id": "d",
+       "text": "Gar nicht, denn das Ventil wirkt nur im Schubbetrieb und sonst nie",
+       "warum": "Unter Last muss das Ventil geschlossen sein; schließt es nicht, ist das ein inneres Leck der Ladeluftstrecke."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Das Schubumluftventil gibt im Schubbetrieb einen Bypass von der Druckseite zur Saugseite des Verdichters frei und schließt beim Gasgeben wieder (Pierburg). Bleibt es offen, strömt die verdichtete Luft im Kreis zurück vor den Verdichter. Nach außen ist alles dicht, trotzdem baut sich der Ladedruck nicht auf. Ein Abdrücktest nach außen findet dieses innere Leck nicht unbedingt."
+    },
+    {
+     "id": "mt-al-10",
+     "titel": "Öl im Ladeluftschlauch",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Turbodiesel mit hohem Ölverbrauch und Blaurauch. Im Ladeluftschlauch steht Öl. Das Laufzeug des Laders dreht frei, die Räder sind unbeschädigt und haben nicht am Gehäuse gestreift. Was prüfst du, bevor über den Lader entschieden wird?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einspritzdüsen, Raildruck und Kraftstofffilter",
+       "warum": "Zu viel Kraftstoff oder zu wenig Luft ergibt Schwarzrauch; Blaurauch und Öl im Schlauch weisen auf Motoröl."
+      },
+      {
+       "id": "b",
+       "text": "Ölrücklauf, Ölstand und Kurbelgehäuseentlüftung"
+      },
+      {
+       "id": "c",
+       "text": "Gummi-Wellendichtringe des Laders auf Verhärtung",
+       "warum": "Der Lader hat keine Wellendichtringe aus Elastomer, sondern Labyrinthdichtungen."
+      },
+      {
+       "id": "d",
+       "text": "Glühkerzen, Glühzeitsteuergerät und Batterie",
+       "warum": "Die Glühanlage betrifft den Kaltstart und erklärt weder Ölverbrauch noch Öl in der Ladeluftstrecke."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Mahle wird Öl nur dann aus dem Lader gedrückt, wenn im Umfeld abweichende Bedingungen herrschen. Typisch: Rücklaufleitung verstopft, verkokt oder geknickt, Motor überfüllt, Kurbelgehäusedruck zu hoch durch Blow-by oder verstopfte Entlüftung. Dann kann das Öl nicht ablaufen und tritt an Verdichter- oder Turbinenseite aus. Ein neuer Lader würde unter denselben Bedingungen wieder Öl verlieren."
+    },
+    {
+     "id": "mt-al-11",
+     "titel": "Zischen unter Last",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Turbodiesel: Leistungsmangel, Schwarzrauch beim Beschleunigen, unter Last ein Zischen aus dem Motorraum. Beispielwerte im Messwertblock bei Volllast: Ladedruck Soll 2300 hPa, Ist 1700 hPa. An einem Ladeluftschlauch ist außen eine frische Ölspur zu sehen. Welcher Prüfschritt bringt jetzt am meisten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ladeluftstrecke bei stehendem Motor abdrücken und Leck suchen"
+      },
+      {
+       "id": "b",
+       "text": "Turbolader ausbauen und das Axialspiel der Welle genau messen",
+       "warum": "Mit der Fehlersuche wird nicht beim Lader begonnen; Zischen und Ölspur weisen auf ein Leck in der Druckleitung."
+      },
+      {
+       "id": "c",
+       "text": "Luftmassenmesser erneuern und danach den Fehlerspeicher löschen",
+       "warum": "Das wäre Teiletausch auf Verdacht; der Befund erklärt sich ohne Sensorfehler."
+      },
+      {
+       "id": "d",
+       "text": "Einspritzmenge per Software erhöhen, damit die Leistung stimmt",
+       "warum": "Mehr Kraftstoff bei fehlender Luft macht das Gemisch noch fetter und den Rauch stärker."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Istwert deutlich unter Sollwert, Zischen und eine Ölspur am Schlauch sprechen für eine undichte Druckleitung. Der Motor bekommt zu wenig Luft, das Gemisch ist zu fett: Schwarzrauch. Abgedrückt wird bei abgeschaltetem Motor mit Prüfadapter und Druckminderer; Seifenlauge oder Lecksuchspray zeigt die Stelle. Auch ein Rauchgerät macht schwer zu findende Lecks sichtbar. Prüfdruck nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-al-12",
+     "titel": "Ablauf beim Tausch des Laders",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein Turbolader mit Lagerschaden wird ersetzt. Ordne die Arbeitsschritte nach der Prüfliste von Mahle (vor, während und nach dem Einbau). Vorgaben des Fahrzeugherstellers gehen vor.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Ausfallursache des alten Laders am Motor und im Umfeld feststellen und beseitigen"
+      },
+      {
+       "id": "s2",
+       "text": "Ölzulauf, Ölrücklauf und Motorentlüftung prüfen, Luftwege reinigen, Öl und Ölfilter wechseln"
+      },
+      {
+       "id": "s3",
+       "text": "Neuen Lader mit neuen Dichtungen ansetzen, Drehmomente nach Herstellervorgabe"
+      },
+      {
+       "id": "s4",
+       "text": "Lader über die Öleinlassbohrung mit frischem Motoröl füllen, Läufer von Hand drehen, dann Ölzulauf anschließen"
+      },
+      {
+       "id": "s5",
+       "text": "Motor starten, im Leerlauf laufen lassen und alle Anschlüsse auf Dichtheit prüfen"
+      },
+      {
+       "id": "s6",
+       "text": "Erst wenn Öldruck aufgebaut ist: Motor beschleunigen und belasten"
+      },
+      {
+       "id": "s7",
+       "text": "Nach 20 Betriebsstunden bzw. 1000 km Verbindungen auf Sitz und Dichtheit nachprüfen"
+      }
+     ],
+     "erklaerung": "Mahle verlangt, den alten Lader erst auszubauen, wenn die Schadensursache beseitigt ist; sonst fällt der neue Lader wieder aus. Vor dem Einbau müssen Ölversorgung, Rücklauf, Entlüftung und Luftwege in Ordnung sein. Das Laufzeug darf nie trocken anlaufen, deshalb wird der Lader vor dem Anschließen des Ölzulaufs befüllt. Nach dem Start nennt Mahle ca. 120 Sekunden Leerlauf (Garrett 3 bis 4 Minuten) und Belastung erst mit Öldruck; es gilt die Vorgabe des Herstellers."
+    },
+    {
+     "id": "mt-al-13",
+     "titel": "Dichte der Ladeluft",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Hinter dem Ladeluftkühler zeigt ein Manometer 1,0 bar Überdruck, der Umgebungsdruck beträgt 1,0 bar. Die Ladeluft hat dort 50 °C. Berechne die Dichte der Ladeluft in kg/m³ mit ρ = p / (R · T), R = 287,05 J/(kg K), 1 bar = 100 000 Pa. Auf zwei Nachkommastellen runden.",
+     "einheit": "kg/m³",
+     "wert": 2.16,
+     "fehlbilder": [
+      {
+       "wert": 1.08,
+       "warum": "Mit dem Überdruck von 1,0 bar gerechnet. In das Gasgesetz gehört der Absolutdruck von 2,0 bar."
+      },
+      {
+       "wert": 13.93,
+       "warum": "Mit 50 °C statt mit 323,15 K gerechnet. Die Temperatur muss in Kelvin eingesetzt werden."
+      }
+     ],
+     "erklaerung": "Absolutdruck: 1,0 bar + 1,0 bar = 2,0 bar = 200 000 Pa. Temperatur: 50 + 273,15 = 323,15 K. ρ = 200 000 Pa / (287,05 J/(kg K) · 323,15 K) = 2,156 kg/m³, gerundet 2,16 kg/m³. Zum Vergleich: Trockene Luft hat bei 20 °C und 1000 hPa eine Dichte von 1,188 kg/m³. Der Motor bekommt also trotz der wärmeren Luft fast die doppelte Luftmasse je Füllung."
+    },
+    {
+     "id": "mt-al-14",
+     "titel": "Zweiter Lader in kurzer Zeit",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde reklamiert: Der vor 3000 km (Beispielwert) in einer anderen Werkstatt eingebaute Turbolader hat wieder einen Lagerschaden, der Wellenschaft ist deutlich verfärbt. Laut Rechnung wurde nur der Lader getauscht. Öl und Ölfilter blieben, die alte Ölzulaufleitung wurde wieder verwendet; sie ist innen stark verkokt. Wie beurteilst du die erste Reparatur?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Fachgerecht: Ein Lagerschaden nach 3000 km ist ein Materialfehler des Laders",
+       "warum": "Verfärbte Welle und verkokter Zulauf zeigen Schmierungsmangel aus dem Umfeld, keinen Materialfehler."
+      },
+      {
+       "id": "b",
+       "text": "Fachgerecht: Ölwechsel und Ölleitungen gehören nicht zum Tausch eines Laders",
+       "warum": "Mahle verlangt beim Tausch Ölwechsel mit Filter und eine sichergestellte Ölversorgung."
+      },
+      {
+       "id": "c",
+       "text": "Mangelhaft: Die Ausfallursache Ölmangel wurde weder gesucht noch behoben"
+      },
+      {
+       "id": "d",
+       "text": "Mangelhaft: Es hätte ein Lader mit größerem Verdichterrad verbaut werden müssen",
+       "warum": "Verbaut werden darf nur der für das Fahrzeug vorgesehene Lader; ein größerer löst kein Schmierproblem."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Ein deutlich verfärbter Wellenschaft ist laut Mahle ein Kennzeichen für Schmierungsmangel; eine verkokte Zulaufleitung lässt zu wenig Öl durch. Voraussetzung für eine erfolgreiche Reparatur sind Analyse und Beheben der Ausfallursache, sonst fällt der neue Lader nach kurzer Zeit wieder aus. Dazu gehören freier Ölzulauf und Rücklauf sowie Ölwechsel mit Filter. Gegenüber dem Kunden ist das der sachliche Kern der Reklamation; zur Gewährleistung siehe Thema „Gewährleistung, Garantie, Produkthaftung und Kulanz“."
+    },
+    {
+     "id": "mt-al-15",
+     "titel": "Dichtmittel am Ölflansch",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kollege dichtet beim Ladertausch den Flansch der Ölzulaufleitung mit Flüssigdichtmittel ab statt mit der mitgelieferten Dichtung, „damit es sicher dicht ist“. Wie beurteilst du das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Richtig: Flüssigdichtmittel hält die hohen Temperaturen besser aus als Dichtungen",
+       "warum": "Entscheidend ist nicht die Temperatur, sondern dass Dichtmittel in die Ölbohrung gelangen kann."
+      },
+      {
+       "id": "b",
+       "text": "Falsch: Dichtmittel dichtet zu gut ab, der Öldruck im Lader steigt dadurch zu stark",
+       "warum": "Das Risiko ist das Gegenteil: ein verengter Zulauf und damit zu wenig Öl."
+      },
+      {
+       "id": "c",
+       "text": "Richtig, sofern die alte Dichtung zur Sicherheit zusätzlich mit eingebaut wird",
+       "warum": "Verwendet werden nur fabrikneue, exakt passende Dichtungen; alte Dichtungen und Dichtmittel gehören nicht an den Ölanschluss."
+      },
+      {
+       "id": "d",
+       "text": "Falsch: Dichtmittel kann die Zulaufbohrung verengen, dem Lader fehlt dann Öl"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Mahle nennt als Ursache für Schmierungsmangel, dass der Querschnitt der Zulaufbohrung durch eine falsche Flanschdichtung oder durch Flüssigdichtmittel verringert wird. Garrett rät am Öleinlass und Ölauslass von Flüssigdichtmittel ab, weil überschüssiges Material in den Lader gelangen und den Ölfluss verringern oder stoppen kann. Bei den hohen Drehzahlen des Laufzeugs tritt der Schaden dann in kürzester Zeit ein."
+    },
+    {
+     "id": "mt-al-16",
+     "titel": "Alter Ladeluftkühler nach Laderschaden",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "An einem Turbodiesel ist das Verdichterrad gebrochen, im Ladeluftkühler steht Öl. Der Kunde will aus Kostengründen den alten Ladeluftkühler behalten. Was sagst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Behalten: Das Öl im Kühler verbrennt mit der Zeit und schadet dem Motor nicht",
+       "warum": "Angesaugtes Öl verbrennt unkontrolliert; ein Diesel kann dadurch hochdrehen, ohne dass sich das abstellen lässt."
+      },
+      {
+       "id": "b",
+       "text": "Erneuern: Öl und Späne daraus gelangen sonst zeitversetzt in den Motor"
+      },
+      {
+       "id": "c",
+       "text": "Behalten: Der Kühler sitzt hinter dem Lader und kann nichts mehr beschädigen",
+       "warum": "Hinter dem Kühler kommt der Motor; Bruchstücke und Öl aus dem Kühler gelangen genau dorthin."
+      },
+      {
+       "id": "d",
+       "text": "Ausblasen genügt: Druckluft entfernt Öl und Späne aus dem Kühler vollständig",
+       "warum": "Mahle verlangt beim Ladertausch grundsätzlich einen neuen Ladeluftkühler, kein Reinigen des alten."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Mahle schreibt: Beim Tausch des Turboladers sind grundsätzlich ein neuer Ladeluftkühler und ein neuer Luftfilter zu verbauen. Aus einem nicht erneuerten Kühler gelangen angesammeltes Öl, Späne oder Bruchstücke meist zeitversetzt in den Motor. Öl aus dem Ladeluftkühler kann außerdem in die Ansaugung geblasen und verbrannt werden; der Motor dreht dann unkontrolliert hoch. Die Mehrkosten sind klein gegen einen Folgeschaden an Motor und neuem Lader."
+    },
+    {
+     "id": "mt-al-17",
+     "titel": "Kundenwunsch: Gestänge strammer",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde bittet dich, am Turbolader das Gestänge der Druckdose „etwas strammer“ einzustellen, damit der Motor mehr Ladedruck bekommt. Wie reagierst du fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ausführen: Kleine Änderungen am Gestänge gleicht das Steuergerät von selbst aus",
+       "warum": "Das Steuergerät kann eine verstellte Mechanik nicht sicher ausgleichen; die Begrenzung des Laders wäre verschoben."
+      },
+      {
+       "id": "b",
+       "text": "Ablehnen: Der Lader ist ab Werk eingestellt, mehr Druck kann ihn überdrehen"
+      },
+      {
+       "id": "c",
+       "text": "Ausführen, aber nur zusammen mit einem größeren Ladeluftkühler als Schutz",
+       "warum": "Ein größerer Kühler senkt die Lufttemperatur, schützt aber das Laufzeug nicht vor Überdrehzahl."
+      },
+      {
+       "id": "d",
+       "text": "Ablehnen: Ein strammeres Gestänge senkt den Ladedruck und kostet nur Leistung",
+       "warum": "Die Begründung stimmt nicht: Öffnet die Klappe später, steigt der Ladedruck; genau das ist die Gefahr."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Garrett verlangt, Einstellungen und Kalibrierung eines Laders nicht zu verändern. Mahle nennt Tuning als Ursache für Überdrehzahl und zu hohe Abgastemperaturen; Schäden entstehen binnen Sekunden, technische Veränderungen am Lader sind unzulässig. Dazu kommt die rechtliche Seite einer Leistungssteigerung: siehe Thema „Manipulation an emissionsrelevanten Bauteilen: Recht und Folgen“. Dem Kunden bietet man stattdessen eine Diagnose an, falls der Motor seine Serienleistung nicht erreicht."
+    },
+    {
+     "id": "mt-al-18",
+     "titel": "Liefergrad mit Aufladung",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein Vierzylinder-Viertakt-Turbodiesel mit 2,0 l Hubraum läuft unter Volllast mit 2000 1/min. Der Luftmassenmesser zeigt 257 kg/h. Die Dichte der Umgebungsluft beträgt 1,19 kg/m³. Vereinfachung: Die gesamte gemessene Luft bleibt im Zylinder (keine Spülverluste, keine Abgasrückführung). Wie groß ist der Liefergrad, bezogen auf die Umgebungsluft? Auf zwei Nachkommastellen runden.",
+     "einheit": "(ohne Einheit)",
+     "wert": 1.8,
+     "fehlbilder": [
+      {
+       "wert": 0.9,
+       "warum": "Nicht durch 2 geteilt: Beim Viertakter saugt jeder Zylinder nur bei jeder zweiten Kurbelwellenumdrehung an."
+      },
+      {
+       "wert": 0.56,
+       "warum": "Kehrwert gebildet: theoretische durch tatsächliche Luftmasse statt umgekehrt."
+      }
+     ],
+     "erklaerung": "Theoretische Luftmasse mit Umgebungsdichte: 0,0020 m³ · 1,19 kg/m³ = 0,00238 kg je Arbeitsspiel aller Zylinder. Arbeitsspiele: 2000 / 2 = 1000 je Minute, also 2,38 kg/min = 142,8 kg/h. Liefergrad = 257 kg/h / 142,8 kg/h = 1,80. Ein Wert über eins ist nur mit Aufladung möglich: Die Ladeluft ist dichter als die Umgebungsluft. Fällt der Wert bei einem Turbomotor unter Volllast in Richtung eins, fehlt Ladedruck oder die Luftmasse wird falsch gemessen."
+    }
+   ],
+   "offen": [
+    {
+     "id": "mt-al-o1",
+     "stufe": 2,
+     "frage": "Erkläre einem Lehrling, warum ein aufgeladener Motor einen Ladeluftkühler hat. Gehe auf Druck, Temperatur und Dichte ein und nenne die Formel, mit der du die Dichte der Ladeluft berechnest.",
+     "erwartung": [
+      "Das Drehmoment hängt von der Luftmasse im Zylinder ab, weil nur mit mehr Luft mehr Kraftstoff verbrennen kann.",
+      "Beim Verdichten wird die Luft heiß, und heiße Luft ist weniger dicht.",
+      "Die Dichte folgt aus dem Gasgesetz: ρ = p / (R · T).",
+      "In die Formel gehören der Absolutdruck (Überdruck plus Umgebungsdruck) und die Temperatur in Kelvin (Celsius-Wert plus 273,15).",
+      "Der Ladeluftkühler senkt die Temperatur der verdichteten Luft und erhöht so ihre Dichte, also die Sauerstoffmenge je Füllung.",
+      "Beim Ottomotor senkt kühlere Ladeluft zusätzlich die Klopfneigung."
+     ]
+    },
+    {
+     "id": "mt-al-o2",
+     "stufe": 2,
+     "frage": "Beschreibe den Unterschied zwischen einem Turbolader mit Wastegate und einem VTG-Lader. Erkläre, wie der Ladedruck jeweils verändert wird und wie die Steller angesteuert werden.",
+     "erwartung": [
+      "Beim Wastegate strömt im oberen Drehzahlbereich ein Teil des Abgases an der Turbine vorbei, dadurch steigt der Ladedruck nicht weiter.",
+      "Der VTG-Lader hat verstellbare Leitschaufeln vor dem Turbinenrad, die den Strömungsquerschnitt verändern.",
+      "Ein enger Querschnitt beschleunigt das Abgas und bringt Ladedruck schon bei niedriger Drehzahl, ein weiter Querschnitt begrenzt den Ladedruck bei hoher Drehzahl.",
+      "Beim VTG-Lader strömt das gesamte Abgas durch die Turbine, beim Wastegate ein Teil daran vorbei.",
+      "Pneumatische Steller (Druck- oder Unterdruckdose) werden über ein Umschaltventil oder einen pulsweitenmoduliert angesteuerten Druckwandler versorgt.",
+      "Ein elektrischer Turboladeraktuator verstellt die Leitschaufeln mit Elektromotor und Getriebe, meldet die Stellung zurück und wird über CAN-Bus oder PWM angesteuert."
+     ]
+    },
+    {
+     "id": "mt-al-o3",
+     "stufe": 3,
+     "frage": "Ein Turbodiesel kommt mit Leistungsmangel und Notlauf, der Kunde vermutet einen defekten Turbolader. Beschreibe dein Vorgehen bei der Diagnose in sinnvoller Reihenfolge und begründe, warum du nicht mit dem Lader beginnst.",
+     "erwartung": [
+      "Ein defekter oder scheinbar defekter Lader ist oft nur die Folge eines anderen Fehlers, deshalb beginnt die Fehlersuche nicht beim Lader.",
+      "Zuerst wird der Fehlerspeicher gelesen und im Messwertblock der Ladedruck-Sollwert mit dem Istwert verglichen.",
+      "Danach folgt die Sichtprüfung von Luftfilter, Schläuchen, Schellen, Ölspuren und Gestänge.",
+      "Die Ladeluftstrecke wird bei stehendem Motor abgedrückt oder mit einem Rauchgerät auf Lecks geprüft.",
+      "Die Regelung wird geprüft: Unterdruckversorgung, Schläuche, Druckwandler oder Umschaltventil und die Leichtgängigkeit des Gestänges im Stellgliedtest.",
+      "Die Abgasanlage wird auf Verstopfung und auf Undichtheit vor der Turbine geprüft, erst danach wird der Lader selbst beurteilt."
+     ]
+    },
+    {
+     "id": "mt-al-o4",
+     "stufe": 3,
+     "frage": "Bei einem Kunden ist der Turbolader durch Ölmangel ausgefallen. Erkläre ihm, welche Ursachen dafür in Frage kommen, was beim Tausch alles zu erledigen ist und wie er den neuen Lader im Fahrbetrieb schont.",
+     "erwartung": [
+      "Ölmangel entsteht zum Beispiel durch zu niedrigen Ölstand, eine verkokte Zulaufleitung oder einen durch Flüssigdichtmittel verengten Zulauf.",
+      "Die Ausfallursache muss vor dem Einbau gefunden und behoben werden, sonst fällt der neue Lader nach kurzer Zeit wieder aus.",
+      "Zum Tausch gehören Ölwechsel mit Ölfilter, ein neuer Luftfilter und grundsätzlich ein neuer Ladeluftkühler.",
+      "Ölzulauf, Ölrücklauf und Motorentlüftung müssen frei sein, und es werden nur neue, passende Dichtungen ohne Flüssigdichtmittel verwendet.",
+      "Vor dem Anschließen des Ölzulaufs wird der Lader mit frischem Motoröl gefüllt, nach dem Start läuft der Motor zuerst im Leerlauf und wird erst mit Öldruck belastet.",
+      "Im Fahrbetrieb wird der Motor warmgefahren und nach hoher Belastung mit moderater Drehzahl kaltgefahren, statt ihn heiß abzustellen."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Aufladung",
+     "kurz": "Verdichten der Ansaugluft vor dem Zylinder, damit mehr Luftmasse in den Hubraum passt."
+    },
+    {
+     "wort": "Laufzeug",
+     "kurz": "Die drehende Einheit des Turboladers aus Turbinenrad mit Welle und Verdichterrad."
+    },
+    {
+     "wort": "Absolutdruck",
+     "kurz": "Druck gegenüber dem Vakuum, also Überdruck plus Umgebungsdruck."
+    },
+    {
+     "wort": "Druckverhältnis",
+     "kurz": "Absoluter Druck am Verdichteraustritt geteilt durch den absoluten Druck am Verdichtereintritt."
+    },
+    {
+     "wort": "Wastegate",
+     "kurz": "Bypassklappe, die einen Teil des Abgases an der Turbine vorbeileitet und so den Ladedruck begrenzt."
+    },
+    {
+     "wort": "VTG",
+     "kurz": "Variable Turbinengeometrie: verstellbare Leitschaufeln verändern den Strömungsquerschnitt vor dem Turbinenrad."
+    },
+    {
+     "wort": "Druckwandler",
+     "kurz": "Elektropneumatisches Ventil, das aus Unterdruck und Atmosphärendruck einen Steuerdruck für die Unterdruckdose mischt."
+    },
+    {
+     "wort": "Schubumluftventil",
+     "kurz": "Ventil, das im Schubbetrieb einen Bypass von der Druckseite zur Saugseite des Verdichters freigibt."
+    },
+    {
+     "wort": "Ladeluftkühler",
+     "kurz": "Wärmetauscher zwischen Verdichter und Einlass, der die verdichtete Luft kühlt und ihre Dichte erhöht."
+    },
+    {
+     "wort": "Turboloch",
+     "kurz": "Verzögertes Ansprechen, weil der Lader bei wenig Abgas erst auf Drehzahl kommen muss."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Absolutdruck",
+     "formel": "p_abs = p_Überdruck + p_Umgebung",
+     "einheiten": "alle Drücke in derselben Einheit (bar oder hPa)",
+     "beispiel": "Rechenbeispiel: 0,8 bar Überdruck + 1,0 bar Umgebungsdruck = 1,8 bar Absolutdruck."
+    },
+    {
+     "name": "Druckverhältnis des Verdichters",
+     "formel": "Druckverhältnis = p_abs,Austritt / p_abs,Eintritt",
+     "einheiten": "beide Drücke absolut und in derselben Einheit; das Ergebnis hat keine Einheit",
+     "beispiel": "Rechenbeispiel: 2208 hPa / 960 hPa = 2,30."
+    },
+    {
+     "name": "Dichte eines idealen Gases",
+     "formel": "ρ = p / (R · T)",
+     "einheiten": "ρ in kg/m³, p in Pa (absolut), R in J/(kg K) (trockene Luft 287,05), T in K (Celsius-Wert + 273,15)",
+     "beispiel": "Rechenbeispiel: 200 000 Pa / (287,05 J/(kg K) · 323,15 K) = 2,16 kg/m³."
+    },
+    {
+     "name": "Dichteänderung bei gleichem Druck",
+     "formel": "ρ2 / ρ1 = T1 / T2",
+     "einheiten": "T1 und T2 in K",
+     "beispiel": "Rechenbeispiel: Abkühlen von 150 °C auf 50 °C: 423,15 K / 323,15 K = 1,31, die Dichte steigt um rund 31 %."
+    },
+    {
+     "name": "Liefergrad (vereinfacht, auf die Umgebungsluft bezogen)",
+     "formel": "Liefergrad = tatsächliche Luftmasse / (Hubraum · Umgebungsdichte)",
+     "einheiten": "Luftmassen in kg je Arbeitsspiel oder beide als Massenstrom in kg/h; beim Viertakter Arbeitsspiele = Drehzahl / 2",
+     "beispiel": "Rechenbeispiel: 257 kg/h / (0,0020 m³ · 1,19 kg/m³ · 1000 1/min · 60 min/h) = 257 / 142,8 = 1,80."
+    }
+   ]
+  }
+ ]
+}

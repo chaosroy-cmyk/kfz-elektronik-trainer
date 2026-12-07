@@ -1,0 +1,1133 @@
+{
+ "bereich": "service",
+ "quellen": {
+  "sv-wa-trbs": "TRBS 1112 „Instandhaltung“, Ausgabe März 2019, Abschnitt 2 Begriffsbestimmungen (deutsche Technische Regel für Betriebssicherheit, BAuA; hier nur für die Begriffe verwendet): https://www.baua.de/DE/Angebote/Regelwerk/TRBS/pdf/TRBS-1112.pdf?__blob=publicationFile",
+  "sv-wa-uol": "Universität Oldenburg, Technische Bildung, Projekt RETIBNE, Arbeitsblatt DS1 „Instandhaltung“ (Begriffe in Anlehnung an DIN 31051): https://uol.de/f/5/inst/physik/ag/tebi/download/Retibne_UEbertragung/cpu-luefter_reinigen_ds1_abs.pdf",
+  "sv-wa-ssp224": "Volkswagen AG, Self-Study Programme 224 „Service Interval Extension – Basics for LongLife Service“, technischer Stand 08/99 (englische Fassung, Kopie): https://www.vag-technique.fr/ext_files/ssp/vw/SSP_224_Service_Interval_Extension_Basics_for_LongLife_Service.pdf",
+  "sv-wa-msfilter": "MS Motorservice International (Kolbenschmidt/Pierburg), Technipedia „Montagehinweise zum Filterwechsel“: https://www.ms-motorservice.com/int/de/technipedia/montagehinweise-zum-filterwechsel",
+  "sv-wa-bosch": "Bosch Automotive Aftermarket, Fachartikel „Regelmäßiger Filter-Service schützt Insassen und Motor“, März 2024: https://www.boschaftermarket.com/xrm/media/images/country_specific/de/news_downloads/23_4_filter/pdf_25/magazin_artikel_filter_service.pdf",
+  "sv-wa-glysantin": "BASF, Datenblatt Glysantin G40 Ready Mix, D/EVO 3078 d, September 2016 (Kopie beim Händler TBS): https://tbs-online.de/doc/de/fr/did.114204/59_009_30--DBL-02-de.pdf",
+  "sv-wa-hella-md": "HELLA TechWorld, Technische Information „Mindestdicke der Bremsscheibe prüfen“: https://hella.com/techworld/de/ti/pdf/mindestdicke-der-bremsscheibe-pruefen/mindestdicke_der_bremsscheibe_pruefen.pdf",
+  "sv-wa-hella-va": "HELLA TechWorld, Technische Information „Bremsverschleißanzeige erklärt“: https://hella.com/techworld/de/ti/pdf/bremsverschleissanzeige-erklaert/bremsverschleissanzeige_erklaert.pdf",
+  "sv-wa-kdv4": "KDV 1967 § 4 (Reifen), RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385&Paragraf=4&FassungVom=2026-12-07",
+  "sv-wa-pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV), Anlage 6 Katalog der Prüfpositionen (Pos. 1.1.13, 8.4.1), RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794&FassungVom=2026-12-07",
+  "sv-wa-oeamtc": "ÖAMTC, „Vier Millimeter Reifenprofil sind keine Sicherheitsreserve“ (Untersuchung an Winterreifen): https://www.oeamtc.at/thema/tests/oeamtc-untersuchung-vier-millimeter-reifenprofil-sind-keine-sicherheitsreserve-89278701",
+  "sv-wa-vo858": "Verordnung (EU) 2018/858, Art. 61 Abs. 9 (Reparatur- und Wartungsaufzeichnungen), EUR-Lex: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32018R0858",
+  "sv-wa-hazet": "HAZET, Bedienungsanleitung Elektronischer Drehmoment-/Drehwinkel-Schlüssel SmartTAC System 7000-5 sTAC (Kapitel „Verantwortung des Betreibers“): https://www.hazet.de/asset/download/83149536-a20c-427a-b897-a743c99ad2a0",
+  "sv-wa-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, § 5, § 10, Anlage 1 „Service und Inspektion“, Anlage 2, Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf"
+ },
+ "werte": [
+  {
+   "key": "sv-wa-instandhaltung",
+   "t": "Instandhaltung: Umfang",
+   "v": null,
+   "u": null,
+   "text": "Gesamtheit aller Maßnahmen zur Erhaltung des sicheren Zustands oder der Rückführung in diesen; umfasst insbesondere Inspektion, Wartung und Instandsetzung",
+   "s": "belegt",
+   "q": "sv-wa-trbs",
+   "zitat": "Instandhaltung umfasst insbesondere Inspektion, Wartung und Instandsetzung",
+   "n": "Begriffe aus der deutschen TRBS 1112 (dort auf Arbeitsmittel bezogen); hier als allgemeine Fachbegriffe verwendet"
+  },
+  {
+   "key": "sv-wa-wartung",
+   "t": "Wartung: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Maßnahmen zur Erhaltung des Sollzustandes, z. B. Reinigung, Schmierung, Ergänzung oder Austausch von Arbeitsstoffen",
+   "s": "belegt",
+   "q": "sv-wa-trbs",
+   "zitat": "Maßnahmen zur Erhaltung des Sollzustandes eines Arbeitsmittels."
+  },
+  {
+   "key": "sv-wa-inspektion",
+   "t": "Inspektion: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Feststellung und Beurteilung des Istzustandes, einschließlich der Ursachen der Abnutzung und der Konsequenzen für die künftige Nutzung",
+   "s": "belegt",
+   "q": "sv-wa-trbs",
+   "zitat": "Maßnahmen zur Feststellung und Beurteilung des Istzustandes eines Arbeitsmittels"
+  },
+  {
+   "key": "sv-wa-instandsetzung",
+   "t": "Instandsetzung: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Rückführung in den Sollzustand, z. B. Austausch abgenutzter oder defekter Teile",
+   "s": "belegt",
+   "q": "sv-wa-trbs",
+   "zitat": "Maßnahmen zur Rückführung eines Arbeitsmittels in den Sollzustand"
+  },
+  {
+   "key": "sv-wa-verbesserung",
+   "t": "Verbesserung: vierte Maßnahme der Instandhaltung",
+   "v": null,
+   "u": null,
+   "text": "Verbesserung steigert Funktion und Funktionssicherheit, ohne die eigentliche Funktion zu ändern",
+   "s": "belegt",
+   "q": "sv-wa-uol",
+   "zitat": "ist eine Maßnahme, die eine Steigerung der Funktion und der Funktionssicherheit erreicht"
+  },
+  {
+   "key": "sv-wa-abnutzungsvorrat",
+   "t": "Wartung und Abnutzungsvorrat",
+   "v": null,
+   "u": null,
+   "text": "Die Wartung verzögert den Abbau des vorhandenen Abnutzungsvorrats möglichst stark",
+   "s": "belegt",
+   "q": "sv-wa-uol",
+   "zitat": "sorgt dafür, dass der Abbau des vorhandenen Abnutzungsvorrats möglichst stark verzögert wird"
+  },
+  {
+   "key": "sv-wa-mpo-wartung",
+   "t": "Prüfungsordnung § 5 Abs. 2 Z 3 und § 10 Abs. 2 Z 3",
+   "v": null,
+   "u": null,
+   "text": "Nachzuweisen ist, die Prüfung und die Wartung fachgerecht durchzuführen",
+   "s": "belegt",
+   "q": "sv-wa-mpo",
+   "zitat": "die Prüfung und die Wartung von in Fahrzeugen eingebauten mechanischen Teilen, Motoren und"
+  },
+  {
+   "key": "sv-wa-mpo-betriebsmittel",
+   "t": "Prüfungsordnung Anlage 2: Betriebsmittel",
+   "v": null,
+   "u": null,
+   "text": "Betriebsmittel (z. B. Schmieröle, Schmierstoffe, Gefrierschutzmittel, Kältemittel, Bremsflüssigkeit) prüfen, beurteilen, anwenden und austauschen",
+   "s": "belegt",
+   "q": "sv-wa-mpo",
+   "zitat": "Bremsflüssigkeit) prüfen, beurteilen, an-",
+   "n": "Zitat aus dem Spaltensatz, Zeilenumbruch im Original"
+  },
+  {
+   "key": "sv-wa-mpo-prognose",
+   "t": "Prüfungsordnung Anlage 1: Verschleißprognose",
+   "v": null,
+   "u": null,
+   "text": "Ist-Zustand beurteilen und unter Berücksichtigung der Kundenangaben eine Verschleißprognose erstellen (z. B. Reifenprofil, Bremsbeläge, Kupplung)",
+   "s": "belegt",
+   "q": "sv-wa-mpo",
+   "zitat": "Verschleißprognose erstellen (z. B. Reifen-",
+   "n": "Zitat aus dem Spaltensatz, Zeilenumbruch im Original"
+  },
+  {
+   "key": "sv-wa-flex-prinzip",
+   "t": "Flexibles Serviceintervall (Beispiel VW/Audi LongLife): Grundsatz",
+   "v": null,
+   "u": null,
+   "text": "Keine festen Intervalle; das Intervall ergibt sich aus Einsatzbedingungen und Fahrweise",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "No fixed service intervals"
+  },
+  {
+   "key": "sv-wa-flex-otto",
+   "t": "Flexibles Intervall Ottomotor (Beispiel VW): Eingangsgrößen",
+   "v": null,
+   "u": null,
+   "text": "Wegstrecke, Kraftstoffverbrauch und Öltemperatur werden ausgewertet; Ergebnis ist ein Maß für die thermische Belastung des Motoröls",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "The result is a measure of engine oil wear caused by thermal load.",
+   "n": "Ausgewertet werden laut Unterlage die Wegstrecke, der dabei verbrauchte Kraftstoff und der zugehörige Öltemperaturverlauf"
+  },
+  {
+   "key": "sv-wa-flex-diesel",
+   "t": "Flexibles Intervall Dieselmotor (Beispiel VW): Rußeintrag",
+   "v": null,
+   "u": null,
+   "text": "Beim Diesel geht zusätzlich ein Kennfeldwert für den Rußeintrag ins Öl (aus Drehzahl und Last) in die Berechnung ein",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "On diesel engines, the oil quality calculation includes a parameter which indicates the average content of soot particles in the engine oil."
+  },
+  {
+   "key": "sv-wa-flex-reset",
+   "t": "Flexibles Intervall (Beispiel VW): Rückstellung der Anzeige",
+   "v": null,
+   "u": null,
+   "text": "Die Serviceintervallanzeige muss bei jedem Service zurückgestellt werden, sonst kann kein flexibles Intervall berechnet werden",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "A flexible interval can only be calculated for the next service if the Service Interval Display is reset"
+  },
+  {
+   "key": "sv-wa-flex-oel",
+   "t": "Flexibles Intervall (Beispiel VW): anderes Öl",
+   "v": null,
+   "u": null,
+   "text": "Wird Öl nach einer anderen VW-Norm verwendet, muss das Kombiinstrument umcodiert werden; dann gelten feste Intervalle von 15 000 km oder 1 Jahr",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "Then only fixed service intervals of 15,000 km or annual service intervals are possible.",
+   "n": "Werte nur für die in der Unterlage genannten VW/Audi-Modelle ab Modelljahr 2000"
+  },
+  {
+   "key": "sv-wa-flex-min",
+   "t": "Flexibles Intervall (Beispiel VW): kürzestes Intervall",
+   "v": 15000,
+   "u": "km oder 1 Jahr",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "the shortest service interval is 15,000 km or 1 year",
+   "n": "bei sehr unwirtschaftlicher Fahrweise oder extremen Bedingungen, z. B. Kurzstrecke"
+  },
+  {
+   "key": "sv-wa-flex-max",
+   "t": "Flexibles Intervall (Beispiel VW): längstes Intervall Ottomotor",
+   "v": 30000,
+   "u": "km oder 2 Jahre",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "maximum service interval of 30,000 km or 2 years for petrol engines",
+   "n": "bei wirtschaftlicher Fahrweise und überwiegend Langstrecke"
+  },
+  {
+   "key": "sv-wa-flex-oelwechsel",
+   "t": "Flexibles Intervall (Beispiel VW): Service mit Ölwechsel",
+   "v": null,
+   "u": null,
+   "text": "Jeder Service an Fahrzeugen mit Intervallverlängerung umfasst einen Ölwechsel",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "Every service on cars with service interval extension always involves an oil change."
+  },
+  {
+   "key": "sv-wa-oelnorm",
+   "t": "Motoröl nach Herstellernorm (Beispiel VW), auch zum Nachfüllen",
+   "v": null,
+   "u": null,
+   "text": "Es sind Öle nach der vorgeschriebenen Herstellernorm zu verwenden, auch zum Nachfüllen",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "Oils according to the specified standard also have to be used for topping up."
+  },
+  {
+   "key": "sv-wa-belagsensor-vw",
+   "t": "Elektrische Belagverschleißanzeige (Beispiel VW): überwachter Belag",
+   "v": null,
+   "u": null,
+   "text": "Überwacht wird der innere Belag vorne links; bei einer Warnung sind auch die hinteren Beläge zu prüfen",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "The brake pad wear is checked on the inner pad of the front left wheel."
+  },
+  {
+   "key": "sv-wa-schleife-vw",
+   "t": "Elektrische Belagverschleißanzeige mit Leiterschleife (Beispiel VW)",
+   "v": null,
+   "u": null,
+   "text": "Ist die Verschleißgrenze erreicht, wird die Leiterschleife im Belag unterbrochen und die Warnung leuchtet",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-ssp224",
+   "zitat": "When the brake pad has reached its wear limit, the contact loop is broken"
+  },
+  {
+   "key": "sv-wa-oelfilter",
+   "t": "Ölfilter bei jedem Ölwechsel",
+   "v": null,
+   "u": null,
+   "text": "Bei jedem Ölwechsel wird auch der Ölfilter gewechselt",
+   "s": "belegt",
+   "q": "sv-wa-msfilter",
+   "zitat": "Wechseln Sie bei jedem Ölwechsel unbedingt auch den Ölfilter."
+  },
+  {
+   "key": "sv-wa-oelwarm",
+   "t": "Motoröl betriebswarm ablassen",
+   "v": null,
+   "u": null,
+   "text": "Öl bei betriebswarmem Motor ablassen, damit die Ölwanne vollständig entleert und möglichst viele Fremdkörper ausgeschwemmt werden",
+   "s": "belegt",
+   "q": "sv-wa-msfilter",
+   "zitat": "Lassen Sie das Motorenöl bei betriebswarmem Motor ab"
+  },
+  {
+   "key": "sv-wa-dichtflaeche",
+   "t": "Ölfilter: Dichtfläche und neue Dichtung",
+   "v": null,
+   "u": null,
+   "text": "Dichtungsreste vollständig von der Anlagefläche entfernen; immer die neuen Dichtungen verwenden",
+   "s": "belegt",
+   "q": "sv-wa-msfilter",
+   "zitat": "Wird die alte Dichtung wiederverwendet, ist eine einwandfreie Abdichtung nicht mehr gewährleistet.",
+   "n": "Weiter im Text: „Entfernen Sie alle Dichtungsreste vollständig von der Anlagefläche am Motor“"
+  },
+  {
+   "key": "sv-wa-dichtungoel",
+   "t": "Ölfilter: Dichtung mit Motoröl bestreichen",
+   "v": null,
+   "u": null,
+   "text": "Dichtung mit Motoröl bestreichen, kein Schmierfett: Bestandteile im Fett können die O-Ringe des Filters angreifen",
+   "s": "belegt",
+   "q": "sv-wa-msfilter",
+   "zitat": "Bestreichen Sie die Dichtungen mit Motoröl. Verwenden Sie hierzu kein Schmierfett."
+  },
+  {
+   "key": "sv-wa-handfest",
+   "t": "Ölfilter: Anziehen",
+   "v": null,
+   "u": null,
+   "text": "Filter nur handfest anschrauben, ohne Hilfsmittel",
+   "s": "belegt",
+   "q": "sv-wa-msfilter",
+   "zitat": "Schrauben Sie den Filter nur handfest an, verwenden Sie keine Hilfsmittel."
+  },
+  {
+   "key": "sv-wa-leckage",
+   "t": "Nach dem Ölwechsel: Kontrolle",
+   "v": null,
+   "u": null,
+   "text": "Ölstand prüfen, Motor starten und den Kreislauf im Leerlauf auf Leckagen prüfen",
+   "s": "belegt",
+   "q": "sv-wa-msfilter",
+   "zitat": "Starten Sie den Motor und prüfen Sie den Kreislauf im Leerlauf auf Leckagen."
+  },
+  {
+   "key": "sv-wa-luftfilter",
+   "t": "Zugesetzter Luftfilter: Folgen",
+   "v": null,
+   "u": null,
+   "text": "Kraftstoffverbrauch und Schadstoffausstoß können steigen, Leistungsverlust ist möglich",
+   "s": "belegt",
+   "q": "sv-wa-bosch",
+   "zitat": "Ist der Luftfilter zugesetzt, können sich Kraftstoffverbrauch und Schadstoffausstoß erhöhen."
+  },
+  {
+   "key": "sv-wa-kraftstofffilter",
+   "t": "Kraftstofffilter: Aufgabe und Folgen",
+   "v": null,
+   "u": null,
+   "text": "Schützt das Einspritzsystem vor Partikeln und Wasser; zugesetzt: Leistungsverlust bis zum Motorstillstand",
+   "s": "belegt",
+   "q": "sv-wa-bosch",
+   "zitat": "Sie reinigen den Kraftstoff zuverlässig von Partikeln und Wasser",
+   "n": "Weiter im Text: „Leistungsverluste des Motors bis hin zum Motorstillstand“"
+  },
+  {
+   "key": "sv-wa-innenraumfilter",
+   "t": "Zugesetzter Innenraumfilter: Folge",
+   "v": null,
+   "u": null,
+   "text": "Scheiben können schneller beschlagen, die Sicht wird schlechter",
+   "s": "belegt",
+   "q": "sv-wa-bosch",
+   "zitat": "Ist der Filter zugesetzt, können die Scheiben schneller beschlagen"
+  },
+  {
+   "key": "sv-wa-innenraum-intervall",
+   "t": "Innenraumfilter: Wechselempfehlung (Beispiel Bosch)",
+   "v": 15000,
+   "u": "km oder 1 Jahr",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-bosch",
+   "zitat": "Bosch empfiehlt daher, einmal im Jahr oder alle 15 000 km den Innenraumfilter zu wechseln.",
+   "n": "Empfehlung des Filterherstellers; maßgeblich ist die Vorgabe des Fahrzeugherstellers"
+  },
+  {
+   "key": "sv-wa-kuehlmittel-frost",
+   "t": "Kühlerschutz 50:50 (Beispiel Glysantin G40 Ready Mix): Frostschutz",
+   "v": -37,
+   "u": "°C",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-glysantin",
+   "zitat": "Glysantin® G40® Ready Mix bietet Frostschutz bis -37°C.",
+   "n": "50:50-Mischung aus Glysantin G40 und Wasser; Wert nur für dieses Produkt"
+  },
+  {
+   "key": "sv-wa-kuehlmittel-misch",
+   "t": "Kühlerschutzmittel nicht vermischen (Beispiel Glysantin G40 Ready Mix)",
+   "v": null,
+   "u": null,
+   "text": "Vermischung mit anderen Kühlerschutzmitteln wird nicht empfohlen",
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-glysantin",
+   "zitat": "wird eine Vermischung mit anderen Glysantin Kühlerschutzmitteln oder Produkten anderer Hersteller nicht empfohlen."
+  },
+  {
+   "key": "sv-wa-belag-grenze",
+   "t": "Verschleißgrenze Scheibenbremsbelag (Angabe HELLA)",
+   "v": 2,
+   "u": "mm (in der Regel)",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-hella-va",
+   "zitat": "Beim Scheibenbremsbelag sind das in der Regel zwei Millimeter.",
+   "n": "Richtwert laut HELLA; verbindlich ist die Vorgabe des Fahrzeug- bzw. Bremsenherstellers"
+  },
+  {
+   "key": "sv-wa-kratzblech",
+   "t": "Akustische Verschleißanzeige",
+   "v": null,
+   "u": null,
+   "text": "Rein mechanisch: Ein Kratzblech berührt bei erreichter Verschleißgrenze die Bremsscheibe und quietscht",
+   "s": "belegt",
+   "q": "sv-wa-hella-va",
+   "zitat": "wird in Form eines Kratzbleches (A) auf der Trägerplatte des Bremsbelages angebracht"
+  },
+  {
+   "key": "sv-wa-warnkontakt",
+   "t": "Elektrische Verschleißanzeige und Belagwechsel",
+   "v": null,
+   "u": null,
+   "text": "Der im Belag eingebettete Warnkontakt wird bei erreichter Verschleißgrenze durchgeschliffen; beim Belagwechsel sind die Kontakte zwingend zu ersetzen",
+   "s": "belegt",
+   "q": "sv-wa-hella-va",
+   "zitat": "Die elektrischen Verschleißkontakte sind bei der Erneuerung der Bremsbeläge zwingend zu ersetzen!"
+  },
+  {
+   "key": "sv-wa-minth",
+   "t": "Bremsscheibe: Mindestdicke",
+   "v": null,
+   "u": null,
+   "text": "Die Mindestdicke (MIN TH) ist in Millimeter auf Außenrand oder Scheibentopf eingestanzt; erreicht oder unterschritten: Scheibe ersetzen",
+   "s": "belegt",
+   "q": "sv-wa-hella-md",
+   "zitat": "Wird der Sollwert erreicht oder unterschritten muss die Bremsscheibe ersetzt werden."
+  },
+  {
+   "key": "sv-wa-paarweise",
+   "t": "Bremsscheiben paarweise",
+   "v": null,
+   "u": null,
+   "text": "Bremsscheiben immer paarweise (beide Scheiben einer Achse) ersetzen",
+   "s": "belegt",
+   "q": "sv-wa-hella-md",
+   "zitat": "Bremsscheiben immer paarweise ersetzen."
+  },
+  {
+   "key": "sv-wa-belag-scheibe",
+   "t": "Neue Beläge nur auf ausreichend dicker Scheibe",
+   "v": null,
+   "u": null,
+   "text": "Neue Bremsbeläge nur verbauen, wenn die Mindestdicke der Bremsscheibe nicht unterschritten ist",
+   "s": "belegt",
+   "q": "sv-wa-hella-md",
+   "zitat": "Neue Bremsbeläge dürfen nur verbaut werden wenn die Bremsscheiben-Mindestdicke nicht unterschritten ist."
+  },
+  {
+   "key": "sv-wa-profil",
+   "t": "Mindestprofiltiefe (Kfz über 25 km/h Bauartgeschwindigkeit)",
+   "v": 1.6,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-wa-kdv4",
+   "zitat": "am gesamten Umfang mindestens 1,6 mm",
+   "n": "§ 4 Abs. 4 Z 1 KDV 1967; im mittleren Bereich der Lauffläche (etwa drei Viertel der Laufflächenbreite); Einzelheiten im Thema Reifen und Felgen"
+  },
+  {
+   "key": "sv-wa-profil-moped",
+   "t": "Mindestprofiltiefe Motorfahrräder",
+   "v": 1,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-wa-kdv4",
+   "zitat": "bei Motorfahrrädern mindestens 1 mm",
+   "n": "§ 4 Abs. 4 Z 3 KDV 1967"
+  },
+  {
+   "key": "sv-wa-profil-winter",
+   "t": "Mindestprofiltiefe Winterreifen bei Verwendung als Winterausrüstung",
+   "v": null,
+   "u": null,
+   "text": "4 mm in Radialbauart, 5 mm in Diagonalbauart (bis 3 500 kg höchstes zulässiges Gesamtgewicht)",
+   "s": "belegt",
+   "q": "sv-wa-kdv4",
+   "zitat": "mindestens 5 mm bei Reifen in Diagonalbauart oder mindestens 4 mm bei Reifen in Radialbauart",
+   "n": "§ 4 Abs. 4 Z 4 KDV 1967; gilt bei Verwendung nach § 102 Abs. 8a KFG 1967 oder straßenpolizeilicher Anordnung"
+  },
+  {
+   "key": "sv-wa-pbstv-belag",
+   "t": "§ 57a-Begutachtung: Bremsbeläge (Pos. 1.1.13)",
+   "v": null,
+   "u": null,
+   "text": "Belag nahe der Verschleißgrenze: leichter Mangel (LM); Belag übermäßig abgenutzt: schwerer Mangel bis Gefahr im Verzug (SM, GV)",
+   "s": "belegt",
+   "q": "sv-wa-pbstv",
+   "zitat": "Belag oder Klotz nahe der Verschleißgrenze",
+   "n": "Im Katalog folgt: „Belag oder Klotz übermäßig abgenutzt“ mit SM, GV"
+  },
+  {
+   "key": "sv-wa-pbstv-leck",
+   "t": "§ 57a-Begutachtung: Flüssigkeitsverlust (Pos. 8.4.1)",
+   "v": null,
+   "u": null,
+   "text": "Flüssigkeitsaustritt mit möglicher Umweltschädigung: leichter Mangel; übermäßiger Austritt: schwerer Mangel bis Gefahr im Verzug",
+   "s": "belegt",
+   "q": "sv-wa-pbstv",
+   "zitat": "jeglicher Flüssigkeitsaustritt mit möglicher Umweltschädigung"
+  },
+  {
+   "key": "sv-wa-oeamtc-4mm",
+   "t": "Winterreifen mit 4 mm Restprofil (ÖAMTC-Untersuchung)",
+   "v": 25,
+   "u": "% (bis zu, im Schnitt)",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-wa-oeamtc",
+   "zitat": "Bereits bei vier Millimetern Restprofil verlieren die Reifen im Vergleich zu einem neuen Modell im Schnitt bis zu 25 Prozent ihrer Leistung bei der Wasserverdrängung.",
+   "n": "Untersuchung an fünf Winterreifenmodellen"
+  },
+  {
+   "key": "sv-wa-servicedaten",
+   "t": "Digitaler Servicenachweis: Zugang unabhängiger Werkstätten",
+   "v": null,
+   "u": null,
+   "text": "Führt der Hersteller die Reparatur- und Wartungsaufzeichnungen in einer zentralen Datenbank, haben unabhängige Reparaturbetriebe unentgeltlichen Zugang und können ihre Arbeiten eintragen",
+   "s": "belegt",
+   "q": "sv-wa-vo858",
+   "zitat": "so haben unabhängige Reparaturbetriebe unentgeltlichen Zugang zu derartigen Aufzeichnungen und haben die Möglichkeit, Informationen über von ihnen durchgeführte Reparatur- und Wartungsarbeiten einzugeben",
+   "n": "Art. 61 Abs. 9 VO (EU) 2018/858"
+  },
+  {
+   "key": "sv-wa-dms",
+   "t": "Drehmomentschlüssel: Prüfintervall (Empfehlung HAZET mit Verweis auf DIN EN ISO 6789:2017)",
+   "v": 5000,
+   "u": "Belastungen oder 1 Jahr",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "sv-wa-hazet",
+   "zitat": "eine Überprüfung und Kalibrierung Ihrer Drehmoment- / Drehwinkelschlüssel spätestens nach einem Jahr oder nach 5000 Belastungen",
+   "n": "Bei erhöhten Qualitäts- bzw. Sicherheitsanforderungen oder intensivem Einsatz sind die Intervalle laut Anleitung zu verkürzen"
+  },
+  {
+   "key": "sv-wa-dms-mess",
+   "t": "Drehmomentschlüssel sind Messwerkzeuge",
+   "v": null,
+   "u": null,
+   "text": "Drehmomentschlüssel sind Messwerkzeuge und in festgelegten Zeitabständen zu prüfen und bei Bedarf zu justieren",
+   "s": "belegt",
+   "q": "sv-wa-hazet",
+   "zitat": "Drehwinkel-Schlüssel sind Messwerkzeuge."
+  }
+ ],
+ "themen": [
+  {
+   "id": "sv-wartung",
+   "titel": "Wartung und Inspektion: Serviceumfang, Betriebsstoffe prüfen, Verschleiß beurteilen",
+   "gebiet": "Service",
+   "bereich": "service",
+   "quellen": [
+    "sv-wa-trbs",
+    "sv-wa-uol",
+    "sv-wa-ssp224",
+    "sv-wa-msfilter",
+    "sv-wa-bosch",
+    "sv-wa-glysantin",
+    "sv-wa-hella-md",
+    "sv-wa-hella-va",
+    "sv-wa-kdv4",
+    "sv-wa-pbstv",
+    "sv-wa-oeamtc",
+    "sv-wa-vo858",
+    "sv-wa-hazet",
+    "sv-wa-mpo"
+   ],
+   "funktion": "<p>Jedes Fahrzeug nutzt sich ab. Bauteile und Betriebsstoffe haben einen <b>Abnutzungsvorrat</b>: die Reserve, die verbraucht werden darf, bevor die Funktion leidet – etwa die Belagstärke oder die Profiltiefe. Die <b>Instandhaltung</b> umfasst alle Maßnahmen, die den sicheren Zustand erhalten oder wiederherstellen. Ihre drei Grundmaßnahmen (als vierte gilt die Verbesserung):</p><table class='tab'><thead><tr><th>Begriff</th><th>Bedeutung</th><th>Beispiel am Pkw</th></tr></thead><tbody><tr><td>Wartung</td><td>Sollzustand erhalten, den Abbau des Abnutzungsvorrats verzögern</td><td>Öl und Filter wechseln, Flüssigkeiten ergänzen</td></tr><tr><td>Inspektion</td><td>Istzustand feststellen und beurteilen, Folgen für die weitere Nutzung ableiten</td><td>Belagstärke und Profiltiefe messen</td></tr><tr><td>Instandsetzung</td><td>in den Sollzustand zurückführen</td><td>abgenutzte Beläge und Scheiben ersetzen</td></tr></tbody></table><p>Im Alltag heißt das Paket aus Wartung und Inspektion „Service“. Die Prüfungsordnung verlangt in § 5 Abs. 2 Z 3 und § 10 Abs. 2 Z 3, „die Prüfung und die Wartung“ fachgerecht durchzuführen. Laut Anlage 2 sind Betriebsmittel wie Schmieröle, Gefrierschutzmittel und Bremsflüssigkeit zu prüfen, zu beurteilen, anzuwenden und auszutauschen; Anlage 1 verlangt eine <b>Verschleißprognose</b> (Reifenprofil, Bremsbeläge, Kupplung).</p><h3>Feste und flexible Serviceintervalle</h3><p>Beim <b>festen Intervall</b> gibt der Hersteller eine Wegstrecke oder eine Zeit vor. Beim <b>flexiblen Intervall</b> berechnet ein Steuergerät aus der tatsächlichen Nutzung, wie stark das Öl belastet wurde. Beispiel VW/Audi (LongLife-Service): Beim Ottomotor werden Wegstrecke, Kraftstoffverbrauch und Öltemperatur ausgewertet; das Ergebnis ist ein Maß für die thermische Belastung des Öls. Beim Diesel kommt ein Kennfeldwert für den Rußeintrag dazu. Viel Kurzstrecke mit kaltem Motor verkürzt das Intervall, gleichmäßige Langstrecke verlängert es – in der VW-Unterlage zwischen 15 000 km oder 1 Jahr und 30 000 km oder 2 Jahren (Ottomotor). Voraussetzungen: das für dieses Intervall freigegebene Öl und eine bei jedem Service zurückgestellte Anzeige. Mit anderem Öl muss auf feste Intervalle umcodiert werden. Intervalle und Ölsorte: nach Herstellervorgabe.</p><h3>Rechtsrahmen</h3><p>§ 4 Abs. 4 KDV 1967 verlangt bei Kraftfahrzeugen über 25 km/h Bauartgeschwindigkeit am gesamten Umfang mindestens 1,6 mm Profiltiefe, bei Winterreifen in Radialbauart als Winterausrüstung 4 mm (Einzelheiten: Thema Reifen und Felgen). Bei der § 57a-Begutachtung ist ein Bremsbelag nahe der Verschleißgrenze ein leichter Mangel, ein übermäßig abgenutzter ein schwerer Mangel bis Gefahr im Verzug (PBStV Anlage 6). Führt der Hersteller den Servicenachweis in einer zentralen Datenbank, haben unabhängige Werkstätten unentgeltlichen Zugang und können ihre Arbeiten eintragen (Art. 61 Abs. 9 VO (EU) 2018/858). Garantie und Gewährleistung bei Wartung in der freien Werkstatt: siehe Themen Ersatzteilarten und Kfz-GVO sowie Gewährleistung.</p><h3>Kurz gemerkt</h3><ul><li>Wartung erhält, Inspektion beurteilt, Instandsetzung stellt wieder her.</li><li>Flexible Intervalle rechnen mit der Ölbelastung, nicht nur mit Kilometern.</li><li>Ohne freigegebenes Öl und Rückstellung der Anzeige gibt es kein flexibles Intervall.</li><li>Gesetzliche Grenzen sind Mindestwerte, keine Empfehlung.</li></ul>",
+   "aufbau": "<h3>Ablauf eines Service</h3><ol><li>Fahrzeug über die Fahrgestellnummer identifizieren, Wartungsplan und Freigaben nach Herstellervorgabe, Kundenangaben aufnehmen (siehe Thema Fahrzeugannahme).</li><li>Fehlerspeicher auslesen; Sichtprüfung innen und außen: Beleuchtung, Wischer, Warnleuchten.</li><li>Motorraum: Motoröl und Filter, Kühlmittel, Bremsflüssigkeit, Batterie, Riemen.</li><li>Fahrzeug angehoben: Dichtheit, Bremsen, Reifen, Fahrwerk.</li><li>Serviceanzeige zurückstellen, Probefahrt, Endkontrolle.</li><li>Dokumentation im Serviceheft oder digitalen Servicenachweis, Befund mit Messwerten und Empfehlungen.</li></ol><h3>Betriebsstoffe und Filter</h3><table class='tab'><thead><tr><th>Position</th><th>Worauf es ankommt</th></tr></thead><tbody><tr><td>Motoröl, Ölfilter</td><td>Bei jedem Ölwechsel auch den Filter wechseln. Öl betriebswarm ablassen, Dichtungsreste entfernen, neue Dichtung mit Motoröl (nicht Fett) bestreichen, Filter nur handfest anziehen, Ölstand prüfen, im Leerlauf auf Leckagen prüfen (MS Motorservice). Öl nach Herstellernorm, auch zum Nachfüllen.</td></tr><tr><td>Luftfilter</td><td>Zugesetzt: Verbrauch und Schadstoffausstoß steigen, Leistung sinkt (Bosch).</td></tr><tr><td>Kraftstofffilter</td><td>Hält Partikel und Wasser vom Einspritzsystem fern; zugesetzt: Leistungsverlust bis zum Motorstillstand.</td></tr><tr><td>Innenraumfilter</td><td>Zugesetzt: Scheiben beschlagen schneller. Beispiel Bosch-Empfehlung: einmal im Jahr oder alle 15 000 km.</td></tr><tr><td>Kühlmittel</td><td>Frostschutz mit dem Refraktometer messen (Thema Prüfmethoden). Beispiel Glysantin G40 Ready Mix: 50:50-Mischung, Frostschutz bis −37 °C; Vermischen mit anderen Kühlerschutzmitteln nicht empfohlen.</td></tr><tr><td>Bremsflüssigkeit</td><td>Siedepunkt oder Wassergehalt: Thema Hydraulische Bremsanlage.</td></tr></tbody></table><p>Wechselintervalle, Sorten und Füllmengen: nach Herstellervorgabe. Zündkerzen und Batterie: siehe Themen Zündanlage und Starterbatterie.</p><h3>Verschleißteile messen</h3><p><b>Bremsbelag:</b> Stärke des Reibmaterials an allen Rädern messen. Die <b>Verschleißanzeige</b> warnt akustisch (Kratzblech) oder elektrisch (Warnkontakt wird durchgeschliffen); sie überwacht oft nur einzelne Beläge, im VW-Beispiel den inneren Belag vorne links. Laut HELLA liegt die Verschleißgrenze beim Scheibenbremsbelag in der Regel bei 2 mm; verbindlich ist die Herstellervorgabe. Elektrische Warnkontakte beim Belagwechsel erneuern. <b>Bremsscheibe:</b> Die Mindestdicke ist als „MIN TH“ eingestanzt. Ist sie erreicht oder unterschritten, wird die Scheibe ersetzt – immer paarweise; neue Beläge kommen nur auf Scheiben mit ausreichender Dicke. <b>Reifen:</b> siehe Thema Reifen und Felgen.</p><h3>Verschleißprognose</h3><p>Verschleißrate = Abnutzung : gefahrene Strecke. Restlaufstrecke = (Istmaß − Grenzmaß) : Verschleißrate. Liegt sie unter der Strecke bis zum nächsten Service, wird der Tausch jetzt empfohlen. Die Prognose gilt nur bei gleichbleibender Fahrweise.</p><h3>Werkzeug und Betriebsmittel</h3><p>Drehmomentschlüssel sind Messwerkzeuge. Beispiel HAZET: Überprüfung und Kalibrierung spätestens nach einem Jahr oder 5000 Belastungen, bei intensivem Einsatz früher. Prüfpflichten der Hebebühne: Thema Arbeitsmittel und Arbeitsstoffe.</p><h3>Kurz gemerkt</h3><ul><li>Kein Ölwechsel ohne Filter, neue Dichtung, Dichtheitskontrolle.</li><li>MIN TH erreicht: Scheiben achsweise ersetzen, erst dann neue Beläge.</li><li>Messwert, Grenzwert und Restlaufstrecke gehören in den Befund.</li><li>Ein Drehmomentschlüssel ohne Prüfung liefert keinen gesicherten Wert.</li></ul>",
+   "fehler": "<p>Strategie bei jedem Befund: messen, mit Grenzwert und Herstellervorgabe vergleichen, bis zum nächsten Service hochrechnen, schriftlich empfehlen.</p><dl><dt>Serviceanzeige verlangt den Service viel früher als erwartet</dt><dd>Beim flexiblen Intervall meist kein Defekt: Kurzstrecke und kalter Motor belasten das Öl stärker. Prüfung: Fahrprofil erfragen, Codierung (flexibel oder fest), verwendetes Öl laut Rechnung, Rückstellung beim letzten Service. Erst bei unplausiblen Werten Geber und Leitungen prüfen.</dd><dt>Frisches Öl am Motor kurz nach dem Ölwechsel</dt><dd>Zuerst die eigene Arbeit prüfen: alte Dichtung wiederverwendet, Dichtungsreste auf der Anlagefläche, Filter verkantet aufgesetzt. Prüfung: Leckstelle von oben nach unten suchen, Motor im Leerlauf laufen lassen, Ölstand kontrollieren.</dd><dt>Belagwarnung leuchtet nach dem Belagwechsel weiter</dt><dd>Der durchgeschliffene Warnkontakt wurde nicht ersetzt oder nicht angesteckt. Elektrische Verschleißkontakte sind beim Belagwechsel zwingend zu erneuern.</dd><dt>Neue Beläge auf zu dünner Scheibe</dt><dd>Fehler in der Arbeit: Scheibendicke nicht gemessen oder nicht mit „MIN TH“ verglichen. Vor der Teilebestellung messen; bei erreichter Mindestdicke beide Scheiben der Achse ersetzen.</dd><dt>Schleifgeräusch lange vor dem nächsten Service, im letzten Befund stand „Bremsen in Ordnung“</dt><dd>Die Prognose fehlte: Der Belag lag über der Grenze, die Restlaufstrecke war aber kürzer als das Serviceintervall. Vorbeugung: Messwert in Millimeter und Restlaufstrecke dokumentieren, Tausch oder Zwischenkontrolle empfehlen. Lehnt der Kunde ab, seine Entscheidung im Auftrag festhalten.</dd><dt>Frostschutz zu gering oder Kühlmittel verfärbt</dt><dd>Häufig wurde nur Wasser nachgefüllt oder es wurden verschiedene Kühlerschutzmittel gemischt. Prüfung: Refraktometer, Sorte mit der Herstellervorgabe vergleichen. Kühlmittelverlust ohne Leckspur: siehe Thema Prüfmethoden.</dd><dt>Flüssigkeit tropft am Unterboden</dt><dd>Art der Flüssigkeit und höchste feuchte Stelle bestimmen. Bei der § 57a-Begutachtung ist Flüssigkeitsaustritt mit möglicher Umweltschädigung ein leichter Mangel, übermäßiger Austritt ein schwerer Mangel bis Gefahr im Verzug.</dd><dt>Winterreifen knapp über der Grenze</dt><dd>Zulässig, aber ohne Reserve: Laut ÖAMTC verlieren Winterreifen schon bei 4 mm Restprofil im Schnitt bis zu 25 % ihrer Wasserverdrängung. Restlaufleistung rechnen und den Ersatz empfehlen.</dd><dt>Service ist später nicht nachweisbar</dt><dd>Eintrag im Serviceheft oder im digitalen Servicenachweis fehlt. Auch die freie Werkstatt hat Zugang zur Herstellerdatenbank und trägt dort ein.</dd><dt>Drehmomentschlüssel ohne Prüfdatum</dt><dd>Dass er auslöst, sagt nichts über den Wert. Prüfen und kalibrieren lassen, Intervall nach Herstellerangabe festlegen.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Nach einer Reklamation zuerst die eigene Arbeit prüfen.</li><li>„In Ordnung“ ohne Messwert ist kein Befund.</li><li>Die Grenze heute einzuhalten heißt nicht, dass es bis zum nächsten Service reicht.</li><li>Empfehlung und Entscheidung des Kunden schriftlich festhalten.</li></ul>",
+   "faelle": [
+    {
+     "id": "sv-wa-1",
+     "titel": "Öl und Filter ohne Defekt gewechselt",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Bei einem Service werden Motoröl und Ölfilter gewechselt, obwohl nichts defekt ist. Zu welcher Maßnahme der Instandhaltung zählt diese Arbeit?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Inspektion: den Istzustand feststellen und beurteilen",
+       "warum": "Bei der Inspektion wird gemessen und beurteilt, aber nichts erneuert oder ergänzt."
+      },
+      {
+       "id": "b",
+       "text": "Wartung: den Sollzustand erhalten, Abnutzung verzögern"
+      },
+      {
+       "id": "c",
+       "text": "Instandsetzung: einen Defekt beheben, Sollzustand herstellen",
+       "warum": "Instandgesetzt wird erst, wenn etwas abgenutzt oder defekt ist; hier wird vorbeugend gearbeitet."
+      },
+      {
+       "id": "d",
+       "text": "Verbesserung: die Funktionssicherheit des Motors steigern",
+       "warum": "Ein Ölwechsel hebt den Motor nicht über seinen ursprünglichen Zustand, er erhält ihn nur."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Wartung umfasst Maßnahmen zur Erhaltung des Sollzustandes, zum Beispiel Schmierung sowie Ergänzung oder Austausch von Betriebsstoffen. Sie verzögert den Abbau des Abnutzungsvorrats. Die Inspektion stellt dagegen den Istzustand fest, die Instandsetzung führt nach Abnutzung oder Defekt in den Sollzustand zurück."
+    },
+    {
+     "id": "sv-wa-2",
+     "titel": "Sommerreifen mit 2,0 mm",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Bei der Inspektion eines Pkw misst du an allen vier Sommerreifen im mittleren Bereich der Lauffläche am gesamten Umfang mindestens 2,0 mm Profiltiefe. Wie beurteilst du das im Befund?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unzulässig, weil für alle Pkw-Reifen 4 mm vorgeschrieben sind",
+       "warum": "4 mm gelten nur für Winterreifen in Radialbauart, wenn sie als Winterausrüstung verwendet werden."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig, erst unter 1,0 mm besteht ein Handlungsbedarf",
+       "warum": "1 mm ist die Grenze für Motorfahrräder; für den Pkw gelten 1,6 mm."
+      },
+      {
+       "id": "c",
+       "text": "Zulässig, die Grenze von 1,6 mm ist aber bald erreicht"
+      },
+      {
+       "id": "d",
+       "text": "Unzulässig, weil Reifen ab 3 mm getauscht werden müssen",
+       "warum": "3 mm ist keine gesetzliche Grenze; § 4 Abs. 4 KDV 1967 nennt für den Pkw 1,6 mm."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "§ 4 Abs. 4 Z 1 KDV 1967 verlangt bei Kraftfahrzeugen mit mehr als 25 km/h Bauartgeschwindigkeit am gesamten Umfang mindestens 1,6 mm. Mit 2,0 mm ist der Reifen zulässig, die Reserve beträgt aber nur 0,4 mm. In den Befund gehören deshalb Messwert, Grenzwert und die Empfehlung, die Reifen bald zu erneuern."
+    },
+    {
+     "id": "sv-wa-3",
+     "titel": "Dichtung am neuen Ölfilter",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Du montierst beim Ölwechsel einen neuen Anschraub-Ölfilter. Wie behandelst du die Dichtung, bevor du den Filter aufschraubst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Neue Dichtung mit Mehrzweckfett bestreichen",
+       "warum": "Bestandteile im Fett können die O-Ringe des Filters angreifen."
+      },
+      {
+       "id": "b",
+       "text": "Alte Dichtung verwenden, wenn sie heil aussieht",
+       "warum": "Mit der alten Dichtung ist eine einwandfreie Abdichtung nicht mehr gewährleistet."
+      },
+      {
+       "id": "c",
+       "text": "Neue Dichtung trocken und fettfrei einsetzen",
+       "warum": "Die Montagevorgabe verlangt, die Dichtung mit Motoröl zu bestreichen."
+      },
+      {
+       "id": "d",
+       "text": "Neue Dichtung mit frischem Motoröl bestreichen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Laut MS Motorservice werden immer die neuen, mitgelieferten Dichtungen verwendet und mit Motoröl bestrichen – nicht mit Schmierfett, weil Bestandteile im Fett die O-Ringe angreifen können. Danach wird der Filter nur handfest angeschraubt."
+    },
+    {
+     "id": "sv-wa-4",
+     "titel": "Motoröl und Filter wechseln",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Bringe die Arbeitsschritte beim Wechsel von Motoröl und Anschraub-Ölfilter in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Motor auf Betriebstemperatur bringen"
+      },
+      {
+       "id": "s2",
+       "text": "Motoröl ablassen, alten Ölfilter mit passendem Schlüssel lösen"
+      },
+      {
+       "id": "s3",
+       "text": "Dichtungsreste entfernen, Anlagefläche am Motor reinigen"
+      },
+      {
+       "id": "s4",
+       "text": "Neue Dichtung mit Motoröl bestreichen, Filter handfest anschrauben"
+      },
+      {
+       "id": "s5",
+       "text": "Ablassschraube verschließen, Öl nach Herstellervorgabe einfüllen, Ölstand prüfen"
+      },
+      {
+       "id": "s6",
+       "text": "Motor starten und im Leerlauf auf Leckagen prüfen"
+      }
+     ],
+     "erklaerung": "Das Öl wird betriebswarm abgelassen, damit die Ölwanne vollständig leer wird und möglichst viele Fremdkörper mit ausgeschwemmt werden. Der neue Filter kann erst dicht sitzen, wenn die Anlagefläche sauber ist. Eingefüllt wird erst, wenn Filter und Ablassschraube montiert sind, und die Dichtheit zeigt sich erst bei laufendem Motor unter Öldruck (Reihenfolge nach MS Motorservice)."
+    },
+    {
+     "id": "sv-wa-5",
+     "titel": "Restlaufstrecke der Bremsbeläge",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Bremsbelag hatte neu 12 mm Reibmaterial. Nach 30 000 km misst du 6 mm. Die Verschleißgrenze beträgt in diesem Beispiel 2 mm (im Auftrag immer nach Herstellervorgabe). Wie viele Kilometer reicht der Belag bei gleichbleibender Fahrweise noch bis zur Verschleißgrenze? Runde auf ganze 1 000 km.",
+     "einheit": "km",
+     "wert": 20000,
+     "fehlbilder": [
+      {
+       "wert": 30000,
+       "warum": "Bis 0 mm gerechnet statt bis zur Verschleißgrenze: Nutzbar sind nur 6 mm − 2 mm = 4 mm."
+      },
+      {
+       "wert": 10000,
+       "warum": "Nur die 2 mm der Grenze durch die Verschleißrate geteilt; gesucht ist die Strecke für die 4 mm bis zur Grenze."
+      }
+     ],
+     "erklaerung": "Abnutzung bisher: 12 mm − 6 mm = 6 mm auf 30 000 km. Verschleißrate = 6 mm : 30 000 km = 0,2 mm je 1 000 km. Nutzbare Reserve = 6 mm − 2 mm = 4 mm. Restlaufstrecke = 4 mm : 0,2 mm je 1 000 km = 20 000 km."
+    },
+    {
+     "id": "sv-wa-6",
+     "titel": "Beläge und nächster Servicetermin",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Die vorderen Bremsbeläge wurden vor 20 000 km neu mit 11 mm Reibmaterial montiert. Jetzt misst du 5 mm. Die Verschleißgrenze beträgt in diesem Beispiel 2 mm (im Auftrag immer nach Herstellervorgabe). Die Serviceanzeige nennt 15 000 km bis zum nächsten Service, die Fahrweise bleibt gleich. Welche Aussage gehört in den Befund?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Reserve reicht für etwa 17 000 km, also knapp bis zum Service",
+       "warum": "Hier wurde bis 0 mm gerechnet (5 mm : 0,3 mm je 1 000 km) statt bis zur Verschleißgrenze."
+      },
+      {
+       "id": "b",
+       "text": "Reserve reicht für etwa 10 000 km, also nicht bis zum Service"
+      },
+      {
+       "id": "c",
+       "text": "Beläge sind über der Grenze, daher ist kein Hinweis notwendig",
+       "warum": "Das ist nur die Momentaufnahme; die Prognose bis zum nächsten Service fehlt."
+      },
+      {
+       "id": "d",
+       "text": "Beläge sind verschlissen, das Fahrzeug darf nicht mehr fahren",
+       "warum": "5 mm liegen deutlich über der Grenze von 2 mm; der Belag ist heute in Ordnung."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Verschleißrate = (11 mm − 5 mm) : 20 000 km = 0,3 mm je 1 000 km. Reserve bis zur Grenze = 5 mm − 2 mm = 3 mm, das ergibt 3 : 0,3 = 10 000 km. Das ist weniger als die 15 000 km bis zum nächsten Service. Der Belagwechsel wird daher jetzt empfohlen oder eine Zwischenkontrolle vereinbart und im Befund festgehalten."
+    },
+    {
+     "id": "sv-wa-7",
+     "titel": "Restlaufleistung der Winterreifen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Winterreifen in Radialbauart hatten neu 8,0 mm Profil. Nach 24 000 km misst du 5,6 mm. Wie viele Kilometer können sie bei gleichbleibender Abnutzung noch als Winterausrüstung verwendet werden (Grenze 4 mm nach § 4 Abs. 4 Z 4 KDV 1967)? Runde auf ganze 1 000 km.",
+     "einheit": "km",
+     "wert": 16000,
+     "fehlbilder": [
+      {
+       "wert": 40000,
+       "warum": "Bis zur allgemeinen Grenze von 1,6 mm gerechnet; als Winterausrüstung zählt der Radialreifen nur bis 4 mm."
+      },
+      {
+       "wert": 56000,
+       "warum": "Bis 0 mm gerechnet; die gesetzliche Grenze wurde nicht abgezogen."
+      }
+     ],
+     "erklaerung": "Abnutzung bisher: 8,0 mm − 5,6 mm = 2,4 mm auf 24 000 km, also 0,1 mm je 1 000 km. Reserve bis zur Wintergrenze: 5,6 mm − 4,0 mm = 1,6 mm. Restlaufleistung = 1,6 mm : 0,1 mm je 1 000 km = 16 000 km. Danach dürften die Reifen nur noch außerhalb der Verwendung als Winterausrüstung bis 1,6 mm gefahren werden."
+    },
+    {
+     "id": "sv-wa-8",
+     "titel": "Frostschutzanteil anheben",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Kühlsystem fasst 6,0 Liter. Die Messung ergibt einen Kühlerschutzmittel-Anteil von 30 % (Volumenanteil), gewünscht sind 50 %. Wie viele Liter des vorhandenen Gemischs musst du ablassen und durch unverdünntes Konzentrat ersetzen? Rechne mit einfachen Volumenanteilen und runde auf eine Nachkommastelle.",
+     "einheit": "l",
+     "wert": 1.7,
+     "fehlbilder": [
+      {
+       "wert": 1.2,
+       "warum": "Nur die fehlenden 20 % von 6 Litern gerechnet; mit dem abgelassenen Gemisch geht aber auch Kühlerschutzmittel verloren."
+      },
+      {
+       "wert": 3.0,
+       "warum": "Die Hälfte der Füllmenge ersetzt; im verbleibenden Gemisch sind aber schon 30 % Kühlerschutzmittel enthalten."
+      }
+     ],
+     "erklaerung": "Ziel: 50 % von 6,0 l = 3,0 l Kühlerschutzmittel. Werden x Liter abgelassen und durch Konzentrat ersetzt, gilt: (6,0 − x) · 0,30 + x = 3,0. Daraus folgt 1,8 + 0,7 · x = 3,0, also x = 1,2 : 0,7 ≈ 1,7 l. Probe: 4,3 l · 0,30 + 1,7 l ≈ 3,0 l. Sorte und Mischungsverhältnis im Auftrag nach Herstellervorgabe."
+    },
+    {
+     "id": "sv-wa-9",
+     "titel": "Service schon nach 16 000 km",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde mit einem VW-Benziner mit flexiblem Serviceintervall (LongLife, Beispiel aus der VW-Unterlage) ist verärgert: Die Anzeige verlangt den Service schon nach 16 000 km, obwohl bis zu 30 000 km möglich wären. Er fährt fast nur kurze Stadtstrecken. Laut Rechnung wurde das freigegebene LongLife-Öl eingefüllt, die Anzeige wurde zurückgestellt und ist auf „flexibel“ codiert. Eine Ölstandswarnung gab es nie. Was ist die wahrscheinlichste Erklärung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Ölstandsgeber ist defekt und verkürzt deshalb das Intervall",
+       "warum": "Dafür gibt es keinen Hinweis; der Wert passt zum Fahrprofil, erst bei unplausiblen Werten wird der Geber geprüft."
+      },
+      {
+       "id": "b",
+       "text": "Die Anzeige zählt nur Kilometer und muss neu codiert werden",
+       "warum": "Das flexible Intervall rechnet mit Wegstrecke, Verbrauch und Öltemperatur; die Codierung stimmt laut Angabe."
+      },
+      {
+       "id": "c",
+       "text": "Das Öl war falsch, sonst wären 30 000 km sicher erreicht worden",
+       "warum": "30 000 km sind der Höchstwert bei sparsamer Langstrecke, kein zugesicherter Wert; das Öl stimmt laut Rechnung."
+      },
+      {
+       "id": "d",
+       "text": "Die Anzeige rechnet richtig: Kurzstrecke belastet das Öl mehr"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Beim flexiblen Intervall ergibt sich die Laufstrecke aus Einsatzbedingungen und Fahrweise. Laut VW-Unterlage liegt das kürzeste Intervall bei sehr unwirtschaftlicher Fahrweise oder Kurzstrecke bei 15 000 km oder 1 Jahr, das längste beim Ottomotor bei 30 000 km oder 2 Jahren. 16 000 km bei reinem Stadtverkehr sind daher plausibel und kein Fehler."
+    },
+    {
+     "id": "sv-wa-10",
+     "titel": "Warnleuchte nach neuem Belagsatz",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Das Fahrzeug hat eine elektrische Verschleißanzeige mit Leiterschleife (wie im VW-Beispiel: Ist die Verschleißgrenze erreicht, wird die Schleife im Belag unterbrochen). Nach dem Wechsel der vorderen Bremsbeläge leuchtet die Belagverschleiß-Warnung weiter. Die alten Beläge waren bis zum Warnkontakt abgefahren. Der Mechaniker hat den alten Warnkontakt in den neuen Belag gesteckt. Belagstärke und Bremsscheiben sind in Ordnung, der Bremsflüssigkeitsstand liegt zwischen MIN und MAX. Was ist die Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der durchgeschliffene Warnkontakt wurde nicht erneuert"
+      },
+      {
+       "id": "b",
+       "text": "Die neuen Bremsbeläge müssen erst eingefahren werden",
+       "warum": "Einfahren ändert nichts am Stromkreis der Verschleißanzeige."
+      },
+      {
+       "id": "c",
+       "text": "Die Bremsscheiben haben die Mindestdicke unterschritten",
+       "warum": "Der Warnkontakt überwacht den Belag, nicht die Scheibe; die Scheiben sind laut Befund in Ordnung."
+      },
+      {
+       "id": "d",
+       "text": "Der Bremsflüssigkeitsstand löst die Belagwarnung aus",
+       "warum": "Der Stand ist in Ordnung; die Belagwarnung kommt vom Warnkontakt im Belag."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Bei der elektrischen Verschleißanzeige wird der im Belag eingebettete Warnkontakt durchgeschliffen, sobald die Verschleißgrenze erreicht ist. Bei diesem System ist die Leiterschleife dann unterbrochen und bleibt es auch, wenn der alte Kontakt in einem neuen Belag steckt – die Warnung leuchtet weiter. Laut HELLA sind die elektrischen Verschleißkontakte bei der Erneuerung der Beläge zwingend zu ersetzen."
+    },
+    {
+     "id": "sv-wa-11",
+     "titel": "Arbeitskarte: Beläge vorne erneuert",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Du kontrollierst vor der Übergabe die Arbeitskarte eines Mitarbeiters. Eintrag (Rechenbeispiel): „Bremsscheiben vorne gemessen 23,6 mm, eingestanzt MIN TH 24,0 mm. Neue Bremsbeläge vorne montiert, Scheiben belassen, Probefahrt in Ordnung.“ Wie entscheidest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Übergabe freigeben: Die Probefahrt hat die Funktion bestätigt",
+       "warum": "Eine Probefahrt zeigt nicht, dass die Scheibe unter der Mindestdicke liegt; der Messwert entscheidet."
+      },
+      {
+       "id": "b",
+       "text": "Nur die dünnere der beiden Scheiben vorne erneuern lassen",
+       "warum": "Bremsscheiben werden immer paarweise ersetzt."
+      },
+      {
+       "id": "c",
+       "text": "Übergabe stoppen: beide Scheiben vorne erneuern lassen"
+      },
+      {
+       "id": "d",
+       "text": "Freigeben und die Scheiben beim nächsten Service tauschen",
+       "warum": "Ist die Mindestdicke unterschritten, muss die Scheibe ersetzt werden; aufschieben ist nicht zulässig."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Die Mindestdicke „MIN TH“ ist die Verschleißgrenze der Scheibe: Ist sie erreicht oder unterschritten, muss die Scheibe ersetzt werden, und zwar paarweise. Neue Beläge dürfen laut HELLA nur verbaut werden, wenn die Mindestdicke nicht unterschritten ist. Die Arbeit ist daher fehlerhaft; der Kunde wird über den Mehraufwand informiert, bevor weitergearbeitet wird (siehe Thema Fahrzeugannahme)."
+    },
+    {
+     "id": "sv-wa-12",
+     "titel": "Ölflecken zwei Tage nach dem Service",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Zwei Tage nach einem Service mit Ölwechsel kommt die Kundin zurück: Ölflecken am Stellplatz. Laut Annahmeprotokoll war der Motor vorher trocken. Befund auf der Hebebühne: frisches Öl rund um den Anschraub-Ölfilter und am Unterboden dahinter, Ablassschraube trocken, Ölstand knapp unter MAX. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sitz des Ölfilters und Dichtfläche auf alte Dichtungsreste"
+      },
+      {
+       "id": "b",
+       "text": "Kurbelwellen-Dichtring auf Verschleiß, weil er oft undicht wird",
+       "warum": "Die Spur beginnt am Filter und der Motor war vor dem Service trocken; das spricht für die eigene Arbeit."
+      },
+      {
+       "id": "c",
+       "text": "Ölstand absenken, weil zu viel Öl aus dem Motor gedrückt wird",
+       "warum": "Der Ölstand liegt unter MAX, eine Überfüllung liegt nicht vor."
+      },
+      {
+       "id": "d",
+       "text": "Ölwannendichtung erneuern, da Öl am Unterboden sichtbar ist",
+       "warum": "Öl läuft nach unten und hinten; die Quelle ist die höchste frische Stelle, hier der Filter."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach einer Reklamation wird zuerst die eigene Arbeit geprüft. Die Montagehinweise von MS Motorservice nennen die kritischen Punkte: Dichtungsreste auf der Anlagefläche, eine wiederverwendete alte Dichtung oder ein verkantet aufgesetzter Filter. Geprüft wird bei laufendem Motor im Leerlauf, weil die Leckage unter Öldruck sichtbar wird."
+    },
+    {
+     "id": "sv-wa-13",
+     "titel": "Winterreifen im Oktober",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Service im Oktober. Winterreifen in Radialbauart, rundum 4,6 mm im mittleren Bereich gemessen. Rechenbeispiel: Bisher nutzten sie sich um 0,1 mm je 1 000 km ab, die Kundin fährt rund 12 000 km pro Winter und will die Reifen „noch diese Saison“ fahren. Was hältst du im Befund fest?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unzulässig: Winterreifen müssen beim Service über 5 mm Profil haben",
+       "warum": "5 mm gelten für Diagonalreifen; für Radialreifen bis 3 500 kg sind es 4 mm."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig bis 1,6 mm, deshalb ist für diese Saison kein Hinweis nötig",
+       "warum": "1,6 mm ist die allgemeine Grenze; als Winterausrüstung zählt der Radialreifen nur mit mindestens 4 mm."
+      },
+      {
+       "id": "c",
+       "text": "Zulässig, die Reifen reichen rechnerisch noch für zwei volle Winter",
+       "warum": "Die Reserve von 0,6 mm reicht bei 0,1 mm je 1 000 km nur für 6 000 km, also einen halben Winter."
+      },
+      {
+       "id": "d",
+       "text": "Derzeit zulässig, fällt aber im Winter unter 4 mm: Ersatz empfehlen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Als Winterausrüstung müssen Radialreifen nach § 4 Abs. 4 Z 4 KDV 1967 mindestens 4 mm haben. Reserve: 4,6 mm − 4,0 mm = 0,6 mm, das sind bei 0,1 mm je 1 000 km rund 6 000 km – die Hälfte der Winterfahrleistung. Zusätzlich verlieren Winterreifen laut ÖAMTC schon bei 4 mm im Schnitt bis zu 25 % ihrer Wasserverdrängung. Messwert, Grenzwert, Prognose und Empfehlung gehören schriftlich in den Befund; die Entscheidung trifft die Kundin."
+    },
+    {
+     "id": "sv-wa-14",
+     "titel": "Freigegebenes Öl nicht lagernd",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein VW mit flexiblem Serviceintervall (Beispiel aus der VW-Unterlage zum LongLife-Service) steht zum Service. Das dafür freigegebene LongLife-Öl ist nicht lagernd; vorhanden ist ein Öl, das der Hersteller nur für feste Intervalle freigibt. Der Kunde braucht das Auto heute und ist mit einem kürzeren Intervall einverstanden. Welche Lösung ist fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Vorhandenes Öl einfüllen und die Anzeige flexibel weiterlaufen lassen",
+       "warum": "Die Anzeige würde Intervalle zulassen, für die dieses Öl nicht freigegeben ist."
+      },
+      {
+       "id": "b",
+       "text": "Vorhandenes Öl einfüllen und auf festes Intervall umcodieren"
+      },
+      {
+       "id": "c",
+       "text": "Vorhandenes Öl einfüllen, wenn nur die Viskositätsklasse dieselbe ist",
+       "warum": "Die Viskositätsklasse ersetzt nicht die Freigabe nach der Herstellernorm."
+      },
+      {
+       "id": "d",
+       "text": "Das alte Öl belassen und nur die Serviceanzeige zurückstellen",
+       "warum": "Jeder Service in diesem System umfasst einen Ölwechsel; die Anzeige würde frisches Öl vortäuschen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut VW-Unterlage sind flexible Intervalle nur mit Öl nach der dafür vorgeschriebenen Norm möglich. Wird anderes Öl verwendet, muss das Kombiinstrument umcodiert werden; dann gelten die festen Intervalle (im VW-Beispiel 15 000 km oder 1 Jahr). Der Kunde wird informiert, Ölsorte und Codierung werden im Servicenachweis dokumentiert. Beim nächsten Ölwechsel mit freigegebenem Öl kann wieder auf flexibel gestellt werden."
+    },
+    {
+     "id": "sv-wa-15",
+     "titel": "Servicenachweis nur noch digital",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde mit zwei Jahre altem Pkw möchte den Service in deiner freien Werkstatt machen lassen. Der Hersteller führt den Servicenachweis nur noch in seiner zentralen Datenbank, ein Papier-Serviceheft gibt es nicht. Der Kunde fürchtet, dass dein Service dort nicht aufscheint. Was gilt nach der Verordnung (EU) 2018/858?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Eintragen dürfen nur Vertragswerkstätten, du gibst einen Beleg mit",
+       "warum": "Art. 61 Abs. 9 gibt unabhängigen Reparaturbetrieben ausdrücklich die Möglichkeit, ihre Arbeiten einzugeben."
+      },
+      {
+       "id": "b",
+       "text": "Freie Werkstätten dürfen lesen, Einträge macht der Hersteller",
+       "warum": "Die Verordnung nennt beides: Zugang zu den Aufzeichnungen und die Eingabe der eigenen Arbeiten."
+      },
+      {
+       "id": "c",
+       "text": "Freie Werkstätten haben kostenlosen Zugang und dürfen eintragen"
+      },
+      {
+       "id": "d",
+       "text": "Der Zugang zu den Aufzeichnungen kostet je Abfrage eine Gebühr",
+       "warum": "Der Zugang zu diesen Aufzeichnungen ist nach Art. 61 Abs. 9 unentgeltlich."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Art. 61 Abs. 9 VO (EU) 2018/858: Werden Reparatur- und Wartungsaufzeichnungen in einer zentralen Datenbank des Fahrzeugherstellers gespeichert, haben unabhängige Reparaturbetriebe unentgeltlichen Zugang und können Informationen über ihre Reparatur- und Wartungsarbeiten eingeben. Zur Frage von Garantie und Gewährleistung bei Wartung in der freien Werkstatt siehe Themen Ersatzteilarten und Kfz-GVO sowie Gewährleistung."
+    },
+    {
+     "id": "sv-wa-16",
+     "titel": "Drehmomentschlüssel in der Reifensaison",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "In deinem Betrieb werden die Radschrauben mit einem Drehmomentschlüssel angezogen, der seit drei Jahren täglich im Einsatz ist. Einen Kalibrierschein oder ein Prüfdatum findest du nicht. Ein Mitarbeiter meint: „Der klickt doch noch.“ Was ordnest du an?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Schlüssel prüfen und kalibrieren lassen, Prüfintervall festlegen"
+      },
+      {
+       "id": "b",
+       "text": "Weiterverwenden und die Radschrauben zur Sicherheit fester anziehen",
+       "warum": "Ein zu hohes Anzugsmoment ist ebenso falsch; ohne geprüftes Werkzeug gibt es keinen definierten Wert."
+      },
+      {
+       "id": "c",
+       "text": "Weiterverwenden, solange der Schlüssel hörbar und fühlbar auslöst",
+       "warum": "Das Auslösen sagt nichts darüber, bei welchem Drehmoment er auslöst."
+      },
+      {
+       "id": "d",
+       "text": "Erst prüfen lassen, wenn sich bei einem Kunden ein Rad gelockert hat",
+       "warum": "Dann ist der Schaden schon eingetreten; ein Messwerkzeug wird vorbeugend geprüft."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Drehmomentschlüssel sind Messwerkzeuge; ihre Genauigkeit ist nur durch regelmäßige Überprüfung und Kalibrierung gesichert. Beispiel HAZET: spätestens nach einem Jahr oder 5000 Belastungen, bei intensivem Einsatz früher. Nach drei Jahren ohne Prüfung ist jedenfalls die Jahresfrist weit überschritten. Als Verantwortlicher legst du das Intervall fest und bewahrst den Nachweis auf. Das Anzugsmoment der Radschrauben selbst: nach Herstellervorgabe."
+    },
+    {
+     "id": "sv-wa-17",
+     "titel": "Lohnanteil eines Service",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Für einen Service werden 1,5 Stunden Arbeitszeit zu 124 € je Stunde und Teile samt Betriebsstoffen um 114 € verrechnet (alle Beträge ohne Umsatzsteuer). Wie viel Prozent des Nettobetrags entfallen auf die Arbeitszeit? Runde auf ganze Prozent.",
+     "einheit": "%",
+     "wert": 62,
+     "fehlbilder": [
+      {
+       "wert": 38,
+       "warum": "Das ist der Anteil der Teile und Betriebsstoffe (114 € von 300 €), nicht der Arbeitszeit."
+      },
+      {
+       "wert": 163,
+       "warum": "Arbeitszeit durch Teile geteilt (186 : 114); der Anteil bezieht sich auf den gesamten Nettobetrag."
+      }
+     ],
+     "erklaerung": "Arbeitszeit: 1,5 h · 124 €/h = 186 €. Nettobetrag: 186 € + 114 € = 300 €. Anteil der Arbeitszeit = 186 € : 300 € = 0,62 = 62 %. Wie ein Stundensatz kalkuliert wird, steht im Thema Fach- und Schadenskalkulation."
+    }
+   ],
+   "offen": [
+    {
+     "id": "sv-wa-o1",
+     "stufe": 2,
+     "frage": "Erkläre einem Lehrling die Begriffe Wartung, Inspektion und Instandsetzung und ordne jedem Begriff eine typische Arbeit beim Pkw-Service zu. Erkläre dabei auch, was der Abnutzungsvorrat ist.",
+     "erwartung": [
+      "Die Instandhaltung umfasst alle Maßnahmen, die den sicheren Zustand erhalten oder wiederherstellen, und besteht aus Wartung, Inspektion und Instandsetzung.",
+      "Die Wartung erhält den Sollzustand und verzögert den Abbau des Abnutzungsvorrats, zum Beispiel durch den Wechsel von Motoröl und Filter.",
+      "Die Inspektion stellt den Istzustand fest und beurteilt ihn, zum Beispiel durch Messen von Belagstärke und Profiltiefe.",
+      "Die Instandsetzung führt in den Sollzustand zurück, zum Beispiel durch den Ersatz abgenutzter Bremsbeläge und Bremsscheiben.",
+      "Der Abnutzungsvorrat ist die Reserve eines Bauteils oder Betriebsstoffs, die verbraucht werden darf, bevor die Funktion leidet, etwa Belagstärke oder Profiltiefe."
+     ]
+    },
+    {
+     "id": "sv-wa-o2",
+     "stufe": 2,
+     "frage": "Beschreibe den fachgerechten Wechsel von Motoröl und Anschraub-Ölfilter in der richtigen Reihenfolge und begründe die wichtigsten Schritte.",
+     "erwartung": [
+      "Das Öl wird bei betriebswarmem Motor abgelassen, damit die Ölwanne vollständig leer wird und möglichst viele Fremdkörper mit ausgeschwemmt werden.",
+      "Bei jedem Ölwechsel wird auch der Ölfilter gewechselt.",
+      "Dichtungsreste werden vollständig von der Anlagefläche entfernt und es wird immer die neue Dichtung verwendet, weil mit der alten die Abdichtung nicht gewährleistet ist.",
+      "Die neue Dichtung wird mit Motoröl bestrichen und nicht mit Fett, weil Bestandteile im Fett die O-Ringe angreifen können, und der Filter wird nur handfest angeschraubt.",
+      "Eingefüllt wird Öl nach der Norm des Fahrzeugherstellers in der Menge nach Herstellervorgabe, danach wird der Ölstand geprüft.",
+      "Zum Schluss wird der Motor gestartet und im Leerlauf auf Leckagen geprüft, die Serviceanzeige zurückgestellt und die Arbeit dokumentiert."
+     ]
+    },
+    {
+     "id": "sv-wa-o3",
+     "stufe": 3,
+     "frage": "Ein Kunde beschwert sich: Sein Fahrzeug mit flexiblem Serviceintervall verlangt den Service viel früher als das gleiche Modell seines Kollegen. Erkläre ihm das Prinzip der flexiblen Intervallberechnung am Beispiel des VW-LongLife-Service und nenne, was du prüfst, bevor du einen Fehler ausschließt.",
+     "erwartung": [
+      "Beim flexiblen Intervall berechnet ein Steuergerät aus der tatsächlichen Nutzung, wie stark das Öl belastet wurde; das Intervall ergibt sich aus Einsatzbedingungen und Fahrweise.",
+      "Im VW-Beispiel werden beim Ottomotor Wegstrecke, Kraftstoffverbrauch und Öltemperatur ausgewertet, beim Diesel kommt ein Kennfeldwert für den Rußeintrag dazu.",
+      "Viel Kurzstrecke mit kaltem Motor verkürzt das Intervall, gleichmäßige Langstrecke verlängert es.",
+      "Voraussetzungen sind das für dieses Intervall freigegebene Öl und eine bei jedem Service zurückgestellte Anzeige; mit anderem Öl muss auf feste Intervalle umcodiert werden.",
+      "Vor dem Ausschluss eines Fehlers werden das Fahrprofil erfragt sowie Codierung, verwendetes Öl laut Rechnung und die Rückstellung beim letzten Service geprüft."
+     ]
+    },
+    {
+     "id": "sv-wa-o4",
+     "stufe": 3,
+     "frage": "Bei einer Inspektion im Oktober stellst du fest: Bremsbeläge vorne nahe an der Verschleißgrenze, Bremsscheiben vorne genau auf der eingestanzten Mindestdicke, Winterreifen in Radialbauart mit 4,5 mm. Beurteile die drei Befunde, leite die Maßnahmen ab und beschreibe, wie du den Kunden informierst und was du dokumentierst.",
+     "erwartung": [
+      "Eine Bremsscheibe, deren Mindestdicke „MIN TH“ erreicht oder unterschritten ist, muss ersetzt werden, und zwar immer paarweise.",
+      "Neue Bremsbeläge dürfen nur auf Scheiben verbaut werden, deren Mindestdicke nicht unterschritten ist; elektrische Warnkontakte werden beim Belagwechsel erneuert.",
+      "Ein Bremsbelag nahe der Verschleißgrenze ist bei der § 57a-Begutachtung ein leichter Mangel, ein übermäßig abgenutzter ein schwerer Mangel bis Gefahr im Verzug.",
+      "Die Winterreifen sind mit 4,5 mm derzeit zulässig, weil für Radialreifen als Winterausrüstung 4 mm verlangt sind.",
+      "Mit Verschleißrate und Fahrleistung wird die Restlaufstrecke berechnet; liegt sie unter der Strecke bis zum nächsten Service, wird der Ersatz jetzt empfohlen.",
+      "Messwerte in Millimeter, Grenzwerte und Empfehlungen kommen schriftlich in den Befund, und lehnt der Kunde ab, wird seine Entscheidung im Auftrag festgehalten."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Instandhaltung",
+     "kurz": "Gesamtheit der Maßnahmen, die den sicheren Zustand erhalten oder wiederherstellen: Wartung, Inspektion und Instandsetzung."
+    },
+    {
+     "wort": "Wartung",
+     "kurz": "Maßnahmen, die den Sollzustand erhalten und die Abnutzung verzögern, zum Beispiel Ölwechsel und Ergänzen von Flüssigkeiten."
+    },
+    {
+     "wort": "Inspektion",
+     "kurz": "Feststellen und Beurteilen des Istzustands, zum Beispiel durch Messen von Belagstärke und Profiltiefe."
+    },
+    {
+     "wort": "Instandsetzung",
+     "kurz": "Rückführung in den Sollzustand, zum Beispiel durch Ersatz abgenutzter oder defekter Teile."
+    },
+    {
+     "wort": "Abnutzungsvorrat",
+     "kurz": "Reserve eines Bauteils oder Betriebsstoffs, die verbraucht werden darf, bevor die Funktion leidet."
+    },
+    {
+     "wort": "Flexibles Serviceintervall",
+     "kurz": "Vom Steuergerät aus der tatsächlichen Nutzung berechneter Servicetermin statt einer festen Kilometer- oder Zeitvorgabe."
+    },
+    {
+     "wort": "Herstellerfreigabe",
+     "kurz": "Bestätigung, dass ein Betriebsstoff die Norm des Fahrzeugherstellers für diesen Einsatz erfüllt, zum Beispiel ein Motoröl für flexible Intervalle."
+    },
+    {
+     "wort": "Verschleißgrenze",
+     "kurz": "Kleinstes zulässiges Maß eines Verschleißteils nach Herstellervorgabe oder Gesetz; ist es erreicht, wird ersetzt."
+    },
+    {
+     "wort": "MIN TH",
+     "kurz": "Auf der Bremsscheibe eingestanzte Mindestdicke (Minimum Thickness) in Millimeter."
+    },
+    {
+     "wort": "Verschleißprognose",
+     "kurz": "Hochrechnung aus Messwert und bisheriger Abnutzung, wie lange ein Teil noch bis zur Verschleißgrenze reicht."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Verschleißrate",
+     "formel": "Verschleißrate = (Maß neu − Maß jetzt) : gefahrene Strecke",
+     "einheiten": "mm je 1 000 km",
+     "beispiel": "Rechenbeispiel: (12 mm − 6 mm) : 30 000 km = 0,2 mm je 1 000 km."
+    },
+    {
+     "name": "Restlaufstrecke",
+     "formel": "Restlaufstrecke = (Maß jetzt − Grenzmaß) : Verschleißrate",
+     "einheiten": "km",
+     "beispiel": "Rechenbeispiel: (6 mm − 2 mm) : 0,2 mm je 1 000 km = 20 000 km."
+    },
+    {
+     "name": "Konzentrat nachdosieren",
+     "formel": "x = V · (Anteil soll − Anteil ist) : (1 − Anteil ist)",
+     "einheiten": "x und V in Liter, Anteile als Dezimalzahl",
+     "beispiel": "Rechenbeispiel: 6,0 l · (0,50 − 0,30) : (1 − 0,30) ≈ 1,7 l Gemisch ablassen und durch Konzentrat ersetzen."
+    },
+    {
+     "name": "Lohnanteil",
+     "formel": "Lohnanteil = Arbeitszeitbetrag : (Arbeitszeitbetrag + Teilebetrag) · 100",
+     "einheiten": "%",
+     "beispiel": "Rechenbeispiel: 186 € : (186 € + 114 €) · 100 = 62 %."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1593 @@
+{
+ "bereich": "service",
+ "quellen": {
+  "sv-me-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, § 5 Abs. 2 Z 3 und Abs. 3 (praktische Prüfung auf LAP-Niveau) sowie Anlage 2, Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+  "sv-me-mitu": "Mitutoyo, Quick Guide to Measurement (Catalog No. E11003(7), 2024), Kapitel Micrometers, Inside Micrometers, Calipers, Dial Indicators and Test Indicators (englisch): https://mitutoyo.com/webfoo/wp-content/uploads/E11003-Quick-Guide.pdf",
+  "sv-me-eu": "Verlag Europa-Lehrmittel, Metalltechnik – Metallbau- und Fertigungstechnik Grundbildung, Lösungen, 12. Auflage 2023, Kapitel 2 Prüftechnik und Qualitätsmanagement (Leseprobe des Verlags): https://www.europa-lehrmittel.de/leseprobe/10957L-12.pdf",
+  "sv-me-eukfz": "Verlag Europa-Lehrmittel, Arbeitsblätter Kraftfahrzeugtechnik Lernfelder 5–8, Lernfeld 5 „Prüfen und Messen an der Motormechanik“ und „Zylinderverschleiß“ (Leseprobe des Verlags): https://www.europa-lehrmittel.de/leseprobe/22712-3.pdf",
+  "sv-me-sp": "Sauer (Hrsg.), Konstruktionselemente des Maschinenbaus 1, 9. Auflage, Springer 2016, Kapitel 2 (Leidich/Deters) „Normen, Toleranzen, Passungen und Technische Oberflächen“ mit Auszügen aus ISO 286 und ISO 2768 (Leseprobe): https://beckassets.blob.core.windows.net/product/readingsample/14029297/9783642395000-c2l.pdf",
+  "sv-me-west": "Westermann Gruppe, Zusatzmaterial „Passungsberechnung“ (Grundbegriffe Toleranzen, Passungen nach DIN EN ISO 286-1, Beispiel Ø 30 H8/f7): https://c.wgr.de/f/buchlinks/978-3-427-16261-2/Zusatzmaterial%20-%20Passungsberechnung.pdf",
+  "sv-me-rost": "Walter/Herms, Einführung in die Behandlung von Messfehlern – Ein Leitfaden für das Praktikum der Physik, Universität Rostock, Abschnitte 2.2 und 2.3: https://www.zfe.uni-rostock.de/storages/uni-rostock/Alle_MSF/ITU/Downloads/Laborpraktikum/Kanalstroemung/Fehlerrechnung.pdf",
+  "sv-me-werth": "Bieber (Werth Messtechnik), Vermeidung von Messabweichungen durch Temperaturkompensation, QZ Qualität und Zuverlässigkeit 62 (2017) 07, Carl Hanser Verlag: https://www.werth.de/fileadmin/import/data/Bilder/ueberwerth/Veroeffentlichungen/Praxistipps/Veroeffentlichungen_Praxistipps_Sichere-Messergebnisse-in-jeder-Umgebung.pdf",
+  "sv-me-hella-s": "Hella, Technische Information „Seitenschlag der Bremsscheibe überprüfen“: https://hella.com/techworld/de/ti/pdf/seitenschlag-der-bremsscheibe-ueberpruefen/seitenschlag_der_bremsscheibe_ueberpruefen.pdf",
+  "sv-me-hella-n": "Hella, Technische Information „Seitenschlag der Radnabe überprüfen“: https://hella.com/techworld/de/ti/pdf/seitenschlag-der-radnabe-ueberpruefen/seitenschlag_der_radnabe_ueberpruefen.pdf",
+  "sv-me-bosch": "Bosch, Scheibenbremsen – Tipps, Prüf- und Reparaturhinweise (Checkliste Bremsenreparatur): https://www.boschaftermarket.com/xrm/media/images/country_specific/de/services_6/news_downloads/23_2_bosch_brakes_1/bosch_checkliste_bremsenreparatur.pdf",
+  "sv-me-msring": "MS Motorservice International, Kolbenringe für Verbrennungsmotoren (Broschüre 50 003 958-01, 11/18), Kapitel 1.6.5 Stoßspiel, 2.2.1 Ringnuten, 2.3 Zylinderunrundheiten: https://www.ms-motorservice.com/MediaAssets/kolbenringe-fuer-verbrennungsmotoren_53071.pdf",
+  "sv-me-mseinbau": "MS Motorservice International, Einbau von Kolbenringen – Schritt für Schritt (Einbauanleitung): https://onlineshop.ms-motorservice.com/static_content/msicd/pdf/mam/87690_xy_818947.pdf",
+  "sv-me-plast": "MS Motorservice International, Product Information PI 0025 „Kolbenschmidt Plastic Gauge – Messstreifen für Gleitlager“: https://www.ms-motorservice.com/MediaAssets/kolbenschmidt-plastic-gauge-messstreifen-fuer-gleitlager_52448.pdf",
+  "sv-me-msoel": "MS Motorservice International, Schadensdiagnose „Ölverbrauch und Ölverlust“ (Montagetipps Dichtflächen): https://www.ms-motorservice.com/MediaAssets/oelverbrauch-und-oelverlust_51733.pdf",
+  "sv-me-mskw": "MS Motorservice International, Service Information SI 1171 „Kurbelwellenschäden – Ursachen und wie Sie diese vermeiden“: https://www.ms-motorservice.com/MediaAssets/kurbelwellenschaeden_56704.pdf",
+  "sv-me-hazet": "HAZET, Produktdatenblatt Haarlineal 2145-500 (Anwendung, DIN 874-2): https://www.hazet.de/asset/download/0357c2ee-be5b-4fc0-8905-d43c1b5bc4f5",
+  "sv-me-wera": "Wera, Katalog „Drehmomentwerkzeuge – Für drehmomentkontrollierte Verschraubungen“ (2022/10), Abschnitte Auslösende Drehmomentwerkzeuge und Kalibrierung: https://www-de.wera.de/fileadmin/pdf/torque-tools/DE-Drehmomentwerkzeuge.pdf",
+  "sv-me-hoff": "Hoffmann Group, Nutzungsinformation Drehmomentschlüssel 657750 (Sicherheit, Gebrauch, Wartung): https://cdn.hoffmann-group.com/derivatives/4685953/originalFile/man_pdcsmp-9455.pdf",
+  "sv-me-key": "KEYENCE, Measurement Fundamentals – Measurement System Basics „Abbe’s Principle“ (englisch): https://www.keyence.com/ss/products/measure-sys/measurement-selection/basic/abbe-principle.jsp",
+  "sv-me-tud": "TU Darmstadt, Fachgebiet Produktentwicklung und Maschinenelemente (Prof. Kirchner), Lehrmodelle MM II – Toleranzen, Abschnitt 3.2 Grenzlehren (nach DIN EN ISO 1938-1): https://www.pmd.tu-darmstadt.de/media/fachgebietpmd_1/lehre_7/maschinenelemente_lehrmodelle/3.2_Grenzlehren.pdf"
+ },
+ "werte": [
+  {
+   "key": "sv-me-mpo-verfahren",
+   "t": "Praktische Prüfung auf LAP-Niveau: verlangte Verfahren",
+   "v": null,
+   "u": null,
+   "text": "mechanische, elektrische und elektronische Mess- und Prüfverfahren anwenden und die Ergebnisse auswerten (§ 5 Abs. 2 Z 3)",
+   "s": "belegt",
+   "q": "sv-me-mpo",
+   "zitat": "mechanische, elektrische und elektronische Mess- und Prüfverfahren"
+  },
+  {
+   "key": "sv-me-mpo-kriterien",
+   "t": "Bewertungskriterien der praktischen Prüfung",
+   "v": null,
+   "u": null,
+   "text": "unter anderem Genauigkeit sowie Sauberkeit und Ordnung am Arbeitsplatz und fachgerechte Verwendung von Werkzeugen und Maschinen (§ 5 Abs. 3)",
+   "s": "belegt",
+   "q": "sv-me-mpo",
+   "zitat": "fachgerechte Verwendung von Werkzeugen und Maschinen",
+   "n": "Davor in der Aufzählung: „3. Genauigkeit und“."
+  },
+  {
+   "key": "sv-me-mpo-anlage2",
+   "t": "Anlage 2: Kenntnisse zur Messtechnik",
+   "v": null,
+   "u": null,
+   "text": "Grundkenntnisse der Mess-, Steuer- und Regeltechnik; Werkzeuge, Maschinen, Vorrichtungen, Einrichtungen",
+   "s": "belegt",
+   "q": "sv-me-mpo",
+   "zitat": "Grundkenntnisse der Mess-, Steuer- und"
+  },
+  {
+   "key": "sv-me-pruefen",
+   "t": "Prüfen als Oberbegriff",
+   "v": null,
+   "u": null,
+   "text": "Prüfen ist der übergeordnete Begriff; es erfolgt durch Messen oder durch Lehren",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Das Prüfen eines Gegenstandes kann entweder durch Messen oder durch Lehren erfolgen."
+  },
+  {
+   "key": "sv-me-istmass",
+   "t": "Ergebnis des Messens",
+   "v": null,
+   "u": null,
+   "text": "Messwert = Istmaß",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Das Ergebnis einer Messung ist der Messwert, das so genannte Istmaß."
+  },
+  {
+   "key": "sv-me-lehren",
+   "t": "Ergebnis des Lehrens",
+   "v": null,
+   "u": null,
+   "text": "kein Messwert, nur Aussage „gut“ oder „ausschüssig“",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Außerdem ergibt sich beim Prüfen mit Lehren kein Messwert, der dokumentiert werden könnte."
+  },
+  {
+   "key": "sv-me-lichtspalt",
+   "t": "Lehren nach dem Lichtspaltverfahren",
+   "v": null,
+   "u": null,
+   "text": "Das Haarlineal gehört zu den Lehren, mit denen nach dem Lichtspaltverfahren geprüft wird",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Radiuslehre, Winkellehre, Haarlineal, Haarwinkel, Gewindeschablone"
+  },
+  {
+   "key": "sv-me-grenzlehre",
+   "t": "Grenzlehrdorn: Gutseite und Ausschussseite",
+   "v": null,
+   "u": null,
+   "text": "Gutseite muss ohne besondere Kraft in die Bohrung gleiten, die rot markierte Ausschussseite darf nicht hineingehen",
+   "s": "belegt",
+   "q": "sv-me-tud",
+   "zitat": "Die Ausschussseite (rot markiert), lässt sich mit der Bohrung nicht paaren."
+  },
+  {
+   "key": "sv-me-systematisch",
+   "t": "Systematische Abweichung",
+   "v": null,
+   "u": null,
+   "text": "unter gleichen Bedingungen konstant, durch Wiederholen nicht erkennbar, macht das Ergebnis unrichtig",
+   "s": "belegt",
+   "q": "sv-me-rost",
+   "zitat": "Systematische Fehler sind durch Wiederholung der Messung unter gleichen Bedingungen nicht erkennbar. Sie machen das Ergebnis unrichtig."
+  },
+  {
+   "key": "sv-me-zufaellig",
+   "t": "Zufällige Abweichung",
+   "v": null,
+   "u": null,
+   "text": "unvermeidbar, streut, macht das Ergebnis unsicher",
+   "s": "belegt",
+   "q": "sv-me-rost",
+   "zitat": "Zufällige Fehler sind unvermeidbar. Sie machen das Messergebnis unsicher."
+  },
+  {
+   "key": "sv-me-mittelwert",
+   "t": "Zufällige Abweichungen verringern",
+   "v": null,
+   "u": null,
+   "text": "Mittelwert aus mehreren Messungen; Ursachen z. B. Schmutz, unterschiedliche Anpresskraft, Ablesefehler",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Eine Verringerung des Fehlers ist möglich, indem man aus mehreren Messungen einen Mittelwert bildet."
+  },
+  {
+   "key": "sv-me-berichtigung",
+   "t": "Bekannte Abweichung berichtigen (Beispiel aus dem Fachbuch)",
+   "v": null,
+   "u": null,
+   "text": "Aufschrift „Berichtigung – 0,04 mm“: abgelesener Wert minus 0,04 mm",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Bei einem abgelesenen Wert von 47,49 mm beträgt der korrekte Messwert mit dieser Bügelmessschraube 47,45 mm."
+  },
+  {
+   "key": "sv-me-bezugstemp",
+   "t": "Bezugstemperatur der Längenmesstechnik",
+   "v": 20,
+   "u": "°C",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-werth",
+   "zitat": "zur Bezugstemperatur von 20 °C",
+   "n": "Mitutoyo: „The MPE represents the value at 20 ºC, which JIS B 0680 defines as the standard temperature.“"
+  },
+  {
+   "key": "sv-me-dl-formel",
+   "t": "Thermische Längenänderung",
+   "v": null,
+   "u": null,
+   "text": "ΔL = α · L0 · ΔT",
+   "s": "belegt",
+   "q": "sv-me-werth",
+   "zitat": "ΔL = α•L0•ΔT"
+  },
+  {
+   "key": "sv-me-alpha-alu",
+   "t": "Längenausdehnungskoeffizient Aluminium (Tabellenwert der Quelle)",
+   "v": 24,
+   "u": "µm/(m·K)",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-werth",
+   "zitat": "Aluminium 24",
+   "n": "Tabelle 1 der Quelle, Spalte „Ausdehnungskoeffizient α in µm / m K“. Legierungen weichen ab; Werte eines Bauteils nach Herstellervorgabe."
+  },
+  {
+   "key": "sv-me-alpha-stahl",
+   "t": "Längenausdehnungskoeffizient Stahl (Tabellenwert der Quelle)",
+   "v": 11.5,
+   "u": "µm/(m·K)",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-werth",
+   "zitat": "Stahl 11,5",
+   "n": "Tabelle 1 der Quelle."
+  },
+  {
+   "key": "sv-me-alpha-guss",
+   "t": "Längendehnungszahl Gusseisen (Rechenbeispiel des Herstellers)",
+   "v": 1e-05,
+   "u": "1/K",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-msring",
+   "zitat": "∆l = 314 × 0,000010 × 180 = 0,57 mm",
+   "n": "Berechnungsbeispiel Kolbenring Ø 100 mm, 20 °C auf 200 °C; davor: „Längendehnungszahl von Gusseisen“."
+  },
+  {
+   "key": "sv-me-temp-angleichen",
+   "t": "Temperaturausgleich vor dem Messen",
+   "v": null,
+   "u": null,
+   "text": "Messschraube und Werkstück vor dem Messen auf gleiche Temperatur kommen lassen",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Leave the micrometer and workpiece at room temperature long enough for their temperatures to equalize before making a measurement."
+  },
+  {
+   "key": "sv-me-handwaerme",
+   "t": "Handwärme an der Messschraube",
+   "v": null,
+   "u": null,
+   "text": "Halten des Bügels mit der bloßen Hand kann durch Wärmedehnung einen deutlichen Messfehler verursachen",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "may result in a significant measurement error due to temperature-induced expansion"
+  },
+  {
+   "key": "sv-me-messkraft-ms",
+   "t": "Messschieber: keine Einrichtung für gleichbleibende Messkraft",
+   "v": null,
+   "u": null,
+   "text": "mit angemessener, gleichmäßiger Messkraft messen",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "as the caliper does not have a constant-force device, you must measure a workpiece with an appropriate even measuring force",
+   "n": "Europa-Lehrmittel: „Außerdem wird bei den genaueren Messgeräten eine gleich bleibende Messkraft sicher gestellt, was bei einem Messschieber nicht der Fall ist.“"
+  },
+  {
+   "key": "sv-me-schenkelspitze",
+   "t": "Messen an Schenkelwurzel oder Schenkelspitze",
+   "v": null,
+   "u": null,
+   "text": "besondere Vorsicht, dort kann ein großer Fehler entstehen",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Take extra care when you measure it with the root or tip of the jaw because a large error could occur in such cases."
+  },
+  {
+   "key": "sv-me-ratsche",
+   "t": "Messschraube: Ratsche bzw. Messkraftbegrenzung verwenden",
+   "v": null,
+   "u": null,
+   "text": "Messkraftbegrenzung (Ratsche, Friktion) richtig benutzen",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Use the constant-force device correctly so that measurements are performed with the correct measuring force.",
+   "n": "Zur Ratsche: „Audible operation provides confirmation of constant measuring force“."
+  },
+  {
+   "key": "sv-me-abbe",
+   "t": "Abbesches Prinzip",
+   "v": null,
+   "u": null,
+   "text": "größte Genauigkeit, wenn Maßstab und Messachse zusammenfallen; der Fehler wächst mit dem Abstand",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "maximum accuracy is obtained when the scale and the measurement axes are common",
+   "n": "Zum Messschieber: Den Fehler durch einen gekippten Schieber berechnet die Quelle mit derselben Formel wie den Fehler durch Nichteinhaltung des Abbeschen Prinzips."
+  },
+  {
+   "key": "sv-me-abbe-ms",
+   "t": "Abbesches Prinzip: Bügelmessschraube und Messschieber",
+   "v": null,
+   "u": null,
+   "text": "Bügelmessschraube: Maßstab und Messstelle in einer Linie (Prinzip erfüllt); Messschieber: Maßstab und Messstelle mit Abstand (Prinzip nicht erfüllt)",
+   "s": "belegt",
+   "q": "sv-me-key",
+   "zitat": "the scale and the measurement position are collinear for outside micrometers, the scale and the measurement position are at a distance from each other for hand calipers"
+  },
+  {
+   "key": "sv-me-parallaxe",
+   "t": "Parallaxe beim Ablesen",
+   "v": null,
+   "u": null,
+   "text": "schräges Ablesen verschiebt scheinbar die Strichdeckung; gerade auf die Skala schauen",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "If you look at a vernier graduation line from an oblique direction, a parallax"
+  },
+  {
+   "key": "sv-me-null",
+   "t": "Nullstellung vor dem Messen prüfen",
+   "v": null,
+   "u": null,
+   "text": "Messschenkel schließen und Nullanzeige kontrollieren",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Close the jaws and ensure that the vernier scale (or display) reads zero before using the caliper."
+  },
+  {
+   "key": "sv-me-nonius-prinzip",
+   "t": "Prinzip des Nonius",
+   "v": null,
+   "u": null,
+   "text": "n Teile des Nonius sind so lang wie n − 1 Teile der Hauptskala",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "divisions on a vernier scale are the same length as",
+   "n": "Vollständig: „n divisions on a vernier scale are the same length as n‑1 divisions on the main scale it works with“."
+  },
+  {
+   "key": "sv-me-nonius-ablesen",
+   "t": "Nonius ablesen",
+   "v": null,
+   "u": null,
+   "text": "Bruchteil dort ablesen, wo ein Noniusstrich mit einem Strich der Hauptskala fluchtet (Beispiel der Quelle: 16 mm + 0,15 mm = 16,15 mm)",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "is read at the position where a main scale graduation line corresponds with a vernier graduation line"
+  },
+  {
+   "key": "sv-me-nonius10",
+   "t": "Zehntelnonius",
+   "v": 0.1,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Messgenauigkeiten von 0,1 mm (Zehntelnonius) und 0,05 mm (Zwanzigstelnonius)"
+  },
+  {
+   "key": "sv-me-nonius20",
+   "t": "Zwanzigstelnonius",
+   "v": 0.05,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Messgenauigkeiten von 0,1 mm (Zehntelnonius) und 0,05 mm (Zwanzigstelnonius)"
+  },
+  {
+   "key": "sv-me-nonius50",
+   "t": "Fünfzigstelnonius",
+   "v": 0.02,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Calipers were made that gave an even finer resolution of 0.02 mm."
+  },
+  {
+   "key": "sv-me-digital",
+   "t": "Digitaler Messschieber: Anzeige",
+   "v": 0.01,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "welche die Messwerte üblicherweise mit 1/100 Millimeter Genauigkeit anzeigt",
+   "n": "Gemeint ist der Ziffernschritt der Anzeige; die Messabweichung des Geräts ist größer und steht im Datenblatt."
+  },
+  {
+   "key": "sv-me-spindel",
+   "t": "Bügelmessschraube: Steigung der Messspindel",
+   "v": 0.5,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Die Steigung einer solchen Messspindel beträgt in den meisten Fällen 0,5 mm."
+  },
+  {
+   "key": "sv-me-trommel",
+   "t": "Bügelmessschraube: Teilung der Skalentrommel",
+   "v": 50,
+   "u": "Teile",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Am Umfang ist die Skalentrommel in 50 gleiche Teile unterteilt.",
+   "n": "0,5 mm : 50 = 0,01 mm je Teilstrich. Mitutoyo: „The thimble scale can be read directly to 0.01 mm“."
+  },
+  {
+   "key": "sv-me-messbereich",
+   "t": "Bügelmessschraube: üblicher Messbereich",
+   "v": 25,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Bügelmessschrauben beispielsweise haben üblicherweise Messbereiche von jeweils 25 mm."
+  },
+  {
+   "key": "sv-me-endmass",
+   "t": "Messgeräte mit Endmaßen überprüfen",
+   "v": null,
+   "u": null,
+   "text": "Messschieber und Bügelmessschraube werden mit Endmaßen überprüft",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Die Genauigkeit einer Bügelmessschraube kann mit einem bzw. mehreren Endmaßen überprüft werden."
+  },
+  {
+   "key": "sv-me-ueberwachung",
+   "t": "Prüfmittel regelmäßig überprüfen",
+   "v": null,
+   "u": null,
+   "text": "Prüfmittel unterliegen Abnutzung und Beschädigung und sind regelmäßig auf Maßhaltigkeit zu überprüfen",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "sind Prüfmittel regelmäßig auf ihre Maßhaltigkeit hin zu überprüfen"
+  },
+  {
+   "key": "sv-me-genau",
+   "t": "So genau wie erforderlich",
+   "v": null,
+   "u": null,
+   "text": "höhere Genauigkeit bedeutet höheren Aufwand und höhere Kosten",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Je genauer bestimmte Maße in der Fertigung eingehalten werden müssen, desto aufwändiger ist der Fertigungsvorgang.",
+   "n": "Springer-Lehrbuch: „je kleiner die Toleranz, desto teurer die Fertigung“."
+  },
+  {
+   "key": "sv-me-messuhr",
+   "t": "Messuhr: Anzeige und Einsatz",
+   "v": null,
+   "u": null,
+   "text": "Getriebe vergrößert die Bewegung des Messbolzens, 0,01 mm darstellbar; Unterschiedsmessungen, Plan- und Rundlaufprüfungen",
+   "s": "belegt",
+   "q": "sv-me-eu",
+   "zitat": "Mit Messuhren werden häufig Unterschiedsmessungen im Bereich von wenigen hundertstel Millimetern durchgeführt."
+  },
+  {
+   "key": "sv-me-messuhr-senkrecht",
+   "t": "Messuhr senkrecht zur Messfläche ansetzen",
+   "v": null,
+   "u": null,
+   "text": "Messbolzen rechtwinklig zur Messfläche; Schrägstellung verursacht Messfehler",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Fix the spindle so that it is perpendicular to the measuring face. A large inclination may cause measurement error."
+  },
+  {
+   "key": "sv-me-fuehlhebel",
+   "t": "Fühlhebelmessgerät: Winkel klein halten",
+   "v": null,
+   "u": null,
+   "text": "Winkel zwischen Tasterbewegung und Werkstückbewegung so klein wie möglich (Kosinusfehler)",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Always minimize the angle between movement directions during use."
+  },
+  {
+   "key": "sv-me-schlag",
+   "t": "Rund- und Planlauf: Auswertung",
+   "v": null,
+   "u": null,
+   "text": "Schlag = größter minus kleinster Anzeigewert",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Runout value (TIR) = MAX - MIN"
+  },
+  {
+   "key": "sv-me-innenmess",
+   "t": "Innenmessgerät einstellen",
+   "v": null,
+   "u": null,
+   "text": "Bezugspunkt mit einem Einstellring setzen; im Ring pendeln und den Umkehrpunkt als Bezug nehmen",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Conduct reference point setting with a ring gage or cylinder master gage."
+  },
+  {
+   "key": "sv-me-pruefmittel-motor",
+   "t": "Zuordnung Messaufgabe und Prüfmittel an der Motormechanik",
+   "v": null,
+   "u": null,
+   "text": "Kolbendurchmesser: Messschraube; Zylinderverschleiß: Innenmessuhr; Höhenspiel der Kolbenringe und Ventilspiel: Fühlerlehre; Ebenheit der Planfläche des Zylinderkopfes: Haarlineal; Axialspiel der Kurbelwelle: Messuhr mit Magnethalter",
+   "s": "belegt",
+   "q": "sv-me-eukfz",
+   "zitat": "Zylinderverschleiß/Innenmessuhr",
+   "n": "Weitere Zeilen der Quelle: „Ventilspielprüfung/Fühlerlehre“, „Axialspielprüfung der Kurbelwelle/Messuhr mit Magnethalter“, „Kolbendurchmesser/Messchraube“."
+  },
+  {
+   "key": "sv-me-axialspiel",
+   "t": "Axialspiel der Kurbelwelle",
+   "v": null,
+   "u": null,
+   "text": "nach dem Einbau prüfen; Sollwert nach Herstellervorgabe",
+   "s": "herstellerabhaengig",
+   "q": "sv-me-mskw",
+   "zitat": "Das Axialspiel der Kurbelwelle muss geprüft und bei Bedarf entsprechend angepasst werden."
+  },
+  {
+   "key": "sv-me-stossspiel",
+   "t": "Stoßspiel der Kolbenringe messen",
+   "v": null,
+   "u": null,
+   "text": "Ring in einen maßhaltigen Zylinder einsetzen, Stoßspiel mit der Fühlerlehre prüfen; in verschlissenen Zylindern wird es größer",
+   "s": "belegt",
+   "q": "sv-me-mseinbau",
+   "zitat": "das Stoßspiel mit einer Fühlerlehre",
+   "n": "Achtung-Hinweis der Quelle: „dass das Stoßspiel größere Werte annehmen kann“."
+  },
+  {
+   "key": "sv-me-kaltspiel",
+   "t": "Stoßspiel und Ventilspiel sind Kaltspiel",
+   "v": null,
+   "u": null,
+   "text": "Spiel im kalten Zustand gleicht die Wärmedehnung aus; Sollwerte nach Herstellervorgabe",
+   "s": "herstellerabhaengig",
+   "q": "sv-me-msring",
+   "zitat": "mehr oder weniger Kaltspiel, um im betriebswarmen Zustand die Funktion sicherzustellen",
+   "n": "Davor: „Es ist dabei vergleichbar mit dem Ventilspiel der Ein- und Auslassventile.“"
+  },
+  {
+   "key": "sv-me-unrund",
+   "t": "Was Kolbenringe abdichten können",
+   "v": null,
+   "u": null,
+   "text": "nur geringe Ovalität (Unrundheit 2. Ordnung) und leichte Trapezform in axialer Richtung",
+   "s": "belegt",
+   "q": "sv-me-msring",
+   "zitat": "lediglich in der Lage, geringe Unrundheiten 2. Ordnung, also"
+  },
+  {
+   "key": "sv-me-verzug001",
+   "t": "Zylinderverzug: Größenordnung",
+   "v": 0.01,
+   "u": "mm",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "sv-me-msring",
+   "zitat": "können Verzüge von mehr als einem hundertstel Millimeter",
+   "n": "Fortsetzung in der Quelle: „(0,01 mm) deshalb bereits zu viel sein“ – gilt „bei einigen Motoren“; Grenzwerte nach Herstellervorgabe."
+  },
+  {
+   "key": "sv-me-haarlineal",
+   "t": "Dichtflächen mit dem Haarlineal prüfen",
+   "v": null,
+   "u": null,
+   "text": "vor der Dichtungsmontage Dichtflächen mit dem Haarlineal prüfen",
+   "s": "belegt",
+   "q": "sv-me-msoel",
+   "zitat": "eine Prüfung der Dichtflächen mit dem Haarlineal",
+   "n": "HAZET-Datenblatt Haarlineal: „Prüfung der Ebenheit (Planheit) von Flächen, z.B. Zylinderkopf“."
+  },
+  {
+   "key": "sv-me-haarlineal-zweck",
+   "t": "Haarlineal: Verwendungszweck laut Hersteller",
+   "v": null,
+   "u": null,
+   "text": "Prüfung der Ebenheit (Planheit) von Flächen, zum Beispiel am Zylinderkopf",
+   "s": "belegt",
+   "q": "sv-me-hazet",
+   "zitat": "Prüfung der Ebenheit (Planheit) von Flächen, z.B. Zylinderkopf"
+  },
+  {
+   "key": "sv-me-plast-quer",
+   "t": "Plastic Gauge: Streifen auflegen",
+   "v": null,
+   "u": null,
+   "text": "Welle und Lagerschale reinigen, Streifen quer zur Lauffläche auflegen",
+   "s": "belegt",
+   "q": "sv-me-plast",
+   "zitat": "quer zur Lauffläche der Kurbelwelle aufgelegt"
+  },
+  {
+   "key": "sv-me-plast-moment",
+   "t": "Plastic Gauge: Lagerdeckel anziehen",
+   "v": null,
+   "u": null,
+   "text": "Lagerdeckel mit dem vorgeschriebenen Anzugsdrehmoment anziehen",
+   "s": "herstellerabhaengig",
+   "q": "sv-me-plast",
+   "zitat": "mit dem vorgeschriebenen Anzugsdrehmoment des Motorenherstellers angezogen"
+  },
+  {
+   "key": "sv-me-plast-drehen",
+   "t": "Plastic Gauge: Kurbelwelle nicht drehen",
+   "v": null,
+   "u": null,
+   "text": "Kurbelwelle während der Messung nicht drehen; Streifen vor dem Zusammenbau vollständig entfernen",
+   "s": "belegt",
+   "q": "sv-me-plast",
+   "zitat": "Die Kurbelwelle nicht drehen!"
+  },
+  {
+   "key": "sv-me-hella-scheibe",
+   "t": "Seitenschlag Bremsscheibe: Richtwert des Zulieferers",
+   "v": 0.07,
+   "u": "mm",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "sv-me-hella-s",
+   "zitat": "Richtwert: Max. zulässiger Seitenschlag 0,07mm",
+   "n": "Hella: „Hier sind die Fahrzeugspezifischen Vorgaben des jeweiligen Fahrzeugherstellers maßgebend.“ Die Prüfung ist laut Hella nur bei neuen bzw. neuwertigen Bremsscheiben aussagefähig."
+  },
+  {
+   "key": "sv-me-hella-nabe",
+   "t": "Seitenschlag Radnabe: Richtwert des Zulieferers",
+   "v": 0.03,
+   "u": "mm",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "sv-me-hella-n",
+   "zitat": "gemessen über mehrere Radumdrehungen 0,03 mm nicht überschreiten",
+   "n": "Maßgebend sind die Vorgaben des Fahrzeugherstellers."
+  },
+  {
+   "key": "sv-me-nabe-doppelt",
+   "t": "Nabenschlag wirkt sich an der Scheibe verdoppelt aus",
+   "v": null,
+   "u": null,
+   "text": "einfacher Nabenschlag ergibt doppelten Scheibenschlag am äußeren Rand; Anlagefläche muss metallisch blank sein",
+   "s": "belegt",
+   "q": "sv-me-hella-n",
+   "zitat": "Einfacher Nabenschlag führt zu doppelten Scheibenschlag am äußeren Rand der Bremsscheibe"
+  },
+  {
+   "key": "sv-me-hella-eingebaut",
+   "t": "Seitenschlag der Bremsscheibe: Messzustand",
+   "v": null,
+   "u": null,
+   "text": "Messung im eingebauten Zustand, über mehrere Radumdrehungen",
+   "s": "belegt",
+   "q": "sv-me-hella-s",
+   "zitat": "Die Prüfung des Seitenschlags erfolgt im eingebauten Zustand der Bremsscheibe."
+  },
+  {
+   "key": "sv-me-bosch-fixieren",
+   "t": "Bremsscheibe zum Messen fixieren (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "neue Bremsscheibe aufsetzen und mit Distanzhülsen und Radschrauben fixieren, dann Seitenschlagmessung",
+   "s": "belegt",
+   "q": "sv-me-bosch",
+   "zitat": "aufsetzen und mit Distanzhülsen und Radschrauben fixieren"
+  },
+  {
+   "key": "sv-me-hella-nabe-vorher",
+   "t": "Nabenprüfung vor der Scheibenmontage",
+   "v": null,
+   "u": null,
+   "text": "Planlauf der Radnabe vor der Montage neuer Bremsscheiben prüfen; Unebenheiten der Anlagefläche können die Scheibe verziehen",
+   "s": "belegt",
+   "q": "sv-me-hella-n",
+   "zitat": "Diese Prüfung sollte vor der Montage der neuen Bremsscheiben durchgeführt werden"
+  },
+  {
+   "key": "sv-me-messschieber-arten",
+   "t": "Messschieber: Messarten",
+   "v": null,
+   "u": null,
+   "text": "Innen-, Außen-, Stufen- und Tiefenmessung",
+   "s": "belegt",
+   "q": "sv-me-mitu",
+   "zitat": "Inside measurement Outside measurement",
+   "n": "Bildbeschriftungen der Quelle: Inside measurement, Outside measurement, Step measurement, Depth measurement."
+  },
+  {
+   "key": "sv-me-bosch-taster",
+   "t": "Seitenschlag messen: Lage des Taststifts (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "ca. 10 bis 15 mm vom äußeren Rand auf der Reibfläche, unter leichter Vorspannung",
+   "s": "belegt",
+   "q": "sv-me-bosch",
+   "zitat": "dass der Taststift der Messuhr ca. 10 – 15 mm vom äußeren Rand auf der Reibfläche unter leichter Vorspannung aufliegt",
+   "n": "Hinweis der Quelle: allgemein gehaltene Beschreibung, Herstellerangaben beachten."
+  },
+  {
+   "key": "sv-me-bosch-dicke",
+   "t": "Dickenunterschied der Bremsscheibe (Bosch)",
+   "v": 8,
+   "u": "Messpunkte (mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-bosch",
+   "zitat": "Bügelmessschraube an mindestens 8 Punkten die Bremsscheibendicke ermitteln",
+   "n": "Weiter: „Differenz zwischen dem größten und dem kleinsten Messwert ist der Dickenunterschied“."
+  },
+  {
+   "key": "sv-me-bosch-versetzt",
+   "t": "Bremsscheibe versetzt montieren (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "nach der Seitenschlagmessung gegebenenfalls versetzt montieren und erneut messen",
+   "s": "belegt",
+   "q": "sv-me-bosch",
+   "zitat": "gegebenenfalls muss die Bremsscheibe versetzt montiert werden"
+  },
+  {
+   "key": "sv-me-dms-intervall",
+   "t": "Drehmomentwerkzeug: Überprüfung (Empfehlung Wera)",
+   "v": null,
+   "u": null,
+   "text": "spätestens nach 5.000 Lastwechseln oder spätestens alle 12 Monate überprüfen, kalibrieren und bei Bedarf justieren",
+   "s": "herstellerabhaengig",
+   "q": "sv-me-wera",
+   "zitat": "spätestens nach 5.000 Lastwechseln oder, sofern sich die Anzahl der Lastwechsel nicht nachvollziehen lässt, spätestens alle 12 Monate",
+   "n": "Hoffmann Group, Wartungstabelle: „Nach 5000 Anziehvorgänge“ oder alle 12 Monate rekalibrieren."
+  },
+  {
+   "key": "sv-me-dms-weiterziehen",
+   "t": "Auslösender Drehmomentschlüssel: nicht weiterziehen",
+   "v": null,
+   "u": null,
+   "text": "Weiterziehen nach dem Auslösen erhöht das Drehmoment und kann Verschraubung oder Schlüssel beschädigen",
+   "s": "belegt",
+   "q": "sv-me-wera",
+   "zitat": "Ein Weiterziehen nach dem Auslösen führt zu einem erhöhten Drehmoment"
+  },
+  {
+   "key": "sv-me-dms-griff",
+   "t": "Drehmomentschlüssel: Kraft in der Griffmitte",
+   "v": null,
+   "u": null,
+   "text": "Werteverschiebung, wenn die Kraft nicht über die Griffmitte eingeleitet oder die Länge durch Aufsteckwerkzeug verändert wird",
+   "s": "belegt",
+   "q": "sv-me-wera",
+   "zitat": "Es kommt zu einer Werteverschiebung, wenn die Kraft nicht über die Griffmitte eingeleitet wird",
+   "n": "Hoffmann Group: „Keine Verlängerungen oder Gelenkverbindungen verwenden.“"
+  },
+  {
+   "key": "sv-me-dms-kalibrieren",
+   "t": "Was Kalibrieren bedeutet",
+   "v": null,
+   "u": null,
+   "text": "Messprozess, der feststellt, ob das Werkzeug mit dem eingestellten Drehmoment auslöst; Justieren ist das anschließende Nachstellen",
+   "s": "belegt",
+   "q": "sv-me-wera",
+   "zitat": "Die Kalibrierung ist ein Messprozess, bei dem festgestellt wird, ob"
+  },
+  {
+   "key": "sv-me-dms-entlasten",
+   "t": "Drehmomentschlüssel nach Verwendung entlasten",
+   "v": null,
+   "u": null,
+   "text": "Wartungstabelle: nach Verwendung Schlüssel entlasten",
+   "s": "herstellerabhaengig",
+   "q": "sv-me-hoff",
+   "zitat": "Schlüssel entlasten"
+  },
+  {
+   "key": "sv-me-nennmass",
+   "t": "Nennmaß",
+   "v": null,
+   "u": null,
+   "text": "Bezugsgröße, von der aus die Grenzmaße mit den Abmaßen festgelegt werden",
+   "s": "belegt",
+   "q": "sv-me-sp",
+   "zitat": "Das Nennmaß ist eine ideal gedachte Bezugsgröße ohne Abweichungen."
+  },
+  {
+   "key": "sv-me-grenzmasse",
+   "t": "Höchstmaß und Mindestmaß",
+   "v": null,
+   "u": null,
+   "text": "Höchstmaß = Nennmaß + oberes Abmaß; Mindestmaß = Nennmaß + unteres Abmaß (Vorzeichen beachten)",
+   "s": "belegt",
+   "q": "sv-me-west",
+   "zitat": "Höchstmaß = Nennmaß plus oberes Grenzabmaß, größtes noch zulässiges Maß"
+  },
+  {
+   "key": "sv-me-toleranz",
+   "t": "Toleranz",
+   "v": null,
+   "u": null,
+   "text": "Toleranz = Höchstmaß − Mindestmaß",
+   "s": "belegt",
+   "q": "sv-me-sp",
+   "zitat": "Die Differenz zwischen Höchst- und Mindestmaß ist die bereits oben behandelte Toleranz bzw. Maßtoleranz",
+   "n": "Europa-Lehrmittel: „Diese zugelassenen Abweichungen bezeichnet man als Toleranzen.“"
+  },
+  {
+   "key": "sv-me-kurzzeichen",
+   "t": "ISO-Kurzzeichen: Buchstabe und Zahl",
+   "v": null,
+   "u": null,
+   "text": "Buchstabe = Grundabmaß (Lage des Toleranzfeldes), Zahl = Toleranzgrad (Größe der Toleranz); Beispiel Ø30H7 für das Innenmaß, Ø30f6 für das Außenmaß",
+   "s": "belegt",
+   "q": "sv-me-sp",
+   "zitat": "Die Toleranzklasse kennzeichnet durch einen oder zwei Buchstaben das Grundabmaß (Toleranzfeldlage) und durch ein oder zwei Zahlen den Grundtoleranzgrad",
+   "n": "Europa-Lehrmittel: „Dabei stehen kleine(re) Zahlen für kleine(re) Toleranzfelder“."
+  },
+  {
+   "key": "sv-me-einheitsbohrung",
+   "t": "Passungssystem Einheitsbohrung",
+   "v": null,
+   "u": null,
+   "text": "alle Bohrungen Lage H; nur wenige Werkzeuge und Lehrdorne nötig",
+   "s": "belegt",
+   "q": "sv-me-sp",
+   "zitat": "Für alle Bohrungen wird die Toleranzfeldlage H, für die Wellen dagegen werden beliebige Toleranzfeldlagen gewählt.",
+   "n": "Zur Lage H und h: „da das untere Abmaß bei der Bohrung bzw. das obere Abmaß bei der Welle Null ist“."
+  },
+  {
+   "key": "sv-me-passungsarten",
+   "t": "Drei Passungsarten",
+   "v": null,
+   "u": null,
+   "text": "Spielpassung (immer Spiel), Übermaßpassung (immer Übermaß), Übergangspassung (je nach Istmaßen Spiel oder Übermaß)",
+   "s": "belegt",
+   "q": "sv-me-sp",
+   "zitat": "Je nach den Istmaßen der Formelemente entsteht beim Fügen entweder Spiel oder Übermaß."
+  },
+  {
+   "key": "sv-me-spiel-formel",
+   "t": "Höchstspiel und Mindestspiel",
+   "v": null,
+   "u": null,
+   "text": "Höchstspiel = oberes Abmaß Bohrung − unteres Abmaß Welle; Mindestspiel = unteres Abmaß Bohrung − oberes Abmaß Welle",
+   "s": "belegt",
+   "q": "sv-me-sp",
+   "zitat": "Höchstspiel S0 = ES − ei",
+   "n": "Weiter: „Mindestspiel Su = EI − es“."
+  },
+  {
+   "key": "sv-me-it7",
+   "t": "Grundtoleranz IT7, Nennmaß über 18 bis 30 mm",
+   "v": 21,
+   "u": "µm",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-me-sp",
+   "zitat": "18 30 1,5 2,5 4 6 9 13 21 33",
+   "n": "Tabelle 2.2 der Quelle (Zeile über 18 bis 30 mm, Spalten IT1 bis IT8); Zitat aus der Tabellenzeile, Leerraum zusammengefasst."
+  },
+  {
+   "key": "sv-me-h8f7",
+   "t": "Beispielpassung Ø 30 H8/f7 (Abmaße laut Quelle)",
+   "v": null,
+   "u": null,
+   "text": "Bohrung +0,033/0 mm, Welle −0,020/−0,041 mm; Höchstspiel 0,074 mm, Mindestspiel 0,020 mm",
+   "s": "belegt",
+   "q": "sv-me-west",
+   "zitat": "PSH = GoB − GuW = 30,033 mm − 29,959 mm = 0,074 mm",
+   "n": "Weiter: „PSM = GuB − GoW = 30,000 mm − 29,980 mm = 0,02 mm“."
+  },
+  {
+   "key": "sv-me-h7m6",
+   "t": "Beispielpassung Ø 10 H7/m6 (Abmaße laut Quelle)",
+   "v": null,
+   "u": null,
+   "text": "Bohrung +15/0 µm, Welle +15/+6 µm; Ergebnisse −15 µm und +9 µm: Übergangspassung",
+   "s": "belegt",
+   "q": "sv-me-west",
+   "zitat": "Wenn ein Ergebnis positiv, das andere negativ → Übergangspassung"
+  },
+  {
+   "key": "sv-me-iso2768",
+   "t": "Allgemeintoleranzen ISO 2768-1",
+   "v": null,
+   "u": null,
+   "text": "gelten für Längen- und Winkelmaße ohne Toleranzangabe; vier Klassen f, m, c, v",
+   "s": "belegt",
+   "q": "sv-me-sp",
+   "zitat": "Es werden vier Toleranzklassen unterschieden: f (fein), m (mittel), c (grob) und v (sehr grob).",
+   "n": "Davor: „T1 gilt für alle Längen- und Winkelmaße ohne Toleranzangabe“."
+  }
+ ],
+ "themen": [
+  {
+   "id": "sv-messen",
+   "titel": "Mechanisches Messen und Prüfen: Messschieber, Messschraube, Messuhr, Toleranzen und Passungen",
+   "gebiet": "Service",
+   "bereich": "service",
+   "quellen": [
+    "sv-me-mpo",
+    "sv-me-mitu",
+    "sv-me-eu",
+    "sv-me-eukfz",
+    "sv-me-sp",
+    "sv-me-west",
+    "sv-me-rost",
+    "sv-me-werth",
+    "sv-me-hella-s",
+    "sv-me-hella-n",
+    "sv-me-bosch",
+    "sv-me-msring",
+    "sv-me-mseinbau",
+    "sv-me-plast",
+    "sv-me-msoel",
+    "sv-me-mskw",
+    "sv-me-hazet",
+    "sv-me-wera",
+    "sv-me-hoff",
+    "sv-me-key",
+    "sv-me-tud"
+   ],
+   "funktion": "<p>In der Werkstatt entscheidet oft ein Hundertstelmillimeter, ob ein Teil weiterverwendet werden darf. Die Prüfungsordnung verlangt für die praktische Prüfung auf LAP-Niveau (§ 5) „mechanische, elektrische und elektronische Mess- und Prüfverfahren“ und bewertet ausdrücklich <b>Genauigkeit</b> und die <b>fachgerechte Verwendung von Werkzeugen</b>.</p><h3>Prüfen, Messen, Lehren</h3><p><b>Prüfen</b> ist der Oberbegriff: Erfüllt das Teil die Anforderung? Beim <b>Messen</b> vergleicht man eine Größe mit einem Messgerät und erhält einen Zahlenwert, das <b>Istmaß</b>. Beim <b>Lehren</b> vergleicht man mit einer Lehre (Fühlerlehre, Haarlineal, Grenzlehrdorn) und erfährt nur „gut“ oder „Ausschuss“ – es gibt keinen Messwert, den man dokumentieren könnte.</p><h3>Kein Messwert ist einfach „wahr“</h3><ul><li><b>Systematische Abweichung:</b> bleibt unter gleichen Bedingungen gleich (verstellter Nullpunkt, abgenützte Messflächen, Temperatur). Wiederholen deckt sie nicht auf; sie macht das Ergebnis unrichtig. Kennt man sie, kann man sie berichtigen.</li><li><b>Zufällige Abweichung:</b> streut von Messung zu Messung (Schmutz, wechselnde Messkraft, Ablesen). Sie macht das Ergebnis unsicher; mehrere Messungen und der Mittelwert verringern sie.</li></ul><h3>Vier physikalische Fehlerquellen</h3><ul><li><b>Temperatur:</b> Maße gelten bei der Bezugstemperatur 20 °C. Ein Körper der Länge L0 ändert sich um ΔL = α · L0 · ΔT. Aluminium (α rund 24 µm je Meter und Kelvin) dehnt sich etwa doppelt so stark wie Stahl (11,5). Darum Teil und Messgerät vor dem Messen auf gleiche Temperatur kommen lassen; auch Handwärme verändert eine Messschraube.</li><li><b>Messkraft:</b> Zu fester Druck verformt Teil und Gerät. Der Messschieber hat keine Einrichtung für gleichbleibende Messkraft, die Messschraube hat dafür die Ratsche.</li><li><b>Abbesches Prinzip:</b> Am genauesten misst man, wenn Maßstab und Messstrecke in einer Achse liegen. Bei der Bügelmessschraube liegt die Spindel in der Messachse, beim Messschieber liegt die Messstelle neben der Schiene: Kippt der Schieber, entsteht ein Fehler, der mit dem Abstand wächst. Also nahe an der Schiene messen, nicht mit den Schenkelspitzen.</li><li><b>Parallaxe:</b> Schräges Ablesen verschiebt scheinbar die Strichdeckung. Immer gerade auf die Skala schauen.</li></ul><h3>So genau wie erforderlich</h3><p>Eine <b>Toleranz</b> ist die zugelassene Abweichung vom Idealmaß; je enger, desto teurer. Das Prüfmittel wird passend zur Toleranz gewählt: Hundertstel misst man nicht mit dem Zehntelnonius. Verschleißgrenzen und Einstellwerte eines Fahrzeugs gelten immer <b>nach Herstellervorgabe</b>. Weil sich auch Prüfmittel abnützen, werden sie regelmäßig überprüft, etwa mit Endmaßen (Prüfmittelüberwachung).</p><h3>Kurz gemerkt</h3><ul><li>Messen liefert ein Istmaß, Lehren nur „gut“ oder „Ausschuss“.</li><li>Systematische Abweichungen berichtigt man, zufällige verringert man durch Wiederholen und Mitteln.</li><li>Bezugstemperatur 20 °C: Teil und Messgerät müssen gleich warm sein.</li><li>Gleichmäßige Messkraft, nahe an der Schiene messen, gerade ablesen.</li><li>Grenzwerte am Fahrzeug immer nach Herstellervorgabe.</li></ul>",
+   "aufbau": "<h3>Prüfmittel und ihre Aufgabe am Fahrzeug</h3><table class='tab'><thead><tr><th>Prüfmittel</th><th>Prinzip und Ablesung</th><th>Typische Aufgabe</th></tr></thead><tbody><tr><td>Messschieber</td><td>Nonius mit 0,1 mm, 0,05 mm oder 0,02 mm; digital üblicherweise 0,01 mm Anzeige</td><td>Außen-, Innen-, Tiefen- und Stufenmaße im Zehntelbereich</td></tr><tr><td>Bügelmessschraube</td><td>Spindelsteigung meist 0,5 mm, Trommel mit 50 Teilen: 0,01 mm je Teilstrich; Messbereich üblicherweise je 25 mm; Ratsche für gleiche Messkraft</td><td>Kolben- und Zapfendurchmesser, Dicke der Bremsscheibe</td></tr><tr><td>Messuhr mit Magnetstativ</td><td>Getriebe vergrößert den Weg des Messbolzens, 0,01 mm ablesbar; misst Unterschiede, kein absolutes Maß</td><td>Rund- und Planlauf (Seitenschlag der Bremsscheibe), Axialspiel der Kurbelwelle</td></tr><tr><td>Fühlhebelmessgerät</td><td>schwenkbarer Tasthebel; Winkel zwischen Taster und Fläche klein halten</td><td>Rund- und Planlauf</td></tr><tr><td>Innenmessgerät mit Messuhr</td><td>Vergleichsmessung: Nullpunkt am Einstellring setzen</td><td>Zylinderverschleiß</td></tr><tr><td>Fühlerlehre</td><td>Lehre: Blatt bekannter Dicke passt oder passt nicht</td><td>Ventilspiel, Stoß- und Höhenspiel der Kolbenringe</td></tr><tr><td>Haarlineal</td><td>Lehre, Lichtspaltverfahren</td><td>Ebenheit von Dichtflächen, z. B. Zylinderkopf</td></tr><tr><td>Plastic Gauge</td><td>Messstreifen wird im Lager breit gedrückt, Breite an der Skala ablesen</td><td>Lagerspiel an Kurbel- und Pleuellagern</td></tr></tbody></table><h3>Nonius und Messschraube ablesen</h3><p>Beim Nonius sind n Teile so lang wie n − 1 Teile der Hauptskala. <b>Ablesen:</b> ganze Millimeter links vom Nullstrich des Nonius; dann den Noniusstrich suchen, der genau mit einem Strich der Hauptskala fluchtet; seine Nummer mal Noniuswert dazuzählen. Bei der Messschraube: ganze und halbe Millimeter auf der Hülse, Hundertstel an der Trommel.</p><h3>Toleranzen und Passungen</h3><ul><li><b>Nennmaß</b> N: Bezugsmaß der Zeichnung. <b>Höchstmaß</b> = N + oberes Abmaß, <b>Mindestmaß</b> = N + unteres Abmaß (Vorzeichen beachten), <b>Toleranz</b> = Höchstmaß − Mindestmaß.</li><li><b>ISO-Kurzzeichen</b> (ISO 286), z. B. Ø 30 H7: Der Buchstabe nennt das <b>Grundabmaß</b> (Lage des Toleranzfeldes zum Nennmaß), die Zahl den <b>Toleranzgrad</b> (Größe; kleine Zahl = enge Toleranz). In Ø 30 H7/f6 gilt H7 für das Innenmaß (Bohrung), f6 für das Außenmaß (Welle).</li><li><b>Einheitsbohrung:</b> Alle Bohrungen erhalten die Lage H (unteres Abmaß null); die Passung entsteht durch die Wahl der Welle. Das spart Werkzeuge und Lehren.</li><li><b>Passungsarten:</b> Spielpassung (immer Spiel), Übermaßpassung (immer Übermaß), Übergangspassung (je nach Istmaßen Spiel oder Übermaß). Höchstspiel = Höchstmaß Bohrung − Mindestmaß Welle, Mindestspiel = Mindestmaß Bohrung − Höchstmaß Welle; ein negatives Ergebnis bedeutet Übermaß.</li><li><b>Allgemeintoleranzen</b> (ISO 2768-1) gelten für Maße ohne eigene Toleranzangabe, in den Klassen f (fein), m (mittel), c (grob) und v (sehr grob).</li></ul><h3>Kurz gemerkt</h3><ul><li>Messschieber für Zehntel, Bügelmessschraube und Messuhr für Hundertstel.</li><li>Messuhr und Innenmessgerät zeigen Unterschiede zu einem eingestellten Bezug.</li><li>Fühlerlehre und Haarlineal sind Lehren.</li><li>Buchstabe = Lage, Zahl = Größe des Toleranzfeldes; H hat das untere Abmaß null.</li><li>Spiel rechnet man „über Kreuz“: Bohrung minus Welle.</li></ul>",
+   "fehler": "<p><b>Strategie:</b> Ein Messwert ist nur so gut wie seine Vorbereitung. Vor jeder Beurteilung fragen: Passt das Prüfmittel zur Toleranz? Sind Messflächen und Teil sauber? Stimmt der Nullpunkt? Haben Teil und Gerät dieselbe Temperatur? Erst dann mit dem Sollwert <b>nach Herstellervorgabe</b> vergleichen und dokumentieren.</p><dl><dt>Zwei Personen messen am selben Teil mit dem Messschieber verschiedene Werte</dt><dd>Meist Messkraft und Ansetzen: zu fest gedrückt, verkantet oder mit den Schenkelspitzen gemessen. Abhilfe: nahe an der Schiene, mit gleichmäßiger Kraft; Hundertstel mit Bügelmessschraube und Ratsche messen.</dd><dt>Alle Werte liegen um denselben Betrag daneben</dt><dd>Systematische Abweichung: Schmutz auf den Messflächen, Nullpunkt verstellt, Gerät abgenützt. Prüfung: Messflächen reinigen, schließen, Null kontrollieren, mit einem Endmaß vergleichen. Mehrfaches Messen deckt diesen Fehler nicht auf.</dd><dt>Teil aus der Waschanlage oder vom warmen Motor misst „zu groß“</dt><dd>Wärmedehnung. Teil und Messgerät auf gleiche Temperatur kommen lassen, dann neu messen.</dd><dt>Neue Bremsscheibe: Seitenschlag zu groß, Rubbeln</dt><dd>Nicht zuerst die Scheibe verdächtigen. Unebenheiten der Nabenanlagefläche verziehen die Scheibe; einfacher Nabenschlag ergibt laut Hella doppelten Scheibenschlag am äußeren Rand. Prüfung: Scheibe abnehmen, Nabe metallisch blank reinigen, Nabenschlag mit der Messuhr messen, Scheibe gegebenenfalls versetzt montieren und erneut messen. Zusätzlich den Dickenunterschied mit der Bügelmessschraube an mindestens 8 Punkten bestimmen (Bosch). Hella nennt als Richtwerte 0,07 mm für die Scheibe und 0,03 mm für die Nabe; maßgebend ist die Herstellervorgabe.</dd><dt>Zylinder: Ölverbrauch, neue Ringe dichten nicht</dt><dd>Mit dem Innenmessgerät in mehreren Höhen und je Höhe in zwei Richtungen messen. Unterschied in einer Höhe = Unrundheit (Ovalität), Unterschied zwischen den Höhen = konische Form. Kolbenringe dichten nur geringe Ovalität sicher ab; bei einigen Motoren ist laut MS Motorservice schon mehr als 0,01 mm Verzug zu viel. Messstellen und Grenzwerte nach Herstellervorgabe.</dd><dt>Lagerspiel mit Plastic Gauge unplausibel</dt><dd>Kurbelwelle wurde gedreht (Streifen verschmiert), Lagerdeckel nicht mit dem vorgeschriebenen Drehmoment angezogen oder Zapfen und Lagerschale nicht gereinigt. Mit neuem Streifen wiederholen; danach den Streifen vollständig entfernen.</dd><dt>Schrauben trotz Drehmomentschlüssel zu fest oder zu locker</dt><dd>Nach dem Auslösen weitergezogen, Kraft nicht in der Griffmitte eingeleitet, Verlängerung verwendet oder Schlüssel nie kalibriert. Wera empfiehlt die Überprüfung spätestens nach 5.000 Lastwechseln oder alle 12 Monate; nach Gebrauch den Schlüssel entlasten. Anzugsmomente nach Herstellervorgabe.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Erst Prüfmittel, Sauberkeit, Nullpunkt und Temperatur klären, dann den Messwert beurteilen.</li><li>Gleicher Fehler bei jeder Messung: systematisch – Gerät prüfen, nicht mitteln.</li><li>Seitenschlag: Nabe prüfen, bevor die Scheibe reklamiert wird.</li><li>Schlag und Unrundheit sind Differenzen: größter minus kleinster Wert.</li><li>Plastic Gauge: Welle nicht drehen, vorgeschriebenes Drehmoment.</li></ul>",
+   "faelle": [
+    {
+     "id": "sv-me-1",
+     "titel": "Prüfung mit der Fühlerlehre",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Du prüfst das Ventilspiel. Das Blatt der Fühlerlehre mit dem Sollwert nach Herstellervorgabe lässt sich in den Spalt schieben. Welche Aussage über diese Prüfung stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das ist Messen: Die Fühlerlehre zeigt das Istmaß auf Hundertstel genau an",
+       "warum": "Die Fühlerlehre hat keine Skala. Sie verkörpert nur eine feste Dicke und liefert kein Istmaß."
+      },
+      {
+       "id": "b",
+       "text": "Das ist Lehren: Du weißt, ob das Blatt passt, hast aber keinen Messwert"
+      },
+      {
+       "id": "c",
+       "text": "Das ist eine Sichtprüfung, weil du den Spalt mit dem Auge beurteilst",
+       "warum": "Verglichen wird mit einer Maßverkörperung (dem Blatt), nicht nach Augenmaß."
+      },
+      {
+       "id": "d",
+       "text": "Das ist Kalibrieren, weil du das Ventilspiel auf den Sollwert bringst",
+       "warum": "Kalibriert werden Prüfmittel: Dabei wird festgestellt, ob sie richtig anzeigen. Das Spiel einzustellen ist eine Einstellarbeit."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Prüfen ist der Oberbegriff für Messen und Lehren. Beim Lehren vergleicht man das Teil mit einer Lehre und erhält nur die Aussage „passt“ oder „passt nicht“, aber keinen Messwert, den man dokumentieren könnte. Erst mit einem Messgerät (Messschieber, Messschraube, Messuhr) entsteht ein Zahlenwert, das Istmaß."
+    },
+    {
+     "id": "sv-me-2",
+     "titel": "Ablesung am Zwanzigstelnonius",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Messschieber mit Zwanzigstelnonius (Noniuswert 0,05 mm). Der Nullstrich des Nonius steht zwischen dem 23. und dem 24. Millimeterstrich der Hauptskala. Der 13. Noniusstrich nach dem Nullstrich fluchtet genau mit einem Strich der Hauptskala. Welches Maß liest du ab? Angabe auf zwei Nachkommastellen.",
+     "einheit": "mm",
+     "wert": 23.65,
+     "toleranz": 0.0004,
+     "fehlbilder": [
+      {
+       "wert": 23.13,
+       "warum": "Die Strichnummer wurde als Hundertstel angehängt. Richtig: Strichnummer mal Noniuswert, also 13 · 0,05 mm = 0,65 mm."
+      },
+      {
+       "wert": 24.65,
+       "warum": "Die ganzen Millimeter stehen links vom Nullstrich des Nonius: 23 mm, nicht 24 mm."
+      },
+      {
+       "wert": 23.26,
+       "warum": "Mit 0,02 mm gerechnet. Das wäre der Fünfzigstelnonius; hier beträgt der Noniuswert 0,05 mm."
+      }
+     ],
+     "erklaerung": "Ganze Millimeter links vom Nullstrich des Nonius: 23 mm. Der 13. Noniusstrich fluchtet: 13 · 0,05 mm = 0,65 mm. Ablesung: 23 mm + 0,65 mm = 23,65 mm. Gerade auf die Skala schauen, sonst täuscht die Parallaxe eine falsche Strichdeckung vor."
+    },
+    {
+     "id": "sv-me-3",
+     "titel": "Ablesung an der Bügelmessschraube",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Bügelmessschraube 0 bis 25 mm, Spindelsteigung 0,5 mm, Trommel mit 50 Teilstrichen. Auf der Hülse ist der 12-mm-Strich sichtbar und danach auch schon der Halbmillimeterstrich. An der Bezugslinie steht der Trommelteilstrich 28. Welches Maß liest du ab? Angabe auf zwei Nachkommastellen.",
+     "einheit": "mm",
+     "wert": 12.78,
+     "toleranz": 0.0005,
+     "fehlbilder": [
+      {
+       "wert": 12.28,
+       "warum": "Der sichtbare Halbmillimeterstrich wurde übersehen: Es fehlen 0,5 mm."
+      },
+      {
+       "wert": 14.8,
+       "warum": "Der Trommelwert wurde als Zehntel gerechnet. Ein Trommelteilstrich sind 0,01 mm: 28 Teilstriche = 0,28 mm."
+      },
+      {
+       "wert": 12.64,
+       "warum": "Die Trommel wurde zusätzlich mit 0,5 multipliziert. Der Teilstrich ist bereits 0,01 mm wert."
+      }
+     ],
+     "erklaerung": "Hülse: 12 mm, dazu der sichtbare Halbmillimeterstrich: 12,5 mm. Trommel: Eine Umdrehung sind 0,5 mm und 50 Teilstriche, ein Teilstrich also 0,01 mm; 28 Teilstriche = 0,28 mm. Ablesung: 12,5 mm + 0,28 mm = 12,78 mm."
+    },
+    {
+     "id": "sv-me-4",
+     "titel": "Prüfmittel für den Kolbendurchmesser",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Bei einer Motorinstandsetzung soll der Kolbendurchmesser auf Hundertstelmillimeter bestimmt und mit dem Sollmaß nach Herstellervorgabe verglichen werden. Welches Prüfmittel ist dafür fachgerecht?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Messschieber mit Zehntelnonius, weil er Außenmaße direkt anzeigt",
+       "warum": "Der Zehntelnonius löst nur 0,1 mm auf, und der Messschieber hat keine gleichbleibende Messkraft."
+      },
+      {
+       "id": "b",
+       "text": "Fühlerlehre, weil man damit das Laufspiel im Zylinder direkt erhält",
+       "warum": "Die Fühlerlehre ist eine Lehre und liefert keinen Durchmesser, der sich mit dem Sollmaß vergleichen lässt."
+      },
+      {
+       "id": "c",
+       "text": "Haarlineal mit Lichtspalt, weil der Kolben dabei nicht verformt wird",
+       "warum": "Das Haarlineal prüft die Ebenheit von Flächen, keinen Durchmesser."
+      },
+      {
+       "id": "d",
+       "text": "Bügelmessschraube im passenden Messbereich, mit der Ratsche zugestellt"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Für Außendurchmesser im Hundertstelbereich ist die Bügelmessschraube das richtige Prüfmittel: Ein Trommelteilstrich entspricht 0,01 mm, und die Ratsche sorgt für gleichbleibende Messkraft. Auch die Lehrunterlagen ordnen dem Kolbendurchmesser die Messschraube zu. Messstelle am Kolben und Sollmaß gelten nach Herstellervorgabe."
+    },
+    {
+     "id": "sv-me-5",
+     "titel": "Grenzmaß einer Bohrung Ø 25 H7",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Auf einer Zeichnung steht für eine Bohrung Ø 25 H7. Die Toleranzfeldlage H hat das untere Abmaß 0. Laut Tabelle beträgt die Grundtoleranz IT7 für Nennmaße über 18 bis 30 mm 21 µm. Wie groß ist das Höchstmaß der Bohrung? Angabe in mm auf drei Nachkommastellen.",
+     "einheit": "mm",
+     "wert": 25.021,
+     "toleranz": 0.0002,
+     "fehlbilder": [
+      {
+       "wert": 25.21,
+       "warum": "Mikrometer falsch umgerechnet: 21 µm sind 0,021 mm, nicht 0,21 mm."
+      },
+      {
+       "wert": 24.979,
+       "warum": "Die Toleranz wurde nach unten gelegt. Bei der Lage H ist das untere Abmaß 0, das Toleranzfeld liegt über dem Nennmaß."
+      },
+      {
+       "wert": 25.0105,
+       "warum": "Die Toleranz wurde je zur Hälfte nach oben und unten verteilt. Bei H liegt sie ganz über dem Nennmaß."
+      }
+     ],
+     "erklaerung": "Der Buchstabe H legt die Lage fest: unteres Abmaß EI = 0. Die Zahl 7 legt die Größe fest: IT7 = 21 µm = 0,021 mm. Oberes Abmaß ES = EI + IT = +0,021 mm. Höchstmaß = Nennmaß + oberes Abmaß = 25 mm + 0,021 mm = 25,021 mm; das Mindestmaß ist 25,000 mm."
+    },
+    {
+     "id": "sv-me-6",
+     "titel": "Spiel einer Passung Ø 30 H8/f7",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel aus einem Fachbuch-Zusatz: Passung Ø 30 H8/f7. Abmaße der Bohrung: oberes +0,033 mm, unteres 0. Abmaße der Welle: oberes −0,020 mm, unteres −0,041 mm. Wie groß ist das Höchstspiel? Angabe in mm auf drei Nachkommastellen.",
+     "einheit": "mm",
+     "wert": 0.074,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 0.02,
+       "warum": "Das ist das Mindestspiel (kleinste Bohrung minus größte Welle). Gefragt ist das Höchstspiel."
+      },
+      {
+       "wert": 0.053,
+       "warum": "Oberes Abmaß der Bohrung minus oberes Abmaß der Welle gerechnet. Für das Höchstspiel braucht man die kleinste Welle."
+      }
+     ],
+     "erklaerung": "Höchstmaß Bohrung = 30 mm + 0,033 mm = 30,033 mm. Mindestmaß Welle = 30 mm − 0,041 mm = 29,959 mm. Höchstspiel = größte Bohrung − kleinste Welle = 30,033 mm − 29,959 mm = 0,074 mm. Zur Kontrolle: Mindestspiel = 30,000 mm − 29,980 mm = 0,020 mm. Beide Ergebnisse sind positiv, also eine Spielpassung."
+    },
+    {
+     "id": "sv-me-7",
+     "titel": "Kolben frisch aus der Waschanlage",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Aluminiumkolben hat bei 20 °C einen Durchmesser von 80,00 mm. Er kommt mit 45 °C aus der Teilewaschanlage. Rechne mit dem Tabellenwert α = 24 µm je Meter und Kelvin für Aluminium. Um wie viel ist der Durchmesser jetzt größer? Angabe in mm, auf drei Nachkommastellen gerundet.",
+     "einheit": "mm",
+     "wert": 0.048,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 0.086,
+       "warum": "Mit 45 K gerechnet. Entscheidend ist der Unterschied zur Bezugstemperatur: 45 °C − 20 °C = 25 K."
+      },
+      {
+       "wert": 0.023,
+       "warum": "Mit dem Wert für Stahl (11,5) gerechnet. Aluminium dehnt sich etwa doppelt so stark."
+      },
+      {
+       "wert": 48,
+       "warum": "Das Ergebnis steht in Mikrometern. 48 µm sind 0,048 mm."
+      }
+     ],
+     "erklaerung": "ΔL = α · L0 · ΔT. α = 24 µm/(m · K) = 0,000024 je Kelvin, L0 = 80 mm, ΔT = 45 °C − 20 °C = 25 K. ΔL = 0,000024 · 80 mm · 25 = 0,048 mm. Fast fünf Hundertstel nur durch Wärme – deshalb Teil und Messgerät vor dem Messen auf gleiche Temperatur kommen lassen. Der genaue Wert einer Kolbenlegierung gilt nach Herstellervorgabe."
+    },
+    {
+     "id": "sv-me-8",
+     "titel": "Zylinder in zwei Richtungen gemessen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Zylinderbohrung mit Nennmaß 84,00 mm. In derselben Messhöhe misst du mit dem Innenmessgerät quer zur Motorlängsachse 84,09 mm und in Längsrichtung 84,04 mm. Wie groß ist die Unrundheit (Ovalität), also der Unterschied der beiden Durchmesser? Angabe in mm auf zwei Nachkommastellen.",
+     "einheit": "mm",
+     "wert": 0.05,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 0.09,
+       "warum": "Das ist die Abweichung vom Nennmaß in Querrichtung (Verschleiß), nicht der Unterschied der beiden Durchmesser."
+      },
+      {
+       "wert": 0.025,
+       "warum": "Der Unterschied wurde halbiert. Gefragt ist die Differenz der beiden Durchmesser."
+      },
+      {
+       "wert": 0.065,
+       "warum": "Das ist der Mittelwert der beiden Abweichungen vom Nennmaß. Ein Mittelwert verdeckt die Formabweichung."
+      }
+     ],
+     "erklaerung": "Unrundheit in einer Messhöhe = größter Durchmesser − kleinster Durchmesser = 84,09 mm − 84,04 mm = 0,05 mm. Die Abweichung vom Nennmaß (hier bis 0,09 mm) ist eine zweite, eigene Aussage. Ob beide Werte zulässig sind, entscheidet die Herstellervorgabe."
+    },
+    {
+     "id": "sv-me-9",
+     "titel": "Zeigerausschlag an der neuen Bremsscheibe",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Einbau neuer Bremsscheiben prüfst du den Seitenschlag: Messuhr im Magnetstativ, Taststift nahe dem äußeren Rand der Reibfläche. Über mehrere Umdrehungen pendelt der Zeiger zwischen −0,05 mm und +0,06 mm. Der Fahrzeughersteller lässt in diesem Rechenbeispiel höchstens 0,07 mm zu. Was ist der nächste fachlich richtige Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts, denn keiner der beiden Ausschläge erreicht für sich 0,07 mm",
+       "warum": "Der Seitenschlag ist größter minus kleinster Wert: 0,06 mm − (−0,05 mm) = 0,11 mm, also über dem Grenzwert."
+      },
+      {
+       "id": "b",
+       "text": "Die neue Bremsscheibe als fehlerhaft reklamieren und sofort ersetzen",
+       "warum": "Teiletausch auf Verdacht: Ein Nabenschlag oder Schmutz auf der Anlagefläche würde auch die nächste Scheibe schlagen lassen."
+      },
+      {
+       "id": "c",
+       "text": "Scheibe abnehmen, Nabenfläche reinigen und den Nabenschlag messen"
+      },
+      {
+       "id": "d",
+       "text": "Die Beläge einbauen und die Scheibe bei einer Probefahrt einbremsen",
+       "warum": "Der Schlag bleibt bestehen und führt zum Rubbeln; die Messung hat den Fehler ja gerade gezeigt."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Schlag = MAX − MIN = 0,06 mm − (−0,05 mm) = 0,11 mm, das ist mehr als die 0,07 mm des Beispiels. Laut Hella verziehen Unebenheiten der Nabenanlagefläche die Scheibe, und einfacher Nabenschlag ergibt doppelten Scheibenschlag am äußeren Rand. Darum zuerst Nabe metallisch blank reinigen und ihren Schlag messen, dann die Scheibe gegebenenfalls versetzt montieren und neu messen. Maßgebend ist die Herstellervorgabe."
+    },
+    {
+     "id": "sv-me-10",
+     "titel": "Zwei Kollegen, zwei Werte",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kolbenbolzen soll auf Hundertstel beurteilt werden. Zwei Kollegen messen ihn nacheinander mit demselben digitalen Messschieber an derselben Stelle: Der eine erhält wiederholt 21,98 mm, der andere wiederholt 22,03 mm. Geschlossen zeigt der Messschieber 0,00 mm. Welche Erklärung und welches Vorgehen passen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unterschiedliche Messkraft und Haltung; mit Bügelmessschraube und Ratsche nachmessen"
+      },
+      {
+       "id": "b",
+       "text": "Der Bolzen ist unrund und damit Ausschuss; eine weitere Messung ist nicht mehr nötig",
+       "warum": "Beide messen an derselben Stelle. Unrundheit würde sich beim Drehen des Bolzens zeigen, nicht beim Wechsel der Person."
+      },
+      {
+       "id": "c",
+       "text": "Der Messschieber ist verstellt; alle Werte um 0,05 mm berichtigen und weiterarbeiten",
+       "warum": "Der Nullpunkt stimmt, und ein verstellter Nullpunkt würde beide Personen gleich betreffen."
+      },
+      {
+       "id": "d",
+       "text": "Der größere Wert gilt, weil zu festes Andrücken das Ergebnis stets nur vergrößert",
+       "warum": "Die Richtung des Fehlers lässt sich so nicht festlegen; zu fester Druck und Verkanten verfälschen in beide Richtungen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Jeder Kollege wiederholt seinen eigenen Wert, der Unterschied hängt also an der Person: Messkraft, Verkanten, Ansetzen an den Schenkelspitzen. Der Messschieber hat keine Einrichtung für gleichbleibende Messkraft und erfüllt das Abbesche Prinzip nicht. Für Hundertstel nimmt man die Bügelmessschraube mit Ratsche; Sollmaß nach Herstellervorgabe."
+    },
+    {
+     "id": "sv-me-11",
+     "titel": "Anzeige bei geschlossenen Messflächen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Eine Bügelmessschraube 0 bis 25 mm zeigt bei gereinigten, mit der Ratsche geschlossenen Messflächen 0,02 mm statt 0,00 mm – bei jeder Wiederholung genau gleich. Wie ist das zu beurteilen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zufällige Abweichung: mehrmals messen und den Mittelwert verwenden",
+       "warum": "Die Abweichung ist jedes Mal gleich. Ein Mittelwert enthält sie unverändert weiter."
+      },
+      {
+       "id": "b",
+       "text": "Systematische Abweichung: Nullpunkt einstellen oder Messwert berichtigen"
+      },
+      {
+       "id": "c",
+       "text": "Parallaxe: schräg von oben ablesen, dann stimmt der Nullpunkt wieder",
+       "warum": "Parallaxe vermeidet man durch gerades Ablesen; schräges Ablesen fügt nur einen weiteren Fehler hinzu."
+      },
+      {
+       "id": "d",
+       "text": "Wärmedehnung: Messschraube in der Hand anwärmen und neu schließen",
+       "warum": "Handwärme verändert das Gerät zusätzlich und unkontrolliert; sie stellt keinen Nullpunkt ein."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Eine Abweichung, die unter gleichen Bedingungen gleich bleibt, ist systematisch. Wiederholen und Mitteln hilft nicht. Man beseitigt die Ursache (Nullpunkt nach Anleitung des Geräteherstellers einstellen) oder berichtigt jeden Messwert um den bekannten Betrag: Zeigt das Gerät 0,02 mm zu viel, sind 0,02 mm abzuziehen. Danach mit einem Endmaß kontrollieren."
+    },
+    {
+     "id": "sv-me-12",
+     "titel": "Lagerspiel mit dem Messstreifen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kollege prüft das Hauptlagerspiel mit Plastic Gauge. Er legt den Streifen quer auf den gereinigten Zapfen, zieht den Lagerdeckel „handfest“ an, dreht die Kurbelwelle eine Umdrehung, „damit sich der Streifen setzt“, nimmt den Deckel ab und liest an der Skala ein großes Spiel ab. Er will neue Lagerschalen bestellen. Wie beurteilst du die Arbeit?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Messung gültig: Der Wert zeigt Verschleiß, die Lagerschalen sind zu erneuern",
+       "warum": "Zwei Verfahrensfehler machen den Wert unbrauchbar; darauf lässt sich keine Reparaturentscheidung stützen."
+      },
+      {
+       "id": "b",
+       "text": "Messung ungültig: Der Streifen gehört längs zur Lauffläche und nicht quer dazu",
+       "warum": "Quer zur Lauffläche ist laut Anleitung richtig. Die Fehler liegen beim Anziehen und beim Drehen."
+      },
+      {
+       "id": "c",
+       "text": "Messung gültig, wenn er den Streifen im Lager lässt und den Deckel festzieht",
+       "warum": "Der Streifen muss vor dem Zusammenbau vollständig entfernt werden, und die Messfehler bleiben bestehen."
+      },
+      {
+       "id": "d",
+       "text": "Messung ungültig: neuer Streifen, vorgeschriebenes Drehmoment, Welle nicht drehen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Nach der Anleitung von Kolbenschmidt wird der Lagerdeckel mit dem vorgeschriebenen Anzugsdrehmoment des Motorenherstellers angezogen, und die Kurbelwelle darf nicht gedreht werden. „Handfest“ ergibt einen zu wenig gequetschten Streifen und täuscht ein großes Spiel vor; das Drehen verschmiert ihn. Also mit neuem Streifen wiederholen, erst dann mit dem Sollwert nach Herstellervorgabe vergleichen."
+    },
+    {
+     "id": "sv-me-13",
+     "titel": "Seitenschlag einer Bremsscheibe prüfen",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Du montierst eine neue Bremsscheibe und willst den Seitenschlag mit der Messuhr prüfen. Bringe die Schritte in die fachlich richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Anlagefläche der Radnabe reinigen, bis sie metallisch blank ist, und auf Schäden prüfen"
+      },
+      {
+       "id": "s2",
+       "text": "Planlauf der Radnabe mit der Messuhr prüfen und mit der Herstellervorgabe vergleichen"
+      },
+      {
+       "id": "s3",
+       "text": "Bremsscheibe aufsetzen und mit Radschrauben und Distanzhülsen fixieren"
+      },
+      {
+       "id": "s4",
+       "text": "Messuhr im Magnetstativ so ansetzen, dass der Taststift etwa 10 bis 15 mm vom äußeren Rand der Reibfläche mit leichter Vorspannung aufliegt"
+      },
+      {
+       "id": "s5",
+       "text": "Scheibe langsam über mehrere Umdrehungen drehen, größten und kleinsten Zeigerwert ablesen"
+      },
+      {
+       "id": "s6",
+       "text": "Differenz bilden, mit der Herstellervorgabe vergleichen und dokumentieren"
+      }
+     ],
+     "erklaerung": "Schmutz oder Rost zwischen Nabe und Scheibe verfälscht jede spätere Messung, deshalb wird die Nabe zuerst gereinigt und, solange sie frei liegt, auf Planlauf geprüft (Hella: vor der Montage der neuen Scheibe; einfacher Nabenschlag ergibt doppelten Scheibenschlag am äußeren Rand). Gemessen wird die Scheibe im eingebauten, fest verschraubten Zustand, sonst liegt sie nicht an. Erst wenn die Messuhr starr steht und der Taststift Vorspannung hat (Bosch: etwa 10 bis 15 mm vom äußeren Rand), kann der Zeiger beiden Richtungen folgen. Der Seitenschlag ist der Unterschied zwischen größtem und kleinstem Wert; maßgebend ist die Herstellervorgabe."
+    },
+    {
+     "id": "sv-me-14",
+     "titel": "Neue Ringe in den alten Zylinder?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Motor mit hohem Ölverbrauch, zerlegt. Rechenbeispiel, Nennmaß der Bohrung 84,00 mm, gemessen mit dem Innenmessgerät: oben quer 84,10 mm, oben längs 84,03 mm, unten quer 84,03 mm, unten längs 84,02 mm. Der Hersteller lässt in diesem Beispiel höchstens 0,05 mm Unrundheit zu. Der Kunde möchte „nur neue Kolbenringe“. Was sagst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Oben 0,07 mm unrund: über der Grenze, neue Ringe allein dichten nicht sicher"
+      },
+      {
+       "id": "b",
+       "text": "Größter Wert 84,10 mm, also nur 0,10 mm Verschleiß: Neue Ringe genügen völlig",
+       "warum": "Das Verschleißmaß allein reicht nicht; die Unrundheit oben überschreitet den Grenzwert des Beispiels."
+      },
+      {
+       "id": "c",
+       "text": "Unten ist die Bohrung fast maßhaltig, daher ist der Zylinder insgesamt in Ordnung",
+       "warum": "Entscheidend ist die schlechteste Messstelle, nicht die beste."
+      },
+      {
+       "id": "d",
+       "text": "Die Werte streuen nur wegen der Messkraft; als Durchmesser zählt der Mittelwert",
+       "warum": "Die Unterschiede sind Formabweichungen der Bohrung. Ein Mittelwert (84,045 mm) würde sie verdecken."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Unrundheit oben: 84,10 mm − 84,03 mm = 0,07 mm, mehr als die 0,05 mm des Beispiels. Dazu ist die Bohrung quer konisch: oben 84,10 mm, unten 84,03 mm. Laut MS Motorservice können Kolbenringe nur geringe Ovalität und leichte Trapezform sicher abdichten. Dem Kunden erklärst du deshalb, dass neue Ringe allein den Ölverbrauch nicht beheben, und schlägst die Instandsetzung des Zylinders nach Herstellervorgabe vor."
+    },
+    {
+     "id": "sv-me-15",
+     "titel": "Zwei Passstifte, zwei Gefühle",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Lehrling fügt zwei Passstifte Ø 10 m6 in Bohrungen Ø 10 H7 (Rechenbeispiel laut Fachbuch: Bohrung +15/0 µm, Stift +15/+6 µm). Der erste Stift lässt sich von Hand einschieben, der zweite nur mit Kraft. Er meint: „Eines der Teile muss Ausschuss sein.“ Was antwortest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der erste Stift ist Ausschuss, denn bei H7/m6 muss immer Übermaß vorhanden sein",
+       "warum": "Immer Übermaß hätte nur eine Übermaßpassung. Hier ergibt die Rechnung auch Spiel."
+      },
+      {
+       "id": "b",
+       "text": "Der zweite Stift ist Ausschuss, denn bei Einheitsbohrung entsteht immer Spiel",
+       "warum": "Einheitsbohrung heißt nur, dass alle Bohrungen die Lage H haben. Die Passungsart bestimmt die Welle."
+      },
+      {
+       "id": "c",
+       "text": "Beides ist möglich: Übergangspassung mit bis 9 µm Spiel oder bis 15 µm Übermaß"
+      },
+      {
+       "id": "d",
+       "text": "Beide Bohrungen sind Ausschuss, weil H7 kein Abmaß über null haben darf",
+       "warum": "Bei H ist das untere Abmaß null; das obere ist positiv, hier +15 µm."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Über Kreuz gerechnet: größte Bohrung minus kleinste Welle = +15 µm − 6 µm = +9 µm (Höchstspiel); kleinste Bohrung minus größte Welle = 0 − 15 µm = −15 µm (Höchstübermaß). Ein Ergebnis positiv, eines negativ: Übergangspassung. Je nach Istmaßen entsteht Spiel oder Übermaß. Ob ein Teil wirklich außerhalb der Toleranz liegt, zeigt nur das Nachmessen."
+    },
+    {
+     "id": "sv-me-16",
+     "titel": "Der Drehmomentschlüssel im Betrieb",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Du übernimmst eine Werkstatt. Der auslösende Drehmomentschlüssel wurde seit drei Jahren nicht überprüft, die Zahl der Anzüge kennt niemand. Ein Mitarbeiter zieht nach dem Klick „zur Sicherheit“ noch ein Stück weiter. Was veranlasst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts: Ein auslösender Schlüssel begrenzt das Drehmoment mechanisch von selbst",
+       "warum": "Der Schlüssel meldet nur das Erreichen des Werts. Weiterziehen erhöht das Drehmoment, und ungeprüft ist der Auslösewert unsicher."
+      },
+      {
+       "id": "b",
+       "text": "Schlüssel weiterverwenden, aber alle Werte vorsorglich um 10 % höher einstellen",
+       "warum": "Ohne Kalibrierung sind Größe und Richtung der Abweichung unbekannt; ein pauschaler Zuschlag ist geraten."
+      },
+      {
+       "id": "c",
+       "text": "Schlüssel selbst mit einer Verlängerung am Griff auf festere Auslösung prüfen",
+       "warum": "Eine Verlängerung verändert die Hebellänge und verschiebt den Wert. Kalibrieren braucht ein Prüfgerät."
+      },
+      {
+       "id": "d",
+       "text": "Schlüssel kalibrieren lassen; anweisen: nach dem Auslösen nicht weiterziehen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Wera empfiehlt, ein Drehmomentwerkzeug spätestens nach 5.000 Lastwechseln oder, wenn sich deren Zahl nicht nachvollziehen lässt, spätestens alle 12 Monate zu überprüfen und zu kalibrieren. Weiterziehen nach dem Auslösen führt zu einem erhöhten Drehmoment und kann Verschraubung oder Schlüssel beschädigen. Zusätzlich: Kraft in der Griffmitte einleiten, nach Gebrauch entlasten; Anzugsmomente nach Herstellervorgabe."
+    },
+    {
+     "id": "sv-me-17",
+     "titel": "Warmes Teil, kalte Messschraube",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Aluminiumkolben kommt handwarm (etwa 45 °C) aus der Teilewaschanlage. Die Bügelmessschraube liegt bei 20 °C im Messraum. Die Messung ergibt 0,04 mm mehr als das Sollmaß nach Herstellervorgabe. Wie gehst du vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kolben als Übermaßkolben einstufen und den Zylinder dazu vermessen",
+       "warum": "Der Mehrbetrag passt zur Wärmedehnung. Aus einer Messung am warmen Teil lässt sich kein Übermaß ableiten."
+      },
+      {
+       "id": "b",
+       "text": "Messschraube in der Hand anwärmen, bis sie so warm ist wie der Kolben",
+       "warum": "Gerät und Teil sind aus verschiedenen Werkstoffen und dehnen sich verschieden; der Zustand wäre undefiniert."
+      },
+      {
+       "id": "c",
+       "text": "Kolben auf Raumtemperatur abkühlen lassen und danach erneut messen"
+      },
+      {
+       "id": "d",
+       "text": "Vom Messwert pauschal 0,04 mm abziehen und das Ergebnis dokumentieren",
+       "warum": "Die tatsächliche Temperatur und der Ausdehnungskoeffizient der Legierung sind nicht genau bekannt; geschätzte Korrekturen sind kein Messergebnis."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Längenmaße gelten bei der Bezugstemperatur 20 °C. Aluminium dehnt sich mit rund 24 µm je Meter und Kelvin: Bei 80 mm und 25 K sind das schon etwa 0,05 mm. Teil und Messgerät müssen deshalb vor dem Messen dieselbe Temperatur annehmen. Erst der Wert am abgekühlten Kolben wird mit dem Sollmaß nach Herstellervorgabe verglichen."
+    },
+    {
+     "id": "sv-me-18",
+     "titel": "Prüfmittel überwachen – nötig oder nicht?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Du schlägst vor, Messschrauben und Messuhren des Betriebs regelmäßig überprüfen zu lassen. Der Inhaber winkt ab: „Die sind aus gehärtetem Stahl. Und wenn eine falsch geht, merken wir das, weil wir immer zweimal messen.“ Welches Argument ist fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zweimal messen zeigt nur Streuung; ein konstanter Gerätefehler bleibt unbemerkt"
+      },
+      {
+       "id": "b",
+       "text": "Zweimal messen genügt, weil der Mittelwert jede Art von Abweichung ausgleicht",
+       "warum": "Der Mittelwert verringert nur zufällige Abweichungen. Ein konstanter Gerätefehler steckt in jedem Einzelwert."
+      },
+      {
+       "id": "c",
+       "text": "Überprüfen ist nur bei digitalen Geräten nötig, mechanische verstellen sich nicht",
+       "warum": "Auch mechanische Prüfmittel nützen sich ab oder werden durch Stürze beschädigt."
+      },
+      {
+       "id": "d",
+       "text": "Überprüfen ist unnötig, solange die Geräte bei geschlossenen Flächen null zeigen",
+       "warum": "Die Nullkontrolle prüft nur einen Punkt. Abnützung zeigt sich erst im Vergleich mit Endmaßen über den Messbereich."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Systematische Abweichungen sind durch Wiederholen der Messung unter gleichen Bedingungen nicht erkennbar und machen das Ergebnis unrichtig. Prüfmittel unterliegen Abnützung und Beschädigung und sind deshalb regelmäßig auf Maßhaltigkeit zu überprüfen, Messschieber und Messschrauben zum Beispiel mit Endmaßen. Sonst werden gute Teile verworfen oder verschlissene Teile wieder eingebaut."
+    },
+    {
+     "id": "sv-me-19",
+     "titel": "Pulsierendes Pedal und die Scheibendicke",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Kundenbeanstandung: Pulsieren im Bremspedal. Ein Lehrling misst die Scheibendicke einmal mit dem Messschieber, vergleicht sie mit der Mindestdicke nach Herstellervorgabe und meldet: „Scheibe in Ordnung.“ Wie beurteilst du diese Prüfung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ausreichend: Liegt die Dicke über dem Mindestmaß, scheidet die Scheibe als Ursache aus",
+       "warum": "Die Mindestdicke sagt nichts über Dickenunterschiede am Umfang oder über den Seitenschlag."
+      },
+      {
+       "id": "b",
+       "text": "Unzureichend: Dickenunterschied mit der Bügelmessschraube an mindestens 8 Punkten messen"
+      },
+      {
+       "id": "c",
+       "text": "Unzureichend: Die Dicke gehört mit der Fühlerlehre zwischen Belag und Scheibe geprüft",
+       "warum": "Die Fühlerlehre prüft einen Spalt, nicht die Dicke eines Bauteils."
+      },
+      {
+       "id": "d",
+       "text": "Ausreichend, wenn er die Messung an derselben Stelle noch zweimal wiederholt hat",
+       "warum": "Wiederholen an derselben Stelle zeigt keine Unterschiede über den Umfang."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Für das Pulsieren zählen Unterschiede im Hundertstelbereich, die ein einzelner Messschieberwert nicht zeigt. Bosch beschreibt: mit der Bügelmessschraube an mindestens 8 Punkten die Dicke ermitteln; die Differenz zwischen größtem und kleinstem Wert ist der Dickenunterschied. Dazu kommt die Seitenschlagmessung mit der Messuhr. Grenzwerte nach Herstellervorgabe."
+    },
+    {
+     "id": "sv-me-20",
+     "titel": "Anzeige am Zylinder-Innenmessgerät",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Zum Vermessen einer Zylinderbohrung verwendest du ein Innenmessgerät mit Messuhr. Was zeigt die Messuhr an?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Den Durchmesser direkt in Millimetern, wie die Anzeige eines Messschiebers",
+       "warum": "Die Messuhr hat nur einen kleinen Messweg und zeigt Unterschiede, kein absolutes Maß."
+      },
+      {
+       "id": "b",
+       "text": "Die Rautiefe der Zylinderlauffläche in Hundertstelmillimetern",
+       "warum": "Die Rauheit der Oberfläche wird mit dem Innenmessgerät nicht erfasst."
+      },
+      {
+       "id": "c",
+       "text": "Den Verschleiß in Prozent, bezogen auf den Durchmesser im Neuzustand",
+       "warum": "Die Skala ist in Hundertstelmillimetern geteilt, nicht in Prozent."
+      },
+      {
+       "id": "d",
+       "text": "Den Unterschied zu dem Maß, auf das sie vorher eingestellt wurde"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Mit Messuhren führt man Unterschiedsmessungen durch. Das Innenmessgerät wird zuerst auf ein bekanntes Maß eingestellt, zum Beispiel in einem Einstellring; in der Bohrung zeigt die Messuhr dann die Abweichung von diesem Bezug. Ohne Einstellen ist die Anzeige wertlos."
+    }
+   ],
+   "offen": [
+    {
+     "id": "sv-me-o1",
+     "stufe": 2,
+     "frage": "Erkläre den Unterschied zwischen einer systematischen und einer zufälligen Messabweichung. Nenne zu jeder ein Beispiel aus der Werkstatt und sage, wie du damit umgehst.",
+     "erwartung": [
+      "Eine systematische Abweichung bleibt unter gleichen Bedingungen gleich und macht das Ergebnis unrichtig.",
+      "Eine systematische Abweichung ist durch Wiederholen der Messung nicht erkennbar; ein Beispiel ist ein verstellter Nullpunkt oder ein abgenütztes Messgerät.",
+      "Eine bekannte systematische Abweichung wird beseitigt oder der Messwert wird um ihren Betrag berichtigt.",
+      "Eine zufällige Abweichung streut von Messung zu Messung und macht das Ergebnis unsicher; Beispiele sind Schmutz, wechselnde Messkraft oder Ablesefehler.",
+      "Zufällige Abweichungen verringert man, indem man mehrmals misst und den Mittelwert bildet.",
+      "Prüfmittel werden regelmäßig überprüft, zum Beispiel mit Endmaßen, damit systematische Fehler des Geräts auffallen."
+     ]
+    },
+    {
+     "id": "sv-me-o2",
+     "stufe": 2,
+     "frage": "Beschreibe, wie du den Seitenschlag einer neu montierten Bremsscheibe prüfst und wie du vorgehst, wenn der Wert zu groß ist.",
+     "erwartung": [
+      "Vor dem Aufsetzen wird die Anlagefläche der Radnabe gereinigt, bis sie metallisch blank ist.",
+      "Gemessen wird im eingebauten Zustand: Die Scheibe ist mit den Radschrauben fixiert.",
+      "Die Messuhr sitzt im Magnetstativ; der Taststift liegt nahe dem äußeren Rand der Reibfläche mit leichter Vorspannung auf.",
+      "Die Scheibe wird über mehrere Umdrehungen gedreht; der Seitenschlag ist der Unterschied zwischen größtem und kleinstem Anzeigewert.",
+      "Maßgebend für den zulässigen Wert ist die Vorgabe des Fahrzeugherstellers.",
+      "Bei zu großem Wert wird zuerst der Schlag der Radnabe gemessen, weil einfacher Nabenschlag doppelten Scheibenschlag am äußeren Rand ergibt; die Scheibe kann versetzt montiert und neu gemessen werden."
+     ]
+    },
+    {
+     "id": "sv-me-o3",
+     "stufe": 3,
+     "frage": "Auf einer Zeichnung steht die Passung Ø 30 H8/f7 (Bohrung +0,033/0 mm, Welle −0,020/−0,041 mm). Erkläre einem Lehrling, was Buchstaben und Zahlen bedeuten, berechne Höchst- und Mindestspiel und beurteile die Passungsart.",
+     "erwartung": [
+      "Der Buchstabe gibt das Grundabmaß an, also die Lage des Toleranzfeldes zum Nennmaß; die Zahl gibt den Toleranzgrad an, also die Größe der Toleranz.",
+      "H8 ist die Toleranzklasse des Innenmaßes (Bohrung), f7 die des Außenmaßes (Welle); das Nennmaß beider Teile ist 30 mm.",
+      "H bedeutet unteres Abmaß null; im System Einheitsbohrung haben alle Bohrungen die Lage H und die Passung entsteht durch die Wahl der Welle.",
+      "Das Höchstspiel ist größte Bohrung minus kleinste Welle: 30,033 mm − 29,959 mm = 0,074 mm.",
+      "Das Mindestspiel ist kleinste Bohrung minus größte Welle: 30,000 mm − 29,980 mm = 0,020 mm.",
+      "Beide Ergebnisse sind positiv, es ist also eine Spielpassung: Die Welle ist immer kleiner als die Bohrung."
+     ]
+    },
+    {
+     "id": "sv-me-o4",
+     "stufe": 3,
+     "frage": "Ein Kunde fragt, warum du bei seinem zerlegten Motor den Zylinder „so umständlich“ an mehreren Stellen ausmisst und den Kolben erst abkühlen lässt, statt einfach einmal den Messschieber anzulegen. Begründe dein Vorgehen.",
+     "erwartung": [
+      "Der Messschieber hat keine Einrichtung für gleichbleibende Messkraft und erfüllt das Abbesche Prinzip nicht; für Hundertstel am Kolbendurchmesser nimmt man die Bügelmessschraube mit Ratsche, für den Zylinder das Innenmessgerät mit Messuhr.",
+      "Das Innenmessgerät zeigt nur den Unterschied zu einem vorher eingestellten Maß und wird deshalb zuerst eingestellt, zum Beispiel am Einstellring.",
+      "Erst zwei Messungen in verschiedenen Richtungen in derselben Höhe zeigen eine Unrundheit, und erst Messungen in mehreren Höhen zeigen eine konische Form.",
+      "Kolbenringe können nur geringe Ovalität sicher abdichten; bei einigen Motoren ist schon mehr als 0,01 mm Verzug zu viel.",
+      "Längenmaße gelten bei der Bezugstemperatur 20 °C; ein warmes Aluminiumteil ist messbar größer, deshalb müssen Teil und Messgerät gleich warm sein.",
+      "Beurteilt wird nach den Grenzwerten der Herstellervorgabe, und die Messwerte werden dokumentiert."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Istmaß",
+     "kurz": "Der Messwert, den eine Messung am Teil tatsächlich ergibt."
+    },
+    {
+     "wort": "Lehren",
+     "kurz": "Prüfen durch Vergleich mit einer Lehre; das Ergebnis ist nur „gut“ oder „Ausschuss“, kein Zahlenwert."
+    },
+    {
+     "wort": "Nonius",
+     "kurz": "Hilfsskala am Schieber des Messschiebers, bei der n Teile so lang sind wie n − 1 Teile der Hauptskala, sodass Bruchteile eines Millimeters ablesbar werden."
+    },
+    {
+     "wort": "Parallaxe",
+     "kurz": "Ablesefehler durch schrägen Blick auf die Skala; die Strichdeckung erscheint verschoben."
+    },
+    {
+     "wort": "Abbesches Prinzip",
+     "kurz": "Am genauesten misst man, wenn Maßstab und Messstrecke in einer Achse liegen."
+    },
+    {
+     "wort": "Bezugstemperatur",
+     "kurz": "Temperatur von 20 °C, auf die sich Längenmaße und die Genauigkeitsangaben der Messgeräte beziehen."
+    },
+    {
+     "wort": "Toleranz",
+     "kurz": "Zugelassene Abweichung: Unterschied zwischen Höchstmaß und Mindestmaß."
+    },
+    {
+     "wort": "Grundabmaß",
+     "kurz": "Der Buchstabe im ISO-Kurzzeichen; er legt die Lage des Toleranzfeldes zum Nennmaß fest."
+    },
+    {
+     "wort": "Toleranzgrad",
+     "kurz": "Die Zahl im ISO-Kurzzeichen; sie legt die Größe der Toleranz fest, kleine Zahl bedeutet enge Toleranz."
+    },
+    {
+     "wort": "Einheitsbohrung",
+     "kurz": "Passungssystem, in dem alle Bohrungen die Lage H (unteres Abmaß null) haben und die Welle die Passungsart bestimmt."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Nonius-Ablesung",
+     "formel": "Maß = ganze Millimeter links vom Nonius-Nullstrich + Nummer des fluchtenden Noniusstrichs · Noniuswert",
+     "einheiten": "Maß und Noniuswert in mm (Noniuswert 0,1 mm, 0,05 mm oder 0,02 mm)",
+     "beispiel": "Rechenbeispiel: 23 mm + 13 · 0,05 mm = 23,65 mm"
+    },
+    {
+     "name": "Höchstmaß, Mindestmaß, Toleranz",
+     "formel": "Höchstmaß = N + oberes Abmaß; Mindestmaß = N + unteres Abmaß; Toleranz = Höchstmaß − Mindestmaß",
+     "einheiten": "alle Größen in mm; Abmaße mit Vorzeichen",
+     "beispiel": "Rechenbeispiel: Ø 25 H7 mit Abmaßen +0,021/0 mm: Höchstmaß 25,021 mm, Mindestmaß 25,000 mm, Toleranz 0,021 mm"
+    },
+    {
+     "name": "Höchstspiel und Mindestspiel",
+     "formel": "Höchstspiel = Höchstmaß Bohrung − Mindestmaß Welle; Mindestspiel = Mindestmaß Bohrung − Höchstmaß Welle",
+     "einheiten": "alle Größen in mm; ein negatives Ergebnis ist ein Übermaß",
+     "beispiel": "Rechenbeispiel: Ø 30 H8/f7: 30,033 mm − 29,959 mm = 0,074 mm und 30,000 mm − 29,980 mm = 0,020 mm"
+    },
+    {
+     "name": "Längenausdehnung durch Wärme",
+     "formel": "ΔL = α · L0 · ΔT",
+     "einheiten": "ΔL und L0 in mm, α in 1/K (24 µm je Meter und Kelvin = 0,000024 1/K), ΔT in K",
+     "beispiel": "Rechenbeispiel: Aluminium, 80 mm, 25 K wärmer: 0,000024 · 80 mm · 25 = 0,048 mm"
+    },
+    {
+     "name": "Schlag, Unrundheit, Dickenunterschied",
+     "formel": "Unterschied = größter Messwert − kleinster Messwert",
+     "einheiten": "alle Größen in mm",
+     "beispiel": "Rechenbeispiel: Zeiger pendelt zwischen −0,05 mm und +0,06 mm: Seitenschlag 0,06 mm − (−0,05 mm) = 0,11 mm"
+    }
+   ]
+  }
+ ]
+}

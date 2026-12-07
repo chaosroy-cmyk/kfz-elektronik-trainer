@@ -1,0 +1,1286 @@
+{
+ "bereich": "motor",
+ "quellen": {
+  "mt-mm-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, § 5, § 10 und Anlage 2 (Lernergebnisse auf LAP-Niveau), Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+  "mt-mm-ksringe": "MS Motorservice International (Kolbenschmidt), Broschüre „Kolbenringe für Verbrennungsmotoren“ (50 003 958-01, 11/18), Kapitel 1.6.5 Stoßspiel, 2.1 bis 2.4 Beurteilung und Montage: https://www.ms-motorservice.com/MediaAssets/kolbenringe-fuer-verbrennungsmotoren_53071.pdf",
+  "mt-mm-ksschaden": "MS Motorservice International (Kolbenschmidt), Broschüre „Kolbenschäden – erkennen und beheben“ (50 003 973-01, 05/15), Glossar (Kolbeneinbauspiel, Kolbenkippen): https://www.ms-motorservice.com/MediaAssets/1712698_ks_50003973-01_web.pdf",
+  "mt-mm-mahle": "MAHLE Aftermarket, Technische Information „Motorenteile und Filter: Schadensbilder, Ursachen und Vermeidung“, Kapitel 2.3, 3.5, 4.5, 8, 9 und Glossar (Kopie beim Händler MBS): https://www.mbslk.de/files/artikel/motorenteile_und_filter.pdf",
+  "mt-mm-ina": "Schaeffler Automotive Aftermarket (INA), „Valve Train Components – Technology and Failure Diagnosis“, Kapitel 2.3/2.4 Valve lash und 5.5 bis 5.7 Maintenance and service (Kopie bei techtips.ie, identisch mit der gelesenen Datei): https://www.techtips.ie/INA/valve-train-components-technology-and-failure-diagnosis.pdf",
+  "mt-mm-kslager": "MS Motorservice International, Technipedia „Installation of engine bearings“ (Einbau von Motorlagern), abgerufen am 07.12.2026: https://www.ms-motorservice.com/int/en/technipedia/installation-of-engine-bearings-69",
+  "mt-mm-elring": "ElringKlinger AG, Anziehvorschrift für Zylinderkopf 776.769 (Beispiel Mercedes-Benz, mit Zeichenerklärung), Kopie beim Händler Lott: https://www.lott.de/media/documents/tecdoc_einbauanleitung/16828955_einbauanleitung_15485083498514.pdf",
+  "mt-mm-dehn": "Wehmann, Nützel, Rieg (Universität Bayreuth), „Auslegung von Dehnschrauben bei plastischem Materialverhalten unter Einsatz der Finite Elemente Analyse“, Konstruktionstechnik 2012, Einleitung: https://epub.uni-bayreuth.de/2645/1/KT2012_Dehnschrauben_Langfassung.pdf",
+  "mt-mm-conti": "ContiTech AG, Pressemitteilung „Einbautipps Zahnriemenwechsel am Beispiel Opel 1,8i 16V C 18 XE“, Juni 2010 (Kopie bei autoservicepraxis.de): https://www.autoservicepraxis.de/downloadfile/952286/einbautipp_opel_de.pdf",
+  "mt-mm-hella": "HELLA TechWorld, Technische Information „Zahnriemen- / Kühlmittelpumpen-Kits“: https://www.hella.com/techworld/de/ti/pdf/zahnriemen-kuehlmittelpumpen-kits/zahnriemen_kuehlmittelpumpen_kits.pdf",
+  "mt-mm-adac": "ADAC e.V., Ratgeber „Intervalle und mehr: Alles, was Sie zum Zahnriemenwechsel wissen müssen“, abgerufen am 07.12.2026: https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/zahnriemenwechsel/",
+  "mt-mm-qim": "Initiative „Qualität ist Mehrwert“ des Teileherstellerverbands AAMPACT e.V., Fachbeitrag „Steuertrieb: Der Taktgeber im Motor“ (Sekundärquelle mit Angaben von Schaeffler/INA), abgerufen am 07.12.2026: https://qualitaet-ist-mehrwert.de/allgemein/steuertrieb-der-taktgeber-im-motor/",
+  "mt-mm-lex-st": "Mein Autolexikon (AAMPACT e.V., Lexikon der Teilehersteller), Stichwort „Steuertrieb“ (Sekundärquelle): https://www.mein-autolexikon.de/lexikon/antrieb/steuertrieb",
+  "mt-mm-lex-kw": "Mein Autolexikon (AAMPACT e.V.), Stichwort „Kurbelwelle“ (Sekundärquelle): https://www.mein-autolexikon.de/lexikon/antrieb/kurbelwelle",
+  "mt-mm-lex-gl": "Mein Autolexikon (AAMPACT e.V.), Stichwort „Gleitlager“ (Sekundärquelle): https://www.mein-autolexikon.de/lexikon/antrieb/gleitlager",
+  "mt-mm-lex-kolben": "Mein Autolexikon (AAMPACT e.V.), Stichwort „Kolben“ (Sekundärquelle): https://www.mein-autolexikon.de/lexikon/antrieb/kolben",
+  "mt-mm-lex-zkd": "Mein Autolexikon (AAMPACT e.V.), Stichwort „Zylinderkopfdichtung“ (Sekundärquelle): https://www.mein-autolexikon.de/lexikon/antrieb/zylinderkopfdichtung",
+  "mt-mm-europa": "Verlag Europa-Lehrmittel, Praxisorientiertes Rechnen Kraftfahrzeugtechnik, 1. Auflage 2025, Kapitel 1.4 Steuerzeiten, Steuerwinkel, Ventilöffnungszeit (Leseprobe des Verlags): https://www.europa-lehrmittel.de/leseprobe/22307-1.pdf"
+ },
+ "werte": [
+  {
+   "key": "mt-mm-mpo-anl2",
+   "t": "Anlage 2: Einzelbaugruppen des Motors",
+   "v": null,
+   "u": null,
+   "text": "Aufbau und Funktion sowie Prüfen, Warten und Instandsetzen von Einzelbaugruppen wie Kolben, Lager, Kurbelwellen, Zylinderkopf mit Ventilen",
+   "s": "belegt",
+   "q": "mt-mm-mpo",
+   "zitat": "Kolben, Lager, Kurbelwellen, Zylinderkopf",
+   "n": "Anlage 2 der Prüfungsordnung (Lernergebnisse auf LAP-Niveau); dort „z. B. Kolben, Lager, Kurbelwellen, Zylinderkopf mit Ventilen“."
+  },
+  {
+   "key": "mt-mm-kw-lager",
+   "t": "Kurbelwelle: Wellen- und Hubzapfen",
+   "v": null,
+   "u": null,
+   "text": "Wellenzapfen laufen in den Hauptlagern, Hubzapfen nehmen die Pleuel auf",
+   "s": "sekundaer",
+   "q": "mt-mm-lex-kw",
+   "zitat": "Wellenzapfen laufen in den Hauptlagern und definieren die Drehachse der Welle. Hubzapfen nehmen die Pleuel auf."
+  },
+  {
+   "key": "mt-mm-kolbenringe",
+   "t": "Aufgaben der Kolbenringe",
+   "v": null,
+   "u": null,
+   "text": "Brennraum zum Kurbelgehäuse abdichten, Öl von der Zylinderwand abstreifen, Wärme an die Zylinderlaufbahn ableiten",
+   "s": "sekundaer",
+   "q": "mt-mm-lex-kolben",
+   "zitat": "Arbeitsraum zum Kurbelgehäuse hin abzudichten und das Öl von den Zylinderwänden abzustreifen"
+  },
+  {
+   "key": "mt-mm-gl-oelfilm",
+   "t": "Gleitlager: Welle gleitet auf dem Ölfilm",
+   "v": null,
+   "u": null,
+   "text": "Motoröl wird über eine Bohrung in das Lager gepresst; im normalen Betrieb kein Kontakt zwischen Welle und Lagerschale",
+   "s": "sekundaer",
+   "q": "mt-mm-lex-gl",
+   "zitat": "Über eine Bohrung wird Motoröl in das Gleitlager gepresst. Im normalen Motorbetrieb gleitet die Welle über den Ölfilm, ohne die Lagerschale zu berühren."
+  },
+  {
+   "key": "mt-mm-gl-abrieb",
+   "t": "Gleitlager betten Abrieb ein",
+   "v": null,
+   "u": null,
+   "text": "Gleitlager nehmen feinen Abrieb auf und betten ihn ein; sie sind auf die Lebensdauer des Motors ausgelegt",
+   "s": "sekundaer",
+   "q": "mt-mm-lex-gl",
+   "zitat": "den Abrieb aufzunehmen und einzubetten … Gleitlager sind auf die Lebensdauer des Motors ausgelegt."
+  },
+  {
+   "key": "mt-mm-st21",
+   "t": "Steuertrieb: Übersetzung Kurbelwelle zu Nockenwelle",
+   "v": null,
+   "u": null,
+   "text": "2:1 – die Nockenwelle dreht halb so schnell wie die Kurbelwelle",
+   "s": "sekundaer",
+   "q": "mt-mm-lex-st",
+   "zitat": "in einem Übersetzungsverhältnis von 2:1",
+   "n": "Gilt für Zahnriemen, Steuerkette und Zahnräder."
+  },
+  {
+   "key": "mt-mm-ventile-je-as",
+   "t": "Viertakter: Ventile öffnen je zwei Kurbelwellenumdrehungen einmal",
+   "v": null,
+   "u": null,
+   "text": "bei zwei Kurbelwellenumdrehungen öffnet jedes Ventil einmal",
+   "s": "belegt",
+   "q": "mt-mm-europa",
+   "zitat": "Bei zwei Kurbelwellenumdrehungen eines Viertaktmotors öffnen … die Ventile je einmal"
+  },
+  {
+   "key": "mt-mm-steuerwinkel",
+   "t": "Steuerzeiten in Grad Kurbelwinkel",
+   "v": null,
+   "u": null,
+   "text": "Öffnungs- und Schließpunkte der Ventile in °KW bezogen auf OT oder UT; Öffnungswinkel Einlass αE = αEö + 180° + αEs; Ventilüberschneidung αü = αEö + αAs",
+   "s": "belegt",
+   "q": "mt-mm-europa",
+   "zitat": "Grad Kurbelwinkel … αE = αEö + 180° + αEs … αü = αEö + αAs",
+   "n": "Formeln aus dem Rechenbuch; 180° ist der Kurbelwinkel zwischen OT und UT."
+  },
+  {
+   "key": "mt-mm-stoss-def",
+   "t": "Stoßspiel: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Spalt zwischen den Enden eines Kolbenrings im eingebauten Zustand",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Spalt zwischen den Enden eines Kolbenrings"
+  },
+  {
+   "key": "mt-mm-stoss-warm",
+   "t": "Stoßspiel auch bei Betriebstemperatur",
+   "v": null,
+   "u": null,
+   "text": "Stoßspiel muss auch warm vorhanden sein; sonst werden die Stoßenden aufeinander gepresst",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "das auch bei Betriebstemperatur noch vorhanden sein muss … würden die Stoßenden des Kolbenrings aufeinander gepresst",
+   "n": "Sollwerte nach Herstellervorgabe."
+  },
+  {
+   "key": "mt-mm-einbau-def",
+   "t": "Kolbeneinbauspiel: Begriff",
+   "v": 20,
+   "u": "°C",
+   "text": "Differenz zwischen größtem Kolbendurchmesser und Zylinderdurchmesser bei 20 °C",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Maßliche Differenz zwischen größtem Kol- … bendurchmesser und Zylinderdurchmesser bei 20 °C",
+   "n": "Mahle-Glossar; eine Graphitbeschichtung wird dabei nicht berücksichtigt."
+  },
+  {
+   "key": "mt-mm-zylmass",
+   "t": "Zylindermaß aus Kolbenangaben",
+   "v": null,
+   "u": null,
+   "text": "Zylinderbohrung = Kolbendurchmesser plus Einbauspiel; Werte stehen auf dem Kolben",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "kann mittels der auf den Kolben angegebenen Werte (Kolbendurchmesser plus Einbauspiel) ermittelt werden"
+  },
+  {
+   "key": "mt-mm-alu",
+   "t": "Aluminiumkolben dehnt sich stärker als Graugusszylinder",
+   "v": null,
+   "u": null,
+   "text": "Aluminium des Kolbens dehnt sich thermisch doppelt so stark aus wie der Grauguss des Zylinders",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Da sich das Aluminium des Kolbens thermisch doppelt so stark ausdehnt wie der Grauguss des Zylinders"
+  },
+  {
+   "key": "mt-mm-spiel-klein",
+   "t": "Einbauspiel zu klein",
+   "v": null,
+   "u": null,
+   "text": "Spielfresser",
+   "s": "belegt",
+   "q": "mt-mm-ksschaden",
+   "zitat": "Wenn das Einbauspiel zu klein ist, können Spielfresser"
+  },
+  {
+   "key": "mt-mm-spiel-gross",
+   "t": "Einbauspiel zu groß",
+   "v": null,
+   "u": null,
+   "text": "erhöhtes Geräusch bei kaltem Motor durch Kolbenkippen; Kolbenfresser oder erhöhter Ölverbrauch entstehen dadurch nicht",
+   "s": "belegt",
+   "q": "mt-mm-ksschaden",
+   "zitat": "führt dies im Kaltzustand des Motors zu einer erhöhten Geräuschentwicklung durch das Kolbenkippen. Kolbenfresser, … erhöhter Ölverbrauch oder andere Schäden können dadurch",
+   "n": "Kolbenkippen: Anlagewechsel des Kolbens von der Druck- zur Gegendruckseite."
+  },
+  {
+   "key": "mt-mm-einfall",
+   "t": "Gelaufener Kolben: Einbauspiel nicht nachrechenbar",
+   "v": null,
+   "u": null,
+   "text": "Neuer Kolben verformt sich in den ersten Betriebsstunden bleibend; nachträglich nachgerechnete Einbauspiele sind nicht möglich",
+   "s": "belegt",
+   "q": "mt-mm-ksschaden",
+   "zitat": "fälschlicherweise hinterher Einbauspiele nachgerechnet. Dies ist jedoch nicht möglich da der gelaufene Kolben nicht mehr … die Form und Maßhaltigkeit des ursprünglichen Neuteils besitzt.",
+   "n": "Davor: „Der neue Kolben verformt sich während der ersten Betriebsstunden noch bleibend“."
+  },
+  {
+   "key": "mt-mm-laufspiel",
+   "t": "Laufspiel ist nicht messbar",
+   "v": null,
+   "u": null,
+   "text": "Laufspiel stellt sich erst nach der Wärmedehnung ein und kann nicht gemessen werden; nicht mit Einbauspiel verwechseln",
+   "s": "belegt",
+   "q": "mt-mm-ksschaden",
+   "zitat": "Das Laufspiel stellt sich erst nach der … Wärmedehnung des Kolbens ein und kann nicht gemessen"
+  },
+  {
+   "key": "mt-mm-ringhoehe",
+   "t": "Ringhöhenspiel: Kolben verschlissen (Richtwert MS Motorservice)",
+   "v": 0.12,
+   "u": "mm",
+   "text": "über 0,12 mm Ringhöhenspiel ist der Kolben verschlissen und zu ersetzen; 0,05–0,10 mm verwendbar, 0,11–0,12 mm erhöhte Vorsicht",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "entscheidet das Ringhöhenspiel über die Wiederverwendbarkeit des Kolbens … Fühlerlehre mit 0,12 mm Dicke … Kolben ist verschlissen und muss ersetzt werden",
+   "n": "Richtwert des Zulieferers für die Beurteilung gelaufener Kolben; Vorgaben des Motorherstellers gehen vor. Bei Trapezringen nur Sichtprüfung möglich."
+  },
+  {
+   "key": "mt-mm-nurringe",
+   "t": "Nur Ringe tauschen genügt nicht",
+   "v": null,
+   "u": null,
+   "text": "Sind die Ringe verschlissen, sind es die Gleitpartner auch; Ringtausch allein bringt nicht die gewünschten Resultate",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "Sind die Ringe verschlissen, ist davon auszugehen, dass es die Gleitpartner der Kolbenringe auch sind."
+  },
+  {
+   "key": "mt-mm-nut",
+   "t": "Verschlissene Ringnut",
+   "v": null,
+   "u": null,
+   "text": "zu viel Höhenspiel: Ring hebt von der Nutflanke ab, Ölpumpen, Ringflattern, Dichtverlust",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "zum Öl pumpen",
+   "n": "Vollständig: „… kommt es sehr viel leichter zum Abheben des Ringes von der Nutflanke, zum Öl pumpen (Abb. 2 und 3), Ringflattern und zu Dichtverlust“."
+  },
+  {
+   "key": "mt-mm-honbuerste",
+   "t": "Honbürste ist keine Instandsetzung",
+   "v": null,
+   "u": null,
+   "text": "Honbürsten und federbelastete Honsteine folgen jeder Unrundheit; keine Verbesserung der Zylindergeometrie, keine Instandsetzungsmethode",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "Somit darf diese Methode nicht als Instandsetzungs- oder Reparaturmethode gesehen werden."
+  },
+  {
+   "key": "mt-mm-ring-montage",
+   "t": "Kolbenringe montieren",
+   "v": null,
+   "u": null,
+   "text": "nur mit Kolbenringzange, nur so weit spreizen, bis der Ring über den Kolben geht; nie von Hand aufziehen; nicht aufbiegen",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "Ein Kolbenring darf nur so weit aufgespreizt werden … unbedingt eine Kolbenringzange. Andere Hilfsmittel … Ziehen Sie Ringe nie von Hand auf … Kolbenringe zum Zweck der Spannungserhöhung niemals",
+   "n": "Ausnahme laut Quelle: Stahl-Lamellenölringe."
+  },
+  {
+   "key": "mt-mm-ring-reihe",
+   "t": "Kolbenringe: Reihenfolge, Top, Stoßlage",
+   "v": 120,
+   "u": "°",
+   "text": "zuerst Ölabstreifring, dann zweiter, dann erster Verdichtungsring; Top zum Brennraum; Stöße ungefähr 120° zueinander verdreht",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "Zuerst den Ölabstreifring montieren … „Top“ bedeutet, dass diese Seite nach oben zum Verbrennungsraum zeigen muss … ungefähr 120 ° zueinander verdreht"
+  },
+  {
+   "key": "mt-mm-kolbeneinbau",
+   "t": "Kolben einsetzen",
+   "v": null,
+   "u": null,
+   "text": "Flächen mit frischem Motoröl benetzen; mit Spannband; Hammerstiel nur mit Eigengewicht; Gewindelöcher vorher reinigen",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "Benetzen Sie alle Flächen am Kolben mit frischem Motoröl … darf nur das Eigengewicht des Hammers auf den Kolbenboden wirken"
+  },
+  {
+   "key": "mt-mm-gewinde",
+   "t": "Gewindelöcher reinigen",
+   "v": null,
+   "u": null,
+   "text": "alle Gewindelöcher von Schmutz, Öl und Kühlmittel reinigen",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "Reinigen Sie alle Gewindelöcher sorgfältig von Schmutz, Öl und Kühlmittel",
+   "n": "Abschnitt 2.4.2 Einsetzen des Kolbens."
+  },
+  {
+   "key": "mt-mm-verzug4",
+   "t": "Zylinderverzug durch Zylinderkopfschrauben",
+   "v": null,
+   "u": null,
+   "text": "Unrundheiten 4. Ordnung werden in der Regel durch den Anzug der Zylinderkopfschrauben verursacht; Kolbenringe dichten nur geringe Unrundheiten 2. Ordnung sicher ab; Glanzstellen an der Laufbahn liegen am Ort des Verzugs",
+   "s": "belegt",
+   "q": "mt-mm-ksringe",
+   "zitat": "werden in der Regel durch Verzüge verursacht, welche durch … den Anzug der Zylinderkopfschrauben bedingt sind. … lediglich in der Lage, geringe Unrundheiten 2. Ordnung, also … Die Lage der Glanzstellen ist hierbei gleich dem Entstehungs … ort des Verzuges."
+  },
+  {
+   "key": "mt-mm-zk-anzug",
+   "t": "Zylinderkopfschrauben nach Anzugsvorschrift",
+   "v": null,
+   "u": null,
+   "text": "falsche Reihenfolge oder falsches Anzugsmoment verursachen Zylinderverzug und Schieflauf; nach Herstellerangaben anziehen",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Die Zylinderkopfschrauben sind falsch angezogen (falsche Reihenfolge … Die Zylinderkopfschrauben sind nach Herstellerangaben anzuziehen."
+  },
+  {
+   "key": "mt-mm-drehwinkel",
+   "t": "Drehwinkel und Anzugsvorschrift für Dehnschrauben",
+   "v": null,
+   "u": null,
+   "text": "Drehwinkel: Winkel, mit dem Dehnschrauben zusätzlich zu einem Drehmoment angezogen werden; Reihenfolge, Drehmoment und Drehwinkel gibt der Motorenhersteller vor",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Für Dehnschrauben geben die Motorenhersteller vor, in welcher Reihenfolge … welchem Drehwinkel … Winkel, mit dem Dehnschrauben zusätzlich zu einem bestimmten Drehmoment angezogen … werden.",
+   "n": "Mahle-Glossar „Anzugsvorschrift“ und „Drehwinkel“."
+  },
+  {
+   "key": "mt-mm-tta",
+   "t": "Mit Drehmoment und Winkel angezogene Schrauben nicht wiederverwenden",
+   "v": null,
+   "u": null,
+   "text": "bleibend gelängt, nicht wiederverwendbar; Schrauben mit sichtbaren Beschädigungen ersetzen",
+   "s": "belegt",
+   "q": "mt-mm-kslager",
+   "zitat": "Bolts tightened by torque and angle permanently lengthen and can therefore no longer be used."
+  },
+  {
+   "key": "mt-mm-zentral",
+   "t": "Zentralschraube des Nockenwellenverstellers",
+   "v": null,
+   "u": null,
+   "text": "wird beim Anziehen plastisch verformt und soll beim Tausch des Verstellers erneuert werden",
+   "s": "belegt",
+   "q": "mt-mm-ina",
+   "zitat": "the screw is plastically deformed when the specified tightening torque is applied"
+  },
+  {
+   "key": "mt-mm-dehn",
+   "t": "Dehnschraube: Prinzip",
+   "v": null,
+   "u": null,
+   "text": "taillierter Schaft ermöglicht große Längung; dadurch keine Schraubensicherung nötig und unempfindlicher gegen Setzverluste",
+   "s": "belegt",
+   "q": "mt-mm-dehn",
+   "zitat": "mit Hilfe eines taillierten Schafts ermöglicht wird … Aufgrund dieser hohen Längenänderung benötigen Dehnschrauben keine Schraubensicherung und sind unempfindlicher gegenüber Setzverlusten."
+  },
+  {
+   "key": "mt-mm-elring",
+   "t": "Anziehvorschriften unterscheiden sich je Motor",
+   "v": null,
+   "u": null,
+   "text": "Zeichen für neue Zylinderkopfschrauben, Drehwinkel, Setzzeit sowie Warmlauf mit einzelnem Lösen und Wiederanziehen; Werte je Motor verschieden",
+   "s": "herstellerabhaengig",
+   "q": "mt-mm-elring",
+   "zitat": "Warmlauf (80°C) … Schrauben einzeln lösen … Setzzeit … Drehwinkel",
+   "n": "Zeichenerklärung einer Elring-Anziehvorschrift; konkrete Werte gelten nur für den genannten Motor."
+  },
+  {
+   "key": "mt-mm-lagerdeckel",
+   "t": "Lagerdeckel: Werkzeug, Anzugsmoment, Zuordnung",
+   "v": null,
+   "u": null,
+   "text": "Verschleiß an der Trennfuge durch versetzten, vertauschten oder verdrehten Lagerdeckel; passendes Werkzeug, Anzugsmomente und Zuordnung Lagerdeckel zu Zylinder beachten",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Der Gleitlagerdeckel ist versetzt … Der Gleitlagerdeckel ist vertauscht oder verdreht worden … Es ist auf die Zuordnung von Lagerdeckel zu Zylinder zu achten.",
+   "n": "Kapitel 9.3."
+  },
+  {
+   "key": "mt-mm-lager-riefen",
+   "t": "Riefen in Gleitlagern",
+   "v": null,
+   "u": null,
+   "text": "Riefen in Umfangsrichtung und eingebettete Fremdkörper: Fremdkörper im Öl",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Riefen in Umfangsrichtung … Die Ursache für dieses Schadensbild sind Fremdkörper im Öl."
+  },
+  {
+   "key": "mt-mm-lager-radius",
+   "t": "Zu großer Radius am Lagerzapfen",
+   "v": null,
+   "u": null,
+   "text": "zu großer Eckenradius am Lagerzapfen: Außenkanten der Lagerschalen nutzen sich ab",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Die Lagerzapfen auf der Kurbelwelle weisen einen zu großen Eckenradius auf. An diesem Radius nutzen sich die Außenkanten der Lagerschale ab."
+  },
+  {
+   "key": "mt-mm-lager-fresser",
+   "t": "Fresser an Gleitlagern",
+   "v": null,
+   "u": null,
+   "text": "erst hochglänzende Stellen, bei anhaltender Mangelschmierung bläulich und schwarz; alle Lager betroffen: genereller Ölmangel (Ölpumpe, Druckbegrenzerventil, Leck, Ölstand, Schräglage); ein Lager: Schale verkehrt eingebaut oder Ölbohrung verstopft",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Die ersten Anzeichen sind hochglänzende Stellen am Gleitlager … bläulich an und verfärben sich schwarz … Wenn alle Gleitlager gefressen haben, muss ein genereller Ölmangel vorliegen … eine defekte oder undichte Ölpumpe oder ein Defekt am Druckbe … Lagerschalen falsch herum eingebaut, wird die Ölbohrung",
+   "n": "Kapitel 9.8."
+  },
+  {
+   "key": "mt-mm-lager-montage",
+   "t": "Lagermontage nach MS Motorservice",
+   "v": null,
+   "u": null,
+   "text": "Schalen mit der Ölkanne ölen; Anziehvorschrift genau einhalten und mit Drehmomentschlüssel prüfen; Lagerschalen nicht nacharbeiten; Ölsystem vor dem ersten Start von Hand füllen",
+   "s": "belegt",
+   "q": "mt-mm-kslager",
+   "zitat": "Oil on the shells. Use an oil can. … Follow the tightening specifications precisely, and check with a torque wrench. … The bearings must not be remachined, unless otherwise specified in the catalogue. … the oil pressure system be filled with engine oil manually before starting the engine"
+  },
+  {
+   "key": "mt-mm-axial",
+   "t": "Axialspiel der Kurbelwelle",
+   "v": null,
+   "u": null,
+   "text": "motorspezifisch, Angaben vom Motorhersteller",
+   "s": "herstellerabhaengig",
+   "q": "mt-mm-kslager",
+   "zitat": "Information on engine-specific axial clearance can be obtained from the engine manufacturer."
+  },
+  {
+   "key": "mt-mm-pleuel",
+   "t": "Pleuel verbogen: Flüssigkeitsschlag; Pleuel auswinkeln",
+   "v": null,
+   "u": null,
+   "text": "Wasser oder Kraftstoff im Brennraum lässt sich nicht verdichten, Pleuel verbiegt oder bricht; ungleichmäßiges Tragbild der Lager, wenn das Pleuel vor dem Einbau nicht ausgewinkelt wurde",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Da sich weder Wasser noch Kraftstoffe komprimieren lassen … Die Pleuelstange ist verbogen und gebrochen … Die Pleuelstange ist vor dem Einbau nicht ausgewinkelt worden."
+  },
+  {
+   "key": "mt-mm-kollision",
+   "t": "Ventileinschläge am Kolbenboden",
+   "v": null,
+   "u": null,
+   "text": "Ursachen: Überdrehzahl, verstellte Steuerzeiten (Montagefehler, funktionsunfähiger Kettenspanner, zu schlaffe Spannrolle), abgerissenes Ventil, zu großes Lagerspiel, Ventilrückstand nach Schleifen des Zylinderkopfs nicht nachgearbeitet; bei hartem Laufgeräusch Motor abstellen",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Durch Überdrehzahl können die Ventilfedern das Ventil nicht mehr recht … haben sich die Steuerzeiten verstellt … das Lagerspiel zu groß geworden … Nach dem Schleifen des Zylinderkopfes ist der Ventilrückstand nicht nachbearbeitet worden. … Bei hartem Laufgeräusch muss zur Vermeidung von Folgeschäden der",
+   "n": "Kapitel 3.5; Abhilfe: Steuerzeiten korrekt einstellen, Spaltmaß an allen Zylindern kontrollieren."
+  },
+  {
+   "key": "mt-mm-vs-zweck",
+   "t": "Ventilspiel: Zweck",
+   "v": null,
+   "u": null,
+   "text": "gleicht Längen- und Maßänderungen im Ventiltrieb durch Wärmedehnung und Verschleiß aus",
+   "s": "belegt",
+   "q": "mt-mm-ina",
+   "zitat": "The valve clearance is required to compensate for changes in length and dimension of the valve train components"
+  },
+  {
+   "key": "mt-mm-vs-klein",
+   "t": "Ventilspiel zu klein",
+   "v": null,
+   "u": null,
+   "text": "Ventil öffnet früher, schließt später; Wärme kann nicht vom Ventilteller in den Sitz abfließen; Ventil schließt warm nicht richtig; heißes Gas überhitzt Ventil und verbrennt den Sitz",
+   "s": "belegt",
+   "q": "mt-mm-ina",
+   "zitat": "Because of the shorter closing time, heat cannot dissipate from the valve head to the valve seat rapidly enough. … Valve does not close properly … The constant leakage of hot exhaust gases overheats the valves and burns the valve seats."
+  },
+  {
+   "key": "mt-mm-vs-gross",
+   "t": "Ventilspiel zu groß",
+   "v": null,
+   "u": null,
+   "text": "Ventil öffnet später, schließt früher; Motorleistung sinkt; Geräusch im Ventiltrieb",
+   "s": "belegt",
+   "q": "mt-mm-ina",
+   "zitat": "Valve opens later and closes earlier … engine output decreases … Noise in the valve train."
+  },
+  {
+   "key": "mt-mm-vs-mech",
+   "t": "Mechanischer und hydraulischer Ventilspielausgleich",
+   "v": null,
+   "u": null,
+   "text": "mechanisch: bei der Montage einstellen und regelmäßig nachstellen (Einstellschrauben, Einstellscheiben); hydraulisch: selbsttätig",
+   "s": "belegt",
+   "q": "mt-mm-ina",
+   "zitat": "valve play has to be set manually during initial installation and re-adjusted at regular intervals … automatically controlled hydraulic valve lash adjustment mechanisms",
+   "n": "Einstellwerte und Intervalle nach Herstellervorgabe."
+  },
+  {
+   "key": "mt-mm-hydro-absenk",
+   "t": "Hydroelemente: Absenkphase nach dem Einbau",
+   "v": null,
+   "u": null,
+   "text": "Nockenwelle während der Absenkphase nicht drehen; meist 2 bis 10 Minuten bei Umgebungstemperatur, danach drehen und starten",
+   "s": "belegt",
+   "q": "mt-mm-ina",
+   "zitat": "phase normally requires 2-10 minutes at ambient temperature … Do not rotate the camshaft during this period.",
+   "n": "Empfehlung Schaeffler; Herstellervorgabe des Motors geht vor."
+  },
+  {
+   "key": "mt-mm-hydro-entl",
+   "t": "Hydroelemente entlüften (Empfehlung Schaeffler)",
+   "v": null,
+   "u": null,
+   "text": "mindestens 4 min bei konstant etwa 2500 1/min oder wechselnd 2000 bis 3000 1/min, dann etwa 30 s Leerlauf; wiederholen, solange Geräusch hörbar; nach dem fünften Durchgang noch hörbar: Teile ersetzen und weiter prüfen",
+   "s": "belegt",
+   "q": "mt-mm-ina",
+   "zitat": "Keep the engine running at a constant speed of approx. 2,500 rpm … or at variable speeds in the 2,000 to 3,000 rpm range … for at least 4 minutes. … Then keep the engine idling for approx. 30 seconds. … If valve train noise is still perceptible after the fifth bleeding cycle, it is recommend to replace the relevant parts",
+   "n": "Geräusche laut Quelle bei Mehrfachstarts, Kaltstart und Erstmontage."
+  },
+  {
+   "key": "mt-mm-hydro-nw",
+   "t": "Hydrotassenstößel und Nockenwelle gemeinsam erneuern",
+   "v": null,
+   "u": null,
+   "text": "beim Tausch von Hydrotassenstößeln immer auch die Nockenwelle erneuern und umgekehrt",
+   "s": "belegt",
+   "q": "mt-mm-ina",
+   "zitat": "When replacing hydraulic bucket tappets, the camshaft must always be replaced as well and vice versa."
+  },
+  {
+   "key": "mt-mm-ventil-brand",
+   "t": "Durchgebrannter Ventilteller",
+   "v": null,
+   "u": null,
+   "text": "keilförmig weggeschmolzen; Ursache u. a. falsch eingestelltes Ventilspiel; alte Ventilkeile behindern die Ventildrehung; grundsätzlich neue Ventilkeile",
+   "s": "belegt",
+   "q": "mt-mm-mahle",
+   "zitat": "Am Ventilteller ist ein keilförmiges Stück weggeschmolzen … bei falsch eingestelltem Ventilspiel … die alten Ventilkeile wiederverwendet, besteht die Gefahr, dass die Ventile … Grundsätzlich sind neue Ventilkeile zu verwenden.",
+   "n": "Kapitel 8.7."
+  },
+  {
+   "key": "mt-mm-zr-funktion",
+   "t": "Zahnriemen: Aufgabe",
+   "v": null,
+   "u": null,
+   "text": "treibt formschlüssig Kurbel- und Nockenwelle an, verantwortlich für die Einhaltung der Steuerzeiten",
+   "s": "belegt",
+   "q": "mt-mm-hella",
+   "zitat": "Er treibt formschlüssig die gezahnten Riemenscheiben der Kurbel- und Nockenwelle an und ist für die Einhaltung der Steuerzeiten verantwortlich."
+  },
+  {
+   "key": "mt-mm-zr-kit",
+   "t": "Zahnriemen: alle Komponenten erneuern",
+   "v": null,
+   "u": null,
+   "text": "beim Riemenwechsel alle Komponenten des Riementriebs mit erneuern; Wechsel mit Aufkleber und im Serviceheft dokumentieren",
+   "s": "belegt",
+   "q": "mt-mm-hella",
+   "zitat": "Beim Austausch des Zahnriemens sollten alle Komponenten des Riementriebs mit erneuert werden. … auch im Serviceheft des Fahrzeugs"
+  },
+  {
+   "key": "mt-mm-zr-schaden",
+   "t": "Zahnriemen: Schadensbilder (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Zähne beschädigt: zu lose, Fremdkörper, zu hohe Spannung, festsitzende Spannrolle; Risse auf dem Rücken: zu stark gespannt, Führungsrolle schwergängig, überaltert; Kanten: Riemen läuft an, fluchtet nicht; Riss: zu hohe Spannung, Fremdkörper, bei Montage geknickt, Überalterung; Flattern: zu lose, Spannrolle falsch eingestellt",
+   "s": "belegt",
+   "q": "mt-mm-hella",
+   "zitat": "Beschädigte Zähne … Zahnriemen zu lose … Risse auf dem Riemenrücken … Zahnriemen zu stark gespannt … Führungsrolle schwergängig … Riemen fluchtet nicht … Zahnriemen bei Montage geknickt … Fehlerhafte Einstellung der Spannrolle … Lastwechselgeräusche durch defekten Torsionsschwingungsdämpfer"
+  },
+  {
+   "key": "mt-mm-zr-intervall",
+   "t": "Zahnriemen: Wechselintervall",
+   "v": null,
+   "u": null,
+   "text": "Intervall legt der Fahrzeughersteller fest, oft nach Zeit und Kilometern; fällig ist, was früher eintritt",
+   "s": "herstellerabhaengig",
+   "q": "mt-mm-adac",
+   "zitat": "Je nachdem was früher eintritt, muss der Zahnriemen gewechselt werden."
+  },
+  {
+   "key": "mt-mm-zr-riss",
+   "t": "Zahnriemenriss: Folgen, Freiläufer",
+   "v": null,
+   "u": null,
+   "text": "Steuerzeiten durcheinander, Ventile können mit Kolben kollidieren; gebrochene Ventile können noch größeren Schaden anrichten; beim Freiläufer genug Abstand, keine Kollision; Freiläufer heute selten",
+   "s": "belegt",
+   "q": "mt-mm-adac",
+   "zitat": "Reißt der Zahnriemen, kommen die Steuerzeiten des Motors durcheinander und die Ventile können mit den Kolben kollidieren. … Die Folge sind Abdrücke in den Kolben oder sogar gebrochene Ventile, die noch viel größeren Schaden anrichten können. … haben die Ventile genug Abstand zu den Kolben im Zylinder, weshalb es zu keiner Kollision kommt … sind Freiläufer nahezu aus dem Straßenbild verschwunden."
+  },
+  {
+   "key": "mt-mm-zr-rollen",
+   "t": "Blockierende Rollen; Komplettsatz",
+   "v": null,
+   "u": null,
+   "text": "blockierende Spann- oder Umlenkrollen können den Riemen überspringen lassen und die Steuerzeiten verstellen; alle Komponenten des Riementriebs wechseln, je nach Motor auch die Wasserpumpe",
+   "s": "sekundaer",
+   "q": "mt-mm-qim",
+   "zitat": "Bei blockierenden Spann- oder Umlenkrollen drohen auch schwerwiegende Schäden … es kann zu einem Überspringen des Riemens und einer Verstellung der Steuerzeiten kommen … Es sollten immer alle Komponenten des gesamten Riementriebs gewechselt werden, je nach Konstruktion des Motors also auch die Wasserpumpe."
+  },
+  {
+   "key": "mt-mm-conti",
+   "t": "Zahnriemenwechsel: Ablauf am Beispielmotor (ContiTech)",
+   "v": null,
+   "u": null,
+   "text": "Motorcode identifizieren; Steuermarkierungen; Nockenwellen arretieren; Rollen und Wasserpumpe erneuern; Motor mindestens zweimal von Hand in Laufrichtung durchdrehen, Spannung einstellen und prüfen; Wechsel dokumentieren",
+   "s": "belegt",
+   "q": "mt-mm-conti",
+   "zitat": "Identifizieren Sie das Fahrzeug anhand des Motorcodes. … Wird der Zahnriemen ohne das Arretieren von den Nockenwellen genommen, verdrehen sich die Nockenwellen und die Steuerzeiten sind verstellt. … den Motor von Hand mindestens zweimal in Laufrichtung durchdrehen … da sonst der Riementrieb nach kurzer Betriebszeit Geräusche durch Unterspannung entwickelt … Dokumentieren Sie den Wechsel des Original ContiTech Zahnriemens",
+   "n": "Gilt für den genannten Beispielmotor; Ablauf und Werte nach Herstellervorgabe des Fahrzeugs."
+  },
+  {
+   "key": "mt-mm-kette",
+   "t": "Steuerkette: Eigenschaften und Verschleiß",
+   "v": null,
+   "u": null,
+   "text": "überträgt höhere Kräfte als der Zahnriemen; gilt als wartungsfrei und auf Motorlebensdauer ausgelegt, verschleißt aber; Kettenrasseln kündigt übermäßigen Verschleiß an; gesamtes Steuertriebsystem wechseln; späte Ölwechsel begünstigen Verschleiß",
+   "s": "sekundaer",
+   "q": "mt-mm-qim",
+   "zitat": "Mit dem Kettentrieb können im Vergleich zum Zahnriemen höhere Kräfte übertragen werden. … Zudem gelten Kettentriebe als wartungsfrei und sind auf die Lebensdauer des Motors ausgelegt. … Übermäßiger Verschleiß des Kettentriebs kündigt sich meist schon akustisch durch „Kettenrasseln“ an. … Auch bei Kettentrieben sollte immer das gesamte Steuertriebsystem gewechselt werden. … Auch nicht eingehaltene Ölwechselintervalle begünstigen vorzeitigen Verschleiß. … Werkstätten sollten bei Anzeichen wie „Kettenrasseln“ sofort reagieren und den Kettentrieb erneuern."
+  },
+  {
+   "key": "mt-mm-zr-schmier",
+   "t": "Zahnriemen läuft ohne Schmierung",
+   "v": null,
+   "u": null,
+   "text": "Zahnriemen kommt im Gegensatz zu Steuerkette und Stirnrädern ohne Schmierung aus",
+   "s": "sekundaer",
+   "q": "mt-mm-lex-st",
+   "zitat": "ohne Schmierung auskommt"
+  },
+  {
+   "key": "mt-mm-zkd-umfeld",
+   "t": "Kopfdichtungsschaden meist Folge",
+   "v": null,
+   "u": null,
+   "text": "meist führen Schäden im Umfeld der Zylinderkopfdichtung zu ihrer übermäßigen Belastung",
+   "s": "sekundaer",
+   "q": "mt-mm-lex-zkd",
+   "zitat": "Denn meistens führen Schäden im Umfeld der Zylinderkopfdichtung zu einer übermäßigen Belastung der Dichtung."
+  }
+ ],
+ "themen": [
+  {
+   "id": "mt-motormechanik",
+   "titel": "Motormechanik: Kurbeltrieb, Zylinderkopf, Ventil- und Steuertrieb",
+   "gebiet": "Motor",
+   "bereich": "motor",
+   "quellen": [
+    "mt-mm-mpo",
+    "mt-mm-ksringe",
+    "mt-mm-ksschaden",
+    "mt-mm-mahle",
+    "mt-mm-ina",
+    "mt-mm-kslager",
+    "mt-mm-elring",
+    "mt-mm-dehn",
+    "mt-mm-conti",
+    "mt-mm-hella",
+    "mt-mm-adac",
+    "mt-mm-qim",
+    "mt-mm-lex-st",
+    "mt-mm-lex-kw",
+    "mt-mm-lex-gl",
+    "mt-mm-lex-kolben",
+    "mt-mm-lex-zkd",
+    "mt-mm-europa"
+   ],
+   "funktion": "<p>Anlage 2 der Prüfungsordnung verlangt, Motoren und ihre Einzelbaugruppen „wie z. B. Kolben, Lager, Kurbelwellen, Zylinderkopf mit Ventilen“ zu kennen, zu prüfen und instand zu setzen. Dieses Thema behandelt die Mechanik dahinter. Kompressions- und Druckverlusttest stehen im Thema „Motorgrundlagen und mechanische Motordiagnose“, die Messgeräte im Thema „Mechanisches Messen und Prüfen“, der Ölkreislauf im Thema „Motorschmierung und Motorkühlung“.</p><h3>Kurbeltrieb: aus Hub wird Drehung</h3><p>Der <b>Kolben</b> nimmt den Gasdruck auf und gibt ihn über Kolbenbolzen und <b>Pleuel</b> (Pleuelstange) an die <b>Kurbelwelle</b> weiter. Die <b>Kolbenringe</b> dichten den Brennraum zum Kurbelgehäuse hin ab und streifen Öl von der Zylinderwand ab. Die Kurbelwelle läuft mit ihren Wellenzapfen in den Hauptlagern, die Hubzapfen nehmen die Pleuel auf.</p><p>Haupt- und Pleuellager sind <b>Gleitlager</b> aus zwei Lagerschalen. Motoröl wird über eine Bohrung in das Lager gepresst; im normalen Betrieb gleitet die Welle auf dem Ölfilm, ohne die Schale zu berühren. Die Laufschicht bettet feinen Abrieb ein. Der Spalt für den Ölfilm ist das <b>Lagerspiel</b>.</p><h3>Spiele sind gewollt</h3><p>Bauteile dehnen sich bei Wärme aus und verschleißen. Ein Aluminiumkolben dehnt sich laut Mahle doppelt so stark aus wie ein Zylinder aus Grauguss. Deshalb braucht der Motor festgelegte Spiele – die Sollwerte stehen immer in der Herstellervorgabe:</p><table class='tab'><thead><tr><th>Spiel</th><th>Was es ist</th><th>Wenn es nicht stimmt</th></tr></thead><tbody><tr><td>Stoßspiel</td><td>Spalt zwischen den Enden des eingebauten Kolbenrings; muss auch betriebswarm noch vorhanden sein</td><td>zu klein: die Ringenden werden aufeinander gepresst</td></tr><tr><td>Kolbeneinbauspiel</td><td>Differenz zwischen größtem Kolbendurchmesser und Zylinderdurchmesser bei 20 °C</td><td>zu klein: Spielfresser; zu groß: Kolbenkippen, Geräusch bei kaltem Motor</td></tr><tr><td>Ventilspiel</td><td>Spiel im Ventiltrieb bei geschlossenem Ventil; gleicht Wärmedehnung und Verschleiß aus</td><td>zu klein: Ventil schließt warm nicht sauber und überhitzt; zu groß: Geräusch, weniger Leistung</td></tr><tr><td>Lagerspiel</td><td>Spalt für den Ölfilm im Gleitlager</td><td>zu groß, etwa bei ausgeschlagenen Pleuellagern: der Kolben kann gegen Ventile oder Zylinderkopf schlagen</td></tr></tbody></table><h3>Steuertrieb und Steuerzeiten</h3><p>Beim Viertaktmotor öffnet jedes Ventil während zweier Kurbelwellenumdrehungen einmal. Der <b>Steuertrieb</b> (Zahnriemen, Steuerkette oder Zahnräder) treibt die Nockenwelle deshalb im Verhältnis 2:1 an. Die <b>Steuerzeiten</b> – wann ein Ventil öffnet und schließt – werden in Grad Kurbelwinkel (°KW) vor oder nach OT bzw. UT angegeben. Öffnet das Einlassventil vor OT, während das Auslassventil erst nach OT schließt, sind kurz beide offen: die <b>Ventilüberschneidung</b>.</p><h3>Kurz gemerkt</h3><ul><li>Kolben, Pleuel und Kurbelwelle machen aus Gasdruck eine Drehung; die Ringe dichten ab.</li><li>Im Gleitlager trägt der Ölfilm die Welle, nicht die Lagerschale.</li><li>Stoß-, Einbau-, Ventil- und Lagerspiel sind gewollt; Sollwerte nach Herstellervorgabe.</li><li>Nockenwelle zu Kurbelwelle 1 : 2, Steuerzeiten in °KW.</li></ul>",
+   "aufbau": "<h3>Ventilspielausgleich</h3><table class='tab'><thead><tr><th>Bauart</th><th>Einstellung</th><th>Worauf achten</th></tr></thead><tbody><tr><td>mechanisch (Einstellschraube, Einstellscheibe)</td><td>bei der Montage von Hand einstellen und in regelmäßigen Abständen nachstellen</td><td>Wert und Intervall nach Herstellervorgabe (Messen siehe Thema „Mechanisches Messen und Prüfen“)</td></tr><tr><td>hydraulisch (Hydrostößel, Abstützelement)</td><td>stellt sich selbsttätig ein</td><td>nach dem Einbau Absenkphase abwarten, laut Schaeffler meist 2 bis 10 Minuten, Nockenwelle so lange nicht drehen; Hydrotassenstößel und Nockenwelle nur gemeinsam erneuern</td></tr></tbody></table><h3>Zahnriemen oder Steuerkette</h3><table class='tab'><thead><tr><th></th><th>Zahnriemen</th><th>Steuerkette</th></tr></thead><tbody><tr><td>Prinzip</td><td>formschlüssig über Zähne, ohne Schmierung</td><td>überträgt höhere Kräfte, braucht Schmierung</td></tr><tr><td>Wartung</td><td>Wechsel nach Herstellervorgabe nach Kilometern oder Zeit – was früher eintritt</td><td>gilt als wartungsfrei, verschleißt aber; Ölwechselintervalle einhalten</td></tr><tr><td>Erneuern</td><td>alle Teile des Riementriebs: Spann-, Umlenk-, Führungsrollen, je nach Motor die Wasserpumpe</td><td>das gesamte Steuertriebsystem</td></tr></tbody></table><p>Bei einem <b>Freiläufer</b> haben die Ventile auch bei verstellten Steuerzeiten genug Abstand zum Kolben. Laut ADAC sind Freiläufer heute fast verschwunden – ein Riemenriss endet häufig in einem Motorschaden.</p><h3>Anziehen nach Vorschrift</h3><p>Zylinderkopf- und Lagerschrauben werden oft im <b>Drehwinkelverfahren</b> angezogen: erst ein Drehmoment, dann ein festgelegter Winkel. <b>Dehnschrauben</b> haben einen taillierten (dünneren) Schaft; ihre große Längung hält die Vorspannung auch bei Setzverlusten. Mit Drehmoment und Winkel angezogene Schrauben sind bleibend gelängt und werden erneuert. Reihenfolge, Stufen, Winkel, Setzzeiten und ein eventuelles Nachziehen nach Warmlauf sind je Motor verschieden, also immer nach Herstellervorgabe. Gewindelöcher vorher von Schmutz, Öl und Kühlmittel reinigen. Auch die Zentralschraube eines Nockenwellenverstellers wird laut Schaeffler plastisch verformt und mit dem Versteller erneuert.</p><h3>Kolben und Lager montieren (MS Motorservice)</h3><ul><li>Kolbenringe nur mit der Kolbenringzange und nur so weit spreizen, bis der Ring über den Kolben geht. Reihenfolge: Ölabstreifring, zweiter, dann erster Verdichtungsring; „Top“ zum Brennraum; Ringstöße um etwa 120° versetzt.</li><li>Kolben geölt mit Spannband einsetzen; ein Hammerstiel darf nur mit seinem Eigengewicht wirken.</li><li>Lagerdeckel an ihre Stelle, Schalen mit der Ölkanne ölen, Ölbohrungen fluchtend, Schrauben nach Vorschrift mit dem Drehmomentschlüssel; Lagerschalen nicht nacharbeiten.</li><li>Vor dem ersten Start das Ölsystem von Hand füllen.</li></ul><h3>Kurz gemerkt</h3><ul><li>Hydroelemente: Absenkphase abwarten, erst dann Nockenwelle drehen.</li><li>Zahnriemen nach Zeit oder Kilometern, immer mit Rollen; Kette als System erneuern.</li><li>Drehwinkel-Schrauben sind gelängt: neue Schrauben, Vorschrift des Herstellers.</li><li>Ringe mit Zange, Lagerdeckel nie vertauschen, Öl vor dem Erststart.</li></ul>",
+   "fehler": "<p><b>Strategie:</b> Ein mechanischer Schaden ist meist Folge, nicht Ursache – auch eine durchgebrannte Kopfdichtung ist laut Teileherstellern meist Folge von Schäden im Umfeld. Wer nur das kaputte Teil tauscht, repariert zweimal. Ablauf: Beanstandung und Vorgeschichte aufnehmen, mit Kompressions- und Druckverlusttest eingrenzen, zerlegen, Schadensbild lesen, Ursache bestimmen, messen und mit Herstellerwerten vergleichen, dann Instandsetzung planen. Bei hartem Laufgeräusch den Motor sofort abstellen.</p><dl><dt>Ticken aus dem Zylinderkopf nach Montage oder Kaltstart (Hydroelemente)</dt><dd>Luft im Element. Schaeffler: mindestens 4 min bei etwa 2500 1/min (oder wechselnd 2000 bis 3000 1/min), dann etwa 30 s Leerlauf; wiederholen. Nach dem fünften Durchgang noch hörbar: Teile ersetzen, weiter prüfen.</dd><dt>Auslassventil durchgebrannt</dt><dd>Ventil dichtete nicht: falsch eingestelltes, meist zu kleines Ventilspiel oder schlecht nachgearbeiteter Sitz. Alte Ventilkeile behindern die Ventildrehung – grundsätzlich neue Keile.</dd><dt>Ventilabdrücke am Kolbenboden</dt><dd>Kollision: Steuerzeiten verstellt (Montagefehler, zu schlaffe Spannrolle, Kettenspanner), Überdrehzahl, zu großes Lagerspiel oder Ventilrückstand nach dem Schleifen des Kopfes nicht nachgearbeitet.</dd><dt>Zahnriemen: Risse am Rücken, Kanten, Riss</dt><dd>Risse am Rücken: zu stark gespannt, Führungsrolle schwergängig, überaltert. Abgenützte Kanten: Riemen fluchtet nicht. Gerissen: zu hohe Spannung, Fremdkörper, bei der Montage geknickt, Überalterung.</dd><dt>Kettenrasseln</dt><dd>Übermäßiger Verschleiß des Kettentriebs: gesamtes System erneuern, Ölwechselintervalle prüfen.</dd><dt>Lagerschalen</dt><dd>Riefen: Fremdkörper im Öl. Verschleiß an der Trennfuge: Deckel versetzt, vertauscht oder verdreht. Außenkanten abgenützt: zu großer Radius am Zapfen. Alle Lager gefressen: genereller Ölmangel; ein Lager: Schale verkehrt (Ölbohrung zu) oder Bohrung verstopft.</dd><dt>Pleuel verbogen</dt><dd>Flüssigkeitsschlag: Wasser oder Kraftstoff im Brennraum lässt sich nicht verdichten.</dd><dt>Klopfgeräusch nur bei kaltem Motor nach einer Instandsetzung</dt><dd>Möglich ist ein zu großes Einbauspiel (Kolbenkippen); es verursacht laut Kolbenschmidt weder Fresser noch erhöhten Ölverbrauch. Am gelaufenen Kolben lässt sich das Einbauspiel nicht nachrechnen, weil er sich in den ersten Betriebsstunden bleibend verformt.</dd><dt>Neue Ringe dichten nicht, Glanzstellen an einzelnen Stellen der Laufbahn</dt><dd>Zylinderverzug, oft durch falsch angezogene Zylinderkopfschrauben. Kolbenringe dichten nur geringe Ovalität sicher ab.</dd><dt>Ölverbrauch kurz nach Ringwechsel</dt><dd>Nur Ringe getauscht, Gleitpartner verschlissen. Laut MS Motorservice ist der Kolben verschlissen, wenn das Ringhöhenspiel über 0,12 mm liegt. Honbürste ist keine Instandsetzung.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Erst die Ursache, dann das Teil.</li><li>Ticken nach Montage: Hydroelemente entlüften, nicht sofort tauschen.</li><li>Schadensbild am Lager verrät Montagefehler, Schmutz oder Ölmangel.</li><li>Neue Ringe in verschlissenen Nuten oder Zylindern dichten nicht.</li></ul>",
+   "faelle": [
+    {
+     "id": "mt-mm-01",
+     "titel": "Halbe Drehzahl an der Nockenwelle",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt: „Warum dreht sich die Nockenwelle nur halb so schnell wie die Kurbelwelle?“ Welche Erklärung ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein Arbeitsspiel dauert zwei Umdrehungen, jedes Ventil öffnet dabei einmal"
+      },
+      {
+       "id": "b",
+       "text": "Die Nockenwelle soll weniger verschleißen, darum wird sie bewusst langsamer angetrieben",
+       "warum": "Das Verhältnis folgt aus dem Viertaktablauf, nicht aus dem Verschleiß; es gilt für Riemen, Kette und Zahnräder gleich."
+      },
+      {
+       "id": "c",
+       "text": "Jedes Ventil muss bei jeder Kurbelwellenumdrehung einmal öffnen und wieder schließen",
+       "warum": "Dann bräuchte die Nockenwelle die volle Kurbelwellendrehzahl; beim Viertakter öffnet jedes Ventil nur jede zweite Umdrehung."
+      },
+      {
+       "id": "d",
+       "text": "Bei gleicher Drehzahl würde der Zahnriemen zu stark gedehnt und überspringen",
+       "warum": "Die Übersetzung ist durch den Arbeitsablauf vorgegeben; auch Ketten- und Zahnradtriebe übersetzen 2:1."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Beim Viertaktmotor öffnen die Ventile bei zwei Kurbelwellenumdrehungen je einmal (Rechenbuch Kraftfahrzeugtechnik). Der Steuertrieb überträgt die Drehung der Kurbelwelle deshalb im Verhältnis 2:1 auf die Nockenwelle – egal ob mit Zahnriemen, Kette oder Zahnrädern."
+    },
+    {
+     "id": "mt-mm-02",
+     "titel": "Was die Kurbelwelle trägt",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Die Kurbelwelle läuft in Gleitlagern aus je zwei Lagerschalen. Was trägt die Welle im normalen Motorbetrieb?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein Ölfilm zwischen Zapfen und Lagerschale, ohne Metallkontakt"
+      },
+      {
+       "id": "b",
+       "text": "Kugeln oder Rollen zwischen Zapfen und Lagerschale, wie im Radlager",
+       "warum": "Haupt- und Pleuellager sind Gleitlager; Wälzkörper gibt es dort nicht."
+      },
+      {
+       "id": "c",
+       "text": "Die Lagerschale direkt; ihre weiche Schicht nutzt sich gewollt ab",
+       "warum": "Die Laufschicht bettet Abrieb ein, getragen wird die Welle aber vom Ölfilm; Metallkontakt bedeutet Verschleiß bis zum Fressen."
+      },
+      {
+       "id": "d",
+       "text": "Fett, das beim Zusammenbau einmalig in die Lager gefüllt wird",
+       "warum": "Das Lager wird laufend mit Motoröl über eine Bohrung versorgt; beim Einbau ölt man die Schalen nur vor."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Über eine Bohrung wird Motoröl in das Gleitlager gepresst. Im normalen Motorbetrieb gleitet die Welle über den Ölfilm, ohne die Lagerschale zu berühren. Reißt der Ölfilm, etwa bei Ölmangel, kommt es zu Metallkontakt und im Extremfall zum Fressen des Lagers."
+    },
+    {
+     "id": "mt-mm-03",
+     "titel": "Kolbenringe auf den Kolben bringen",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Du sollst neue Kolbenringe auf einen gereinigten Kolben montieren. Welches Vorgehen ist fachgerecht?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Mit der Kolbenringzange, nur so weit gespreizt, wie es nötig ist"
+      },
+      {
+       "id": "b",
+       "text": "Von Hand aufziehen, weil man dabei am besten spürt, wie weit sich der Ring dehnt",
+       "warum": "Laut MS Motorservice nie von Hand (Ausnahme Stahl-Lamellenölringe): Bruch-, Verbiege- und Verletzungsgefahr."
+      },
+      {
+       "id": "c",
+       "text": "Mit einem Schraubendreher Ring für Ring über die Kante des Kolbens hebeln",
+       "warum": "Schraubendreher und Drahtschlaufen beschädigen laut MS Motorservice Ring und Kolben."
+      },
+      {
+       "id": "d",
+       "text": "Den Ring vorher weit aufbiegen, damit er später stärker an der Wand anliegt",
+       "warum": "Aufbiegen verbiegt den Ring am Ringrücken; die Spannung steigt nicht, die Abdichtung wird schlechter."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "MS Motorservice: Ein Kolbenring darf nur so weit aufgespreizt werden, bis sein Innendurchmesser über den Kolben gestreift werden kann; dafür ist die Kolbenringzange zu benutzen. Weiteres Spreizen verbiegt den Ring, er dichtet dann nicht mehr. Reihenfolge: zuerst Ölabstreifring, dann zweiter und erster Verdichtungsring, „Top“ zum Brennraum."
+    },
+    {
+     "id": "mt-mm-04",
+     "titel": "Drehzahl der Nockenwelle",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Ein Viertaktmotor läuft mit einer Kurbelwellendrehzahl von 3000 1/min. Mit welcher Drehzahl dreht sich die Nockenwelle? Gib das Ergebnis als ganze Zahl in 1/min an.",
+     "einheit": "1/min",
+     "wert": 1500,
+     "fehlbilder": [
+      {
+       "wert": 6000,
+       "warum": "Verdoppelt statt halbiert: Die Nockenwelle dreht langsamer als die Kurbelwelle, nicht schneller."
+      },
+      {
+       "wert": 3000,
+       "warum": "Die Übersetzung 2:1 des Steuertriebs wurde vergessen."
+      }
+     ],
+     "erklaerung": "Der Steuertrieb übersetzt 2:1. n Nockenwelle = n Kurbelwelle : 2 = 3000 1/min : 2 = 1500 1/min."
+    },
+    {
+     "id": "mt-mm-05",
+     "titel": "Öffnungswinkel aus dem Steuerdiagramm",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Laut Steuerdiagramm öffnet das Einlassventil 12° vor OT und schließt 48° nach UT. Wie groß ist der Öffnungswinkel des Einlassventils in Grad Kurbelwinkel? Gib eine ganze Zahl an.",
+     "einheit": "°KW",
+     "wert": 240,
+     "fehlbilder": [
+      {
+       "wert": 60,
+       "warum": "Nur Voröffnung und Nachschließen addiert; die 180° zwischen OT und UT fehlen."
+      },
+      {
+       "wert": 216,
+       "warum": "Die Voröffnung vor OT wurde abgezogen statt addiert; sie verlängert die Öffnungszeit."
+      }
+     ],
+     "erklaerung": "αE = αEö + 180° + αEs = 12° + 180° + 48° = 240° KW. Zwischen OT und UT liegen 180° Kurbelwinkel; das Ventil öffnet schon davor und schließt erst danach."
+    },
+    {
+     "id": "mt-mm-06",
+     "titel": "Beide Ventile kurz offen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Das Einlassventil öffnet 12° vor OT, das Auslassventil schließt 18° nach OT. Wie groß ist die Ventilüberschneidung in Grad Kurbelwinkel? Gib eine ganze Zahl an.",
+     "einheit": "°KW",
+     "wert": 30,
+     "fehlbilder": [
+      {
+       "wert": 6,
+       "warum": "Die Differenz gebildet; beide Winkel liegen aber auf verschiedenen Seiten von OT und werden addiert."
+      },
+      {
+       "wert": 210,
+       "warum": "180° addiert; die gehören zur Berechnung des Öffnungswinkels, nicht zur Überschneidung."
+      }
+     ],
+     "erklaerung": "αü = αEö + αAs = 12° + 18° = 30° KW. Während dieser 30° um den OT sind Einlass- und Auslassventil gleichzeitig offen."
+    },
+    {
+     "id": "mt-mm-07",
+     "titel": "Endmaß für die Zylinderbohrung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Motor erhält Übermaßkolben. Auf dem Kolben sind der Kolbendurchmesser 81,47 mm und das Einbauspiel 0,03 mm angegeben. Auf welchen Durchmesser in mm muss die Zylinderbohrung fertig bearbeitet werden? Gib zwei Nachkommastellen an.",
+     "einheit": "mm",
+     "wert": 81.5,
+     "toleranz": 0.0001,
+     "fehlbilder": [
+      {
+       "wert": 81.44,
+       "warum": "Das Einbauspiel abgezogen: Die Bohrung muss größer sein als der Kolben, sonst droht ein Spielfresser."
+      },
+      {
+       "wert": 81.53,
+       "warum": "Das Einbauspiel doppelt gerechnet, als gälte es je Seite; es ist aber schon die Differenz der Durchmesser."
+      }
+     ],
+     "erklaerung": "Laut Mahle ergibt sich das Zylindermaß aus den auf dem Kolben angegebenen Werten: Kolbendurchmesser plus Einbauspiel = 81,47 mm + 0,03 mm = 81,50 mm. Das Einbauspiel ist die Differenz zwischen größtem Kolbendurchmesser und Zylinderdurchmesser bei 20 °C. Ist die Bohrung zu klein, entstehen Spielfresser."
+    },
+    {
+     "id": "mt-mm-08",
+     "titel": "Ticken nach dem Zylinderkopfeinbau",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Einbau eines instandgesetzten Zylinderkopfs mit neuen Hydrostößeln tickt es beim ersten Start deutlich aus dem Ventiltrieb. Ölstand und Öldruck sind in Ordnung. Wie gehst du nach der Empfehlung von Schaeffler vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "4 min bei etwa 2500 1/min, dann 30 s Leerlauf, ggf. wiederholen"
+      },
+      {
+       "id": "b",
+       "text": "Sofort abstellen und die neuen Hydrostößel als defekt reklamieren",
+       "warum": "Ticken nach der Montage ist typisch für Luft im Element; Teile erst tauschen, wenn mehrere Entlüftungsdurchgänge nichts bringen."
+      },
+      {
+       "id": "c",
+       "text": "Ventilspiel mit der Fühlerlehre messen und mit Scheiben einstellen",
+       "warum": "Hydraulische Elemente stellen das Spiel selbst ein; Einstellen mit Scheiben gilt nur für mechanischen Ausgleich."
+      },
+      {
+       "id": "d",
+       "text": "Dickeres Motoröl einfüllen, damit die Elemente schneller dicht werden",
+       "warum": "Das Öl wird nach Herstellervorgabe gewählt; das Geräusch verschwindet durch Entlüften, nicht durch anderes Öl."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Schaeffler nennt Ventiltriebgeräusche bei Mehrfachstarts, Kaltstart und Erstmontage. Empfehlung: Motor mindestens 4 Minuten bei konstant etwa 2500 1/min (oder wechselnd 2000 bis 3000 1/min) laufen lassen, dann etwa 30 Sekunden Leerlauf. Ist noch etwas zu hören, wiederholen; erst wenn das Geräusch nach dem fünften Durchgang bleibt, Teile ersetzen und weiter prüfen."
+    },
+    {
+     "id": "mt-mm-09",
+     "titel": "Ventilteller mit Keil",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Älterer Motor mit mechanischem Ventilspielausgleich. Beim Druckverlusttest an Zylinder 2 strömt die Luft am Abgaskrümmer aus. Nach dem Zerlegen fehlt am Auslassventil ein keilförmiges Stück des Ventiltellers. Das Ventilspiel wurde laut Serviceheft lange nicht geprüft. Welche Ursache liegt am nächsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zu kleines Ventilspiel: Ventil schloss warm nicht ganz"
+      },
+      {
+       "id": "b",
+       "text": "Zu großes Ventilspiel: Ventil öffnete zu weit und traf den Kolben",
+       "warum": "Zu großes Spiel lässt das Ventil später öffnen und früher schließen und macht Geräusch; Abschmelzen spricht für Überhitzung."
+      },
+      {
+       "id": "c",
+       "text": "Gebrochener Kolbenring: Heißgas strömte am Kolben vorbei zum Ventil",
+       "warum": "Ein Ringschaden zeigt sich beim Druckverlusttest am Öleinfüllstutzen, nicht am Abgaskrümmer."
+      },
+      {
+       "id": "d",
+       "text": "Undichte Kopfdichtung: das Kühlmittel kühlte das Ventil nicht mehr",
+       "warum": "Eine undichte Kopfdichtung zeigt beim Druckverlusttest Blasen im Kühlmittel; hier tritt die Luft am Abgaskrümmer aus."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Schaeffler: Bei zu kleinem Ventilspiel ist die Schließzeit kürzer, die Wärme kann nicht vom Ventilteller in den Sitz abfließen, und das Ventil schließt warm nicht richtig; ständig austretendes heißes Gas überhitzt Ventil und Sitz. Mahle nennt beim durchgebrannten Ventilteller unter anderem falsch eingestelltes Ventilspiel. Reparatur: Ventil und Sitz instand setzen, grundsätzlich neue Ventilkeile, Ventilspiel nach Herstellervorgabe einstellen."
+    },
+    {
+     "id": "mt-mm-10",
+     "titel": "Querrisse am Riemenrücken",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei der Sichtprüfung zeigt ein Zahnriemen viele feine Querrisse auf dem Riemenrücken. Die Zähne sind unbeschädigt, die Kanten sauber. Welche Ursachen nennt die Schadenstabelle von Hella dafür?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zu stark gespannt, Führungsrolle schwergängig oder überaltert"
+      },
+      {
+       "id": "b",
+       "text": "Riemen läuft gegen eine Riemenscheibe oder fluchtet nicht richtig",
+       "warum": "Das verschleißt laut Hella die Riemenkanten; die Kanten sind hier aber sauber."
+      },
+      {
+       "id": "c",
+       "text": "Riemen zu lose gespannt, dadurch sind die Zähne übergesprungen",
+       "warum": "Zu lose führt laut Hella zu beschädigten Zähnen und Flattern; die Zähne sind hier unbeschädigt."
+      },
+      {
+       "id": "d",
+       "text": "Defekter Torsionsschwingungsdämpfer erzeugt Lastwechsel am Riemen",
+       "warum": "Ihn nennt Hella als Ursache für Lastwechselgeräusche, nicht für Risse auf dem Riemenrücken."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Hella ordnet Risse auf dem Riemenrücken drei Ursachen zu: Zahnriemen zu stark gespannt, Führungsrolle schwergängig, Riemen überaltert. Der Riemen ist zu ersetzen, und zwar mit allen Komponenten des Riementriebs; die Spannung wird nach Herstellervorgabe eingestellt und der Wechsel dokumentiert."
+    },
+    {
+     "id": "mt-mm-11",
+     "titel": "Verschleißbild an zwei Lagerschalen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kurz nach einer Motorinstandsetzung zeigen zwei Hauptlagerschalen starke Verschleißspuren nur im Bereich der Trennfuge; die übrigen Lager sind unauffällig. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Lagerdeckel vertauscht, versetzt, verdreht"
+      },
+      {
+       "id": "b",
+       "text": "Fremdkörper im Öl durch fehlende Sauberkeit",
+       "warum": "Fremdkörper erzeugen laut Mahle Riefen in Umfangsrichtung, nicht Verschleiß gezielt an der Trennfuge."
+      },
+      {
+       "id": "c",
+       "text": "Allgemeiner Ölmangel durch zu wenig Motoröl",
+       "warum": "Ölmangel trifft alle Lager; hier sind nur zwei betroffen, und zwar an der Trennfuge."
+      },
+      {
+       "id": "d",
+       "text": "Zu großer Eckenradius an den Lagerzapfen",
+       "warum": "Ein zu großer Radius nutzt laut Mahle die Außenkanten der Schalen ab, nicht die Trennfuge."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Mahle führt starken Verschleiß an der Trennfuge auf Montagefehler zurück: Der Lagerdeckel ist versetzt (zum Beispiel unpassendes Werkzeug, falsche Passhülsen, falsches Anzugsmoment, überdehnte Schrauben) oder vertauscht bzw. verdreht. Abhilfe: passendes Werkzeug, Anzugsvorschrift, Zuordnung von Lagerdeckel zu Zylinder beachten, Lagergasse prüfen."
+    },
+    {
+     "id": "mt-mm-12",
+     "titel": "Alle Lager angelaufen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Motor mit Lagerschaden wird zerlegt: Alle Haupt- und Pleuellagerschalen zeigen hochglänzende Stellen, einige sind bläulich bis schwarz verfärbt. Der Kunde will „nur neue Lagerschalen“. Was prüfst du, bevor neue Lager eingebaut werden?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Ölversorgung: Pumpe, Druckbegrenzer, Leitungen, Ölstand"
+      },
+      {
+       "id": "b",
+       "text": "Nur die Einbaulage, eine verkehrte Schale erklärt den Schaden ganz",
+       "warum": "Eine verkehrte Schale verschließt die Ölbohrung eines Lagers; sind alle Lager beschädigt, liegt laut Mahle genereller Ölmangel vor."
+      },
+      {
+       "id": "c",
+       "text": "Nichts weiter, Lagerschalen sind nach langer Laufzeit eben fällig",
+       "warum": "Gleitlager sind auf die Lebensdauer des Motors ausgelegt; ohne Ursachenbehebung wiederholt sich der Schaden."
+      },
+      {
+       "id": "d",
+       "text": "Nur die Kurbelwelle, weil Fresser stets von ihrer Härte ausgehen",
+       "warum": "Das Schadensbild an allen Lagern beschreibt Mahle als Fresser durch ungenügende Schmierung."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Mahle: Fresser beginnen mit hochglänzenden Stellen, bei anhaltender Mangelschmierung laufen die Lager bläulich an und verfärben sich schwarz. Haben alle Gleitlager gefressen, muss ein genereller Ölmangel vorliegen, etwa durch defekte oder undichte Ölpumpe, Defekt am Druckbegrenzerventil, Leck im Ölleitungssystem, zu niedrigen Ölstand oder starke Schräglage. Ohne Behebung dieser Ursache wiederholt sich der Schaden (Ölsystem siehe Thema „Motorschmierung und Motorkühlung“)."
+    },
+    {
+     "id": "mt-mm-13",
+     "titel": "Ablauf beim Zahnriemenwechsel",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Hauptschritte eines Zahnriemenwechsels in die richtige Reihenfolge (Ablauf nach dem Einbautipp von ContiTech für einen Beispielmotor; die Vorgabe des Fahrzeugherstellers geht vor).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Fahrzeug über den Motorcode identifizieren, Batterie abklemmen"
+      },
+      {
+       "id": "s2",
+       "text": "Kurbelwelle auf die Steuermarkierung drehen, Markierungen der Nockenwellenräder prüfen"
+      },
+      {
+       "id": "s3",
+       "text": "Nockenwellen mit dem Blockierwerkzeug arretieren"
+      },
+      {
+       "id": "s4",
+       "text": "Spannrolle lösen, alten Riemen, Rollen und Wasserpumpe ausbauen"
+      },
+      {
+       "id": "s5",
+       "text": "Neue Rollen und Wasserpumpe einbauen, Riemen auflegen, Spannrolle vorspannen"
+      },
+      {
+       "id": "s6",
+       "text": "Blockierwerkzeug entfernen, Motor mindestens zweimal von Hand durchdrehen, Spannung einstellen und prüfen"
+      },
+      {
+       "id": "s7",
+       "text": "Wechsel mit Aufkleber dokumentieren, Probelauf oder Probefahrt"
+      }
+     ],
+     "erklaerung": "Erst muss klar sein, welcher Motor und welche Vorschrift gilt. Steuermarkierungen und Arretierung kommen vor dem Abnehmen des Riemens: Ohne Arretieren verdrehen sich die Nockenwellen und die Steuerzeiten sind verstellt. Nach dem Auflegen wird der Motor mindestens zweimal von Hand in Laufrichtung durchgedreht und die Spannung kontrolliert, sonst drohen Geräusche durch Unterspannung. Zum Schluss Dokumentation und Probelauf."
+    },
+    {
+     "id": "mt-mm-14",
+     "titel": "Neue Ringe, alte Kolben?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Motor mit erhöhtem Ölverbrauch, Kolben ausgebaut. Rechenbeispiel: Zwischen einem neuen Kolbenring und der gereinigten oberen Ringnut lässt sich eine Fühlerlehre von 0,14 mm einschieben. Ein Kollege schlägt vor: neue Ringe auf die alten Kolben, die Zylinder kurz mit der Honbürste durchziehen, fertig. Wie beurteilst du den Vorschlag?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Abzulehnen: Nut verschlissen, Kolben ersetzen; die Honbürste richtet keinen Zylinder"
+      },
+      {
+       "id": "b",
+       "text": "In Ordnung: Neue Ringe gleichen den Nutverschleiß aus, die Honbürste raut die Laufbahn auf",
+       "warum": "Laut MS Motorservice ist der Kolben über 0,12 mm Ringhöhenspiel verschlissen; neue Ringe in verschlissenen Nuten dichten nicht."
+      },
+      {
+       "id": "c",
+       "text": "In Ordnung, wenn die neuen Ringe beim Aufziehen etwas aufgebogen werden",
+       "warum": "Aufbiegen erhöht die Ringspannung nicht, es verbiegt den Ring am Rücken und verschlechtert die Abdichtung."
+      },
+      {
+       "id": "d",
+       "text": "Nur der Zylinder ist fraglich; Kolben mit 0,14 mm Höhenspiel sind weiter verwendbar",
+       "warum": "Gerade die Nut ist das Problem: Über 0,12 mm gilt der Kolben laut MS Motorservice als verschlissen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Bei gelaufenen Kolben entscheidet das Ringhöhenspiel über die Wiederverwendung; MS Motorservice nennt über 0,12 mm „Kolben ist verschlissen und muss ersetzt werden“ (Richtwert des Zulieferers, Motorherstellervorgaben gehen vor). Zu viel Höhenspiel führt zu Ölpumpen und Ringflattern. Honbürsten folgen jeder Unrundheit und sind laut MS Motorservice keine Instandsetzung; die Zylinder müssen gemessen und bei Bedarf bearbeitet werden. Sind Ringe verschlissen, sind es meist auch ihre Gleitpartner."
+    },
+    {
+     "id": "mt-mm-15",
+     "titel": "Der nachgemessene Kolben",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Drei Monate nach einer Motorinstandsetzung durch deinen Betrieb beklagt ein Kunde Geräusche. Ein Bekannter hat einen ausgebauten Kolben vermessen, den Schaft „zu klein“ gefunden und daraus ein zu großes Einbauspiel nachgerechnet: „Ihr habt schlecht gearbeitet.“ Wie argumentierst du fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nicht nachrechenbar: Der gelaufene Kolben hat sich bleibend verformt"
+      },
+      {
+       "id": "b",
+       "text": "Er hat recht: Ein zu großes Einbauspiel führt immer zu Kolbenfressern im Betrieb",
+       "warum": "Ein zu großes Einbauspiel führt laut Kolbenschmidt zu Kolbenkippen und Geräusch bei kaltem Motor, nicht zu Fressern."
+      },
+      {
+       "id": "c",
+       "text": "Einbauspiel und Laufspiel sind dasselbe und lassen sich jederzeit nachmessen",
+       "warum": "Das Laufspiel stellt sich erst nach der Wärmedehnung ein und kann nicht gemessen werden; es ist nicht das Einbauspiel."
+      },
+      {
+       "id": "d",
+       "text": "Er hat kalt gemessen; betriebswarm gemessen wäre das Spiel genau richtig",
+       "warum": "Nicht die Temperatur ist der Punkt: Der gelaufene Kolben hat sich bleibend verformt und erlaubt keinen Schluss auf das Neumaß."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Kolbenschmidt: Der neue Kolben verformt sich in den ersten Betriebsstunden bleibend (Einfall). Einbauspiele werden in Schadensfällen oft fälschlich nachgerechnet; das ist nicht möglich, weil der gelaufene Kolben nicht mehr Form und Maß des Neuteils hat. Die Qualität der Instandsetzung lässt sich so nicht beurteilen. Das Geräusch ist deshalb systematisch zu diagnostizieren, statt aus einem falschen Messansatz Schuld abzuleiten."
+    },
+    {
+     "id": "mt-mm-16",
+     "titel": "Zylinderkopf nach Kopfdichtungsschaden",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Mitarbeiter montiert nach einem Kopfdichtungsschaden den Zylinderkopf. Die alten Zylinderkopfschrauben (laut Unterlage Drehmoment plus Drehwinkel) will er wiederverwenden, weil sie „wie neu aussehen“. In den Gewindelöchern im Block steht noch Kühlmittel. Er zieht die Schrauben in beliebiger Reihenfolge in einem Zug auf ein geschätztes Endmoment an. Was ist zu beanstanden?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Alle drei Punkte: neue Schrauben, Gewinde reinigen, Stufen und Reihenfolge nach Vorgabe"
+      },
+      {
+       "id": "b",
+       "text": "Nur das Kühlmittel; unbeschädigte Schrauben dürfen bei Kopfschrauben wieder verwendet werden",
+       "warum": "Mit Drehmoment und Winkel angezogene Schrauben sind bleibend gelängt und dürfen laut MS Motorservice nicht wiederverwendet werden."
+      },
+      {
+       "id": "c",
+       "text": "Nur die Reihenfolge; Kühlmittel verdunstet beim Warmlauf ohnehin aus den Gewinden",
+       "warum": "Gewindelöcher müssen vor der Montage von Schmutz, Öl und Kühlmittel gereinigt werden, und die Schrauben sind zu erneuern."
+      },
+      {
+       "id": "d",
+       "text": "Nichts, wenn er die Schrauben später nach einer Probefahrt noch einmal nachzieht",
+       "warum": "Ob und wie nachgezogen wird, legt die Anziehvorschrift des Herstellers fest; Nachziehen ersetzt weder neue Schrauben noch saubere Gewinde."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Mit Drehmoment und Drehwinkel angezogene Schrauben längen sich bleibend und sind nicht wiederverwendbar (MS Motorservice). Gewindelöcher sind vorher von Schmutz, Öl und Kühlmittel zu reinigen (MS Motorservice). Für Dehnschrauben geben die Motorenhersteller Reihenfolge, Drehmoment und Drehwinkel vor (Mahle); falscher Anzug verursacht Zylinderverzug, den Kolbenringe nicht abdichten. Zusätzlich gehört die Ursache des Kopfdichtungsschadens geklärt, denn er ist meist Folge eines anderen Schadens."
+    },
+    {
+     "id": "mt-mm-17",
+     "titel": "Anruf nach dem Riemenriss",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde wird abgeschleppt: Zahnriemen während der Fahrt gerissen, das Wechselintervall laut Serviceheft deutlich überzogen. Er fragt am Telefon: „Neuer Riemen drauf, und dann läuft er wieder, oder?“ Welche Antwort ist fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Erst prüfen: Ventile und Kolben können zusammengestoßen sein"
+      },
+      {
+       "id": "b",
+       "text": "Ja, ein Riemenriss beschädigt nur den Riemen selbst, der Motor bleibt heil",
+       "warum": "Reißt der Riemen, kommen die Steuerzeiten durcheinander; Ventile können mit den Kolben kollidieren."
+      },
+      {
+       "id": "c",
+       "text": "Wir montieren einen neuen Riemen und starten zur Probe, dann sehen wir es",
+       "warum": "Gebrochene Ventile können laut ADAC noch viel größeren Schaden anrichten; erst prüfen, dann Kostenvoranschlag."
+      },
+      {
+       "id": "d",
+       "text": "Nein, nach einem Riemenriss braucht es in jedem Fall einen neuen Motor",
+       "warum": "Bei einem Freiläufer haben die Ventile genug Abstand zum Kolben; das Schadensausmaß muss erst festgestellt werden."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut ADAC kommen bei einem Riemenriss die Steuerzeiten durcheinander, Ventile können mit den Kolben kollidieren; Folgen sind Abdrücke im Kolben oder gebrochene Ventile. Freiläufer, bei denen nichts passiert, sind heute fast verschwunden. Seriös ist deshalb: Schaden feststellen, den Kunden über das Ergebnis und die Kosten informieren, erst dann reparieren. Das überzogene Intervall gehört in die Dokumentation."
+    },
+    {
+     "id": "mt-mm-18",
+     "titel": "Rasseln beim Kaltstart",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde meldet kurzes Rasseln beim Kaltstart. Du stellst Verschleiß am Kettentrieb fest. Er möchte sparen und nur den Kettenspanner tauschen lassen; die Ölwechsel hat er laut Serviceheft oft verspätet machen lassen. Was empfiehlst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ganzen Kettentrieb erneuern, künftig Ölwechsel nach Vorgabe; Teile sind ein System"
+      },
+      {
+       "id": "b",
+       "text": "Nur den Spanner tauschen, weil die Kette selbst als wartungsfrei gilt und nicht verschleißt",
+       "warum": "Ketten sind auf Motorlebensdauer ausgelegt, verschleißen aber trotzdem; Rasseln kündigt übermäßigen Verschleiß an."
+      },
+      {
+       "id": "c",
+       "text": "Nichts tun, denn Rasseln beim Kaltstart ist bei Ketten normal und harmlos",
+       "warum": "Rasseln gilt als Zeichen übermäßigen Verschleißes; Werkstätten sollen sofort reagieren und den Kettentrieb erneuern."
+      },
+      {
+       "id": "d",
+       "text": "Nur das Öl wechseln; frisches Öl beseitigt den Kettenverschleiß wieder",
+       "warum": "Späte Ölwechsel begünstigen den Verschleiß, frisches Öl macht ihn aber nicht rückgängig."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Kettentriebe gelten als wartungsfrei und sind auf die Motorlebensdauer ausgelegt, verschleißen aber altersbedingt; übermäßiger Verschleiß kündigt sich meist durch Kettenrasseln an. Empfohlen wird, das gesamte Steuertriebsystem zu wechseln, um Folgedefekte auszuschließen. Nicht eingehaltene Ölwechselintervalle begünstigen vorzeitigen Verschleiß – das gehört zur Kundenberatung."
+    }
+   ],
+   "offen": [
+    {
+     "id": "mt-mm-o1",
+     "stufe": 2,
+     "frage": "Erkläre einem Kunden ohne Technikwissen, wie ein Gleitlager der Kurbelwelle arbeitet und warum Lagerdeckel beim Zusammenbau weder vertauscht noch „nach Gefühl“ angezogen werden dürfen.",
+     "erwartung": [
+      "Haupt- und Pleuellager sind Gleitlager aus zwei Lagerschalen; im normalen Betrieb gleitet die Welle auf einem Ölfilm, ohne die Lagerschale zu berühren.",
+      "Das Motoröl wird über eine Bohrung in das Lager gepresst, und die Laufschicht bettet feinen Abrieb ein.",
+      "Der Spalt für den Ölfilm ist das Lagerspiel; Lager- und Axialspiel gelten nach Herstellervorgabe.",
+      "Ein versetzter, vertauschter oder verdrehter Lagerdeckel führt laut Mahle zu starkem Verschleiß im Bereich der Trennfuge.",
+      "Lagerschrauben werden mit passendem Werkzeug nach Anziehvorschrift angezogen und mit dem Drehmomentschlüssel geprüft; mit Drehmoment und Winkel angezogene Schrauben werden erneuert."
+     ]
+    },
+    {
+     "id": "mt-mm-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde fragt, warum beim Zahnriemenwechsel auch Spann- und Umlenkrollen und gegebenenfalls die Wasserpumpe erneuert werden sollen und warum der Wechsel schon nach einer bestimmten Zeit fällig ist, obwohl er wenig fährt. Begründe fachlich.",
+     "erwartung": [
+      "Der Zahnriemen treibt formschlüssig Kurbel- und Nockenwelle an und ist für die Einhaltung der Steuerzeiten verantwortlich.",
+      "Das Wechselintervall legt der Fahrzeughersteller häufig nach Kilometern und nach Zeit fest; fällig ist der Wechsel bei dem, was früher eintritt.",
+      "Reißt der Riemen, kommen die Steuerzeiten durcheinander und Ventile können mit den Kolben kollidieren; Freiläufer ohne diese Gefahr sind heute fast verschwunden.",
+      "Blockierende Spann- oder Umlenkrollen können den Riemen überspringen lassen und die Steuerzeiten verstellen; Riemen, Rollen und je nach Motor die Wasserpumpe bilden ein abgestimmtes System.",
+      "Der Wechsel wird mit einem Aufkleber im Motorraum und im Serviceheft dokumentiert."
+     ]
+    },
+    {
+     "id": "mt-mm-o3",
+     "stufe": 3,
+     "frage": "Beschreibe, wie du einen Zylinderkopf mit Dehnschrauben fachgerecht anziehst, und begründe jeden Schritt. Gehe auch darauf ein, was ein falscher Schraubenanzug am Motor anrichten kann.",
+     "erwartung": [
+      "Die Gewindelöcher im Block werden vor der Montage von Schmutz, Öl und Kühlmittel gereinigt.",
+      "Mit Drehmoment und Drehwinkel angezogene Schrauben sind bleibend gelängt und werden durch neue ersetzt.",
+      "Beim Drehwinkelverfahren wird nach einem vorgegebenen Drehmoment um einen festgelegten Winkel weitergedreht; Dehnschrauben mit tailliertem Schaft halten die Vorspannung auch bei Setzverlusten.",
+      "Reihenfolge, Stufen, Drehmomente, Drehwinkel und eventuell Setzzeit oder Nachziehen nach Warmlauf gibt der Motorhersteller vor; sie unterscheiden sich je Motor.",
+      "Falsch angezogene Zylinderkopfschrauben können Zylinderverzug verursachen, den die Kolbenringe nicht abdichten."
+     ]
+    },
+    {
+     "id": "mt-mm-o4",
+     "stufe": 2,
+     "frage": "Erkläre, wozu das Ventilspiel dient, was bei zu kleinem und bei zu großem Ventilspiel geschieht und worauf du nach dem Einbau hydraulischer Ventilspielausgleichselemente achtest.",
+     "erwartung": [
+      "Das Ventilspiel gleicht Längenänderungen im Ventiltrieb durch Wärmedehnung und Verschleiß aus.",
+      "Bei zu kleinem Spiel schließt das Ventil im warmen Zustand nicht richtig, die Wärme kann nicht vom Ventilteller in den Sitz abfließen, und das Ventil kann durchbrennen.",
+      "Bei zu großem Spiel öffnet das Ventil später und schließt früher; es entstehen Geräusche im Ventiltrieb und die Leistung sinkt.",
+      "Mechanisches Ventilspiel wird bei der Montage eingestellt und in regelmäßigen Abständen nach Herstellervorgabe nachgestellt.",
+      "Nach dem Einbau hydraulischer Elemente wartet man die Absenkphase ab, laut Schaeffler meist 2 bis 10 Minuten, ohne die Nockenwelle zu drehen; Ticken danach wird durch Entlüften beseitigt."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Gleitlager",
+     "kurz": "Lager aus Lagerschalen, in dem die Welle im Betrieb auf einem Ölfilm gleitet, ohne die Schale zu berühren."
+    },
+    {
+     "wort": "Lagerspiel",
+     "kurz": "Spalt zwischen Lagerzapfen und Lagerschale, in dem sich der Ölfilm bildet; Sollwert nach Herstellervorgabe."
+    },
+    {
+     "wort": "Stoßspiel",
+     "kurz": "Spalt zwischen den Enden eines eingebauten Kolbenrings; er muss auch bei Betriebstemperatur noch vorhanden sein."
+    },
+    {
+     "wort": "Ringhöhenspiel",
+     "kurz": "Spiel zwischen Kolbenring und Ringnut in Höhenrichtung; es entscheidet, ob ein gelaufener Kolben wiederverwendet werden darf."
+    },
+    {
+     "wort": "Kolbeneinbauspiel",
+     "kurz": "Differenz zwischen größtem Kolbendurchmesser und Zylinderdurchmesser bei 20 °C."
+    },
+    {
+     "wort": "Ventilspiel",
+     "kurz": "Spiel im Ventiltrieb bei geschlossenem Ventil, das Wärmedehnung und Verschleiß ausgleicht."
+    },
+    {
+     "wort": "Steuerzeiten",
+     "kurz": "Öffnungs- und Schließzeitpunkte der Ventile, angegeben in Grad Kurbelwinkel vor oder nach OT bzw. UT."
+    },
+    {
+     "wort": "Ventilüberschneidung",
+     "kurz": "Kurbelwinkel um den OT, in dem Einlass- und Auslassventil gleichzeitig offen sind."
+    },
+    {
+     "wort": "Dehnschraube",
+     "kurz": "Schraube mit tailliertem Schaft, die sich beim Anziehen stark längt und dadurch die Vorspannung auch bei Setzverlusten hält."
+    },
+    {
+     "wort": "Freiläufer",
+     "kurz": "Motor, bei dem die Ventile auch bei gerissenem Zahnriemen genug Abstand zum Kolben haben."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Drehzahl der Nockenwelle (Viertakter)",
+     "formel": "n NW = n KW : 2",
+     "einheiten": "n in 1/min",
+     "beispiel": "Rechenbeispiel: 3000 1/min : 2 = 1500 1/min."
+    },
+    {
+     "name": "Öffnungswinkel Einlassventil",
+     "formel": "αE = αEö + 180° + αEs",
+     "einheiten": "Winkel in °KW (Eö vor OT, Es nach UT)",
+     "beispiel": "Rechenbeispiel: 12° + 180° + 48° = 240° KW."
+    },
+    {
+     "name": "Ventilüberschneidung",
+     "formel": "αü = αEö + αAs",
+     "einheiten": "Winkel in °KW (Eö vor OT, As nach OT)",
+     "beispiel": "Rechenbeispiel: 12° + 18° = 30° KW."
+    },
+    {
+     "name": "Endmaß der Zylinderbohrung",
+     "formel": "Zylinderdurchmesser = Kolbendurchmesser + Einbauspiel",
+     "einheiten": "mm",
+     "beispiel": "Rechenbeispiel: 81,47 mm + 0,03 mm = 81,50 mm."
+    }
+   ]
+  }
+ ]
+}

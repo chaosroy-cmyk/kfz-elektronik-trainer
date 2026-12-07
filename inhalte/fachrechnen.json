@@ -1,0 +1,1383 @@
+{
+ "bereich": "service",
+ "quellen": {
+  "sv-fr-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, Anlage 2 (Lernergebnisse auf LAP-Niveau, Modul 1 Teil A und Modul 2 Teil A), Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+  "sv-fr-meg": "Maß- und Eichgesetz (MEG) § 2 (gesetzliche Maßeinheiten), RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/eli/bgbl/1950/152/P2/NOR40232127",
+  "sv-fr-ustg": "Umsatzsteuergesetz 1994 § 10 Abs. 1 (Steuersatz), RIS, tagesaktuelle Fassung vom 07.12.2026: https://ris.bka.gv.at/eli/bgbl/1994/663/P10/NOR40278068",
+  "sv-fr-nehg": "Nationales Emissionszertifikatehandelsgesetz 2022 (NEHG 2022), Anlage 1 (Treibhausgasemissionen je Einheit), RIS, Fassung vom 07.12.2026: https://ris.bka.gv.at/eli/bgbl/i/2022/10/ANL1/NOR40262200",
+  "sv-fr-eu": "Richtlinie 2009/33/EG über die Förderung sauberer und energieeffizienter Straßenfahrzeuge, ABl. L 120 vom 15.5.2009, Anhang Tabelle 1 „Energiegehalt von Kraftstoffen“, EUR-Lex: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32009L0033",
+  "sv-fr-zoll": "Zollamt Österreich, Amt für den nationalen Emissionszertifikatehandel, „Nationale Standardfaktoren für Brennstoffe für den Europäischen Emissionshandel 2 und dem NEHG“, Stand September 2026 (Umrechnungsfaktor und Heizwert): https://www.bmf.gv.at/dam/jcr:a9e74022-6a6e-4607-851d-8d0f50f1dadd/Standardwerte%20ETS%202%20Ebene%202a%20AnEH%20Septermber%202026_final.pdf",
+  "sv-fr-nist": "NIST Special Publication 811, Guide for the Use of the International System of Units (SI), 2008 Edition, Anhang B (Umrechnungsfaktoren): https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf",
+  "sv-fr-rwth": "RWTH Aachen, III. Physikalisches Institut (Prof. G. Flügge), Skript Experimentalphysik I – Mechanik und Wärmelehre (Ausarbeitung W. Schulte): https://web.physik.rwth-aachen.de/user/fluegge/Vorlesung/PhysIpub/Physik_1.pdf",
+  "sv-fr-rwthw": "RWTH Aachen, Skript Experimentalphysik I, Kapitel X „Grundlagen der Wärmelehre“: https://web.physik.rwth-aachen.de/user/fluegge/Vorlesung/PhysIpub/12.X.Kapitel-Grundlagen_der_Waermelehre.pdf",
+  "sv-fr-upb": "Universität Paderborn, Prof. J. Böcker, Skript „Antriebe für umweltfreundliche Fahrzeuge“ (Fahrzeugantriebe), Stand 09.08.2019, Kapitel 5 Verbrennungsmotoren und 6 Getriebe: https://ei.uni-paderborn.de/fileadmin/elektrotechnik/fg/lea/Lehre/AUF/Dokumente/Skript_Fahrzeugantriebe.pdf",
+  "sv-fr-upbea": "Universität Paderborn, Prof. J. Böcker, Skript „Elektrische Antriebstechnik“, Stand 21.01.2020, Abschnitt 2.4 (Getriebeübersetzung): https://ei.uni-paderborn.de/fileadmin/elektrotechnik/fg/lea/Lehre/EA/Dokumente/Skript_Elektrische_Antriebstechnik.pdf",
+  "sv-fr-tud": "TU Dresden, Institut für Maschinenelemente und Maschinenkonstruktion (M. Senf), Vorlesungsmanuskript Antriebselemente, Abschnitt 3.4 Zugmittelgetriebe, Teil 1, Ausgabe 2010: https://tu-dresden.de/ing/maschinenwesen/fernstudium/ressourcen/dateien/downloads/ae/Riemen_T1.pdf"
+ },
+ "werte": [
+  {
+   "key": "sv-fr-mpo-fachrechnen",
+   "t": "Prüfungsordnung Anlage 2: Fachrechnen",
+   "v": null,
+   "u": null,
+   "text": "Fachrechnen, z. B. Längen-, Flächen-, Volums- und Winkelberechnungen sowie mechanische Berechnungen wie Arbeit, Leistung, Wärme und Kraft",
+   "s": "belegt",
+   "q": "sv-fr-mpo",
+   "zitat": "mechanische Berechnungen wie Arbeit,",
+   "n": "Spaltensatz; davor „fachrechnen wie z. B. – Längen-, Flächen-, Volums-, und Win-kelberechnungen“, danach „Leistung, Wärme und Kraft“."
+  },
+  {
+   "key": "sv-fr-mpo-motor",
+   "t": "Prüfungsordnung Anlage 2: motortechnische Berechnungen",
+   "v": null,
+   "u": null,
+   "text": "Motortechnische Berechnungen wie Motorkenngrößen, Wirkungsgrad, Kraftstoffverbrauch und Drehmoment",
+   "s": "belegt",
+   "q": "sv-fr-mpo",
+   "zitat": "motortechnische Berechnungen wie Mo-",
+   "n": "Fortsetzung im Spaltensatz: „torkenngrößen, Wirkungsgrad, Kraft-stoffverbrauch und Drehmoment“."
+  },
+  {
+   "key": "sv-fr-newton",
+   "t": "Gesetzliche Einheit der Kraft",
+   "v": null,
+   "u": null,
+   "text": "Kraft in Newton (N); 1 N = 1 m · kg · s⁻²",
+   "s": "belegt",
+   "q": "sv-fr-meg",
+   "zitat": "für die Kraft das Newton (N):"
+  },
+  {
+   "key": "sv-fr-pascal",
+   "t": "Gesetzliche Einheit des Drucks",
+   "v": null,
+   "u": null,
+   "text": "Druck in Pascal (Pa); 1 Pa = 1 N/m²",
+   "s": "belegt",
+   "q": "sv-fr-meg",
+   "zitat": "für den Druck und die mechanische Spannung das Pascal (Pa):"
+  },
+  {
+   "key": "sv-fr-bar",
+   "t": "Bar als zulässige Druckeinheit",
+   "v": 100000,
+   "u": "Pa",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-meg",
+   "zitat": "für den Druck das Bar (bar): 1 bar = 10^5 Pa;",
+   "n": "Daraus: 1 bar = 100 000 N/m² = 0,1 N/mm² = 10 N/cm²."
+  },
+  {
+   "key": "sv-fr-joule",
+   "t": "Gesetzliche Einheit von Energie, Arbeit und Wärmemenge",
+   "v": null,
+   "u": null,
+   "text": "Energie, Arbeit und Wärmemenge in Joule (J); 1 J = 1 N · m",
+   "s": "belegt",
+   "q": "sv-fr-meg",
+   "zitat": "für die Energie, die Arbeit und die Wärmemenge das Joule (J):"
+  },
+  {
+   "key": "sv-fr-watt",
+   "t": "Gesetzliche Einheit der Leistung",
+   "v": null,
+   "u": null,
+   "text": "Leistung in Watt (W); 1 W = 1 J/s",
+   "s": "belegt",
+   "q": "sv-fr-meg",
+   "zitat": "für die Leistung und den Energiestrom das Watt (W):"
+  },
+  {
+   "key": "sv-fr-wh",
+   "t": "Wattstunde",
+   "v": 3600,
+   "u": "J",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-meg",
+   "zitat": "1 Wh = 3 600 Joule;",
+   "n": "Daraus: 1 kWh = 3 600 000 J = 3,6 MJ."
+  },
+  {
+   "key": "sv-fr-liter",
+   "t": "Liter",
+   "v": 0.001,
+   "u": "m³",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-meg",
+   "zitat": "für den Rauminhalt (das Volumen) das Liter (l oder L): 1 l = 10^-3 m^3;",
+   "n": "1 l = 1 dm³ = 1000 cm³."
+  },
+  {
+   "key": "sv-fr-kelvin",
+   "t": "Celsius-Temperatur und Kelvin",
+   "v": 273.15,
+   "u": "K",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-meg",
+   "zitat": "mit T_0 = 273,15 K",
+   "n": "Die Celsius-Temperatur ist t = T − T0 mit T0 = 273,15 K; die Einheit Grad Celsius ist gleich der Einheit Kelvin, ein Temperaturunterschied hat in °C und K denselben Zahlenwert."
+  },
+  {
+   "key": "sv-fr-ps",
+   "t": "Pferdestärke (metrisch) in Watt",
+   "v": 735.4988,
+   "u": "W",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-nist",
+   "zitat": "7.354 988 E+02",
+   "n": "Zeile „horsepower (metric) … watt (W) … 7.354 988 E+02“. Die englische horsepower (550 ft · lbf/s) hat laut derselben Tabelle 745,6999 W."
+  },
+  {
+   "key": "sv-fr-gn",
+   "t": "Normfallbeschleunigung",
+   "v": 9.80665,
+   "u": "m/s²",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-nist",
+   "zitat": "9.806 65 E+00",
+   "n": "Zeile „acceleration of free fall, standard (gn) … 9.806 65 E+00“; in Rechenbeispielen gerundet 9,81 m/s²."
+  },
+  {
+   "key": "sv-fr-atm",
+   "t": "Normatmosphäre",
+   "v": 101325,
+   "u": "Pa",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-nist",
+   "zitat": "1.013 25 E+05",
+   "n": "Zeile „atmosphere, standard (atm) … pascal (Pa) … 1.013 25 E+05“, also rund 1,013 bar. In Rechenbeispielen wird der Umgebungsdruck vereinfacht mit 1,0 bar angesetzt."
+  },
+  {
+   "key": "sv-fr-ust",
+   "t": "Normalsteuersatz der Umsatzsteuer",
+   "v": 20,
+   "u": "%",
+   "text": "Die Steuer beträgt für jeden steuerpflichtigen Umsatz 20 % der Bemessungsgrundlage (§ 10 Abs. 1 UStG 1994).",
+   "s": "belegt",
+   "q": "sv-fr-ustg",
+   "zitat": "Die Steuer beträgt für jeden steuerpflichtigen Umsatz 20% der Bemessungsgrundlage"
+  },
+  {
+   "key": "sv-fr-co2-diesel",
+   "t": "Treibhausgasemissionen je Liter Gasöl ohne Beimischung",
+   "v": 2.67,
+   "u": "kg/l",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-nehg",
+   "zitat": "Gasöl (ohne Beimischung) 2710 19 43 bis 2710 19 48 2,67 kg/Liter",
+   "n": "Mit Beimischung biogener Stoffe von mehr als 6,6 % nennt Anlage 1 2,50 kg/Liter."
+  },
+  {
+   "key": "sv-fr-co2-benzin",
+   "t": "Treibhausgasemissionen je Liter Benzin ohne Beimischung",
+   "v": 2.38,
+   "u": "kg/l",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-nehg",
+   "zitat": "Benzin (ohne Beimischung) 2710 12 31, 2710 12 41, 2710 12 45, 2710 12 49, 2710 12 51 und 2710 12 59 2,38 kg/Liter",
+   "n": "Mit Beimischung biogener Stoffe von mehr als 4,6 % nennt Anlage 1 2,27 kg/Liter."
+  },
+  {
+   "key": "sv-fr-mj-diesel",
+   "t": "Energiegehalt Dieselkraftstoff je Liter",
+   "v": 36,
+   "u": "MJ/l",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-eu",
+   "zitat": "Dieselkraftstoff 36 MJ/Liter"
+  },
+  {
+   "key": "sv-fr-mj-benzin",
+   "t": "Energiegehalt Ottokraftstoff je Liter",
+   "v": 32,
+   "u": "MJ/l",
+   "text": null,
+   "s": "belegt",
+   "q": "sv-fr-eu",
+   "zitat": "Ottokraftstoff 32 MJ/Liter"
+  },
+  {
+   "key": "sv-fr-hu-diesel",
+   "t": "Heizwert und Dichte von Gasöl (Diesel)",
+   "v": 42.5,
+   "u": "MJ/kg",
+   "text": "Heizwert 42,5 GJ/t (= 42,5 MJ/kg), Umrechnungsfaktor 837 kg je 1000 Liter",
+   "s": "belegt",
+   "q": "sv-fr-zoll",
+   "zitat": "Gasöl 837 kg/1000l 42,5 GJ/t",
+   "n": "Das Paderborner Skript nennt für Diesel ebenfalls 42,5 MJ/kg (Tabelle Kapitel 5)."
+  },
+  {
+   "key": "sv-fr-hu-benzin",
+   "t": "Heizwert und Dichte von Benzin",
+   "v": 41.6,
+   "u": "MJ/kg",
+   "text": "Heizwert 41,6 GJ/t (= 41,6 MJ/kg), Umrechnungsfaktor 744 kg je 1000 Liter",
+   "s": "belegt",
+   "q": "sv-fr-zoll",
+   "zitat": "Benzin 744 kg/1000l 41,6 GJ/t"
+  },
+  {
+   "key": "sv-fr-heizwert",
+   "t": "Begriff Heizwert",
+   "v": null,
+   "u": null,
+   "text": "Der untere Heizwert gibt die bei der Verbrennung frei werdende Energie an, wobei gasförmige Verbrennungsprodukte angenommen werden; er ist die Bezugsgröße für Verbrennungsmotoren.",
+   "s": "belegt",
+   "q": "sv-fr-upb",
+   "zitat": "Der untere Heizwert (oder kurz Heizwert) gibt die Reaktionsenthalpie an, wobei angenommen wird, dass gasförmige Verbrennungsprodukte entstehen."
+  },
+  {
+   "key": "sv-fr-diesel12",
+   "t": "Energiedichte Diesel gegenüber Benzin je Volumen",
+   "v": 12,
+   "u": "%",
+   "text": "Diesel hat je Liter rund 12 % mehr Energie (unterer Heizwert) als Benzin; das wird beim Vergleich von Verbrauchswerten in Litern je Strecke häufig übersehen.",
+   "s": "belegt",
+   "q": "sv-fr-upb",
+   "zitat": "Diesel gegenüber Benzin von rund 12% übersehen"
+  },
+  {
+   "key": "sv-fr-be",
+   "t": "Spezifischer Kraftstoffverbrauch und Wirkungsgrad",
+   "v": null,
+   "u": null,
+   "text": "Der spezifische Verbrauch wird in g/kWh angegeben und lässt sich über den Heizwert direkt in einen Wirkungsgrad umrechnen.",
+   "s": "belegt",
+   "q": "sv-fr-upb",
+   "zitat": "Über die Reaktionsenthalpie, den Heizwert, kann der Verbrauch direkt in einen Wirkungsgrad umgerechnet werden.",
+   "n": "Beispiel im Skript: 200 g/kWh bei etwa 43 MJ/kg entsprechen einem Wirkungsgrad von rund 0,42. Gemeint ist Kraftstoffmasse je abgegebener Arbeit."
+  },
+  {
+   "key": "sv-fr-hubraum",
+   "t": "Hubraum und Verdichtung (Formeln)",
+   "v": null,
+   "u": null,
+   "text": "Gesamthubraum = Zylinderzahl · Hub · Kolbenfläche, Kolbenfläche = π/4 · d²; Verdichtung ε = (Vc + Vh)/Vc mit dem Verdichtungs- oder Restraum Vc",
+   "s": "belegt",
+   "q": "sv-fr-upb",
+   "zitat": "Verdichtungs- oder Restraum",
+   "n": "Formeln im Skript als Formelsatz (S. 37), im Textauszug nur teilweise lesbar; die Begriffe „Gesamt-Hubraum“, „Kolben-Querschnittsfläche“ und „Kolbendurchmesser („Bohrung“)“ stehen in derselben Tabelle."
+  },
+  {
+   "key": "sv-fr-eps",
+   "t": "Übliche Verdichtungsverhältnisse",
+   "v": null,
+   "u": null,
+   "text": "Verdichtung etwa 1:14 bis 25 beim Dieselmotor, 1:7 bis 14 beim Ottomotor (Hochschulskript)",
+   "s": "belegt",
+   "q": "sv-fr-upb",
+   "zitat": "1:14...25 beim Diesel- im Gegensatz zu 1:7…14 beim Ottomotor"
+  },
+  {
+   "key": "sv-fr-uebersetzung",
+   "t": "Definition der Übersetzung",
+   "v": null,
+   "u": null,
+   "text": "Übersetzung = Antriebsdrehzahl / Abtriebsdrehzahl; beim verlustfreien Getriebe ist das Drehmomentverhältnis gleich der Übersetzung.",
+   "s": "belegt",
+   "q": "sv-fr-upb",
+   "zitat": "Das Verhältnis von Antriebs- und Abtriebsdrehzahl wird als Übersetzung"
+  },
+  {
+   "key": "sv-fr-getriebe-eta",
+   "t": "Wirkungsgrad von Schaltgetrieben",
+   "v": null,
+   "u": "%",
+   "text": "Der Wirkungsgrad von Schaltgetrieben und Getrieben mit fester Übersetzung liegt im Bereich von 95 bis 98 %.",
+   "s": "belegt",
+   "q": "sv-fr-upb",
+   "zitat": "Bereich von 95..98%"
+  },
+  {
+   "key": "sv-fr-zahnzahl",
+   "t": "Übersetzung aus Radien und Zahnzahlen",
+   "v": null,
+   "u": null,
+   "text": "Getriebeübersetzung iG = ω1/ω2 = r2/r1 = z2/z1 (Index 1 = Antrieb, 2 = Abtrieb)",
+   "s": "belegt",
+   "q": "sv-fr-upbea",
+   "zitat": "r1 , r2 effektive Radien z1 , z2 Zahnzahlen",
+   "n": "Gleichung (2.10) im Skript; im Textauszug ist nur die Legende wörtlich lesbar."
+  },
+  {
+   "key": "sv-fr-riemen",
+   "t": "Übersetzung beim Riementrieb",
+   "v": null,
+   "u": null,
+   "text": "Gleiche Umfangsgeschwindigkeit an beiden Scheiben: d2/d1 = n1/n2 = i; i > 1 ins Langsame, i < 1 ins Schnelle (Schlupf vernachlässigt)",
+   "s": "belegt",
+   "q": "sv-fr-tud",
+   "zitat": "n1/ n2 = i ; i >1 ins Langsame"
+  },
+  {
+   "key": "sv-fr-hebel",
+   "t": "Hebelgesetz",
+   "v": null,
+   "u": null,
+   "text": "Gleichgewicht am Hebel herrscht, wenn das Produkt aus wirksamer (senkrechter) Kraft und Hebelarm auf beiden Seiten gleich ist.",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "Gleichgewicht herrscht, wenn das Produkt aus wirksamer Kraft und"
+  },
+  {
+   "key": "sv-fr-arbeit",
+   "t": "Arbeit",
+   "v": null,
+   "u": null,
+   "text": "Arbeit bei konstanter Kraft ist das Produkt aus Kraft und Weg: W = F · s",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "berechnet man für konstante Krafteinwirkung, hier also für konstanten Druck, Arbeit als Produkt aus Kraft und Weg."
+  },
+  {
+   "key": "sv-fr-leistung",
+   "t": "Leistung",
+   "v": null,
+   "u": null,
+   "text": "Leistung ist geleistete Arbeit je Zeit, Einheit Watt",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "Leistung ist der Quotient aus geleisteter Arbeit und der dafür benötigten Zeit:"
+  },
+  {
+   "key": "sv-fr-rotation",
+   "t": "Leistung bei Drehbewegung",
+   "v": null,
+   "u": null,
+   "text": "P = M · ω mit ω = 2 · π · n (n als Drehzahl je Sekunde)",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "mit ω = 2 πν folgt",
+   "n": "Davor: „Merke: Die Leistung bei einer Rotationsbewegung errechnet sich als P = τ ω“ (τ = Drehmoment, ν = Umlauffrequenz)."
+  },
+  {
+   "key": "sv-fr-druck",
+   "t": "Druck",
+   "v": null,
+   "u": null,
+   "text": "Druck ist die Normalkraft geteilt durch die Fläche, auf die sie wirkt: p = F/A",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "Der Druck p ist der Betrag der Kraftkomponente Fn normal zur Fläche"
+  },
+  {
+   "key": "sv-fr-pascalprinzip",
+   "t": "Druckausbreitung in Flüssigkeiten",
+   "v": null,
+   "u": null,
+   "text": "In einer ruhenden Flüssigkeit breitet sich Druck gleichmäßig nach allen Richtungen aus (Schweredruck vernachlässigt).",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "Druck breitet sich in ruhenden Flüssigkeiten gleichmäßig nach allen Richtungen aus"
+  },
+  {
+   "key": "sv-fr-presse",
+   "t": "Hydraulische Presse",
+   "v": null,
+   "u": null,
+   "text": "F1/A1 = F2/A2: Mit kleinen Kräften auf kleiner Fläche lassen sich große Kräfte auf großer Fläche erzeugen.",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "Diese Formel zeigt, dass sich mit kleinen Kräften F1 große Kräfte F2 erzeugen lassen, indem man die Flächen, auf die der Druck wirkt, geschickt wählt."
+  },
+  {
+   "key": "sv-fr-boyle",
+   "t": "Gesetz von Boyle-Mariotte",
+   "v": null,
+   "u": null,
+   "text": "Bei gleicher Gasmenge und konstanter Temperatur ist p · V konstant.",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "Bei gleicher Menge eines Gases und konstanter Temperatur ist das Produkt aus Volumen und Druck konstant:"
+  },
+  {
+   "key": "sv-fr-isochor",
+   "t": "Gas bei konstantem Volumen",
+   "v": null,
+   "u": null,
+   "text": "Bei konstantem Volumen folgt aus der Idealgasgleichung p/T = konstant (2. Gesetz von Gay-Lussac, T in Kelvin).",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "Abschließend berechnen wir, was bei konstantem Volumen aus der Idealgasgleichung folgt:"
+  },
+  {
+   "key": "sv-fr-wirkungsgrad",
+   "t": "Wirkungsgrad",
+   "v": null,
+   "u": null,
+   "text": "Wirkungsgrad = nutzbare Energie oder Arbeit / dafür aufgewandte Energie oder Arbeit; höchstens 100 %, real immer kleiner.",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "Als Wirkungsgrad einer Maschine wird das Verhältnis von nutzbarer Energie oder Arbeit und der zu deren Gewinnung aufgewandten Energie oder Arbeit definiert."
+  },
+  {
+   "key": "sv-fr-verluste",
+   "t": "Verluste beim Elektromotor",
+   "v": null,
+   "u": null,
+   "text": "Wegen Energieverlusten, z. B. Reibung, ist der Wirkungsgrad eines Motors deutlich kleiner als 100 %.",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "Ein Vergleich der beiden Leistungen zeigt den Wirkungsgrad dieses Motors, der aufgrund von Energieverlusten, z.b. mechanischer Reibung, wesentlich kleiner als 100% ist."
+  },
+  {
+   "key": "sv-fr-ekin",
+   "t": "Kinetische Energie",
+   "v": null,
+   "u": null,
+   "text": "Bewegungsenergie Ekin = ½ · m · v²",
+   "s": "belegt",
+   "q": "sv-fr-rwth",
+   "zitat": "WK = ½ mv 2"
+  },
+  {
+   "key": "sv-fr-waerme",
+   "t": "Spezifische Wärmekapazität",
+   "v": null,
+   "u": null,
+   "text": "c = ΔQ/(ΔT · m), also Q = m · c · ΔT",
+   "s": "belegt",
+   "q": "sv-fr-rwthw",
+   "zitat": "Der Quotient aus Wärmemenge ∆Q und dem Produkt aus Temperaturänderung ∆T und der Masse m des erwärmten Körpers wird spezifische Wärme c genannt:"
+  },
+  {
+   "key": "sv-fr-cal",
+   "t": "Kalorie und Wärmekapazität von Wasser",
+   "v": 4.1868,
+   "u": "J",
+   "text": "1 cal = 4,1868 J ist die Wärmemenge, die 1 g Wasser um 1 °C erwärmt; daraus c(Wasser) ≈ 4,19 kJ/(kg · K)",
+   "s": "belegt",
+   "q": "sv-fr-rwthw",
+   "zitat": "Merke: 1 cal = 4,1868 J",
+   "n": "Definition im Skript: „Eine Calorie ist die Wärmemenge, die man braucht, um ein Gramm Wasser von 14,5°C auf 15,5°C zu erhitzen.“"
+  }
+ ],
+ "themen": [
+  {
+   "id": "sv-fachrechnen",
+   "titel": "Technisches Fachrechnen: Motor, Kraft, Druck, Wärme und Kosten",
+   "gebiet": "Service und Inspektion",
+   "bereich": "service",
+   "quellen": [
+    "sv-fr-mpo",
+    "sv-fr-meg",
+    "sv-fr-ustg",
+    "sv-fr-nehg",
+    "sv-fr-eu",
+    "sv-fr-zoll",
+    "sv-fr-nist",
+    "sv-fr-rwth",
+    "sv-fr-rwthw",
+    "sv-fr-upb",
+    "sv-fr-upbea",
+    "sv-fr-tud"
+   ],
+   "funktion": "<p>Fachrechnen ist in der Werkstatt Werkzeug: Wer einen Motor aufbohrt, einen Zylinderkopf plant, eine Verbrauchsbeanstandung prüft oder einen Kostenrahmen des Kunden rückwärts rechnet, braucht die passende Formel, einheitliche Einheiten und ein Gefühl dafür, ob das Ergebnis stimmen kann. Die Prüfungsordnung verlangt dafür auf LAP-Niveau (Anlage 2) Längen-, Flächen-, Volums- und Winkelberechnungen, mechanische Berechnungen wie Arbeit, Leistung, Wärme und Kraft sowie motortechnische Berechnungen wie Motorkenngrößen, Wirkungsgrad, Kraftstoffverbrauch und Drehmoment.</p><h3>Gesetzliche Einheiten</h3><p>Das Maß- und Eichgesetz (§ 2 MEG) legt fest: Kraft in <b>Newton</b> (N), Druck in <b>Pascal</b> (1 Pa = 1 N/m²), Energie, Arbeit und Wärmemenge in <b>Joule</b> (1 J = 1 N · m), Leistung in <b>Watt</b> (1 W = 1 J/s). Daneben zulässig: das <b>Bar</b> (1 bar = 100 000 Pa = 0,1 N/mm²), das <b>Liter</b> (1 l = 1 dm³ = 1000 cm³) und die <b>Wattstunde</b> (1 Wh = 3600 J, also 1 kWh = 3,6 MJ). Die Celsius-Temperatur ist der Abstand zu 273,15 K; ein Temperaturunterschied hat in °C und in K denselben Zahlenwert. Für Angaben in PS (metrisch) gilt: 1 PS = 735,5 W.</p><h3>Die physikalischen Grundideen</h3><ul><li><b>Hebel und Drehmoment:</b> Wirksam ist das Produkt aus Kraft und senkrechtem Hebelarm (M = F · r). Gleichgewicht herrscht, wenn diese Produkte auf beiden Seiten gleich sind.</li><li><b>Arbeit und Leistung:</b> Arbeit ist Kraft mal Weg, Leistung ist Arbeit je Zeit. Bei Drehbewegung gilt P = M · ω mit der Winkelgeschwindigkeit ω = 2 · π · n.</li><li><b>Druck:</b> Kraft je Fläche. In einer ruhenden Flüssigkeit breitet sich Druck nach allen Richtungen gleich aus; eine kleine Kraft auf einer kleinen Fläche erzeugt deshalb eine große Kraft auf einer großen Fläche (Wagenheber, Hebebühne, Bremse).</li><li><b>Gase:</b> Bei gleicher Temperatur ist p · V konstant (Boyle-Mariotte), bei gleichem Volumen ist p/T konstant. In beide Gesetze gehören der <b>Absolutdruck</b> und die Temperatur in <b>Kelvin</b>.</li><li><b>Wirkungsgrad:</b> Nutzen geteilt durch Aufwand; wegen Reibung und Wärme immer kleiner als 1.</li></ul><p>Getriebe und Riementriebe tauschen Drehzahl gegen Drehmoment; die Leistung bleibt bis auf die Verluste gleich. Vertiefungen stehen in den Themen „Motorgrundlagen und mechanische Motordiagnose“ (Kompression, Hubraum), „Schalt- und Automatikgetriebe“ (Fahrzeugübersetzung) und „Fach- und Schadenskalkulation“ (Rechnung, Aufschlag, Rabatt).</p><h3>Kurz gemerkt</h3><ul><li>Zuerst alle Größen in zusammenpassende Einheiten bringen, dann rechnen.</li><li>Leistung = Drehmoment · Winkelgeschwindigkeit; eine Übersetzung ändert Drehzahl und Drehmoment, nicht die Leistung.</li><li>Gasgesetze nur mit Absolutdruck und Kelvin.</li><li>Jeder reale Wirkungsgrad ist kleiner als 1.</li></ul>",
+   "aufbau": "<h3>Motorkenngrößen</h3><table class='tab'><thead><tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr></thead><tbody><tr><td>Hubraum je Zylinder</td><td>Vh = π · d² / 4 · s</td><td>d = Bohrung, s = Hub; d und s in cm ergibt cm³</td></tr><tr><td>Gesamthubraum</td><td>VH = Vh · z</td><td>z = Zylinderzahl</td></tr><tr><td>Verdichtungsverhältnis</td><td>ε = (Vh + Vc) / Vc</td><td>Vc = Verdichtungsraum; laut Hochschulskript etwa 7 bis 14 (Otto) und 14 bis 25 (Diesel)</td></tr><tr><td>Leistung</td><td>P = 2 · π · n · M</td><td>n in 1/s; P in kW = M · n / 9550 mit n in 1/min</td></tr><tr><td>Streckenverbrauch</td><td>B = V / s · 100</td><td>Ergebnis in l/100 km</td></tr><tr><td>Wirkungsgrad aus spezifischem Verbrauch</td><td>η = 3,6 / (be · Hu)</td><td>be in kg/kWh, Hu in MJ/kg</td></tr></tbody></table><h3>Kraftübertragung</h3><table class='tab'><thead><tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr></thead><tbody><tr><td>Übersetzung</td><td>i = n an / n ab = z ab / z an</td><td>i größer 1: ins Langsame, mehr Moment</td></tr><tr><td>Riementrieb</td><td>i = n1 / n2 = d2 / d1</td><td>Schlupf vernachlässigt</td></tr><tr><td>Abtriebsmoment</td><td>M ab = M an · i · η</td><td>Schaltgetriebe laut Hochschulskript η = 0,95 bis 0,98</td></tr><tr><td>Gesamtwirkungsgrad</td><td>η ges = η1 · η2 · …</td><td>multiplizieren, nie addieren</td></tr></tbody></table><h3>Kraft, Druck, Wärme</h3><table class='tab'><thead><tr><th>Größe</th><th>Formel</th><th>Hinweis</th></tr></thead><tbody><tr><td>Drehmoment am Hebel</td><td>M = F · r</td><td>r senkrecht zur Kraft</td></tr><tr><td>Druck</td><td>p = F / A</td><td>1 bar = 0,1 N/mm² = 10 N/cm²</td></tr><tr><td>Hydraulik</td><td>F2 = F1 · A2 / A1</td><td>Flächenverhältnis = Quadrat des Durchmesserverhältnisses</td></tr><tr><td>Absolutdruck</td><td>p abs = p ü + p amb</td><td>Manometer zeigen Überdruck</td></tr><tr><td>Gas, T konstant</td><td>p1 · V1 = p2 · V2</td><td>Absolutdrücke</td></tr><tr><td>Gas, V konstant</td><td>p2 = p1 · T2 / T1</td><td>Absolutdrücke, T in K = t in °C + 273,15</td></tr><tr><td>Wärmemenge</td><td>Q = m · c · ΔT</td><td>Wasser rund 4,19 kJ/(kg · K)</td></tr><tr><td>Bewegungsenergie</td><td>E = ½ · m · v²</td><td>v in m/s</td></tr></tbody></table><h3>Kraftstoffkennwerte</h3><p>Energiegehalt je Liter: Diesel 36 MJ, Benzin 32 MJ (RL 2009/33/EG). Heizwert: Gasöl 42,5 MJ/kg, Benzin 41,6 MJ/kg (Zollamt). Treibhausgas je Liter ohne Beimischung: Gasöl 2,67 kg, Benzin 2,38 kg (Anlage 1 NEHG 2022). Umsatzsteuer: 20 % der Bemessungsgrundlage, also des Nettobetrags (§ 10 Abs. 1 UStG 1994).</p><h3>Kostenrahmen rückwärts rechnen</h3><p>Nettorahmen = Brutto / 1,2. Davon Teile und Nebenkosten netto abziehen; der Rest geteilt durch den Netto-Stundensatz ergibt die mögliche Arbeitszeit. Rechnung, Aufschlag, Rabatt: siehe Thema „Fach- und Schadenskalkulation“.</p><h3>Kurz gemerkt</h3><ul><li>Hubraum: Fläche mal Hub mal Zylinderzahl; 1 cm³ = 1000 mm³.</li><li>Ins Langsame übersetzen heißt: weniger Drehzahl, mehr Drehmoment.</li><li>Hydraulik: Kräfte verhalten sich wie die Flächen, nicht wie die Durchmesser.</li><li>Umsatzsteuer immer auf den Nettobetrag.</li></ul>",
+   "fehler": "<p>Die meisten Rechenfehler sind keine Rechenschwäche, sondern Denkfehler bei Einheiten, Bezugsgrößen und Formelwahl. Sie lassen sich mit derselben Strategie finden wie ein technischer Fehler: Symptom erkennen, Ursache eingrenzen, gezielt prüfen.</p><dl><dt>Ergebnis um den Faktor 10, 60 oder 1000 daneben</dt><dd>Ursache: Einheiten gemischt, etwa mm mit cm³ oder Drehzahl je Minute statt je Sekunde. Prüfung: Einheiten in jede Zeile mitschreiben; 1 cm³ = 1000 mm³, 1 l = 1000 cm³, 1 min = 60 s.</dd><dt>Gasrechnung liefert unmögliche Werte</dt><dd>Ursache: Überdruck statt Absolutdruck oder °C statt Kelvin eingesetzt. Prüfung: Bei Boyle-Mariotte und bei Erwärmung immer p abs = p ü + p amb und T = t + 273,15.</dd><dt>Kolbenkraft eines Druckluftzylinders zu hoch</dt><dd>Ursache: Absolutdruck verwendet. Auf der Gegenseite wirkt der Umgebungsdruck; für die Kraft zählt der Überdruck.</dd><dt>Drehzahl nach dem Getriebe höher als davor, obwohl i größer 1</dt><dd>Ursache: Mit der Übersetzung multipliziert statt dividiert. Prüfung: Ins Langsame heißt kleinere Drehzahl und größeres Drehmoment.</dd><dt>Hydraulikkraft um ein Vielfaches zu klein</dt><dd>Ursache: Durchmesserverhältnis statt Flächenverhältnis. Doppelter Durchmesser ergibt vierfache Fläche.</dd><dt>Leistungsbedarf zu niedrig</dt><dd>Ursache: Nutzleistung mit dem Wirkungsgrad multipliziert statt dividiert oder Wirkungsgrade gemittelt. Prüfung: Zugeführte Leistung ist immer größer als die Nutzleistung.</dd><dt>Prozent vom falschen Grundwert</dt><dd>Ursache: Umsatzsteuer mit 20 % aus dem Bruttobetrag gerechnet. Netto = Brutto / 1,2.</dd><dt>Richtig gerechnet, trotzdem falsch</dt><dd>Ursache: falscher Ausgangswert. Bei der Tankmethode muss am Anfang und am Ende bis zum ersten Abschalten der Zapfpistole getankt und eine möglichst lange Strecke gefahren werden. Größere Räder mit mehr Abrollumfang lassen den Wegstreckenzähler zu wenig Kilometer zählen; der berechnete Verbrauch erscheint dann zu hoch und ist auf die echte Strecke umzurechnen. Prüfung: Herkunft jedes Messwerts hinterfragen.</dd></dl><p><b>Vorgehen bei jeder Aufgabe:</b> gegebene und gesuchte Größen mit Einheit notieren, Formel wählen und umstellen, Einheiten umrechnen, mit ungerundeten Zwischenwerten rechnen, Ergebnis mit einem Überschlag prüfen und erst am Schluss runden.</p><h3>Kurz gemerkt</h3><ul><li>Einheiten mitschreiben deckt die meisten Fehler auf.</li><li>Überschlag vor dem Abschreiben: Ist die Größenordnung plausibel?</li><li>Absolutdruck für Gasgesetze, Überdruck für Kolbenkräfte.</li><li>Erst am Ende runden.</li></ul>",
+   "faelle": [
+    {
+     "id": "sv-fr-1",
+     "titel": "Leistungsangabe umrechnen",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: In einem älteren Prospekt steht für einen Motor „136 PS“. Der Kunde möchte die Leistung in Kilowatt wissen. Rechne mit 1 PS (metrisch) = 735,5 W. Wie viele kW sind das? Runde auf eine Nachkommastelle.",
+     "einheit": "kW",
+     "wert": 100,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 184.9,
+       "warum": "Durch 0,7355 geteilt statt damit multipliziert. Ein kW ist größer als ein PS, der kW-Wert muss also kleiner sein."
+      },
+      {
+       "wert": 101.4,
+       "warum": "Mit 746 W je PS gerechnet. Das ist die englische horsepower; die metrische PS hat 735,5 W."
+      }
+     ],
+     "erklaerung": "1 PS (metrisch) = 735,4988 W (NIST SP 811). 136 · 735,5 W = 100 028 W = 100,03 kW, gerundet 100,0 kW. Gesetzliche Einheit der Leistung ist das Watt (§ 2 MEG). Überschlag: kW-Wert ist rund drei Viertel des PS-Werts."
+    },
+    {
+     "id": "sv-fr-2",
+     "titel": "Durchschnittsverbrauch nach einer Messfahrt",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Nach einer Messfahrt über 645 km werden bis zum ersten Abschalten der Zapfpistole 38,7 l nachgetankt. Wie hoch ist der Durchschnittsverbrauch in l/100 km? Runde auf eine Nachkommastelle.",
+     "einheit": "l/100 km",
+     "wert": 6,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 16.7,
+       "warum": "Kilometer durch Liter gerechnet. Das ist die Reichweite je Liter (km/l), nicht der Verbrauch je 100 km."
+      },
+      {
+       "wert": 0.06,
+       "warum": "Liter durch Kilometer gerechnet, aber nicht mit 100 multipliziert. Das ist der Verbrauch je Kilometer."
+      }
+     ],
+     "erklaerung": "Verbrauch = Liter / Kilometer · 100 = 38,7 l / 645 km · 100 = 0,06 l/km · 100 = 6,0 l/100 km. Die nachgetankte Menge entspricht nur dann dem Verbrauch, wenn vor und nach der Fahrt gleich voll getankt wurde."
+    },
+    {
+     "id": "sv-fr-3",
+     "titel": "Handkraft am Schraubenschlüssel",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Eine Schraube soll mit 140 Nm angezogen werden (Beispielwert; im Auftrag gilt immer die Herstellervorgabe). Die Hand greift 35 cm vom Schraubenmittelpunkt entfernt an, die Kraft wirkt senkrecht zum Schlüssel. Welche Handkraft in N ist nötig? Runde auf ganze N.",
+     "einheit": "N",
+     "wert": 400,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 49,
+       "warum": "Drehmoment und Hebelarm multipliziert. Gesucht ist die Kraft: F = M / r."
+      },
+      {
+       "wert": 4,
+       "warum": "Hebelarm in cm eingesetzt. Nm verlangt den Hebelarm in Metern: 35 cm = 0,35 m."
+      }
+     ],
+     "erklaerung": "Drehmoment = Kraft · senkrechter Hebelarm, also F = M / r = 140 Nm / 0,35 m = 400 N. Je länger der Hebelarm, desto kleiner die nötige Kraft; wirkt die Kraft schräg, zählt nur ihr senkrechter Anteil (Hebelgesetz)."
+    },
+    {
+     "id": "sv-fr-4",
+     "titel": "Hubraum nach der Instandsetzung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Vierzylindermotor hat 80,5 mm Hub. Die Zylinder werden von 79,5 mm auf das Übermaß 80,0 mm Bohrung gebracht und Übermaßkolben eingebaut. Wie groß ist der Gesamthubraum nach der Instandsetzung? Runde auf ganze cm³.",
+     "einheit": "cm³",
+     "wert": 1619,
+     "toleranz": 0.002,
+     "fehlbilder": [
+      {
+       "wert": 1598,
+       "warum": "Mit der alten Bohrung 79,5 mm gerechnet. Nach dem Aufbohren gilt die neue Bohrung 80,0 mm."
+      },
+      {
+       "wert": 405,
+       "warum": "Nur den Hubraum eines Zylinders berechnet; der Gesamthubraum ist Vh mal Zylinderzahl."
+      },
+      {
+       "wert": 6474,
+       "warum": "π · d² · s ohne Teilung durch 4 gerechnet. Die Kreisfläche ist π · d² / 4."
+      }
+     ],
+     "erklaerung": "In cm umrechnen: d = 8,00 cm, s = 8,05 cm. Kolbenfläche A = π · 8,00² / 4 = 50,27 cm². Vh = 50,27 cm² · 8,05 cm = 404,64 cm³. VH = 4 · 404,64 cm³ = 1618,55 cm³, gerundet 1619 cm³. Vorher waren es 1598 cm³; der Hubraum wächst also um rund 20 cm³."
+    },
+    {
+     "id": "sv-fr-5",
+     "titel": "Verdichtung nach dem Planen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Zylinder hat Vh = 499 cm³ und vor der Bearbeitung einen Verdichtungsraum Vc = 47,0 cm³. Durch das Planen des Zylinderkopfs wird Vc um 1,8 cm³ kleiner. Berechne das neue Verdichtungsverhältnis ε. Eingabe ohne „: 1“, eine Nachkommastelle.",
+     "einheit": "–",
+     "wert": 12,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 11.6,
+       "warum": "Das ist das Verdichtungsverhältnis vor dem Planen; Vc wurde nicht verkleinert."
+      },
+      {
+       "wert": 11,
+       "warum": "Vh / Vc gerechnet. Im Zähler steht der ganze Zylinderraum Vh + Vc."
+      }
+     ],
+     "erklaerung": "Neues Vc = 47,0 cm³ − 1,8 cm³ = 45,2 cm³. ε = (Vh + Vc) / Vc = (499 + 45,2) / 45,2 = 544,2 / 45,2 = 12,04, gerundet 12,0. Vorher: 546 / 47 = 11,6. Ein kleiner Abtrag erhöht die Verdichtung spürbar; wie viel abgetragen werden darf und welche Dichtungsdicke dann einzubauen ist, legt der Hersteller fest."
+    },
+    {
+     "id": "sv-fr-6",
+     "titel": "Drehmoment im Leistungspunkt",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Motor gibt laut Datenblatt 110 kW bei 5500 1/min ab. Welches Drehmoment liegt in diesem Betriebspunkt an? Runde auf ganze Nm.",
+     "einheit": "Nm",
+     "wert": 191,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 3,
+       "warum": "Drehzahl nicht von 1/min in 1/s umgerechnet: 110 000 / (2 · π · 5500) = 3,2 Nm."
+      },
+      {
+       "wert": 20,
+       "warum": "Leistung nur durch die Drehzahl geteilt, ohne 2 · π und ohne Umrechnung auf Sekunden."
+      }
+     ],
+     "erklaerung": "n = 5500 / 60 = 91,67 1/s. ω = 2 · π · n = 575,96 1/s. M = P / ω = 110 000 W / 575,96 1/s = 190,99 Nm, gerundet 191 Nm. Kontrolle mit der Zahlenwertgleichung: M = 9550 · P / n = 9550 · 110 / 5500 = 191 Nm."
+    },
+    {
+     "id": "sv-fr-7",
+     "titel": "Generatordrehzahl im Leerlauf",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Die Riemenscheibe an der Kurbelwelle hat 140 mm, die am Generator 56 mm Durchmesser. Der Motor dreht im Leerlauf mit 750 1/min. Mit welcher Drehzahl dreht der Generator (Schlupf vernachlässigen)? Ganze 1/min.",
+     "einheit": "1/min",
+     "wert": 1875,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 300,
+       "warum": "Durchmesserverhältnis verkehrt angewendet. Die kleinere Scheibe muss schneller drehen, weil beide dieselbe Riemengeschwindigkeit haben."
+      }
+     ],
+     "erklaerung": "Beide Scheiben haben dieselbe Umfangsgeschwindigkeit, daher n1 · d1 = n2 · d2. i = d2 / d1 = 56 / 140 = 0,4 (Übersetzung ins Schnelle). n2 = n1 / i = 750 / 0,4 = 1875 1/min."
+    },
+    {
+     "id": "sv-fr-8",
+     "titel": "Achsantrieb aus Zähnezahlen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Im Achsantrieb hat das Antriebskegelrad 11 Zähne, das Tellerrad 43 Zähne. Die Gelenkwelle dreht mit 2800 1/min. Mit welcher Drehzahl dreht das Tellerrad? Runde auf ganze 1/min.",
+     "einheit": "1/min",
+     "wert": 716,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 10945,
+       "warum": "Mit der Übersetzung multipliziert. Bei i größer 1 (ins Langsame) dreht der Abtrieb langsamer."
+      },
+      {
+       "wert": 88,
+       "warum": "Die Differenz der Zähnezahlen (32) verwendet. Maßgeblich ist das Verhältnis 43 / 11."
+      }
+     ],
+     "erklaerung": "i = z Abtrieb / z Antrieb = 43 / 11 = 3,909. n Tellerrad = n Antrieb / i = 2800 / 3,909 = 716,3 1/min, gerundet 716 1/min. Im gleichen Verhältnis steigt (ohne Verluste) das Drehmoment."
+    },
+    {
+     "id": "sv-fr-9",
+     "titel": "Kolbenkraft eines Druckluftzylinders",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein einfach wirkender Druckluftzylinder einer Montagevorrichtung hat 80 mm Kolbendurchmesser. Das Manometer zeigt 6,5 bar, der Umgebungsdruck beträgt 1,0 bar. Welche Kolbenkraft ergibt sich (Reibung und Rückstellfeder vernachlässigt)? Ergebnis in N, ganze Zahl.",
+     "einheit": "N",
+     "wert": 3267,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 3770,
+       "warum": "Mit dem Absolutdruck 7,5 bar gerechnet. Auf der Kolbenrückseite wirkt der Umgebungsdruck, für die Kraft zählt der Überdruck."
+      },
+      {
+       "wert": 13069,
+       "warum": "Fläche als π · d² ohne Teilung durch 4 gerechnet."
+      },
+      {
+       "wert": 32673,
+       "warum": "6,5 bar als 6,5 N/mm² eingesetzt. 1 bar = 0,1 N/mm²."
+      }
+     ],
+     "erklaerung": "Das Manometer zeigt den Überdruck; auf der Gegenseite des Kolbens wirkt der Umgebungsdruck. p = 6,5 bar = 0,65 N/mm². A = π · 80² / 4 = 5026,5 mm². F = p · A = 0,65 N/mm² · 5026,5 mm² = 3267 N."
+    },
+    {
+     "id": "sv-fr-10",
+     "titel": "Verdichten im Kompressor",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Kolbenkompressor saugt Luft mit Umgebungsdruck 1,0 bar an und verdichtet sie auf ein Achtel ihres Volumens. Die Temperatur soll gleich bleiben. Welchen Überdruck zeigt das Manometer? Ergebnis in bar, ganze Zahl.",
+     "einheit": "bar",
+     "wert": 7,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 8,
+       "warum": "Das ist der Absolutdruck. Das Manometer zeigt den Überdruck, also 1 bar weniger."
+      },
+      {
+       "wert": 9,
+       "warum": "Umgebungsdruck zum Absolutdruck addiert statt abgezogen."
+      }
+     ],
+     "erklaerung": "Boyle-Mariotte (Temperatur konstant): p1 · V1 = p2 · V2 mit Absolutdrücken. p2 = p1 · V1 / V2 = 1,0 bar · 8 = 8,0 bar absolut. Überdruck = 8,0 bar − 1,0 bar = 7 bar. In Wirklichkeit erwärmt sich die Luft beim Verdichten; die Annahme gleicher Temperatur ist eine Vereinfachung."
+    },
+    {
+     "id": "sv-fr-11",
+     "titel": "Reifendruck nach der Autobahnfahrt",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Ein Kunde hat seine Reifen bei 15 °C auf 2,40 bar Überdruck gefüllt. Nach einer Autobahnfahrt misst er bei 45 °C Reifentemperatur nach und will Luft ablassen, weil der Druck „zu hoch“ sei. Welchen Überdruck erwartest du rechnerisch? Volumen als gleichbleibend annehmen, Umgebungsdruck 1,0 bar. Runde auf zwei Nachkommastellen.",
+     "einheit": "bar",
+     "wert": 2.75,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 7.2,
+       "warum": "Temperaturen in °C ins Verhältnis gesetzt. Gasgesetze gelten nur mit Kelvin."
+      },
+      {
+       "wert": 2.65,
+       "warum": "Überdruck statt Absolutdruck ins Gasgesetz eingesetzt."
+      }
+     ],
+     "erklaerung": "Bei gleichem Volumen gilt p2 = p1 · T2 / T1 mit Absolutdruck und Kelvin. p1 = 2,40 + 1,0 = 3,40 bar absolut, T1 = 288,15 K, T2 = 318,15 K. p2 = 3,40 · 318,15 / 288,15 = 3,754 bar absolut, also 2,75 bar Überdruck. Der Anstieg ist normal; wer warm auf den Kaltwert ablässt, hat nach dem Abkühlen zu wenig Druck. Fülldruck nach Herstellervorgabe, gemessen am kalten Reifen (siehe Thema Reifendruckkontrollsysteme)."
+    },
+    {
+     "id": "sv-fr-12",
+     "titel": "Wirkungsgrad im Bestpunkt",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Im Kennfeld eines Dieselmotors steht im besten Punkt ein spezifischer Kraftstoffverbrauch von 210 g/kWh. Heizwert des Diesels 42,5 MJ/kg. Wie groß ist der effektive Wirkungsgrad in diesem Punkt? Ergebnis in %, eine Nachkommastelle.",
+     "einheit": "%",
+     "wert": 40.3,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 11.2,
+       "warum": "1 kWh nicht in 3,6 MJ umgerechnet: 1 / (0,21 · 42,5)."
+      },
+      {
+       "wert": 247.9,
+       "warum": "Kehrwert gebildet (Aufwand durch Nutzen). Ein Wirkungsgrad über 100 % ist unmöglich."
+      }
+     ],
+     "erklaerung": "Für 1 kWh Arbeit (= 3,6 MJ) braucht der Motor 0,210 kg Kraftstoff. Zugeführte Energie: 0,210 kg · 42,5 MJ/kg = 8,925 MJ. η = Nutzen / Aufwand = 3,6 MJ / 8,925 MJ = 0,4034 = 40,3 %. Formel: η = 3,6 / (be in kg/kWh · Hu in MJ/kg)."
+    },
+    {
+     "id": "sv-fr-13",
+     "titel": "Leistungsaufnahme einer Hebebühne",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Eine elektrohydraulische Hebebühne hebt Fahrzeug und Tragarme (zusammen 2200 kg) gleichmäßig mit 0,04 m/s. Wirkungsgrad Elektromotor 0,85, Wirkungsgrad Pumpe und Hydraulik 0,75, g = 9,81 m/s². Welche elektrische Leistung nimmt der Motor auf? Ergebnis in kW, zwei Nachkommastellen.",
+     "einheit": "kW",
+     "wert": 1.35,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 0.86,
+       "warum": "Das ist die Nutzleistung zum Heben; die Verluste in Motor und Hydraulik fehlen."
+      },
+      {
+       "wert": 0.55,
+       "warum": "Nutzleistung mit dem Gesamtwirkungsgrad multipliziert statt dividiert. Die Aufnahme muss größer als die Nutzleistung sein."
+      },
+      {
+       "wert": 1.08,
+       "warum": "Mit dem Mittelwert der Wirkungsgrade (0,8) gerechnet. Hintereinander geschaltete Wirkungsgrade werden multipliziert."
+      }
+     ],
+     "erklaerung": "Gewichtskraft F = 2200 kg · 9,81 m/s² = 21 582 N. Nutzleistung P = F · v = 21 582 N · 0,04 m/s = 863,3 W. Gesamtwirkungsgrad η = 0,85 · 0,75 = 0,6375. Aufnahme P zu = 863,3 W / 0,6375 = 1354 W = 1,35 kW. Anlauf und Beschleunigung sind dabei nicht berücksichtigt."
+    },
+    {
+     "id": "sv-fr-14",
+     "titel": "Hubkraft eines Wagenhebers",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Am Pumphebel eines hydraulischen Wagenhebers greift die Hand 400 mm vom Drehpunkt an, der Pumpkolben ist 50 mm vom Drehpunkt angelenkt. Pumpkolben 12 mm, Hubkolben 48 mm Durchmesser, Handkraft 200 N senkrecht zum Hebel. Welche Kraft erzeugt der Hubkolben (Verluste vernachlässigt)? Ergebnis in kN, eine Nachkommastelle.",
+     "einheit": "kN",
+     "wert": 25.6,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 6.4,
+       "warum": "Mit dem Durchmesserverhältnis (4) statt dem Flächenverhältnis (16) gerechnet."
+      },
+      {
+       "wert": 3.2,
+       "warum": "Den Hebel vergessen und die Handkraft direkt auf den Pumpkolben gesetzt."
+      },
+      {
+       "wert": 1.6,
+       "warum": "Nur den Hebel berücksichtigt; die hydraulische Übersetzung fehlt."
+      }
+     ],
+     "erklaerung": "Hebel: Kraft am Pumpkolben = 200 N · 400 mm / 50 mm = 1600 N. Druck: A1 = π · 12² / 4 = 113,1 mm², p = 1600 N / 113,1 mm² = 14,15 N/mm² (141,5 bar). Hubkolben: A2 = π · 48² / 4 = 1809,6 mm², F = 14,15 N/mm² · 1809,6 mm² = 25 600 N = 25,6 kN. Kurz: 200 N · 8 · (48/12)² = 200 N · 8 · 16."
+    },
+    {
+     "id": "sv-fr-15",
+     "titel": "Treibhausgas je Kilometer",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Diesel-Pkw verbraucht im Durchschnitt 6,5 l/100 km. Rechne mit dem Wert aus Anlage 1 NEHG 2022 für Gasöl ohne Beimischung (2,67 kg je Liter). Wie viel Gramm CO2 entstehen je Kilometer? Runde auf ganze g/km.",
+     "einheit": "g/km",
+     "wert": 174,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 17,
+       "warum": "Liter je 100 km mit kg je Liter multipliziert: Das sind 17,4 kg je 100 km, nicht Gramm je Kilometer."
+      },
+      {
+       "wert": 155,
+       "warum": "Mit dem Benzinwert 2,38 kg/l gerechnet; für Diesel gilt 2,67 kg/l."
+      }
+     ],
+     "erklaerung": "6,5 l/100 km = 0,065 l/km. 0,065 l/km · 2670 g/l = 173,55 g/km, gerundet 174 g/km. Das ist eine Abschätzung aus dem tatsächlichen Verbrauch mit dem gesetzlichen Faktor, kein Messwert."
+    },
+    {
+     "id": "sv-fr-16",
+     "titel": "Arbeitszeit im Kostenrahmen",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Eine Kundin gibt für eine Reparatur einen Kostenrahmen von 600,00 € inklusive 20 % Umsatzsteuer frei. Teile 214,00 € netto, Entsorgung 6,00 € netto, Stundensatz 120,00 € netto. Wie viele Arbeitsstunden passen höchstens in den Rahmen? Runde auf zwei Nachkommastellen.",
+     "einheit": "h",
+     "wert": 2.33,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 3.17,
+       "warum": "Die Umsatzsteuer vergessen: Der Rahmen ist brutto, Teile und Stundensatz sind netto."
+      },
+      {
+       "wert": 2.17,
+       "warum": "Die Steuer mit 20 % vom Bruttobetrag abgezogen (600 · 0,8). Die 20 % beziehen sich auf den Nettobetrag."
+      }
+     ],
+     "erklaerung": "Netto-Rahmen = 600,00 € / 1,2 = 500,00 € (§ 10 Abs. 1 UStG 1994: 20 % der Bemessungsgrundlage). Abzüglich Teile und Entsorgung: 500,00 − 214,00 − 6,00 = 280,00 €. Arbeitszeit = 280,00 € / 120,00 € je h = 2,33 h (rund 2 h 20 min). Kontrolle: (220 + 2,333 · 120) · 1,2 = 600,00 €."
+    },
+    {
+     "id": "sv-fr-17",
+     "titel": "Welcher Druck gehört in die Rechnung?",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Lehrling soll zwei Aufgaben rechnen: (1) die Kraft eines Druckluftzylinders bei 6 bar Manometeranzeige, (2) den Druck, nachdem eine Luftmenge bei gleicher Temperatur auf die Hälfte ihres Volumens verdichtet wurde. Welche Zuordnung ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Bei (1) den Überdruck, bei (2) den Absolutdruck einsetzen."
+      },
+      {
+       "id": "b",
+       "text": "Bei beiden Aufgaben den Überdruck, weil das Manometer ihn anzeigt.",
+       "warum": "Gasgesetze gelten nur mit Absolutdruck; mit Überdruck ergibt (2) einen falschen Wert."
+      },
+      {
+       "id": "c",
+       "text": "Bei beiden Aufgaben den Absolutdruck, weil er genauer ist.",
+       "warum": "Auf der Kolbenrückseite wirkt der Umgebungsdruck; für die Kraft zählt nur der Überdruck."
+      },
+      {
+       "id": "d",
+       "text": "Bei (1) den Absolutdruck, bei (2) den Überdruck einsetzen.",
+       "warum": "Genau verkehrt: Die Kraft folgt aus dem Überdruck, das Gasgesetz braucht den Absolutdruck."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Ein Manometer zeigt den Überdruck gegenüber der Umgebung. Die Kraft eines Kolbens ergibt sich aus der Druckdifferenz zwischen beiden Seiten, also aus dem Überdruck. Boyle-Mariotte (p · V = konstant) gilt für die Gasmenge selbst und verlangt den Absolutdruck = Überdruck + Umgebungsdruck."
+    },
+    {
+     "id": "sv-fr-18",
+     "titel": "Druckeinheiten",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Hydraulikdruck wird in bar angegeben, die Kolbenfläche in mm². Welcher Zusammenhang ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "1 bar = 1 000 000 Pa, also 1 N/mm²",
+       "warum": "1 N/mm² sind 10 bar; der Faktor ist um zehn zu groß."
+      },
+      {
+       "id": "b",
+       "text": "1 bar = 100 000 Pa, also 0,1 N/mm²"
+      },
+      {
+       "id": "c",
+       "text": "1 bar = 100 000 Pa, also 10 N/mm²",
+       "warum": "10 N gelten je cm², nicht je mm²; 1 cm² hat 100 mm²."
+      },
+      {
+       "id": "d",
+       "text": "1 bar = 1000 Pa, also 0,001 N/mm²",
+       "warum": "Verwechslung mit 1 bar = 1000 hPa; 1000 Pa sind nur 10 hPa."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach § 2 Abs. 3 MEG ist 1 bar = 10⁵ Pa, und 1 Pa = 1 N/m². 1 m² hat 1 000 000 mm², daher 100 000 N/m² = 0,1 N/mm² = 10 N/cm². Merkhilfe: bar mal 0,1 ergibt N/mm²."
+    },
+    {
+     "id": "sv-fr-19",
+     "titel": "Elektromotor mit Verlusten",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Beispielwerte: Ein Elektromotor nimmt 2,0 kW elektrische Leistung auf und gibt an der Welle 1,7 kW ab. Welche Aussage ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Wirkungsgrad ist 1,18; man teilt die Aufnahme durch die Abgabe.",
+       "warum": "Das ist der Kehrwert; ein Wirkungsgrad über 1 würde Energie aus dem Nichts erzeugen."
+      },
+      {
+       "id": "b",
+       "text": "Der Wirkungsgrad ist 0,85; die fehlenden 0,3 kW werden zu Wärme."
+      },
+      {
+       "id": "c",
+       "text": "Der Wirkungsgrad ist 0,85; die 0,3 kW fließen ungenutzt ins Netz zurück.",
+       "warum": "Die Verlustleistung geht durch Reibung und Erwärmung verloren und wird nicht zurückgespeist."
+      },
+      {
+       "id": "d",
+       "text": "Der Wirkungsgrad ist 0,15, weil er den Verlustanteil beschreibt.",
+       "warum": "0,15 ist der Verlustanteil 1 − η, nicht der Wirkungsgrad."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Wirkungsgrad = Nutzen / Aufwand = 1,7 kW / 2,0 kW = 0,85. Er ist immer kleiner als 1, weil Verluste wie Reibung auftreten; die Verlustleistung von 0,3 kW wird im Motor zu Wärme."
+    },
+    {
+     "id": "sv-fr-20",
+     "titel": "Batterie wird im Stadtbetrieb nicht voll",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Seit eine andere Werkstatt den Generator getauscht hat, wird die Batterie im Kurzstrecken- und Stadtbetrieb nicht mehr voll. Ladespannung bei 2500 1/min in Ordnung, im Leerlauf mit Verbrauchern deutlich niedriger als bei einem gleichen Vergleichsfahrzeug. Am Generator sitzt eine Riemenscheibe mit sichtbar größerem Durchmesser als am Vergleichsfahrzeug, Riemen und Spannung sind in Ordnung. Welche Erklärung passt zum Befund?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die größere Scheibe erhöht die Generatordrehzahl, der Regler regelt deshalb ab.",
+       "warum": "Größerer Durchmesser am Abtrieb heißt größere Übersetzung, der Generator dreht langsamer."
+      },
+      {
+       "id": "b",
+       "text": "Der Scheibendurchmesser ist egal, solange der Riemen richtig gespannt ist.",
+       "warum": "Das Drehzahlverhältnis folgt direkt aus dem Verhältnis der Scheibendurchmesser."
+      },
+      {
+       "id": "c",
+       "text": "Die größere Scheibe senkt die Generatordrehzahl; im Leerlauf fehlt Ladung."
+      },
+      {
+       "id": "d",
+       "text": "Die größere Scheibe erhöht nur den Schlupf, die Drehzahl bleibt dabei gleich.",
+       "warum": "Auch ohne Schlupf ändert sich die Drehzahl, weil n2 = n1 · d1 / d2 ist."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Beim Riementrieb gilt n1 · d1 = n2 · d2. Mit größerer Generatorscheibe dreht der Generator bei gleicher Motordrehzahl langsamer als vorgesehen; bei hoher Drehzahl reicht das noch, im Leerlauf nicht mehr. Prüfen: Scheibe und Generator mit der Teilenummer nach Herstellervorgabe vergleichen."
+    },
+    {
+     "id": "sv-fr-21",
+     "titel": "Mehrverbrauch nach dem Räderwechsel",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde hat größere Räder montiert. Rechenbeispiel: Der Abrollumfang ist um 4 % größer als bei der Serienbereifung. Mit der Tankmethode und dem Kilometerzähler ermittelt er jetzt 7,8 l/100 km statt bisher 7,5 l/100 km und beanstandet Mehrverbrauch. Was erklärst du ihm zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Kilometerzähler zählt bei größeren Rädern zu viel, der Verbrauch ist also höher.",
+       "warum": "Umgekehrt: Je Radumdrehung legt das Fahrzeug mehr Weg zurück, der Zähler zählt zu wenig."
+      },
+      {
+       "id": "b",
+       "text": "Der Zähler zeigt rund 4 % zu wenig km; je echtem Kilometer bleibt es bei 7,5 l/100 km."
+      },
+      {
+       "id": "c",
+       "text": "Größere Räder erhöhen den Verbrauch immer genau um ihren Mehrumfang, hier also um 4 %.",
+       "warum": "Für einen solchen festen Zusammenhang gibt es keine Grundlage; der Befund ist durch den Messfehler erklärt."
+      },
+      {
+       "id": "d",
+       "text": "Das Steuergerät spritzt wegen der größeren Räder mehr ein, das Kennfeld muss angepasst werden.",
+       "warum": "Für eine Mehreinspritzung gibt es keinen Hinweis; die Rechnung erklärt den Befund vollständig."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Der Wegstreckenzähler rechnet mit dem Serienumfang. Bei 4 % größerem Abrollumfang ist die echte Strecke 4 % länger als angezeigt. 7,8 l/100 km / 1,04 = 7,5 l/100 km: Der Verbrauch je echtem Kilometer hat sich nicht verändert. Ob die Räder zulässig sind, ist gesondert zu klären (siehe Thema Reifen und Felgen)."
+    },
+    {
+     "id": "sv-fr-22",
+     "titel": "Bremsen aus doppelter Geschwindigkeit",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Fahrzeug bremst einmal aus 50 km/h und einmal aus 100 km/h bis zum Stillstand. Wie viel Bewegungsenergie müssen die Bremsen im zweiten Fall in Wärme umwandeln?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die doppelte Energie, weil die Geschwindigkeit doppelt so hoch ist.",
+       "warum": "Die Geschwindigkeit geht im Quadrat ein, nicht linear."
+      },
+      {
+       "id": "b",
+       "text": "Die gleiche Energie, weil die Masse des Fahrzeugs gleich bleibt.",
+       "warum": "Die Energie hängt von Masse und Geschwindigkeit ab."
+      },
+      {
+       "id": "c",
+       "text": "Die vierfache Energie, weil die Geschwindigkeit im Quadrat eingeht."
+      },
+      {
+       "id": "d",
+       "text": "Die achtfache Energie, weil sich auch Bremsweg und Zeit verdoppeln.",
+       "warum": "Bremsweg und Zeit bestimmen die Leistung, nicht die umzuwandelnde Energie."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Bewegungsenergie E = ½ · m · v². Doppelte Geschwindigkeit ergibt 2² = 4-fache Energie, die die Bremsen bei einer Vollbremsung bis zum Stillstand als Wärme aufnehmen müssen. Darum werden Bremsen bei hohen Geschwindigkeiten so viel stärker belastet."
+    },
+    {
+     "id": "sv-fr-23",
+     "titel": "Diesel gegen Benziner im Literverbrauch",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Ein Kunde fährt zwei ähnliche Fahrzeuge. „Mein Diesel braucht 5,4 l/100 km, mein Benziner 6,0 l/100 km. Der Diesel ist also um 10 % sparsamer mit Energie.“ Was antwortest du fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Er hat recht, denn ein Liter enthält bei beiden Kraftstoffen gleich viel Energie.",
+       "warum": "Diesel hat rund 36 MJ, Benzin rund 32 MJ je Liter."
+      },
+      {
+       "id": "b",
+       "text": "Je Liter enthält Diesel mehr Energie; je 100 km brauchen beide fast gleich viel."
+      },
+      {
+       "id": "c",
+       "text": "Der Diesel braucht sogar 25 % weniger Energie, weil Diesel schwerer ist.",
+       "warum": "Mehr Energie je Liter bedeutet, dass der Liter-Vorteil kleiner wird, nicht größer."
+      },
+      {
+       "id": "d",
+       "text": "Der Benziner ist im Nachteil, weil Benzin mehr Energie je Liter enthält.",
+       "warum": "Umgekehrt: Benzin hat je Liter weniger Energie als Diesel."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Energiegehalt laut RL 2009/33/EG: Diesel 36 MJ/l, Benzin 32 MJ/l. Diesel: 5,4 · 36 = 194,4 MJ je 100 km. Benziner: 6,0 · 32 = 192,0 MJ je 100 km. Auf die Energie bezogen sind beide praktisch gleich; der Litervergleich übersieht die rund 12 % höhere Energiedichte von Diesel (Hochschulskript Paderborn)."
+    },
+    {
+     "id": "sv-fr-24",
+     "titel": "Hubraumrechnung prüfen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Lehrling berechnet den Hubraum eines Zylinders mit d = 82 mm und s = 86 mm: „π · 82² / 4 · 86 = 454 167. Weil 1 cm = 10 mm ist, teile ich durch 100: Vh = 4541,7 cm³.“ Wie beurteilst du die Rechnung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Richtig, weil 1 cm = 10 mm ist und man deshalb durch 100 teilt.",
+       "warum": "Bei Volumen gilt 1 cm³ = 10 · 10 · 10 mm³ = 1000 mm³."
+      },
+      {
+       "id": "b",
+       "text": "Die Formel ist falsch, es muss π · d · s heißen.",
+       "warum": "π · d ist der Umfang; der Hubraum ist Kreisfläche mal Hub."
+      },
+      {
+       "id": "c",
+       "text": "Das Ergebnis ist schon in cm³, weil π keine Einheit hat.",
+       "warum": "mm · mm · mm ergibt mm³; π ändert die Einheit nicht."
+      },
+      {
+       "id": "d",
+       "text": "Das Ergebnis ist in mm³; durch 1000 geteilt sind es 454,2 cm³."
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Mit d und s in mm ergibt π · d² / 4 · s ein Volumen in mm³: 454 167 mm³. 1 cm³ = 1000 mm³, also Vh = 454,2 cm³. Der Überschlag hätte den Fehler gezeigt: Ein Pkw-Zylinder mit über 4,5 Liter ist unplausibel. Tipp: d und s vorher in cm umrechnen (8,2 cm und 8,6 cm), dann kommt direkt cm³ heraus."
+    },
+    {
+     "id": "sv-fr-25",
+     "titel": "Andere Achsübersetzung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Für häufigen Anhängerbetrieb überlegt ein Kunde, die Achsübersetzung von 3,5 auf 4,0 zu ändern (Beispielwerte). Bereifung und Gänge bleiben gleich. Was ändert sich rechnerisch bei derselben Fahrgeschwindigkeit im selben Gang und bei gleichem Motordrehmoment?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Motordrehzahl sinkt, das Raddrehmoment steigt um den Faktor 4,0 / 3,5.",
+       "warum": "Bei größerem i muss der Motor für dieselbe Raddrehzahl schneller drehen."
+      },
+      {
+       "id": "b",
+       "text": "Die Motordrehzahl steigt, das Raddrehmoment sinkt um den Faktor 3,5 / 4,0.",
+       "warum": "Das Drehmoment steigt mit der Übersetzung, es sinkt nicht."
+      },
+      {
+       "id": "c",
+       "text": "Beide bleiben gleich, weil sich nur das Verhältnis im Achsgetriebe ändert.",
+       "warum": "Gerade dieses Verhältnis bestimmt Drehzahl und Moment zwischen Motor und Rad."
+      },
+      {
+       "id": "d",
+       "text": "Motordrehzahl und Raddrehmoment steigen beide um den Faktor 4,0 / 3,5."
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Motordrehzahl = Raddrehzahl · i gesamt; Raddrehmoment = Motordrehmoment · i gesamt · η. Wächst die Achsübersetzung von 3,5 auf 4,0, steigen beide um 4,0 / 3,5 = 1,14, also um rund 14 %. Mehr Zugkraft wird mit höherer Drehzahl bei Konstantfahrt erkauft. Ob die Änderung zulässig ist, klärst du nach dem Thema „Umbauten und Änderungen“."
+    },
+    {
+     "id": "sv-fr-26",
+     "titel": "Verbrauchsmessung planen",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Ein Kunde beanstandet hohen Verbrauch. Du willst den Verbrauch mit der Tankmethode selbst nachmessen. Bringe die Schritte in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Bis zum ersten Abschalten der Zapfpistole volltanken und dabei den Kilometerstand notieren."
+      },
+      {
+       "id": "s2",
+       "text": "Eine möglichst lange, für den Kunden typische Strecke fahren."
+      },
+      {
+       "id": "s3",
+       "text": "Wieder bis zum ersten Abschalten der Zapfpistole volltanken."
+      },
+      {
+       "id": "s4",
+       "text": "Nachgetankte Liter und gefahrene Kilometer ablesen."
+      },
+      {
+       "id": "s5",
+       "text": "Verbrauch berechnen: Liter durch Kilometer mal 100."
+      },
+      {
+       "id": "s6",
+       "text": "Ergebnis auf Messfehler prüfen, etwa auf einen geänderten Abrollumfang der Reifen."
+      }
+     ],
+     "erklaerung": "Die nachgetankte Menge entspricht nur dann dem Verbrauch, wenn der Tank am Anfang und am Ende gleich voll ist; deshalb zweimal bis zum ersten Abschalten. Eine lange Strecke verkleinert den Einfluss kleiner Unterschiede beim Volltanken. Gerechnet wird erst mit beiden Messwerten, und erst danach kann man das Ergebnis auf Messfehler wie einen falsch zählenden Wegstreckenzähler prüfen."
+    }
+   ],
+   "offen": [
+    {
+     "id": "sv-fr-o1",
+     "stufe": 2,
+     "frage": "Erkläre einem Lehrling den Unterschied zwischen Überdruck und Absolutdruck. Wann setzt du welchen Druck in eine Rechnung ein? Nenne auch die Umrechnung von bar in N/mm².",
+     "erwartung": [
+      "Ein übliches Manometer zeigt den Überdruck gegenüber der Umgebung an.",
+      "Der Absolutdruck ist der Überdruck plus der Umgebungsdruck.",
+      "In die Gasgesetze, also Boyle-Mariotte und die Erwärmung bei gleichem Volumen, gehört der Absolutdruck.",
+      "Für die Kraft eines Druckluftzylinders zählt der Überdruck, weil auf der Gegenseite des Kolbens der Umgebungsdruck wirkt.",
+      "1 bar sind 100 000 Pa, das entspricht 0,1 N/mm²."
+     ]
+    },
+    {
+     "id": "sv-fr-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde beanstandet nach dem Umstieg auf größere Räder einen höheren Verbrauch. Beschreibe, wie du den Verbrauch nachprüfst, welche Messfehler du ausschließt und wie du dem Kunden das Ergebnis erklärst.",
+     "erwartung": [
+      "Der Verbrauch wird mit der Tankmethode über eine möglichst lange Strecke ermittelt, wobei am Anfang und am Ende bis zum ersten Abschalten der Zapfpistole getankt wird.",
+      "Der Verbrauch in l/100 km ist die nachgetankte Menge in Litern geteilt durch die gefahrenen Kilometer mal 100.",
+      "Ein größerer Abrollumfang lässt den Wegstreckenzähler zu wenig Kilometer zählen, sodass der berechnete Verbrauch zu hoch erscheint.",
+      "Der gemessene Verbrauch ist auf die tatsächlich gefahrene Strecke umzurechnen, bevor man ihn mit dem früheren Wert vergleicht.",
+      "Vergleicht der Kunde Fahrzeuge mit Diesel und Benzin, muss der Energiegehalt je Liter berücksichtigt werden: Diesel rund 36 MJ, Benzin rund 32 MJ."
+     ]
+    },
+    {
+     "id": "sv-fr-o3",
+     "stufe": 2,
+     "frage": "Erkläre, wie ein Zahnrad- oder Riementrieb Drehzahl und Drehmoment verändert und warum die Leistung dabei nicht größer wird.",
+     "erwartung": [
+      "Die Übersetzung ist die Antriebsdrehzahl geteilt durch die Abtriebsdrehzahl, bei Zahnrädern gleich der Zähnezahl des Abtriebs geteilt durch die Zähnezahl des Antriebs.",
+      "Beim Riementrieb gilt i = n1 / n2 = d2 / d1, weil beide Scheiben dieselbe Umfangsgeschwindigkeit haben.",
+      "Bei einer Übersetzung ins Langsame (i größer 1) sinkt die Drehzahl und das Drehmoment steigt.",
+      "Die Leistung ist Drehmoment mal Winkelgeschwindigkeit, also P = 2 · π · n · M.",
+      "Ohne Verluste bleibt die Leistung gleich; real geht ein Teil verloren, bei Schaltgetrieben liegt der Wirkungsgrad laut Hochschulskript bei 95 bis 98 %."
+     ]
+    },
+    {
+     "id": "sv-fr-o4",
+     "stufe": 3,
+     "frage": "Eine Kundin gibt einen Kostenrahmen in Euro inklusive Umsatzsteuer frei. Beschreibe, wie du berechnest, wie viel Arbeitszeit darin Platz hat, und welche Rechenfehler du dabei vermeidest.",
+     "erwartung": [
+      "Die Umsatzsteuer beträgt 20 % der Bemessungsgrundlage, also des Nettobetrags (§ 10 Abs. 1 UStG 1994).",
+      "Den Nettorahmen erhält man, indem man den Bruttobetrag durch 1,2 teilt.",
+      "Vom Nettorahmen werden Teile und Nebenkosten netto abgezogen; der Rest geteilt durch den Netto-Stundensatz ergibt die mögliche Arbeitszeit.",
+      "Die Steuer darf nicht mit 20 % vom Bruttobetrag abgezogen werden, weil sich der Prozentsatz auf den Nettobetrag bezieht.",
+      "Gerechnet wird mit ungerundeten Zwischenwerten, gerundet wird erst am Schluss."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Hubraum",
+     "kurz": "Volumen, das der Kolben auf seinem Hub verdrängt: Kolbenfläche mal Hub, beim Gesamthubraum mal Zylinderzahl."
+    },
+    {
+     "wort": "Verdichtungsraum",
+     "kurz": "Der Raum, der über dem Kolben in seiner obersten Stellung übrig bleibt (Vc)."
+    },
+    {
+     "wort": "Verdichtungsverhältnis",
+     "kurz": "Verhältnis aus dem ganzen Zylinderraum (Vh + Vc) und dem Verdichtungsraum Vc."
+    },
+    {
+     "wort": "Überdruck",
+     "kurz": "Druck gegenüber der Umgebung, so wie ihn ein übliches Manometer anzeigt."
+    },
+    {
+     "wort": "Absolutdruck",
+     "kurz": "Überdruck plus Umgebungsdruck; diesen Druck verlangen die Gasgesetze."
+    },
+    {
+     "wort": "Übersetzung",
+     "kurz": "Antriebsdrehzahl geteilt durch Abtriebsdrehzahl; größer 1 bedeutet ins Langsame mit mehr Drehmoment."
+    },
+    {
+     "wort": "Wirkungsgrad",
+     "kurz": "Nutzbare Energie oder Leistung geteilt durch die aufgewandte; real immer kleiner als 1."
+    },
+    {
+     "wort": "Spezifischer Kraftstoffverbrauch",
+     "kurz": "Kraftstoffmasse je abgegebener Arbeit, meist in g/kWh; je kleiner, desto besser der Wirkungsgrad."
+    },
+    {
+     "wort": "Heizwert",
+     "kurz": "Energie, die bei der Verbrennung je Kilogramm Kraftstoff frei wird, wenn das Wasser im Abgas gasförmig bleibt."
+    },
+    {
+     "wort": "Bemessungsgrundlage",
+     "kurz": "Der Betrag, von dem die Umsatzsteuer berechnet wird; auf der Werkstattrechnung der Nettobetrag."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Hubraum je Zylinder",
+     "formel": "Vh = π · d² / 4 · s",
+     "einheiten": "d = Bohrung, s = Hub; beide in cm ergibt cm³ (1 cm³ = 1000 mm³)",
+     "beispiel": "Rechenbeispiel: d = 8,0 cm, s = 9,0 cm: π · 64 / 4 · 9 = 452,4 cm³."
+    },
+    {
+     "name": "Gesamthubraum",
+     "formel": "VH = Vh · z",
+     "einheiten": "z = Zylinderzahl; Vh und VH in cm³ (1000 cm³ = 1 l)",
+     "beispiel": "Rechenbeispiel: 452,4 cm³ · 4 = 1809,6 cm³ ≈ 1,8 l."
+    },
+    {
+     "name": "Verdichtungsverhältnis",
+     "formel": "ε = (Vh + Vc) / Vc",
+     "einheiten": "Vh und Vc in derselben Einheit; ε ohne Einheit, angegeben als ε : 1",
+     "beispiel": "Rechenbeispiel: (452,4 cm³ + 45,0 cm³) / 45,0 cm³ = 11,05, also 11,05 : 1."
+    },
+    {
+     "name": "Streckenverbrauch",
+     "formel": "B = V / s · 100",
+     "einheiten": "V in l, s in km, B in l/100 km",
+     "beispiel": "Rechenbeispiel: 42,0 l / 600 km · 100 = 7,0 l/100 km."
+    },
+    {
+     "name": "CO2 aus dem Verbrauch",
+     "formel": "CO2 je km = B / 100 · Faktor",
+     "einheiten": "B in l/100 km; Faktor in g/l (Anlage 1 NEHG 2022: Benzin 2380 g/l, Gasöl 2670 g/l, jeweils ohne Beimischung)",
+     "beispiel": "Rechenbeispiel: 7,0 l/100 km Benzin: 0,07 l/km · 2380 g/l = 166,6 g/km."
+    },
+    {
+     "name": "Drehmoment am Hebel",
+     "formel": "M = F · r",
+     "einheiten": "F in N, r = senkrechter Hebelarm in m, M in Nm",
+     "beispiel": "Rechenbeispiel: 250 N · 0,40 m = 100 Nm."
+    },
+    {
+     "name": "Hebelgesetz",
+     "formel": "F1 · r1 = F2 · r2",
+     "einheiten": "Kräfte in N, Hebelarme in derselben Längeneinheit",
+     "beispiel": "Rechenbeispiel: 100 N · 0,30 m = F2 · 0,05 m, also F2 = 600 N."
+    },
+    {
+     "name": "Arbeit",
+     "formel": "W = F · s",
+     "einheiten": "F in N, s in m, W in J (1 J = 1 N · m)",
+     "beispiel": "Rechenbeispiel: 500 N · 2 m = 1000 J."
+    },
+    {
+     "name": "Leistung",
+     "formel": "P = W / t; beim gleichmäßigen Heben P = m · g · v",
+     "einheiten": "W in J, t in s, P in W; m in kg, g = 9,81 m/s², v in m/s",
+     "beispiel": "Rechenbeispiel: 1000 kg · 9,81 m/s² · 0,05 m/s = 490,5 W."
+    },
+    {
+     "name": "Leistung aus Drehmoment und Drehzahl",
+     "formel": "P = 2 · π · n · M",
+     "einheiten": "n in 1/s (1/min durch 60), M in Nm, P in W",
+     "beispiel": "Rechenbeispiel: 3000 1/min = 50 1/s; 2 · π · 50 1/s · 200 Nm = 62 832 W ≈ 62,8 kW."
+    },
+    {
+     "name": "Zahlenwertgleichung Leistung",
+     "formel": "P = M · n / 9550",
+     "einheiten": "nur mit M in Nm, n in 1/min, P in kW",
+     "beispiel": "Rechenbeispiel: 200 Nm · 3000 1/min / 9550 = 62,8 kW."
+    },
+    {
+     "name": "Übersetzung Zahnradpaar",
+     "formel": "i = n an / n ab = z ab / z an",
+     "einheiten": "Drehzahlen in derselben Einheit, z = Zähnezahl; i ohne Einheit",
+     "beispiel": "Rechenbeispiel: z an = 15, z ab = 45: i = 3; 3000 1/min / 3 = 1000 1/min."
+    },
+    {
+     "name": "Übersetzung Riementrieb",
+     "formel": "i = n1 / n2 = d2 / d1",
+     "einheiten": "Index 1 = treibende Scheibe; Durchmesser in derselben Einheit; Schlupf vernachlässigt",
+     "beispiel": "Rechenbeispiel: d1 = 150 mm, d2 = 75 mm: i = 0,5; n2 = 800 1/min / 0,5 = 1600 1/min."
+    },
+    {
+     "name": "Abtriebsmoment",
+     "formel": "M ab = M an · i · η",
+     "einheiten": "Momente in Nm, i und η ohne Einheit",
+     "beispiel": "Rechenbeispiel: 200 Nm · 3 · 0,97 = 582 Nm."
+    },
+    {
+     "name": "Druck",
+     "formel": "p = F / A",
+     "einheiten": "F in N, A in mm² ergibt N/mm²; 1 N/mm² = 10 bar",
+     "beispiel": "Rechenbeispiel: 1000 N / 500 mm² = 2 N/mm² = 20 bar."
+    },
+    {
+     "name": "Hydraulische Kraftübersetzung",
+     "formel": "F2 = F1 · A2 / A1 = F1 · (d2 / d1)²",
+     "einheiten": "Flächen oder Durchmesser jeweils in derselben Einheit",
+     "beispiel": "Rechenbeispiel: 300 N · (40 mm / 10 mm)² = 300 N · 16 = 4800 N."
+    },
+    {
+     "name": "Absolutdruck",
+     "formel": "p abs = p ü + p amb",
+     "einheiten": "alle Drücke in derselben Einheit; Umgebungsdruck rund 1 bar (Normatmosphäre 1,013 bar)",
+     "beispiel": "Rechenbeispiel: 2,2 bar Überdruck + 1,0 bar = 3,2 bar absolut."
+    },
+    {
+     "name": "Gesetz von Boyle-Mariotte",
+     "formel": "p1 · V1 = p2 · V2",
+     "einheiten": "Temperatur und Gasmenge gleich; Drücke absolut",
+     "beispiel": "Rechenbeispiel: 1,0 bar · 600 cm³ = p2 · 100 cm³: p2 = 6,0 bar absolut = 5,0 bar Überdruck."
+    },
+    {
+     "name": "Gas bei gleichem Volumen",
+     "formel": "p2 = p1 · T2 / T1",
+     "einheiten": "Drücke absolut; T in K = t in °C + 273,15",
+     "beispiel": "Rechenbeispiel: 3,0 bar · 333,15 K / 293,15 K = 3,41 bar absolut."
+    },
+    {
+     "name": "Wirkungsgrad",
+     "formel": "η = P ab / P zu; hintereinander η ges = η1 · η2 · …",
+     "einheiten": "beide Leistungen in derselben Einheit; η ohne Einheit, kleiner als 1",
+     "beispiel": "Rechenbeispiel: 0,90 · 0,95 = 0,855."
+    },
+    {
+     "name": "Wirkungsgrad aus spezifischem Verbrauch",
+     "formel": "η = 3,6 / (be · Hu)",
+     "einheiten": "be in kg/kWh, Hu in MJ/kg; 3,6 MJ = 1 kWh",
+     "beispiel": "Rechenbeispiel: 250 g/kWh = 0,25 kg/kWh; 3,6 / (0,25 · 42,5) = 0,339 = 33,9 %."
+    },
+    {
+     "name": "Bewegungsenergie",
+     "formel": "E = ½ · m · v²",
+     "einheiten": "m in kg, v in m/s (km/h durch 3,6), E in J",
+     "beispiel": "Rechenbeispiel: 1500 kg, 72 km/h = 20 m/s: ½ · 1500 · 20² = 300 000 J = 300 kJ."
+    },
+    {
+     "name": "Wärmemenge",
+     "formel": "Q = m · c · ΔT",
+     "einheiten": "m in kg, c in kJ/(kg · K) (Wasser rund 4,19), ΔT in K, Q in kJ",
+     "beispiel": "Rechenbeispiel: 2 kg Wasser um 30 K: 2 · 4,19 · 30 = 251,4 kJ."
+    },
+    {
+     "name": "Umsatzsteuer",
+     "formel": "Brutto = Netto · 1,2; Netto = Brutto / 1,2; USt = Brutto / 6",
+     "einheiten": "Normalsteuersatz 20 % der Bemessungsgrundlage (§ 10 Abs. 1 UStG 1994)",
+     "beispiel": "Rechenbeispiel: 250,00 € netto · 1,2 = 300,00 € brutto; darin 50,00 € Umsatzsteuer."
+    }
+   ]
+  }
+ ]
+}

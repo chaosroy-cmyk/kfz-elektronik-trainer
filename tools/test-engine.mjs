@@ -1687,3 +1687,21 @@ test("Paket P18: Lernplan bis zum Termin, Datumsprüfung, Suche", () => {
   assert.ok(!K.suchTreffer("b", "b"), "zu kurz");
   assert.ok(!K.suchTreffer("", "x"));
 });
+
+test("Paket P18: Modul 1 A – Lernergebnisse, Kriterien und Zeiten nach § 5", () => {
+  const ma = K.MEISTERARBEIT.m1a;
+  assert.deepEqual(j(K.meisterZeit("m1a")), { minuten: 210, ende: 240, leAuswahl: null, wahl: 0, wahlAuswahl: null });   // § 5 Abs. 4: 3,5 h / 4 h
+  assert.equal(ma.para, "§ 5"); assert.equal(ma.kriterien.length, 4);
+  assert.deepEqual([...ma.kriterien], ["fachliche Richtigkeit", "Funktions- und Verwendungstauglichkeit", "Genauigkeit",
+    "Sauberkeit und Ordnung am Arbeitsplatz sowie fachgerechte Verwendung von Werkzeugen und Maschinen"]);
+  ma.kriterien.forEach((k) => assert.ok(K.MA_LEITFRAGEN[k], "Leitfrage für " + k));
+  const les = K.meisterarbeitLEs("m1a", 5, 1);
+  assert.equal(les.length, 3, "keine Wahl-Lernergebnisse");
+  assert.deepEqual([...les.map((x) => x.ref)], ["§ 5 Abs. 2 Z 1", "§ 5 Abs. 2 Z 2", "§ 5 Abs. 2 Z 3"]);
+  // Wortlaut gleich § 10 Abs. 2 Z 1–3
+  les.forEach((x, i) => { assert.equal(x.text, K.LE_2A[i].text); assert.ok(x.themen.length >= 3); });
+  assert.match(les[0].text, /zu planen$/); assert.match(les[2].text, /computergestützte Diagnoseeinrichtungen anzuwenden und die Ergebnisse auszuwerten$/);
+  const z = K.zeitplanPruefen("m1a", les, { [les[0].id]: 60, [les[1].id]: 120, [les[2].id]: 30 });
+  assert.equal(z.status, "passt"); assert.equal(z.reserve, 0);
+  assert.equal(K.zeitplanPruefen("m1a", les, { [les[0].id]: 100, [les[1].id]: 120, [les[2].id]: 30 }).status, "ueberEnde");
+});

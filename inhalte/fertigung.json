@@ -1,0 +1,1588 @@
+{
+ "bereich": "karosserie",
+ "quellen": {
+  "ka-fs-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, § 5, § 10 und Anlage 2 (Lernergebnisse auf LAP-Niveau), Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+  "ka-fs-uzh-spanen": "Universität Zürich, Physik-Institut Werkstatt (K. Bösiger), Skript „Bohren, Drehen, Fräsen“, 2009, Abschnitte Bohren, Reiben, Gewindebohren, Kernlochbohrungen, Formeln: https://werkstatt.physik.uzh.ch/files/praktikum/FrasenDrehenBohren.pdf",
+  "ka-fs-uzh-werkstatt": "Universität Zürich, Physik-Institut Werkstatt, Skript „Messtechnik, allgemeine Grundlagen“, 2009, Abschnitte Sägen und Feilen: https://werkstatt.physik.uzh.ch/files/praktikum/MesstechnikAllgemeineGrundlagen.pdf",
+  "ka-fs-dguv-metall": "DGUV Information 202-037 „Metall – Ein Handbuch für Lehrkräfte“, Abschnitt Maschinenarbeit: Bohrmaschine (deutsche Unfallversicherung, hier als Fachunterlage verwendet): https://publikationen.dguv.de/widgets/pdf/download/article/1400",
+  "ka-fs-dguv-bohr": "DGUV Information 202-068 „Sicheres Bohren“ (Aushang), Ausgabe Januar 2023: https://publikationen.dguv.de/widgets/pdf/download/article/1431",
+  "ka-fs-wuerth": "Würth Industrie Service, „DINO Technik – Technische Informationen zu Verbindungselementen“, Kap. 1 (Festigkeitsklassen, Paarung Schraube/Mutter) und Kap. 6 (Anziehverfahren und Anziehfaktor nach VDI 2230): https://www.wuerth-industrie.com/web/media/downloads/brochures/de_wis/dino-technik.pdf",
+  "ka-fs-boellhoff": "Böllhoff, „Technik rund um Schrauben“ (Druckschrift 8100), Kapitel Auswahl und Berechnung, Gewinde, Montage: https://media.boellhoff.com/files/pdf1/technik-rund-um-schrauben-de-8100.pdf",
+  "ka-fs-atlas": "Atlas Copco Tools Central Europe, Taschenbuch „Einführung in die Schraubtechnik“, Kapitel 3 bis 5: https://www.atlascopco.com/content/dam/atlas-copco/local-countries/germany/documents/Taschenbuch%20Einf%C3%BChrung%20in%20die%20Schraubtechnik.pdf",
+  "ka-fs-reyher": "F. Reyher, Produktinformation „Sichern von Schraubverbindungen“ (Darstellung nach DIN 25201-4): https://www.reyher.de/fileadmin/user_upload/Downloadbereich/Produktinformationen/Sichern_von_Schraubverbindungen_DE_ks.pdf",
+  "ka-fs-helicoil": "Böllhoff, Katalog „HELICOIL Plus – Gewindeeinsätze für Metalle“ (0100), Abschnitte Technologie, Einbauprozess, Reparaturpackungen: https://media.boellhoff.com/files/pdf13/helicoil-plus-gewindeeinsaetze-fuer-metalle-de-0100.pdf",
+  "ka-fs-elring-tsi": "ElringKlinger, Technische Service-Information TSI 05/12 „Nur neue Zylinderkopfschrauben sind 100 % sicher“: https://www.elring.de/CELUM/10008/10019/tsi05-2012_deutsch.pdf",
+  "ka-fs-elring-web": "ElringKlinger, Produktseite „Zylinderkopfschrauben“, Abschnitt „Schon gewusst?“: https://www.elring.de/produkte/zylinderkopfschrauben",
+  "ka-fs-psav": "Verordnung Persönliche Schutzausrüstung (PSA-V), BGBl. II Nr. 77/2014, § 12 Abs. 4 Z 3 und Abs. 5 Z 4, RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008821&FassungVom=2026-12-07",
+  "ka-fs-amvo": "Arbeitsmittelverordnung (AM-VO), BGBl. II Nr. 164/2000, § 25 Abs. 5, RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000727&FassungVom=2026-12-07"
+ },
+ "werte": [
+  {
+   "key": "ka-fs-mpo-ft",
+   "t": "Anlage 2 MPO: Kenntnisse Fertigungstechnik",
+   "v": null,
+   "u": null,
+   "text": "Kenntnisse über Werkzeuge, Maschinen, Vorrichtungen und Fertigungstechnik gehören zu den Lernergebnissen auf LAP-Niveau (Modul 1 Teil A, Modul 2 Teil A)",
+   "s": "belegt",
+   "q": "ka-fs-mpo",
+   "zitat": "– Fertigungstechnik – Hydraulik und Pneumatik"
+  },
+  {
+   "key": "ka-fs-mpo-verb",
+   "t": "Anlage 2 MPO: Fertigkeit Verbindungen herstellen",
+   "v": null,
+   "u": null,
+   "text": "Metalle und Kunststoffe bearbeiten; lösbare und unlösbare Verbindungen von Metallen und Kunststoffen herstellen",
+   "s": "belegt",
+   "q": "ka-fs-mpo",
+   "zitat": "lösbare und unlösbare Verbindungen von",
+   "n": "Fortsetzung in der Quelle: „Metallen und Kunststoffen herstellen.“ (zweispaltiger Satz, im Text getrennt)"
+  },
+  {
+   "key": "ka-fs-spanen",
+   "t": "Bohren: Schnitt- und Vorschubbewegung",
+   "v": null,
+   "u": null,
+   "text": "kreisförmige Schnittbewegung und gleichzeitig Vorschub in Richtung der Drehachse",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Das Werkzeug führt eine kreisförmige Schnittbewegung und gleichzeitig eine Vorschubbewegung in Richtung der Drehachse aus."
+  },
+  {
+   "key": "ka-fs-vc-abh",
+   "t": "Schnittgeschwindigkeit: wovon abhängig",
+   "v": null,
+   "u": null,
+   "text": "vc hängt vor allem vom Schneidstoff des Bohrers und vom Werkstoff ab",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Die Schnittgeschwindigkeit vc ist im Wesentlichen abhängig vom Schneidstoff des Bohrers und vom Werkstoff des Werkstücks."
+  },
+  {
+   "key": "ka-fs-vc-weich",
+   "t": "Schnittgeschwindigkeit und Werkstoffhärte",
+   "v": null,
+   "u": null,
+   "text": "je weicher der Werkstoff, desto höher die zulässige Schnittgeschwindigkeit",
+   "s": "belegt",
+   "q": "ka-fs-dguv-metall",
+   "zitat": "Je weicher das Material ist, desto höher kann die Schnittgeschwindigkeit sein."
+  },
+  {
+   "key": "ka-fs-drehzahl",
+   "t": "Formel Drehzahl aus Schnittgeschwindigkeit",
+   "v": null,
+   "u": null,
+   "text": "n = vc · 1000 / (d · π); n in 1/min, vc in m/min, d in mm",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Drehzahl : v • 1000 n= c d•π",
+   "n": "Formel im Skript als Bruch gesetzt, im Text deshalb zerlegt; gilt laut Skript für Bohren, Reiben und Gewindebohren („Berechnung von Schnittgeschwindigkeit, Drehzahl und Vorschub für das Bohren, Reiben und Gewindebohren“)."
+  },
+  {
+   "key": "ka-fs-ksm",
+   "t": "Kühlschmierstoff beim Bohren",
+   "v": null,
+   "u": null,
+   "text": "Kühlschmierstoff führt Wärme ab und vermindert Reibung, Aufbauschneiden und Verschleiß",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Der Kühlschmierstoff vermindert ausserdem die Reibung, die Bildung von Aufbauschneiden und damit den Verschleiss."
+  },
+  {
+   "key": "ka-fs-emulsion",
+   "t": "Kühlen mit Öl-Wasser-Emulsion",
+   "v": null,
+   "u": null,
+   "text": "Bohren mit Öl-Wasser-Emulsion: Wasser kühlt, Öl senkt die Reibung",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Das Wasser für die Kühlung und das Öl um die Reibung herabzusetzen."
+  },
+  {
+   "key": "ka-fs-verschleiss",
+   "t": "Verschleißbild am Spiralbohrer",
+   "v": null,
+   "u": null,
+   "text": "zu hohe Schnittgeschwindigkeit: Verschleiß an den Schneidenecken; zu hoher Vorschub: Verschleiß an der Querschneide",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "können Spiralbohrer bei zu hoher Schnittgeschwindigkeit an den Schneidenecken und bei zu hohem Vorschub an der Querschneide zusätzlich stark verschleissen"
+  },
+  {
+   "key": "ka-fs-entspanen",
+   "t": "Ausfahren zum Entspanen",
+   "v": 2,
+   "u": "× Bohrerdurchmesser",
+   "text": "ab einer Bohrtiefe von mehr als 2 × Bohrerdurchmesser ausfahren und entspänen",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Bei Bohrungen die tiefer sind als 2 x der Durchmesser des Bohrers muss ausgefahren werden, um den Bohrer zu entspänen."
+  },
+  {
+   "key": "ka-fs-spitze",
+   "t": "Spitzenwinkel Spiralbohrer (HSS)",
+   "v": null,
+   "u": null,
+   "text": "116° bis 118°",
+   "s": "belegt",
+   "q": "ka-fs-dguv-metall",
+   "zitat": "Der Spitzenwinkel, der von den beiden Hauptschneiden gebildet wird, beträgt 116° bis 118°."
+  },
+  {
+   "key": "ka-fs-anreissen",
+   "t": "Vorbereitung: anreißen und ankörnen",
+   "v": null,
+   "u": null,
+   "text": "Bohrungsmitte anreißen und ankörnen, damit der Bohrer nicht verläuft",
+   "s": "belegt",
+   "q": "ka-fs-dguv-metall",
+   "zitat": "Das Werkstück ist nach den gegebenen Maßen genau anzureißen und anzukörnen."
+  },
+  {
+   "key": "ka-fs-bohr-sicher",
+   "t": "Sicheres Bohren (Aushang DGUV)",
+   "v": null,
+   "u": null,
+   "text": "keine Handschuhe, Bohrfutterschlüssel nach dem Einspannen abziehen, Werkstück gegen Mitdrehen sichern, Schutzbrille, Späne nur bei stillstehender Spindel entfernen",
+   "s": "belegt",
+   "q": "ka-fs-dguv-bohr",
+   "zitat": "Trage keine Handschuhe und keine Accessoires.",
+   "n": "Weiter auf dem Aushang: „Nach dem Einspannen sofort den Bohrfutterschlüssel abziehen!“, „Sichere dein Werkstück gegen Mitdrehen“, „Entferne Bohrspäne nur bei stillstehender Bohrspindel“."
+  },
+  {
+   "key": "ka-fs-psav",
+   "t": "Handschutz bei drehenden Teilen unzulässig",
+   "v": null,
+   "u": null,
+   "text": "§ 12 Abs. 4 Z 3 PSA-V: kein Hand- oder Armschutz, wenn die Hände von drehenden Teilen erfasst werden können",
+   "s": "belegt",
+   "q": "ka-fs-psav",
+   "zitat": "Die Benutzung von Hand- oder Armschutz ist nicht zulässig, wenn die Gefahr des Erfasstwerdens der Hände durch bewegte oder drehende Teile von Arbeitsmitteln oder sonstigen Gegenständen besteht."
+  },
+  {
+   "key": "ka-fs-psav-unterw",
+   "t": "Unterweisung zum Handschuhverbot",
+   "v": null,
+   "u": null,
+   "text": "§ 12 Abs. 5 Z 4 PSA-V: die Unterweisung umfasst das Handschuhverbot bei drehenden Teilen",
+   "s": "belegt",
+   "q": "ka-fs-psav",
+   "zitat": "Verbot der Verwendung von Handschuhen, wenn die Gefahr des Erfasstwerdens der Hände durch bewegte oder drehende Teile oder sonstige Gegenstände besteht."
+  },
+  {
+   "key": "ka-fs-amvo",
+   "t": "Herstellerangaben zu Drehzahlen von Werkzeugen",
+   "v": null,
+   "u": null,
+   "text": "§ 25 Abs. 5 AM-VO: Herstellerangaben zu Werkzeugen, insbesondere Höchst- und Mindestdrehzahlen, einhalten",
+   "s": "belegt",
+   "q": "ka-fs-amvo",
+   "zitat": "Es ist dafür zu sorgen, dass die Angaben der Hersteller für die ordnungsgemäße Verwendung von Werkzeugen für Bearbeitungsmaschinen wie Sägen, Bohrer, Fräser oder Schleifscheiben eingehalten werden."
+  },
+  {
+   "key": "ka-fs-reiben",
+   "t": "Reiben: Zweck",
+   "v": null,
+   "u": null,
+   "text": "Aufbohren mit geringer Spanungsdicke für passungsgenaue Bohrungen",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Reiben ist ein Aufbohren mit geringer Spanungsdicke zur Herstellung passungsgenauer Bohrungen mit hoher Oberflächengüte."
+  },
+  {
+   "key": "ka-fs-reibzugabe",
+   "t": "Bearbeitungszugabe beim Reiben",
+   "v": null,
+   "u": null,
+   "text": "0,1 mm bis 0,5 mm (gerade- und drallgenutete Reibahlen)",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Die Bearbeitungszugabe für das Reiben beträgt je nach Bohrungsdurchmesser für gerade- und drallgenutete Reibahlen 0,1 mm bis 0,5 mm"
+  },
+  {
+   "key": "ka-fs-reib8",
+   "t": "Vorbohren für eine Reibung 8 mm",
+   "v": 7.8,
+   "u": "mm",
+   "text": "für 8 mm Reibung mit 7,8 mm aufbohren",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Reibungsdurchmesser 8 mm Aufbohrerdurchmesser 7.8 mm"
+  },
+  {
+   "key": "ka-fs-reib-ansenk",
+   "t": "Ansenken vor dem Reiben",
+   "v": null,
+   "u": null,
+   "text": "Ansenken führt die Reibahle und entgratet die Bohrung",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Zum einen wird die Reibahle beim Anschneiden besser geführt, zum andern wird die Reibung bereits vorgängig entgratet."
+  },
+  {
+   "key": "ka-fs-reib-emul",
+   "t": "Reiben mit Emulsion, Grauguss trocken",
+   "v": null,
+   "u": null,
+   "text": "nicht trocken reiben, sondern mit Öl-Wasser-Emulsion; Ausnahme Grauguss und einige Kunststoffe",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Reiben Sie nicht trocken, sondern verwenden Sie eine Öl-Wasseremulsion",
+   "n": "Weiter: „Ausnahme: Werkstoffe wie Grauguss und einige Kunststoffe sollten trocken gerieben werden.“"
+  },
+  {
+   "key": "ka-fs-reib-rueck",
+   "t": "Reibahle nie rückwärts drehen",
+   "v": null,
+   "u": null,
+   "text": "Reibahle niemals rückwärts drehen, auch nicht beim Herausziehen",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Drehen Sie Reibahlen niemals rückwärts, auch nicht, um die Reibahle nach dem Reiben aus der Bohrung zu ziehen."
+  },
+  {
+   "key": "ka-fs-saege-stoss",
+   "t": "Handbügelsäge: Schnittrichtung",
+   "v": null,
+   "u": null,
+   "text": "Blatt so einspannen, dass die Säge beim Stoßen schneidet; ohne Druck zurückführen",
+   "s": "belegt",
+   "q": "ka-fs-uzh-werkstatt",
+   "zitat": "Spannen Sie das Blatt so ein, dass die Säge beim Stossen schneidet."
+  },
+  {
+   "key": "ka-fs-saege3",
+   "t": "Zähne im Eingriff",
+   "v": 3,
+   "u": "Zähne",
+   "text": "mindestens drei Zähne im Eingriff",
+   "s": "belegt",
+   "q": "ka-fs-uzh-werkstatt",
+   "zitat": "Es sollten immer mindestens drei Zähne im Eingriff sein, sonst brechen die Zähne aus und das Sägeblatt wird in kurzer Zeit unbrauchbar."
+  },
+  {
+   "key": "ka-fs-saege-fein",
+   "t": "Feine Zahnteilung für dünnwandige Werkstücke",
+   "v": null,
+   "u": null,
+   "text": "feine Zahnteilung für harte Werkstoffe, kurze Schnittfugen und dünnwandige Werkstücke",
+   "s": "belegt",
+   "q": "ka-fs-uzh-werkstatt",
+   "zitat": "Fein für: - Sphäroguss hoher Festigkeit und dünnwandige Werkstücke"
+  },
+  {
+   "key": "ka-fs-saege-schrank",
+   "t": "Geschränktes oder gewelltes Sägeblatt",
+   "v": null,
+   "u": null,
+   "text": "Blätter sind geschränkt oder gewellt, damit sie freischneiden",
+   "s": "belegt",
+   "q": "ka-fs-uzh-werkstatt",
+   "zitat": "Ein glattes Sägeblatt würde sich beim tieferen Eindringen in den Werkstoff verklemmen und heisslaufen."
+  },
+  {
+   "key": "ka-fs-feile",
+   "t": "Hiebarten der Feile",
+   "v": null,
+   "u": null,
+   "text": "Einhieb für weiche Werkstoffe (z. B. Aluminium), Kreuzhieb für härtere (z. B. Stahl)",
+   "s": "belegt",
+   "q": "ka-fs-uzh-werkstatt",
+   "zitat": "Einhiebfeilen werden zur Bearbeitung von weichen Werkstoffen eingesetzt (Aluminium, Zinn, Zink, Blei, Magnesium). Kreuzhiebfeilen eignen sich zur Bearbeitung härterer Werkstoffen"
+  },
+  {
+   "key": "ka-fs-feile-buerste",
+   "t": "Verstopfte Feile",
+   "v": null,
+   "u": null,
+   "text": "verstopfte Zahnlücken verursachen Kratzer und Riefen; Feile mit Feilenbürste oder Messingschaber reinigen",
+   "s": "belegt",
+   "q": "ka-fs-uzh-werkstatt",
+   "zitat": "Reinigen Sie die Feile mit einer Feilenbürste oder mit einem Feilenschaber aus Messing"
+  },
+  {
+   "key": "ka-fs-kernloch",
+   "t": "Kernlochdurchmesser metrisches ISO-Gewinde",
+   "v": null,
+   "u": null,
+   "text": "Kernloch = Nenndurchmesser − Steigung (Bohrerdurchmesser aus Tabellen)",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Beim metrischen ISO-Gewinde entspricht der Kernlochdurchmesser dem Nenndurchmesser des Gewindes minus der Gewindesteigung"
+  },
+  {
+   "key": "ka-fs-m10",
+   "t": "Steigung M10 (Regelgewinde)",
+   "v": 1.5,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Beispiel: Gewinde M10 hat Steigung 1.5mm"
+  },
+  {
+   "key": "ka-fs-regel",
+   "t": "Bezeichnung ohne Steigung = Regelgewinde",
+   "v": null,
+   "u": null,
+   "text": "M10 ohne Steigungsangabe bedeutet Regelgewinde",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "Wenn in der Gewindebezeichnung keine Gewindesteigung angegeben ist, so ist Regelgewinde festgelegt."
+  },
+  {
+   "key": "ka-fs-fein-bez",
+   "t": "Bezeichnung metrisches Feingewinde",
+   "v": null,
+   "u": null,
+   "text": "Feingewinde: Kurzzeichen M x Steigung, Beispiel M 12 x 1,5",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Bezeichnungsbeispiel M 08 M 12 M 12 x 1,5",
+   "n": "Tabelle „Das Gewinde“: Spalte ISO-Feingewinde mit Abkürzung „M x Stg“ und Beispiel „M 12 x 1,5“."
+  },
+  {
+   "key": "ka-fs-flanke",
+   "t": "Flankenwinkel metrisches Gewinde",
+   "v": 60,
+   "u": "°",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Der Flankenwinkel des Gewindes beträgt wie bei metrischen Schrauben, 60°.",
+   "n": "Satz steht im Abschnitt Blechschrauben und nennt den Flankenwinkel metrischer Schrauben zum Vergleich."
+  },
+  {
+   "key": "ka-fs-selbsthemm",
+   "t": "Selbsthemmung des Gewindes",
+   "v": null,
+   "u": null,
+   "text": "Gewinde ist selbsthemmend, solange der Steigungswinkel kleiner als der Reibwinkel ist; kleinere Steigung verbessert das",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Solange der Steigungswinkel ϕ des Gewindes kleiner ist als der Reibwinkel μ, ist das Gewinde selbstsichernd.",
+   "n": "Weiter: „Um diesen Effekt zu verbessern, kann also entweder die Gewindereibung erhöht oder die Gewindesteigung reduziert werden.“"
+  },
+  {
+   "key": "ka-fs-einschraub-wst",
+   "t": "Einschraublänge hängt vom Werkstoff ab",
+   "v": null,
+   "u": null,
+   "text": "Einschraublänge im Sackloch hängt von der Festigkeit des Bauteilwerkstoffs ab",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Dagegen hängt bei einer Sacklochverschraubung die erforderliche Einschraublänge (le) von der Festigkeit des Werkstoffs des jeweiligen Bauteils ab"
+  },
+  {
+   "key": "ka-fs-einschraub-fein",
+   "t": "Einschraublänge bei Feingewinde",
+   "v": 25,
+   "u": "%",
+   "text": "etwa 25 % größere Einschraublänge als Regelgewinde",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Feingewinde erfordern eine um etwa 25 % größere Einschraublänge.",
+   "n": "Quelle Böllhoff nach Roloff/Matek"
+  },
+  {
+   "key": "ka-fs-satz",
+   "t": "Handgewindebohrer-Satz",
+   "v": null,
+   "u": null,
+   "text": "dreiteiliger Satz: Vorschneider 1 Ring, Mittelschneider 2 Ringe, Fertigschneider keine oder 3 Ringe",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Handgewindebohrer bestehen in der Regel aus dreiteiligen Sätzen. Der Vorschneider besitzt 1 Ring am Schaft, der Mittelschneider 2 Ringe und der Fertigschneider keine oder 3 Ringe."
+  },
+  {
+   "key": "ka-fs-satz-fein",
+   "t": "Satz für Feingewinde",
+   "v": null,
+   "u": null,
+   "text": "Feingewinde: nur Vor- und Fertigschneider",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Bei Fein- und Whitworthgewinden besteht der Handgewindebohrer-Satz nur aus einem Vor- und Fertigschneider."
+  },
+  {
+   "key": "ka-fs-ansenken",
+   "t": "Ansenken vor dem Gewindeschneiden",
+   "v": null,
+   "u": null,
+   "text": "ansenken (Durchgangsbohrung beidseitig): führt den Gewindebohrer und entgratet",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Bei Durchgangsbohrungen müssen beide Seiten angesenkt werden. Durch das Ansenken wird der Gewindebohrer beim Einlaufen besser geführt und das Gewinde wird vorgängig entgratet."
+  },
+  {
+   "key": "ka-fs-zurueck",
+   "t": "Späne brechen beim Gewindeschneiden",
+   "v": null,
+   "u": null,
+   "text": "immer schmieren; nach einer Umdrehung eine Vierteldrehung zurück",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Drehen Sie nach einer Umdrehung den Gewindebohrer 1/4 zurück, so werden die Späne gebrochen und das Schmiermittel kann an die Schneidekannten fliessen."
+  },
+  {
+   "key": "ka-fs-winkel",
+   "t": "Winkelkorrektur nur mit dem Vorschneider",
+   "v": null,
+   "u": null,
+   "text": "Mittel- und Fertigschneider ohne Winkelkorrektur",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Mit dem Mittel- und Fertigschneider sollten keine Winkelkorrekturen mehr vorgenommen werden."
+  },
+  {
+   "key": "ka-fs-anschnitt",
+   "t": "Sackloch: nutzbare Gewindelänge kürzer als Kernlochtiefe",
+   "v": null,
+   "u": null,
+   "text": "Die Schneidarbeit leistet der Anschnitt; die nutzbare Gewindelänge muss kürzer als die Kernlochtiefe sein",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "die nutzbare Gewindelänge kürzer als die Kernlochtiefe ist",
+   "n": "Weiter: „Die Schneidearbeit wird vom Anschnitt verrichtet.“"
+  },
+  {
+   "key": "ka-fs-sackloch",
+   "t": "Kernlochtiefe im Sackloch (Faustregel)",
+   "v": 35,
+   "u": "%",
+   "text": "Kernloch ca. 35 % tiefer als die Gewindetiefe",
+   "s": "belegt",
+   "q": "ka-fs-uzh-spanen",
+   "zitat": "Bei Sacklöchern muss das Kernloch ca. 35% tiefer sein als das Gewinde geschnitten wird",
+   "n": "Beispiel im Skript: 15 mm Kernlochtiefe zu 10 mm Gewindetiefe; im Abschnitt maschinelles Gewindebohren genannt."
+  },
+  {
+   "key": "ka-fs-fk",
+   "t": "Bedeutung der Festigkeitsklasse",
+   "v": null,
+   "u": null,
+   "text": "erste Zahl × 100 = Mindestzugfestigkeit Rm in N/mm²; zweite Zahl = Verhältnis Streckgrenze zu Zugfestigkeit (8.8: Rm 800, Re 640 N/mm²)",
+   "s": "belegt",
+   "q": "ka-fs-atlas",
+   "zitat": "Eine Bolzengüte von 8.8 bezeichnet eine Schraube mit einer Mindestzugfestigkeit von 800 N/mm2 und einer Streckgrenze von 0,8 x 800 = 640 N/mm2."
+  },
+  {
+   "key": "ka-fs-fk-regel",
+   "t": "Rechenregel Streckgrenze aus der Festigkeitsklasse",
+   "v": null,
+   "u": null,
+   "text": "Re = erste Zahl × zweite Zahl × 10 (in N/mm²)",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "Die erste Zahl mit der zweiten Zahl multipliziert und das Ergebnis mit 10 multipliziert ergibt die Streckgrenze Re bzw. 0,2%-Dehngrenze Rp0,2."
+  },
+  {
+   "key": "ka-fs-elastisch",
+   "t": "Elastischer und plastischer Bereich",
+   "v": null,
+   "u": null,
+   "text": "unterhalb der Streckgrenze federt die Schraube zurück, darüber verformt sie sich bleibend",
+   "s": "belegt",
+   "q": "ka-fs-atlas",
+   "zitat": "Bei einer bestimmten Belastung, die als Streckgrenze bezeichnet wird, kommt es zu einer Deformation des Schraubenwerkstoffs."
+  },
+  {
+   "key": "ka-fs-mutter",
+   "t": "Paarung Schraube 8.8 mit Mutter",
+   "v": null,
+   "u": null,
+   "text": "Schraube 8.8 mit Mutter der Klasse 8 oder höher paaren",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "Regel: Bei einer Schraube mit der Festigkeitsklasse 8.8 ist auch die Mutter mit einer Festigkeitsklasse von 8 zu wählen."
+  },
+  {
+   "key": "ka-fs-mutter109",
+   "t": "Paarung Schraube 10.9 mit Mutter",
+   "v": null,
+   "u": null,
+   "text": "Mutter der Festigkeitsklasse 10 gehört zur Schraube 10.9",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "10 10.9 ≤ M39 ≤ M39 –",
+   "n": "Tabelle 7, Auszug aus DIN EN 20898 Teil 2 (Spalten: Festigkeitsklasse der Mutter, zugehörige Schraube, Gewindebereich)."
+  },
+  {
+   "key": "ka-fs-vorspann-mess",
+   "t": "Vorspannkraft bei der Montage nicht messbar",
+   "v": null,
+   "u": null,
+   "text": "Vorspannkraft wird indirekt über das Montageverfahren eingestellt",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Vorspannkraft lässt sich bei der Montage nicht messen, daher muss für eine optimale Montage das richtige Montageverfahren ausgewählt werden."
+  },
+  {
+   "key": "ka-fs-moment10",
+   "t": "Aufteilung des Anziehmoments",
+   "v": null,
+   "u": null,
+   "text": "rund 10 % des Moments erzeugen Klemmkraft, etwa 40 % Reibung im Gewinde, etwa 50 % Reibung unter dem Kopf",
+   "s": "belegt",
+   "q": "ka-fs-atlas",
+   "zitat": "Nur rund zehn Prozent des aufgewandten Drehmoments fließen in die Klemmkraft ein.",
+   "n": "Weiter: „Über den Daumen sind 40 Prozent des Moments Reibungsverluste im Gewinde, 50 Prozent gehen für die Reibung unter dem Schraubenkopf drauf.“"
+  },
+  {
+   "key": "ka-fs-schmier",
+   "t": "Geschmierte Schraube bei gleichem Moment",
+   "v": null,
+   "u": null,
+   "text": "gleiches Moment, weniger Reibung: deutlich mehr Klemmkraft, im ungünstigsten Fall Bruch",
+   "s": "belegt",
+   "q": "ka-fs-atlas",
+   "zitat": "Zieht man eine geschmierte Schraube mit dem gleichen Moment an wie eine ungeschmierte, wird bei der ersten wesentlich mehr Anziehmoment in Klemmkraft umgewandelt.",
+   "n": "Weiter: „Im ungünstigsten Fall könnte dies bewirken, dass die ungeschmierte Schraube wunderbar hält, die geschmierte aber bricht.“"
+  },
+  {
+   "key": "ka-fs-hand",
+   "t": "Anziehen nach Gefühl",
+   "v": null,
+   "u": null,
+   "text": "Anziehen mit Maul- oder Ringschlüssel ohne Messung: Vorspannkraft nach Gefühl, für hochfeste Verbindungen nicht geeignet",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Bei diesem Montageverfahren erfolgt das Aufbringen der Montagevorspannkraft durch das subjektive Empfinden des Monteurs."
+  },
+  {
+   "key": "ka-fs-schlag",
+   "t": "Schlagschrauber nur zur Vormontage",
+   "v": null,
+   "u": null,
+   "text": "Schlagschrauber nur Vormontage; Montagevorspannkraft danach mit geeignetem Verfahren",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Schlagschrauber eignen sich für die Vormontage.",
+   "n": "Weiter: „Das Aufbringen der Montagevorspannkraft muss nach der Vormontage mittels geeigneter Verfahren erfolgen.“"
+  },
+  {
+   "key": "ka-fs-alpha-dm",
+   "t": "Streuung drehmomentgesteuertes Anziehen (Sollmoment versuchsmäßig bestimmt)",
+   "v": null,
+   "u": null,
+   "text": "Anziehfaktor 1,4 bis 1,6; Streuung der Vorspannkraft ±17 % bis ±23 %",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "1,4 bis 1,6 ±17% bis ±23% Drehmomentgesteuertes Anziehen mit Drehmomentschlüssel",
+   "n": "Tabelle 2 Richtwerte für den Anziehfaktor (nach VDI 2230)."
+  },
+  {
+   "key": "ka-fs-alpha-dm-schaetz",
+   "t": "Streuung drehmomentgesteuertes Anziehen (Reibungszahl geschätzt)",
+   "v": null,
+   "u": null,
+   "text": "Anziehfaktor 1,6 bis 2,0; Streuung ±23 % bis ±33 %, wenn das Sollmoment über eine geschätzte Reibungszahl bestimmt wird",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "1,6 bis 2,0 (ReibungszahlKlasse B) ±23% bis ±33%"
+  },
+  {
+   "key": "ka-fs-alpha-dw",
+   "t": "Streuung drehwinkel- und streckgrenzgesteuertes Anziehen",
+   "v": null,
+   "u": null,
+   "text": "Anziehfaktor 1,2 bis 1,4; Streuung ±9 % bis ±17 % (gleiche Werte für streckgrenzgesteuertes Anziehen)",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "1,2 bis 1,4 ±9% bis ±17% Drehwinkelgesteuertes Anziehen",
+   "n": "In derselben Tabelle: „1,2 bis 1,4 ±9% bis ±17% Streckgrenzgesteuertes Anziehen“."
+  },
+  {
+   "key": "ka-fs-alpha-schlag",
+   "t": "Streuung Schlag- oder Impulsschrauber",
+   "v": null,
+   "u": null,
+   "text": "Anziehfaktor 2,5 bis 4; Streuung ±43 % bis ±60 %",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "2,5 bis 4 ±43% bis ±60% Anziehen mit Schlag-"
+  },
+  {
+   "key": "ka-fs-alpha-bsp",
+   "t": "Anziehfaktor handelsüblicher Drehmomentschlüssel",
+   "v": null,
+   "u": null,
+   "text": "αA = 1,4 bis 1,6",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "Wird mit einem handelsüblichen Drehmomentschlüssel mit elektronischer Anzeige angezogen, muss mit einem Anziehfaktor αA = 1,4–1,6 gerechnet werden."
+  },
+  {
+   "key": "ka-fs-alpha-def",
+   "t": "Mindestvorspannkraft aus Anziehfaktor",
+   "v": null,
+   "u": null,
+   "text": "Fmin = Fmax / αA",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "Die Mindestvorspannkraft FVmin erhält man, indem man FVmax durch den Anziehfaktor αA dividiert."
+  },
+  {
+   "key": "ka-fs-90proz",
+   "t": "Tabellenwerte bei 90 % Ausnutzung der Streckgrenze",
+   "v": 90,
+   "u": "%",
+   "text": "Tabellen für Montagevorspannkraft und Anziehmoment gelten bei 90 % Ausnutzung der Streckgrenze",
+   "s": "belegt",
+   "q": "ka-fs-wuerth",
+   "zitat": "Anziehdrehmomente MA bei 90%iger Ausnutzung der Schraubenstreckgrenze"
+  },
+  {
+   "key": "ka-fs-drehwinkel",
+   "t": "Drehwinkelgesteuertes Anziehen: Ablauf",
+   "v": null,
+   "u": null,
+   "text": "zuerst Fügemoment, dann Weiterdrehen um einen Winkel",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Als erstes wird ein Fügemoment aufgebracht, wodurch das Setzen aller Trennfugen, plastisch und / oder elastisch, erreicht wird. Danach erfolgt die Montage mittels Drehwinkelmessung."
+  },
+  {
+   "key": "ka-fs-drehwinkel-reib",
+   "t": "Drehwinkelverfahren unabhängig von der Reibung",
+   "v": null,
+   "u": null,
+   "text": "Längung der Schraube folgt über die Steigung dem Drehwinkel; Vorspannkraft unabhängig von der Reibungszahl einstellbar",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Mit diesem Verfahren lässt sich, unabhängig von der Reibungszahl des Gewindes oder der Auflagefläche, durch Drehen der Schraube oder der Mutter durch den Drehwinkel exakt die Vorspannkraft einstellen."
+  },
+  {
+   "key": "ka-fs-streck",
+   "t": "Streckgrenzgesteuertes Anziehen",
+   "v": null,
+   "u": null,
+   "text": "Anziehen bis zum Fließbeginn; Abschalten, wenn das Verhältnis Drehmoment zu Drehwinkel abfällt",
+   "s": "belegt",
+   "q": "ka-fs-boellhoff",
+   "zitat": "Unabhängig von der Reibung wird die Schraube so lange angezogen, bis die Streckgrenze bzw. Dehngrenze der Schraube",
+   "n": "Weiter: „Sobald plastische Verformungen auftreten, fällt der Differenzquotient ab. Dieser Abfall löst das Abschaltsignal aus.“"
+  },
+  {
+   "key": "ka-fs-zks-plast",
+   "t": "Zylinderkopfschrauben: Anzug über die Streckgrenze",
+   "v": null,
+   "u": null,
+   "text": "Anzug mit Drehmoment und Drehwinkel über die Streckgrenze in den plastischen Bereich; sehr kleine Unterschiede der Schraubenkräfte",
+   "s": "belegt",
+   "q": "ka-fs-elring-tsi",
+   "zitat": "Die Schrauben werden dazu über die Streckgrenze hinaus bis in den plastischen Verformungsbereich angezogen."
+  },
+  {
+   "key": "ka-fs-zks-alt",
+   "t": "Gebrauchte Zylinderkopfschraube",
+   "v": null,
+   "u": null,
+   "text": "plastisch gelängt, Querschnitt kleiner, Festigkeits- und Dehneigenschaften verändert, Gewindegänge einseitig verformt",
+   "s": "belegt",
+   "q": "ka-fs-elring-tsi",
+   "zitat": "Eine bereits verwendete Schraube wird neben einer plastischen Längung, die mit einer Verkleinerung des Schafts- bzw. Gewindequerschnitts einhergeht, auch in der Festigkeits- und Dehneigenschaften des Schraubenwerkstoffs verändert.",
+   "n": "Weiter: „bei bereits verwendeten Schrauben die Gewindegänge durch die hohe Schraubenkraft einseitig verformt werden“; „Bereits verwendete und plastisch gelängte Schrauben dürfen auf keinen Fall wiederverwendet werden.“"
+  },
+  {
+   "key": "ka-fs-zks-herst",
+   "t": "Wiederverwendung nur nach Herstellervorgabe",
+   "v": null,
+   "u": null,
+   "text": "Wiederverwendung nur, wenn der Hersteller sie erlaubt, mit Messung der Dehnung; Elring empfiehlt grundsätzlich neue Schrauben",
+   "s": "herstellerabhaengig",
+   "q": "ka-fs-elring-web",
+   "zitat": "Es gibt Hersteller, die eine nochmalige Verwendung bei modernen Dehnschrauben erlauben. Hierzu muss die Dehnung gemessen und es müssen ggf. abgeänderte Anziehvorschriften eingehalten werden."
+  },
+  {
+   "key": "ka-fs-setzen",
+   "t": "Setzen baut Vorspannkraft ab",
+   "v": null,
+   "u": null,
+   "text": "Setzerscheinungen können die Vorspannkraft bis zum vollständigen Verlust abbauen",
+   "s": "belegt",
+   "q": "ka-fs-reyher",
+   "zitat": "können zu Setzerscheinungen führen. Dadurch kann es unter Umständen zum vollständigen Verlust der Vor spannkraft in der Schraubverbindung kommen."
+  },
+  {
+   "key": "ka-fs-losdrehen",
+   "t": "Selbsttätiges Losdrehen durch Querbewegung",
+   "v": null,
+   "u": null,
+   "text": "dynamische Querbelastung mit Relativbewegung erzeugt ein Losdrehmoment",
+   "s": "belegt",
+   "q": "ka-fs-reyher",
+   "zitat": "wird dadurch ein Losdrehmoment erzeugt, das die Selbst hemmung im Gewinde und in den Auflageflächen über winden kann."
+  },
+  {
+   "key": "ka-fs-unwirk-feder",
+   "t": "Unwirksam: Federringe",
+   "v": null,
+   "u": null,
+   "text": "Federringe DIN 127 und DIN 128: Normen zurückgezogen, unwirksam",
+   "s": "belegt",
+   "q": "ka-fs-reyher",
+   "zitat": "Federringe nach DIN 127 und DIN 128"
+  },
+  {
+   "key": "ka-fs-unwirk-zahn",
+   "t": "Unwirksam: Zahn- und Fächerscheiben, Kontern",
+   "v": null,
+   "u": null,
+   "text": "Fächerscheiben DIN 6798, Zahnscheiben DIN 6797, Kontern: unwirksam gegen Losdrehen",
+   "s": "belegt",
+   "q": "ka-fs-reyher",
+   "zitat": "Zahnscheiben nach DIN 6797",
+   "n": "In derselben Liste der zurückgezogenen Normen bzw. unwirksamen Verfahren: „Fächerscheiben nach DIN 6798“ und „Kontern von Schraubverbindungen“."
+  },
+  {
+   "key": "ka-fs-verlier",
+   "t": "Verliersicherung: Restvorspannkraft",
+   "v": 20,
+   "u": "%",
+   "text": "Verliersicherung verhindert nur das Auseinanderfallen; etwa 20 % der Vorspannkraft bleiben",
+   "s": "belegt",
+   "q": "ka-fs-reyher",
+   "zitat": "In der Regel bleiben etwa 20 % der Vorspannkraft erhalten."
+  },
+  {
+   "key": "ka-fs-losdreh",
+   "t": "Losdrehsicherung: Restvorspannkraft",
+   "v": 80,
+   "u": "%",
+   "text": "Losdrehsicherung: Vorspannkraft in der Regel nicht unter 80 % der Montagevorspannkraft",
+   "s": "belegt",
+   "q": "ka-fs-reyher",
+   "zitat": "In der Regel fällt die Vorspannkraft nicht unter 80 % der Mon tagevorspannkraft ab."
+  },
+  {
+   "key": "ka-fs-anaerob",
+   "t": "Anaerob härtende Flüssigklebstoffe",
+   "v": null,
+   "u": null,
+   "text": "härten unter Luftabschluss und Metallkontakt aus",
+   "s": "belegt",
+   "q": "ka-fs-reyher",
+   "zitat": "nen sich anaerob härtende Flüssigklebstoffe. Sie werden bei der Montage auf das Gewinde aufgetragen und här ten durch den Abschluss von Luftsauerstoff und Metallkontakt (Eisen- und Kupferionen) aus."
+  },
+  {
+   "key": "ka-fs-klebtemp",
+   "t": "Temperaturgrenze klebender Sicherungen",
+   "v": null,
+   "u": null,
+   "text": "je nach Produkt maximal 110 bis 200 °C",
+   "s": "belegt",
+   "q": "ka-fs-reyher",
+   "zitat": "Klebende Schraubensicherungen können je nach Produkt maximal zwischen 110 und 200 °C belastet werden"
+  },
+  {
+   "key": "ka-fs-heli-frei",
+   "t": "Drahtgewindeeinsatz für Gewindereparatur",
+   "v": null,
+   "u": null,
+   "text": "für die dauerhafte Instandsetzung beschädigter oder abgenutzter Gewinde freigegeben",
+   "s": "belegt",
+   "q": "ka-fs-helicoil",
+   "zitat": "Unter dem Gesichtspunkt der Gewindereparatur sind sie weltweit für die wirtschaftliche und dauerhafte Instandsetzung von beschädigten oder abgenutzten Gewinden freigegeben."
+  },
+  {
+   "key": "ka-fs-heli-flanke",
+   "t": "Wirkprinzip Drahtgewindeeinsatz",
+   "v": null,
+   "u": null,
+   "text": "federnde Drahtwendel überträgt die Kräfte von Flanke zu Flanke",
+   "s": "belegt",
+   "q": "ka-fs-helicoil",
+   "zitat": "Er sorgt für hochfeste Gewinde, indem die Kräfte von Flanke zu Flanke in das Aufnahmegewinde übertragen werden."
+  },
+  {
+   "key": "ka-fs-heli-alu",
+   "t": "Gewindeverstärkung in Werkstoffen geringer Scherfestigkeit",
+   "v": null,
+   "u": null,
+   "text": "Einsatz in Werkstoffen geringer Scherfestigkeit wie Aluminium",
+   "s": "belegt",
+   "q": "ka-fs-helicoil",
+   "zitat": "Gewindeverstärkung überall dort, wo Werkstoffe geringer Scherfestigkeit (z. B. Aluminium,"
+  },
+  {
+   "key": "ka-fs-heli-bohr",
+   "t": "Einbau: Kernloch und Senkung",
+   "v": null,
+   "u": null,
+   "text": "Kernloch mit Spiralbohrer; vor dem Gewindeschneiden mit 90° ansenken und entgraten",
+   "s": "belegt",
+   "q": "ka-fs-helicoil",
+   "zitat": "Es werden handelsübliche Spiralbohrer verwendet.",
+   "n": "Weiter: „Vor dem Gewindeschneiden mit 90° ansenken und entgraten.“"
+  },
+  {
+   "key": "ka-fs-heli-gb",
+   "t": "Einbau: Aufnahmegewinde",
+   "v": null,
+   "u": null,
+   "text": "Aufnahmegewinde mit dem systemabhängigen Original-Gewindebohrer schneiden und mit Gewindegrenzlehrdorn prüfen",
+   "s": "belegt",
+   "q": "ka-fs-helicoil",
+   "zitat": "Zum Schneiden des HELICOIL® Plus Aufnahmegewindes sind systemabhängige Original HELICOIL® Gewindebohrer zu verwenden."
+  },
+  {
+   "key": "ka-fs-heli-tief",
+   "t": "Einbau: Einbautiefe",
+   "v": null,
+   "u": null,
+   "text": "mindestens 0,25 P (Steigung) unter die Oberfläche",
+   "s": "belegt",
+   "q": "ka-fs-helicoil",
+   "zitat": "Er ist mit mind. 0,25 P unter die Oberfläche einzubauen"
+  },
+  {
+   "key": "ka-fs-heli-zapfen",
+   "t": "Einbau: Mitnehmerzapfen",
+   "v": null,
+   "u": null,
+   "text": "Zapfen bei Durchgangsgewinde an der Kerbe abbrechen; bei Grundloch darf er bleiben, wenn die maximale Einschraubtiefe beachtet wird",
+   "s": "belegt",
+   "q": "ka-fs-helicoil",
+   "zitat": "Um ein Durchgangsgewinde zu schaffen, wird der Mitnehmerzapfen an der Kerbe abgebrochen.",
+   "n": "Weiter: „Bei Grundlochgewinden kann das Entfernen unterbleiben, wenn die maximale Einschraubtiefe t3 der Schraube beachtet wird.“"
+  },
+  {
+   "key": "ka-fs-heli-pack",
+   "t": "Reparaturpackungen für Ölablassgewinde",
+   "v": null,
+   "u": null,
+   "text": "besondere Reparaturpackungen für Ölablassgewinde M 12 x 1,5 bis M 16 x 1,5 (Beispiel dieses Herstellers)",
+   "s": "herstellerabhaengig",
+   "q": "ka-fs-helicoil",
+   "zitat": "defekter Ölablass-Gewinde M 12 x 1,5 bis M 16 x 1,5"
+  }
+ ],
+ "themen": [
+  {
+   "id": "ka-fertigung",
+   "titel": "Fertigungstechnik, Gewinde und Schraubverbindungen",
+   "gebiet": "Karosserie",
+   "bereich": "karosserie",
+   "quellen": [
+    "ka-fs-mpo",
+    "ka-fs-uzh-spanen",
+    "ka-fs-uzh-werkstatt",
+    "ka-fs-dguv-metall",
+    "ka-fs-dguv-bohr",
+    "ka-fs-wuerth",
+    "ka-fs-boellhoff",
+    "ka-fs-atlas",
+    "ka-fs-reyher",
+    "ka-fs-helicoil",
+    "ka-fs-elring-tsi",
+    "ka-fs-elring-web",
+    "ka-fs-psav",
+    "ka-fs-amvo"
+   ],
+   "funktion": "<p>Fertigungs- und Fügetechnik steckt in fast jeder Reparatur: Bohrungen setzen, Gewinde schneiden, Teile richtig verschrauben, beschädigte Gewinde instand setzen. Anlage 2 der Meisterprüfungsordnung (LAP-Niveau, Modul 1 Teil A und Modul 2 Teil A) verlangt Kenntnisse über Fertigungstechnik sowie die Fertigkeit, Metalle und Kunststoffe zu bearbeiten und lösbare und unlösbare Verbindungen herzustellen. Schweißen, Nieten und Kleben an der Karosserie stehen im Thema „Fügeverfahren an der Karosserie“.</p><h3>Spanen: Schnitt und Vorschub</h3><p>Beim Bohren dreht sich das Werkzeug (<b>Schnittbewegung</b>) und wird zugleich in Richtung der Drehachse vorgeschoben (<b>Vorschub</b>). Die <b>Schnittgeschwindigkeit</b> vc ist die Geschwindigkeit der Schneidenecke in m/min. Sie hängt vor allem vom Schneidstoff und vom Werkstoff ab; je weicher der Werkstoff, desto höher darf sie sein. Daraus folgt die Drehzahl n = vc · 1000 / (d · π): Ein großer Bohrer braucht eine kleinere Drehzahl. Der Kühlschmierstoff führt Wärme ab und vermindert Reibung, Aufbauschneiden und Verschleiß. <b>Reiben</b> ist ein Aufbohren mit geringer Spanungsdicke für passgenaue Bohrungen mit hoher Oberflächengüte.</p><h3>Schraubverbindung: Es zählt die Vorspannkraft</h3><p>Beim Anziehen wird die Schraube elastisch gedehnt und presst die Bauteile mit der <b>Vorspannkraft</b> (Klemmkraft) zusammen. Diese Kraft trägt die Betriebslast und verhindert, dass die Teile gegeneinander rutschen. Messen lässt sie sich bei der Montage nicht; sie wird indirekt über Drehmoment, Drehwinkel oder Fließbeginn eingestellt. Laut Atlas Copco fließen nur rund zehn Prozent des Anziehmoments in die Klemmkraft, etwa 40 Prozent verbraucht die Reibung im Gewinde, etwa 50 Prozent die Reibung unter dem Kopf. Jede Änderung der Reibung (Öl, Beschichtung, Schmutz) verändert deshalb bei gleichem Moment die Vorspannkraft stark.</p><h3>Festigkeitsklasse</h3><p>Bei „8.8“ gibt die erste Zahl × 100 die Mindestzugfestigkeit Rm in N/mm² an, die zweite das Verhältnis von Streckgrenze zu Zugfestigkeit: Rm = 800 N/mm², Re = 640 N/mm². Unter der <b>Streckgrenze</b> federt die Schraube zurück, darüber wird sie bleibend (plastisch) gelängt.</p><h3>Rechtsrahmen</h3><p>Herstellerangaben zu Werkzeugen, vor allem Höchst- und Mindestdrehzahlen, sind einzuhalten (§ 25 Abs. 5 AM-VO). Hand- oder Armschutz ist nicht zulässig, wenn drehende Teile die Hände erfassen können (§ 12 Abs. 4 Z 3 PSA-V): an der Bohrmaschine keine Handschuhe.</p><h3>Kurz gemerkt</h3><ul><li>Drehzahl aus Schnittgeschwindigkeit und Durchmesser: großer Bohrer, kleine Drehzahl.</li><li>Die Schraube hält über die Vorspannkraft, nicht über das Moment.</li><li>Nur etwa ein Zehntel des Moments wird zu Klemmkraft; Reibung entscheidet.</li><li>8.8: Rm 800 N/mm², Re 640 N/mm².</li><li>Keine Handschuhe an drehenden Teilen (PSA-V).</li></ul>",
+   "aufbau": "<h3>Gewinde und Kernloch</h3><table class='tab'><thead><tr><th>Bezeichnung</th><th>Bedeutung</th><th>Kernloch (Rechenbeispiel d − P)</th><th>Handgewindebohrer</th></tr></thead><tbody><tr><td>M10</td><td>Regelgewinde, Steigung 1,5 mm steht nicht in der Bezeichnung</td><td>10 − 1,5 = 8,5 mm</td><td>Vor-, Mittel-, Fertigschneider (1, 2, keine oder 3 Ringe)</td></tr><tr><td>M12 x 1,5</td><td>Feingewinde, Steigung steht in der Bezeichnung</td><td>12 − 1,5 = 10,5 mm</td><td>nur Vor- und Fertigschneider</td></tr></tbody></table><p>Der Flankenwinkel metrischer Gewinde beträgt 60°. Ein Gewinde ist selbsthemmend, solange der Steigungswinkel kleiner als der Reibwinkel ist; die kleinere Steigung des Feingewindes verbessert das, verlangt aber etwa 25 % mehr Einschraublänge. Wie lang eingeschraubt werden muss, hängt von der Festigkeit des Bauteilwerkstoffs ab (ein Werkstoff geringerer Festigkeit wie Aluminium braucht mehr als Stahl).</p><p><b>Ablauf von Hand:</b> anreißen und ankörnen, Kernloch bohren (im Sackloch ca. 35 % tiefer als das Gewinde), ansenken (Durchgangsbohrung beidseitig), Vorschneider axial ansetzen, schmieren, nach jeder Umdrehung eine Vierteldrehung zurück, dann Mittel- und Fertigschneider ohne Winkelkorrektur, reinigen, prüfen.</p><h3>Anziehverfahren</h3><table class='tab'><thead><tr><th>Verfahren</th><th>Steuergröße</th><th>Streuung der Vorspannkraft (Würth, VDI 2230)</th></tr></thead><tbody><tr><td>Drehmomentgesteuert</td><td>Anziehmoment</td><td>±17 % bis ±23 %, bei nur geschätzter Reibung ±23 % bis ±33 %</td></tr><tr><td>Drehwinkelgesteuert</td><td>Fügemoment, dann Winkel</td><td>±9 % bis ±17 %</td></tr><tr><td>Streckgrenzgesteuert</td><td>Fließbeginn</td><td>±9 % bis ±17 %</td></tr><tr><td>Schlag- oder Impulsschrauber</td><td>Nachziehmoment</td><td>±43 % bis ±60 %, nur Vormontage</td></tr></tbody></table><p>Zylinderkopfschrauben werden mit Drehmoment und Drehwinkel über die Streckgrenze in den plastischen Bereich angezogen (Elring). Solche <b>Dehnschrauben</b> sind danach bleibend gelängt; wieder verwendet werden dürfen sie nur, wenn der Hersteller es erlaubt und die Dehnung gemessen wird, sonst immer neue.</p><h3>Schraubensicherungen</h3><table class='tab'><thead><tr><th>Art</th><th>Wirkung</th><th>Beispiele</th></tr></thead><tbody><tr><td>Verliersicherung</td><td>verhindert Auseinanderfallen, etwa 20 % Vorspannkraft bleiben</td><td>Mutter mit Klemmteil, klemmende Beschichtung</td></tr><tr><td>Losdrehsicherung</td><td>Vorspannkraft in der Regel nicht unter 80 %</td><td>Sperrzähne oder Rippen, Keilsicherungsscheiben, anaerober Klebstoff (je nach Produkt bis 110 bis 200 °C)</td></tr><tr><td>unwirksam</td><td>Normen zurückgezogen</td><td>Federring DIN 127/128, Zahnscheibe DIN 6797, Fächerscheibe DIN 6798, Kontern</td></tr></tbody></table><h3>Gewindereparatur</h3><p>Ein <b>Drahtgewindeeinsatz</b> (federnde Drahtwendel) überträgt die Kräfte von Flanke zu Flanke ins Aufnahmegewinde: Kernloch bohren, 90° ansenken, mit dem Original-Gewindebohrer des Systems schneiden, mit Grenzlehrdorn prüfen, Einsatz mindestens 0,25 P unter die Oberfläche eindrehen, bei Durchgangsgewinde den Zapfen abbrechen.</p><h3>Kurz gemerkt</h3><ul><li>Kernloch = Nenndurchmesser minus Steigung.</li><li>Fehlt die Steigung, ist es Regelgewinde.</li><li>Drehwinkel und Streckgrenze streuen weniger als das Drehmoment.</li><li>Federring, Zahnscheibe und Kontern sichern nicht.</li><li>Dehnschrauben nur nach Herstellervorgabe wieder verwenden.</li></ul>",
+   "fehler": "<p><b>Diagnosestrategie:</b> Erst das Schadensbild genau ansehen (wo verschlissen, wann gebrochen, was gelockert), dann Werkzeug, Maße und Ablauf mit der Vorgabe vergleichen. Bei Schraubverbindungen zuerst klären: Welches Anziehverfahren, welcher Schmierzustand, welche Festigkeitsklasse waren vorgeschrieben? Werkzeug oder Schraube erst ersetzen, wenn die Ursache gefunden ist, sonst wiederholt sich der Schaden.</p><dl><dt>Gewindebohrer bricht am Ende eines Sacklochs</dt><dd>Kernloch zu flach, Späne nicht gebrochen. Kernlochtiefe messen (nutzbare Gewindelänge muss kürzer sein), schmieren, nach jeder Umdrehung eine Vierteldrehung zurück.</dd><dt>Gewinde schief oder Flanken ausgerissen</dt><dd>Vorschneider nicht axial angesetzt oder Winkel mit Mittel- bzw. Fertigschneider korrigiert. Winkel mit dem Anschlagwinkel prüfen, solange der Vorschneider arbeitet.</dd><dt>Bohrer blau, Schneidenecken abgerundet</dt><dd>Schnittgeschwindigkeit zu hoch (Drehzahl nicht an den Durchmesser angepasst). Verschleiß an der Querschneide deutet dagegen auf zu hohen Vorschub. Bohrungen tiefer als 2 × Durchmesser: ausfahren und entspänen.</dd><dt>Geriebene Bohrung rau oder nicht maßhaltig</dt><dd>Reibahle rückwärts gedreht, zu wenig oder zu viel Bearbeitungszugabe oder Stahl trocken gerieben. Reibahle nie rückwärts drehen, mit Emulsion reiben.</dd><dt>Zähne am Sägeblatt ausgebrochen</dt><dd>Zahnteilung zu grob, weniger als drei Zähne im Eingriff; für dünnwandige Teile feine Teilung.</dd><dt>Feile schneidet schlecht, Kratzer in der Fläche</dt><dd>Zahnlücken mit Spänen verstopft; mit Feilenbürste oder Messingschaber reinigen.</dd><dt>Schraube reißt beim vorgeschriebenen Moment</dt><dd>Reibung geringer als vorgesehen (geölt, andere Beschichtung): mehr Moment wird zu Vorspannkraft. Schmierzustand laut Herstellervorgabe prüfen.</dd><dt>Verbindung lockert sich trotz Federring</dt><dd>Setzen oder Querbewegung; der Federring ist unwirksam. Vorspannkraft, Anziehverfahren und geeignete Losdrehsicherung prüfen.</dd><dt>Zylinderkopfdichtung nach kurzer Zeit undicht</dt><dd>Unter anderem gebrauchte, plastisch gelängte Kopfschrauben, falsche Reihenfolge oder Winkelanzug durch Moment ersetzt. Vorgaben des Herstellers zu Schrauben, Momenten, Winkeln und Reihenfolge vergleichen.</dd><dt>Mutter abgestreift</dt><dd>Mutter mit niedrigerer Festigkeitsklasse als die Schraube (zu 8.8 gehört Klasse 8 oder höher, zu 10.9 Klasse 10).</dd><dt>Gewinde in Aluminium ausgerissen</dt><dd>Einschraublänge für den weichen Werkstoff zu kurz oder überzogen. Instandsetzung mit Drahtgewindeeinsatz nach Systemvorgabe.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Schadensbild lesen: Schneidenecken verschlissen heißt zu schnell, Querschneide heißt zu viel Vorschub.</li><li>Gerissene Schraube: zuerst nach der Reibung fragen.</li><li>Lockere Schraube: Vorspannkraft und Sicherung prüfen, nicht Federring nachlegen.</li><li>Sackloch: Kernloch tiefer als das Gewinde.</li></ul>",
+   "faelle": [
+    {
+     "id": "ka-fs-1",
+     "titel": "Gewindeangabe auf der Zeichnung",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Auf einer Werkstattzeichnung steht bei einer Gewindebohrung nur „M10“. Ein neuer Kollege fragt, welche Steigung gemeint ist. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Regelgewinde; die genormte Steigung beträgt 1,5 mm"
+      },
+      {
+       "id": "b",
+       "text": "Die Steigung ist frei wählbar, weil sie nicht dasteht",
+       "warum": "Fehlt die Steigung in der Bezeichnung, ist nach Norm das Regelgewinde festgelegt; frei wählbar ist nichts."
+      },
+      {
+       "id": "c",
+       "text": "Die 10 ist die Gangzahl je Zoll eines Zollgewindes",
+       "warum": "M steht für metrisches ISO-Gewinde, die Zahl dahinter ist der Nenndurchmesser in mm."
+      },
+      {
+       "id": "d",
+       "text": "Feingewinde, weil im Kfz-Bau Feingewinde üblich ist",
+       "warum": "Ein Feingewinde trägt die Steigung immer in der Bezeichnung, zum Beispiel M 12 x 1,5."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Steht in der Gewindebezeichnung keine Steigung, ist laut Würth (DIN EN ISO 898-1) Regelgewinde festgelegt. M10 heißt also metrisches ISO-Regelgewinde mit 10 mm Nenndurchmesser und 1,5 mm Steigung. Feingewinde werden mit Steigung bezeichnet, etwa M 12 x 1,5."
+    },
+    {
+     "id": "ka-fs-2",
+     "titel": "Prägung auf dem Schraubenkopf",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Auf dem Kopf einer Sechskantschraube ist „10.9“ eingeprägt. Was sagt diese Festigkeitsklasse aus?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Rm mindestens 1000 N/mm², Streckgrenze 900 N/mm²"
+      },
+      {
+       "id": "b",
+       "text": "Rm 109 N/mm², also eine gering belastbare Schraube",
+       "warum": "Die erste Zahl wird mit 100 multipliziert; 10.9 ist keine Dezimalzahl."
+      },
+      {
+       "id": "c",
+       "text": "Zugfestigkeit 900 N/mm², Streckgrenze 1000 N/mm²",
+       "warum": "Vertauscht: Die Streckgrenze liegt unter der Zugfestigkeit, hier bei 90 % davon."
+      },
+      {
+       "id": "d",
+       "text": "Anziehmoment 10,9 daNm, egal welches Gewinde",
+       "warum": "Die Prägung nennt Werkstoffkennwerte; das Anziehmoment kommt aus der Herstellervorgabe."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Erste Zahl × 100 ergibt die Mindestzugfestigkeit Rm in N/mm², die zweite Zahl das Verhältnis Streckgrenze zu Zugfestigkeit (.9 = 90 %). Nach der Rechenregel von Würth: Re = 10 × 9 × 10 = 900 N/mm². Zum Vergleich hat eine 8.8 Rm = 800 N/mm² und Re = 640 N/mm² (Atlas Copco)."
+    },
+    {
+     "id": "ka-fs-3",
+     "titel": "Bohrer für das Kernloch",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Du sollst ein Innengewinde M10 (Regelgewinde, Steigung 1,5 mm) schneiden. Welchen Bohrerdurchmesser brauchst du nach der Regel „Kernloch = Nenndurchmesser minus Steigung“? Angabe in mm, auf eine Nachkommastelle gerundet.",
+     "einheit": "mm",
+     "wert": 8.5,
+     "fehlbilder": [
+      {
+       "wert": 11.5,
+       "warum": "Die Steigung wurde addiert statt abgezogen; das Loch wäre größer als das Gewinde."
+      },
+      {
+       "wert": 10,
+       "warum": "Mit dem Nenndurchmesser gebohrt bliebe kein Werkstoff für die Gewindegänge."
+      },
+      {
+       "wert": 7,
+       "warum": "Die Steigung wurde doppelt abgezogen."
+      }
+     ],
+     "erklaerung": "Kernloch = Nenndurchmesser − Steigung = 10 mm − 1,5 mm = 8,5 mm (UZH-Werkstattskript). Der Gewindebohrer schneidet die Gänge in den Werkstoff zwischen 8,5 mm und 10 mm."
+    },
+    {
+     "id": "ka-fs-4",
+     "titel": "Innengewinde von Hand herstellen",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Ein Durchgangsgewinde M8 soll in einen Stahlhalter von Hand geschnitten werden. Bringe die Arbeitsschritte in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Bohrungsmitte anreißen und ankörnen"
+      },
+      {
+       "id": "s2",
+       "text": "Kernloch mit Nenndurchmesser minus Steigung bohren"
+      },
+      {
+       "id": "s3",
+       "text": "Bohrung beidseitig ansenken"
+      },
+      {
+       "id": "s4",
+       "text": "Vorschneider im Windeisen axial ansetzen, schmieren, nach jeder Umdrehung eine Vierteldrehung zurück"
+      },
+      {
+       "id": "s5",
+       "text": "Mittelschneider und danach Fertigschneider durchdrehen, ohne Winkelkorrektur"
+      },
+      {
+       "id": "s6",
+       "text": "Späne entfernen und Gewinde prüfen"
+      }
+     ],
+     "erklaerung": "Die Körnung führt den Bohrer, das Kernloch gibt das Maß für den Gewindegrund, das Ansenken führt den Gewindebohrer und entgratet. Winkel lassen sich nur mit dem Vorschneider korrigieren; Mittel- und Fertigschneider folgen dessen Gängen. Das Zurückdrehen bricht die Späne, am Ende wird gereinigt und geprüft (UZH-Skript, DGUV)."
+    },
+    {
+     "id": "ka-fs-5",
+     "titel": "Tiefe der Kernlochbohrung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: In ein Getriebegehäuse soll ein Sacklochgewinde mit 20 mm nutzbarer Gewindetiefe geschnitten werden. Nach der Faustregel aus dem UZH-Werkstattskript ist das Kernloch ca. 35 % tiefer als das Gewinde. Wie tief bohrst du? Angabe in mm, auf eine Nachkommastelle gerundet.",
+     "einheit": "mm",
+     "wert": 27.0,
+     "fehlbilder": [
+      {
+       "wert": 20,
+       "warum": "Gleich tief wie das Gewinde: Anschnitt und Späne stoßen am Grund an."
+      },
+      {
+       "wert": 13,
+       "warum": "35 % abgezogen statt dazugerechnet."
+      },
+      {
+       "wert": 55,
+       "warum": "35 als Millimeter addiert statt als Prozent."
+      }
+     ],
+     "erklaerung": "Kernlochtiefe = 20 mm · 1,35 = 27,0 mm. Die Schneidarbeit leistet der Anschnitt; deshalb muss die nutzbare Gewindelänge kürzer als die Kernlochtiefe sein, und die Späne brauchen am Grund Platz."
+    },
+    {
+     "id": "ka-fs-6",
+     "titel": "Gewindebohrer gebrochen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kollege schneidet von Hand ein Gewinde M6 in ein Sackloch eines Stahlhalters. Vor- und Mittelschneider liefen gut. Beim Fertigschneider wird der Widerstand am Ende plötzlich hart, dann bricht der Gewindebohrer. Das Kernloch war genau so tief gebohrt wie die geforderte Gewindetiefe. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kernloch zu flach: Anschnitt und Späne haben am Grund keinen Platz"
+      },
+      {
+       "id": "b",
+       "text": "Kernloch zu groß gebohrt, dadurch ist der Gewindebohrer verkantet",
+       "warum": "Ein zu großes Kernloch macht das Schneiden leichter, nicht schwerer; es ergäbe zu flache Gänge."
+      },
+      {
+       "id": "c",
+       "text": "Der Fertigschneider war von Anfang an für den Werkstoff zu stumpf",
+       "warum": "Dann wäre der Widerstand vom ersten Gang an hoch, nicht erst plötzlich am Ende der Bohrung."
+      },
+      {
+       "id": "d",
+       "text": "In Stahl dürfen Gewinde grundsätzlich nur maschinell gebohrt werden",
+       "warum": "Gewindebohren von Hand in Stahl ist üblich; dafür gibt es den dreiteiligen Handgewindebohrer-Satz."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Bei Sacklöchern muss die nutzbare Gewindelänge kürzer als die Kernlochtiefe sein; das UZH-Skript nennt als Faustregel ein ca. 35 % tieferes Kernloch. Ist das Loch gleich tief, stößt der Gewindebohrer mit Anschnitt und Spänen am Grund an, das Moment steigt schlagartig. Abhilfe: Kernlochtiefe vorher messen, Späne zwischendurch entfernen, nach jeder Umdrehung eine Vierteldrehung zurück."
+    },
+    {
+     "id": "ka-fs-7",
+     "titel": "Drehzahl an der Ständerbohrmaschine",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Für einen HSS-Spiralbohrer mit 10 mm Durchmesser in Baustahl wird eine Schnittgeschwindigkeit von 25 m/min angenommen (Beispielwert, im Betrieb aus Tabelle oder Herstellerangabe). Welche Drehzahl stellst du ein? Formel n = vc · 1000 / (d · π). Angabe in 1/min, auf ganze Zahl gerundet.",
+     "einheit": "1/min",
+     "wert": 796,
+     "fehlbilder": [
+      {
+       "wert": 2500,
+       "warum": "π im Nenner vergessen."
+      },
+      {
+       "wert": 0.8,
+       "warum": "Faktor 1000 vergessen: vc in m/min, d in mm, die Einheiten passen so nicht zusammen."
+      },
+      {
+       "wert": 7958,
+       "warum": "Durchmesser in cm (1 cm) statt in mm eingesetzt."
+      }
+     ],
+     "erklaerung": "n = 25 · 1000 / (10 · π) = 25 000 / 31,42 ≈ 795,8 1/min, gerundet 796 1/min. Je größer der Bohrer, desto kleiner die Drehzahl bei gleicher Schnittgeschwindigkeit. Die Herstellerangaben zu Höchstdrehzahlen sind nach § 25 Abs. 5 AM-VO einzuhalten."
+    },
+    {
+     "id": "ka-fs-8",
+     "titel": "Angelaufener Spiralbohrer",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beim Aufbohren auf 16 mm in Stahl ist die Spitze des HSS-Bohrers nach wenigen Bohrungen blau angelaufen, die Schneidenecken sind abgerundet. Gekühlt wurde mit Öl-Wasser-Emulsion, die Bohrtiefe ist kleiner als der Bohrerdurchmesser. Die Maschine lief noch mit der Drehzahl, die vorher für einen 6-mm-Bohrer passte. Was ist die Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zu hohe Schnittgeschwindigkeit, weil die Drehzahl gleich blieb"
+      },
+      {
+       "id": "b",
+       "text": "Zu kleiner Vorschub, deshalb verschleißt die Querschneide",
+       "warum": "Laut UZH-Skript verschleißt bei zu hohem Vorschub die Querschneide; hier sind die Schneidenecken betroffen."
+      },
+      {
+       "id": "c",
+       "text": "Zu selten ausgefahren, die Späne haben sich gestaut",
+       "warum": "Ausfahren ist laut Skript bei Bohrtiefen über 2 × Durchmesser nötig; diese Bohrung ist flacher."
+      },
+      {
+       "id": "d",
+       "text": "Emulsion statt Schneidöl hat den Bohrer überhitzt",
+       "warum": "Das Skript empfiehlt gerade Öl-Wasser-Emulsion: das Wasser kühlt, das Öl senkt die Reibung."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "vc = d · π · n / 1000: Bei gleicher Drehzahl hat der 16-mm-Bohrer die 16/6 ≈ 2,7-fache Schnittgeschwindigkeit des 6-mm-Bohrers. Zu hohe Schnittgeschwindigkeit verschleißt laut UZH-Skript die Schneidenecken. Abhilfe: Drehzahl für Durchmesser und Werkstoff neu bestimmen (Tabelle an der Maschine oder Herstellerangabe)."
+    },
+    {
+     "id": "ka-fs-9",
+     "titel": "Zähne am Sägeblatt ausgebrochen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Lehrling sägt mit der Handbügelsäge ein dünnwandiges Stahlrohr ab. Nach kurzer Zeit sind mehrere Zähne des Blattes ausgebrochen. Das Blatt schneidet beim Stoßen, beim Zurückziehen gibt er keinen Druck. Was ist die Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zahnteilung zu grob: weniger als drei Zähne im Eingriff"
+      },
+      {
+       "id": "b",
+       "text": "Blatt verkehrt eingespannt, es schneidet nur beim Ziehen",
+       "warum": "Laut Beobachtung schneidet es beim Stoßen; so ist es richtig eingespannt."
+      },
+      {
+       "id": "c",
+       "text": "Zahnteilung zu fein, die Zahnlücken verstopfen",
+       "warum": "Für dünnwandige Werkstücke empfiehlt das Werkstattskript gerade die feine Zahnteilung."
+      },
+      {
+       "id": "d",
+       "text": "Blatt nicht geschränkt, es klemmt in der Fuge",
+       "warum": "Ein glattes Blatt würde klemmen und heißlaufen; ausgebrochene Zähne zeigen zu wenig Zähne im Eingriff."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut UZH-Skript sollen immer mindestens drei Zähne im Eingriff sein, sonst brechen die Zähne aus. An der dünnen Rohrwand greifen bei grober Teilung zu wenige Zähne; für dünnwandige Werkstücke ist die feine Zahnteilung vorgesehen."
+    },
+    {
+     "id": "ka-fs-10",
+     "titel": "Abgerissene Schrauben nach dem Einölen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kollege ölt vor der Montage die Gewinde von Schrauben ein, für die der Hersteller ein Anziehmoment für ungeölte Schrauben vorgibt. Er zieht mit dem richtig eingestellten, kalibrierten Drehmomentschlüssel genau auf dieses Moment an. Zwei Schrauben reißen dabei ab. Was erklärt das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Weniger Reibung: mehr Moment wird zu Vorspannkraft"
+      },
+      {
+       "id": "b",
+       "text": "Öl macht den Stahl der Schraube spröde und rissig",
+       "warum": "Öl verändert den Werkstoff nicht; es verändert die Reibung im Gewinde und unter dem Kopf."
+      },
+      {
+       "id": "c",
+       "text": "Der Schlüssel löst bei geöltem Gewinde später aus",
+       "warum": "Der Schlüssel misst das Moment am Griff, unabhängig vom Zustand des Gewindes."
+      },
+      {
+       "id": "d",
+       "text": "Geölte Schrauben setzen sich stärker und reißen dabei",
+       "warum": "Setzen baut Vorspannkraft ab; es lässt eine Schraube nicht reißen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Atlas Copco fließen nur rund zehn Prozent des Anziehmoments in die Klemmkraft, der Rest geht in Reibung im Gewinde und unter dem Kopf. Wird geschmiert und mit dem gleichen Moment angezogen, entsteht wesentlich mehr Klemmkraft; im ungünstigsten Fall bricht die Schraube. Anziehmoment und Schmierzustand gehören zusammen und kommen aus der Herstellervorgabe."
+    },
+    {
+     "id": "ka-fs-11",
+     "titel": "Zugkraft an der Streckgrenze",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Eine Schraube M10 der Festigkeitsklasse 10.9 hat einen Spannungsquerschnitt As = 58 mm² (Beispielwert). Welche Zugkraft bringt sie rechnerisch genau bis zur Streckgrenze? Angabe in kN, auf eine Nachkommastelle gerundet.",
+     "einheit": "kN",
+     "wert": 52.2,
+     "fehlbilder": [
+      {
+       "wert": 58.0,
+       "warum": "Mit der Zugfestigkeit 1000 N/mm² statt mit der Streckgrenze gerechnet."
+      },
+      {
+       "wert": 37.1,
+       "warum": "Mit der Streckgrenze einer 8.8 (640 N/mm²) gerechnet."
+      }
+     ],
+     "erklaerung": "Re = 10 × 9 × 10 = 900 N/mm². F = Re · As = 900 N/mm² · 58 mm² = 52 200 N = 52,2 kN. Die Tabellen für Montagevorspannkraft und Anziehmoment (Würth) gelten bei 90 % Ausnutzung der Streckgrenze; darüber wird die Schraube bleibend gelängt."
+    },
+    {
+     "id": "ka-fs-12",
+     "titel": "Fahrwerksschrauben mit Druckluft angezogen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Mechaniker zieht Fahrwerksschrauben mit dem Druckluft-Schlagschrauber „bis er nicht mehr weiterdreht“ fest. Er meint, das sei sicherer als der Drehmomentschlüssel, weil sicher genug Kraft drauf sei. Wie beurteilst du das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur zur Vormontage; Endanzug nach Vorgabe mit Messung"
+      },
+      {
+       "id": "b",
+       "text": "Zulässig, weil der Schlagschrauber immer mehr Vorspannkraft bringt",
+       "warum": "Die Vorspannkraft streut beim Schlagschrauber um ±43 % bis ±60 %; sie kann zu hoch oder zu niedrig sein."
+      },
+      {
+       "id": "c",
+       "text": "Zulässig, wenn er anschließend noch einmal mit Schlag nachzieht",
+       "warum": "Nochmaliges Schlagen ändert nichts an der großen Streuung dieses Verfahrens."
+      },
+      {
+       "id": "d",
+       "text": "Zulässig, wenn die Gewinde vorher gut eingeölt wurden",
+       "warum": "Öl senkt die Reibung und erhöht die Vorspannkraft zusätzlich unkontrolliert."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Böllhoff eignen sich Schlagschrauber für die Vormontage; das Erreichen des Sollmoments ist damit nicht prozesssicher. Würth nennt für Schlag- und Impulsschrauber eine Streuung der Vorspannkraft von ±43 % bis ±60 %. Der Endanzug erfolgt mit dem vorgeschriebenen Verfahren und Wert nach Herstellervorgabe."
+    },
+    {
+     "id": "ka-fs-13",
+     "titel": "Lockere Schraube am vibrierenden Halter",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Die Schraube an einem stark vibrierenden Anbauteil lockert sich immer wieder. Ein Kollege will unter den Kopf einen Federring nach DIN 127 legen. Was empfiehlst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Federring hilft nicht; Vorspannkraft und Sicherung prüfen"
+      },
+      {
+       "id": "b",
+       "text": "Federring und zusätzlich Zahnscheibe, dann doppelt gesichert",
+       "warum": "Beide Normen sind zurückgezogen, beide Elemente gelten als unwirksam."
+      },
+      {
+       "id": "c",
+       "text": "Kontermutter aufsetzen, das sichert am besten",
+       "warum": "Kontern zählt laut Reyher zu den unwirksamen Verfahren gegen Losdrehen."
+      },
+      {
+       "id": "d",
+       "text": "Schraube fester anziehen als vorgeschrieben",
+       "warum": "Über der Vorgabe droht Überlastung bis über die Streckgrenze; der Wert kommt vom Hersteller."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Federringe nach DIN 127 und DIN 128 sowie Zahn- und Fächerscheiben sind zurückgezogen und unwirksam (Reyher nach DIN 25201-4); Federringe werden nur platt gedrückt. Lockern entsteht durch Setzen oder durch Querbewegung, die ein Losdrehmoment erzeugt. Wirksam sind eine ausreichende Vorspannkraft und, wo nötig, eine Losdrehsicherung (formschlüssig oder klebend), bei der die Vorspannkraft in der Regel nicht unter 80 % fällt. Vorrang hat die Herstellervorgabe."
+    },
+    {
+     "id": "ka-fs-14",
+     "titel": "Alte Kopfschrauben wiederverwenden?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei einem Zylinderkopfdichtungswechsel will der Kunde sparen: „Die alten Kopfschrauben sehen doch aus wie neu.“ Die Reparaturanleitung schreibt neue Schrauben und Anzug mit Drehmoment und Drehwinkel vor. Welche fachliche Begründung gibst du dem Kunden?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Über die Streckgrenze gezogen, bleibend gelängt"
+      },
+      {
+       "id": "b",
+       "text": "Alte Schrauben rosten innen und verlieren so an Festigkeit",
+       "warum": "Korrosion ist nicht der Grund; entscheidend ist die plastische Längung beim Anzug über die Streckgrenze."
+      },
+      {
+       "id": "c",
+       "text": "Nur neue Schrauben passen in der Länge zur neuen Dichtung",
+       "warum": "Die Länge ist nicht das Problem; gelängte Schrauben mit kleinerem Querschnitt bringen die Dichtpressung nicht sicher."
+      },
+      {
+       "id": "d",
+       "text": "Beim Lösen wurden die Gewinde der alten Schrauben zerstört",
+       "warum": "Nicht das Lösen, sondern die hohe Schraubenkraft beim Anzug verformt die Gewindegänge einseitig."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Elring werden Zylinderkopfschrauben mit Drehmoment und Drehwinkel über die Streckgrenze hinaus in den plastischen Bereich angezogen. Eine gebrauchte Schraube ist plastisch gelängt, ihr Querschnitt ist kleiner, Festigkeits- und Dehneigenschaften sind verändert, die Gewindegänge einseitig verformt. Manche Hersteller erlauben die Wiederverwendung nach Messen der Dehnung; hier schreibt die Anleitung neue Schrauben vor, also gilt das."
+    },
+    {
+     "id": "ka-fs-15",
+     "titel": "Winkelanzug ersetzt",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Die Anleitung schreibt für Schrauben vor: Stufe 1 Fügemoment, Stufe 2 Weiterdrehen um einen Winkel (Werte nach Herstellervorgabe). Der Mitarbeiter hatte keine Winkelscheibe und hat mit dem Drehmomentschlüssel auf ein „ungefähr gleichwertiges“ höheres Moment angezogen. Wie beurteilst du die Arbeit?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nicht gleichwertig: Die Vorspannkraft hängt jetzt von der Reibung ab"
+      },
+      {
+       "id": "b",
+       "text": "Gleichwertig, wenn das Moment um den Winkelanteil erhöht wurde",
+       "warum": "Ein Winkel lässt sich ohne Kenntnis der tatsächlichen Reibung nicht in ein Moment umrechnen."
+      },
+      {
+       "id": "c",
+       "text": "Besser als vorgegeben, weil ein Drehmomentschlüssel genauer misst",
+       "warum": "Drehmomentgesteuert streut die Vorspannkraft laut Würth stärker (±17 % bis ±23 %) als drehwinkelgesteuert (±9 % bis ±17 %)."
+      },
+      {
+       "id": "d",
+       "text": "Unkritisch, weil schon Stufe 1 die volle Vorspannkraft bringt",
+       "warum": "Das Fügemoment sorgt für das Setzen der Trennfugen; die Vorspannkraft stellt der Drehwinkel ein."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Beim drehwinkelgesteuerten Anziehen wird laut Böllhoff zuerst ein Fügemoment aufgebracht, dann gedreht; die Längung folgt über die Steigung dem Winkel, unabhängig von der Reibungszahl. Beim Ersatz durch ein Moment bestimmt wieder die Reibung die Vorspannkraft. Die Verbindung ist nach Herstellervorgabe neu herzustellen, bei Einwegschrauben mit neuen Schrauben und mit Winkelmessung."
+    },
+    {
+     "id": "ka-fs-16",
+     "titel": "Mindestvorspannkraft beim Drehmomentanzug",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Eine Verbindung darf beim Anziehen höchstens Fmax = 40 kN Vorspannkraft bekommen (Beispielwert). Angezogen wird mit einem handelsüblichen Drehmomentschlüssel; Würth nennt dafür einen Anziehfaktor αA = 1,4 bis 1,6. Rechne mit αA = 1,6: Mit welcher Mindestvorspannkraft Fmin musst du rechnen? Angabe in kN, auf eine Nachkommastelle gerundet.",
+     "einheit": "kN",
+     "wert": 25.0,
+     "fehlbilder": [
+      {
+       "wert": 64.0,
+       "warum": "Multipliziert statt dividiert; der Anziehfaktor beschreibt die Streuung nach unten."
+      },
+      {
+       "wert": 16.0,
+       "warum": "1,6 als Abzug von 60 % gedeutet."
+      }
+     ],
+     "erklaerung": "Fmin = Fmax / αA = 40 kN / 1,6 = 25,0 kN. Die Verbindung muss also schon mit 25 kN halten. Drehwinkel- oder streckgrenzgesteuertes Anziehen (αA 1,2 bis 1,4) verringert diese Lücke; Würth rechnet im eigenen Beispiel 41,9 kN / 1,4 = 29,92 kN."
+    },
+    {
+     "id": "ka-fs-17",
+     "titel": "Ausgerissenes Ölablassgewinde",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei einem Pkw mit Aluminium-Ölwanne ist das Ölablassgewinde M14 x 1,5 ausgerissen. Eine neue Ölwanne ist teuer und erst in einer Woche lieferbar; die Herstellerunterlagen schließen eine Gewindereparatur nicht aus. Welche Lösung schlägst du dem Kunden vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Drahtgewindeeinsatz aus Reparatursatz mit Systemwerkzeug einbauen"
+      },
+      {
+       "id": "b",
+       "text": "Das Gewinde mit einem normalen Gewindebohrer M14 x 1,5 nachschneiden",
+       "warum": "Ein ausgerissenes Gewinde hat keine tragenden Flanken mehr; Nachschneiden im Nennmaß schafft keine neuen."
+      },
+      {
+       "id": "c",
+       "text": "Ablassschraube mit dickerem Dichtring und höherem Moment anziehen",
+       "warum": "Mehr Moment belastet das geschädigte Aluminiumgewinde weiter; es reißt vollständig aus."
+      },
+      {
+       "id": "d",
+       "text": "Einsatz einbauen, Aufnahmegewinde aber mit beliebigem Gewindebohrer",
+       "warum": "Das Aufnahmegewinde muss mit dem systemabhängigen Original-Gewindebohrer geschnitten werden."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Drahtgewindeeinsätze sind laut Böllhoff für die dauerhafte Instandsetzung beschädigter Gewinde freigegeben, gerade in Werkstoffen geringer Scherfestigkeit wie Aluminium; die Wendel überträgt die Kräfte von Flanke zu Flanke. Für Ölablassgewinde M 12 x 1,5 bis M 16 x 1,5 gibt es eigene Reparaturpackungen. Dem Kunden Kosten und Dauer gegenüber der neuen Wanne nennen und die Reparatur dokumentieren."
+    },
+    {
+     "id": "ka-fs-18",
+     "titel": "Einbau eines Drahtgewindeeinsatzes",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein ausgerissenes Durchgangsgewinde in einem Aluminiumteil wird mit einem Drahtgewindeeinsatz instand gesetzt. Bringe die Schritte nach Herstellerangabe (Böllhoff) in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Kernloch mit dem Spiralbohrer aus dem Reparatursatz bohren"
+      },
+      {
+       "id": "s2",
+       "text": "Mit 90° ansenken und entgraten"
+      },
+      {
+       "id": "s3",
+       "text": "Aufnahmegewinde mit dem Original-Gewindebohrer des Systems schneiden"
+      },
+      {
+       "id": "s4",
+       "text": "Aufnahmegewinde mit dem Gewindegrenzlehrdorn prüfen"
+      },
+      {
+       "id": "s5",
+       "text": "Einsatz mit der Einbauspindel mindestens 0,25 P unter die Oberfläche eindrehen"
+      },
+      {
+       "id": "s6",
+       "text": "Mitnehmerzapfen an der Kerbe abbrechen"
+      }
+     ],
+     "erklaerung": "Laut Böllhoff-Katalog: Kernloch bohren, vor dem Gewindeschneiden mit 90° ansenken und entgraten, Aufnahmegewinde mit dem systemabhängigen Original-Gewindebohrer schneiden und mit dem Grenzlehrdorn prüfen, Einsatz mindestens 0,25 P unter die Oberfläche eindrehen. Beim Durchgangsgewinde wird zuletzt der Mitnehmerzapfen an der Kerbe abgebrochen."
+    },
+    {
+     "id": "ka-fs-19",
+     "titel": "Schnittschutzhandschuhe an der Bohrmaschine",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Mitarbeiter will an der Ständerbohrmaschine Schnittschutzhandschuhe tragen, „weil die Späne scharf sind“. Er verweist darauf, dass der Arbeitgeber Handschutz zur Verfügung stellen muss. Wie entscheidest du als Verantwortlicher?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Keine Handschuhe; Späne nur bei stehender Spindel entfernen"
+      },
+      {
+       "id": "b",
+       "text": "Handschuhe erlaubt, weil sie vor Schnittverletzungen schützen",
+       "warum": "§ 12 Abs. 4 Z 3 PSA-V lässt Handschutz nicht zu, wenn drehende Teile die Hände erfassen können."
+      },
+      {
+       "id": "c",
+       "text": "Nur eng anliegende Handschuhe erlauben, lose verbieten",
+       "warum": "Die PSA-V unterscheidet nicht nach Passform; entscheidend ist die Gefahr des Erfasstwerdens."
+      },
+      {
+       "id": "d",
+       "text": "Er entscheidet selbst, PSA wird freiwillig getragen",
+       "warum": "Der Arbeitgeber legt fest und unterweist; die Unterweisung umfasst ausdrücklich das Handschuhverbot."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach § 12 Abs. 4 Z 3 PSA-V ist Hand- oder Armschutz nicht zulässig, wenn die Gefahr des Erfasstwerdens der Hände durch drehende Teile besteht; die Unterweisung umfasst dieses Verbot (§ 12 Abs. 5 Z 4). Der DGUV-Aushang „Sicheres Bohren“ nennt dazu: keine Handschuhe, Werkstück gegen Mitdrehen sichern, Schutzbrille, Späne nur bei stillstehender Bohrspindel entfernen."
+    },
+    {
+     "id": "ka-fs-20",
+     "titel": "Passbohrung von Hand gerieben",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Lehrling soll in Stahl eine Bohrung für einen Passstift 8 mm von Hand reiben. Er bohrt mit 7,8 mm vor, senkt an, reibt mit Öl-Wasser-Emulsion und dreht die Reibahle am Ende zurück, um sie herauszuziehen. Welcher Schritt ist falsch?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Zurückdrehen beim Herausziehen"
+      },
+      {
+       "id": "b",
+       "text": "Das Vorbohren mit 7,8 statt 8 mm",
+       "warum": "Reiben braucht eine Bearbeitungszugabe von 0,1 bis 0,5 mm; mit 8 mm vorgebohrt bliebe nichts zu reiben."
+      },
+      {
+       "id": "c",
+       "text": "Das Ansenken vor dem Reiben",
+       "warum": "Ansenken führt die Reibahle beim Anschneiden und entgratet; es gehört zum Ablauf."
+      },
+      {
+       "id": "d",
+       "text": "Reiben mit Emulsion statt trocken",
+       "warum": "Stahl wird nicht trocken gerieben; trocken reibt man laut Skript Grauguss und einige Kunststoffe."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut UZH-Skript werden Reibahlen niemals rückwärts gedreht, auch nicht zum Herausziehen. Das Vorbohren mit 7,8 mm für eine 8-mm-Reibung, das Ansenken und das Reiben mit Emulsion entsprechen dem Skript."
+    }
+   ],
+   "offen": [
+    {
+     "id": "ka-fs-o1",
+     "stufe": 2,
+     "frage": "Erkläre einem Lehrling Schritt für Schritt, wie du ein Innengewinde M10 in ein Sackloch eines Stahlteils von Hand herstellst, vom Anreißen bis zur Prüfung. Begründe die wichtigsten Maße.",
+     "erwartung": [
+      "Der Kernlochdurchmesser ist Nenndurchmesser minus Steigung, bei M10 also 10 mm minus 1,5 mm gleich 8,5 mm.",
+      "Im Sackloch muss das Kernloch tiefer sein als die nutzbare Gewindelänge, nach der Faustregel etwa 35 % tiefer, weil der Anschnitt die Schneidarbeit leistet und die Späne Platz brauchen.",
+      "Die Bohrung wird angesenkt, damit der Gewindebohrer geführt wird und das Gewinde entgratet ist.",
+      "Der Handgewindebohrer-Satz besteht aus Vor-, Mittel- und Fertigschneider, die nacheinander verwendet werden.",
+      "Beim Schneiden wird geschmiert und nach einer Umdrehung eine Vierteldrehung zurückgedreht, damit die Späne brechen.",
+      "Den Winkel korrigiert man nur mit dem Vorschneider; am Ende werden die Späne entfernt und das Gewinde geprüft."
+     ]
+    },
+    {
+     "id": "ka-fs-o2",
+     "stufe": 3,
+     "frage": "Vergleiche drehmomentgesteuertes, drehwinkelgesteuertes und streckgrenzgesteuertes Anziehen. Begründe, warum Hersteller für Zylinderkopfschrauben oft Drehmoment plus Drehwinkel vorschreiben und was das für die Wiederverwendung bedeutet.",
+     "erwartung": [
+      "Beim drehmomentgesteuerten Anziehen bestimmt die Reibung, wie viel vom Moment zu Vorspannkraft wird; nur rund zehn Prozent fließen in die Klemmkraft.",
+      "Die Vorspannkraft streut beim Anziehen mit dem Drehmomentschlüssel stärker (laut Würth ±17 % bis ±23 %) als beim drehwinkel- oder streckgrenzgesteuerten Anziehen (±9 % bis ±17 %).",
+      "Beim Drehwinkelverfahren wird zuerst ein Fügemoment aufgebracht und dann um einen Winkel weitergedreht; die Längung folgt über die Steigung dem Winkel, unabhängig von der Reibungszahl.",
+      "Beim streckgrenzgesteuerten Anziehen wird bis zum Fließbeginn angezogen; das Gerät schaltet ab, wenn das Verhältnis von Drehmoment zu Drehwinkel abfällt.",
+      "Zylinderkopfschrauben werden so über die Streckgrenze in den plastischen Bereich angezogen und sind danach bleibend gelängt.",
+      "Eine Wiederverwendung ist nur zulässig, wenn der Hersteller sie erlaubt und die Dehnung gemessen wird; Momente, Winkel und Reihenfolge kommen immer aus der Herstellervorgabe."
+     ]
+    },
+    {
+     "id": "ka-fs-o3",
+     "stufe": 3,
+     "frage": "Ein Kunde fragt, warum du an einer vibrierenden Verschraubung keinen Federring einbaust. Erkläre ihm, wie sich Schraubverbindungen lösen und welche Sicherungen wirken.",
+     "erwartung": [
+      "Setzerscheinungen können die Vorspannkraft abbauen, dynamische Querbelastungen mit Relativbewegung erzeugen ein Losdrehmoment.",
+      "Die wichtigste Maßnahme ist eine ausreichend hohe, mit dem vorgeschriebenen Verfahren eingestellte Vorspannkraft.",
+      "Federringe nach DIN 127 und DIN 128, Zahn- und Fächerscheiben sowie das Kontern gelten als unwirksam; die Normen sind zurückgezogen.",
+      "Verliersicherungen wie Muttern mit Klemmteil verhindern nur das Auseinanderfallen; in der Regel bleiben etwa 20 % der Vorspannkraft.",
+      "Losdrehsicherungen, formschlüssig oder klebend, halten die Vorspannkraft in der Regel über 80 % der Montagevorspannkraft.",
+      "Anaerob härtende Klebstoffe härten unter Luftabschluss und Metallkontakt aus und sind je nach Produkt nur bis 110 bis 200 °C belastbar."
+     ]
+    },
+    {
+     "id": "ka-fs-o4",
+     "stufe": 2,
+     "frage": "Beschreibe die Instandsetzung eines ausgerissenen Gewindes in einem Aluminiumbauteil mit einem Drahtgewindeeinsatz und begründe, warum diese Reparatur dauerhaft ist.",
+     "erwartung": [
+      "Der Drahtgewindeeinsatz ist eine federnde Drahtwendel, die die Kräfte von Flanke zu Flanke in das Aufnahmegewinde überträgt.",
+      "Er ist für die dauerhafte Instandsetzung beschädigter oder abgenutzter Gewinde freigegeben und eignet sich für Werkstoffe geringer Scherfestigkeit wie Aluminium.",
+      "Das Kernloch wird mit einem Spiralbohrer gebohrt und vor dem Gewindeschneiden mit 90° angesenkt und entgratet.",
+      "Das Aufnahmegewinde wird mit dem systemabhängigen Original-Gewindebohrer geschnitten und mit dem Gewindegrenzlehrdorn geprüft.",
+      "Der Einsatz wird mindestens 0,25 P unter die Oberfläche eingedreht; bei einem Durchgangsgewinde wird der Mitnehmerzapfen an der Kerbe abgebrochen."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Kernloch",
+     "kurz": "Vorgebohrtes Loch für ein Innengewinde; beim metrischen ISO-Gewinde etwa Nenndurchmesser minus Steigung."
+    },
+    {
+     "wort": "Steigung (P)",
+     "kurz": "Weg, um den sich Schraube oder Mutter bei einer vollen Umdrehung axial bewegt, bei M10 Regelgewinde 1,5 mm."
+    },
+    {
+     "wort": "Regelgewinde",
+     "kurz": "Metrisches Gewinde mit genormter Steigung, die in der Bezeichnung nicht angegeben wird, zum Beispiel M10."
+    },
+    {
+     "wort": "Feingewinde",
+     "kurz": "Metrisches Gewinde mit kleinerer Steigung, die in der Bezeichnung steht, zum Beispiel M 12 x 1,5."
+    },
+    {
+     "wort": "Festigkeitsklasse",
+     "kurz": "Kennzeichnung wie 8.8: erste Zahl mal 100 ergibt die Mindestzugfestigkeit, die zweite das Verhältnis Streckgrenze zu Zugfestigkeit."
+    },
+    {
+     "wort": "Streckgrenze",
+     "kurz": "Spannung, ab der sich der Werkstoff bleibend verformt; darunter federt die Schraube zurück."
+    },
+    {
+     "wort": "Vorspannkraft",
+     "kurz": "Kraft, mit der die angezogene Schraube die Bauteile zusammenpresst; sie trägt die Verbindung."
+    },
+    {
+     "wort": "Anziehfaktor",
+     "kurz": "Verhältnis von größter zu kleinster Vorspannkraft eines Anziehverfahrens; je kleiner, desto genauer."
+    },
+    {
+     "wort": "Losdrehsicherung",
+     "kurz": "Sicherung, die selbsttätiges Losdrehen verhindert und die Vorspannkraft weitgehend erhält, etwa formschlüssig oder klebend."
+    },
+    {
+     "wort": "Drahtgewindeeinsatz",
+     "kurz": "Federnde Drahtwendel, die in ein Aufnahmegewinde eingedreht wird und ein beschädigtes Gewinde ersetzt."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Kernlochdurchmesser",
+     "formel": "dK = d − P",
+     "einheiten": "dK, d und P in mm",
+     "beispiel": "Rechenbeispiel: M10 mit P = 1,5 mm: 10 mm − 1,5 mm = 8,5 mm."
+    },
+    {
+     "name": "Drehzahl beim Bohren",
+     "formel": "n = vc · 1000 / (d · π)",
+     "einheiten": "n in 1/min, vc in m/min, d in mm",
+     "beispiel": "Rechenbeispiel: vc = 25 m/min, d = 10 mm: n = 25 000 / 31,42 ≈ 796 1/min."
+    },
+    {
+     "name": "Streckgrenze aus der Festigkeitsklasse",
+     "formel": "Re = erste Zahl · zweite Zahl · 10",
+     "einheiten": "Re in N/mm²",
+     "beispiel": "Rechenbeispiel: 10.9: Re = 10 · 9 · 10 = 900 N/mm²."
+    },
+    {
+     "name": "Kraft an der Streckgrenze",
+     "formel": "F = Re · As",
+     "einheiten": "F in N, Re in N/mm², As (Spannungsquerschnitt) in mm²",
+     "beispiel": "Rechenbeispiel: 900 N/mm² · 58 mm² = 52 200 N."
+    },
+    {
+     "name": "Mindestvorspannkraft",
+     "formel": "Fmin = Fmax / αA",
+     "einheiten": "Kräfte in kN, αA ohne Einheit",
+     "beispiel": "Rechenbeispiel: 40 kN / 1,6 = 25 kN."
+    }
+   ]
+  }
+ ]
+}

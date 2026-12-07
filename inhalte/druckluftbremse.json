@@ -1,0 +1,1567 @@
+{
+ "bereich": "fahrwerk",
+ "quellen": {
+  "fw-dl-pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV), § 10 und Anlage 6 (Katalog der Prüfpositionen), RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794",
+  "fw-dl-kfg6": "Kraftfahrgesetz 1967 § 6 (Bremsanlagen), RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=6",
+  "fw-dl-r13": "UN-Regelung Nr. 13 (Bremsen der Klassen M, N und O), deutsche Fassung im Amtsblatt der EU L 2026/746 vom 13.4.2026, Stand Ergänzung 1 zur Änderungsserie 15: http://data.europa.eu/eli/reg/2026/746/oj",
+  "fw-dl-wabco-pruef": "WABCO (heute ZF), Druckluftbremsanlage Land- und Forstwirtschaft – Wartung, Prüfung & Fehlersuche, Druckschrift 815 020 083 3, Version 2/01.2016 (Kopie beim Händler Tietjen): https://www.tietjengmbh.de/fileadmin/Downloads/Products/Fehlersuche_WABCO.pdf",
+  "fw-dl-wabco-kat": "WABCO (heute ZF), Druckluftbremsanlage Land- und Forstwirtschaft – Produktkatalog, Druckschrift 815 020 082 3, Kapitel Gerätebeschreibungen: https://www.wabco-customercentre.com/catalog/docs/8150200823.pdf",
+  "fw-dl-wabco-bus": "WABCO, Systeme und Komponenten für Omnibusse, Druckschrift 815 020 156 3, Ausgabe 2/08.14 (Luftversorgung, Luftaufbereitung, Retardersteuerung, Bremszylinder): https://www.wabco-customercentre.com/catalog/docs/8150201563.pdf",
+  "fw-dl-bpw": "BPW Bergische Achsen, Wartungsintervalle Anhängerachsen und Achsaggregate, 2023, Druckschrift 33712301: https://www.bpw.de/fileadmin/user_upload/Service/Downloads/Wartungsintervalle_Anhaengerachsen_Achsaggregate_BPW_2023-de-33712301.pdf",
+  "fw-dl-kit": "Stephan Terwen, Vorausschauende Längsregelung schwerer Lastkraftwagen, Dissertation Universität Karlsruhe (TH) 2009, KIT Scientific Publishing, Kapitel 2: https://publikationen.bibliothek.kit.edu/1000015696",
+  "fw-dl-driventic": "Driventic, Produktseite „Retarder für Lkw“ (Aufbau und Funktionsweise des hydrodynamischen Retarders), abgerufen 07.12.2026: https://www.driventic.com/de-de/produkte/truck/retarder",
+  "fw-dl-ulm": "Universität Ulm, Grundpraktikum Physik, Versuchsanleitung 24 „Wirbelstrombremse“, Stand 12.01.2024: https://www.uni-ulm.de/fileadmin/website_uni_ulm/nawi.inst.225/teaching/Grundpraktikum/Versuchsanleitungen/V24_Wirbelstrombremse.pdf",
+  "fw-dl-knorr": "Knorr-Bremse TruckServices, Produktseite „Exhaust Brake“ (Auspuffklappen-Motorbremse), abgerufen 07.12.2026: https://truckservices.knorr-bremse.com/en/de/products/service-new-parts/exhaust-brake/",
+  "fw-dl-osgas": "OpenStax, Chemistry 2e, Abschnitt 9.1 „Gas Pressure“ (Lehrbuch, CC BY): https://openstax.org/books/chemistry-2e/pages/9-1-gas-pressure",
+  "fw-dl-osgauge": "OpenStax, College Physics 2e, Abschnitt 11.6 „Gauge Pressure, Absolute Pressure, and Pressure Measurement“ (Lehrbuch, CC BY): https://openstax.org/books/college-physics-2e/pages/11-6-gauge-pressure-absolute-pressure-and-pressure-measurement",
+  "fw-dl-ostorque": "OpenStax, College Physics 2e, Abschnitt 9.2 „The Second Condition for Equilibrium“ (Drehmoment, Lehrbuch, CC BY): https://openstax.org/books/college-physics-2e/pages/9-2-the-second-condition-for-equilibrium"
+ },
+ "werte": [
+  {
+   "key": "fw-dl-druck",
+   "t": "Druck als Kraft je Fläche",
+   "v": null,
+   "u": null,
+   "text": "p = F / A",
+   "s": "belegt",
+   "q": "fw-dl-osgas",
+   "zitat": "pressure is defined as the force exerted on a given area"
+  },
+  {
+   "key": "fw-dl-bar",
+   "t": "Umrechnung bar in Pascal",
+   "v": 100000,
+   "u": "Pa",
+   "text": null,
+   "s": "belegt",
+   "q": "fw-dl-osgas",
+   "zitat": "1 bar = 100,000 Pa (exactly)",
+   "n": "also 1 bar = 100 kPa = 0,1 N/mm²"
+  },
+  {
+   "key": "fw-dl-absolut",
+   "t": "Absolutdruck und Überdruck",
+   "v": null,
+   "u": null,
+   "text": "Absolutdruck = Überdruck (Manometeranzeige) + Luftdruck der Umgebung",
+   "s": "belegt",
+   "q": "fw-dl-osgauge",
+   "zitat": "Absolute pressure is the sum of gauge pressure and atmospheric pressure."
+  },
+  {
+   "key": "fw-dl-moment",
+   "t": "Drehmoment aus Kraft und Hebelarm",
+   "v": null,
+   "u": null,
+   "text": "M = F · r (r senkrechter Hebelarm)",
+   "s": "belegt",
+   "q": "fw-dl-ostorque",
+   "zitat": "so that τ = r ⊥ F"
+  },
+  {
+   "key": "fw-dl-g",
+   "t": "Erdbeschleunigung in UN-R13",
+   "v": 9.81,
+   "u": "m/s²",
+   "text": null,
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "g = Erdbeschleunigung: g = 9,81 m/s 2"
+  },
+  {
+   "key": "fw-dl-z",
+   "t": "Abbremsung z",
+   "v": null,
+   "u": null,
+   "text": "z = J / g (Verzögerung durch Erdbeschleunigung); mit Σ F = m · J folgt z = Σ F / (m · g)",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "z = Abbremsung des Fahrzeugs = J/g"
+  },
+  {
+   "key": "fw-dl-hang",
+   "t": "Hangabtriebskraft und Steigungsangabe in Prozent",
+   "v": null,
+   "u": null,
+   "text": "F = m · g · sin γ; Steigung in % = 100 % · tan γ",
+   "s": "belegt",
+   "q": "fw-dl-kit",
+   "zitat": "die Hangabtriebskraft FHang = mFzg gErde sin γ",
+   "n": "Umrechnung laut Quelle: γ [%] = 100 % tan γ [rad]"
+  },
+  {
+   "key": "fw-dl-kfg-verlangs",
+   "t": "Verlangsameranlage (Dauerbremse) für M3 und N3",
+   "v": 25,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "fw-dl-kfg6",
+   "zitat": "Kraftwagen der Klassen M3 und N3 mit einer Bauartgeschwindigkeit von mehr als 25 km/h sowie von solchen Fahrzeugen abgeleitete Gelenkkraftfahrzeuge, Spezialkraftfahrzeuge und selbstfahrende Arbeitsmaschinen müssen außer den im Abs. 1 angeführten Bremsanlagen eine Einrichtung aufweisen, mit der die Geschwindigkeit des Fahrzeuges ohne Verwendung der Betriebs-, der Hilfs- oder der Feststellbremsanlage, jedoch nicht bis zum Stillstand des Fahrzeuges, verringert werden kann (Verlangsameranlage).",
+   "n": "§ 6 Abs. 6 KFG 1967: gilt über 25 km/h Bauartgeschwindigkeit"
+  },
+  {
+   "key": "fw-dl-kfg-zweikreis",
+   "t": "Zweikreisbremsanlage",
+   "v": 40,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "fw-dl-kfg6",
+   "zitat": "Bei Kraftwagen mit einer Bauartgeschwindigkeit von mehr als 40 km/h muß die Betriebsbremsanlage eine Zweikreisbremsanlage sein.",
+   "n": "§ 6 Abs. 7 KFG 1967"
+  },
+  {
+   "key": "fw-dl-kfg-mehrleitung",
+   "t": "Mehrleitungsbremsanlage bei Druckluft",
+   "v": null,
+   "u": null,
+   "text": "Bremsen durch Drucksteigerung in der Bremsleitung, Versorgung des Anhängervorrats vom Kraftwagen; gilt über 25 km/h",
+   "s": "belegt",
+   "q": "fw-dl-kfg6",
+   "zitat": "muß die Betätigung der Anhängerbremsanlage durch Steigerung des Druckes in der Bremsleitung erfolgen und dabei die Versorgung des Druckluftvorratsbehälters des Anhängers vom Kraftwagen aus möglich sein (Mehrleitungsbremsanlage)",
+   "n": "§ 6 Abs. 7c KFG 1967"
+  },
+  {
+   "key": "fw-dl-kfg-abriss",
+   "t": "Selbsttätiges Anhalten des Anhängers",
+   "v": null,
+   "u": null,
+   "text": "Anhänger kommen selbsttätig zum Stehen, wenn sie sich ungewollt lösen (Ausnahmen für leichte Anhänger)",
+   "s": "belegt",
+   "q": "fw-dl-kfg6",
+   "zitat": "Anhänger müssen eine Vorrichtung aufweisen, durch die sie selbsttätig zum Stehen gebracht werden, wenn sie ohne den Willen des Lenkers nicht mehr durch die Anhängervorrichtungen mit dem Zugfahrzeug verbunden sind",
+   "n": "§ 6 Abs. 12 KFG 1967"
+  },
+  {
+   "key": "fw-dl-kfg-energie",
+   "t": "Energiespeicher, Luftverdichter, Federspeicher",
+   "v": null,
+   "u": null,
+   "text": "ausreichende Energiespeicher und Luftverdichter; Betriebsbremswirkung auch ohne Federspeicher",
+   "s": "belegt",
+   "q": "fw-dl-kfg6",
+   "zitat": "Druckluftbremsanlagen müssen Energiespeicher ausreichenden Fassungsraumes sowie Luftverdichter genügender Förderwirkung aufweisen. Die Wirksamkeit der Betriebsbremsanlage muß auch ohne Verwendung von Energiespeichern mit mechanischen Speicherelementen (Federspeicherbremsanlagen) erreicht werden können.",
+   "n": "§ 6 Abs. 12b KFG 1967"
+  },
+  {
+   "key": "fw-dl-r13-warn",
+   "t": "Warneinrichtung bei sinkendem Energievorrat",
+   "v": null,
+   "u": null,
+   "text": "Warnsignal spätestens, wenn nach vier vollen Betätigungen bei der fünften gerade noch die Hilfsbremswirkung erreichbar ist",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "ist es möglich, die Betätigungseinrichtung der Betriebsbremse nach vier vollen Betätigungen ein fünftes Mal zu betätigen und die vorgeschriebene Hilfsbremswirkung zu erzielen",
+   "n": "UN-R13 Absatz 5.2.1.13.1 a"
+  },
+  {
+   "key": "fw-dl-r13-rot",
+   "t": "Optisches Warnsignal",
+   "v": null,
+   "u": null,
+   "text": "rotes Warnsignal",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "Das rote Warnsignal nach Absatz 5.2.1.29.1.1 ist als das optische Warnsignal zu verwenden."
+  },
+  {
+   "key": "fw-dl-r13-entw",
+   "t": "Entwässerung je Betriebsbremskreis",
+   "v": null,
+   "u": null,
+   "text": "in jedem Betriebsbremskreis mindestens ein Behälter mit Entwässerung",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "Bei Druckluftbremssystemen ist in jedem Kreis der Betriebsbremse mindestens an einem Druckluftbehälter, an einer entsprechenden und leicht zugänglichen Stelle, eine Einrichtung zum Entwässern und Entlüften erforderlich."
+  },
+  {
+   "key": "fw-dl-r13-p1",
+   "t": "Druck p1 für die Füllzeitmessung",
+   "v": 65,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "„p 1 “ bezeichnet den Druck, der 65 % des Druckwertes p 2 nach Absatz 2.2.2 entspricht.",
+   "n": "p2 = vom Hersteller angegebener Druck; UN-R13 Anhang 7"
+  },
+  {
+   "key": "fw-dl-r13-t1",
+   "t": "Höchstzeit t1 bis p1 (ungünstigster Energiespeicher)",
+   "v": null,
+   "u": null,
+   "text": "3 min ohne, 6 min mit Zulassung zum Ziehen eines Anhängers",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "2.4.1.1. drei Minuten für Fahrzeuge, die nicht zum Ziehen eines Anhängers zugelassen sind oder 2.4.1.2. sechs Minuten bei Fahrzeugen, die zum Ziehen eines Anhängers zugelassen sind"
+  },
+  {
+   "key": "fw-dl-r13-kk",
+   "t": "Druck an den Kupplungsköpfen bei voller Bremsung",
+   "v": null,
+   "u": null,
+   "text": "650 bis 850 kPa (6,5 bis 8,5 bar)",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "der Druck am Kupplungskopf der Versorgungsleitung und der Druckluft-Steuerleitung zwischen 650 kPa und 850 kPa liegen",
+   "n": "UN-R13 Anhang 10, Prüfbedingungen siehe Absatz 3.1.3.1"
+  },
+  {
+   "key": "fw-dl-r13-abriss",
+   "t": "Selbsttätige Bremsung des Anhängers",
+   "v": null,
+   "u": null,
+   "text": "Anhänger bremst beim Abreißen selbsttätig",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "Die Bremssysteme müssen so beschaffen sein, dass beim Abreißen der Verbindungseinrichtung während der Fahrt der Anhänger selbsttätig gebremst wird."
+  },
+  {
+   "key": "fw-dl-r13-dauer12",
+   "t": "Dauerbremse: langer Zeitraum",
+   "v": 12,
+   "u": "min",
+   "text": null,
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "Als Entsprechung für „einen langen Zeitraum“ kann eine Dauer von mindestens 12 Minuten als angemessen angesehen werden."
+  },
+  {
+   "key": "fw-dl-r13-dauer7",
+   "t": "Dauerbremse: Geschwindigkeit und Gefälle",
+   "v": null,
+   "u": null,
+   "text": "30 km/h im Mittel auf 7 % Gefälle bei Höchstmasse",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "eine Durchschnittsgeschwindigkeit von 30 km/h auf einem Gefälle von 7 % bei der Höchstmasse des Fahrzeugs"
+  },
+  {
+   "key": "fw-dl-r13-typ2a",
+   "t": "Prüfung Typ IIA für N3",
+   "v": null,
+   "u": null,
+   "text": "u. a. N3, die O4-Anhänger ziehen dürfen; außerdem bestimmte M3 und ADR-Fahrzeuge",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "Fahrzeuge der Klasse N 3 , die zum Ziehen eines Anhängers der Klasse O 4 zugelassen sind.",
+   "n": "UN-R13 Anhang 4 Absatz 1.8.1"
+  },
+  {
+   "key": "fw-dl-r13-loese",
+   "t": "Hilfslöseeinrichtung für Federspeicher",
+   "v": null,
+   "u": null,
+   "text": "Federspeicherbremse muss bei Störung noch lösbar sein (Hilfslöseeinrichtung)",
+   "s": "belegt",
+   "q": "fw-dl-r13",
+   "zitat": "Ein Federspeicher-Bremssystem muss so ausgelegt sein, dass bei einer Störung in diesem System die Bremsen noch gelöst werden können."
+  },
+  {
+   "key": "fw-dl-p-vier",
+   "t": "Zu wenig Druck für vier Bremsvorgänge nach Warnung",
+   "v": null,
+   "u": null,
+   "text": "SM",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "Luftdruck bzw. Unterdruck unzureichend für mindestens vier Bremsvorgänge nach Ansprechen der Warneinrichtung (oder Manometeranzeige in der Gefahrenzone)",
+   "n": "Anlage 6 Pos. 1.1.3"
+  },
+  {
+   "key": "fw-dl-p-zwei",
+   "t": "Zu wenig Druck für zwei Bremsvorgänge nach Warnung",
+   "v": null,
+   "u": null,
+   "text": "GV",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "unzureichend für mindestens zwei Bremsvorgänge nach Ansprechen der Warneinrichtung (oder Manometeranzeige in der Gefahrenzone)",
+   "n": "Anlage 6 Pos. 1.1.3"
+  },
+  {
+   "key": "fw-dl-p-verlust",
+   "t": "Luftverlust",
+   "v": null,
+   "u": null,
+   "text": "SM, GV",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "Luftverlust verursacht wahrnehmbaren Druckabfall oder hörbarer Luftaustritt",
+   "n": "Anlage 6 Pos. 1.1.3"
+  },
+  {
+   "key": "fw-dl-p-mkv",
+   "t": "Mehrkreisschutzventil ohne Funktion",
+   "v": null,
+   "u": null,
+   "text": "SM, GV",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "Mehrkreisschutzventil oder Druckabfallventil funktionieren nicht",
+   "n": "Anlage 6 Pos. 1.1.3"
+  },
+  {
+   "key": "fw-dl-p-kompr",
+   "t": "Kompressorleistung",
+   "v": null,
+   "u": null,
+   "text": "GV",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "Kompressorleistung nicht ausreichend um Hilfsbremswirkung zu erreichen",
+   "n": "Anlage 6 Pos. 1.1.3"
+  },
+  {
+   "key": "fw-dl-p-entw",
+   "t": "Entwässerung beeinträchtigt",
+   "v": null,
+   "u": null,
+   "text": "LM, SM, GV",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "Funktion der Entwässerungsvorrichtung beeinträchtigt",
+   "n": "Anlage 6 Pos. 1.1.9"
+  },
+  {
+   "key": "fw-dl-p-hub",
+   "t": "Weg von Kolben oder Membran",
+   "v": null,
+   "u": null,
+   "text": "SM, GV",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "Unzureichender oder übermäßiger Weg des Betätigungskolbens oder der Membrane",
+   "n": "Anlage 6 Pos. 1.1.16"
+  },
+  {
+   "key": "fw-dl-p-alb",
+   "t": "ALB-Schild",
+   "v": null,
+   "u": null,
+   "text": "Typenschild fehlt: LM",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "z. B.: ALB-Schild fehlt wenn vorgeschrieben",
+   "n": "Anlage 6 Pos. 1.1.17"
+  },
+  {
+   "key": "fw-dl-p-dauer",
+   "t": "Dauerbremse: Wirkung",
+   "v": null,
+   "u": null,
+   "text": "nicht abstufbar: SM (nicht anwendbar bei Auspuffbremssystemen); funktioniert nicht: SM",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "Wirkung nicht abstufbar SM Nicht anwendbar bei Auspuffbremssystemen System funktioniert nicht SM",
+   "n": "Anlage 6 Pos. 1.5"
+  },
+  {
+   "key": "fw-dl-p-unrund",
+   "t": "Messdruck für die Unrundheit",
+   "v": null,
+   "u": null,
+   "text": "1 bis 3 bar",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "Diese ist bei einem konstanten eingesteuerten Druck zwischen 1 und 3 bar bei pneumatischen Bremsanlagen zu messen.",
+   "n": "Anlage 6 Pos. 1.2.1, Anmerkung"
+  },
+  {
+   "key": "fw-dl-p-n3",
+   "t": "Mindestabbremsung N2, N3",
+   "v": null,
+   "u": null,
+   "text": "50 %; 45 % bei Erstzulassung 01.01.1989 bis 30.06.2012; darunter SM",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "45% bei Fahrzeugen mit erstmaliger Zulassung vom 01.01.1989 bis zum 30.06.2012",
+   "n": "Anlage 6 Pos. 1.2.2, Zeile Klasse N2, N3: 50 %"
+  },
+  {
+   "key": "fw-dl-p-sm",
+   "t": "Folge eines schweren Mangels",
+   "v": null,
+   "u": null,
+   "text": "keine Begutachtungsplakette",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "Diese Fahrzeuge weisen nicht die Voraussetzung zur Erlangung einer Begutachtungsplakette gemäß § 57a Abs. 5 KFG 1967",
+   "n": "§ 10 Abs. 2 Z 3 PBStV"
+  },
+  {
+   "key": "fw-dl-p-pruefstand",
+   "t": "Rollenbremsprüfstand mit Druckanzeige",
+   "v": null,
+   "u": null,
+   "text": "Prüfstand zeigt bei Druckluftbremsen den eingesteuerten Überdruck",
+   "s": "belegt",
+   "q": "fw-dl-pbstv",
+   "zitat": "ein Rollenbremsprüfstand mit Anzeige- und Aufzeichnungsmöglichkeit der Bremskräfte, Pedalkraft und des Überdruckes bei Druckluftbremsanlagen"
+  },
+  {
+   "key": "fw-dl-w-abkuppeln",
+   "t": "Reihenfolge beim Abkuppeln",
+   "v": null,
+   "u": null,
+   "text": "zuerst den roten Kupplungskopf (Vorrat) abkuppeln",
+   "s": "belegt",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Beim Abkuppeln des Anhängefahrzeuges kuppeln Sie immer erst den roten Kupplungskopf (Vorrat) ab. Nur dann ist das Anhängefahrzeug gegen Wegrollen gesichert."
+  },
+  {
+   "key": "fw-dl-w-dicht",
+   "t": "Dichtheitskriterium (Beispiel WABCO, Land- und Forstwirtschaft)",
+   "v": null,
+   "u": null,
+   "text": "höchstens 0,2 bar Druckabfall in 5 min",
+   "s": "herstellerabhaengig",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Die Druckluftbremsanlage gilt als dicht, wenn innerhalb von 5 Min. der Druckabfall nicht mehr als 0,2 bar beträgt.",
+   "n": "Beispiel aus der WABCO-Prüfanleitung für land- und forstwirtschaftliche Zugmaschinen; am konkreten Fahrzeug gilt die Herstellervorgabe"
+  },
+  {
+   "key": "fw-dl-w-dicht3",
+   "t": "Dichtheitsprüfung gebremst: Ablesezeit",
+   "v": 3,
+   "u": "min",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Druck nach 3 Min. am Prüfmanometer ablesen.",
+   "n": "WABCO-Ablauf: ungebremst 5 min beobachten, dann Bremse voll betätigen und feststellen, nach 3 min ablesen"
+  },
+  {
+   "key": "fw-dl-w-dicht5",
+   "t": "Dichtheitsprüfung ungebremst: Beobachtungszeit",
+   "v": 5,
+   "u": "min",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Druckveränderung beträgt nach 5 Min. mehr als 0,1 bar?",
+   "n": "Ablaufdiagramm „Druckluftbremsanlage im Traktor ist undicht“"
+  },
+  {
+   "key": "fw-dl-w-ablauf",
+   "t": "Ablauf der Lecksuche",
+   "v": null,
+   "u": null,
+   "text": "auffüllen, Motor aus, Prüfmanometer an „Vorrat rot“",
+   "s": "belegt",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Druckluftbremsanlage auffüllen bis der Druckregler abbläst. Motor abstellen aber Zündung eingeschaltet lassen. Prüfmanometer am Kupplungskopf „Vorrat rot“ anschließen."
+  },
+  {
+   "key": "fw-dl-w-leck",
+   "t": "Typische Leckstellen",
+   "v": null,
+   "u": null,
+   "text": "Kupplungsköpfe, Anhängersteuerventil, Druckregler, Entwässerungsventil, Verschraubungen, Nebenverbraucher",
+   "s": "belegt",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Undichte Stelle suchen und beseitigen. Zum Beispiel: - Kupplungsköpfe - Anhänger-Steuerventil - Druckregler - Entwässerungsventil - Verschraubungen - Nebenverbraucher"
+  },
+  {
+   "key": "fw-dl-w-fuell",
+   "t": "Füllzeit zu lang",
+   "v": 25,
+   "u": "%",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Kompressor-Füllzeit ist zu lang d.h. ca 25% über Herstellerangaben",
+   "n": "WABCO-Fehlersuche; Bezug ist die Herstellerangabe"
+  },
+  {
+   "key": "fw-dl-w-fuellablauf",
+   "t": "Füllzeit zu lang: Prüfschritte",
+   "v": null,
+   "u": null,
+   "text": "Abschaltdruck und Manometer, Dichtheit, Verhalten des Druckreglers beim Füllen, Filter im Druckregler, Leitung Kompressor–Druckregler, dann Kompressor",
+   "s": "belegt",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Verhalten des Druckregler in der Auffüllphase an der Entlüftung."
+  },
+  {
+   "key": "fw-dl-w-filter",
+   "t": "Leitung zum Druckregler und Kompressor",
+   "v": null,
+   "u": null,
+   "text": "Leitung auf Durchgang prüfen, dann Kompressor überprüfen",
+   "s": "belegt",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Druckluftleitugen vom Kompressor zum Druckregler demontieren und auf Durchgang prüfen, reinigen und ggf. austauschen.",
+   "n": "Schreibweise „Druckluftleitugen“ wie im Original"
+  },
+  {
+   "key": "fw-dl-w-abblasen",
+   "t": "Druckregler bläst zu häufig ab",
+   "v": null,
+   "u": null,
+   "text": "zuerst Schaltspanne, dann Undichtheit (Verschraubungen, Entwässerungsventil, Rückschlagventil im Druckregler)",
+   "s": "belegt",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Druckregler bläst ohne Bremsbetätigung zu häufig ab. Schaltspanne des Druckreglers kontrollieren."
+  },
+  {
+   "key": "fw-dl-w-mano",
+   "t": "Manometer vergleichen",
+   "v": null,
+   "u": null,
+   "text": "Prüfmanometer und Fahrerhaus-Manometer müssen übereinstimmen",
+   "s": "belegt",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Vergleichen Sie den Druck im Behälter mit der Manometeranzeige im Fahrerhaus."
+  },
+  {
+   "key": "fw-dl-w-hub",
+   "t": "Nachstellen nach Zylinderhub (Anhänger)",
+   "v": null,
+   "u": null,
+   "text": "nachstellen, wenn 2/3 des Gesamthubs erreicht",
+   "s": "herstellerabhaengig",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Stellen Sie die Bremse nach, wenn der Hub der Bremszylinder im Anhänger 2/3 des Gesamthubes erreicht.",
+   "n": "Wartungsanleitung WABCO für Anhängefahrzeuge; Grenzen am konkreten Fahrzeug nach Herstellervorgabe"
+  },
+  {
+   "key": "fw-dl-w-schieben",
+   "t": "Anhänger schiebt auf: Prüfweg",
+   "v": null,
+   "u": null,
+   "text": "Drücke an den Kupplungsköpfen, dann Bremszylinderdruck am Anhänger mit Reglerstellung, Zylinderhub, Radbremse, Abstimmung",
+   "s": "belegt",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Bremsdruck an den AnhängerBremszylindern messen; Bremskraftreglerstellung beachten."
+  },
+  {
+   "key": "fw-dl-w-gelb",
+   "t": "Druck am Kupplungskopf Bremse gelb",
+   "v": null,
+   "u": null,
+   "text": "ungebremst 0 bar, beim Bremsen feinfühliger Anstieg",
+   "s": "belegt",
+   "q": "fw-dl-wabco-pruef",
+   "zitat": "Betätigen Sie langsam und gleichmäßig die Fußbremse bis zum Anschlag. Der Druck muss feinfühlig ansteigen."
+  },
+  {
+   "key": "fw-dl-k-regler",
+   "t": "Druckregler: Aufgabe",
+   "v": null,
+   "u": null,
+   "text": "regelt Betriebsdruck, schützt vor Verschmutzung",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "Druckregler regeln selbsttätig den Betriebsdruck innerhalb einer Druckluftbremsanlage und sichern die Rohrleitungen und Ventile vor Verschmutzungen."
+  },
+  {
+   "key": "fw-dl-k-leerlauf",
+   "t": "Druckregler: Leerlauf bis Einschaltdruck",
+   "v": null,
+   "u": null,
+   "text": "Leerlauf zwischen Abschalt- und Einschaltdruck; Rückschlagventil sichert den Anlagendruck",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "Der Kompressor arbeitet nun so lange im Leerlauf, bis der Druck in der Anlage unter den Einschaltdruck des Druckreglers abgesunken ist."
+  },
+  {
+   "key": "fw-dl-k-relais",
+   "t": "Relaisventil",
+   "v": null,
+   "u": null,
+   "text": "schnelles Be- und Entlüften, zugleich Schnelllöseventil",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "Relaisventile dienen der schnellen Be- und Entlüftung beim Bremsvorgang durch schnellere Druckbeaufschlagung der Bremszylinder. Gleichzeitig agieren Relaisventile als Schnelllöseventile beim Lösen der Bremsen."
+  },
+  {
+   "key": "fw-dl-k-membran",
+   "t": "Membranzylinder: Kraftabgabe",
+   "v": null,
+   "u": null,
+   "text": "Kraft = Druck · wirksame Membranfläche; Fläche ändert sich mit der Durchwölbung",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "Die Kraftabgabe des Membranzylinders ist abhängig von der wirksamen Membranfläche – die je nach Durchwölbung verschieden groß ist – und dem auf der Membran (b) lastenden Druck."
+  },
+  {
+   "key": "fw-dl-k-anhbv",
+   "t": "Anhängerbremsventil: automatische Bremsung",
+   "v": null,
+   "u": null,
+   "text": "abgestuft nach Bremsleitungsdruck; automatische Bremsung beim Trennen der Vorratsleitung",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "Anhängerbremsventile haben die Aufgabe, in Abhängigkeit vom Druck in der Anhänger-Bremsleitung den Anhänger abstufbar zu bremsen. Beim Abreißen des Anhängers bzw. Trennen der Vorratsleitung wird eine automatische Bremsung des Anhängers eingeleitet."
+  },
+  {
+   "key": "fw-dl-k-alb",
+   "t": "Automatisch lastabhängiger Bremskraftregler",
+   "v": null,
+   "u": null,
+   "text": "Bremsdruck nach Beladung, bei Luftfederung über den Balgdruck",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "Automatisch lastabhängige Bremskraftregler regeln den Bremsdruck von Druckluftbremszylindern an luftgefederten Achsen (Achsaggregaten) in Abhängigkeit vom Steuerdruck der Luftfedern."
+  },
+  {
+   "key": "fw-dl-k-albschild",
+   "t": "ALB-Angaben am Fahrzeug",
+   "v": null,
+   "u": null,
+   "text": "Prüfangaben (ALB-Schild) am Fahrzeug",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "muss das Fahrzeug mit den für die Prüfung des ALB-Reglers erforderlichen Angaben versehen sein"
+  },
+  {
+   "key": "fw-dl-k-loese",
+   "t": "Anhängerlöseventil",
+   "v": null,
+   "u": null,
+   "text": "Lösen im abgekuppelten Zustand zum Rangieren",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "Sie haben die Aufgabe, im abgekuppelten Zustand ein manuelles Lösen der Anhängerbremsanlage oder auch nur der Vorderachsbremszylinder zu ermöglichen, damit das Fahrzeug oder die Zugdeichsel bewegt werden kann."
+  },
+  {
+   "key": "fw-dl-k-federsp",
+   "t": "Federspeicher: belüftet heißt gelöst",
+   "v": null,
+   "u": null,
+   "text": "belüftet = gelöst; entlüftet = Feder bremst",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "In der Fahrstellung des Ventils sind die Federspeicherbremszylinder belüftet, die Bremsen sind gelöst."
+  },
+  {
+   "key": "fw-dl-k-kk",
+   "t": "Kupplungsköpfe: Vertauschsicherung",
+   "v": null,
+   "u": null,
+   "text": "Vorrats- und Bremsleitung vertauschsicher verbinden",
+   "s": "belegt",
+   "q": "fw-dl-wabco-kat",
+   "zitat": "Sie haben die Aufgabe, beide Leitungen bei gleichzeitiger Vertauschsicherung miteinander zu verbinden."
+  },
+  {
+   "key": "fw-dl-b-mkv",
+   "t": "Mehrkreisschutzventil: Ausfall eines Kreises",
+   "v": null,
+   "u": null,
+   "text": "defekter Kreis wird abgesperrt, übrige bis zum Öffnungsdruck weiter versorgt",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Bei Ausfall eines Kreises wird dieser automatisch abgeschaltet, während die übrigen bis zur Höhe des Öffnungsdrucks im defekten Kreis weiter mit Druckluft versorgt werden."
+  },
+  {
+   "key": "fw-dl-b-kreise",
+   "t": "Kreise beim Vierkreisschutzventil (Reihenschaltung)",
+   "v": null,
+   "u": null,
+   "text": "Kreis 1 und 2 Hauptverbraucher (Betriebsbremse), Kreis 3 und 4 nachgeschaltet",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Hierunter versteht man, dass die Nebenverbraucher (Kreis 3 und 4) den Hauptverbrauchern (Kreis 1 und 2) nachgeschaltet sind.",
+   "n": "Belegung am konkreten Fahrzeug nach Herstellerunterlage"
+  },
+  {
+   "key": "fw-dl-b-trockner",
+   "t": "Lufttrockner: Regeneration",
+   "v": null,
+   "u": null,
+   "text": "Rückspülen mit getrockneter Luft",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Regeneration des Granulats erfolgt durch eine sogenannte „Rückspülung“ mit bereits getrockneter Luft."
+  },
+  {
+   "key": "fw-dl-b-leerlauf",
+   "t": "Einkammer-Lufttrockner: Regeneration im Leerlauf",
+   "v": null,
+   "u": null,
+   "text": "Regeneration nur in der Leerlaufphase",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Der Regenerationsvorgang erfolgt bei einem Einkammer-Lufttrockner nur in der Leerlaufphase des Kompressors, d. h. wenn der Betriebsdruck erreicht ist."
+  },
+  {
+   "key": "fw-dl-b-wasser",
+   "t": "Wasser im Behälter",
+   "v": null,
+   "u": null,
+   "text": "weniger Speichervolumen, weniger mögliche Bremsungen",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Die Feuchtigkeit, die in den Behältern verbleibt, verringert das Speichervolumen und damit die Anzahl der noch möglichen Bremsungen bei Stillstand des Motors oder bei Ausfall des Kompressors."
+  },
+  {
+   "key": "fw-dl-b-entw",
+   "t": "Entwässern trotz Lufttrockner",
+   "v": null,
+   "u": null,
+   "text": "Ablassventile werden zu selten bedient",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Die Erfahrung zeigt, dass die Fahrer der Funktion des Lufttrockners vertrauen und deshalb die Ablassventile der Behälter zu selten bedienen."
+  },
+  {
+   "key": "fw-dl-b-korr",
+   "t": "Feuchtigkeit verursacht Korrosion",
+   "v": null,
+   "u": null,
+   "text": "Korrosion in Behältern und Ventilen",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Feuchtigkeit, die in Behälter und Ventile gelangt, verursacht Korrosion."
+  },
+  {
+   "key": "fw-dl-b-oel",
+   "t": "Öl aus dem Kompressor",
+   "v": null,
+   "u": null,
+   "text": "kleine Ölmengen gelangen in den Verdichtungsraum",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Durch die Motoröl-Schmierung des Kompressors gelangen kleine Mengen Öl in den Verdichtungsraum, die dort während des Verdichtungsprozesses durch Wärmeentwicklung verbrennen."
+  },
+  {
+   "key": "fw-dl-b-dicht",
+   "t": "Kartusche schützt Ventildichtflächen",
+   "v": null,
+   "u": null,
+   "text": "Rückstände können Dichtflächen verunreinigen oder verkleben",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Dadurch wird verhindert, dass auf lange Sicht die Dichtflächen der Bremsventile verunreinigt werden oder verkleben."
+  },
+  {
+   "key": "fw-dl-b-tristop",
+   "t": "Federspeicher nie öffnen",
+   "v": null,
+   "u": null,
+   "text": "nie öffnen, nur komplett tauschen",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Öffnen Sie niemals das Gehäuse des Federspeichers! Es besteht Lebensgefahr durch explosionsartig auseinanderfliegende Teile. Der Federspeicherteil ist nur komplett zu tauschen."
+  },
+  {
+   "key": "fw-dl-b-achsweise",
+   "t": "Federspeicherzylinder achsweise tauschen",
+   "v": null,
+   "u": null,
+   "text": "achsweise, sonst ungleiche Abbremsung",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "TRISTOP™-Zylinder sind achsweise zu wechseln! Bei älteren Zylindern können die Federkräfte des Federspeichers nachlassen, eine ungleiche Abbremsung wäre die Folge."
+  },
+  {
+   "key": "fw-dl-b-motorbremse",
+   "t": "Motorbremse mit Öffnen des Auslassventils",
+   "v": null,
+   "u": null,
+   "text": "Auslassventil öffnet zu Beginn des Arbeitshubs, verdichtete Luft treibt den Kolben nicht an",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Hier wird unmittelbar mit dem Arbeitshub das Abgasventil von der Motorbremse geöffnet, womit verhindert wird, dass die komprimierte Luft die Abwärtsbewegung des Motor-Kolbens nach unten drückt."
+  },
+  {
+   "key": "fw-dl-b-staudruck",
+   "t": "Staudruckbremse",
+   "v": null,
+   "u": null,
+   "text": "Drosselklappe im Abgasstrang erzeugt Staudruck",
+   "s": "belegt",
+   "q": "fw-dl-wabco-bus",
+   "zitat": "Hierbei wird mittels eines pneumatisch oder vakuum betätigten Drosselventils ein Abgasstaudruck erzeugt, welcher den Motor-Kolben in seiner Bewegung abbremst."
+  },
+  {
+   "key": "fw-dl-kit-stufe1",
+   "t": "Motorbremsstufe 1: Auspuffklappe",
+   "v": null,
+   "u": null,
+   "text": "Auspuffklappe = Stufe 1",
+   "s": "belegt",
+   "q": "fw-dl-kit",
+   "zitat": "Ein Mechanismus ist die Auspuffklappe, sie wird als Motorbremsstufe 1 bezeichnet."
+  },
+  {
+   "key": "fw-dl-kit-stufe2",
+   "t": "Motorbremsstufe 2: Konstantdrossel",
+   "v": null,
+   "u": null,
+   "text": "Konstantdrossel = Stufe 2: verdichtete Luft entweicht in den Abgastrakt",
+   "s": "belegt",
+   "q": "fw-dl-kit",
+   "zitat": "Der zweite Mechanismus wird über die Konstantdrossel erzielt, sie wird Motorbremsstufe 2 genannt."
+  },
+  {
+   "key": "fw-dl-kit-sek",
+   "t": "Primär- und Sekundärretarder",
+   "v": null,
+   "u": null,
+   "text": "Primärretarder zwischen Motor und Getriebe, Sekundärretarder am Getriebeausgang; nur dieser bremst beim Gangwechsel voll",
+   "s": "belegt",
+   "q": "fw-dl-kit",
+   "zitat": "Sekundärretarder besitzen gegenüber Primärretardern den Vorteil, dass auch dann das volle Bremsmoment wirkt, wenn während eines Gangwechsels der Triebstrang geöffnet wird."
+  },
+  {
+   "key": "fw-dl-kit-heiss",
+   "t": "Retarder bei drohender Überhitzung",
+   "v": null,
+   "u": null,
+   "text": "Retardersteuerung nimmt Bremskraft zurück",
+   "s": "belegt",
+   "q": "fw-dl-kit",
+   "zitat": "Droht eine Überhitzung, reduziert die Retardersteuerung die Bremskraft des Retarders"
+  },
+  {
+   "key": "fw-dl-kit-vorausschau",
+   "t": "Vorausschauend fahren im Gefälle",
+   "v": null,
+   "u": null,
+   "text": "Geschwindigkeit vor dem Gefälle reduzieren",
+   "s": "belegt",
+   "q": "fw-dl-kit",
+   "zitat": "Zur Vermeidung hoher Leistungen der Zusatzbremsen muss die Fahrzeuggeschwindigkeit vorausschauend bereits vor dem kritischen Bereich des Gefälles reduziert werden."
+  },
+  {
+   "key": "fw-dl-kit-fading",
+   "t": "Überhitzung der Betriebsbremse",
+   "v": null,
+   "u": null,
+   "text": "Betriebsbremse allein überhitzt bei langer Talfahrt",
+   "s": "belegt",
+   "q": "fw-dl-kit",
+   "zitat": "Ein dauerhafter alleiniger Einsatz der Betriebsbremse würde diese schnell überhitzen"
+  },
+  {
+   "key": "fw-dl-ret-prinzip",
+   "t": "Hydrodynamischer Retarder: Prinzip",
+   "v": null,
+   "u": null,
+   "text": "Rotor beschleunigt Öl, Stator verzögert es",
+   "s": "belegt",
+   "q": "fw-dl-driventic",
+   "zitat": "Das Öl wird durch den Rotor beschleunigt und im Stator verzögert."
+  },
+  {
+   "key": "fw-dl-ret-moment",
+   "t": "Hydrodynamischer Retarder: Bremsmoment",
+   "v": null,
+   "u": null,
+   "text": "abhängig von Drehzahl und Füllungsgrad",
+   "s": "belegt",
+   "q": "fw-dl-driventic",
+   "zitat": "Das Bremsmoment des Retarders ist abhängig von der Retarder-Drehzahl und dem Ölfüllungsgrad."
+  },
+  {
+   "key": "fw-dl-ret-waerme",
+   "t": "Hydrodynamischer Retarder: Wärmeabfuhr",
+   "v": null,
+   "u": null,
+   "text": "Wärme geht in die Fahrzeugkühlanlage",
+   "s": "belegt",
+   "q": "fw-dl-driventic",
+   "zitat": "Die dabei anfallende Bremswärme wird über die Fahrzeugkühlanlage schnell und wirkungsvoll abgeführt"
+  },
+  {
+   "key": "fw-dl-wirbel",
+   "t": "Wirbelstrombremse: Geschwindigkeitsabhängigkeit",
+   "v": null,
+   "u": null,
+   "text": "Bremswirkung proportional zur Geschwindigkeit; nicht geeignet, schnell bis zum Stillstand zu bremsen",
+   "s": "belegt",
+   "q": "fw-dl-ulm",
+   "zitat": "dass die Bremswirkung proportional zur Geschwindigkeit ist"
+  },
+  {
+   "key": "fw-dl-knorr",
+   "t": "Auspuffklappe ersetzt die Betriebsbremse nicht",
+   "v": null,
+   "u": null,
+   "text": "entlastet die Betriebsbremse, ersetzt sie nicht",
+   "s": "belegt",
+   "q": "fw-dl-knorr",
+   "zitat": "Exhaust Brakes are designed to relieve the service brake, not replace it."
+  },
+  {
+   "key": "fw-dl-knorr-heiss",
+   "t": "Talfahrt ohne Dauerbremse",
+   "v": null,
+   "u": null,
+   "text": "Radbremsen überhitzen und verlieren Bremswirkung",
+   "s": "belegt",
+   "q": "fw-dl-knorr",
+   "zitat": "Driving downhill without this kind of auxiliary brake results in excess heating of the wheel brakes, causing them to lose their braking power over time."
+  },
+  {
+   "key": "fw-dl-knorr-dauer",
+   "t": "Auspuffklappe als gesetzliche Dauerbremse geeignet",
+   "v": null,
+   "u": null,
+   "text": "verschleißfrei, als vorgeschriebene Dauerbremse geeignet",
+   "s": "sekundaer",
+   "q": "fw-dl-knorr",
+   "zitat": "They work without wear and are therefore suitable as the sustained-action brakes required by law in commercial vehicles.",
+   "n": "Herstelleraussage; maßgeblich ist die Genehmigung des Fahrzeugs"
+  },
+  {
+   "key": "fw-dl-bpw-leerweg",
+   "t": "Lüftspiel bei manuellen Gestängestellern (Beispiel BPW)",
+   "v": null,
+   "u": null,
+   "text": "10 bis 12 % der Bremshebellänge, Betätigung von Hand oder mit 0,5 bis 0,8 bar",
+   "s": "herstellerabhaengig",
+   "q": "fw-dl-bpw",
+   "zitat": "Bremsenlüftspiel bei manuellen Gestängestellern prüfen, ggf. auf 10 - 12 % der angeschlossenen Bremshebellänge einstellen und von Hand oder mit 0,5 - 0,8 bar betätigen.",
+   "n": "gilt für BPW-Achsen; andere Hersteller nach eigener Vorgabe"
+  }
+ ],
+ "themen": [
+  {
+   "id": "fw-druckluft",
+   "titel": "Druckluftbremsanlage und Dauerbremsen bei Nutzfahrzeugen",
+   "gebiet": "Fahrwerk",
+   "bereich": "fahrwerk",
+   "quellen": [
+    "fw-dl-pbstv",
+    "fw-dl-kfg6",
+    "fw-dl-r13",
+    "fw-dl-wabco-pruef",
+    "fw-dl-wabco-kat",
+    "fw-dl-wabco-bus",
+    "fw-dl-bpw",
+    "fw-dl-kit",
+    "fw-dl-driventic",
+    "fw-dl-ulm",
+    "fw-dl-knorr",
+    "fw-dl-osgas",
+    "fw-dl-osgauge",
+    "fw-dl-ostorque"
+   ],
+   "funktion": "<p>Lkw, Busse und schwere Anhänger bremsen mit <b>Druckluft</b>. Anders als beim Pkw kommt die Bremskraft nicht vom Fuß: Ein Kompressor füllt Vorratsbehälter, der Fahrer steuert mit dem Pedal nur, wie viel Luft in die Bremszylinder strömt. Die Energie stammt also aus einem <b>Energievorrat</b>. Physik: Druck ist Kraft je Fläche, <b>p = F / A</b>; 1 bar = 100 000 Pa = 0,1 N/mm². Ein Manometer zeigt den <b>Überdruck</b> gegenüber der Umgebung; Absolutdruck = Überdruck + Luftdruck. Im Bremszylinder wird aus Druck Kraft (F = p · A), am Bremshebel aus Kraft ein Drehmoment (M = F · r).</p><h3>Rechtsrahmen (§ 6 KFG 1967, Auszug)</h3><table class='tab'><thead><tr><th>Stelle</th><th>Forderung</th></tr></thead><tbody><tr><td>Abs. 6</td><td>M3 und N3 über 25 km/h: zusätzlich eine <b>Verlangsameranlage</b> (Dauerbremse), die ohne Betriebs-, Hilfs- und Feststellbremse verzögert, aber nicht bis zum Stillstand</td></tr><tr><td>Abs. 7</td><td>Kraftwagen über 40 km/h: Betriebsbremse als <b>Zweikreisbremsanlage</b></td></tr><tr><td>Abs. 7c</td><td>Druckluft-Zug über 25 km/h: Anhänger wird durch <b>Drucksteigerung in der Bremsleitung</b> gebremst, sein Vorrat vom Kraftwagen versorgt (Mehrleitungsbremsanlage)</td></tr><tr><td>Abs. 12</td><td>Anhänger kommen <b>selbsttätig zum Stehen</b>, wenn sie sich ungewollt lösen (Ausnahmen für leichte Anhänger)</td></tr><tr><td>Abs. 12b</td><td>ausreichende Energiespeicher und Luftverdichter; Betriebsbremswirkung auch ohne Federspeicher</td></tr></tbody></table><h3>Energie überwachen</h3><p>UN-Regelung 13 (Typgenehmigung) verlangt eine <b>Warneinrichtung</b> mit rotem Warnsignal. Sie spricht spätestens an, wenn nach vier vollen Bremsbetätigungen bei der fünften gerade noch die Hilfsbremswirkung erreicht wird. Der Kompressor muss den ungünstigsten Behälter ab drucklos bis <b>p₁ = 65 % von p₂</b> (Herstellerdruck) füllen: in höchstens 3 Minuten, bei Zulassung zum Anhängerbetrieb in höchstens 6 Minuten. Bei voller Bremsung liegen an den Kupplungsköpfen 650 bis 850 kPa (6,5 bis 8,5 bar).</p><h3>Warum Dauerbremsen?</h3><p>Bei langer Talfahrt würde die Betriebsbremse allein schnell überhitzen und an Wirkung verlieren. Eine Dauerbremse hält die Geschwindigkeit verschleißfrei. Nach UN-R13 gelten mindestens 12 Minuten als „langer Zeitraum“, gefordert sind im Mittel 30 km/h auf 7 % Gefälle bei Höchstmasse (Prüfung Typ IIA, u. a. für N3, die O4-Anhänger ziehen dürfen).</p><h3>Kurz gemerkt</h3><ul><li>Der Fahrer steuert, die Energie kommt aus gespeicherter Druckluft.</li><li>Kraft am Zylinder = Druck · wirksame Fläche.</li><li>Sinkender Vorrat muss rechtzeitig gemeldet werden: rotes Warnsignal, Manometer.</li><li>Reißt die Verbindung, bremst der Anhänger selbst.</li><li>M3 und N3 brauchen eine Verlangsameranlage.</li></ul>",
+   "aufbau": "<h3>Weg der Druckluft im Zugfahrzeug</h3><p>Kompressor → Druckregler → Lufttrockner → Mehrkreisschutzventil → Vorratsbehälter je Kreis → Betriebsbremsventil (zweikreisiges Fußbremsventil) → Relaisventil → Bremszylinder. Druckregler, Lufttrockner und Mehrkreisschutzventil sind heute oft zu einer Luftaufbereitungseinheit (APU) vereint.</p><table class='tab'><thead><tr><th>Bauteil</th><th>Aufgabe (nach WABCO-Unterlagen)</th></tr></thead><tbody><tr><td>Kompressor</td><td>Kolbenverdichter; wegen der Ölschmierung gelangen kleine Ölmengen in den Verdichtungsraum</td></tr><tr><td>Druckregler</td><td>regelt den Betriebsdruck: beim <b>Abschaltdruck</b> wird die Förderluft ins Freie geleitet, der Kompressor läuft im Leerlauf, bis der <b>Einschaltdruck</b> unterschritten ist; ein Rückschlagventil hält den Anlagendruck</td></tr><tr><td>Lufttrockner</td><td>Granulat nimmt Wasserdampf auf; Regeneration durch Rückspülen mit getrockneter Luft, beim Einkammer-Trockner in der Leerlaufphase</td></tr><tr><td>Mehrkreisschutzventil</td><td>teilt auf Kreise auf (Reihenschaltung: Kreis 1 und 2 Hauptverbraucher, 3 und 4 nachgeschaltet); ein defekter Kreis wird abgesperrt, die übrigen werden bis zu seinem Öffnungsdruck weiter versorgt</td></tr><tr><td>Vorratsbehälter</td><td>speichert Luft; je Betriebsbremskreis mindestens ein Behälter mit Entwässerung (UN-R13)</td></tr><tr><td>Relaisventil</td><td>belüftet die Zylinder schnell aus nahem Vorrat, gesteuert vom Bremsventil; zugleich Schnelllöseventil</td></tr><tr><td>Membranzylinder</td><td>Kraft aus Druck und wirksamer Membranfläche, die sich mit der Durchwölbung ändert</td></tr><tr><td>Federspeicherzylinder</td><td>Federspeicherkammer <b>belüftet = gelöst</b>, entlüftet = die Feder bremst (Feststell- und Hilfsbremse)</td></tr><tr><td>ALB-Regler</td><td>automatisch lastabhängige Bremskraftregelung, bei Luftfederung über den Balgdruck; Prüfangaben stehen am ALB-Schild</td></tr></tbody></table><h3>Verbindung zum Anhänger</h3><p>Kupplungskopf <b>„Vorrat“ rot</b> und <b>„Bremse“ gelb</b>, vertauschsicher. Das Anhängerbremsventil bremst abgestuft nach dem Druck in der gelben Leitung; wird die Vorratsleitung getrennt, leitet es eine <b>automatische Bremsung</b> ein. Zum Rangieren des abgekuppelten Anhängers dient ein Löseventil.</p><h3>Gestängesteller</h3><p>Er überträgt die Zylinderkraft als Drehmoment auf die Bremsnockenwelle. Ein automatischer Gestängesteller gleicht Verschleiß selbst aus; für manuelle Steller nennt BPW für seine Achsen ein Lüftspiel von 10 bis 12 % der Bremshebellänge.</p><h3>Dauerbremsen</h3><table class='tab'><thead><tr><th>Bauart</th><th>Prinzip</th></tr></thead><tbody><tr><td>Motorbremse Stufe 1</td><td>Auspuffklappe drosselt den Abgasstrang; der Staudruck bremst den Kolben</td></tr><tr><td>Motorbremse Stufe 2</td><td>Konstantdrossel: verdichtete Luft entweicht in den Abgastrakt und treibt den Kolben nicht mehr an</td></tr><tr><td>Hydrodynamischer Retarder</td><td>Rotor beschleunigt Öl, Stator verzögert es; Bremsmoment hängt von Drehzahl und Füllungsgrad ab, Wärme geht in die Kühlanlage</td></tr><tr><td>Wirbelstrom-Retarder</td><td>Bremswirkung proportional zur Geschwindigkeit, daher nicht bis zum Stillstand</td></tr></tbody></table><p>Ein Primärretarder sitzt zwischen Motor und Getriebe, ein Sekundärretarder am Getriebeausgang; nur dieser bremst auch beim Gangwechsel voll.</p><h3>Kurz gemerkt</h3><ul><li>Druckregler schaltet zwischen Abschalt- und Einschaltdruck.</li><li>Mehrkreisschutz: ein Leck legt nicht alle Kreise lahm.</li><li>Rot = Vorrat, gelb = Bremse.</li><li>Federspeicher: Luft hält die Feder gespannt.</li></ul>",
+   "fehler": "<p>Erst messen, dann tauschen: ein geeichtes Prüfmanometer am Kupplungskopf „Vorrat rot“ bzw. am Behälter, zuerst mit dem Manometer im Fahrerhaus vergleichen (WABCO).</p><dl><dt>Druck baut sich zu langsam auf</dt><dd>WABCO nennt etwa 25 % über der Herstellerangabe als „zu lang“. Prüfreihenfolge: Abschaltdruck und Manometer, Dichtheit, Verhalten des Druckreglers beim Füllen (bläst er schon ab?), Filter im Druckregler, Leitung zum Kompressor auf Durchgang – erst dann den Kompressor.</dd><dt>Druckregler bläst ohne Bremsung oft ab</dt><dd>Schaltspanne des Druckreglers kontrollieren, dann Undichtheit suchen: Verschraubungen, Entwässerungsventil, Rückschlagventil im Druckregler.</dd><dt>Druckverlust im Stand</dt><dd>Bis zum Abblasen füllen, Motor aus, ungebremst 5 Minuten beobachten, dann Bremse voll betätigen und feststellen, nach 3 Minuten erneut ablesen. Als Beispiel für land- und forstwirtschaftliche Zugmaschinen gilt laut WABCO: dicht, wenn in 5 Minuten höchstens 0,2 bar verloren gehen; am konkreten Fahrzeug nach Herstellervorgabe. Leckstellen: Kupplungsköpfe, Anhängersteuerventil, Druckregler, Entwässerungsventil, Verschraubungen, Nebenverbraucher.</dd><dt>Wasser oder Öl beim Entwässern</dt><dd>Wasser: Lufttrockner oder Regeneration prüfen. Restwasser verkleinert das Speichervolumen und fördert Korrosion. Ölrückstände aus dem Kompressor können Dichtflächen der Ventile verunreinigen oder verkleben.</dd><dt>Anhänger schiebt auf oder bremst schwach</dt><dd>Drücke an „Vorrat rot“ und „Bremse gelb“ messen; stimmen sie, am Anhänger den Bremszylinderdruck nach ALB-Schild bzw. Reglerstellung, dann Zylinderhub (WABCO: nachstellen bei 2/3 des Gesamthubs), Radbremse und Abstimmung prüfen.</dd><dt>Federspeicher löst nicht</dt><dd>Druck in der Federspeicherkammer prüfen; notfalls Hilfslöseeinrichtung nach Herstellervorgabe. Gehäuse nie öffnen, nur komplett und achsweise tauschen.</dd><dt>Retarder lässt bei langer Talfahrt nach</dt><dd>Droht Überhitzung des Kühlsystems, nimmt die Steuerung Bremskraft zurück. Kühlsystem prüfen, Fahrer zu vorausschauender Fahrweise beraten.</dd></dl><h3>Begutachtung nach PBStV Anlage 6 (Auszug)</h3><table class='tab'><thead><tr><th>Befund</th><th>Mangel</th></tr></thead><tbody><tr><td>nach Ansprechen der Warneinrichtung Druck nicht für vier Bremsvorgänge (1.1.3)</td><td>SM</td></tr><tr><td>… nicht einmal für zwei Bremsvorgänge</td><td>GV</td></tr><tr><td>wahrnehmbarer Druckabfall oder hörbarer Luftaustritt; Mehrkreisschutzventil ohne Funktion</td><td>SM, GV</td></tr><tr><td>zu kleiner oder zu großer Weg von Kolben oder Membran (1.1.16)</td><td>SM, GV</td></tr><tr><td>Dauerbremse funktioniert nicht oder nicht abstufbar (1.5; Abstufung gilt nicht für Auspuffbremsen)</td><td>SM</td></tr></tbody></table><h3>Kurz gemerkt</h3><ul><li>Manometer vergleichen, bevor du einem Messwert glaubst.</li><li>Dichtheit ungebremst und gebremst prüfen.</li><li>Wasser im Behälter zeigt auf den Lufttrockner.</li><li>Ein schwerer Mangel verhindert die Plakette.</li></ul>",
+   "faelle": [
+    {
+     "id": "fw-dl-1",
+     "titel": "Kombizylinder ohne Luft",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt: „Was passiert an der Hinterachse eines Lkw mit Federspeicher-Kombizylindern, wenn die Federspeicherkammern völlig entlüftet werden?“ Welche Antwort ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Federn legen die Bremsen an, das Fahrzeug ist festgebremst"
+      },
+      {
+       "id": "b",
+       "text": "Die Bremsen lösen sich, weil keine Druckluft mehr drückt",
+       "warum": "So verhält sich der Membranteil der Betriebsbremse; beim Federspeicher hält die Luft die Feder gespannt."
+      },
+      {
+       "id": "c",
+       "text": "Die Betriebsbremse fällt aus, die Feststellbremse bleibt gelöst",
+       "warum": "Entlüften der Federspeicherkammer ist gerade das Betätigen der Feststellbremse."
+      },
+      {
+       "id": "d",
+       "text": "Nichts, der Federspeicher wirkt nur bei angekuppeltem Anhänger",
+       "warum": "Der Federspeicher bremst die Räder des Zugfahrzeugs, ganz unabhängig vom Anhänger."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut WABCO sind die Federspeicherbremszylinder in Fahrstellung belüftet und die Bremsen gelöst. Wird die Kammer entlüftet, drückt die gespannte Feder die Bremse an. Deshalb bremst ein Federspeicher auch bei völligem Luftverlust – Prinzip der Feststell- und Hilfsbremse."
+    },
+    {
+     "id": "fw-dl-2",
+     "titel": "Zwei Kupplungsköpfe am Sattelanhänger",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Beim Ankuppeln eines Sattelanhängers mit Zweileitungs-Druckluftbremse: Welche Aussage über die beiden Kupplungsköpfe stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Rot führt den Vorrat, gelb ist die Bremsleitung (Steuerung)"
+      },
+      {
+       "id": "b",
+       "text": "Rot ist die Bremsleitung, gelb führt den Vorrat",
+       "warum": "Die Farben sind vertauscht: rot ist „Vorrat“, gelb ist „Bremse“."
+      },
+      {
+       "id": "c",
+       "text": "Beide führen ständig Vorratsdruck, die Farbe zeigt nur die Seite",
+       "warum": "Die gelbe Leitung ist ungebremst drucklos und wird erst beim Bremsen belüftet."
+      },
+      {
+       "id": "d",
+       "text": "Gelb versorgt das ABS mit Strom, rot führt die ganze Druckluft",
+       "warum": "Gelb ist eine pneumatische Leitung; Strom und Daten laufen über eigene Steckverbindungen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "WABCO bezeichnet die Köpfe als „Vorrat rot“ und „Bremse gelb“. Über rot wird der Anhängervorrat gefüllt, über gelb steuert das Zugfahrzeug die Bremsung: ungebremst 0 bar, beim Bremsen feinfühliger Druckanstieg. Die Köpfe sind vertauschsicher gebaut."
+    },
+    {
+     "id": "fw-dl-3",
+     "titel": "Ventil nahe an der Achse",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "An der Hinterachse sitzt ein Relaisventil, das vom Fußbremsventil angesteuert wird. Wozu dient es?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Es belüftet und entlüftet die Bremszylinder schneller"
+      },
+      {
+       "id": "b",
+       "text": "Es hebt den Bremsdruck über den Vorratsdruck an",
+       "warum": "Ein Relaisventil steuert aus dem Vorrat einen Druck passend zum Steuerdruck aus; mehr als der Vorrat ist nicht möglich."
+      },
+      {
+       "id": "c",
+       "text": "Es schaltet den Kompressor beim Abschaltdruck in den Leerlauf",
+       "warum": "Das ist die Aufgabe des Druckreglers."
+      },
+      {
+       "id": "d",
+       "text": "Es sperrt bei einem Leck den defekten Kreis ab",
+       "warum": "Das macht das Mehrkreisschutzventil."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut WABCO dienen Relaisventile der schnellen Be- und Entlüftung der Bremszylinder und wirken zugleich als Schnelllöseventil. Die große Luftmenge kommt aus dem nahen Vorrat, das Fußbremsventil liefert nur den Steuerdruck. So spricht die Bremse schneller an und löst schneller."
+    },
+    {
+     "id": "fw-dl-4",
+     "titel": "Kraft an der Druckstange",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Ein Membranzylinder hat in der betrachteten Stellung eine wirksame Membranfläche von 150 cm². Eingesteuert sind 6 bar Überdruck. Wie groß ist die Kraft an der Druckstange in N? Runde auf ganze Newton.",
+     "einheit": "N",
+     "wert": 9000,
+     "fehlbilder": [
+      {
+       "wert": 90000,
+       "warum": "1 bar als 1 N/mm² gerechnet; richtig ist 1 bar = 0,1 N/mm²."
+      },
+      {
+       "wert": 90,
+       "warum": "Druck in N/mm² mit der Fläche in cm² multipliziert, ohne cm² in mm² umzurechnen."
+      }
+     ],
+     "erklaerung": "6 bar = 600 000 Pa = 0,6 N/mm². 150 cm² = 15 000 mm². F = p · A = 0,6 N/mm² · 15 000 mm² = 9 000 N. Die wirksame Fläche ändert sich laut WABCO mit der Durchwölbung der Membran, deshalb gilt der Wert nur für diese Stellung."
+    },
+    {
+     "id": "fw-dl-5",
+     "titel": "Grenzdruck für die Füllzeit",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Für einen Lkw gibt der Hersteller als Druck p₂ für die Füllzeitprüfung 8,0 bar an. Bis zu welchem Druck p₁ wird nach UN-Regelung 13 die Zeit t₁ gemessen? Runde auf eine Nachkommastelle.",
+     "einheit": "bar",
+     "wert": 5.2,
+     "fehlbilder": [
+      {
+       "wert": 2.8,
+       "warum": "Das sind 35 % von p₂ – die Differenz zu 100 % statt der geforderten 65 %."
+      },
+      {
+       "wert": 12.3,
+       "warum": "Durch 0,65 geteilt statt mit 0,65 multipliziert."
+      }
+     ],
+     "erklaerung": "UN-R13 Anhang 7: p₁ ist der Druck, der 65 % von p₂ entspricht. p₁ = 0,65 · 8,0 bar = 5,2 bar. Die Zeit vom drucklosen Zustand bis p₁ darf für den ungünstigsten Behälter höchstens 3 Minuten betragen, bei Fahrzeugen, die Anhänger ziehen dürfen, höchstens 6 Minuten."
+    },
+    {
+     "id": "fw-dl-6",
+     "titel": "Druckabfall hochrechnen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Anlage bis zum Abblasen gefüllt, Motor aus, Prüfmanometer an „Vorrat rot“. Ohne Bremsbetätigung fällt der Druck in den ersten 2 Minuten gleichmäßig von 8,00 auf 7,88 bar. Wie groß wäre der Druckabfall nach 5 Minuten, wenn er gleichmäßig weiterläuft? Runde auf zwei Nachkommastellen.",
+     "einheit": "bar",
+     "wert": 0.3,
+     "fehlbilder": [
+      {
+       "wert": 0.12,
+       "warum": "Das ist nur der Abfall nach 2 Minuten, nicht auf 5 Minuten hochgerechnet."
+      },
+      {
+       "wert": 0.048,
+       "warum": "Durch 2,5 geteilt statt mit 2,5 multipliziert."
+      }
+     ],
+     "erklaerung": "Abfall je Minute: 0,12 bar / 2 min = 0,06 bar/min. Nach 5 Minuten: 0,06 · 5 = 0,30 bar. Das Beispielkriterium der WABCO-Prüfanleitung (höchstens 0,2 bar in 5 Minuten) wäre überschritten: Lecksuche an Kupplungsköpfen, Anhängersteuerventil, Druckregler, Entwässerungsventil und Verschraubungen. Am konkreten Fahrzeug gilt der Grenzwert des Herstellers."
+    },
+    {
+     "id": "fw-dl-7",
+     "titel": "Lüftspiel am Bremshebel",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Anhängerachse von BPW mit manuellem Gestängesteller, Bremshebellänge 165 mm. BPW gibt als Einstellwert 10 bis 12 % der angeschlossenen Bremshebellänge an. Wie groß ist der obere Grenzwert in mm? Runde auf eine Nachkommastelle.",
+     "einheit": "mm",
+     "wert": 19.8,
+     "fehlbilder": [
+      {
+       "wert": 16.5,
+       "warum": "Das ist die untere Grenze (10 %), gefragt war die obere (12 %)."
+      },
+      {
+       "wert": 1.98,
+       "warum": "12 % als 0,012 statt 0,12 gerechnet."
+      }
+     ],
+     "erklaerung": "Obere Grenze = 0,12 · 165 mm = 19,8 mm, untere Grenze = 0,10 · 165 mm = 16,5 mm. BPW lässt dafür den Gestängesteller von Hand oder mit 0,5 bis 0,8 bar betätigen. Bei automatischen Gestängestellern entfällt diese Einstellung; Werte anderer Hersteller nach deren Vorgabe."
+    },
+    {
+     "id": "fw-dl-8",
+     "titel": "Kraft im Gefälle",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Sattelzug mit 40 000 kg fährt ein Gefälle von 7 % hinab (tan γ = 0,07). Wie groß ist die Hangabtriebskraft F = m · g · sin γ mit g = 9,81 m/s² in kN? Runde auf eine Nachkommastelle.",
+     "einheit": "kN",
+     "wert": 27.4,
+     "fehlbilder": [
+      {
+       "wert": 392.4,
+       "warum": "Das ist die gesamte Gewichtskraft m · g; der Faktor sin γ für das Gefälle fehlt."
+      },
+      {
+       "wert": 2.8,
+       "warum": "Die Erdbeschleunigung g fehlt: 40 000 · 0,07 ergibt keine Kraft in Newton."
+      }
+     ],
+     "erklaerung": "γ = arctan 0,07 ≈ 4,00°, sin γ ≈ 0,0698. F = 40 000 kg · 9,81 m/s² · 0,0698 ≈ 27 400 N = 27,4 kN. Bei kleinen Gefällen ist sin γ ≈ tan γ, das ergibt 27,5 kN – praktisch gleich. Diese Kraft wirkt die ganze Talfahrt lang; die Betriebsbremse allein würde dabei überhitzen, deshalb gibt es Dauerbremsen."
+    },
+    {
+     "id": "fw-dl-9",
+     "titel": "Kompressor schaltet im Stand oft zu",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kunde: „Im Stand höre ich den Druckregler alle paar Minuten abblasen, obwohl niemand bremst.“ Das Prüfmanometer an „Vorrat rot“ zeigt dasselbe wie das Manometer im Fahrerhaus. Was prüfst du laut WABCO-Fehlersuche als Erstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Schaltspanne des Druckreglers, danach die Dichtheit"
+      },
+      {
+       "id": "b",
+       "text": "Den Kompressor, weil er offenbar zu wenig Luft fördert",
+       "warum": "Zu wenig Förderung verlängert die Füllzeit; häufiges Abblasen zeigt, dass der Abschaltdruck oft erreicht wird."
+      },
+      {
+       "id": "c",
+       "text": "Die Bremsbeläge, weil abgefahrene Beläge mehr Luft brauchen",
+       "warum": "Mehr Hub braucht nur beim Bremsen mehr Luft; hier wird gar nicht gebremst."
+      },
+      {
+       "id": "d",
+       "text": "Das Fahrerhaus-Manometer, weil es falsch anzeigen könnte",
+       "warum": "Der Vergleich mit dem Prüfmanometer ist bereits gemacht und stimmt."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Das WABCO-Ablaufdiagramm „Druckregler bläst ohne Bremsbetätigung zu häufig ab“ beginnt mit der Schaltspanne zwischen Einschalt- und Abschaltdruck. Stimmt sie, folgt die Lecksuche: Verschraubungen, Entwässerungsventil, Rückschlagventil im Druckregler. Ein Leck lässt den Druck rasch unter den Einschaltdruck fallen, der Kompressor muss oft nachfüllen."
+    },
+    {
+     "id": "fw-dl-10",
+     "titel": "Luft entweicht beim Füllen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Die Füllzeit liegt deutlich über der Herstellerangabe. Prüfmanometer und Fahrerhaus-Manometer stimmen überein, die Anlage ist gebremst und ungebremst dicht. Während des Füllens, lange vor dem Abschaltdruck, strömt hörbar Luft aus der Entlüftung des Druckreglers. Welche Folgerung ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Druckregler ist fehlerhaft und instand zu setzen"
+      },
+      {
+       "id": "b",
+       "text": "Der Kompressor ist verschlissen und muss getauscht werden",
+       "warum": "Solange Förderluft schon am Druckregler verloren geht, lässt sich die Kompressorleistung gar nicht beurteilen."
+      },
+      {
+       "id": "c",
+       "text": "Das ist normal, beim Füllen bläst der Regler immer etwas ab",
+       "warum": "Abgeblasen wird erst beim Abschaltdruck; in der Füllphase muss der Auslass geschlossen sein."
+      },
+      {
+       "id": "d",
+       "text": "Ein Leck im Leitungsnetz verlängert die Füllzeit",
+       "warum": "Die Dichtheitsprüfung war in Ordnung; die Luft entweicht am Druckregler."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Der Druckregler leitet die Förderluft laut WABCO erst beim Abschaltdruck ins Freie und lässt den Kompressor dann leerlaufen. Bläst er schon in der Füllphase ab, geht Förderluft verloren. Die WABCO-Fehlersuche prüft deshalb nach Manometer und Dichtheit das Verhalten des Druckreglers an der Entlüftung und setzt ihn instand oder erneuert ihn, bevor der Kompressor in Frage kommt."
+    },
+    {
+     "id": "fw-dl-11",
+     "titel": "Wasser trotz Trockner",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Lkw hat einen Lufttrockner. Beim Betätigen des Entwässerungsventils kommt deutlich Wasser aus dem Behälter. Kunde: „Mit Trockner muss man doch nie entwässern?“ Was ist fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Trockner samt Regeneration prüfen und weiter entwässern"
+      },
+      {
+       "id": "b",
+       "text": "Wasser ist bei Lufttrockner normal und ohne Bedeutung",
+       "warum": "Restwasser verkleinert das Speichervolumen und verursacht Korrosion."
+      },
+      {
+       "id": "c",
+       "text": "Den Lufttrockner ausbauen, er ist offenbar wirkungslos",
+       "warum": "Ohne Trockner gelangt noch mehr Feuchtigkeit in Behälter und Ventile."
+      },
+      {
+       "id": "d",
+       "text": "Frostschutzmittel in den Behälter füllen, dann friert nichts",
+       "warum": "Das bekämpft nur ein Symptom; Wasser und Ursache bleiben."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Wasser im Behälter heißt: Der Trockner trocknet oder regeneriert nicht ausreichend (Kartusche, Regeneration durch Rückspülen). WABCO warnt, dass Fahrer dem Trockner vertrauen und die Ablassventile zu selten bedienen. Restwasser verringert das Speichervolumen und damit die Zahl möglicher Bremsungen bei stehendem Motor; Feuchtigkeit verursacht Korrosion."
+    },
+    {
+     "id": "fw-dl-12",
+     "titel": "Anhänger schiebt beim Bremsen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei einem Sattelzug schiebt der Anhänger beim Bremsen auf. Am Zugfahrzeug liefern die Kupplungsköpfe „Vorrat rot“ und „Bremse gelb“ die vorgegebenen Drücke. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Am Anhänger Zylinderdruck laut ALB-Schild und Hub prüfen"
+      },
+      {
+       "id": "b",
+       "text": "Den Kompressor des Zugfahrzeugs auf seine Förderleistung",
+       "warum": "Der Vorratsdruck am roten Kopf stimmt; die Versorgung ist in Ordnung."
+      },
+      {
+       "id": "c",
+       "text": "Das Fußbremsventil des Zugfahrzeugs tauschen",
+       "warum": "Der Steuerdruck am gelben Kopf stimmt; das Ventil steuert richtig aus."
+      },
+      {
+       "id": "d",
+       "text": "Die Kupplungsköpfe tauschen, weil dort Luft verloren geht",
+       "warum": "Beide Drücke stimmen, es gibt keinen Hinweis auf ein Leck."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Die WABCO-Fehlersuche trennt Zugfahrzeug und Anhänger: Stimmen die Drücke an den Kupplungsköpfen, liegt die Ursache dahinter. Dann den Bremsdruck an den Anhänger-Bremszylindern unter Beachtung der Bremskraftregler- bzw. ALB-Einstellung messen, den Zylinderhub kontrollieren, die Radbremse prüfen und erst danach die Zugabstimmung."
+    },
+    {
+     "id": "fw-dl-13",
+     "titel": "Reparaturvorschlag am Kombizylinder",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kollege will bei einem undichten TRISTOP-Kombizylinder das Gehäuse des Federspeicherteils öffnen, nur die Membran tauschen und den Zylinder der anderen Seite unverändert lassen. Wie beurteilst du das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unzulässig: Federspeicher nie öffnen, achsweise tauschen"
+      },
+      {
+       "id": "b",
+       "text": "Zulässig, wenn die Feder vorher mit der Löseschraube gesichert ist",
+       "warum": "WABCO verbietet das Öffnen ohne Ausnahme; der Federspeicherteil wird nur komplett getauscht."
+      },
+      {
+       "id": "c",
+       "text": "Zulässig, ein einseitig neuer Zylinder bremst sogar besser",
+       "warum": "Gerade das ist das Problem: Ältere Federn lassen nach, links und rechts bremsen dann ungleich."
+      },
+      {
+       "id": "d",
+       "text": "Zulässig, sofern danach die Dichtheit geprüft wird",
+       "warum": "Eine Dichtheitsprüfung ändert nichts an der Lebensgefahr beim Öffnen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "WABCO: Das Gehäuse des Federspeichers niemals öffnen – Lebensgefahr durch explosionsartig auseinanderfliegende Teile; der Federspeicherteil ist nur komplett zu tauschen. Außerdem sind TRISTOP-Zylinder achsweise zu wechseln, weil ältere Federn nachlassen und sonst ungleich gebremst wird. Danach Wirkungsprüfung am Bremsenprüfstand."
+    },
+    {
+     "id": "fw-dl-14",
+     "titel": "Bremsvorgänge nach dem Warnsignal",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei der § 57a-Begutachtung eines Lkw (N3) wird der Vorratsdruck abgebaut, bis die Warneinrichtung anspricht. Danach reicht die Luft noch für drei volle Bremsvorgänge. Wie ist das nach PBStV Anlage 6 einzustufen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Schwerer Mangel (SM)"
+      },
+      {
+       "id": "b",
+       "text": "Leichter Mangel (LM)",
+       "warum": "Pos. 1.1.3 sieht für zu wenig Bremsvorgänge nach dem Warnsignal keinen leichten Mangel vor."
+      },
+      {
+       "id": "c",
+       "text": "Gefahr im Verzug (GV)",
+       "warum": "GV gilt erst, wenn der Druck nicht einmal für zwei Bremsvorgänge reicht."
+      },
+      {
+       "id": "d",
+       "text": "Kein Mangel, das Warnsignal hat ja angesprochen",
+       "warum": "Entscheidend ist der Vorrat nach dem Signal, nicht nur, dass es kommt."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Anlage 6 Pos. 1.1.3: Luftdruck unzureichend für mindestens vier Bremsvorgänge nach Ansprechen der Warneinrichtung = SM; unzureichend für mindestens zwei = GV. Drei Bremsvorgänge sind weniger als vier, aber mehr als zwei: SM. Mit SM gibt es nach § 10 Abs. 2 Z 3 PBStV keine Begutachtungsplakette."
+    },
+    {
+     "id": "fw-dl-15",
+     "titel": "Motorbremse ohne Zwischenstufen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Begutachtung eines N3: Die einzige Dauerbremse ist eine Motorbremse mit Auspuffklappe, die nur „ein“ oder „aus“ kennt. Sie funktioniert. Wie ist das nach PBStV Anlage 6 Pos. 1.5 zu beurteilen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kein Mangel: Abstufbarkeit gilt nicht für Auspuffbremsen"
+      },
+      {
+       "id": "b",
+       "text": "SM, weil die Wirkung jeder Dauerbremse abstufbar sein muss",
+       "warum": "Anlage 6 nimmt Auspuffbremssysteme von „Wirkung nicht abstufbar“ ausdrücklich aus."
+      },
+      {
+       "id": "c",
+       "text": "GV, weil ohne Abstufung die Räder blockieren",
+       "warum": "Position 1.5 kennt für Dauerbremsen nur schwere Mängel, keine Einstufung als Gefahr im Verzug."
+      },
+      {
+       "id": "d",
+       "text": "VM, weil § 6 KFG für N3 einen Retarder vorschreibt",
+       "warum": "§ 6 Abs. 6 KFG verlangt eine Verlangsameranlage, keine bestimmte Bauart."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Pos. 1.5: „Wirkung nicht abstufbar“ = SM, mit dem Vermerk „Nicht anwendbar bei Auspuffbremssystemen“; „System funktioniert nicht“ = SM. Die Klappe funktioniert, also kein Mangel. § 6 Abs. 6 KFG fordert für M3 und N3 eine Verlangsameranlage, nennt aber keine Bauart; laut Knorr-Bremse eignen sich Auspuffklappen als vorgeschriebene Dauerbremse."
+    },
+    {
+     "id": "fw-dl-16",
+     "titel": "Erst rot oder erst gelb?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Fahrer kuppelt seinen Anhänger immer zuerst am gelben Kopf ab. Du empfiehlst ihm, zuerst den roten Kupplungskopf zu trennen. Wie begründest du das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ohne Vorratsleitung bremst der Anhänger selbsttätig und rollt nicht weg"
+      },
+      {
+       "id": "b",
+       "text": "Damit der Lkw keine Luft verliert, denn gelb steht immer unter Druck",
+       "warum": "Die gelbe Leitung ist ungebremst drucklos; außerdem haben die Köpfe am Zugfahrzeug ein Ventil."
+      },
+      {
+       "id": "c",
+       "text": "Weil der gelbe Kopf sonst beim Abziehen beschädigt wird",
+       "warum": "Mit Bauteilschutz hat die Reihenfolge nichts zu tun, es geht um die Sicherung gegen Wegrollen."
+      },
+      {
+       "id": "d",
+       "text": "Die Reihenfolge ist egal, der Anhänger steht ohnehin fest",
+       "warum": "Die automatische Bremsung setzt erst mit dem Trennen der Vorratsleitung ein."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "WABCO: Beim Abkuppeln immer erst den roten Kupplungskopf (Vorrat) abkuppeln, nur dann ist der Anhänger gegen Wegrollen gesichert. Das Anhängerbremsventil leitet beim Trennen der Vorratsleitung eine automatische Bremsung ein – dieselbe Funktion, die § 6 Abs. 12 KFG und UN-R13 für ein Abreißen verlangen. Zum Rangieren dient danach das Löseventil."
+    },
+    {
+     "id": "fw-dl-17",
+     "titel": "Ablauf der Dichtheitsprüfung am Zugfahrzeug",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte der Dichtheitsprüfung nach dem WABCO-Ablauf in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Anlage auffüllen, bis der Druckregler abbläst"
+      },
+      {
+       "id": "s2",
+       "text": "Motor abstellen, Zündung eingeschaltet lassen"
+      },
+      {
+       "id": "s3",
+       "text": "Prüfmanometer am Kupplungskopf „Vorrat rot“ anschließen und ablesen"
+      },
+      {
+       "id": "s4",
+       "text": "Ohne Bremsbetätigung den Druck 5 Minuten beobachten"
+      },
+      {
+       "id": "s5",
+       "text": "Bremse voll betätigen und feststellen, nach 3 Minuten erneut ablesen"
+      },
+      {
+       "id": "s6",
+       "text": "Bei Druckveränderung die undichte Stelle suchen und beseitigen"
+      }
+     ],
+     "erklaerung": "Geprüft wird ab vollem Betriebsdruck (Abschaltdruck) und ohne Nachfüllen, daher erst füllen, dann Motor aus. Das Prüfmanometer macht kleine Druckänderungen sichtbar. Ungebremst prüft man Vorratsseite und Versorgung, gebremst zusätzlich Bremsventile, Leitungen und Zylinder. Erst wenn eine Druckänderung feststeht, folgt die gezielte Lecksuche (Kupplungsköpfe, Anhängersteuerventil, Druckregler, Entwässerungsventil, Verschraubungen)."
+    },
+    {
+     "id": "fw-dl-18",
+     "titel": "Abbremsung einer Sattelzugmaschine",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Sattelzugmaschine N3, Erstzulassung 2010, zulässige Höchstmasse 18 000 kg. Die auf die Höchstmasse bezogene Summe der Bremskräfte beträgt 81 000 N. Wie groß ist die Abbremsung z in Prozent (g = 9,81 m/s²)? Runde auf eine Nachkommastelle.",
+     "einheit": "%",
+     "wert": 45.9,
+     "fehlbilder": [
+      {
+       "wert": 450,
+       "warum": "Durch die Masse statt durch die Gewichtskraft m · g geteilt."
+      },
+      {
+       "wert": 0.46,
+       "warum": "Das ist z als Dezimalzahl; die Umrechnung in Prozent fehlt."
+      }
+     ],
+     "erklaerung": "z = Σ F / (m · g) = 81 000 N / (18 000 kg · 9,81 m/s²) = 81 000 / 176 580 ≈ 0,459 = 45,9 %. PBStV Anlage 6 Pos. 1.2.2: N2, N3 mindestens 50 %, bei Erstzulassung 01.01.1989 bis 30.06.2012 mindestens 45 %. Für dieses Fahrzeug von 2010 reicht es knapp; ein gleiches Fahrzeug mit späterer Erstzulassung hätte einen schweren Mangel."
+    }
+   ],
+   "offen": [
+    {
+     "id": "fw-dl-o1",
+     "stufe": 2,
+     "frage": "Erkläre den Weg der Druckluft in einem Lkw vom Kompressor bis zum Bremszylinder und nenne die Aufgabe jedes Bauteils.",
+     "erwartung": [
+      "Der Kompressor verdichtet Luft; der Druckregler leitet beim Abschaltdruck die Förderluft ins Freie und lässt den Kompressor bis zum Einschaltdruck leerlaufen.",
+      "Der Lufttrockner entzieht der Luft über ein Granulat Wasserdampf und regeneriert sich durch Rückspülen mit getrockneter Luft.",
+      "Das Mehrkreisschutzventil verteilt die Luft auf mehrere Kreise und sperrt einen defekten Kreis ab, während die übrigen weiter versorgt werden.",
+      "Das zweikreisige Betriebsbremsventil steuert den Bremsdruck, das Relaisventil belüftet die Bremszylinder schnell aus dem nahen Vorrat und entlüftet sie schnell.",
+      "Im Membranzylinder entsteht die Kraft aus Druck mal wirksamer Membranfläche, der Gestängesteller überträgt sie als Drehmoment auf die Nockenwelle."
+     ]
+    },
+    {
+     "id": "fw-dl-o2",
+     "stufe": 3,
+     "frage": "Ein Lkw-Kunde klagt, dass der Luftdruck über Nacht stark absinkt. Beschreibe dein Vorgehen bis zum Befund und begründe die Reihenfolge.",
+     "erwartung": [
+      "Zuerst wird ein Prüfmanometer am Kupplungskopf Vorrat oder am Behälter angeschlossen und mit dem Manometer im Fahrerhaus verglichen.",
+      "Die Anlage wird bis zum Abblasen des Druckreglers gefüllt, der Motor abgestellt und der Druck ohne Bremsbetätigung beobachtet.",
+      "Danach wird die Bremse voll betätigt und festgestellt und der Druck erneut beobachtet, um auch Bremsventile, Leitungen und Zylinder zu erfassen.",
+      "Der Grenzwert für den zulässigen Druckabfall richtet sich nach der Herstellervorgabe; WABCO nennt für land- und forstwirtschaftliche Zugmaschinen als Beispiel höchstens 0,2 bar in 5 Minuten.",
+      "Typische Leckstellen sind Kupplungsköpfe, Anhängersteuerventil, Druckregler, Entwässerungsventil, Verschraubungen und Nebenverbraucher.",
+      "Bei der Begutachtung ist ein Luftverlust mit wahrnehmbarem Druckabfall oder hörbarem Luftaustritt nach PBStV Anlage 6 ein schwerer Mangel oder Gefahr im Verzug."
+     ]
+    },
+    {
+     "id": "fw-dl-o3",
+     "stufe": 3,
+     "frage": "Ein Frächter fragt, warum seine Sattelzugmaschine eine Dauerbremse braucht und welche Bauarten es gibt. Erkläre es ihm fachlich richtig und verständlich.",
+     "erwartung": [
+      "Bei langer Talfahrt würde die Betriebsbremse allein schnell überhitzen und an Wirkung verlieren; die Dauerbremse bremst verschleißfrei.",
+      "§ 6 Abs. 6 KFG verlangt für M3 und N3 über 25 km/h eine Verlangsameranlage, die ohne Betriebs-, Hilfs- und Feststellbremse verzögert, aber nicht bis zum Stillstand.",
+      "Die Motorbremse arbeitet mit Auspuffklappe (Stufe 1) und gegebenenfalls Konstantdrossel (Stufe 2); sie entlastet die Betriebsbremse, ersetzt sie aber nicht.",
+      "Beim hydrodynamischen Retarder beschleunigt ein Rotor Öl, das ein Stator verzögert; das Bremsmoment hängt von Drehzahl und Füllungsgrad ab und die Wärme geht in die Kühlanlage.",
+      "Droht Überhitzung des Kühlsystems, nimmt die Retardersteuerung Bremskraft zurück, deshalb muss die Geschwindigkeit schon vor dem Gefälle vorausschauend reduziert werden."
+     ]
+    },
+    {
+     "id": "fw-dl-o4",
+     "stufe": 3,
+     "frage": "Erkläre einem neuen Mitarbeiter den Federspeicherzylinder: Funktion, Sicherheitsregeln bei der Arbeit und worauf bei der Begutachtung geachtet wird.",
+     "erwartung": [
+      "Ist die Federspeicherkammer belüftet, ist die Bremse gelöst; wird sie entlüftet, legt die gespannte Feder die Bremse an (Feststell- und Hilfsbremse).",
+      "Nach UN-R13 muss eine Federspeicherbremse bei einer Störung noch gelöst werden können, zum Beispiel mit einer Hilfslöseeinrichtung.",
+      "Das Gehäuse des Federspeichers darf nie geöffnet werden, weil Lebensgefahr durch auseinanderfliegende Teile besteht; der Federspeicherteil wird nur komplett getauscht.",
+      "Federspeicherzylinder werden achsweise getauscht, weil nachlassende Federn sonst eine ungleiche Abbremsung verursachen.",
+      "Bei der Begutachtung ist ein unzureichender oder übermäßiger Weg von Kolben oder Membran nach PBStV Anlage 6 ein schwerer Mangel oder Gefahr im Verzug."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Überdruck",
+     "kurz": "Druck über dem Umgebungsluftdruck; ihn zeigt das Manometer an, der Absolutdruck ist Überdruck plus Luftdruck."
+    },
+    {
+     "wort": "Abschaltdruck / Einschaltdruck",
+     "kurz": "Beim Abschaltdruck leitet der Druckregler die Förderluft ins Freie, beim Einschaltdruck wird wieder in die Behälter gefördert."
+    },
+    {
+     "wort": "Mehrkreisschutzventil",
+     "kurz": "Teilt die Druckluft auf mehrere Kreise auf und sperrt einen undichten Kreis ab, damit die übrigen weiter versorgt werden."
+    },
+    {
+     "wort": "Relaisventil",
+     "kurz": "Belüftet die Bremszylinder nach dem Steuerdruck schnell aus einem nahen Vorrat und entlüftet sie beim Lösen schnell."
+    },
+    {
+     "wort": "Federspeicherzylinder",
+     "kurz": "Bremszylinder, in dem eine Feder bremst, sobald die Federspeicherkammer entlüftet wird; mit Luft gefüllt ist die Bremse gelöst."
+    },
+    {
+     "wort": "Kupplungskopf „Vorrat“ und „Bremse“",
+     "kurz": "Vertauschsichere Verbindungen zum Anhänger: rot versorgt den Anhängervorrat, gelb überträgt den Bremsdruck."
+    },
+    {
+     "wort": "ALB-Regler",
+     "kurz": "Automatisch lastabhängiger Bremskraftregler, der den Bremsdruck an die Beladung anpasst, bei Luftfederung über den Balgdruck."
+    },
+    {
+     "wort": "Gestängesteller",
+     "kurz": "Hebel zwischen Zylinder-Druckstange und Bremsnockenwelle, der das Lüftspiel einstellt; die automatische Bauart gleicht Verschleiß selbst aus."
+    },
+    {
+     "wort": "Verlangsameranlage (Dauerbremse)",
+     "kurz": "Einrichtung, die ohne Betriebs-, Hilfs- und Feststellbremse verzögert, aber nicht bis zum Stillstand, etwa Motorbremse oder Retarder."
+    },
+    {
+     "wort": "Retarder",
+     "kurz": "Verschleißfreie Dauerbremse im Antriebsstrang, hydrodynamisch mit Öl oder elektrodynamisch mit Wirbelströmen."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Druck",
+     "formel": "p = F / A",
+     "einheiten": "p in N/mm² (1 bar = 0,1 N/mm²), F in N, A in mm²",
+     "beispiel": "Rechenbeispiel: 9 000 N auf 15 000 mm² ergeben 0,6 N/mm² = 6 bar."
+    },
+    {
+     "name": "Kraft am Bremszylinder",
+     "formel": "F = p · A",
+     "einheiten": "F in N, p in N/mm², A wirksame Fläche in mm²",
+     "beispiel": "Rechenbeispiel: 0,6 N/mm² · 15 000 mm² = 9 000 N."
+    },
+    {
+     "name": "Drehmoment am Bremshebel",
+     "formel": "M = F · r",
+     "einheiten": "M in Nm, F in N, r senkrechter Hebelarm in m",
+     "beispiel": "Rechenbeispiel: 9 000 N · 0,15 m = 1 350 Nm."
+    },
+    {
+     "name": "Hangabtriebskraft",
+     "formel": "F = m · g · sin γ (Gefälle in % = 100 · tan γ)",
+     "einheiten": "F in N, m in kg, g = 9,81 m/s²",
+     "beispiel": "Rechenbeispiel: 40 000 kg · 9,81 m/s² · sin(arctan 0,07) ≈ 27 400 N."
+    },
+    {
+     "name": "Abbremsung",
+     "formel": "z = Σ F / (m · g) · 100 %",
+     "einheiten": "Σ F Summe der Bremskräfte in N, m zulässige Höchstmasse in kg",
+     "beispiel": "Rechenbeispiel: 81 000 N / (18 000 kg · 9,81 m/s²) ≈ 45,9 %."
+    },
+    {
+     "name": "Druck für die Füllzeit",
+     "formel": "p₁ = 0,65 · p₂",
+     "einheiten": "p in bar, p₂ vom Hersteller angegeben",
+     "beispiel": "Rechenbeispiel: 0,65 · 8,0 bar = 5,2 bar."
+    }
+   ]
+  }
+ ]
+}

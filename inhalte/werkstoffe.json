@@ -1,0 +1,1609 @@
+{
+ "bereich": "karosserie",
+ "quellen": {
+  "ka-ws-unibw": "Universität der Bundeswehr München, Skript Chemie und Eigenschaften metallischer Werkstoffe (Eisen-Kohlenstoff, Stahlbezeichnung, Aluminium, Korrosion): https://www.unibw.de/werkstoffe/lehre/bachelorstudium/skripte-werkstoffe/chemie-und-eigenschaften-metallischer-werkstoffe.pdf",
+  "ka-ws-europa": "C. und U. Kammer, Werkstoffkunde für Praktiker, 10. Auflage, Verlag Europa-Lehrmittel (Europa-Nr. 13217), Leseprobe (Zugversuch, Härteprüfung, Tabelle 2): https://www.europa-lehrmittel.de/leseprobe/13217-10.pdf",
+  "ka-ws-mb450": "Stahl-Informations-Zentrum, Merkblatt 450 „Wärmebehandlung von Stahl – Härten, Anlassen, Vergüten, Bainitisieren“, Ausgabe 2005 (Kopie auf einem Händlerserver, inhaltlich das Merkblatt des Stahl-Informations-Zentrums): https://asset.conrad.com/media10/add/160267/c1/-/de/000238098IN00/information-238107-federstahldraht-1000-mm-18-mm-reely-1-st.pdf",
+  "ka-ws-bochum": "Hochschule Bochum, Praktikumsskript Werkstoffkunde, Kapitel Härteprüfung: https://www.hochschule-bochum.de/fileadmin/public/Die-BO_Hochschule/campus_VH/Labore_und_AGs/AGPhysikWerkstoffkunde/25_WSK_P-komp.pdf",
+  "ka-ws-voest": "voestalpine Stahl GmbH, Datenblatt phs-ultraform (verzinkte Warmumformstähle, Stand 07/2025): https://voestalpine.com/ultralights/content/download/4714/file/Datenblatt-phs-scalefree-voestalpine-DE-181023.pdf",
+  "ka-ws-hydro": "Hydro, Werkstoffdatenblatt Stranggepresste Profile EN AW-6082 [AlSi1MgMn], Rev. 4 – 03/2023: https://hydro.com/globalassets/08-about-hydro/hydro-worldwide/austria/nenzing/datenblatter-legierungen/hydro-en-aw-6082",
+  "ka-ws-ht": "Verlag Handwerk und Technik, Zusatzmaterial W6 „Bezeichnungssystem für Stähle – Bezeichnung nach der chemischen Zusammensetzung“ (Lehrbuch 3195): https://www.handwerk-technik.de/_files_media/zusatzmaterialien/3195_W6-Korrektur_der_Stahlbezeichnungen.pdf",
+  "ka-ws-saar42": "Saarstahl, Werkstoff-Datenblatt 42CrMo4 / 42CrMoS4: https://www.saarstahl.com/app/uploads/2024/03/20160318093454-42CrMo4-42CrMoS4-.pdf",
+  "ka-ws-saar16": "Saarstahl, Werkstoff-Datenblatt 16MnCr5 / 16MnCrS5: https://www.saarstahl.com/app/uploads/2024/03/20160318114954-16MnCr5-16MnCrS5-.pdf",
+  "ka-ws-tk16": "thyssenkrupp Steel, Produktinformation precidur 16MnCr5 (Einsatzstahl), Version 11/24: https://www.thyssenkrupp-steel.com/media/content_1/publikationen/precision_steel/produktinformationen_1/einsatzstahl/thyssenkrupp_16mncr5_produktinformation_precision_steel_de.pdf",
+  "ka-ws-tk235": "thyssenkrupp Materials Services, Material Data Sheet S235JR/S235J2 (MX/TIS_11.2016, englisch): https://ucpcdn.thyssenkrupp.com/_legacy/UCPthyssenkruppBAMXFrance/assets.files/product_pdf/carbon_flat_steel_/plates_and_slabs_carbon_steel/s235jr_1_0038_11_2016_engl.pdf",
+  "ka-ws-pe": "Arbeitsgemeinschaft Deutsche Kunststoffindustrie / PlasticsEurope, Lehrbuch „Kunststoffe, Werkstoffe unserer Zeit“, 21. Auflage: https://plasticseurope.org/de/wp-content/uploads/sites/3/2022/05/129454_Inhalt_Ansicht.pdf",
+  "ka-ws-pep": "PlasticsEurope Deutschland, Begleitheft zur Kunststoff-Probensammlung (11/2014): https://plasticseurope.org/de/wp-content/uploads/sites/3/2022/05/2014-11-Begleitheft_Probensammlung.pdf",
+  "ka-ws-afv": "Altfahrzeugeverordnung (BGBl. II Nr. 407/2002 idgF), § 8 und Anlage 6, RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002302",
+  "ka-ws-azt": "Deutsche Kommission für Lack und Karosserieinstandsetzung (AZT), Kalkulationshilfe für Kunststoffreparatur: https://www.azt-automotive.com/_Resources/Persistent/d68da667fc4c972822175ca6520da923d2c13262/kalkulationshilfe_kunststoffreparatur.pdf",
+  "ka-ws-ifam": "Fraunhofer IFAM, Glossar Faserverbundkunststoffe (FVK): https://www.weiterbildung.ifam.fraunhofer.de/content/dam/ifam/weiterbildung/de/Dokumente/Startseite/Downloads/Glossar_FVK_Web.pdf",
+  "ka-ws-gulden": "F. Gulden, Dissertation zu Bremsscheiben für elektrifizierte Fahrzeuge, Cuvillier 2021, Leseprobe Kapitel 1–2: https://cuvillier.de/uploads/preview/public_file/12651/20211206_9783736975293_Gulden_Diss2-2_Leseprobe.pdf",
+  "ka-ws-tib": "Fraunhofer LBF, Schlussbericht DeGra (FKZ 03EE2019A), Gusseisen mit Kugelgraphit, Juli 2024, TIB: https://oa.tib.eu/renate/server/api/core/bitstreams/ee9369e3-ac39-4ad8-8e26-2b6b3e362279/content",
+  "ka-ws-behr": "Behr Hella Service, Technikbroschüre „Motorkühlung und Fahrzeugklimatisierung – Land- und Baumaschinen“, Kapitel Kühler: https://www.hella.com/press/assets/media_global/Technikbroschure_fur_Land_und_Baumaschinen_von_Behr_Hella_Service.pdf"
+ },
+ "werte": [
+  {
+   "key": "ka-ws-cGrenze",
+   "t": "Grenze Stahl / Gusseisen (Kohlenstoffgehalt)",
+   "v": 2.06,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "als Stahl (Kohlenstoffgehalt ≤ 2,06 %) oder Gusseisen (Kohlenstoffgehalt > 2,06 %) vorliegt"
+  },
+  {
+   "key": "ka-ws-leichtmetall",
+   "t": "Leichtmetalle: Dichtegrenze",
+   "v": 4.5,
+   "u": "g/cm³",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Sie werden nach ihrer Dichte in Leichtmetalle (Dichte unter 4,5 g/cm3) und deren Legierungen und Schwermetalle (Dichte über 4,5 g/cm3) und deren Legierungen unterschieden."
+  },
+  {
+   "key": "ka-ws-verbund",
+   "t": "Verbundwerkstoff: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Verbindung von mindestens zwei Werkstoffen aus gleichen oder unterschiedlichen Gruppen",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Verbundwerkstoffe sind eine Verbindung von mindestens zwei Werkstoffen aus gleichen oder unterschiedlichen Gruppen."
+  },
+  {
+   "key": "ka-ws-dichteSt",
+   "t": "Dichte Stahl",
+   "v": 7.85,
+   "u": "g/cm³",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-pe",
+   "zitat": "Stahl hat eine Dichte von 7,85 g/cm³"
+  },
+  {
+   "key": "ka-ws-dichteAl",
+   "t": "Dichte Aluminium",
+   "v": 2.7,
+   "u": "g/cm³",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-pe",
+   "zitat": "Aluminium hat eine Dichte von 2,7 g/cm³"
+  },
+  {
+   "key": "ka-ws-dichteKu",
+   "t": "Dichte Kunststoffe (meist)",
+   "v": null,
+   "u": "g/cm³",
+   "text": "meist 0,9 bis 1,4 g/cm³",
+   "s": "belegt",
+   "q": "ka-ws-pe",
+   "zitat": "Kunststoffe haben meist eine Dichte zwischen 0,9 g/cm³ und 1,4 g/cm³"
+  },
+  {
+   "key": "ka-ws-spannung",
+   "t": "Spannung im Zugversuch",
+   "v": null,
+   "u": null,
+   "text": "Zugkraft F bezogen auf den Ausgangsquerschnitt S0 der Probe (σ = F : S0)",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Die Zugspannung σ (Nennspannung) ist allgemein die auf den Ausgangsquerschnitt S0 einer Probe bezogene Zugkraft F."
+  },
+  {
+   "key": "ka-ws-rm",
+   "t": "Zugfestigkeit Rm",
+   "v": null,
+   "u": null,
+   "text": "höchste bis zum Bruch auftretende Spannung",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Die Zugfestigkeit Rm ist die höchste bis zum Bruch auftretende Spannung."
+  },
+  {
+   "key": "ka-ws-rp",
+   "t": "0,2-%-Dehngrenze Rp0,2",
+   "v": 0.2,
+   "u": "% bleibende Dehnung",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Die 0,2%-Dehngrenze Rp0,2 ist die Spannung, bei der eine bleibende Dehnung von 0,2 Prozent erfolgt."
+  },
+  {
+   "key": "ka-ws-auslegung",
+   "t": "Auslegung nach der Streckgrenze",
+   "v": null,
+   "u": null,
+   "text": "Die zulässige Spannung wird aus der Fließ- bzw. Streckgrenze ermittelt",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "Die zulässige Stahlspannung wird deshalb grundsätzlich aus der Fließbzw. Streckgrenze ermittelt",
+   "n": "Im Quelltext fehlt nach „Fließ“ der Trennstrich (Textextraktion)."
+  },
+  {
+   "key": "ka-ws-bruchdehnung",
+   "t": "Bruchdehnung A",
+   "v": null,
+   "u": "%",
+   "text": "bleibende Längenänderung nach dem Bruch bezogen auf die Ausgangsmesslänge L0, in %",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Die Bruchdehnung A ist die bleibende Längenänderung ΔLr, nach dem Bruch der Probe bezogen auf die Ausgangsmesslänge L0."
+  },
+  {
+   "key": "ka-ws-festZaeh",
+   "t": "Festigkeit und Zähigkeit",
+   "v": null,
+   "u": null,
+   "text": "Zugfestigkeit und Streck-/Dehngrenze kennzeichnen die Festigkeit, Dehnung und Einschnürung die Zähigkeit (Verformbarkeit)",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Die Zugfestigkeit und die Dehn- bzw. Streckgrenzen kennzeichnen die Festigkeit des Werkstoffes als Widerstand gegen äußere Formänderung, die Dehnung und die Einschnürung hingegen die Zähigkeit, d. h. die Verformbarkeit des Werkstoffes."
+  },
+  {
+   "key": "ka-ws-emodulWirk",
+   "t": "Elastizitätsmodul: Wirkung",
+   "v": null,
+   "u": null,
+   "text": "Je größer E, desto geringer die elastische Verformung unter Last",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Je größer der Elastizitätsmodul E, desto geringer ist die elastische Verformung des Werkstoffes unter einer Krafteinwirkung."
+  },
+  {
+   "key": "ka-ws-emodulSt",
+   "t": "Elastizitätsmodul Stahl S235 bei 20 °C",
+   "v": 210000,
+   "u": "N/mm²",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-tk235",
+   "zitat": "7.85 210 205 197 190",
+   "n": "Tabellenzeile des Datenblatts: Dichte 7,85 kg/dm³, E-Modul 210 kN/mm² bei 20 °C (205/197/190 bei 100/200/300 °C)."
+  },
+  {
+   "key": "ka-ws-emodulAl",
+   "t": "Elastizitätsmodul Aluminium",
+   "v": 70000,
+   "u": "N/mm²",
+   "text": "rund ein Drittel von Stahl",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "Der Elastizitätsmodul beträgt mit 70000 N/mm2 ungefähr ein Drittel von Stahl."
+  },
+  {
+   "key": "ka-ws-sproede",
+   "t": "Spröde Werkstoffe (z. B. Grauguss)",
+   "v": null,
+   "u": null,
+   "text": "keine bleibende Formänderung bis zur Zerstörung",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Spröde Werkstoffe, wie Glas, Keramik oder Grauguss, zeigen bei einer Krafteinwirkung bis zur Zerstörung keine bleibende Formänderung."
+  },
+  {
+   "key": "ka-ws-s235",
+   "t": "S235JR: typische Kennwerte (Lehrbuchtabelle)",
+   "v": null,
+   "u": null,
+   "text": "Rm 390 MPa, Re 235 MPa, A 26 %",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Unlegierter Baustahl S235JR 390 235 26"
+  },
+  {
+   "key": "ka-ws-s235min",
+   "t": "S235JR: Mindeststreckgrenze bis 16 mm Dicke",
+   "v": 235,
+   "u": "MPa",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-tk235",
+   "zitat": "≤ 16 235"
+  },
+  {
+   "key": "ka-ws-s235nr",
+   "t": "S235JR: Werkstoffnummer",
+   "v": null,
+   "u": null,
+   "text": "1.0038",
+   "s": "belegt",
+   "q": "ka-ws-tk235",
+   "zitat": "S235JR S235JRC S235J2 S235J2C 1.0038"
+  },
+  {
+   "key": "ka-ws-s235fzg",
+   "t": "S235: Anwendung Fahrzeugbau",
+   "v": null,
+   "u": null,
+   "text": "Standardgüte u. a. für den Fahrzeugbau",
+   "s": "belegt",
+   "q": "ka-ws-tk235",
+   "zitat": "vehicle construction"
+  },
+  {
+   "key": "ka-ws-gjs",
+   "t": "EN-GJS-500-7: typische Kennwerte (Lehrbuchtabelle)",
+   "v": null,
+   "u": null,
+   "text": "Rm 500 MPa, Rp0,2 320 MPa, A 7 %",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Gusseisen EN-GJS-500-7 500 320 7"
+  },
+  {
+   "key": "ka-ws-gjl",
+   "t": "EN-GJL-300: typische Kennwerte (Lehrbuchtabelle)",
+   "v": null,
+   "u": null,
+   "text": "Rm 350 MPa, Streckgrenze nicht angegeben, A 0 %",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Gusseisen EN-GJL-300 350 Wird nicht angegeben 0"
+  },
+  {
+   "key": "ka-ws-gjlgjs",
+   "t": "GJL und GJS: Bedeutung",
+   "v": null,
+   "u": null,
+   "text": "GJL = Gusseisen mit Lamellengraphit, GJS = Gusseisen mit Kugelgraphit",
+   "s": "belegt",
+   "q": "ka-ws-tib",
+   "zitat": "GJL Gusseisen mit Lamellengraphit GJS Gusseisen mit Kugelgraphit"
+  },
+  {
+   "key": "ka-ws-bremsGJL",
+   "t": "Bremsscheibe Pkw: Standardwerkstoff",
+   "v": null,
+   "u": null,
+   "text": "Gusseisen mit Lamellengraphit (Grauguss)",
+   "s": "belegt",
+   "q": "ka-ws-gulden",
+   "zitat": "Beim heutigen Standardwerkstoff für Bremsscheiben in Personenkraftwagen handelt es sich um Gusseisen mit Lamellengraphit."
+  },
+  {
+   "key": "ka-ws-bremsGrund",
+   "t": "Grauguss für Bremsscheiben: Gründe",
+   "v": null,
+   "u": null,
+   "text": "Verschleißbeständigkeit, Dämpfung, ausreichende Wärmeleitfähigkeit, niedrige Kosten",
+   "s": "belegt",
+   "q": "ka-ws-gulden",
+   "zitat": "die Verschleißbeständigkeit und Dämpfungseigenschaften sowie die ausreichende Wärmeleitfähigkeit bei einem gleichzeitig niedrigen Kostenniveau machen Grauguss zum Werkstoff der Wahl"
+  },
+  {
+   "key": "ka-ws-bremsKorr",
+   "t": "Grauguss: geringe Korrosionsbeständigkeit",
+   "v": null,
+   "u": null,
+   "text": "geringe Korrosionsbeständigkeit; bei seltenem Einsatz der Radbremse mehr Korrosion an Reibflächen und Kühlkanälen",
+   "s": "belegt",
+   "q": "ka-ws-gulden",
+   "zitat": "Die geringe Korrosionsbeständigkeit in Kombination mit dem reduzierten Einsatz der Radbremse führt zu einer Zunahme von Korrosionsangriffen auf den Reibflächen und in den Kühlkanälen belüfteter Bremsscheiben."
+  },
+  {
+   "key": "ka-ws-42crmo4",
+   "t": "42CrMo4: Vergütungsstahl, Festigkeit und Anwendung",
+   "v": null,
+   "u": "N/mm²",
+   "text": "Festigkeit 900–1200 N/mm²; Achsschenkel, Pleuelstangen, Zahnräder",
+   "s": "belegt",
+   "q": "ka-ws-saar42",
+   "zitat": "CrMo-legierter Vergütungsstahl mit einer Festigkeit von 900-1200 N/mm². Für Teile im Automobil- und Flugzeugbau, die hohe Zähigkeit erfordern wie z.B. Achsschenkel, Pleuelstangen, Zahnräder, Ritzel, Bandagen."
+  },
+  {
+   "key": "ka-ws-16mncr5",
+   "t": "16MnCr5: Einsatzstahl, Kernfestigkeit und Anwendung",
+   "v": null,
+   "u": "N/mm²",
+   "text": "Kernfestigkeit 800–1100 N/mm²; Kolbenbolzen, Nockenwellen",
+   "s": "belegt",
+   "q": "ka-ws-saar16",
+   "zitat": "MnCr-legierter Einsatzstahl für Teile, die eine Kernfestigkeit von 800 - 1100 N/mm² haben sollen und die vorwiegend auf Verschleiß beansprucht sind, wie z.B. Kolbenbolzen, Nockenwellen, Hebel und andere Fahrzeug- und Maschinenteile."
+  },
+  {
+   "key": "ka-ws-16mncr5Ana",
+   "t": "16MnCr5: Richtanalyse",
+   "v": null,
+   "u": "%",
+   "text": "0,16 % C, 0,25 % Si, 1,15 % Mn, 0,95 % Cr",
+   "s": "belegt",
+   "q": "ka-ws-saar16",
+   "zitat": "16MnCr5 0,16 0,25 1,15 0,95"
+  },
+  {
+   "key": "ka-ws-einsatzZiel",
+   "t": "Einsatzstahl: Ziel",
+   "v": null,
+   "u": null,
+   "text": "harte, verschleißfeste Oberfläche bei hoher Kernzähigkeit",
+   "s": "belegt",
+   "q": "ka-ws-tk16",
+   "zitat": "ermöglichen die Kombination harter verschleißfester Oberflächen mit hohen Kernzähigkeiten"
+  },
+  {
+   "key": "ka-ws-phsAnw",
+   "t": "Pressgehärteter Stahl: typische Bauteile",
+   "v": null,
+   "u": null,
+   "text": "Dachrahmen, Schweller, Stoßfänger, Querträger, A- und B-Säule, Längsträger",
+   "s": "belegt",
+   "q": "ka-ws-voest",
+   "zitat": "Typische Anwendungen: » Dachrahmen » Schweller » Stoßfänger » Querträger » A- und B-Säule » Längsträger » Scharnierverstärkungen"
+  },
+  {
+   "key": "ka-ws-phsLief",
+   "t": "phs-ultraform 1500 im Lieferzustand",
+   "v": null,
+   "u": "MPa",
+   "text": "Rp0,2 350–480 MPa, Rm 500–700 MPa, A80 mind. 18 %",
+   "s": "belegt",
+   "q": "ka-ws-voest",
+   "zitat": "phs-ultraform 1500 350 – 480 500 – 700 18",
+   "n": "Datenblattwerte eines Herstellers, nur Beispiel für dieses Produkt."
+  },
+  {
+   "key": "ka-ws-phsHart",
+   "t": "phs-ultraform 1500 nach Warmumformung und Härtung",
+   "v": null,
+   "u": "MPa",
+   "text": "typisch Rp0,2 1050 MPa, Rm 1500 MPa, A50 6 %",
+   "s": "belegt",
+   "q": "ka-ws-voest",
+   "zitat": "phs-ultraform 1500 1050 1500 6 75",
+   "n": "Typische Werte laut Datenblatt (nicht garantiert), nur Beispiel für dieses Produkt."
+  },
+  {
+   "key": "ka-ws-phsProz",
+   "t": "Presshärten im indirekten Prozess (Beispiel voestalpine)",
+   "v": null,
+   "u": null,
+   "text": "Platine kalt auf Endgeometrie umformen, dann Formhärtung im warmen Zustand",
+   "s": "belegt",
+   "q": "ka-ws-voest",
+   "zitat": "Im indirekten Verfahren werden zuerst Platinen aus phs-ultraform® – auch lasergeschweißte Platinen mit unterschiedlichen Stahlgüten und Dickenkombinationen – durch Formbeschnitt und klassische Kaltumformprozesse auf die Endgeometrie gefertigt. Im Anschluss erfolgt die Formhärtung im warmen Zustand."
+  },
+  {
+   "key": "ka-ws-phsOfen",
+   "t": "Presshärten: Ofenraumtemperatur (Beispiel)",
+   "v": 910,
+   "u": "°C",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-voest",
+   "zitat": "Ofenraumtemperatur von 910 °C",
+   "n": "Prüfbedingung des Datenblatts, nur Beispiel."
+  },
+  {
+   "key": "ka-ws-phsKuehl",
+   "t": "Presshärten: Kühlrate im Werkzeug (Beispiel)",
+   "v": 40,
+   "u": "K/s (mehr als)",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-voest",
+   "zitat": "Kühlrate > 40 K/s bis ca. 200 °C, bei Abkühlung zwischen wassergekühlten Platten",
+   "n": "Prüfbedingung des Datenblatts, nur Beispiel."
+  },
+  {
+   "key": "ka-ws-6082",
+   "t": "EN AW-6082: Bezeichnung",
+   "v": null,
+   "u": null,
+   "text": "EN AW-6082 [AlSi1MgMn]",
+   "s": "belegt",
+   "q": "ka-ws-hydro",
+   "zitat": "Legierung EN AW-6082 [AlSi1MgMn]"
+  },
+  {
+   "key": "ka-ws-6082Anw",
+   "t": "EN AW-6082: Anwendungen",
+   "v": null,
+   "u": null,
+   "text": "tragende Strukturelemente, Stoßfänger, Fahrzeugbau",
+   "s": "belegt",
+   "q": "ka-ws-hydro",
+   "zitat": "Typische Anwendungen • Tragende Strukturelemente • Stoßfänger Gerüstbau • • Fahrzeugbau"
+  },
+  {
+   "key": "ka-ws-6082T4",
+   "t": "EN AW-6082 T4: Mindestwerte",
+   "v": null,
+   "u": "MPa",
+   "text": "Rp0,2 110 MPa, Rm 205 MPa, A 14 %",
+   "s": "belegt",
+   "q": "ka-ws-hydro",
+   "zitat": "T4a t≤25 110 205 14",
+   "n": "Mindestwerte nach EN 755-2:2016 für stranggepresste Profile, Datenblatt Hydro."
+  },
+  {
+   "key": "ka-ws-6082T6",
+   "t": "EN AW-6082 T6 (Wanddicke bis 5 mm): Mindestwerte",
+   "v": null,
+   "u": "MPa",
+   "text": "Rp0,2 250 MPa, Rm 290 MPa, A 8 %",
+   "s": "belegt",
+   "q": "ka-ws-hydro",
+   "zitat": "t≤5 250 290 8 6 95 100",
+   "n": "Mindestwerte nach EN 755-2:2016 (Zeile T6, t ≤ 5 mm); Quelle: Eigenschaften gemäß EN 755-2:2016 für stranggepresste Profile, Mindestwerte."
+  },
+  {
+   "key": "ka-ws-T4",
+   "t": "Zustand T4",
+   "v": null,
+   "u": null,
+   "text": "lösungsgeglüht und kaltausgelagert",
+   "s": "belegt",
+   "q": "ka-ws-hydro",
+   "zitat": "T4 Lösungsgeglüht und kaltausgelagert auf einen weitgehend stabilen Zustand"
+  },
+  {
+   "key": "ka-ws-T6",
+   "t": "Zustand T6",
+   "v": null,
+   "u": null,
+   "text": "lösungsgeglüht und warmausgelagert",
+   "s": "belegt",
+   "q": "ka-ws-hydro",
+   "zitat": "T6 Lösungsgeglüht und warmausgelagert"
+  },
+  {
+   "key": "ka-ws-alphaAl",
+   "t": "Wärmeausdehnungskoeffizient EN AW-6082",
+   "v": 23.1,
+   "u": "10⁻⁶/K",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-hydro",
+   "zitat": "[10-6K-1] 897 23,1",
+   "n": "Tabellenzeile: spezifische Wärmekapazität 897 J/(kg·K), Ausdehnungskoeffizient 23,1 · 10⁻⁶/K."
+  },
+  {
+   "key": "ka-ws-schmelzAl",
+   "t": "EN AW-6082: Schmelzbereich",
+   "v": null,
+   "u": "°C",
+   "text": "575 bis 650 °C",
+   "s": "belegt",
+   "q": "ka-ws-hydro",
+   "zitat": "26 575 - 650",
+   "n": "Tabellenzeile: E-Modul 70 GPa, Schubmodul 26 GPa, Schmelzbereich 575–650 °C."
+  },
+  {
+   "key": "ka-ws-alphaSt",
+   "t": "Wärmeausdehnungskoeffizient S235 (20–100 °C)",
+   "v": 11.1,
+   "u": "10⁻⁶/K",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-ws-tk235",
+   "zitat": "Mean linear thermal expansion coefficient [10-6 K-1] between 20 °C and 100 °C 200 °C 300 °C 11.1 12.1 12.9"
+  },
+  {
+   "key": "ka-ws-wez",
+   "t": "Aluminium: Festigkeit in der Wärmeeinflusszone",
+   "v": null,
+   "u": null,
+   "text": "sinkt beim Schweißen stark ab",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "Bei Aluminiumlegierungen sinkt die Festigkeit in der WEZ stark ab."
+  },
+  {
+   "key": "ka-ws-aushaert",
+   "t": "Aushärtbare Al-Legierung nach dem Schweißen",
+   "v": null,
+   "u": null,
+   "text": "ursprüngliche Festigkeit nur durch Wärmebehandlung und Auslagerung wieder erreichbar",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "Bei einer aushärtbaren Legierung kann nach dem Schweißen die ursprüngliche Festigkeit des Grundmaterials durch Wärmebehandlung und Auslagerung wieder erreicht werden."
+  },
+  {
+   "key": "ka-ws-kaltverf",
+   "t": "Nicht aushärtbare Al-Legierung nach dem Schweißen",
+   "v": null,
+   "u": null,
+   "text": "Festigkeitssteigerung aus Kaltverformung geht verloren",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "Die durch Kaltverformung erreichte Festigkeitssteigerung von nicht aushärtbaren Legierungen geht durch das Schweißen wieder verloren."
+  },
+  {
+   "key": "ka-ws-oxid",
+   "t": "Aluminiumoxidhaut: Schmelzbeginn",
+   "v": 2000,
+   "u": "°C",
+   "text": "Gasschweißen und Metalllichtbogenschweißen reichen nicht aus",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "Die Oxidhaut verflüssigt erst ab 2000 °C. Gasschweißen oder Metalllichtbogenschweißen reichen dazu nicht aus."
+  },
+  {
+   "key": "ka-ws-schutzgas",
+   "t": "Aluminium: Schweißen unter Schutzgas",
+   "v": null,
+   "u": null,
+   "text": "MIG- oder WIG-Verfahren unter Schutzgas",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "Daher werden Al-Werkstoffe in einer Schutzgasatmosphäre geschweißt"
+  },
+  {
+   "key": "ka-ws-alWarm",
+   "t": "Aluminium: Festigkeit bei höherer Temperatur",
+   "v": null,
+   "u": null,
+   "text": "sinkt früher und stärker als bei Stahl",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "Bei höherer Temperatur sinkt die Festigkeit bei Al-Werkstoffen früher und stärker als bei Stahl."
+  },
+  {
+   "key": "ka-ws-kontakt",
+   "t": "Kontaktkorrosion: Wirkprinzip",
+   "v": null,
+   "u": null,
+   "text": "das unedlere Metall geht im Elektrolyten in Lösung",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "Bei der Kontaktkorrosion gehen vom unedleren Metall Ionen im Elektrolyten (meist Wasser) in Lösung und lassen so ein Lokalelement entstehen."
+  },
+  {
+   "key": "ka-ws-haerte",
+   "t": "Härte: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Widerstand gegen das Eindringen eines härteren Prüfkörpers",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Die Härte ist der Widerstand, den ein Körper dem Eindringen eines härteren Prüfkörpers entgegensetzt."
+  },
+  {
+   "key": "ka-ws-brinell",
+   "t": "Brinell: Prüfkörper",
+   "v": null,
+   "u": null,
+   "text": "Hartmetallkugel",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Zur Ermittlung der Brinellhärte wird eine Hartmetallkugel als Prüfkörper verwendet."
+  },
+  {
+   "key": "ka-ws-vickers",
+   "t": "Vickers: Prüfkörper",
+   "v": 136,
+   "u": "° (Flächenwinkel)",
+   "text": "Diamantpyramide mit quadratischer Grundfläche",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "als Prüfkörper wird jedoch eine Diamantpyramide mit quadratischer Grundfläche und einem Flächenwinkel von 136° verwendet"
+  },
+  {
+   "key": "ka-ws-rockwell",
+   "t": "Rockwell: Prüfkörper",
+   "v": 120,
+   "u": "° (Spitzenwinkel)",
+   "text": "Diamantkegel",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Bei der Härteprüfung nach Rockwell wird ein Diamantkegel mit einem Spitzenwinkel von 120° als Prüfkörper verwendet."
+  },
+  {
+   "key": "ka-ws-rockwellMess",
+   "t": "Rockwell: Messgröße",
+   "v": null,
+   "u": null,
+   "text": "bleibende Eindringtiefe statt Eindruckgröße",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "nicht die Größe des Eindrucks, sondern die bleibende Eindringtiefe gemessen"
+  },
+  {
+   "key": "ka-ws-haerteNutzen",
+   "t": "Härteprüfung: Nutzen",
+   "v": null,
+   "u": null,
+   "text": "schnelle Abschätzung der Festigkeit mit kleinem Aufwand",
+   "s": "belegt",
+   "q": "ka-ws-europa",
+   "zitat": "Sie erlaubt mit relativ kleinem Aufwand eine schnelle Abschätzung der Festigkeit eines Werkstoffes"
+  },
+  {
+   "key": "ka-ws-umrechnen",
+   "t": "Härtewerte verschiedener Verfahren",
+   "v": null,
+   "u": null,
+   "text": "nicht direkt ineinander umrechenbar; vergleichbar nur bei derselben Methode",
+   "s": "belegt",
+   "q": "ka-ws-bochum",
+   "zitat": "Ein direktes Umrechnen ist jedoch in keinem Fall zulässig. Direkt vergleichbar sind Härteangaben nur, wenn sie mit derselben Methode ermittelt wurden."
+  },
+  {
+   "key": "ka-ws-ablauf",
+   "t": "Wärmebehandlung: Grundablauf",
+   "v": null,
+   "u": null,
+   "text": "Erwärmen, Halten, Abkühlen",
+   "s": "belegt",
+   "q": "ka-ws-mb450",
+   "zitat": "1. Erwärmen auf die erforderliche Behandlungstemperatur, 2. Halten auf der Behandlungstemperatur, 3. Abkühlen von Behandlungs- auf Raumtemperatur."
+  },
+  {
+   "key": "ka-ws-haerten",
+   "t": "Härten: Ziel",
+   "v": null,
+   "u": null,
+   "text": "martensitischer Werkstoffzustand mit höherer Härte",
+   "s": "belegt",
+   "q": "ka-ws-mb450",
+   "zitat": "Ziel des Härtens ist es, möglichst einen martensitischen Werkstoffzustand herzustellen, der durch eine höhere Härte gekennzeichnet ist."
+  },
+  {
+   "key": "ka-ws-abschrecken",
+   "t": "Härten: Abschrecken",
+   "v": null,
+   "u": null,
+   "text": "nach dem Austenitisieren in Öl oder Wasser abschrecken",
+   "s": "belegt",
+   "q": "ka-ws-mb450",
+   "zitat": "nach dem Austenitisieren in Öl bzw. in Wasser abgeschreckt wurden"
+  },
+  {
+   "key": "ka-ws-cHaerte",
+   "t": "Höchste Härte abhängig vom Kohlenstoffgehalt",
+   "v": null,
+   "u": "HRC",
+   "text": "rund 0,15 % C: höchstens 42 HRC; 0,6 % C: höchstens 65 HRC; mehr C steigert nicht weiter",
+   "s": "belegt",
+   "q": "ka-ws-mb450",
+   "zitat": "bei einem Kohlenstoffgehalt von rd. 0,15 Masse-% bei einem vollständig martensitischen Gefüge (99,9 % Martensit) höchstens 42 HRC, bei 0,6 Masse-% C höchstens 65 HRC erreichbar sind. Höhere Kohlenstoffgehalte führen zu keiner weiteren Steigerung."
+  },
+  {
+   "key": "ka-ws-zuWeich",
+   "t": "Zu niedrige Härte nach dem Härten: Ursachen",
+   "v": null,
+   "u": null,
+   "text": "unvollständiges Austenitisieren (zu niedrige Temperatur, zu kurze Haltedauer) oder unzureichende Abschreckwirkung",
+   "s": "belegt",
+   "q": "ka-ws-mb450",
+   "zitat": "Zu niedrige Härte kann verschiedene Ursachen haben: Unvollständiges Austenitisieren durch zu niedrige Temperatur, zu kurze Haltedauer oder unzureichende Abschreckwirkung führt zu Gefügen mit einem zu geringen Martensitanteil."
+  },
+  {
+   "key": "ka-ws-anlassen",
+   "t": "Anlassen: Zweck",
+   "v": null,
+   "u": null,
+   "text": "Formänderungsvermögen erhöhen, Rissrisiko vermindern",
+   "s": "belegt",
+   "q": "ka-ws-mb450",
+   "zitat": "Das Anlassen dient dazu, das Formänderungsvermögen gehärteter Bauteile und Werkzeuge zu erhöhen und das Rissrisiko zu vermindern."
+  },
+  {
+   "key": "ka-ws-anlassHaerte",
+   "t": "Anlassen: Härteverlauf",
+   "v": null,
+   "u": null,
+   "text": "mit zunehmender Anlasstemperatur fällt die Härte",
+   "s": "belegt",
+   "q": "ka-ws-mb450",
+   "zitat": "dass mit zunehmender Anlasstemperatur die Härte stetig abfällt"
+  },
+  {
+   "key": "ka-ws-vergueten",
+   "t": "Vergüten: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Härten und Anlassen bei höheren Temperaturen für ein beanspruchungsgerechtes Verhältnis von Festigkeit und Formänderungsvermögen",
+   "s": "belegt",
+   "q": "ka-ws-mb450",
+   "zitat": "Insbesondere dient ein Anlassen bei höheren Temperaturen dazu, ein beanspruchungsgerechtes Verhältnis zwischen Festigkeit und Formänderungsvermögen einzustellen. Im letztgenannten Fall wird für die Kombination der beiden Verfahren Härten und Anlassen der Begriff „Vergüten“ benutzt."
+  },
+  {
+   "key": "ka-ws-einsatz",
+   "t": "Einsatzhärten: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Härten aufgekohlter Teile",
+   "s": "belegt",
+   "q": "ka-ws-mb450",
+   "zitat": "Härten aufgekohlter Teile = Einsatzhärten"
+  },
+  {
+   "key": "ka-ws-kennS",
+   "t": "Stahlkurzname: Kennbuchstabe S",
+   "v": null,
+   "u": "N/mm²",
+   "text": "S = Stahl für den allgemeinen Stahlbau, Zahl = Mindeststreckgrenze in N/mm²",
+   "s": "belegt",
+   "q": "ka-ws-unibw",
+   "zitat": "S Stähle für den allgemeinen Stahlbau Physikalische Eigenschaft Mindeststreckgrenze [N/mm2]"
+  },
+  {
+   "key": "ka-ws-faktor",
+   "t": "Stahlkurzname nach chemischer Zusammensetzung: Faktoren",
+   "v": null,
+   "u": null,
+   "text": "Faktor 4: Cr, Co, Mn, Ni, Si, W; Faktor 10: Al, Be, Cu, Mo, Nb, Pb, Ta, Ti, V, Zr",
+   "s": "belegt",
+   "q": "ka-ws-ht",
+   "zitat": "Cr, Co, Mn, Ni, Si, W 4 Al, Be, Cu, Mo, Nb, Pb, Ta, Ti, V, Zr 10"
+  },
+  {
+   "key": "ka-ws-c100",
+   "t": "Stahlkurzname: Kohlenstoffkennzahl (Beispiel 13MnNi6-3)",
+   "v": 100,
+   "u": "(Kennzahl = 100 × %C)",
+   "text": "13 = 0,13 % C; 6 = 1,5 % Mangan; 3 = 0,75 % Nickel",
+   "s": "belegt",
+   "q": "ka-ws-ht",
+   "zitat": "Beispiel 13MnNi6-3: 13 ¼ 0,13 % C, Mn ¼ Mangan, Ni ¼ Nickel; 6 ¼ 1, 5 % Mangan, 3 ¼ 0,75 % Nickel",
+   "n": "In der Textextraktion der PDF steht „¼“ an Stelle des Gleichheitszeichens."
+  },
+  {
+   "key": "ka-ws-stahlguss",
+   "t": "Stahlkurzname: Vorsatz G",
+   "v": null,
+   "u": null,
+   "text": "G = Stahlguss",
+   "s": "belegt",
+   "q": "ka-ws-ht",
+   "zitat": "G ¼ Stahlguss",
+   "n": "„¼“ steht in der Textextraktion für das Gleichheitszeichen."
+  },
+  {
+   "key": "ka-ws-thermo",
+   "t": "Thermoplaste",
+   "v": null,
+   "u": null,
+   "text": "werden beim Erwärmen umkehrbar plastisch und behalten nach dem Erkalten ihre Form",
+   "s": "belegt",
+   "q": "ka-ws-pe",
+   "zitat": "Thermoplaste (thermos = warm; plasso = binden) gehen beim Erwärmen reversibel (umkehrbar) in einen plastischen, also verformbaren Zustand über und behalten nach Erkalten ihre Form bei."
+  },
+  {
+   "key": "ka-ws-duro",
+   "t": "Duroplaste (Duromere)",
+   "v": null,
+   "u": null,
+   "text": "nach der Formgebung auch unter Wärme nicht mehr plastisch verformbar",
+   "s": "belegt",
+   "q": "ka-ws-pe",
+   "zitat": "Duromere (durus = hart) sind nach ihrer Formgebung auch unter Wärmeeinwirkungen nicht mehr plastisch verformbar."
+  },
+  {
+   "key": "ka-ws-duroVernetzt",
+   "t": "Duroplaste: Aufbau",
+   "v": null,
+   "u": null,
+   "text": "engmaschig vernetzte Polymerketten",
+   "s": "belegt",
+   "q": "ka-ws-ifam",
+   "zitat": "Kunststoffgruppe mit engmaschig vernetzten Polymerketten."
+  },
+  {
+   "key": "ka-ws-elasto",
+   "t": "Elastomere",
+   "v": null,
+   "u": null,
+   "text": "hohe Dehnfähigkeit und Rückstellung",
+   "s": "belegt",
+   "q": "ka-ws-pe",
+   "zitat": "Elastomere (elastisch = rückstellend; meros = Teil) zeichnen sich durch hohe Dehnfähigkeit und Rückstellung in einem breiten Temperaturbereich aus."
+  },
+  {
+   "key": "ka-ws-zersetz",
+   "t": "Verhalten beim Erwärmen",
+   "v": null,
+   "u": null,
+   "text": "Thermoplaste erweichen, Duroplaste zersetzen sich direkt",
+   "s": "belegt",
+   "q": "ka-ws-pep",
+   "zitat": "Thermoplaste erweichen bei zunehmender Temperatur, Duroplaste gehen vom festen Zustand direkt in Zersetzung über."
+  },
+  {
+   "key": "ka-ws-ksSchweiss",
+   "t": "Kunststoffschweißen",
+   "v": null,
+   "u": null,
+   "text": "erfolgt im thermoplastischen Zustandsbereich",
+   "s": "belegt",
+   "q": "ka-ws-pep",
+   "zitat": "Auch das Schweißen erfolgt im thermoplastischen Zustandsbereich."
+  },
+  {
+   "key": "ka-ws-up",
+   "t": "UP: Kurzzeichen",
+   "v": null,
+   "u": null,
+   "text": "UP = (ungesättigtes) Polyesterharz, ein Duroplast",
+   "s": "belegt",
+   "q": "ka-ws-pep",
+   "zitat": "Polyesterharz (UP)"
+  },
+  {
+   "key": "ka-ws-upKleb",
+   "t": "UP-Harz: Bearbeitung",
+   "v": null,
+   "u": null,
+   "text": "nicht lösbar, nicht verschweißbar, klebbar",
+   "s": "belegt",
+   "q": "ka-ws-pep",
+   "zitat": "Nicht lösbar, nicht verschweißbar, klebbar"
+  },
+  {
+   "key": "ka-ws-afv8",
+   "t": "Kennzeichnungsnormen: Pflicht",
+   "v": null,
+   "u": null,
+   "text": "§ 8 Abs. 1 Altfahrzeugeverordnung: Hersteller oder Importeure verwenden die Kennzeichnungsnormen der Anlage 6, um Wiederverwendung und Verwertung zu erleichtern",
+   "s": "belegt",
+   "q": "ka-ws-afv",
+   "zitat": "Hersteller oder Importeure haben, in Absprache mit der Werkstoff- und Zulieferindustrie, insbesondere die Kennzeichnungsnormen gemäß Anlage 6 für Bauteile und Werkstoffe zu verwenden, vor allem um die Identifizierung derjenigen Bauteile und Werkstoffe zu erleichtern, die wiederverwendet oder verwertet werden können."
+  },
+  {
+   "key": "ka-ws-afv100",
+   "t": "Kennzeichnung: Gewichtsgrenze",
+   "v": 100,
+   "u": "g (über)",
+   "text": "Normen nach Anlage 6 gelten für Werkstoffe und Bauteile über 100 Gramm",
+   "s": "belegt",
+   "q": "ka-ws-afv",
+   "zitat": "Für die Kennzeichnung und Identifizierung von Werkstoffen und Bauteilen mit einem Gewicht über 100 Gramm gelten folgende Normen:"
+  },
+  {
+   "key": "ka-ws-afvIso",
+   "t": "Kennzeichnung: Norm für Kunststoff-Formteile",
+   "v": null,
+   "u": null,
+   "text": "ÖNORM EN ISO 11469 (sortenspezifische Kennzeichnung), dazu ISO 1043-1 für Kurzzeichen",
+   "s": "belegt",
+   "q": "ka-ws-afv",
+   "zitat": "ÖNORM EN ISO 11469 „Kunststoffe – Sortenspezifische Identifizierung und Kennzeichnung von Kunststoff-Formteilen (ISO 11469:2000)“"
+  },
+  {
+   "key": "ka-ws-aztFrei",
+   "t": "Kunststoffreparatur: Freigabe",
+   "v": null,
+   "u": null,
+   "text": "Nahezu alle Hersteller geben die Reparatur außen verbauter Kunststoffteile frei",
+   "s": "belegt",
+   "q": "ka-ws-azt",
+   "zitat": "Nahezu alle Fahrzeughersteller/-importeure geben die Reparatur von außen am Fahrzeug verbauten Kunststoffteilen frei."
+  },
+  {
+   "key": "ka-ws-aztVerf",
+   "t": "Kunststoffreparatur: Verfahren",
+   "v": null,
+   "u": null,
+   "text": "2K-Polyurethan oder 2K-Epoxidharz, thermisch mit Lötkolben oder Heißluft",
+   "s": "belegt",
+   "q": "ka-ws-azt",
+   "zitat": "Dies können sowohl Reparaturverfahren basierend auf 2K Polyurethan bzw. 2K Epoxydharz als auch thermische Verfahren mit speziell abgestimmten Lötkolben oder Heißluftföhns sein."
+  },
+  {
+   "key": "ka-ws-aztAbmont",
+   "t": "Schwere Beschädigung: abmontieren",
+   "v": null,
+   "u": null,
+   "text": "Teil abmontieren, um den Schaden (auch an Deformationselementen) festzustellen",
+   "s": "belegt",
+   "q": "ka-ws-azt",
+   "zitat": "In diesen Fällen ist es nötig, das Teil abzumontieren um eine Feststellung des Schadens zu ermöglichen."
+  },
+  {
+   "key": "ka-ws-aztDeform",
+   "t": "Deformationselemente stark beschädigt",
+   "v": null,
+   "u": null,
+   "text": "von einer Reparatur ist abzuraten",
+   "s": "belegt",
+   "q": "ka-ws-azt",
+   "zitat": "Bei starker Verformung bzw. Beschädigung von Deformationselementen ist von einer Reparatur abzuraten"
+  },
+  {
+   "key": "ka-ws-fvk",
+   "t": "Faserverstärkte Kunststoffe",
+   "v": null,
+   "u": null,
+   "text": "Fasern in einer umgebenden Kunststoffmatrix",
+   "s": "belegt",
+   "q": "ka-ws-ifam",
+   "zitat": "Faserverstärkte Kunststoffe bestehen aus Fasern und einer umgebenden Kunststoffmatrix."
+  },
+  {
+   "key": "ka-ws-cfk",
+   "t": "CFK",
+   "v": null,
+   "u": null,
+   "text": "Kunststoff mit Kohlenstofffasern",
+   "s": "belegt",
+   "q": "ka-ws-ifam",
+   "zitat": "Ist ein Faserverstärkter Kunststoff aus einem Kunststoff und Kohlenstofffasern."
+  },
+  {
+   "key": "ka-ws-gfk",
+   "t": "GFK",
+   "v": null,
+   "u": null,
+   "text": "Kunststoff mit Glasfasern",
+   "s": "belegt",
+   "q": "ka-ws-ifam",
+   "zitat": "Ist ein Faserverstärkter Kunststoff aus einem Kunststoff und Glasfasern."
+  },
+  {
+   "key": "ka-ws-delam",
+   "t": "Delamination",
+   "v": null,
+   "u": null,
+   "text": "Trennung zweier Schichten in einem geschichteten Faser-Kunststoff-Verbund",
+   "s": "belegt",
+   "q": "ka-ws-ifam",
+   "zitat": "Als Delamination bezeichnet man die Trennung zweier Schichten in einem geschichteten Faser-Kunststoff-Verbund."
+  },
+  {
+   "key": "ka-ws-cfkKorr",
+   "t": "CFK-Metall-Verbund: Kontaktkorrosion",
+   "v": null,
+   "u": null,
+   "text": "Kontaktkorrosion zersetzt das Metall",
+   "s": "belegt",
+   "q": "ka-ws-ifam",
+   "zitat": "Ein Beispiel hierfür ist Kontaktkorrosion im Verbund von CFK-Metallbauweisen welche zur Zersetzung des Metalls führt."
+  },
+  {
+   "key": "ka-ws-kuehlerAl",
+   "t": "Kühlmittelkühler: Bauart",
+   "v": null,
+   "u": null,
+   "text": "Ganz-Aluminium-Kühler im Trend",
+   "s": "belegt",
+   "q": "ka-ws-behr",
+   "zitat": "Aktuell im Trend liegen Ganz-Aluminium-Kühler"
+  },
+  {
+   "key": "ka-ws-kuehlerRep",
+   "t": "Kühlmittelkühler: Reparatur und Dichtmittel",
+   "v": null,
+   "u": null,
+   "text": "Reparatur nicht üblich (Aluminiumschweißen schwer, Verstopfungsgefahr); Dichtmittel darf nicht verwendet werden",
+   "s": "belegt",
+   "q": "ka-ws-behr",
+   "zitat": "Reparaturen sind nicht üblich bei modernen Kühlmittelkühlern, da Aluminiumschweißen hierbei recht schwer ist und bei den kleinen Kanälen möglicherweise zu Verstopfungen führen würde. Dichtmittel darf nicht verwendet werden, weil es zu Verstopfung führen und die Leistung reduzieren kann."
+  }
+ ],
+ "themen": [
+  {
+   "id": "ka-werkstoffe",
+   "titel": "Werkstoffe im Fahrzeugbau: Stahl, Aluminium, Guss und Kunststoff",
+   "gebiet": "Karosserie und Umbau",
+   "bereich": "karosserie",
+   "quellen": [
+    "ka-ws-europa",
+    "ka-ws-unibw",
+    "ka-ws-mb450",
+    "ka-ws-bochum",
+    "ka-ws-voest",
+    "ka-ws-hydro",
+    "ka-ws-ht",
+    "ka-ws-saar42",
+    "ka-ws-saar16",
+    "ka-ws-tk16",
+    "ka-ws-tk235",
+    "ka-ws-pe",
+    "ka-ws-pep",
+    "ka-ws-afv",
+    "ka-ws-azt",
+    "ka-ws-ifam",
+    "ka-ws-gulden",
+    "ka-ws-tib",
+    "ka-ws-behr"
+   ],
+   "funktion": "<p>Wer ein Fahrzeug instand setzt, muss zuerst wissen, <b>woraus</b> ein Bauteil besteht: Der Werkstoff entscheidet, ob man richten, schweißen, kleben oder nur ersetzen darf. Anlage 2 der Meisterprüfungsordnung verlangt deshalb Kenntnisse über Werkstoffe (Metalle, Kunststoffe), ihre Eigenschaften, Verwendungs- und Bearbeitungsmöglichkeiten.</p><h3>Werkstoffgruppen</h3><ul><li><b>Eisenwerkstoffe:</b> Legierungen aus Eisen und Kohlenstoff (C). Bis 2,06 % C spricht man von <b>Stahl</b>, darüber von <b>Gusseisen</b>.</li><li><b>Nichteisenmetalle:</b> <b>Leichtmetalle</b> haben eine Dichte unter 4,5 g/cm³, etwa Aluminium mit 2,7 g/cm³ (Stahl: 7,85 g/cm³).</li><li><b>Kunststoffe:</b> Dichte meist 0,9 bis 1,4 g/cm³; Thermoplaste, Duroplaste und Elastomere (siehe Aufbau).</li><li><b>Verbundwerkstoffe:</b> mindestens zwei Werkstoffe vereint, etwa <b>faserverstärkte Kunststoffe</b> (Fasern in einer Kunststoffmatrix): GFK mit Glasfasern, CFK mit Kohlenstofffasern.</li></ul><h3>Kennwerte aus dem Zugversuch</h3><p>Eine genormte Probe wird bis zum Bruch gezogen. Die <b>Spannung</b> σ ist die Zugkraft F bezogen auf den Ausgangsquerschnitt S0: σ = F : S0, in N/mm² (= MPa).</p><table class='tab'><thead><tr><th>Kennwert</th><th>Bedeutung</th></tr></thead><tbody><tr><td>Zugfestigkeit Rm</td><td>höchste bis zum Bruch auftretende Spannung</td></tr><tr><td>Streckgrenze Re bzw. 0,2-%-Dehngrenze Rp0,2</td><td>Spannung, ab der eine bleibende Verformung entsteht; Rp0,2 gilt für Werkstoffe ohne ausgeprägte Streckgrenze. Nach ihr wird die zulässige Spannung eines Bauteils festgelegt.</td></tr><tr><td>Bruchdehnung A</td><td>bleibende Längenänderung nach dem Bruch bezogen auf die Ausgangsmesslänge L0, in %</td></tr><tr><td>Elastizitätsmodul E</td><td>Je größer E, desto weniger verformt sich ein Bauteil elastisch unter Last. Stahl rund 210 000 N/mm², Aluminium rund 70 000 N/mm² – etwa ein Drittel.</td></tr></tbody></table><p>Rm und Re beschreiben die <b>Festigkeit</b>, Dehnung und Einschnürung die <b>Zähigkeit</b>, also die Verformbarkeit. <b>Spröde</b> Werkstoffe wie Grauguss verformen sich bis zum Bruch nicht bleibend – sie kündigen das Versagen nicht durch Verbiegen an.</p><h3>Härte</h3><p><b>Härte</b> ist der Widerstand gegen das Eindringen eines härteren Prüfkörpers. <b>Brinell</b> prüft mit einer Hartmetallkugel, <b>Vickers</b> mit einer Diamantpyramide (Flächenwinkel 136°); beide werten die Größe des Eindrucks aus. <b>Rockwell</b> (Diamantkegel, Spitzenwinkel 120°) misst die bleibende Eindringtiefe. Die Härteprüfung erlaubt mit kleinem Aufwand eine schnelle Abschätzung der Festigkeit. Werte verschiedener Verfahren dürfen aber nicht direkt ineinander umgerechnet werden; vergleichbar sind nur Werte derselben Methode.</p><h3>Kurz gemerkt</h3><ul><li>Stahl bis 2,06 % Kohlenstoff, Gusseisen darüber.</li><li>σ = F : S0; Rm ist die Höchstspannung, Re bzw. Rp0,2 der Beginn bleibender Verformung.</li><li>Bruchdehnung zeigt Zähigkeit; Grauguss ist spröde.</li><li>Aluminium: rund ein Drittel der Dichte und ein Drittel des E-Moduls von Stahl.</li><li>Härtewerte nur innerhalb desselben Prüfverfahrens vergleichen.</li></ul>",
+   "aufbau": "<h3>Werkstoffe am Fahrzeug</h3><table class='tab'><thead><tr><th>Werkstoff</th><th>Kennwerte (Beispiel aus der Quelle)</th><th>Einsatz</th></tr></thead><tbody><tr><td>Baustahl S235JR</td><td>Rm 390, Re 235 N/mm², A 26 % (Lehrbuchwerte)</td><td>Stahlbau, Fahrzeugbau</td></tr><tr><td>Vergütungsstahl 42CrMo4</td><td>Festigkeit 900–1200 N/mm²</td><td>Achsschenkel, Pleuelstangen, Zahnräder</td></tr><tr><td>Einsatzstahl 16MnCr5</td><td>Kernfestigkeit 800–1100 N/mm²</td><td>Kolbenbolzen, Nockenwellen</td></tr><tr><td>Pressgehärteter Stahl (Beispiel phs-ultraform 1500)</td><td>geliefert Rm 500–700 N/mm²; nach dem Presshärten typisch Rm 1500 N/mm², A50 6 %</td><td>Schweller, A- und B-Säule, Längsträger</td></tr><tr><td>Aluminium EN AW-6082 [AlSi1MgMn], Strangpressprofil</td><td>T4: Rp0,2 110, Rm 205 N/mm²; T6 (bis 5 mm): Rp0,2 250, Rm 290 N/mm², A 8 % (Mindestwerte)</td><td>tragende Strukturelemente, Stoßfänger</td></tr><tr><td>Gusseisen mit Lamellengraphit (GJL, Grauguss), EN-GJL-300</td><td>Rm 350 N/mm², Bruchdehnung 0 %</td><td>Bremsscheiben</td></tr><tr><td>Gusseisen mit Kugelgraphit (GJS), EN-GJS-500-7</td><td>Rm 500, Rp0,2 320 N/mm², A 7 %</td><td>zähere Gussteile</td></tr></tbody></table><h3>Wärmebehandlung von Stahl</h3><p>Jede Wärmebehandlung besteht aus <b>Erwärmen, Halten, Abkühlen</b>.</p><ul><li><b>Härten:</b> austenitisieren (auf Härtetemperatur erwärmen) und in Wasser oder Öl abschrecken. Ziel ist <b>Martensit</b>, ein sehr hartes Gefüge. Die erreichbare Härte hängt vom Kohlenstoff ab: bei rund 0,15 % C höchstens 42 HRC, bei 0,6 % C höchstens 65 HRC.</li><li><b>Anlassen:</b> erneutes Erwärmen nach dem Härten; erhöht das Formänderungsvermögen und senkt das Rissrisiko. Je höher die Anlasstemperatur, desto stärker fällt die Härte.</li><li><b>Vergüten:</b> Härten und Anlassen bei höheren Temperaturen – für ein ausgewogenes Verhältnis aus Festigkeit und Zähigkeit.</li><li><b>Einsatzhärten:</b> Härten aufgekohlter Teile. Der kohlenstoffarme Einsatzstahl bekommt eine harte, verschleißfeste Oberfläche und behält einen zähen Kern.</li><li><b>Presshärten:</b> Beispiel indirekter Prozess (voestalpine): Platine kalt auf Endgeometrie umformen, dann im warmen Zustand formhärten; Prüfbedingungen im Datenblatt: Ofenraum 910 °C, Abkühlung zwischen wassergekühlten Platten mit über 40 K/s.</li></ul><p>Aushärtbare <b>Aluminiumlegierungen</b> werden lösungsgeglüht und ausgelagert: T4 kalt, T6 warm ausgelagert – bei 6082 mehr als die doppelte Dehngrenze.</p><h3>Werkstoffkennzeichnung</h3><ul><li><b>Nach Verwendung:</b> S = Stahl für den Stahlbau, Zahl = Mindeststreckgrenze in N/mm² (S235JR: 235 N/mm² bis 16 mm Dicke).</li><li><b>Nach chemischer Zusammensetzung</b> (niedriglegiert): erste Zahl = 100 × C-Gehalt; die Zahlen nach den Elementen = Gehalt × Faktor (4 für Cr, Co, Mn, Ni, Si, W; 10 für Al, Cu, Mo, V, Ti u. a.). 42CrMo4: 0,42 % C, 4 : 4 = 1 % Chrom, Molybdän ohne eigene Kennzahl. Vorsatz G = Stahlguss.</li><li><b>Kunststoffe:</b> Teile über 100 g tragen Kurzzeichen nach ÖNORM EN ISO 11469 und ISO 1043-1 (§ 8 Abs. 1 und Anlage 6 Altfahrzeugeverordnung), z. B. PA (Polyamid) oder UP (Polyesterharz).</li></ul><h3>Kurz gemerkt</h3><ul><li>Härten = Martensit; die Härte begrenzt der Kohlenstoffgehalt.</li><li>Vergüten = Härten + Anlassen; Einsatzhärten = harte Randschicht, zäher Kern.</li><li>S235: Zahl = Mindeststreckgrenze; 42CrMo4: C × 100, Cr × 4.</li><li>Kunststoffteile über 100 g sind sortenrein gekennzeichnet.</li></ul>",
+   "fehler": "<p><b>Diagnosestrategie:</b> 1. Werkstoff bestimmen (Reparaturunterlage des Herstellers, Kennzeichnung am Teil). 2. Nachsehen, welche Arbeitsgänge der Hersteller für diesen Werkstoff an genau dieser Stelle zulässt. 3. Wärmeeinfluss, Kontakt zu anderen Metallen und Festigkeitsverlust bedenken. 4. Erst dann reparieren oder ersetzen.</p><dl><dt>Pressgehärtetes Bauteil nach dem Warmrichten weich</dt><dd>Erneutes Erwärmen wirkt wie Anlassen: Die Härte fällt mit steigender Temperatur. Bauteil nach Herstellervorgabe ersetzen (siehe Thema „Fügeverfahren an der Karosserie“).</dd><dt>Aluminium-Strukturteil nach Schweißreparatur zu schwach</dt><dd>In der <b>Wärmeeinflusszone (WEZ)</b> neben der Naht sinkt die Festigkeit von Aluminiumlegierungen stark. Nicht aushärtbare Legierungen verlieren ihre Kaltverfestigung; aushärtbare (z. B. Zustand T6) erreichen die Ausgangsfestigkeit nur durch Wärmebehandlung und Auslagerung wieder. Struktur- und Fahrwerksteile deshalb nur nach Herstellervorgabe instand setzen, sonst ersetzen.</dd><dt>Bindefehler beim Aluminiumschweißen</dt><dd>Die Oxidhaut schmilzt erst ab 2000 °C, die Legierung 6082 schon zwischen 575 und 650 °C. Gas- oder Lichtbogenhandschweißen reicht nicht; geschweißt wird unter Schutzgas (MIG, WIG). Zudem verliert Aluminium bei Wärme früher und stärker Festigkeit als Stahl.</dd><dt>Anfressungen am Aluminium rund um Stahlteile oder CFK</dt><dd>Kontaktkorrosion: Das unedlere Metall geht im Elektrolyten in Lösung; auch CFK-Metall-Verbunde sind betroffen. Trennen nach Herstellervorgabe (siehe Thema „Korrosion und Korrosionsschutz an der Karosserie“).</dd><dt>Gehärtetes Teil zu weich</dt><dd>Unvollständiges Austenitisieren (Temperatur zu niedrig, Haltedauer zu kurz) oder zu schwaches Abschrecken ergibt zu wenig Martensit. Bei kohlenstoffarmem Stahl ohne Aufkohlen begrenzt der C-Gehalt die Härte.</dd><dt>Grauguss-Bremsscheibe stark korrodiert, vor allem bei Elektro- und Hybridfahrzeugen</dt><dd>Grauguss ist wenig korrosionsbeständig; wird die Radbremse selten benutzt, nimmt der Angriff auf Reibflächen und Kühlkanäle zu. Gussteile sind spröde und werden nicht gerichtet.</dd><dt>Kunststoffschweißung hält nicht, Material zersetzt sich</dt><dd>Kennzeichnung prüfen: Nur Thermoplaste lassen sich schweißen. Duroplaste wie UP gehen beim Erwärmen direkt in Zersetzung über; sie sind nur klebbar. Verfahren: 2K-Polyurethan oder 2K-Epoxidharz bzw. thermisch mit Lötkolben oder Heißluft. Bei schwerer Beschädigung das Teil abmontieren; stark beschädigte Deformationselemente nicht reparieren.</dd><dt>Undichter Ganz-Aluminium-Kühler</dt><dd>Reparaturen sind nicht üblich (Aluminiumschweißen schwierig, feine Kanäle verstopfen); Dichtmittel darf nicht verwendet werden. Kühler ersetzen.</dd><dt>Schichten eines CFK- oder GFK-Teils lösen sich</dt><dd><b>Delamination</b>: Trennung zweier Schichten im Faserverbund. Beurteilung und Reparatur nur nach Herstellervorgabe.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Erst Werkstoff bestimmen, dann Herstellervorgabe lesen, dann arbeiten.</li><li>Wärme schwächt gehärteten Stahl und Aluminium in der WEZ.</li><li>Thermoplaste schweißen, Duroplaste nur kleben.</li><li>Aluminium-Kühler: ersetzen, kein Dichtmittel.</li></ul>",
+   "faelle": [
+    {
+     "id": "ka-ws-1",
+     "titel": "Stahl oder Gusseisen",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt, wodurch sich Stahl und Gusseisen grundsätzlich unterscheiden. Welche Aussage ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Gusseisen enthält weniger Kohlenstoff als Stahl und ist darum weicher",
+       "warum": "Es ist umgekehrt: Gusseisen hat mehr als 2,06 % Kohlenstoff, Stahl höchstens 2,06 %."
+      },
+      {
+       "id": "b",
+       "text": "Stahl enthält höchstens 2,06 % Kohlenstoff, Gusseisen mehr"
+      },
+      {
+       "id": "c",
+       "text": "Stahl ist immer legiert, Gusseisen ist reines Eisen ohne Zusätze",
+       "warum": "Es gibt unlegierte Stähle wie S235JR, und Gusseisen enthält gerade besonders viel Kohlenstoff."
+      },
+      {
+       "id": "d",
+       "text": "Der Unterschied liegt nur im Herstellverfahren, Gießen oder Walzen",
+       "warum": "Die Grenze zieht der Kohlenstoffgehalt; gegossener Stahl heißt Stahlguss und bleibt Stahl."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Eisen-Kohlenstoff-Legierungen mit höchstens 2,06 % Kohlenstoff sind Stahl, darüber Gusseisen. Gusseisen eignet sich gut zum Gießen, ist aber je nach Graphitform spröde (Grauguss) oder zäher (Kugelgraphit). Gegossener Stahl heißt Stahlguss (Vorsatz G im Kurznamen)."
+    },
+    {
+     "id": "ka-ws-2",
+     "titel": "Zahl im Werkstoffkurznamen",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Auf der Zeichnung eines Halters steht als Werkstoff S235JR. Was bedeutet die Zahl 235?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zugfestigkeit 235 N/mm², also die höchste Spannung bis zum Bruch",
+       "warum": "Beim Kennbuchstaben S steht die Zahl für die Mindeststreckgrenze; die Zugfestigkeit liegt deutlich höher (Lehrbuchwert 390 N/mm²)."
+      },
+      {
+       "id": "b",
+       "text": "Kohlenstoffgehalt 2,35 %, deshalb ist der Stahl gut härtbar",
+       "warum": "Die Kennzahl 100 × C gilt nur für Kurznamen nach chemischer Zusammensetzung; 2,35 % C wäre schon Gusseisen."
+      },
+      {
+       "id": "c",
+       "text": "Mindeststreckgrenze 235 N/mm² eines Stahls für den Stahlbau"
+      },
+      {
+       "id": "d",
+       "text": "Werkstoffnummer 235 aus der Teileliste des Fahrzeugherstellers",
+       "warum": "Die Werkstoffnummer von S235JR lautet 1.0038; 235 beschreibt eine Eigenschaft des Stahls."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Bei Stählen, die nach ihrer Verwendung bezeichnet werden, steht S für Stähle des allgemeinen Stahlbaus, die Zahl für die Mindeststreckgrenze in N/mm². Laut Datenblatt gilt 235 N/mm² für Dicken bis 16 mm. Nach dieser Grenze legt man Bauteile aus, weil darüber bleibende Verformung beginnt."
+    },
+    {
+     "id": "ka-ws-3",
+     "titel": "Thermisches Reparaturverfahren am Stoßfänger",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Eine Stoßfängerverkleidung aus einem Thermoplast soll mit einem thermischen Verfahren (Heißluft) repariert werden. Welche Werkstoffeigenschaft macht das möglich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Thermoplaste sind eng vernetzt und härten bei Wärme noch weiter aus",
+       "warum": "Eng vernetzte Polymerketten kennzeichnen Duroplaste, und diese sind gerade nicht schweißbar."
+      },
+      {
+       "id": "b",
+       "text": "Thermoplaste sind gummielastisch und federn nach dem Erwärmen zurück",
+       "warum": "Hohe Dehnfähigkeit und Rückstellung beschreiben Elastomere, nicht die Schweißbarkeit."
+      },
+      {
+       "id": "c",
+       "text": "Thermoplaste leiten Wärme sehr gut und verteilen sie gleichmäßig",
+       "warum": "Schweißbar macht nicht die Wärmeleitung, sondern der plastische Zustand beim Erwärmen."
+      },
+      {
+       "id": "d",
+       "text": "Thermoplaste werden bei Wärme umkehrbar plastisch, danach wieder fest"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Thermoplaste gehen beim Erwärmen umkehrbar in einen plastischen, verformbaren Zustand über und behalten nach dem Erkalten ihre Form. In diesem thermoplastischen Bereich wird auch geschweißt. Duroplaste haben keinen solchen Zustand und zersetzen sich beim Erwärmen."
+    },
+    {
+     "id": "ka-ws-4",
+     "titel": "Härteprüfverfahren unterscheiden",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Welche Aussage über die Härteprüfung nach Rockwell ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein Diamantkegel dringt ein, gemessen wird die bleibende Eindringtiefe"
+      },
+      {
+       "id": "b",
+       "text": "Eine Hartmetallkugel dringt ein, gemessen wird der Eindruckdurchmesser",
+       "warum": "Das beschreibt die Prüfung nach Brinell."
+      },
+      {
+       "id": "c",
+       "text": "Eine Diamantpyramide mit 136° dringt ein, gemessen wird die Eindruckgröße",
+       "warum": "Das beschreibt die Prüfung nach Vickers."
+      },
+      {
+       "id": "d",
+       "text": "Die Probe wird bis zum Bruch gezogen, gemessen wird die höchste Kraft",
+       "warum": "Das ist der Zugversuch zur Zugfestigkeit, keine Härteprüfung."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Bei Rockwell ist der Prüfkörper ein Diamantkegel mit 120° Spitzenwinkel; ausgewertet wird nicht die Größe des Eindrucks, sondern die bleibende Eindringtiefe. Brinell (Hartmetallkugel) und Vickers (Diamantpyramide, 136°) werten die Eindruckgröße aus."
+    },
+    {
+     "id": "ka-ws-5",
+     "titel": "Werkstoffwahl bei der Bremsscheibe",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde fragt, warum Pkw-Bremsscheiben meist aus Grauguss (Gusseisen mit Lamellengraphit) bestehen. Welche Begründung ist fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Grauguss ist besonders zäh und verformt sich vor dem Bruch stark bleibend",
+       "warum": "Grauguss ist spröde; laut Lehrbuchtabelle liegt die Bruchdehnung bei 0 %."
+      },
+      {
+       "id": "b",
+       "text": "Grauguss ist ein Leichtmetall und spart deshalb viel ungefederte Masse",
+       "warum": "Grauguss ist ein Eisenwerkstoff; Leichtmetalle haben eine Dichte unter 4,5 g/cm³."
+      },
+      {
+       "id": "c",
+       "text": "Grauguss rostet kaum und braucht deshalb keinerlei Korrosionsschutz",
+       "warum": "Grauguss hat eine geringe Korrosionsbeständigkeit, was bei selten genutzter Radbremse sogar zu mehr Korrosion führt."
+      },
+      {
+       "id": "d",
+       "text": "Er verschleißt wenig, dämpft gut, leitet Wärme ausreichend, ist billig"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Gusseisen mit Lamellengraphit ist der Standardwerkstoff für Pkw-Bremsscheiben. Verschleißbeständigkeit, Dämpfungseigenschaften und ausreichende Wärmeleitfähigkeit bei niedrigen Kosten machen ihn zum Werkstoff der Wahl. Schwächen sind Sprödigkeit und geringe Korrosionsbeständigkeit."
+    },
+    {
+     "id": "ka-ws-6",
+     "titel": "Zugfestigkeit aus dem Zugversuch",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Eine Flachprobe aus Stahlblech ist 20 mm breit und 2 mm dick. Im Zugversuch wird eine Höchstkraft von 15,6 kN gemessen. Berechne die Zugfestigkeit Rm in N/mm². Runde auf ganze N/mm².",
+     "einheit": "N/mm²",
+     "wert": 390,
+     "fehlbilder": [
+      {
+       "wert": 0.39,
+       "warum": "Kilonewton nicht in Newton umgerechnet: 15,6 kN sind 15 600 N."
+      },
+      {
+       "wert": 780,
+       "warum": "Nur durch die Breite (20 mm) geteilt statt durch die Querschnittsfläche 20 mm × 2 mm."
+      }
+     ],
+     "erklaerung": "Querschnitt S0 = 20 mm × 2 mm = 40 mm². Höchstkraft F = 15,6 kN = 15 600 N. Rm = F : S0 = 15 600 N : 40 mm² = 390 N/mm². Das entspricht dem Lehrbuchwert für S235JR."
+    },
+    {
+     "id": "ka-ws-7",
+     "titel": "Bruchdehnung einer Zugprobe",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Auf einer Zugprobe war vor dem Versuch eine Messlänge L0 = 80 mm markiert. Nach dem Bruch werden die Teile zusammengelegt; die Messlänge beträgt jetzt Lu = 100,8 mm. Berechne die Bruchdehnung A in %. Runde auf ganze Prozent.",
+     "einheit": "%",
+     "wert": 26,
+     "fehlbilder": [
+      {
+       "wert": 126,
+       "warum": "Lu : L0 × 100 % gerechnet; gesucht ist nur die Längenänderung bezogen auf L0."
+      },
+      {
+       "wert": 21,
+       "warum": "Längenänderung auf die Länge nach dem Bruch (100,8 mm) bezogen statt auf die Ausgangsmesslänge L0."
+      }
+     ],
+     "erklaerung": "Bleibende Längenänderung ΔL = Lu − L0 = 100,8 mm − 80 mm = 20,8 mm. A = ΔL : L0 × 100 % = 20,8 : 80 × 100 % = 26 %. Bezugsgröße ist immer die Ausgangsmesslänge L0."
+    },
+    {
+     "id": "ka-ws-8",
+     "titel": "Legierungsgehalt aus dem Kurznamen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Beispiel aus einem Werkstoffdatenblatt: Ein Kolbenbolzen besteht aus dem Einsatzstahl 16MnCr5. Welchen Mangangehalt in Masseprozent gibt die Kennzahl im Kurznamen an? Runde auf zwei Dezimalstellen.",
+     "einheit": "%",
+     "wert": 1.25,
+     "fehlbilder": [
+      {
+       "wert": 5,
+       "warum": "Faktor vergessen: Bei Mangan ist die Kennzahl der Gehalt × 4."
+      },
+      {
+       "wert": 0.5,
+       "warum": "Faktor 10 verwendet; 10 gilt z. B. für Molybdän oder Aluminium, für Mangan gilt 4."
+      },
+      {
+       "wert": 0.16,
+       "warum": "Das ist der Kohlenstoffgehalt aus der ersten Zahl 16 (16 : 100)."
+      }
+     ],
+     "erklaerung": "Bei niedriglegierten Stählen ist die erste Zahl der C-Gehalt × 100 (16 → 0,16 % C). Die Zahl nach den Elementen gehört zum ersten Element Mn, Faktor 4: 5 : 4 = 1,25 % Mn. Die Kennzahl ist gerundet; die Richtanalyse von Saarstahl nennt 1,15 % Mn."
+    },
+    {
+     "id": "ka-ws-9",
+     "titel": "Zwei Härtewerte im Prüfprotokoll",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Für zwei gleichartige Bauteile liegen Härtewerte vor, Teil A 220 HBW (Brinell), Teil B 22 HRC (Rockwell). Ein Kollege folgert: „A ist zehnmal so hart wie B.“ Wie beurteilst du diese Aussage?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Stimmt, denn die Härtezahlen aller Verfahren sind gleich skaliert",
+       "warum": "Jedes Verfahren hat eigenen Prüfkörper, eigene Kraft und eigene Messgröße; die Zahlen sind nicht gleich skaliert."
+      },
+      {
+       "id": "b",
+       "text": "Nicht zulässig: beide mit demselben Verfahren prüfen, dann vergleichen"
+      },
+      {
+       "id": "c",
+       "text": "Stimmt nicht, B ist härter, weil Rockwell genauer und feiner misst",
+       "warum": "Auch diese Folgerung vergleicht Zahlen verschiedener Verfahren und ist darum unzulässig."
+      },
+      {
+       "id": "d",
+       "text": "Stimmt, wenn man den Rockwell-Wert vorher einfach mit 10 multipliziert",
+       "warum": "Solche Faustformeln kursieren, ein direktes Umrechnen zwischen Verfahren ist aber nicht zulässig."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Härtewerte verschiedener Prüfverfahren dürfen nicht direkt ineinander umgerechnet werden; vergleichbar sind sie nur, wenn sie mit derselben Methode ermittelt wurden. Für eine belastbare Aussage beide Teile mit demselben Verfahren und denselben Prüfbedingungen messen."
+    },
+    {
+     "id": "ka-ws-10",
+     "titel": "Riss in einer gekennzeichneten Heckklappe",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "In eine Kunststoff-Heckklappe ist das Kurzzeichen UP (Polyesterharz) eingeprägt. Ein Mitarbeiter will einen Riss mit dem Heißluftgerät verschweißen. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Geht, wenn man länger und mit höherer Temperatur erwärmt",
+       "warum": "Duroplaste werden auch bei mehr Wärme nicht plastisch, sie gehen direkt in Zersetzung über."
+      },
+      {
+       "id": "b",
+       "text": "Geht, weil nur Thermoplaste eine solche Kennzeichnung tragen",
+       "warum": "Die Kennzeichnung nach Anlage 6 der Altfahrzeugeverordnung gilt für alle Kunststoffteile über 100 g, auch für Duroplaste."
+      },
+      {
+       "id": "c",
+       "text": "Geht nicht: UP ist ein Duroplast, nicht schweißbar, aber klebbar"
+      },
+      {
+       "id": "d",
+       "text": "Geht, wenn die Bruchkanten vorher mit Lösemittel angelöst werden",
+       "warum": "UP ist nicht lösbar; ein Anlösen schafft keinen schweißbaren Zustand."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "UP (ungesättigtes Polyesterharz) ist ein Duroplast: nicht lösbar, nicht verschweißbar, aber klebbar. Duroplaste haben keinen thermoplastischen Zustand und zersetzen sich beim Erwärmen. In Frage kommt ein 2K-Verfahren (Polyurethan oder Epoxidharz), sofern der Hersteller die Reparatur freigibt."
+    },
+    {
+     "id": "ka-ws-11",
+     "titel": "Undichter Kühlmittelkühler",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Ganz-Aluminium-Kühlmittelkühler ist an einem Kühlrohr undicht. Der Kunde möchte die billigste Lösung: Aluminium schweißen oder ein Dichtmittel ins Kühlmittel geben. Was empfiehlst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Dichtmittel einfüllen, es verschließt gezielt nur die kleine Leckstelle",
+       "warum": "Laut Behr Hella darf Dichtmittel nicht verwendet werden: Es kann verstopfen und die Kühlleistung senken."
+      },
+      {
+       "id": "b",
+       "text": "Die Stelle mit dem Gasbrenner schweißen und danach die Kanäle freiblasen",
+       "warum": "Gasschweißen schmilzt die Oxidhaut nicht auf, und Schweißen an den feinen Kanälen kann sie verstopfen."
+      },
+      {
+       "id": "c",
+       "text": "Kühler ersetzen; Schweißen ist hier nicht üblich, Dichtmittel unzulässig"
+      },
+      {
+       "id": "d",
+       "text": "Weichlöten wie bei Stahl, weil Aluminium leichter zu verarbeiten ist",
+       "warum": "Die Oxidhaut schmilzt erst ab 2000 °C; Aluminium lässt sich gerade nicht wie Stahl verarbeiten."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Behr Hella Service sind Reparaturen an modernen Kühlmittelkühlern nicht üblich, weil Aluminiumschweißen schwierig ist und die kleinen Kanäle verstopfen könnten. Dichtmittel darf nicht verwendet werden. Fachgerecht ist der Ersatz des Kühlers; dem Kunden die Gründe erklären."
+    },
+    {
+     "id": "ka-ws-12",
+     "titel": "Ablauf einer Wärmebehandlung",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein Achsschenkel aus Vergütungsstahl 42CrMo4 wird beim Hersteller vergütet. Bringe die Schritte in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Auf Härtetemperatur erwärmen (austenitisieren)"
+      },
+      {
+       "id": "s2",
+       "text": "Auf dieser Temperatur halten"
+      },
+      {
+       "id": "s3",
+       "text": "In Öl oder Wasser abschrecken – es entsteht Martensit"
+      },
+      {
+       "id": "s4",
+       "text": "Erneut auf Anlasstemperatur erwärmen und halten (anlassen)"
+      },
+      {
+       "id": "s5",
+       "text": "Auf Raumtemperatur abkühlen"
+      }
+     ],
+     "erklaerung": "Jede Wärmebehandlung folgt dem Ablauf Erwärmen, Halten, Abkühlen. Vergüten besteht aus zwei solchen Durchgängen: erst Härten (austenitisieren, halten, abschrecken zu Martensit), dann Anlassen bei höherer Temperatur. Angelassen werden kann nur ein bereits gehärtetes Teil; das Anlassen stellt das Verhältnis aus Festigkeit und Formänderungsvermögen ein."
+    },
+    {
+     "id": "ka-ws-13",
+     "titel": "Querlenker nach Schweißreparatur",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Vor einer Fahrzeugübergabe siehst du: Ein Kollege hat einen angerissenen Querlenker aus einer aushärtbaren Aluminiumlegierung (Zustand T6) mit dem MIG-Gerät geschweißt und lackiert. Der Kunde soll das Fahrzeug heute bekommen. Wie entscheidest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Übergeben: MIG unter Argon verhindert Oxide, die Naht ist so fest wie das Grundmaterial",
+       "warum": "Schutzgas verhindert Oxideinschlüsse, nicht aber den Festigkeitsabfall in der Wärmeeinflusszone."
+      },
+      {
+       "id": "b",
+       "text": "Übergeben, wenn die Naht beigeschliffen und mit Farbeindringprüfung rissfrei ist",
+       "warum": "Rissfreiheit sagt nichts über die verlorene Festigkeit des Werkstoffs neben der Naht."
+      },
+      {
+       "id": "c",
+       "text": "Nicht übergeben: WEZ geschwächt, T6 nur durch Wärmebehandlung erreichbar – ersetzen"
+      },
+      {
+       "id": "d",
+       "text": "Nachbessern: Die Schweißstelle mit dem Brenner nachwärmen, damit sie wieder aushärtet",
+       "warum": "Ein Brenner ersetzt kein Lösungsglühen mit Auslagerung; er erzeugt nur eine weitere Wärmeeinflusszone."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Bei Aluminiumlegierungen sinkt die Festigkeit in der Wärmeeinflusszone stark ab. Eine aushärtbare Legierung erreicht die ursprüngliche Festigkeit nur durch Wärmebehandlung und Auslagerung wieder – das ist in der Werkstatt nicht machbar. Ein Fahrwerksteil ist sicherheitsrelevant: nach Herstellervorgabe ersetzen und den Kollegen über den Grund unterweisen."
+    },
+    {
+     "id": "ka-ws-14",
+     "titel": "Wärmedehnung im Stahl-Aluminium-Mischbau",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Aluminiumprofil und ein Stahlträger, je 1 200 mm lang, sind an beiden Enden verbunden. Das Bauteil erwärmt sich um 50 K. Wärmeausdehnungskoeffizienten laut Datenblatt: Aluminium EN AW-6082 23,1 · 10⁻⁶/K, Stahl S235 11,1 · 10⁻⁶/K. Um wie viele Millimeter würde sich das Aluminium frei mehr ausdehnen als der Stahl? Runde auf zwei Dezimalstellen.",
+     "einheit": "mm",
+     "wert": 0.72,
+     "fehlbilder": [
+      {
+       "wert": 1.39,
+       "warum": "Nur die Dehnung des Aluminiums berechnet, nicht den Unterschied zum Stahl."
+      },
+      {
+       "wert": 2.05,
+       "warum": "Die beiden Dehnungen addiert statt voneinander abgezogen."
+      },
+      {
+       "wert": 0.67,
+       "warum": "Nur die Dehnung des Stahls berechnet."
+      }
+     ],
+     "erklaerung": "ΔL = α · L0 · ΔT. Aluminium: 23,1 · 10⁻⁶/K · 1 200 mm · 50 K = 1,386 mm. Stahl: 11,1 · 10⁻⁶/K · 1 200 mm · 50 K = 0,666 mm. Unterschied 0,72 mm. Diesen Unterschied müssen die Verbindungen im Mischbau aufnehmen – ein Grund, Fügeverfahren genau nach Herstellervorgabe auszuführen."
+    },
+    {
+     "id": "ka-ws-15",
+     "titel": "Frage des Prüfers zur Kunststoffkennzeichnung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Im Fachgespräch fragt der Prüfer: „Warum tragen größere Kunststoffteile am Fahrzeug eingeprägte Kurzzeichen wie PA oder UP, und was nützt das der Werkstatt?“ Welche Antwort ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sie ist für die Begutachtung nach § 57a KFG vorgeschrieben, damit Nachbauteile auffallen",
+       "warum": "Rechtsgrundlage ist die Altfahrzeugeverordnung zur Verwertung, nicht die wiederkehrende Begutachtung."
+      },
+      {
+       "id": "b",
+       "text": "§ 8 Altfahrzeugeverordnung verlangt sie ab 100 g; so erkennt man den Werkstoff"
+      },
+      {
+       "id": "c",
+       "text": "Sie zeigt die Reparaturfreigabe; ein gekennzeichnetes Teil darf immer repariert werden",
+       "warum": "Das Kurzzeichen nennt nur den Kunststoff; ob repariert werden darf, steht in den Unterlagen des Herstellers."
+      },
+      {
+       "id": "d",
+       "text": "Sie ist eine freiwillige Angabe des Zulieferers ohne rechtliche Grundlage in Österreich",
+       "warum": "§ 8 Abs. 1 Altfahrzeugeverordnung verlangt die Kennzeichnungsnormen der Anlage 6."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach § 8 Abs. 1 Altfahrzeugeverordnung haben Hersteller oder Importeure die Kennzeichnungsnormen der Anlage 6 zu verwenden, um Wiederverwendung und Verwertung zu erleichtern; für Werkstoffe und Bauteile über 100 g gelten u. a. ÖNORM EN ISO 11469 und ISO 1043-1. Für die Werkstatt ist das Kurzzeichen der schnellste Weg zum Werkstoff und damit zum zulässigen Reparaturverfahren (Thermoplast schweißbar, Duroplast nur klebbar)."
+    },
+    {
+     "id": "ka-ws-16",
+     "titel": "Kundenwunsch nach dem Auffahrunfall",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Nach einem Auffahrunfall ist die lackierte Stoßfängerverkleidung nur eingerissen. Nach dem Abmontieren zeigt sich: Das dahinterliegende Deformationselement ist stark gestaucht. Der Kunde will Geld sparen und nur die Verkleidung reparieren lassen. Wie argumentierst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur die Verkleidung reparieren; das Deformationselement federt in seine Form zurück",
+       "warum": "Laut Kalkulationshilfe ist bei starker Verformung von Deformationselementen von einer Reparatur abzuraten; auf ein Zurückfedern ist nicht zu bauen."
+      },
+      {
+       "id": "b",
+       "text": "Deformationselement laut Herstellerunterlagen ersetzen, Verkleidung ggf. reparieren"
+      },
+      {
+       "id": "c",
+       "text": "Das Deformationselement mit 2K-Material ausschäumen und danach wieder einbauen",
+       "warum": "Bei starker Beschädigung von Deformationselementen ist von einer Reparatur abzuraten."
+      },
+      {
+       "id": "d",
+       "text": "Das Deformationselement ist nur Füllmaterial und kann beim Einbau entfallen",
+       "warum": "Die Kalkulationshilfe nennt Deformationselemente ausdrücklich als Teil des Schadens; über ihren Ersatz entscheiden die Herstellerunterlagen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Kalkulationshilfe der Deutschen Kommission für Lack und Karosserieinstandsetzung rät bei starker Verformung von Deformationselementen von einer Reparatur ab und verweist auf die technischen Unterlagen der Hersteller. Die lackierte Verkleidung kann dagegen meist repariert werden, weil nahezu alle Hersteller die Reparatur außen verbauter Kunststoffteile freigeben. Dem Kunden die Schutzfunktion erklären."
+    },
+    {
+     "id": "ka-ws-17",
+     "titel": "Zu geringe Oberflächenhärte",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bolzen aus Einsatzstahl 16MnCr5 (Richtanalyse 0,16 % C) wurden nur austenitisiert und in Öl abgeschreckt, ohne vorher aufzukohlen. Gemessen werden rund 40 HRC, gefordert ist eine deutlich höhere Oberflächenhärte. Welche Ursache erklärt das am besten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Öl kühlt zu stark ab; an ruhender Luft abgekühlt wäre der Bolzen härter geworden",
+       "warum": "Langsameres Abkühlen ergibt weniger Martensit und damit weniger Härte, nicht mehr."
+      },
+      {
+       "id": "b",
+       "text": "Das Prüfgerät misst falsch, weil das Rockwell-Verfahren für Stahl ungeeignet ist",
+       "warum": "Rockwell C ist das übliche Verfahren für gehärteten Stahl; das Merkblatt gibt Härten in HRC an."
+      },
+      {
+       "id": "c",
+       "text": "Der Bolzen hätte vor dem Härten zusätzlich noch angelassen werden müssen",
+       "warum": "Angelassen wird nach dem Härten, und Anlassen senkt die Härte."
+      },
+      {
+       "id": "d",
+       "text": "In der Randschicht fehlt Kohlenstoff; bei rund 0,15 % C sind max. 42 HRC möglich"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Die erreichbare Härte des Martensits hängt vom Kohlenstoffgehalt ab: bei rund 0,15 % C höchstens 42 HRC, bei 0,6 % C höchstens 65 HRC. Einsatzstähle werden deshalb aufgekohlt und dann gehärtet (Einsatzhärten): harte, verschleißfeste Oberfläche bei zähem Kern. Der Fehler liegt im ausgelassenen Aufkohlen."
+    }
+   ],
+   "offen": [
+    {
+     "id": "ka-ws-o1",
+     "stufe": 2,
+     "frage": "Erkläre einem Kollegen ohne Werkstoffkunde, welche Kennwerte der Zugversuch liefert und was sie bedeuten. Gehe auch auf den Unterschied zwischen Stahl und Aluminium beim Elastizitätsmodul ein.",
+     "erwartung": [
+      "Die Spannung ist die Zugkraft bezogen auf den Ausgangsquerschnitt der Probe, σ = F : S0, in N/mm².",
+      "Die Zugfestigkeit Rm ist die höchste bis zum Bruch auftretende Spannung.",
+      "Die Streckgrenze Re bzw. die 0,2-%-Dehngrenze Rp0,2 kennzeichnet den Beginn der bleibenden Verformung, und nach ihr wird die zulässige Spannung eines Bauteils festgelegt.",
+      "Die Bruchdehnung A ist die bleibende Längenänderung nach dem Bruch bezogen auf die Ausgangsmesslänge in Prozent und kennzeichnet die Zähigkeit.",
+      "Der Elastizitätsmodul von Aluminium ist mit rund 70 000 N/mm² etwa ein Drittel von Stahl (rund 210 000 N/mm²), daher verformt sich Aluminium unter gleicher Spannung elastisch stärker."
+     ]
+    },
+    {
+     "id": "ka-ws-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde fragt, warum ein beschädigter Aluminium-Längsträger nicht einfach wie ein Stahlteil geschweißt oder warm gerichtet wird. Begründe fachlich.",
+     "erwartung": [
+      "In der Wärmeeinflusszone neben der Naht sinkt die Festigkeit von Aluminiumlegierungen beim Schweißen stark ab.",
+      "Nicht aushärtbare Legierungen verlieren beim Schweißen die Festigkeitssteigerung aus der Kaltverformung, aushärtbare erreichen die ursprüngliche Festigkeit nur durch Wärmebehandlung und Auslagerung wieder.",
+      "Die Oxidhaut schmilzt erst ab 2000 °C, deshalb wird Aluminium unter Schutzgas (MIG, WIG) geschweißt; Gasschweißen reicht nicht aus.",
+      "Bei höherer Temperatur sinkt die Festigkeit von Aluminium früher und stärker als die von Stahl.",
+      "Sind Aluminium und Stahl leitend verbunden und kommt Feuchtigkeit hinzu, löst sich das unedlere Metall durch Kontaktkorrosion auf.",
+      "Ob und wie repariert wird, legt der Fahrzeughersteller für genau dieses Bauteil fest."
+     ]
+    },
+    {
+     "id": "ka-ws-o3",
+     "stufe": 2,
+     "frage": "Beschreibe die Wärmebehandlungen Härten, Anlassen, Vergüten und Einsatzhärten und nenne je ein Fahrzeugbauteil aus einem dafür vorgesehenen Stahl.",
+     "erwartung": [
+      "Jede Wärmebehandlung besteht aus Erwärmen, Halten und Abkühlen.",
+      "Beim Härten wird der Stahl austenitisiert und in Öl oder Wasser abgeschreckt, Ziel ist Martensit; die erreichbare Härte steigt mit dem Kohlenstoffgehalt (rund 0,15 % C höchstens 42 HRC, 0,6 % C höchstens 65 HRC).",
+      "Anlassen erhöht das Formänderungsvermögen gehärteter Teile und senkt das Rissrisiko; mit steigender Anlasstemperatur fällt die Härte.",
+      "Vergüten ist Härten mit anschließendem Anlassen bei höheren Temperaturen, zum Beispiel Vergütungsstahl 42CrMo4 für Achsschenkel und Pleuelstangen.",
+      "Einsatzhärten ist das Härten aufgekohlter Teile aus Einsatzstahl und ergibt eine harte, verschleißfeste Oberfläche bei zähem Kern, zum Beispiel 16MnCr5 für Kolbenbolzen und Nockenwellen."
+     ]
+    },
+    {
+     "id": "ka-ws-o4",
+     "stufe": 3,
+     "frage": "Ein Kunststoff-Anbauteil ist nach einem Unfall beschädigt. Beschreibe dein Vorgehen bis zur Entscheidung zwischen Reparatur und Ersatz und begründe jeden Schritt.",
+     "erwartung": [
+      "Zuerst wird der Werkstoff über das eingeprägte Kurzzeichen bestimmt; Kunststoffteile über 100 g sind nach den Normen der Anlage 6 der Altfahrzeugeverordnung gekennzeichnet.",
+      "Thermoplaste werden beim Erwärmen umkehrbar plastisch und können thermisch, etwa mit Heißluft oder Lötkolben, geschweißt werden.",
+      "Duroplaste wie UP sind nicht schmelzbar und nicht schweißbar, aber klebbar; für sie kommen nur Klebe- bzw. 2K-Verfahren in Frage.",
+      "Nahezu alle Hersteller geben die Reparatur außen verbauter Kunststoffteile frei; maßgeblich sind die technischen Unterlagen des Herstellers.",
+      "Bei schwerer Beschädigung wird das Teil abmontiert, und bei starker Beschädigung von Deformationselementen ist von einer Reparatur abzuraten."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Zugfestigkeit Rm",
+     "kurz": "Höchste Spannung, die eine Probe im Zugversuch bis zum Bruch erträgt."
+    },
+    {
+     "wort": "0,2-%-Dehngrenze Rp0,2",
+     "kurz": "Spannung, bei der eine bleibende Dehnung von 0,2 % entsteht; Ersatz für die Streckgrenze, wenn diese nicht ausgeprägt ist."
+    },
+    {
+     "wort": "Bruchdehnung A",
+     "kurz": "Bleibende Längenänderung nach dem Bruch, bezogen auf die Ausgangsmesslänge, in Prozent; Maß für die Zähigkeit."
+    },
+    {
+     "wort": "Elastizitätsmodul E",
+     "kurz": "Steifigkeit eines Werkstoffs: je größer E, desto geringer die elastische Verformung unter Last."
+    },
+    {
+     "wort": "Martensit",
+     "kurz": "Sehr hartes Stahlgefüge, das beim Härten durch Abschrecken aus dem austenitisierten Zustand entsteht."
+    },
+    {
+     "wort": "Vergüten",
+     "kurz": "Härten mit anschließendem Anlassen bei höheren Temperaturen, für ein ausgewogenes Verhältnis aus Festigkeit und Zähigkeit."
+    },
+    {
+     "wort": "Einsatzhärten",
+     "kurz": "Härten aufgekohlter Teile aus kohlenstoffarmem Einsatzstahl: harte Oberfläche, zäher Kern."
+    },
+    {
+     "wort": "Wärmeeinflusszone (WEZ)",
+     "kurz": "Bereich neben einer Schweißnaht, dessen Gefüge und Festigkeit die Schweißwärme verändert hat."
+    },
+    {
+     "wort": "Duroplast",
+     "kurz": "Kunststoff mit engmaschig vernetzten Polymerketten, der beim Erwärmen nicht plastisch wird, sondern sich zersetzt; nicht schweißbar, aber klebbar."
+    },
+    {
+     "wort": "Delamination",
+     "kurz": "Trennung zweier Schichten in einem geschichteten Faser-Kunststoff-Verbund wie CFK oder GFK."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Spannung (Zugversuch)",
+     "formel": "σ = F : S0",
+     "einheiten": "σ in N/mm², F in N, S0 in mm²",
+     "beispiel": "Rechenbeispiel: 15 600 N : 40 mm² = 390 N/mm²."
+    },
+    {
+     "name": "Bruchdehnung",
+     "formel": "A = (Lu − L0) : L0 × 100 %",
+     "einheiten": "Lu und L0 in mm (Lu = Messlänge nach dem Bruch), A in %",
+     "beispiel": "Rechenbeispiel: (100,8 mm − 80 mm) : 80 mm × 100 % = 26 %."
+    },
+    {
+     "name": "Wärmedehnung",
+     "formel": "ΔL = α · L0 · ΔT",
+     "einheiten": "α in 1/K, L0 und ΔL in mm, ΔT in K",
+     "beispiel": "Rechenbeispiel: 23,1 · 10⁻⁶/K · 1 200 mm · 50 K = 1,386 mm."
+    },
+    {
+     "name": "Legierungsgehalt aus dem Stahlkurznamen (niedriglegiert)",
+     "formel": "Gehalt in % = Kennzahl : Faktor (C: 100; Cr, Co, Mn, Ni, Si, W: 4; Al, Cu, Mo, V, Ti u. a.: 10)",
+     "einheiten": "Masseprozent",
+     "beispiel": "Rechenbeispiel: 42CrMo4 – 42 : 100 = 0,42 % C, 4 : 4 = 1 % Cr."
+    }
+   ]
+  }
+ ]
+}

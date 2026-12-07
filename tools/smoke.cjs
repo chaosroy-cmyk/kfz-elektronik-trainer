@@ -655,6 +655,9 @@ server.listen(0, "127.0.0.1", async () => {
     }, id);
     const falscheWahl = async () => {
       const id = await p.getAttribute("#antwort", "data-fall"), l = await loesung(id);
+      // Rechen- und Reihenfolgefälle (seit P16 auch in der Lernkartei): falsche Zahl bzw. Startreihenfolge (nie richtig)
+      if (await p.$("#zahlWert")) { await p.fill("#zahlWert", "987654"); return id; }
+      if (await p.$(".reihe-ein")) return id;
       const v = await p.$$eval("#antwort option, #antwort input", (o, l) => o.map(x => x.value).find(x => x && x !== l), l);
       await waehle(v); return id;
     };
@@ -992,6 +995,15 @@ server.listen(0, "127.0.0.1", async () => {
     await p.check("fieldset.wahl#antwort input"); await p.click("#pruefen"); await p.waitForSelector("#rueck .rueck");
     pruefe(/Nächster Fall/.test(await txt("#rueck")), "Training: Knopf Nächster Fall");
     await p.goto(base + "index.html#/lernen"); await p.waitForSelector("#selbstZuerst"); await p.uncheck("#selbstZuerst");
+    // P18: Modul 1 A im Meisterarbeit-Trainer (§ 5)
+    const maAlt = await p.evaluate(() => JSON.parse(localStorage.getItem("kfz-elektronik-trainer.v1")).meisterarbeit);
+    await p.evaluate(() => { const k = "kfz-elektronik-trainer.v1", x = JSON.parse(localStorage.getItem(k)); x.meisterarbeit = null; localStorage.setItem(k, JSON.stringify(x)); });
+    await p.evaluate(() => history.replaceState(null, "", "#/meisterarbeit")); await p.reload(); await p.waitForSelector("#maC");
+    pruefe(/Sauberkeit und Ordnung am Arbeitsplatz/.test(await txt("main")) && /3,5 Stunden/.test(await txt("main")), "Modul 1 A: Kriterien und Zeit nach § 5");
+    await p.click("#maC"); await p.waitForSelector(".ma-plan");
+    pruefe(/§ 5 Abs. 2 Z 3/.test(await txt("main")) && !/undefined|NaN/.test(await txt("main")), "Modul 1 A: Prüfauftrag mit drei Lernergebnissen");
+    await p.evaluate((alt) => { const k = "kfz-elektronik-trainer.v1", x = JSON.parse(localStorage.getItem(k)); x.meisterarbeit = alt; localStorage.setItem(k, JSON.stringify(x)); }, maAlt);
+    await p.evaluate(() => history.replaceState(null, "", "#/")); await p.reload(); await p.waitForSelector("main h2");
     // M10: Lange Prüfungsfälle Modul 3
     await p.goto(base + "index.html#/langfall"); await p.waitForSelector(".karten");
     pruefe((await p.$$("a.karte[href^='#/langfall/']")).length === 5, "Lange Prüfungsfälle: 5 Fälle in der Liste");

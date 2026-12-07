@@ -62,20 +62,21 @@ Legende: ✅ vorhanden · 🟡 teilweise · ⬜ fehlt
 
 | Bereich (Anlage 1) | Kenntnisse laut MPO (Auszug) | App heute |
 |---|---|---|
-| 1 Service und Inspektion | Übernahme, Garantie/Gewährleistung, Prüfmethoden (optisch, elektrisch, elektronisch, mechanisch, chemisch, akustisch), Ersatzteilarten, Kostenvoranschlag, Versicherungsrecht (Haftpflicht/Kasko), Endabnahme | ⬜ |
-| 2 Karosserie und Fahrzeugrahmen | Korrosion, Richtmethoden, Fahrwerksabweichungen, Verglasung mit Sensoren (Regensensor, Spurassistent …), Typisierung und Umbauten | ⬜ |
-| 3 Motortechnik und Kraftstoffsysteme | Antriebsarten (Verbrenner, E-Motor, Brennstoffzelle), Sicherheitsvorschriften (ASchG, ISO 50110 für HV, ÖVGW G95 für Erdgas), Abgasanlagen und Abgasnachbehandlung (z. B. Harnstoffeinspritzung), Manipulation | ⬜ |
-| 4 Antriebsstrang und Kraftübertragung | Kupplungssysteme, Getriebe, Antriebswellen, Differenziale, Reifen/Felgen/RDKS, Reifenlabel | ⬜ |
-| 5 KFZ-Elektrik | Energiespeicher (Starter-, Traktionsbatterie), HV-Systeme und Normen (ISO 50110, OVE R 19), Lade- und Startsysteme, Rekuperation, Ladesysteme AC/DC, Zündanlagen | 🟡 Batterie, Laden/Starten, HV, Bordnetz ✅; Zündung ⬜ |
-| 6 Fahrwerk | Lenksystem und Lenkgeometrie, Bremssysteme und Prüfmethoden, § 57a KFG | ⬜ |
-| 7 KFZ-Elektronik | eCall, Schnittstellen und PIN-Belegung von Steuergeräten, OBD-Diagnose, Protokolle, Telematik, Komfortsysteme (Keyless, Klima …), Codierung, ADAS (ABS, ESP, Airbag, Spurwechsel …) | 🟡 Bussysteme, Sensoren/Aktoren ✅; OBD, Komfort, ADAS ⬜ |
-| 8 Sicherheit, Gesundheit, Umwelt | ASchG, Unfallverhütung, AUVA, Arbeitsplatzevaluierung, Betriebsmittel (HV, Klimagase, Gas), betriebsanlagenrechtliche Maßnahmen (z. B. Feuerlöscher, Fluchtwege), AWG, Altfahrzeugverordnung, Ölabscheider, Altstoffe | ⬜ |
-| Modul 3 Rechnen/Kalkulation | Angewandte Mathematik, Fachkalkulation, Schadenskalkulation | 🟡 Rechentraining Elektrik ✅; Kalkulation ⬜ |
-| Modul 3 Zeichnen | Schaltpläne, Planskizzen für Umbauten | 🟡 Schaltplan lesen (P9) ✅; Zeichnen und Planskizzen ⬜ |
+| 1 Service und Inspektion | Übernahme, Garantie/Gewährleistung, Prüfmethoden (optisch, elektrisch, elektronisch, mechanisch, chemisch, akustisch), Ersatzteilarten, Kostenvoranschlag, Versicherungsrecht (Haftpflicht/Kasko), Endabnahme | ✅ Annahme/KV, Gewährleistung/Garantie/Produkthaftung, Prüfmethoden, Ersatzteile/Kfz-GVO, Versicherung, Kalkulation |
+| 2 Karosserie und Fahrzeugrahmen | Korrosion, Richtmethoden, Fahrwerksabweichungen, Verglasung mit Sensoren (Regensensor, Spurassistent …), Typisierung und Umbauten | ✅ Korrosion, Verbindungstechnik, Vermessung/Richten, Verglasung mit ADAS-Kamera, Umbauten/Typisierung, Planskizze |
+| 3 Motortechnik und Kraftstoffsysteme | Antriebsarten (Verbrenner, E-Motor, Brennstoffzelle), Sicherheitsvorschriften (ASchG, ISO 50110 für HV, ÖVGW G95 für Erdgas), Abgasanlagen und Abgasnachbehandlung (z. B. Harnstoffeinspritzung), Manipulation | ✅ Motorgrundlagen und Diagnose, Kraftstoffsysteme, Abgasnachbehandlung/AU, Manipulation, CNG/LPG/Brennstoffzelle |
+| 4 Antriebsstrang und Kraftübertragung | Kupplungssysteme, Getriebe, Antriebswellen, Differenziale, Reifen/Felgen/RDKS, Reifenlabel | ✅ Kupplung/ZMS/DKG, Getriebe, Wellen/Differenzial/Allrad, Reifen/Felgen/Reifenlabel, RDKS |
+| 5 KFZ-Elektrik | Energiespeicher (Starter-, Traktionsbatterie), HV-Systeme und Normen (ISO 50110, OVE R 19), Lade- und Startsysteme, Rekuperation, Ladesysteme AC/DC, Zündanlagen | ✅ Batterie, Laden/Starten, HV, Bordnetz, Beleuchtung, Xenon/LED, Zündanlage |
+| 6 Fahrwerk | Lenksystem und Lenkgeometrie, Bremssysteme und Prüfmethoden, § 57a KFG | ✅ Bremshydraulik, Bremsprüfung, Lenkung, Geometrie/Vermessung, Federung/Dämpfung, § 57a (inkl. Fristen ab 19.05.2027) |
+| 7 KFZ-Elektronik | eCall, Schnittstellen und PIN-Belegung von Steuergeräten, OBD-Diagnose, Protokolle, Telematik, Komfortsysteme (Keyless, Klima …), Codierung, ADAS (ABS, ESP, Airbag, Spurwechsel …) | ✅ Bussysteme, Sensoren/Aktoren, OBD, Steuergeräte/Codierung, ABS/ESP, Airbag/ADAS, Komfort/Wegfahrsperre/eCall |
+| 8 Sicherheit, Gesundheit, Umwelt | ASchG, Unfallverhütung, AUVA, Arbeitsplatzevaluierung, Betriebsmittel (HV, Klimagase, Gas), betriebsanlagenrechtliche Maßnahmen (z. B. Feuerlöscher, Fluchtwege), AWG, Altfahrzeugverordnung, Ölabscheider, Altstoffe | ✅ ASchG/AUVA/Evaluierung, Arbeitsmittel und -stoffe, Kältemittel/Gas/HV-Fahrzeuge, Brandschutz/Erste Hilfe, Abfall/Gewässerschutz |
+| Modul 3 Rechnen/Kalkulation | Angewandte Mathematik, Fachkalkulation, Schadenskalkulation | ✅ Rechentraining Elektrik, Fach- und Schadenskalkulation, Rechenfälle mit Zahleneingabe in allen Bereichen |
+| Modul 3 Zeichnen | Schaltpläne, Planskizzen für Umbauten | 🟡 Schaltplan lesen (P9) und Planskizzen verstehen ✅; selbst zeichnen ⬜ |
 | Modul 2 Fachgespräch | Mündliche Prüfung mit 10–18 Lernergebnissen | ⬜ |
 
-**Fazit:** Die App deckt heute vor allem Bereich 5 und Teile von 7 ab. Für die Meisterprüfung fehlen die mechanischen
-Bereiche, Service/Kalkulation, Recht und Sicherheit sowie ein Prüfungsmodus.
+**Fazit (Stand 07.12.2026):** Alle acht Qualifikationsbereiche haben geprüfte Lerninhalte mit Quellen (siehe README,
+Abschnitt Paket 10). Es fehlen noch das Zeichnen von Plänen, der Fachgespräch-Trainer (Modul 2) und Probeprüfungen im
+Format von Modul 3 (Paket M8).
 
 ## Vorschlag: Ausbau zur Meister-Lern-App
 
@@ -86,13 +87,13 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 |---|---|---|
 | M0 ✅ | Umbau: Gliederung nach den 8 Bereichen und Modulen, Seite „Meister“ mit Anrechnung, Notenrechner nach § 19 | alle |
 | P9 ✅ | Schaltplan lesen am Beispiel Beleuchtung, Blinker, Scheinwerfer, Anhängersteckdose | Modul 3 Zeichnen, Bereich 5 |
-| M1 | Service und Inspektion, Kostenvoranschlag, Fach- und Schadenskalkulation, Versicherung | Bereich 1, Modul 3 |
-| M2 | Fahrwerk: Bremsen, Lenkung und Geometrie, Reifen/Felgen/RDKS, § 57a | Bereiche 4 und 6 |
-| M3 | Antriebsstrang: Kupplung, Getriebe, Antriebswellen, Differenzial | Bereich 4 |
-| M4 | Motortechnik, Kraftstoffsysteme, Abgasnachbehandlung, Zündung, Einspritzung, OBD (inkl. P10) | Bereiche 3, 5, 7 |
-| M5 | Komfortelektronik, Fahrerassistenz, eCall, Codierung (P11, P12) | Bereich 7 |
-| M6 | Karosserie, Werkstoffe und Verbindungstechnik, Verglasung, Umbauten und Typisierung | Bereich 2, Modul 1 B |
-| M7 | Arbeitssicherheit, Umweltschutz, Recht (ASchG, AWG, Altfahrzeuge, Klimagase) | Bereich 8 |
+| M1 ✅ | Service und Inspektion, Kostenvoranschlag, Fach- und Schadenskalkulation, Versicherung | Bereich 1, Modul 3 |
+| M2 ✅ | Fahrwerk: Bremsen, Lenkung und Geometrie, Reifen/Felgen/RDKS, § 57a | Bereiche 4 und 6 |
+| M3 ✅ | Antriebsstrang: Kupplung, Getriebe, Antriebswellen, Differenzial | Bereich 4 |
+| M4 ✅ | Motortechnik, Kraftstoffsysteme, Abgasnachbehandlung, Zündung, Einspritzung, OBD (inkl. P10) | Bereiche 3, 5, 7 |
+| M5 ✅ | Komfortelektronik, Fahrerassistenz, eCall, Codierung (P11, P12) | Bereich 7 |
+| M6 ✅ | Karosserie, Werkstoffe und Verbindungstechnik, Verglasung, Umbauten und Typisierung | Bereich 2, Modul 1 B |
+| M7 ✅ | Arbeitssicherheit, Umweltschutz, Recht (ASchG, AWG, Altfahrzeuge, Klimagase) | Bereich 8 |
 | M8 | Fachgespräch-Trainer Modul 2 und Probeprüfungen Modul 3 mit den Zeiten der MPO | Module 2 und 3 |
 | P13 | Hochvolt vertiefen | Bereich 5 |
 

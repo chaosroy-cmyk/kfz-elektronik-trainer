@@ -56,6 +56,8 @@ Arbeiten nur mit Qualifikation und nach Herstellervorgabe.“
 | `icons/` | SVG-Quellen sowie PNGs (192, 512, maskable, apple-touch) |
 | `_headers` | Cache- und Sicherheits-Header für Cloudflare Pages |
 | `tools/test-engine.mjs` | `node --test tools/test-engine.mjs` prüft FACTS, Netzlisten, Fälle, Engine und alle Rechenmodelle gegen Handrechnung |
+| `inhalte/*.json` | geprüfte Lerninhalte je Qualifikationsbereich (Themen, Fälle, Fachwerte mit Quelle und Zitat) |
+| `tools/inhalte-einbauen.py`, `tools/inhalt-pruefen.mjs` | Lerninhalte in `index.html` einbauen bzw. ihre Form prüfen |
 | `tools/smoke.cjs` | `node tools/smoke.cjs [--shots <ordner>]` ist der Browser-Rauchtest (Playwright) und prüft auch den Offline-Start |
 
 Nach jeder Änderung an einer gecachten Datei `CACHE` in `sw.js` hochzählen.
@@ -277,9 +279,68 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   sichert das. Titel, die die Lösung verrieten, sind neutral. Verständnisfragen stehen vor den Labor-Fällen.
 - **Code:** Scheinwerfer-Fall bei 0,8–1,0 m zeigt beide Wertepaare, Blinkerlabor in Sekunden mit Textalternative,
   Tastaturfokus im Anhängerlabor, breite Schaltpläne seitlich verschiebbar, Messwerte der neuen Netzfälle im Test.
-- **Offene Vorschläge** (nächste Pakete): Rechenaufgaben mit freier Zahleneingabe statt Auswahl, je falscher Antwort
-  eine eigene Rückmeldung, Aufgaben „Prüfschritte ordnen“, „Wo misst du als Nächstes?“, Messprotokoll auswerten,
-  Messgerät richtig anschließen, Schaltplan lesen ohne Labor, Umbau planen, LED/Xenon.
+- **Vorschläge des Rats** sind mit Paket 10 umgesetzt (siehe unten); offen bleibt „Wo misst du als Nächstes?“ als eigener Aufgabentyp.
+
+## Paket 10 und geprüfte Lerninhalte aller Qualifikationsbereiche
+
+- **Neue Aufgabentypen:** Rechenfälle mit freier Zahleneingabe (`typ: "zahl"`, Toleranz relativ, typische Fehlrechnungen mit
+  eigener Rückmeldung), Rückmeldung `warum` zu jeder falschen Auswahlantwort, Prüfschritte ordnen (`reihenfolge`), Messgerät
+  anschließen, Messprotokoll auswerten, Schaltplan lesen ohne Labor und Umbau planen.
+- **Lerninhalte als Daten:** Jeder Bereich liegt als JSON in `inhalte/` (Format und Regeln: [docs/INHALTE-FORMAT.md](docs/INHALTE-FORMAT.md)).
+  `python3 tools/inhalte-einbauen.py inhalte/*.json` schreibt sie in den Block `INHALTE` des Kerns; daraus entstehen die
+  FACTS-Gruppen `bereich_<id>` (Fachwerte mit Quelle und wörtlichem Zitat der Fundstelle), die Fälle in `AUFGABEN` und die
+  Wissensthemen mit Funktion, Aufbau, Fehler und Quellenliste. `node tools/inhalt-pruefen.mjs <datei>` prüft die Form.
+- **Prüfweg:** Jede Datei hat ein Agent aus den Quellen erstellt; ein zweiter, unabhängiger Agent hat jedes Zitat an der Quelle
+  (RIS in der geltenden Fassung, EUR-Lex, UNECE, Herstellerunterlagen) und jeden Fall auf genau eine richtige Lösung geprüft und
+  alle Rechenfälle nachgerechnet. Seine Korrekturen sind eingearbeitet; Aussagen, die nur ein Herstellerbeispiel belegt, sind als
+  solches gekennzeichnet. Neuere Rechtslagen stehen mit Datum im Text (z. B. § 57a-Fristen 4-2-2-2-1 ab 19.05.2027 nach
+  BGBl. I Nr. 79/2026, Next Generation eCall nach VO (EU) 2024/1180, Euro 7).
+- **HV-Hinweis:** Wissensthemen, die HV-Systeme behandeln, tragen `"hv": true` und zeigen oben auf Themen- und Fallseite den
+  Sicherheitshinweis; ein Test erzwingt das.
+- **Umfang:** 40 Themen, 385 Fälle, 559 Fachwerte mit Quelle.
+
+| Bereich | Thema | Fälle | davon Rechnen | davon Reihenfolge |
+|---|---|---|---|---|
+| 1 Service und Inspektion | Fahrzeugannahme, Arbeitsauftrag, Kostenvoranschlag und Übergabe | 10 | 1 | 1 |
+| 1 Service und Inspektion | Gewährleistung, Garantie, Produkthaftung und Kulanz | 10 | 1 | 1 |
+| 1 Service und Inspektion | Prüfmethoden und Diagnosestrategie | 9 | 0 | 1 |
+| 1 Service und Inspektion | Ersatzteilarten, Kfz-GVO und Kundenaufklärung | 9 | 1 | 1 |
+| 1 Service und Inspektion | Kfz-Versicherung und Schadensabwicklung | 9 | 1 | 1 |
+| 1 Service und Inspektion | Fach- und Schadenskalkulation | 11 | 6 | 1 |
+| 2 Karosserie und Fahrzeugrahmen | Korrosion und Korrosionsschutz an der Karosserie | 10 | 1 | 1 |
+| 2 Karosserie und Fahrzeugrahmen | Fügeverfahren an der Karosserie (HV-Hinweis oben) | 9 | 1 | 1 |
+| 2 Karosserie und Fahrzeugrahmen | Karosserievermessung, Richtbank und Unfalldiagnose | 9 | 1 | 1 |
+| 2 Karosserie und Fahrzeugrahmen | Fahrzeugverglasung: Sicherheitsglas, Einkleben, Sensoren | 10 | 1 | 1 |
+| 2 Karosserie und Fahrzeugrahmen | Umbauten und Änderungen: Anzeige, Genehmigung, Eintragung | 10 | 1 | 1 |
+| 2 Karosserie und Fahrzeugrahmen | Planskizze und Schaltplan für Umbau und Typisierung | 9 | 1 | 1 |
+| 3 Motortechnik und Kraftstoffsysteme | Motorgrundlagen und mechanische Motordiagnose | 9 | 3 | 2 |
+| 3 Motortechnik und Kraftstoffsysteme | Gemischbildung und Kraftstoffsysteme | 9 | 1 | 2 |
+| 3 Motortechnik und Kraftstoffsysteme | Abgasnachbehandlung und Abgasuntersuchung | 9 | 2 | 1 |
+| 3 Motortechnik und Kraftstoffsysteme | Manipulation an emissionsrelevanten Bauteilen: Recht und Folgen | 9 | 1 | 1 |
+| 3 Motortechnik und Kraftstoffsysteme | Gasantriebe (CNG, LPG) und Brennstoffzellenfahrzeuge (HV-Hinweis oben) | 9 | 2 | 1 |
+| 4 Antriebsstrang und Kraftübertragung | Kupplung, Zweimassenschwungrad und Doppelkupplung | 10 | 0 | 1 |
+| 4 Antriebsstrang und Kraftübertragung | Schalt- und Automatikgetriebe, Übersetzung und Getriebediagnose | 10 | 3 | 1 |
+| 4 Antriebsstrang und Kraftübertragung | Gelenkwellen, Antriebswellen, Ausgleichsgetriebe und Allrad | 9 | 1 | 1 |
+| 4 Antriebsstrang und Kraftübertragung | Reifen und Felgen: Bezeichnung, Recht und Kennzeichnung | 9 | 1 | 1 |
+| 4 Antriebsstrang und Kraftübertragung | Reifendruckkontrollsysteme (RDKS) | 9 | 1 | 1 |
+| 5 KFZ-Elektrik | Xenon, LED und Licht nachrüsten | 13 | 2 | 2 |
+| 5 KFZ-Elektrik | Zündanlage, Zündkerze und Zündoszillogramm | 10 | 3 | 2 |
+| 6 Fahrwerk | Hydraulische Bremsanlage und Bremsflüssigkeit | 10 | 2 | 1 |
+| 6 Fahrwerk | Bremsprüfung, ABS/ESP und Ersatzteile | 11 | 2 | 1 |
+| 6 Fahrwerk | Lenksysteme: mechanisch, hydraulisch, elektrisch, elektronisch | 9 | 1 | 1 |
+| 6 Fahrwerk | Lenkgeometrie und Fahrwerksvermessung | 10 | 2 | 1 |
+| 6 Fahrwerk | Wiederkehrende Begutachtung nach § 57a KFG („Pickerl“) | 10 | 2 | 1 |
+| 6 Fahrwerk | Federung und Dämpfung: Prüfung, Fehler, Tieferlegung | 9 | 1 | 1 |
+| 7 KFZ-Elektronik | OBD-Diagnose: Stecker, Protokolle, Fehlercodes und Zugangsrecht | 9 | 1 | 1 |
+| 7 KFZ-Elektronik | Steuergeräte: Versorgung, Pinbelegung, Codierung und Programmierung | 10 | 1 | 1 |
+| 7 KFZ-Elektronik | ABS und ESP: Raddrehzahlsensoren, Regelung und Diagnose | 10 | 1 | 1 |
+| 7 KFZ-Elektronik | Airbag, Gurtstraffer und Fahrerassistenzsysteme (ADAS) (HV-Hinweis oben) | 11 | 1 | 2 |
+| 7 KFZ-Elektronik | Komfortsysteme, Wegfahrsperre und eCall | 11 | 1 | 1 |
+| 8 Sicherheit, Gesundheit, Umwelt | Arbeitnehmerschutz im Betrieb: Pflichten, Evaluierung, Unterweisung | 9 | 1 | 1 |
+| 8 Sicherheit, Gesundheit, Umwelt | Arbeitsmittel und Arbeitsstoffe sicher einsetzen (HV-Hinweis oben) | 9 | 1 | 1 |
+| 8 Sicherheit, Gesundheit, Umwelt | Kältemittel, Klimaservice und Fahrzeuge mit Gas- oder HV-Antrieb (HV-Hinweis oben) | 9 | 1 | 1 |
+| 8 Sicherheit, Gesundheit, Umwelt | Brandschutz, Fluchtwege und Erste Hilfe (HV-Hinweis oben) | 9 | 2 | 1 |
+| 8 Sicherheit, Gesundheit, Umwelt | Abfall und Gewässerschutz in der Kfz-Werkstatt (HV-Hinweis oben) | 9 | 1 | 1 |
 
 ## Stand der Arbeitspakete
 
@@ -302,7 +363,11 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - [x] **Ausbau dünner Themen** auf mindestens 6 Fälle je Thema (Verständnis, Messstrategie, Rechnen)
 - [x] **Paket M0** Umbau zur Meister-App: Gliederung nach den 8 Qualifikationsbereichen, Seite „Meister“ mit Modulen,
       Anrechnung und Notenrechner nach § 19
-- [ ] **Pakete 10–13 und M1–M8** Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
+- [x] **Paket 10** Rechenfälle mit Zahleneingabe, Rückmeldung je falscher Antwort, Reihenfolge-, Anschluss-, Protokoll- und
+      Planaufgaben, Thema Xenon/LED nachrüsten
+- [x] **Pakete M1–M7** Lerninhalte für alle acht Qualifikationsbereiche (Service, Karosserie, Motor, Antriebsstrang, Zündung,
+      Fahrwerk, Elektronik, Sicherheit/Umwelt), unabhängig gegengeprüft
+- [ ] **Pakete 11–13 und M8** Ausbau, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
       (die frühere Trainer-`index.html` mit 14 Fällen ist nicht mehr vorhanden; die Inhalte entstehen neu)
 
 ## Offene Punkte (TODO-PRUEFEN)

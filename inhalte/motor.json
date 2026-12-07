@@ -1,0 +1,2302 @@
+{
+ "bereich": "motor",
+ "quellen": {
+  "kfg": "KFG 1967 (Kraftfahrgesetz), §§ 33, 57a, 134, RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384",
+  "pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV), § 10 und Anlage 6 (Katalog der Prüfpositionen, Pkt. 8.2), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794",
+  "aschg": "ArbeitnehmerInnenschutzgesetz (ASchG), §§ 4 und 14, RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008910",
+  "vo715": "Verordnung (EG) Nr. 715/2007 (Euro 5/6), konsolidierte Fassung 01.09.2020, Art. 3 und Art. 5, EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02007R0715-20200901",
+  "euro7": "Verordnung (EU) 2024/1257 (Euro 7), EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32024R1257",
+  "vo858": "Verordnung (EU) 2018/858 (Genehmigung und Marktüberwachung), Art. 84 und 85, EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32018R0858",
+  "r110": "UN-Regelung Nr. 110 (CNG/LNG-Bauteile), deutsche Fassung ABl. L 166 vom 30.6.2015, EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:42015X0630(01)",
+  "r67": "UN-Regelung Nr. 67 (Flüssiggas-Ausrüstung), deutsche Fassung ABl. L 285 vom 20.10.2016, EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=uriserv:OJ.L_.2016.285.01.0001.01.DEU",
+  "r134": "UN-Regelung Nr. 134 (Wasserstoff- und Brennstoffzellenfahrzeuge), deutsche Ursprungsfassung ABl. L 129 vom 17.5.2019 (seither geändert, siehe Anmerkung), EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:42019X0795",
+  "fbhm099": "DGUV Fachbereich AKTUELL FBHM-099 „Gasantriebssysteme in Fahrzeugen“, Stand 06.11.2018 (deutsche Unfallversicherung, fachlich übertragbar) : https://publikationen.dguv.de/widgets/pdf/download/article/3528",
+  "dguv319": "DGUV Information 209-011 „Gasschweißen“, Ausgabe Oktober 2018, Abschnitt Brenngase : https://publikationen.dguv.de/widgets/pdf/download/article/319",
+  "dguv5109": "DGUV Information 205-042, Tabelle Gaseigenschaften (Wasserstoff, Flüssiggas, Erdgas) : https://publikationen.dguv.de/widgets/pdf/download/article/5109",
+  "omv": "OMV Österreich, Tankanleitung Erdgas (CNG) an OMV-Tankstellen, 2024 : https://www.omv.at/downloads/2024/10/a769cc6c-72f1-30cb-253f-056f7b377f1c/tankanleitung.pdf",
+  "dinG95": "DIN Media, Normeintrag ÖVGW G 95 „CNG-Kraftstoffanlagen für Kraftfahrzeuge und Arbeitsfahrzeuge - Ausführung, Einbau, Genehmigung und Betrieb“ (nur Titel; aktuelle Ausgabe bei der ÖVGW prüfen) : https://din.de/de/wdc-beuth:din21:359869930",
+  "basf": "BASF, Produktseite AdBlue (AUS 32 nach ISO 22241) : https://chemicals.basf.com/global/en/Monomers/adblue.html",
+  "basfTds": "BASF, Technical Data Sheet AdBlue (Harnstoffgehalt nach ISO 22241-2) : https://chemicals.basf.com/dam/jcr:402f0ad1-7313-383f-a70a-cb24b834cf00/basf/chemicals/global/monomers/documents-/TDS_AdBlue_e.pdf",
+  "gerstl": "Gerstl, H.: Wechselwirkung des Rußes und der Entstickung im Abgasstrang, Dissertation TU Wien 2017 (Kapitel DOC, SCR, DPF) : https://repositum.tuwien.at/bitstream/20.500.12708/79811/1/Gerstl%20Herbert%20-%202017%20-%20Wechselwirklung%20des%20Russes%20und%20der%20Entstickung%20im...pdf",
+  "denso": "DENSO, Zündkerzen-Handbuch (deutsch): Zündanlage, Zündzeitpunkt, Verbrennung, Abgas, Zündspannung : https://assets.denso-am.eu/production/attachments/Spark-Plug-Manual-German-web_v2.pdf",
+  "beruZk": "BERU (BorgWarner), „Alles über Zündkerzen“, Technische Information (Kopie auf Händlerseite gehostet) : https://www.tmf-racing.net/bilder/produkte/datenblatt/de-all-about-spark-plugs.pdf",
+  "beruZs": "BERU (BorgWarner), „All about ignition coils“, Technical Information No. 07 (englisch) : https://www.techtips.ie/BERU/all-about-ignition-coils.pdf",
+  "hellaZs": "HELLA, Kurz-Info Zündspulen : https://www.hella.com/partnerworld/assets/documents/1869_KI_Ignition_Coils_HELLA_DE.pdf",
+  "hellaZk": "HELLA, Kurz-Info Zündkerzen (Wärmebereichs-Vergleichstabelle) : https://www.hella.com/partnerworld/assets/documents/1611_KI_Zuendkerzen_HELLA_DE.pdf",
+  "hellaHdp": "HELLA TechWorld, Kraftstoff-Hochdruckpumpe prüfen : https://www.hella.com/techworld/de/technik/sensoren-und-aktuatoren/kraftstoff-hochdruckpumpe-pruefen/",
+  "hellaEv": "HELLA, Technische Information Einspritzventile (2000) : https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_einspritzventile1.pdf",
+  "boschCrsPiezo": "Bosch Mobility, Produktzusammenfassung Common-Rail-System mit Piezo-Injektoren (2025) : https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/diesel-common-rail-system-piezo/ps_summary_common-rail-system-with-piezo-injectors_de_16x9_20250818.pdf",
+  "boschCrsMv": "Bosch Mobility, Produktzusammenfassung Common-Rail-System mit Magnetventil-Injektoren (2025) : https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/diesel-common-rail-system-solenoid/ps_summary_common-rail-system-with-solenoid-injectors_de_16x9_20250818.pdf",
+  "boschBde": "Bosch Mobility, Produktzusammenfassung Benzin-Direkteinspritzung (2025) : https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/gasoline-direct-injection/ps_summary_gasoline_direct-injection_de_16x9_20250818.pdf",
+  "boschRail": "Bosch Mobility, Produktzusammenfassung Hochdruck-Rail für Common-Rail-Systeme (2025) : https://www.bosch-mobility.com/media/global/solutions/passenger-cars-and-light-commercial-vehicles/powertrain-solutions/diesel-common-rail-system-piezo/high-pressure-rail/ps_summary_high-pressure-rail-for-common-rail-systems_de_16x9_20250818.pdf",
+  "laser": "Laser Tools, Bedienungsanleitung 5260 Rücklaufmengen-Prüfset (Hersteller-Anleitung) : https://www.lasertools.co.uk/items/PDF/Products/5260_Instructions_DE.pdf",
+  "hazet": "HAZET, Anwendungshinweis Druckverlust-Tester 4795-1 (Hersteller-Anleitung) : https://hazet.de/asset/download/d674d905-27a9-42f8-9f5f-317b74cd0487",
+  "bgs62646": "BGS technic, Bedienungsanleitung Druckverlusttester 62646 (Kopie auf Händlerseite) : https://media.contorion.de/content/pdf/bgs_technic/de/62646_d_e_f_s_i.pdf",
+  "bgs9669": "BGS technic, Bedienungsanleitung Kompressionstester 9669 (Kopie auf Händlerseite) : https://media.contorion.de/content/pdf/bgs/de/9669_d_e_f_s.pdf",
+  "motometer": "MOTOMETER, Bedienungsanleitung Kompressionsdruckschreiber KPS : https://motometer.de/wp-content/uploads/2025/01/KPS_Bedienungsanleitung_manual.pdf",
+  "europa": "Europa-Lehrmittel, Praxisorientiertes Rechnen Kraftfahrzeugtechnik, Leseprobe (Hubraum, Verdichtung, Leistung) : https://www.europa-lehrmittel.de/leseprobe/22307-1.pdf"
+ },
+ "werte": [
+  {
+   "key": "mgEps",
+   "t": "Verdichtungsverhältnis ε",
+   "v": null,
+   "u": null,
+   "text": "ε = (Vh + Vc) / Vc",
+   "s": "belegt",
+   "q": "europa",
+   "zitat": "Das Verdichtungsverhältnis ε bezeichnet das Verhältnis von größtem Verbrennungsraum zu kleinstem Verbrennungsraum."
+  },
+  {
+   "key": "mgVh",
+   "t": "Hubraum je Zylinder und Gesamthubraum",
+   "v": null,
+   "u": null,
+   "text": "Vh = d² · π · s / 4; VH = Vh · z; Vc wird durch Auslitern bestimmt",
+   "s": "belegt",
+   "q": "europa",
+   "zitat": "d2 ∙ π ∙ s",
+   "n": "Formel aus dem Rechenbuch; Vc „wird in der Praxis durch Auslitern bestimmt“."
+  },
+  {
+   "key": "mg9550",
+   "t": "Faktor der Leistungsformel P = M · n / 9550",
+   "v": 9550,
+   "u": null,
+   "text": "P in kW, M in Nm, n in 1/min",
+   "s": "belegt",
+   "q": "europa",
+   "zitat": "Der Faktor 9550 im Nenner der Leistungsformel dient der Angleichung der Einheiten."
+  },
+  {
+   "key": "mgKompTemp",
+   "t": "Motortemperatur bei der Kompressionsprüfung",
+   "v": 80,
+   "u": "°C",
+   "text": "ca. 80 °C (Angabe des Prüfgeräteherstellers)",
+   "s": "sekundaer",
+   "q": "motometer",
+   "zitat": "Motortemperatur ca. 80 °C",
+   "n": "Angabe eines Prüfgeräteherstellers; Fahrzeugherstellerangabe hat Vorrang."
+  },
+  {
+   "key": "mgKompDiff",
+   "t": "Abweichung der Zylinder untereinander (Richtwert Prüfgerätehersteller)",
+   "v": 10,
+   "u": "%",
+   "text": "nicht mehr als 10 % Unterschied; verbindlich ist die fahrzeugspezifische Serviceliteratur",
+   "s": "sekundaer",
+   "q": "bgs9669",
+   "zitat": "Die Messwert-Differenz der einzelnen Zylinder zueinander sollten nicht mehr als 10% betragen."
+  },
+  {
+   "key": "mgKompSoll",
+   "t": "Kompressionsdruck Sollwert",
+   "v": null,
+   "u": null,
+   "text": "nach Herstellervorgabe",
+   "s": "herstellerabhaengig",
+   "q": "bgs9669",
+   "zitat": "Beachten Sie die Angaben in der fahrzeugspezifischen Serviceliteratur."
+  },
+  {
+   "key": "mgDvtNull",
+   "t": "Abgleich des Druckverlusttesters",
+   "v": null,
+   "u": "%",
+   "text": "Zeiger vor dem Ankuppeln an den Zylinder auf 0 % stellen",
+   "s": "belegt",
+   "q": "hazet",
+   "zitat": "Druckregelventil 3 so lange drehen, bis der Zeiger des Instruments auf 0% steht"
+  },
+  {
+   "key": "mgDvtSoll",
+   "t": "Zulässiger Druckverlust",
+   "v": null,
+   "u": null,
+   "text": "nach Herstellervorgabe; Farbfelder am Tester sind Angaben des Testerherstellers",
+   "s": "herstellerabhaengig",
+   "q": "hazet",
+   "zitat": "Die Leckstelle wird durch Abhören der Luftgeräusche oder durch Fühlen der entweichenden Luft lokalisiert"
+  },
+  {
+   "key": "mgDvt100",
+   "t": "Anzeige von etwa 100 % Druckverlust",
+   "v": 100,
+   "u": "%",
+   "text": "deutet höchstwahrscheinlich auf Kolben nicht im OT des Verdichtungstakts hin",
+   "s": "belegt",
+   "q": "bgs62646",
+   "zitat": "Wird ein hoher Druckverlust von z.B. 100% angezeigt, liegt dies höchstwahrscheinlich daran, dass der Kolben sich nicht im oberen Totpunkt des Verdichtungstaktes befindet."
+  },
+  {
+   "key": "mgZkd",
+   "t": "Zwei benachbarte Zylinder mit niedrigem Kompressionsdruck",
+   "v": null,
+   "u": null,
+   "text": "Zylinderkopfdichtung prüfen",
+   "s": "belegt",
+   "q": "motometer",
+   "zitat": "Die Zylinderkopfdichtung ist zu prüfen, wenn zwei nebeneinander liegende Zylinder niederen Druck aufweisen."
+  },
+  {
+   "key": "ksCrsPiezo",
+   "t": "Systemdruck Common Rail mit Piezo-Injektoren (Bosch)",
+   "v": 2700,
+   "u": "bar",
+   "text": "bis zu 2 700 bar",
+   "s": "belegt",
+   "q": "boschCrsPiezo",
+   "zitat": "Diesel-Einspritzsystem für bis zu 2 700 bar Systemdruck"
+  },
+  {
+   "key": "ksCrsMv",
+   "t": "Systemdruck Common Rail mit Magnetventil-Injektoren (Bosch)",
+   "v": 2500,
+   "u": "bar",
+   "text": "bis zu 2 500 bar",
+   "s": "belegt",
+   "q": "boschCrsMv",
+   "zitat": "2 500 bar Systemdruck"
+  },
+  {
+   "key": "ksBde",
+   "t": "Systemdruck Benzin-Direkteinspritzung (Bosch)",
+   "v": 350,
+   "u": "bar",
+   "text": "bis zu 350 bar",
+   "s": "belegt",
+   "q": "boschBde",
+   "zitat": "Bis zu 350 bar"
+  },
+  {
+   "key": "ksRail",
+   "t": "Druckregelung am Rail (Bosch)",
+   "v": 60000,
+   "u": "Druckprüfungen pro Minute",
+   "text": "über 60 000 Überprüfungen des Drucks pro Minute",
+   "s": "belegt",
+   "q": "boschRail",
+   "zitat": "Über 60 000 Überprüfungen des Drucks pro Minute"
+  },
+  {
+   "key": "ksNd",
+   "t": "Niederdruck Benzin-Direkteinspritzung",
+   "v": 6.0,
+   "u": "bar",
+   "text": "vom Steuergerät bedarfsgerecht geregelt, typisch einige bar (Hella allgemein: bis zu 6,0 bar; im Hella-Beispielfahrzeug 4,0 bis 7,0 bar); Sollwerte nach Herstellervorgabe",
+   "s": "belegt",
+   "q": "hellaHdp",
+   "zitat": "Der Systemdruck im Niederdruckkreis wird vom Motorsteuergerät bedarfsgerecht geregelt und kann systemspezifisch bis zu 6,0 Bar betragen.",
+   "n": "Im selben Hella-Artikel (Beispiel Golf V 1,6 TSI): „Der Kraftstoffdruck sollte laut Herstellerangabe zwischen 4,0 bis 7,0 Bar betragen“."
+  },
+  {
+   "key": "ksHd",
+   "t": "Hochdruck Benzin-Direkteinspritzung",
+   "v": null,
+   "u": "bar",
+   "text": "je nach Systemkonfiguration 50 bis 350 bar geregelt; Sollwerte nach Herstellervorgabe",
+   "s": "belegt",
+   "q": "hellaHdp",
+   "zitat": "entsprechend der jeweiligen Systemkonfiguration von 50 bis 350 Bar geregelt"
+  },
+  {
+   "key": "ksEvR",
+   "t": "Spulenwiderstand eines Einspritzventils",
+   "v": null,
+   "u": "Ohm",
+   "text": "nach Herstellervorgabe",
+   "s": "herstellerabhaengig",
+   "q": "hellaEv",
+   "zitat": "Spulen der Einspritzventile auf Durchgang prüfen.",
+   "n": "Die Hella-Unterlage nennt einen Sollwert nur beispielhaft für einen einzelnen Hersteller."
+  },
+  {
+   "key": "ksLaser",
+   "t": "Abbruch der Rücklaufmengenmessung",
+   "v": 75,
+   "u": "% Füllstand",
+   "text": "Motor abstellen, wenn ein Messbehälter etwa 75 % gefüllt ist (Anleitung des Prüfgeräteherstellers)",
+   "s": "sekundaer",
+   "q": "laser",
+   "zitat": "Beobachten Sie die Flaschen und stoppen Sie den Motor, wenn sie ungefähr zu 75% gefüllt sind.",
+   "n": "Grenzwerte für die Rücklaufmenge nach Herstellervorgabe."
+  },
+  {
+   "key": "agStoech",
+   "t": "Stöchiometrisches Luft-Kraftstoff-Verhältnis Benzin",
+   "v": 14.7,
+   "u": "kg Luft je kg Kraftstoff",
+   "text": "14,7 : 1 entspricht λ = 1",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "14,7/1"
+  },
+  {
+   "key": "agFenster",
+   "t": "Lambda-Fenster des Dreiwegekatalysators",
+   "v": null,
+   "u": null,
+   "text": "λ ca. 0,97 bis 1,03",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "von ca. Lambda 0,97 bis ca. 1,03"
+  },
+  {
+   "key": "agLuft",
+   "t": "Zusammensetzung der Luft",
+   "v": null,
+   "u": null,
+   "text": "rund 78 % Stickstoff und 21 % Sauerstoff",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "78 % Stickstoff und rund 21 % Sauerstoff"
+  },
+  {
+   "key": "agNox",
+   "t": "Temperaturschwelle starke NOx-Bildung",
+   "v": 1600,
+   "u": "°C",
+   "text": "NOx steigt stark bei Sauerstoffüberschuss und über 1.600 °C",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "Die NOx-Konzentration steigt beträchtlich, wenn ein Sauerstoffüberschuss (mageres Gemisch) vorhanden ist und die Verbrennungstemperaturen 1.600 °C überschreiten."
+  },
+  {
+   "key": "agAgr",
+   "t": "Abgasrückführrate",
+   "v": null,
+   "u": "%",
+   "text": "etwa 5 bis 15 % des Abgases, bei Volllast normalerweise keine AGR",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "etwa 5 % bis 15 % des Abgases in das Einlasssystem zurückgeführt"
+  },
+  {
+   "key": "agUrea",
+   "t": "Harnstoffgehalt AdBlue / AUS 32",
+   "v": 32.5,
+   "u": "%",
+   "text": "32,5 % Harnstoff in demineralisiertem Wasser, Norm ISO 22241",
+   "s": "belegt",
+   "q": "basf",
+   "zitat": "AdBlue® is a high-purity, synthetically produced 32.5% solution of urea."
+  },
+  {
+   "key": "agUreaTol",
+   "t": "Harnstoffgehalt nach ISO 22241-2 (Spezifikation)",
+   "v": null,
+   "u": "% (m/m)",
+   "text": "31,8 bis 33,2 %",
+   "s": "belegt",
+   "q": "basfTds",
+   "zitat": "31.8 – 33.2"
+  },
+  {
+   "key": "agFrost",
+   "t": "Erstarrungstemperatur AdBlue",
+   "v": -11,
+   "u": "°C",
+   "text": "erstarrt bei -11 °C, nach schonendem Auftauen ohne Qualitätsverlust verwendbar",
+   "s": "belegt",
+   "q": "basf",
+   "zitat": "AdBlue ® by BASF solidifies at -11°C."
+  },
+  {
+   "key": "agRuss",
+   "t": "Abbrandtemperatur Ruß mit Sauerstoff",
+   "v": 600,
+   "u": "°C",
+   "text": "ab ca. 600 °C",
+   "s": "belegt",
+   "q": "gerstl",
+   "zitat": "ab einer Temperatur von 600 °C zu brennen beginnt"
+  },
+  {
+   "key": "agCrt",
+   "t": "Rußoxidation mit NO2 (CRT-Effekt)",
+   "v": 250,
+   "u": "°C",
+   "text": "ab ca. 250 °C reagiert NO2 mit Ruß",
+   "s": "belegt",
+   "q": "gerstl",
+   "zitat": "Ab Temperaturen von ca. 250 °C reagiert NO2 mit dem Ruß zu NO und CO2"
+  },
+  {
+   "key": "agAsche",
+   "t": "Asche im Partikelfilter",
+   "v": null,
+   "u": null,
+   "text": "wird bei der Regeneration nicht abgebaut",
+   "s": "belegt",
+   "q": "gerstl",
+   "zitat": "Diese werden bei einer Regeneration nicht reduziert."
+  },
+  {
+   "key": "agAuObd",
+   "t": "Entfall der Abgasmessung bei OBD-Fahrzeugen",
+   "v": null,
+   "u": null,
+   "text": "erstmals zugelassen ab 1. 1. 2006 und alle OBD-Bedingungen erfüllt (Kontrollleuchte, auslesbar, kein abgasrelevanter Fehler, Readiness-Codes > 0 und alle durchgeführt)",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Anzahl der unterstützten Prüfbereitschaftstests (Readiness Codes) > 0"
+  },
+  {
+   "key": "agAuLambda",
+   "t": "Lambda-Grenze Benzin bei der Begutachtung",
+   "v": null,
+   "u": null,
+   "text": "Lambda außerhalb 1 ± 0,03 oder nicht nach Herstellerangabe = schwerer Mangel",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "c) Lambda außerhalb des Bereichs 1 ± 0,03 oder nicht in Übereinstimmung mit Herstellerangaben"
+  },
+  {
+   "key": "agAuHc",
+   "t": "HC-Grenze Benzin mit modernem Abgasnachbehandlungssystem (ohne Herstellerangabe)",
+   "v": 60,
+   "u": "ppm",
+   "text": "HC im Leerlauf über 60 ppm = schwerer Mangel",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "HC-Wert im Leerlauf des Motors über 60 ppm"
+  },
+  {
+   "key": "agAuCo",
+   "t": "CO-Grenze Benzin ab Euro III bzw. Erstzulassung nach 01.07.2002 (ohne Herstellerangabe)",
+   "v": null,
+   "u": "%",
+   "text": "Leerlauf 0,3 %, erhöhter Leerlauf 0,2 %",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "für Kraftfahrzeuge mit erstmaliger Zulassung nach dem 01. Juli 2002 … (d.h. ab EURO III) … → bei Leerlauf des Motors: 0,3 % → bei erhöhter Leerlaufdrehzahl: 0,2 %"
+  },
+  {
+   "key": "agAuK",
+   "t": "Trübungsgrenzen Diesel ohne Herstellerschild-Angabe",
+   "v": null,
+   "u": "m⁻¹",
+   "text": "Saugmotor 2,5; Turbomotor 3,0; ab Euro 4/IV bzw. Erstzulassung nach 1. 7. 2008: 1,5; Euro 6/VI: 0,7",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "i) bei Kraftfahrzeugen mit Saugmotor 2,5 m -1 … ii) bei Kraftfahrzeugen mit Turbomotor 3,0 m -1 … iii) … ab EURO 4 … oder bei Kraftfahrzeugen mit einer erstmaligen Zulassung nach dem 1. Juli 2008 1,5 m –1 … iv) … (Euro 6) … (Euro VI) … 0,7 m –1"
+  },
+  {
+   "key": "maStrafe",
+   "t": "Strafrahmen KFG 1967 § 134 Abs. 1",
+   "v": 10000,
+   "u": "Euro",
+   "text": "Geldstrafe bis zu 10 000 Euro, bei Uneinbringlichkeit Freiheitsstrafe bis zu sechs Wochen; Versuch strafbar",
+   "s": "belegt",
+   "q": "kfg",
+   "zitat": "begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 10 000 Euro, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen"
+  },
+  {
+   "key": "maEu858",
+   "t": "Höchstbetrag Kommissions-Bußgeld je nichtkonformes Fahrzeug",
+   "v": 30000,
+   "u": "EUR",
+   "text": "je nichtkonformes Fahrzeug höchstens 30 000 EUR (gegen Wirtschaftsakteure, Art. 85 VO 2018/858)",
+   "s": "belegt",
+   "q": "vo858",
+   "zitat": "Die von der Kommission verhängten Bußgelder dürfen je nichtkonformes Fahrzeug, System, Bauteil bzw. je nichtkonforme selbstständige technische Einheit den Betrag von 30 000 EUR nicht überschreiten."
+  },
+  {
+   "key": "maEuro7Ab",
+   "t": "Geltungsbeginn Euro 7 für Pkw (M1) und leichte Nutzfahrzeuge (N1)",
+   "v": null,
+   "u": null,
+   "text": "29. November 2026 für neue Fahrzeugtypen, 29. November 2027 für alle Neufahrzeuge",
+   "s": "belegt",
+   "q": "euro7",
+   "zitat": "Sie gilt ab dem 29. November 2026 für neue Fahrzeugtypen der Klassen M1 und N1 … und ab dem 29. November 2027 für Neufahrzeuge der Klassen M1 und N1 …"
+  },
+  {
+   "key": "maAufh715",
+   "t": "Aufhebung der VO (EG) Nr. 715/2007",
+   "v": null,
+   "u": null,
+   "text": "mit Wirkung vom 1. Juli 2030",
+   "s": "belegt",
+   "q": "euro7",
+   "zitat": "Die Verordnung (EG) Nr. 715/2007 wird mit Wirkung vom 1. Juli 2030 aufgehoben."
+  },
+  {
+   "key": "gsCng20",
+   "t": "Arbeitsdruck CNG-Zylinder",
+   "v": 20,
+   "u": "MPa",
+   "text": "20 MPa (200 bar) bei 15 °C",
+   "s": "belegt",
+   "q": "r110",
+   "zitat": "Bei CNG-Zylindern ist dies der stabilisierte Druck von 20 MPa bei einer gleichmäßigen Temperatur von 15 °C."
+  },
+  {
+   "key": "gsCng26",
+   "t": "Maximaler Fülldruck CNG",
+   "v": 26,
+   "u": "MPa",
+   "text": "26 MPa",
+   "s": "belegt",
+   "q": "r110",
+   "zitat": "ein maximaler Fülldruck von 26 MPa zugrunde gelegt"
+  },
+  {
+   "key": "gsCng48",
+   "t": "Sichtprüfung CNG-Zylinder",
+   "v": 48,
+   "u": "Monate",
+   "text": "mindestens alle 48 Monate und bei jedem Wiedereinbau, durch zugelassene oder anerkannte Stelle nach Herstellerangaben",
+   "s": "belegt",
+   "q": "r110",
+   "zitat": "mindestens alle 48 Monate und bei einem Wiedereinbau visuell auf äußere Schäden zu prüfen"
+  },
+  {
+   "key": "gsLpg80",
+   "t": "Füllgrenze LPG-Behälter",
+   "v": 80,
+   "u": "%",
+   "text": "80-%-Füllstoppventil begrenzt auf 80 % des Rauminhalts",
+   "s": "belegt",
+   "q": "r67",
+   "zitat": "ist eine Einrichtung zur Begrenzung der Füllmenge im Behälter auf 80 % des Rauminhaltes."
+  },
+  {
+   "key": "gsLpg8",
+   "t": "Tankdruck LPG bei 20 °C",
+   "v": 8,
+   "u": "bar",
+   "text": "ca. 8 bar bei 20 °C, bei 50 °C ca. das Doppelte",
+   "s": "belegt",
+   "q": "fbhm099",
+   "zitat": "bei einem Tankdruck von ca. 8 bar. Bei Erwärmung auf 50 °C erhöht sich der Tankdruck auf ca. das Doppelte."
+  },
+  {
+   "key": "gsCng200",
+   "t": "Speicherdruck Erdgas (CNG)",
+   "v": 200,
+   "u": "bar",
+   "text": "auf ca. 200 bar verdichtet",
+   "s": "belegt",
+   "q": "fbhm099",
+   "zitat": "auf ca. 200 bar verdichtet"
+  },
+  {
+   "key": "gsH2700",
+   "t": "Tankdruck Druckwasserstoff (CGH2)",
+   "v": 700,
+   "u": "bar",
+   "text": "bis 700 bar bei 15 °C",
+   "s": "belegt",
+   "q": "fbhm099",
+   "zitat": "mit einem Tankdruck bis 700 bar (bei 15 °C)"
+  },
+  {
+   "key": "gsH2Nwp",
+   "t": "Nennbetriebsdruck (NWP) Wasserstoffspeicher",
+   "v": 70,
+   "u": "MPa",
+   "text": "NWP höchstens 70 MPa",
+   "s": "belegt",
+   "q": "r134",
+   "zitat": "müssen einen NWP von 70 MPa oder weniger",
+   "n": "Die zitierte Ursprungsfassung (ABl. L 129/2019) nannte zusätzlich eine Lebensdauer von höchstens 15 Jahren. Nach der 02-Änderungsserie (in Kraft seit 15.06.2024, UN-Dokument E/ECE/324/Rev.2/Add.133/Rev.1/Amend.3: https://documents.un.org/doc/undoc/gen/g24/178/89/pdf/g2417889.pdf) legt der Hersteller die Lebensdauer fest; „Date of removal from service shall not be more than 25 years after the date of manufacture.“"
+  },
+  {
+   "key": "gsH2Mfp",
+   "t": "Höchstzulässiger Betankungsdruck (MFP) Wasserstoffspeicher",
+   "v": 125,
+   "u": "% des NWP",
+   "text": "MFP = 125 % des NWP",
+   "s": "belegt",
+   "q": "r134",
+   "zitat": "Der höchstzulässige Betankungsdruck beträgt 125 Prozent des Nennbetriebsdrucks."
+  },
+  {
+   "key": "gsErdgasEx",
+   "t": "Explosionsbereich Erdgas in Luft",
+   "v": null,
+   "u": "Vol.-%",
+   "text": "etwa 5 bis 15 Vol.-%",
+   "s": "belegt",
+   "q": "dguv319",
+   "zitat": "Der Zünd- und Explosionsbereich von Erdgas in Luft beträgt etwa 5 bis 15 Volumenprozent"
+  },
+  {
+   "key": "zdWdg",
+   "t": "Windungszahlen Zündspule",
+   "v": null,
+   "u": null,
+   "text": "primär typisch 150 bis 300, sekundär 15.000 bis 30.000 Windungen (ca. 100-fach)",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "Die Primärwicklung einer Zündspule kann typischerweise 150 bis 300"
+  },
+  {
+   "key": "zdLade",
+   "t": "Aufladezeit Zündspule",
+   "v": null,
+   "u": "ms",
+   "text": "typisch ca. 4 ms bei älteren, ca. 1,5 ms bei vielen modernen Spulen",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "typischerweise im Bereich von 4 Millisekunden für Zündspulen"
+  },
+  {
+   "key": "zdU1",
+   "t": "Induktionsspannung Primärwicklung (Hella)",
+   "v": null,
+   "u": "V",
+   "text": "300 bis 400 V",
+   "s": "belegt",
+   "q": "hellaZs",
+   "zitat": "Die Eröffnungsinduktionsspannung der Primärwicklung liegt zwischen 300 und 400 V."
+  },
+  {
+   "key": "zdU2",
+   "t": "Zündspannung (Spannungsbedarf am Funken)",
+   "v": null,
+   "u": "kV",
+   "text": "typisch 10 bis 40 kV, bei manchen Motoren bis 45 kV",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "ist eine Hochspannung von typischerweise 10 kV bis 40 kV"
+  },
+  {
+   "key": "zdBrennU",
+   "t": "Brennspannung (induktive Phase)",
+   "v": 300,
+   "u": "V",
+   "text": "ca. 300 V",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "Entladungsspannung von ungefähr 300 V"
+  },
+  {
+   "key": "zdBrennT",
+   "t": "Funkendauer / Brenndauer",
+   "v": 1,
+   "u": "ms",
+   "text": "ungefähr 1 ms oder mehr; Spezifikationsbereich bei BERU 1,3 bis 2,0 ms",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "Funkendauer/Brennzeit ungefähr 1 Millisekunde"
+  },
+  {
+   "key": "zdBrennBeru",
+   "t": "Funkendauer TFu laut Spulen-Kenndaten (BERU)",
+   "v": null,
+   "u": "ms",
+   "text": "1,3 bis 2,0 ms",
+   "s": "belegt",
+   "q": "beruZs",
+   "zitat": "TFu    Spark duration                      1.3–2.0 ms"
+  },
+  {
+   "key": "zdEnergie",
+   "t": "Funkenenergie moderner Zündspulen",
+   "v": null,
+   "u": "mJ",
+   "text": "50 bis 100 mJ, neueste Spulen bis 200 mJ; Lebensgefahr bei Berührung",
+   "s": "belegt",
+   "q": "beruZs",
+   "zitat": "The spark energy of modern BERU ignition coils is 50 to 100 millijoules (mJ). … Ignition coils of the latest generation have spark energies of up to 200 mJ."
+  },
+  {
+   "key": "zdVerz",
+   "t": "Zeit zwischen Funke und Spitzendruck",
+   "v": 2,
+   "u": "ms",
+   "text": "ca. 2 ms",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "Der Funke sollte daher bereits ca. 2"
+  },
+  {
+   "key": "zdPmax",
+   "t": "Lage des höchsten Zylinderdrucks",
+   "v": 10,
+   "u": "° nach OT",
+   "text": "ca. 10° nach OT",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "der Höchstdruck im Zylinder bei ca. 10° nach OT auftritt"
+  },
+  {
+   "key": "zdBsp",
+   "t": "Zündzeitpunkt-Beispiele des Herstellers",
+   "v": null,
+   "u": null,
+   "text": "1.500 U/min: 2 ms = 18° Kurbelwinkel, Zündung 8° vor OT; 3.000 U/min: 26° vor OT",
+   "s": "belegt",
+   "q": "denso",
+   "zitat": "Der Zündzeitpunkt (Funke) wird daher auf 8° vor OT eingestellt."
+  },
+  {
+   "key": "zdFunken",
+   "t": "Funkenzahl je Minute",
+   "v": null,
+   "u": null,
+   "text": "F = Drehzahl · Zylinderzahl / 2 (Viertakt)",
+   "s": "belegt",
+   "q": "beruZs",
+   "zitat": "Spark count F = rpm × number of cylinders / 2"
+  },
+  {
+   "key": "zdTemp",
+   "t": "Temperaturbereiche am Isolatorfuß",
+   "v": null,
+   "u": "°C",
+   "text": "Freibrenngrenze 400 °C, Arbeitsbereich 600 bis 700 °C, ab 850 °C hoher Elektrodenverschleiß, ab ca. 1.000 °C Glühzündung",
+   "s": "belegt",
+   "q": "beruZk",
+   "zitat": "1.000 °C Glühzündungsbereich – 850 °C Hoher Elektrodenverschleiß – 600 - 700 °C Arbeitsbereich – 400 °C Freibrenngrenze – Verrußung"
+  },
+  {
+   "key": "zdAbstand",
+   "t": "Elektrodenabstand",
+   "v": null,
+   "u": "mm",
+   "text": "nach Herstellervorgabe",
+   "s": "herstellerabhaengig",
+   "q": "beruZk",
+   "zitat": "wird in enger Zusammenarbeit mit dem Motoren- bzw. Fahrzeughersteller ermittelt."
+  },
+  {
+   "key": "zdWaermewert",
+   "t": "Wärmewert-Kennzahl",
+   "v": null,
+   "u": null,
+   "text": "nach Herstellervorgabe bzw. Vergleichstabelle; Zählrichtung je Kerzenhersteller verschieden",
+   "s": "herstellerabhaengig",
+   "q": "hellaZk",
+   "zitat": "Je höher der Index, desto kühler die Zündkerze"
+  }
+ ],
+ "themen": [
+  {
+   "id": "mt-motorgrundlagen",
+   "titel": "Motorgrundlagen und mechanische Motordiagnose",
+   "gebiet": "Motor und Abgas",
+   "quellen": [
+    "europa",
+    "motometer",
+    "bgs9669",
+    "hazet",
+    "bgs62646",
+    "denso"
+   ],
+   "funktion": "<p>Der Hubkolbenmotor wandelt die chemische Energie des Kraftstoffs über den Gasdruck im Zylinder in eine Drehbewegung um. Der Kolben bewegt sich zwischen dem <b>oberen Totpunkt (OT)</b> und dem <b>unteren Totpunkt (UT)</b>; die Strecke dazwischen heißt <b>Hub s</b>. Beim Viertaktmotor folgen Ansaugen, Verdichten, Arbeiten und Ausstoßen aufeinander; ein Arbeitsspiel dauert zwei Kurbelwellenumdrehungen.</p><h3>Kenngrößen, die man rechnen können muss</h3><dl><dt>Hubraum Vh</dt><dd>Volumen, das der Kolben zwischen UT und OT verdrängt: Vh = d² · π · s / 4 (d = Bohrung). Der Gesamthubraum ist VH = Vh · z (z = Zylinderzahl).</dd><dt>Verdichtungsraum Vc</dt><dd>Raum über dem Kolben im OT. In der Praxis wird er durch „Auslitern“ bestimmt, also durch Füllen mit einer gemessenen Flüssigkeitsmenge.</dd><dt>Verdichtungsverhältnis ε</dt><dd>Verhältnis von größtem zu kleinstem Verbrennungsraum: ε = (Vh + Vc) / Vc. Ein höheres ε bedeutet höheren Druck am Ende der Verdichtung.</dd><dt>Effektive Leistung P</dt><dd>P = M · n / 9550 mit P in kW, Drehmoment M in Nm und Drehzahl n in 1/min. Der Faktor 9550 gleicht nur die Einheiten an.</dd></dl><h3>Warum Dichtheit entscheidend ist</h3><p>Nur ein dichter Brennraum baut im Verdichtungstakt den nötigen Druck auf. Dicht halten die geschlossenen Ein- und Auslassventile, die Kolbenringe und die Zylinderkopfdichtung. Ist eine dieser Stellen undicht, sinkt der Verdichtungsenddruck: Der Zylinder liefert weniger Arbeit, läuft unrund und kann Zündaussetzer zeigen. Die <b>Kompressionsprüfung</b> misst den beim Durchdrehen erreichten Höchstdruck je Zylinder und zeigt, <i>ob</i> ein Zylinder undicht ist. Der <b>Druckverlusttest</b> füllt den Zylinder bei geschlossenen Ventilen mit Druckluft und zeigt, <i>wie viel</i> Luft verloren geht und <i>wo</i> sie austritt. Beide Prüfungen ergänzen sich: erst eingrenzen, dann lokalisieren.</p>",
+   "aufbau": "<p>Zum <b>Kurbeltrieb</b> gehören Kolben mit Kolbenringen, Pleuel und Kurbelwelle. Der <b>Zylinderkopf</b> trägt die Ein- und Auslassventile und ist über die <b>Zylinderkopfdichtung</b> mit dem Motorblock verbunden. Jedes dieser Bauteile kann eine Undichtheit verursachen, die sich bei der Prüfung an einer typischen Stelle bemerkbar macht.</p><h3>Prüfmittel</h3><ul><li><b>Kompressionsdruckprüfer bzw. Kompressionsdruckschreiber:</b> wird anstelle der Zündkerze (beim Diesel nach Herstellervorgabe anstelle von Injektor oder Glühkerze) eingesetzt. Er zeigt den beim Durchdrehen erreichten Höchstdruck an; der Kompressionsdruckschreiber zeichnet die Werte aller Zylinder auf ein Diagrammblatt.</li><li><b>Druckverlusttester:</b> besteht aus Druckluftanschluss, Druckregelventil, Anzeige mit Prozentskala und Prüfadapter für das Kerzengewinde. Vor dem Ankuppeln an den Zylinder wird der Zeiger mit dem Druckregelventil auf 0 % gestellt; danach zeigt das Instrument den Druckverlust in Prozent.</li></ul><table class='tab'><thead><tr><th>Wo tritt beim Druckverlusttest Luft aus?</th><th>Hinweis auf</th></tr></thead><tbody><tr><td>Ansaugkrümmer</td><td>Einlassventil</td></tr><tr><td>Abgaskrümmer</td><td>Auslassventil</td></tr><tr><td>Öleinfüllstutzen</td><td>Kolben bzw. Kolbenringe</td></tr><tr><td>Kühlmittel-Einfüllstutzen (Blasen)</td><td>Zylinderkopfdichtung</td></tr></tbody></table><p>Farbfelder auf der Skala eines Testers sind Angaben des Prüfgeräteherstellers. Verbindlich für Kompressionsdruck und zulässigen Druckverlust sind die Werte <b>nach Herstellervorgabe</b> des Fahrzeugs. Ebenso gilt die Prüfmethode des Fahrzeugherstellers (etwa welche Stecker abzuziehen sind), wenn sie von der allgemeinen Anleitung abweicht.</p>",
+   "fehler": "<h3>Kompressionsprüfung: Ablauf entscheidet über die Aussagekraft</h3><p>Ein Prüfgerätehersteller nennt: Motor auf ca. 80 °C, Primärstromkreis unterbrechen bzw. Stecker an Zündspulen und Einspritzventilen abziehen, alle Zündkerzen ausbauen, Vollgas geben und durchdrehen, bis der Zeiger nicht mehr steigt. So bekommen alle Zylinder dieselben Bedingungen; abgezogene Einspritzventile verhindern, dass Kraftstoff in den Zylinder gelangt.</p><h3>Auswertung</h3><ul><li>Neben dem Sollwert nach Herstellervorgabe zählt der <b>Vergleich der Zylinder</b>. Ein Prüfgerätehersteller nennt als Richtwert höchstens 10 % Unterschied und verweist zugleich auf die fahrzeugspezifische Serviceliteratur.</li><li>Haben <b>zwei nebeneinander liegende Zylinder</b> niedrigen Druck, ist die Zylinderkopfdichtung zu prüfen: Ein Durchbruch zwischen zwei Brennräumen senkt beide Werte.</li><li>Ein einzelner Zylinder mit niedrigem Wert wird mit dem Druckverlusttest weiter eingegrenzt.</li></ul><h3>Druckverlusttest: Fehler in der Durchführung erkennen</h3><ul><li>Zeigt der Tester einen sehr hohen Verlust, etwa 100 %, steht der Kolben höchstwahrscheinlich nicht im OT des <b>Verdichtungstakts</b>; dann ist mindestens ein Ventil offen. Erst die Kolbenstellung prüfen, dann bewerten.</li><li>Die Leckstelle wird durch Abhören oder Fühlen der austretenden Luft gefunden (Tabelle im Aufbau).</li><li>Bei sehr neuen Motoren sind laut Testerhersteller höhere Verluste möglich, weil Zylinder, Kolben und Ringe noch nicht eingelaufen sind.</li></ul><h3>Diagnosestrategie</h3><ol><li>Beanstandung und Fehlerspeicher (Aussetzer je Zylinder) aufnehmen.</li><li>Kompressionsprüfung aller Zylinder unter gleichen Bedingungen.</li><li>Auffällige Zylinder mit dem Druckverlusttest lokalisieren.</li><li>Befund mit Herstellerwerten vergleichen, erst dann Reparatur planen und dem Kunden erklären.</li></ol><p><b>Sicherheit:</b> Bei betriebswarmem Motor besteht Verbrennungsgefahr. Die Handbremse wird laut Testerhersteller vor dem Druckverlusttest angezogen.</p>",
+   "faelle": [
+    {
+     "id": "mt-mg-01",
+     "titel": "Druckverlusttest an Zylinder 3",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Vierzylinder-Ottomotor zeigt auf Zylinder 3 einen deutlich niedrigeren Kompressionsdruck als auf den übrigen Zylindern. Beim Druckverlusttest (Kolben im OT des Verdichtungstakts) hört man die Luft deutlich am geöffneten Öleinfüllstutzen austreten. Ansaugkrümmer, Abgaskrümmer und Kühlmittelbehälter sind unauffällig. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einlassventil von Zylinder 3 schließt nicht dicht",
+       "warum": "Ein undichtes Einlassventil würde man am Ansaugkrümmer hören, nicht am Öleinfüllstutzen."
+      },
+      {
+       "id": "b",
+       "text": "Kolben oder Kolbenringe von Zylinder 3 sind undicht"
+      },
+      {
+       "id": "c",
+       "text": "Zylinderkopfdichtung zum Kühlkanal ist durchgebrannt",
+       "warum": "Dann würden Blasen im Kühlmittel aufsteigen, der Kühlmittelbehälter ist aber unauffällig."
+      },
+      {
+       "id": "d",
+       "text": "Auslassventil von Zylinder 3 ist verbrannt",
+       "warum": "Ein undichtes Auslassventil bläst in den Abgaskrümmer, nicht ins Kurbelgehäuse."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Luft, die am Öleinfüllstutzen austritt, ist am Kolben vorbei ins Kurbelgehäuse gelangt. Der Testerhersteller ordnet diese Austrittsstelle dem Kolben bzw. den Kolbenringen zu. Weil die anderen Austrittsstellen unauffällig sind, scheiden Ventile und Zylinderkopfdichtung aus."
+    },
+    {
+     "id": "mt-mg-02",
+     "titel": "Kompressionswerte im Vergleich",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Kompressionsprüfung an einem warmen Vierzylinder nach Herstellervorgabe: Zylinder 1 und 4 liegen im Sollbereich, Zylinder 2 und 3 haben beide deutlich zu niedrige, untereinander ähnliche Werte. Der Kunde beklagt unrunden Leerlauf und leichten Kühlmittelverlust. Was prüfst du als Nächstes gezielt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ventilspiel an Zylinder 2 und 3 nachstellen und erneut messen",
+       "warum": "Zwei gleichzeitig undichte Ventile an genau zwei Nachbarzylindern sind unwahrscheinlicher als ein gemeinsamer Fehler zwischen ihnen."
+      },
+      {
+       "id": "b",
+       "text": "Zylinderkopfdichtung zwischen Zylinder 2 und 3 prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Zündkerzen von Zylinder 2 und 3 ersetzen und Zündung prüfen",
+       "warum": "Zündkerzen beeinflussen den Kompressionsdruck nicht, denn beim Test sind sie ausgebaut."
+      },
+      {
+       "id": "d",
+       "text": "Kolbenringe aller Zylinder erneuern lassen",
+       "warum": "Zylinder 1 und 4 sind in Ordnung; eine Komplettreparatur ohne Eingrenzung ist nicht begründet."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Haben zwei nebeneinander liegende Zylinder niedrigen Druck, ist laut Prüfgerätehersteller die Zylinderkopfdichtung zu prüfen. Ein Durchbruch zwischen den Brennräumen senkt beide Werte, der Kühlmittelverlust passt zu einer Undichtheit der Dichtung. Bestätigen lässt sich das mit dem Druckverlusttest."
+    },
+    {
+     "id": "mt-mg-03",
+     "titel": "Unerwartete Anzeige am Druckverlusttester",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Lehrling meldet: „Der Druckverlusttester zeigt an Zylinder 2 rund 100 % Verlust, die Luft rauscht aus dem Ansaugkrümmer.“ Die Kompressionsprüfung war an allen Zylindern gleichmäßig und im Sollbereich. Was ist der nächste sinnvolle Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zylinderkopf abbauen, weil das Einlassventil sicher verbrannt ist",
+       "warum": "Ein verbranntes Ventil passt nicht zu einem gleichmäßigen, guten Kompressionswert."
+      },
+      {
+       "id": "b",
+       "text": "Prüfen, ob der Kolben im OT des Verdichtungstakts steht"
+      },
+      {
+       "id": "c",
+       "text": "Tester neu auf 0 % abgleichen und den Wert akzeptieren",
+       "warum": "Der Abgleich ändert nichts daran, dass bei offenem Ventil die Luft frei entweicht."
+      },
+      {
+       "id": "d",
+       "text": "Kompressionsprüfung als fehlerhaft verwerfen und Motor tauschen",
+       "warum": "Ein guter Kompressionswert ist ein starkes Indiz für einen dichten Zylinder, kein Grund für einen Motortausch."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Ein Verlust um 100 % entsteht laut Testerhersteller höchstwahrscheinlich dadurch, dass der Kolben nicht im OT des Verdichtungstakts steht und ein Ventil offen ist. Steht der Kolben im Ausstoß-Ansaug-OT (Ventilüberschneidung), entweicht die Luft über das offene Ventil. Erst nach korrekter Kolbenstellung ist der Messwert aussagekräftig."
+    },
+    {
+     "id": "mt-mg-04",
+     "titel": "Begriff aus dem Rechenbuch",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Was gibt das Verdichtungsverhältnis ε eines Motors an?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Verhältnis von Hubraum zu Verdichtungsraum (Vh / Vc)",
+       "warum": "Hier fehlt der Verdichtungsraum im Zähler; der größte Raum ist Vh + Vc."
+      },
+      {
+       "id": "b",
+       "text": "Verhältnis von größtem zu kleinstem Verbrennungsraum"
+      },
+      {
+       "id": "c",
+       "text": "Verhältnis von Verdichtungsenddruck zu Umgebungsdruck",
+       "warum": "Der Druck hängt zusätzlich von Temperatur, Drehzahl und Dichtheit ab; ε ist ein reines Volumenverhältnis."
+      },
+      {
+       "id": "d",
+       "text": "Verhältnis von Gesamthubraum zu Zylinderzahl",
+       "warum": "Das ergibt den Hubraum je Zylinder, nicht das Verdichtungsverhältnis."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Das Verdichtungsverhältnis ist das Verhältnis von größtem Verbrennungsraum (Vh + Vc, Kolben im UT) zu kleinstem Verbrennungsraum (Vc, Kolben im OT). Daraus folgt ε = (Vh + Vc) / Vc."
+    },
+    {
+     "id": "mt-mg-05",
+     "titel": "Verdichtung aus Volumina",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Zylinder hat einen Hubraum Vh = 450 cm³, der durch Auslitern bestimmte Verdichtungsraum beträgt Vc = 50 cm³. Berechne das Verdichtungsverhältnis ε (Ergebnis auf eine Nachkommastelle runden; Eingabe ohne „: 1“).",
+     "einheit": ": 1",
+     "wert": 10.0,
+     "fehlbilder": [
+      {
+       "wert": 9.0,
+       "warum": "Vh / Vc gerechnet: Der Verdichtungsraum gehört beim größten Raum dazu."
+      },
+      {
+       "wert": 11.0,
+       "warum": "Vc doppelt addiert, (Vh + 2·Vc)/Vc ist nicht die Definition."
+      }
+     ],
+     "erklaerung": "ε = (Vh + Vc) / Vc = (450 cm³ + 50 cm³) / 50 cm³ = 500 / 50 = 10,0. Das Verdichtungsverhältnis beträgt also 10,0 : 1."
+    },
+    {
+     "id": "mt-mg-06",
+     "titel": "Gesamthubraum eines Reihenmotors",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Ein Vierzylinder hat die Bohrung d = 82,0 mm und den Hub s = 90,0 mm. Berechne den Gesamthubraum VH in cm³ (auf ganze cm³ runden).",
+     "einheit": "cm³",
+     "wert": 1901,
+     "fehlbilder": [
+      {
+       "wert": 475,
+       "warum": "Das ist nur der Hubraum eines Zylinders; VH = Vh · z mit z = 4."
+      },
+      {
+       "wert": 7605,
+       "warum": "Division durch 4 in der Kreisflächenformel vergessen (d² · π statt d² · π / 4)."
+      }
+     ],
+     "erklaerung": "Umrechnen in cm: d = 8,20 cm, s = 9,00 cm. Vh = d² · π · s / 4 = 67,24 cm² · π · 9,00 cm / 4 = 475,29 cm³. VH = Vh · z = 475,29 cm³ · 4 = 1901,15 cm³, gerundet 1901 cm³."
+    },
+    {
+     "id": "mt-mg-07",
+     "titel": "Leistung aus Drehmoment",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Auf dem Leistungsprüfstand werden bei n = 4000 1/min ein Drehmoment M = 250 Nm gemessen. Berechne die effektive Leistung in kW (auf eine Nachkommastelle runden).",
+     "einheit": "kW",
+     "wert": 104.7,
+     "fehlbilder": [
+      {
+       "wert": 596.9,
+       "warum": "Formel falsch umgestellt (M · 9550 / n statt M · n / 9550)."
+      },
+      {
+       "wert": 1047.1,
+       "warum": "Kommafehler: Der Faktor 9550 wurde wie 955 behandelt."
+      }
+     ],
+     "erklaerung": "P = M · n / 9550 = 250 Nm · 4000 1/min / 9550 = 1 000 000 / 9550 = 104,71 kW, gerundet 104,7 kW. Der Faktor 9550 gleicht die Einheiten Nm, 1/min und kW an."
+    },
+    {
+     "id": "mt-mg-08",
+     "titel": "Ablauf Druckverlusttest",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Arbeitsschritte eines Druckverlusttests an einem Zylinder in die richtige Reihenfolge (Ablauf nach Anwendungshinweis des Testerherstellers).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Motor warmlaufen lassen und Handbremse anziehen"
+      },
+      {
+       "id": "s2",
+       "text": "Zündkerze des zu prüfenden Zylinders ausbauen"
+      },
+      {
+       "id": "s3",
+       "text": "Kolben dieses Zylinders auf OT im Verdichtungstakt stellen"
+      },
+      {
+       "id": "s4",
+       "text": "Tester an Druckluft anschließen, auf 0 % abgleichen, dann Prüfadapter einschrauben und ankuppeln"
+      },
+      {
+       "id": "s5",
+       "text": "Druckverlust ablesen und Austrittsstelle durch Abhören lokalisieren"
+      }
+     ],
+     "erklaerung": "Ohne ausgebaute Zündkerze lässt sich weder der Adapter einschrauben noch der Kolben leicht auf OT stellen. Der Abgleich auf 0 % muss vor dem Ankuppeln erfolgen, sonst fehlt der Bezugswert. Erst wenn der Zylinder bei geschlossenen Ventilen unter Druck steht, sind Ablesen und Lokalisieren sinnvoll."
+    },
+    {
+     "id": "mt-mg-09",
+     "titel": "Ablauf Kompressionsprüfung",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Ordne die Schritte einer Kompressionsprüfung an einem Ottomotor (Ablauf nach Bedienungsanleitung des Prüfgeräteherstellers; abweichende Herstellervorgaben haben Vorrang).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Motor auf Betriebstemperatur bringen und abstellen"
+      },
+      {
+       "id": "s2",
+       "text": "Zündung und Einspritzung unwirksam machen (Stecker an Zündspulen und Einspritzventilen abziehen) und alle Zündkerzen ausbauen"
+      },
+      {
+       "id": "s3",
+       "text": "Prüfgerät am ersten Zylinder ansetzen, Vollgas geben und durchdrehen, bis der Zeiger nicht mehr steigt"
+      },
+      {
+       "id": "s4",
+       "text": "Messung an allen Zylindern wiederholen und Werte vergleichen"
+      }
+     ],
+     "erklaerung": "Gemessen wird am warmen Motor, damit die Werte vergleichbar sind. Vor dem Durchdrehen müssen Zündung und Einspritzung unwirksam und alle Kerzen ausgebaut sein, damit weder Funken noch Kraftstoff im Spiel sind und der Anlasser gleichmäßig dreht; erst danach wird Zylinder für Zylinder gemessen und verglichen."
+    }
+   ]
+  },
+  {
+   "id": "mt-kraftstoff",
+   "titel": "Gemischbildung und Kraftstoffsysteme",
+   "gebiet": "Motor und Abgas",
+   "quellen": [
+    "boschCrsPiezo",
+    "boschCrsMv",
+    "boschBde",
+    "boschRail",
+    "hellaHdp",
+    "hellaEv",
+    "laser"
+   ],
+   "funktion": "<p>Die Gemischbildung muss in jedem Betriebszustand genau die vom Steuergerät berechnete Kraftstoffmenge zum richtigen Zeitpunkt und fein zerstäubt bereitstellen. Feine Zerstäubung bedeutet große Oberfläche, schnelles Verdampfen und damit vollständige Verbrennung mit wenig Schadstoffen.</p><h3>Ottomotor</h3><p>Bei der <b>Saugrohreinspritzung</b> spritzt ein elektromagnetisch betätigtes Einspritzventil vor das Einlassventil. Die Durchflussmenge durch die Präzisionsbohrung ist genau definiert; das Steuergerät dosiert deshalb über die <b>Öffnungszeit</b> (Impulsdauer). Bei der <b>Benzin-Direkteinspritzung (BDE)</b> wird direkt in den Brennraum eingespritzt. Bosch nennt für BDE-Systeme bis zu 350 bar. Eine Vorförderpumpe liefert den Niederdruck (laut Hella systemspezifisch bis zu 6,0 bar), eine Hochdruckpumpe erzeugt den Raildruck, der je nach System von 50 bis 350 bar geregelt wird.</p><h3>Dieselmotor mit Common Rail</h3><p>Beim <b>Common-Rail-System</b> (gemeinsamer Hochdruckspeicher) wird Druckerzeugung und Einspritzung getrennt. Bosch beschreibt einen „ständig zur Verfügung stehenden, drehzahl- und lastunabhängigen Einspritzdruck“ und eine hohe Flexibilität für <b>Mehrfacheinspritzungen</b> (Vor-, Haupt- und Nacheinspritzungen). Die Systemdrücke reichen laut Bosch bis zu 2 500 bar mit Magnetventil-Injektoren und bis zu 2 700 bar mit Piezo-Injektoren. Der Raildruck wird sehr schnell geregelt: Bosch nennt über 60 000 Überprüfungen des Drucks pro Minute.</p><p>Für die Diagnose heißt das: Die Einspritzmenge ergibt sich aus Druck und Ansteuerdauer. Stimmt der Druck nicht, stimmt auch die Menge nicht, obwohl das Steuergerät richtig ansteuert. Deshalb wird immer erst die Druckversorgung geprüft, dann das einzelne Einspritzventil.</p>",
+   "aufbau": "<h3>Niederdruckkreis</h3><p>Elektrische Kraftstoffpumpe im Tank (bei BDE vom Motorsteuergerät bedarfsgerecht geregelt), Kraftstofffilter, Leitungen und ein Niederdrucksensor in der Vorlaufleitung zur Hochdruckpumpe.</p><h3>Hochdruckkreis (BDE)</h3><ul><li><b>Hochdruckpumpe:</b> mechanisch von der Nockenwelle angetrieben (über Rollenstößel). Ein <b>Mengensteuerventil</b> bzw. Druckregelventil legt fest, wie viel Kraftstoff verdichtet wird.</li><li><b>Rail</b> (Verteilerrohr) mit <b>Hochdrucksensor</b>: meldet den Istdruck an das Steuergerät, das den Druck über das Regelventil anpasst.</li><li><b>Hochdruck-Einspritzventile</b> spritzen direkt in den Brennraum.</li></ul><h3>Common Rail (Diesel)</h3><p>Hochdruckpumpe, Rail mit Drucksensor und Druckregelung, Injektoren mit <b>Magnetventil</b> oder <b>Piezo-Aktor</b> (ein Bauteil, das sich unter elektrischer Spannung minimal ausdehnt). Ein Teil des Kraftstoffs fließt bauartbedingt über den Leckölanschluss der Injektoren zurück in den Tank (<b>Rücklaufmenge</b>).</p><h3>Einspritzventil der Saugrohreinspritzung</h3><p>Ventilkörper mit Magnetwicklung, Düsennadel mit Magnetanker und Rückstellfeder. Liegt Spannung an, hebt die Nadel vom Sitz ab; fällt sie weg, drückt die Feder die Nadel zurück.</p><table class='tab'><thead><tr><th>System</th><th>Druck (Herstellerangabe)</th></tr></thead><tbody><tr><td>BDE Niederdruck</td><td>einige bar, vom Steuergerät geregelt (Hella: bis zu 6,0 bar; Beispielfahrzeug 4,0 bis 7,0 bar)</td></tr><tr><td>BDE Hochdruck</td><td>50 bis 350 bar geregelt (Hella), Systeme bis zu 350 bar (Bosch)</td></tr><tr><td>Common Rail, Magnetventil</td><td>bis zu 2 500 bar (Bosch)</td></tr><tr><td>Common Rail, Piezo</td><td>bis zu 2 700 bar (Bosch)</td></tr></tbody></table><p>Die Sollwerte eines konkreten Fahrzeugs im jeweiligen Betriebszustand gelten <b>nach Herstellervorgabe</b>.</p>",
+   "fehler": "<h3>Typische Beschwerden bei defekter BDE-Hochdruckpumpe (Hella)</h3><ul><li>unruhiger Motorlauf, keine Leistung im oberen Drehzahlbereich, schlechtes Startverhalten</li><li>Motor geht aus, Motorkontrollleuchte leuchtet</li><li><b>Ölverdünnung</b>: Kraftstoff gelangt über die nockenwellengetriebene Pumpe ins Motoröl</li></ul><h3>Diagnosestrategie Kraftstoffdruck</h3><ol><li>Sichtkontrolle auf Undichtheiten und schadhafte Steckverbindungen.</li><li>Fehlerspeicher auslesen.</li><li>Istwerte von Nieder- und Hochdrucksensor mit den Sollwerten des Fahrzeugherstellers vergleichen.</li><li><b>Erst den Niederdruckkreis</b> prüfen; der Hochdruckkreis wird laut Hella immer erst nach einer fehlerlosen Prüfung des Niederdruckkreises geprüft, weil eine schwache Vorförderung jeden Hochdruckwert verfälscht.</li><li>Hochdruck über die Diagnose beurteilen; eine manuelle Druckprüfung des Hochdrucks mit einem Manometer ist bei dem von Hella beschriebenen System nicht vorgesehen.</li></ol><p>Fällt der Hochdrucksensor aus, steuert das Steuergerät das Regelventil mit einem festen Ersatzwert an; fällt der Niederdrucksensor aus, wird die Vorförderpumpe mit einem festen Wert angesteuert und der Druck angehoben (Hella). Der Motor läuft weiter, aber nicht mehr bedarfsgerecht geregelt.</p><h3>Einspritzventile (Saugrohr)</h3><p>Mögliche Folgen: Startprobleme, Mehrverbrauch, Leistungsverlust, schwankender Leerlauf, schlechte Abgaswerte, als Folgeschaden Katalysatorschäden. Ursachen: verstopftes Filtersieb, schlecht schließende Nadel durch Ablagerungen, zugesetzte Bohrung, Spulenkurzschluss, Leitungsunterbrechung. Prüfung: Zylindervergleich mit gleichzeitiger Abgasmessung (HC und CO je Zylinder), Ansteuersignal mit dem Oszilloskop, Kraftstoffdruck, Durchgang und Masseschluss der Leitungen, Spulenwiderstand <b>nach Herstellervorgabe</b>.</p><h3>Common-Rail-Injektoren</h3><p>Ein häufiger Grund für zu geringen Raildruck ist ein übermäßiger <b>Rücklauf</b> eines Injektors. Bei der Rücklaufmengenmessung zeigt ein höherer Füllstand einen defekten Injektor an; das Messgerät darf nicht an die Hochdruckseite angeschlossen werden.</p><p><b>Sicherheit:</b> Das Kraftstoffsystem steht unter Hochdruck; austretender Kraftstoff kann verletzen. Vor Arbeiten Druck abbauen, Schutzbrille und Schutzkleidung tragen. Arbeiten am Hochdrucksystem nur durch geschultes Fachpersonal und nach Herstellervorgabe; danach entlüften und auf Dichtheit prüfen.</p>",
+   "faelle": [
+    {
+     "id": "mt-ks-01",
+     "titel": "Raildruck zu niedrig bei BDE",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Ottomotor mit Benzin-Direkteinspritzung hat Leistungsmangel bei hoher Drehzahl. Im Fehlerspeicher steht „Kraftstoffdruck Hochdruck unter Sollwert“. Die Sichtkontrolle ist ohne Befund. Welcher Prüfschritt kommt als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Hochdruckpumpe sofort ersetzen, weil der Hochdruck fehlt",
+       "warum": "Ohne Prüfung der Vorförderung kann ein gesunder Hochdruckteil getauscht werden."
+      },
+      {
+       "id": "b",
+       "text": "Ein Manometer direkt am Rail anschließen und messen",
+       "warum": "Eine manuelle Hochdruckprüfung mit Manometer ist bei diesem System nicht vorgesehen und gefährlich."
+      },
+      {
+       "id": "c",
+       "text": "Niederdruck-Istwert mit dem Herstellersollwert vergleichen"
+      },
+      {
+       "id": "d",
+       "text": "Alle Hochdruck-Einspritzventile vorsorglich gemeinsam erneuern",
+       "warum": "Ein gleichzeitiger Defekt aller Injektoren ist ohne Messung nicht belegt; ein Tausch vor der Prüfung der Druckversorgung wäre unbegründet teuer."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Die Hochdruckpumpe kann nur verdichten, was die Vorförderpumpe liefert. Hella schreibt deshalb vor, den Hochdruckkreis erst nach einer fehlerlosen Prüfung des Niederdruckkreises zu prüfen. Der Vergleich von Ist- und Sollwert über die Diagnose ist der erste messende Schritt."
+    },
+    {
+     "id": "mt-ks-02",
+     "titel": "Rücklaufmengenmessung am Diesel",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Common-Rail-Diesel springt warm schlecht an, der Raildruck baut beim Starten zu langsam auf. Bei der Rücklaufmengenmessung im Leerlauf ist der Messbehälter von Zylinder 2 deutlich voller als die der anderen Zylinder. Was folgerst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Hochdruckpumpe fördert für alle Zylinder insgesamt zu wenig",
+       "warum": "Eine schwache Pumpe würde alle Zylinder gleich betreffen, nicht einen einzelnen Behälter."
+      },
+      {
+       "id": "b",
+       "text": "Injektor 2 hat einen zu hohen Rücklauf und ist defekt"
+      },
+      {
+       "id": "c",
+       "text": "Zylinder 2 hat zu wenig Kompression",
+       "warum": "Die Kompression beeinflusst die Leckölmenge des Injektors nicht direkt."
+      },
+      {
+       "id": "d",
+       "text": "Der Raildrucksensor meldet falsche Werte",
+       "warum": "Ein Sensorfehler würde nicht nur den Rücklauf eines Injektors erhöhen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Ein übermäßiger Rücklauf eines Injektors ist ein häufiger Grund für Druckverlust im Rail. Nach Anleitung des Prüfgeräteherstellers deutet ein höherer Füllstand auf einen defekten Injektor hin. Grenzwerte für die zulässige Menge gelten nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-ks-03",
+     "titel": "Kunde fragt nach der Druckmessung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde mit BDE-Motor fragt, warum du den Hochdruck nicht „einfach mit einem Manometer“ misst, wie früher beim Vergaser- oder Saugrohrmotor. Welche Antwort ist fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Hochdruck wird über Raildrucksensor und Diagnosegerät beurteilt"
+      },
+      {
+       "id": "b",
+       "text": "Ein Manometer ist genauer, wird aber aus Zeitgründen weggelassen",
+       "warum": "Das verschweigt, dass die manuelle Hochdruckprüfung nicht vorgesehen ist und Verletzungsgefahr besteht."
+      },
+      {
+       "id": "c",
+       "text": "Der Hochdruck ist bei laufendem Motor immer gleich, Messen ist unnötig",
+       "warum": "Der Raildruck wird je nach Betriebszustand geregelt und ändert sich ständig."
+      },
+      {
+       "id": "d",
+       "text": "Das Manometer wird an den Rücklaufanschluss der Ventile gesteckt",
+       "warum": "Am Rücklauf herrscht kein Raildruck; diese Messung würde nichts über den Hochdruck aussagen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Bei dem von Hella beschriebenen System ist eine manuelle Druckprüfung des Hochdrucks mit einem Manometer nicht vorgesehen. Beurteilt werden die Istwerte des Hochdrucksensors im Vergleich zu den Sollwerten des Herstellers. Der Niederdruck kann dagegen mit Manometer geprüft werden."
+    },
+    {
+     "id": "mt-ks-04",
+     "titel": "Zylindervergleich mit Abgastester",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "An einem Vierzylinder-Ottomotor mit Saugrohreinspritzung zeigt der Zylindervergleichstest mit gleichzeitiger Abgasmessung: Beim Abschalten von Zylinder 3 fällt die Drehzahl kaum ab, die HC- und CO-Werte dieses Zylinders weichen deutlich von den anderen ab. Zündung und Kompression sind geprüft und in Ordnung. Worauf deutet das am ehesten hin?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einspritzventil von Zylinder 3 dosiert falsch"
+      },
+      {
+       "id": "b",
+       "text": "Die Lambdasonde regelt das Gemisch falsch",
+       "warum": "Die Lambdasonde wirkt auf alle Zylinder gemeinsam und erklärt keine Abweichung eines einzelnen Zylinders."
+      },
+      {
+       "id": "c",
+       "text": "Der Katalysator ist verbraucht und speichert nichts mehr",
+       "warum": "Ein schlechter Katalysator verändert die Abgaswerte aller Zylinder, nicht den Drehzahlabfall eines einzelnen."
+      },
+      {
+       "id": "d",
+       "text": "Der Kraftstoffdruck im Verteilerrohr ist zu niedrig",
+       "warum": "Zu wenig Druck würde alle Zylinder ähnlich treffen, nicht gezielt Zylinder 3."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Hella beschreibt den Zylindervergleich mit Abgasmessung als Methode, die eingespritzte Menge der Zylinder zu vergleichen. Stark abweichende HC- und CO-Werte bei kaum Drehzahlabfall zeigen, dass dieser Zylinder wenig Leistung bringt und falsch versorgt wird. Da Zündung und Kompression in Ordnung sind, ist das Einspritzventil der wahrscheinlichste Verursacher."
+    },
+    {
+     "id": "mt-ks-05",
+     "titel": "Notlauf bei Sensorfehler",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein BDE-Motor läuft nach einem Marderschaden spürbar schwächer, springt aber an. Im Fehlerspeicher: „Kraftstoffdrucksensor Hochdruck – Signal unplausibel“. Der Kunde fragt, warum der Motor überhaupt noch läuft. Was erklärst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Pumpe fördert dann mechanisch immer den Maximaldruck",
+       "warum": "Der Druck wird weiterhin über das Regelventil gesteuert, nur nicht mehr nach Messwert."
+      },
+      {
+       "id": "b",
+       "text": "Steuergerät steuert das Regelventil mit festem Ersatzwert an"
+      },
+      {
+       "id": "c",
+       "text": "Der Motor schaltet auf Saugrohreinspritzung als Reserve um",
+       "warum": "Ein reiner BDE-Motor hat kein zweites Einspritzsystem, auf das er umschalten könnte."
+      },
+      {
+       "id": "d",
+       "text": "Der Sensor wird durch den Niederdrucksensor vollständig ersetzt",
+       "warum": "Der Niederdrucksensor misst den Vordruck und kann den Raildruck nicht ersetzen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Hella wird bei defektem Hochdrucksensor das Regelventil mit einem festen Ersatzwert angesteuert. Der Motor läuft dadurch im Notlauf weiter, aber ohne bedarfsgerechte Druckregelung. Deshalb fehlen Leistung und Laufkultur, bis die Ursache (Leitung, Stecker, Sensor) behoben ist."
+    },
+    {
+     "id": "mt-ks-06",
+     "titel": "Ölstand steigt",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei einem BDE-Motor steigt der Ölstand zwischen zwei Services an, der Ölmessstab riecht deutlich nach Benzin. Der Motor startet schlecht und hat oben heraus wenig Leistung. Welches Bauteil prüfst du zuerst gezielt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zylinderkopfdichtung auf Durchbruch zum Kühlkanal",
+       "warum": "Kühlmittel im Öl riecht nicht nach Benzin und zeigt sich eher als Emulsion."
+      },
+      {
+       "id": "b",
+       "text": "Nockenwellengetriebene Kraftstoff-Hochdruckpumpe"
+      },
+      {
+       "id": "c",
+       "text": "Kurbelgehäuseentlüftung auf Verschmutzung",
+       "warum": "Eine verstopfte Entlüftung erklärt keinen Kraftstoffeintrag samt Startproblem und Leistungsmangel."
+      },
+      {
+       "id": "d",
+       "text": "Lambdasonde vor dem Katalysator",
+       "warum": "Die Lambdasonde misst nur Sauerstoff im Abgas und kann kein Öl verdünnen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Hella nennt Ölverdünnung neben Startproblemen und fehlender Leistung im oberen Drehzahlbereich als typische Auswirkung einer defekten Hochdruckpumpe. Die Pumpe wird mechanisch von der Nockenwelle angetrieben, so kann Kraftstoff ins Öl gelangen. Bestätigt wird der Verdacht über Druckwerte und Herstellerprüfanleitung."
+    },
+    {
+     "id": "mt-ks-07",
+     "titel": "Öffnungszeit eines Einspritzventils",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein Einspritzventil hat bei konstantem Differenzdruck einen Durchfluss von 3,0 mg Kraftstoff je Millisekunde Öffnungszeit. Das Steuergerät benötigt 12,0 mg je Einspritzung. Wie lange muss das Ventil geöffnet sein (Anzugs- und Abfallverzögerung vernachlässigen; auf eine Nachkommastelle runden)?",
+     "einheit": "ms",
+     "wert": 4.0,
+     "fehlbilder": [
+      {
+       "wert": 36.0,
+       "warum": "Menge und Durchfluss multipliziert statt dividiert."
+      },
+      {
+       "wert": 0.25,
+       "warum": "Durchfluss durch Menge geteilt, also Kehrwert gebildet."
+      }
+     ],
+     "erklaerung": "Weil der Durchfluss durch die Präzisionsbohrung definiert ist, gilt: Öffnungszeit = Menge / Durchfluss = 12,0 mg / 3,0 mg/ms = 4,0 ms. Reale Steuergeräte addieren noch Verzögerungszeiten, die hier vereinbarungsgemäß wegfallen."
+    },
+    {
+     "id": "mt-ks-08",
+     "titel": "Diagnoseablauf Kraftstoffdruck",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ordne die Diagnoseschritte bei Verdacht auf einen Fehler im Kraftstoffsystem eines BDE-Motors (Ablauf nach Hella).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Sichtkontrolle auf Undichtheiten und schadhafte Steckverbindungen"
+      },
+      {
+       "id": "s2",
+       "text": "Fehlerspeicher auslesen"
+      },
+      {
+       "id": "s3",
+       "text": "Istwerte von Nieder- und Hochdrucksensor mit Herstellersollwerten vergleichen"
+      },
+      {
+       "id": "s4",
+       "text": "Niederdruckkreis prüfen"
+      },
+      {
+       "id": "s5",
+       "text": "Hochdruckkreis prüfen"
+      }
+     ],
+     "erklaerung": "Offensichtliche Fehler werden zuerst ohne Messgerät gefunden, danach liefern Fehlerspeicher und Istwerte Hinweise. Der Niederdruck muss vor dem Hochdruck geprüft werden, weil die Hochdruckpumpe nur verdichten kann, was ihr zugeführt wird. Hella schreibt diese Reihenfolge ausdrücklich vor."
+    },
+    {
+     "id": "mt-ks-09",
+     "titel": "Hochdruckpumpe tauschen",
+     "typ": "reihenfolge",
+     "stufe": 3,
+     "symptom": "Eine BDE-Hochdruckpumpe ist als defekt bestätigt. Ordne die Arbeitsschritte (Hinweise von Hella; im Detail gilt die Herstellervorgabe des Fahrzeugs).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Schutzbrille und Schutzkleidung anlegen, Kraftstoffdruck abbauen, Vorförderpumpe spannungsfrei schalten"
+      },
+      {
+       "id": "s2",
+       "text": "Alte Pumpe ausbauen; Antrieb, Rollenstößel, Nockenwelle und Kraftstoffsystem auf Schäden und Verunreinigungen prüfen, Filter ersetzen"
+      },
+      {
+       "id": "s3",
+       "text": "Neue Pumpe nach Herstellervorgabe einbauen"
+      },
+      {
+       "id": "s4",
+       "text": "Kraftstoffsystem entlüften und auf Dichtheit prüfen"
+      }
+     ],
+     "erklaerung": "Zuerst muss das System drucklos und die Pumpe spannungsfrei sein, sonst droht Verletzung durch austretenden Kraftstoff. Vor dem Einbau sind Antrieb und System zu prüfen, weil ein Schaden dort auch die neue Pumpe zerstören würde. Entlüften und Dichtheitsprüfung schließen die Arbeit nach Hella zwingend ab."
+    }
+   ]
+  },
+  {
+   "id": "mt-abgas",
+   "titel": "Abgasnachbehandlung und Abgasuntersuchung",
+   "gebiet": "Motor und Abgas",
+   "quellen": [
+    "denso",
+    "gerstl",
+    "basf",
+    "basfTds",
+    "pbstv",
+    "kfg"
+   ],
+   "funktion": "<p>Bei der Verbrennung entstehen neben Kohlendioxid (CO2) und Wasser auch Schadstoffe: <b>Kohlenmonoxid (CO)</b> und <b>Kohlenwasserstoffe (HC)</b> aus unvollständiger Verbrennung, <b>Stickoxide (NOx)</b> bei hoher Temperatur und Sauerstoffüberschuss sowie beim Diesel <b>Partikel (Ruß)</b>. Luft besteht aus rund 78 % Stickstoff und 21 % Sauerstoff; die NOx-Konzentration steigt laut Denso beträchtlich, wenn das Gemisch mager ist und die Verbrennungstemperatur 1.600 °C überschreitet.</p><h3>Lambda und Dreiwegekatalysator (Ottomotor)</h3><p>Für Benzin ist 14,7 kg Luft je kg Kraftstoff das <b>stöchiometrische</b> Verhältnis (chemisch genau ausreichend), das entspricht <b>λ = 1</b>; λ größer 1 ist mager, kleiner 1 fett. Der Dreiwegekatalysator oxidiert CO und HC und reduziert NOx gleichzeitig, aber nur in einem engen Fenster von ca. λ 0,97 bis 1,03. Deshalb regelt das Steuergerät mit der Lambdasonde vor dem Katalysator im geschlossenen Regelkreis.</p><h3>Diesel</h3><p>Der Dieselmotor arbeitet mit Luftüberschuss; ein Dreiwegekatalysator wäre damit dauerhaft außerhalb seines Lambda-Fensters und könnte NOx nicht reduzieren. Eingesetzt werden: <b>Oxidationskatalysator (DOC)</b> für CO und HC sowie zur Bildung von NO2, <b>Dieselpartikelfilter (DPF)</b> für Ruß und <b>SCR-Katalysator</b> (selektive katalytische Reduktion) mit der Harnstofflösung AdBlue. Die <b>Abgasrückführung (AGR)</b> senkt bei Otto- und Dieselmotoren die Verbrennungstemperatur und damit die NOx-Bildung.</p><h3>Rechtsrahmen Begutachtung</h3><p>Bei der wiederkehrenden Begutachtung nach § 57a KFG 1967 ist zu prüfen, ob das Fahrzeug „nicht übermäßig Lärm, Rauch, übler Geruch oder schädliche Luftverunreinigungen“ verursachen kann. Wie das geprüft und bewertet wird, regelt die PBStV in Anlage 6, Punkt 8.2 (Abgasemissionen).</p>",
+   "aufbau": "<h3>Ottomotor</h3><ul><li><b>Lambdasonde vor Katalysator:</b> Regelsonde für das Gemisch.</li><li><b>Dreiwegekatalysator</b> mit Edelmetallen wie Palladium, Rhodium oder Platin; das Gemisch pendelt zwischen den Grenzen des Lambda-Fensters, damit beide Reaktionen ablaufen.</li><li><b>Lambdasonde nach Katalysator:</b> Diagnosesonde; sie überwacht, ob der Sauerstoff im Katalysator verbraucht wurde.</li><li><b>AGR-Ventil:</b> führt je nach Betriebszustand etwa 5 bis 15 % des Abgases zurück, bei Volllast normalerweise nicht.</li></ul><h3>Diesel</h3><ul><li><b>DOC:</b> oxidiert HC und CO, bildet NO2 und dient als katalytischer Brenner für nacheingespritzten Kraftstoff. Er wirkt erst oberhalb der Anspringtemperatur (Light-Off).</li><li><b>DPF:</b> Wandstromfilter, der Ruß zurückhält. Ruß brennt mit Sauerstoff ab ca. 600 °C, mit NO2 (CRT-Effekt) schon ab ca. 250 °C. Asche aus Öl-Additiven wird bei der Regeneration nicht abgebaut.</li><li><b>SCR-System:</b> Tank, Pumpe, Dosiermodul, Mischer und SCR-Katalysator.</li></ul><h3>AdBlue (AUS 32)</h3><p>Hochreine 32,5-prozentige Harnstofflösung in demineralisiertem Wasser nach ISO 22241; die Spezifikation erlaubt 31,8 bis 33,2 % Harnstoff. AdBlue erstarrt bei -11 °C und ist nach schonendem Auftauen ohne Qualitätsverlust verwendbar. Im Abgas verdampft zuerst das Wasser, dann zerfällt der Harnstoff durch <b>Thermolyse</b> (Wärme) und <b>Hydrolyse</b> (Reaktion mit Wasser) zu Ammoniak. Ammoniak reduziert am SCR-Katalysator NOx zu Stickstoff und Wasser, Standardreaktion: 4 NH3 + 4 NO + O2 → 4 N2 + 6 H2O.</p><h3>Begutachtung (PBStV Anlage 6, 8.2)</h3><table class='tab'><thead><tr><th>Prüfpunkt</th><th>Bewertung</th></tr></thead><tbody><tr><td>Abgasnachbehandlungssystem fehlt, verändert (Benzin) oder offensichtlich defekt</td><td>SM oder GV (Zuordnung je nach Ausmaß durch das prüfende Organ)</td></tr><tr><td>Benzin: Lambda außerhalb 1 ± 0,03 oder nicht nach Herstellerangabe</td><td>SM</td></tr><tr><td>Diesel: zu wenig Reagenzmittel (falls anwendbar)</td><td>SM</td></tr></tbody></table>",
+   "fehler": "<h3>Begutachtung nach § 57a KFG 1967 mit OBD</h3><p>Bei Benzinern mit modernem Abgasnachbehandlungssystem (ausgenommen Klasse L) und bei Dieselfahrzeugen, jeweils erstmals zugelassen ab 1. 1. 2006, kann die Abgasmessung entfallen, wenn alle Bedingungen erfüllt sind: OBD-Kontrollleuchte leuchtet bei Zündung ein, leuchtet bzw. blinkt nicht bei laufendem Motor, OBD ist auslesbar, kein abgasrelevanter Fehlercode, Anzahl der unterstützten <b>Prüfbereitschaftstests (Readiness Codes)</b> größer 0 und alle durchgeführt. Readiness Codes zeigen, ob die Eigendiagnosen (etwa Katalysator- oder Lambdasondenprüfung) seit dem letzten Löschen gelaufen sind. Ist eine Bedingung nicht erfüllt, wird gemessen.</p><p>Bewertet wird zuerst nach <b>Herstellerangabe</b>. Nur wenn keine vorliegt, gelten die Ersatzwerte der PBStV, beim Benziner mit Katalysator und Lambdaregelung etwa HC über 60 ppm im Leerlauf, CO ab Euro III über 0,3 % im Leerlauf bzw. 0,2 % bei erhöhter Leerlaufdrehzahl, beim Diesel die Trübung nach Herstellerschild, sonst 2,5 m⁻¹ (Saugmotor), 3,0 m⁻¹ (Turbo), 1,5 m⁻¹ (ab Euro 4/IV bzw. Erstzulassung nach 1. 7. 2008) und 0,7 m⁻¹ (Euro 6/VI). Überschreitung ist ein schwerer Mangel (SM).</p><h3>Typische Fehlerbilder</h3><dl><dt>Hintere Lambdasonde schwingt wie die vordere</dt><dd>Der Sauerstoff wird im Katalysator nicht mehr verbraucht: Speicherfähigkeit bzw. Wirkung des Katalysators prüfen, vorher Abgasanlage auf Falschluft prüfen.</dd><dt>DPF-Warnung im Kurzstreckenbetrieb, Ölstand steigt</dt><dd>Aktive Regenerationen mit Nacheinspritzung wurden abgebrochen; trifft Kraftstoff auf die Zylinderwand, droht Ölverdünnung. Ölstand und Regenerationshistorie prüfen, Regeneration nach Herstellervorgabe durchführen.</dd><dt>Differenzdruck am DPF bleibt nach erfolgreicher Regeneration hoch</dt><dd>Asche wird nicht verbrannt; Filter nach Herstellervorgabe reinigen oder tauschen.</dd><dt>Ablagerungen im SCR-Mischer</dt><dd>Bei niedrigen Abgastemperaturen zersetzt sich die Harnstofflösung unvollständig; es bilden sich Ablagerungen wie Biuret. Fahrprofil und Dosierung nach Herstellervorgabe prüfen.</dd></dl>",
+   "faelle": [
+    {
+     "id": "mt-ag-01",
+     "titel": "Signal der zweiten Lambdasonde",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei einem Benziner mit Katalysatorfehler im Speicher zeigt das Diagnosegerät: Die Sonde vor dem Katalysator pendelt normal zwischen fett und mager, die Sonde nach dem Katalysator pendelt fast im gleichen Takt mit. Die Abgasanlage ist dicht. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Sonde vor dem Katalysator ist träge geworden und regelt falsch",
+       "warum": "Die vordere Sonde pendelt normal, ihre Regelfunktion ist also intakt."
+      },
+      {
+       "id": "b",
+       "text": "Der Katalysator speichert und setzt keinen Sauerstoff mehr um"
+      },
+      {
+       "id": "c",
+       "text": "Das Gemisch ist dauerhaft zu fett eingestellt",
+       "warum": "Bei dauerhaft fettem Gemisch würde die vordere Sonde nicht normal pendeln."
+      },
+      {
+       "id": "d",
+       "text": "Die AGR-Rate ist im Leerlauf zu hoch",
+       "warum": "Eine falsche AGR-Rate erklärt nicht, warum die hintere Sonde der vorderen folgt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Sonde nach dem Katalysator überwacht laut Denso, ob der Sauerstoff während der Reaktionen verbraucht wurde. Folgt ihr Signal dem der vorderen Sonde, gelangt der Sauerstoff unverändert durch den Katalysator. Das spricht für einen gealterten oder geschädigten Katalysator, sofern Falschluft ausgeschlossen ist."
+    },
+    {
+     "id": "mt-ag-02",
+     "titel": "Kurzstrecken-Diesel mit Warnlampe",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Diesel-Pkw wird fast nur auf kurzen Stadtstrecken gefahren. Die DPF-Warnlampe leuchtet immer wieder, der Ölstand liegt deutlich über Maximum und das Öl riecht nach Diesel. Welche Ursache erklärt alle Beobachtungen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Turbolader ist undicht und drückt Öl in den Ansaugtrakt",
+       "warum": "Ein Turboschaden senkt den Ölstand eher, er erklärt keinen steigenden Ölstand mit Dieselgeruch."
+      },
+      {
+       "id": "b",
+       "text": "Abgebrochene aktive Regenerationen mit Nacheinspritzung"
+      },
+      {
+       "id": "c",
+       "text": "Die AdBlue-Dosierung ist ausgefallen",
+       "warum": "Die SCR-Dosierung beeinflusst weder Rußbeladung noch Ölstand."
+      },
+      {
+       "id": "d",
+       "text": "Der Differenzdrucksensor ist defekt und meldet zu hohe Werte",
+       "warum": "Ein Sensorfehler erklärt die Warnlampe, aber nicht das Diesel-verdünnte Öl."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Bei aktiver Regeneration wird unter anderem nacheingespritzt; trifft flüssiger Kraftstoff auf die Zylinderwand, kann es laut Gerstl zur Ölverdünnung kommen. Auf Kurzstrecke werden Regenerationen immer wieder abgebrochen, der Filter bleibt beladen und das Öl wird zunehmend verdünnt. Abhilfe: Öl nach Herstellervorgabe wechseln, Regeneration durchführen und den Kunden zum Fahrprofil beraten."
+    },
+    {
+     "id": "mt-ag-03",
+     "titel": "AdBlue nachfüllen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde will den fast leeren AdBlue-Tank mit einem Gemisch aus restlichem AdBlue und Leitungswasser „strecken“, weil es „eh nur Harnstoff und Wasser“ sei. Was sagst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Geht, solange der Anteil des Leitungswassers unter der Hälfte bleibt",
+       "warum": "Jede Verdünnung verlässt die genormte Konzentration, eine Hälfteregel gibt es nicht."
+      },
+      {
+       "id": "b",
+       "text": "Nein, nur AUS 32 nach ISO 22241 mit 32,5 % Harnstoff einfüllen"
+      },
+      {
+       "id": "c",
+       "text": "Geht, wenn man destilliertes statt Leitungswasser verwendet",
+       "warum": "Auch mit reinem Wasser sinkt die Harnstoffkonzentration unter die Spezifikation."
+      },
+      {
+       "id": "d",
+       "text": "Geht im Sommer, weil dann keine Frostgefahr besteht",
+       "warum": "Die Frostgefahr ist nicht das Problem, sondern die falsche Konzentration und Reinheit."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "AdBlue ist eine hochreine 32,5-prozentige Harnstofflösung in demineralisiertem Wasser nach ISO 22241; die Spezifikation erlaubt nur 31,8 bis 33,2 % Harnstoff. Verdünnung senkt die Ammoniakmenge für die NOx-Reduktion, Leitungswasser bringt zusätzlich Verunreinigungen ins System."
+    },
+    {
+     "id": "mt-ag-04",
+     "titel": "Begutachtung eines Benziners mit OBD",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Benziner, erstmals zugelassen 2015, kommt zur Begutachtung nach § 57a KFG 1967. Die OBD-Kontrollleuchte leuchtet bei Zündung ein und erlischt nach dem Start, kein abgasrelevanter Fehlercode, alle unterstützten Readiness-Tests sind durchgeführt. Was gilt für die Abgasmessung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sie muss trotzdem immer mit Sonde im Auspuff erfolgen",
+       "warum": "Die PBStV erlaubt den Entfall bei erfülltem OBD-Bedingungsbündel ausdrücklich."
+      },
+      {
+       "id": "b",
+       "text": "Sie kann entfallen, weil alle OBD-Bedingungen erfüllt sind"
+      },
+      {
+       "id": "c",
+       "text": "Sie entfällt nur, wenn der Kunde eine Werkstattrechnung vorlegt",
+       "warum": "Eine Rechnung ersetzt keine OBD-Prüfung und ist keine Bedingung der PBStV."
+      },
+      {
+       "id": "d",
+       "text": "Sie entfällt nur bei Fahrzeugen ohne Katalysator",
+       "warum": "Der Entfall gilt gerade für Fahrzeuge mit modernem Abgasnachbehandlungssystem."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach PBStV Anlage 6, Punkt 8.2.1.2, kann bei Fahrzeugen mit modernem Abgasnachbehandlungssystem, erstmals zugelassen ab 1. 1. 2006, die Messung entfallen, wenn alle OBD-Bedingungen erfüllt sind. Dazu gehören Leuchtentest, kein Leuchten bei laufendem Motor, Auslesbarkeit, kein abgasrelevanter Fehler und alle unterstützten Readiness-Tests durchgeführt."
+    },
+    {
+     "id": "mt-ag-05",
+     "titel": "Differenzdruck bleibt hoch",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Diesel mit hoher Laufleistung meldet erneut „Partikelfilter beladen“. Die Regeneration in der Werkstatt läuft nach Herstellervorgabe erfolgreich durch, die gemessene Abgastemperatur passt. Danach bleibt der Differenzdruck über dem Filter trotzdem deutlich erhöht. Worauf deutet das hin?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Es ist noch Ruß im Filter, die Regeneration muss mehrfach wiederholt werden",
+       "warum": "Wenn die Regeneration vollständig lief, ist der Ruß verbrannt; weitere Läufe belasten nur Filter und Öl."
+      },
+      {
+       "id": "b",
+       "text": "Der Filter ist mit nicht brennbarer Asche zugesetzt"
+      },
+      {
+       "id": "c",
+       "text": "Der Oxidationskatalysator arbeitet zu gut und bildet zu viel NO2",
+       "warum": "Mehr NO2 würde den Rußabbrand eher fördern und keinen hohen Restdruck erklären."
+      },
+      {
+       "id": "d",
+       "text": "Die AdBlue-Konzentration ist zu niedrig",
+       "warum": "Die SCR-Dosierung hat keinen Einfluss auf die Beladung des Partikelfilters."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Asche aus Öl-Additiven wird bei der Regeneration nicht reduziert und sammelt sich über die Laufleistung an. Bleibt der Differenzdruck nach vollständiger Regeneration hoch, ist der Filter zugesetzt. Er wird nach Herstellervorgabe gereinigt oder ersetzt."
+    },
+    {
+     "id": "mt-ag-06",
+     "titel": "Bewertung einer Lambdamessung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei der Begutachtung eines Benziners mit geregeltem Katalysator muss gemessen werden. Herstellerangaben zum Lambdawert liegen nicht vor. Gemessen wird λ = 1,05 bei sonst unauffälligen Werten. Wie ist das nach PBStV zu bewerten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kein Mangel, weil CO und HC unauffällig sind",
+       "warum": "Lambda ist ein eigener Prüfpunkt und wird unabhängig von CO und HC bewertet."
+      },
+      {
+       "id": "b",
+       "text": "Leichter Mangel, der nur im Gutachten vermerkt wird",
+       "warum": "Die PBStV ordnet diesen Prüfpunkt als schweren Mangel ein."
+      },
+      {
+       "id": "c",
+       "text": "Schwerer Mangel, Lambda liegt außerhalb 1 ± 0,03"
+      },
+      {
+       "id": "d",
+       "text": "Gefahr im Verzug, das Fahrzeug darf nicht weiterfahren",
+       "warum": "Für die Lambdaabweichung sieht die PBStV SM vor, nicht GV."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "PBStV Anlage 6, Punkt 8.2.1.2 lit. c: Lambda außerhalb des Bereichs 1 ± 0,03 oder nicht in Übereinstimmung mit Herstellerangaben ist ein schwerer Mangel (SM). Bei λ = 1,05 ist die obere Grenze 1,03 überschritten, eine Begutachtungsplakette kann nicht ausgegeben werden. Technisch deutet der magere Wert auf Falschluft oder Gemischfehler hin."
+    },
+    {
+     "id": "mt-ag-07",
+     "titel": "Harnstoff im Kanister",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Ein Kanister enthält 20,0 kg AdBlue mit 32,5 % Harnstoff (Massenanteil). Wie viel kg Harnstoff sind enthalten (auf eine Nachkommastelle runden)?",
+     "einheit": "kg",
+     "wert": 6.5,
+     "fehlbilder": [
+      {
+       "wert": 13.5,
+       "warum": "Das ist der Wasseranteil (100 % - 32,5 %)."
+      },
+      {
+       "wert": 0.65,
+       "warum": "Prozent falsch umgerechnet, 32,5 % sind 0,325 und nicht 0,0325."
+      }
+     ],
+     "erklaerung": "Harnstoffmasse = 20,0 kg · 32,5 % = 20,0 kg · 0,325 = 6,5 kg. Der Rest von 13,5 kg ist demineralisiertes Wasser."
+    },
+    {
+     "id": "mt-ag-08",
+     "titel": "Lambda aus Luft- und Kraftstoffmasse",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein Benzinmotor saugt in einem Zeitabschnitt 15,4 kg Luft an und verbrennt dabei 1,00 kg Kraftstoff. Das stöchiometrische Verhältnis beträgt 14,7 : 1. Berechne λ (auf zwei Nachkommastellen runden).",
+     "einheit": "λ",
+     "wert": 1.05,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 0.95,
+       "warum": "Kehrwert gebildet (14,7 / 15,4); λ ist tatsächliche durch theoretisch benötigte Luftmenge."
+      },
+      {
+       "wert": 15.4,
+       "warum": "Das ist das Luft-Kraftstoff-Verhältnis, nicht λ."
+      }
+     ],
+     "erklaerung": "Theoretisch nötige Luft = 1,00 kg · 14,7 = 14,7 kg. λ = tatsächliche Luft / nötige Luft = 15,4 kg / 14,7 kg = 1,0476, gerundet 1,05. Das Gemisch ist mager; ohne Herstellerangabe läge es bei der Begutachtung außerhalb 1 ± 0,03."
+    },
+    {
+     "id": "mt-ag-09",
+     "titel": "Vom AdBlue zum Stickstoff",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ordne die Vorgänge, die vom Einspritzen der Harnstofflösung bis zur NOx-Reduktion im SCR-System ablaufen.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Dosiermodul spritzt die Harnstofflösung fein zerstäubt in den Abgasstrom"
+      },
+      {
+       "id": "s2",
+       "text": "Das Wasser der Lösung verdampft"
+      },
+      {
+       "id": "s3",
+       "text": "Thermolyse: Harnstoff zerfällt zu Ammoniak und Isocyansäure"
+      },
+      {
+       "id": "s4",
+       "text": "Hydrolyse: Isocyansäure reagiert mit Wasser zu Ammoniak und CO2"
+      },
+      {
+       "id": "s5",
+       "text": "Ammoniak reduziert am SCR-Katalysator NOx zu Stickstoff und Wasser"
+      }
+     ],
+     "erklaerung": "Gerstl beschreibt drei Schritte zur Ammoniakbildung: zuerst verdampft das Wasser, dann wird der Harnstoff thermolysiert, zuletzt die Isocyansäure hydrolysiert. Erst das so gebildete Ammoniak kann am SCR-Katalysator mit NOx reagieren. Fehlt Wärme für diese Schritte, entstehen Ablagerungen."
+    }
+   ]
+  },
+  {
+   "id": "mt-manipulation",
+   "titel": "Manipulation an emissionsrelevanten Bauteilen: Recht und Folgen",
+   "gebiet": "Motor und Abgas",
+   "quellen": [
+    "kfg",
+    "vo715",
+    "euro7",
+    "vo858",
+    "pbstv"
+   ],
+   "funktion": "<p>Emissionsrelevante Bauteile wie Katalysator, Partikelfilter, AGR, SCR-System und die Motorsoftware sind Teil der Typgenehmigung. Wer sie entfernt, abschaltet oder umprogrammiert, verändert das Fahrzeug so, dass es nicht mehr dem genehmigten Zustand entspricht und das Emissionsverhalten herabgesetzt werden kann.</p><h3>EU-Recht</h3><ul><li><b>VO (EG) Nr. 715/2007, Art. 3 Nr. 10:</b> Eine <b>Abschalteinrichtung</b> ist ein Konstruktionsteil, das Temperatur, Geschwindigkeit, Drehzahl, Gang, Unterdruck oder sonstige Parameter ermittelt, um die Funktion des Emissionskontrollsystems zu aktivieren, verändern, verzögern oder deaktivieren, wodurch dessen Wirksamkeit im normalen Fahrzeugbetrieb verringert wird.</li><li><b>Art. 5 Abs. 2:</b> Abschalteinrichtungen sind unzulässig. Ausnahmen nur, wenn die Einrichtung notwendig ist, um den Motor vor Beschädigung oder Unfall zu schützen und den sicheren Betrieb zu gewährleisten, wenn sie nicht länger arbeitet als zum Anlassen nötig, oder wenn die Bedingungen im Prüfverfahren im Wesentlichen enthalten sind.</li><li><b>VO (EU) 2024/1257 (Euro 7):</b> gilt für neue Typen der Klassen M1 und N1 ab 29. November 2026 und für Neufahrzeuge ab 29. November 2027; die VO 715/2007 wird mit Wirkung vom 1. Juli 2030 aufgehoben. Hersteller dürfen keine Fahrzeuge mit Manipulationseinrichtungen oder -strategien konzipieren, bauen oder montieren.</li><li><b>VO (EU) 2018/858, Art. 84:</b> Die Mitgliedstaaten legen wirksame, verhältnismäßige und abschreckende Sanktionen fest; nach der Änderung durch Euro 7 umfassen die zu sanktionierenden Verstöße unabhängiger Marktteilnehmer mindestens die Manipulation des Fahrzeugs und seiner Systeme.</li></ul><h3>Österreichisches Recht</h3><p><b>§ 33 Abs. 6a KFG 1967</b> verbietet Änderungen an emissionsrelevanten Bauteilen des Antriebsstrangs, die das Emissionsverhalten herabsetzen können, insbesondere den Einbau von Abschalteinrichtungen und das Deaktivieren oder Entfernen emissionsmindernder Einrichtungen. Auch Inverkehrbringen, Anbieten und Bewerben solcher Einrichtungen sowie das Anbieten oder Bewerben der Durchführung solcher Änderungen ist unzulässig. Verstöße gegen das KFG sind nach <b>§ 134 Abs. 1 KFG 1967</b> Verwaltungsübertretungen mit Geldstrafe bis zu 10 000 Euro (bei Uneinbringlichkeit Freiheitsstrafe bis zu sechs Wochen); auch der Versuch ist strafbar.</p>",
+   "aufbau": "<h3>Was betroffen ist</h3><table class='tab'><thead><tr><th>Eingriff</th><th>Wirkung auf Emissionen</th></tr></thead><tbody><tr><td>DPF entfernen bzw. „ausprogrammieren“</td><td>Partikel gelangen ungefiltert ins Freie</td></tr><tr><td>AGR stilllegen</td><td>höhere Verbrennungstemperatur, mehr NOx</td></tr><tr><td>SCR- bzw. AdBlue-System deaktivieren</td><td>NOx wird nicht mehr reduziert</td></tr><tr><td>Katalysator entfernen, Lambdasignal manipulieren</td><td>CO, HC und NOx steigen</td></tr><tr><td>Leistungssteigerung per Software (Chiptuning)</td><td>Emissionen können sich verändern</td></tr></tbody></table><h3>Legaler Weg bei Leistungssteigerung</h3><p>Nach § 33 Abs. 6a KFG 1967 ist Chiptuning nur zulässig und darf nur genehmigt werden, wenn ein Prüfbericht eines für die genannten Verordnungen benannten <b>technischen Dienstes</b> nachweist, dass alle relevanten Emissionsvorschriften weiterhin eingehalten werden und keine Zunahme der Treibhausgasemissionen eintritt. Änderungen, die die Verkehrs- und Betriebssicherheit oder die Umweltverträglichkeit beeinflussen können, hat der Zulassungsbesitzer nach § 33 Abs. 1 unverzüglich dem Landeshauptmann anzuzeigen; betreffen sie wesentliche technische Merkmale der Type, braucht das Fahrzeug nach § 33 Abs. 2 eine Einzelgenehmigung.</p><h3>Begutachtung</h3><p>Die PBStV, Anlage 6, Punkt 8.2.1.1 (Benzin) bzw. 8.2.2.1 (Diesel), bewertet ein vom Hersteller eingebautes Abgasnachbehandlungssystem, das fehlt, verändert wurde (Benzin) oder offensichtlich defekt ist, je nach Ausmaß als schweren Mangel (SM) oder als Mangel mit Gefahr im Verzug (GV); welche der beiden Mängelgruppen zutrifft, entscheidet das prüfende Organ pflichtgemäß. Bei einem schweren Mangel kann keine Begutachtungsplakette angebracht oder ausgefolgt werden (§ 57a Abs. 5a KFG 1967).</p><h3>Werkstattablauf</h3><ul><li>Auftrag zur Manipulation ablehnen, auch wenn der Kunde „Export“ oder „Rennstrecke“ angibt.</li><li>Befund an manipulierten Fahrzeugen dokumentieren und den Kunden schriftlich informieren.</li><li>Rückbau in den Serienzustand nach Herstellervorgabe anbieten.</li></ul>",
+   "fehler": "<h3>Woran man Manipulationen erkennt</h3><ul><li>Fehlende oder aufgeschnittene Bauteile, Leerrohr statt Filter, blinde Stopfen an Sensoranschlüssen.</li><li>Sensorsignale ohne Plausibilität (etwa konstanter Differenzdruck am DPF), fehlende oder nie abgeschlossene Readiness-Tests trotz längerer Fahrt.</li><li>Software-Stand, der nicht dem des Herstellers entspricht; Hinweise des Kunden auf frühere „Optimierung“.</li></ul><h3>Folgen für Kunde und Betrieb</h3><dl><dt>Kunde</dt><dd>Keine Begutachtungsplakette (SM oder – je nach Ausmaß – GV bei fehlendem oder verändertem System), Verwaltungsstrafe nach § 134 KFG 1967, Rückbau auf eigene Kosten. Die Typgenehmigung deckt den Zustand nicht mehr.</dd><dt>Werkstatt</dt><dd>Schon das Anbieten oder Bewerben solcher Änderungen ist nach § 33 Abs. 6a KFG 1967 unzulässig; auch der Versuch ist nach § 134 strafbar. Dazu kommen Haftungsrisiken und Reputationsschaden.</dd><dt>Hersteller und Marktteilnehmer auf EU-Ebene</dt><dd>Die Kommission kann nach Art. 85 VO (EU) 2018/858 gegen Wirtschaftsakteure Bußgelder bis zu 30 000 EUR je nichtkonformes Fahrzeug verhängen.</dd></dl><h3>Kundengespräch: Struktur für den Meister</h3><ol><li>Anliegen ernst nehmen und nach der Ursache fragen (oft ein verstopfter DPF oder eine defekte AGR).</li><li>Rechtslage sachlich erklären: Verbot nach § 33 Abs. 6a KFG 1967, Strafdrohung nach § 134, Folgen bei der Begutachtung.</li><li>Legale Lösung anbieten: Diagnose, Reinigung oder Tausch nach Herstellervorgabe, bei Leistungswunsch nur geprüfte Lösungen mit Prüfbericht und Genehmigung.</li><li>Ablehnung und Beratung dokumentieren.</li></ol><p>Ein typischer Denkfehler: „Der Wagen fährt doch besser.“ Ob ein Eingriff zulässig ist, entscheidet nicht das Fahrgefühl, sondern ob das Emissionsverhalten herabgesetzt werden kann.</p>",
+   "faelle": [
+    {
+     "id": "mt-ma-01",
+     "titel": "Kundenwunsch beim Diesel",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde mit Diesel-Pkw (zugelassen in Österreich) hat wiederholt Probleme mit dem Partikelfilter. Er bittet dich, den Filter zu entfernen und „softwareseitig auszublenden“, das Auto werde ohnehin bald exportiert. Wie reagierst du als Meister richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ausführen, wenn der Kunde schriftlich die Verantwortung übernimmt",
+       "warum": "Eine Erklärung des Kunden macht einen nach § 33 Abs. 6a unzulässigen Eingriff nicht zulässig."
+      },
+      {
+       "id": "b",
+       "text": "Ablehnen, Rechtslage erklären und Diagnose des DPF anbieten"
+      },
+      {
+       "id": "c",
+       "text": "Ausführen, weil der Export eine Ausnahme vom KFG darstellt",
+       "warum": "Solange das Fahrzeug hier zugelassen ist, gilt das KFG; eine Exportausnahme gibt es nicht."
+      },
+      {
+       "id": "d",
+       "text": "Ablehnen, aber an eine andere Werkstatt verweisen, die das macht",
+       "warum": "Wer vorsätzlich an einen Betrieb vermittelt, der die unzulässige Änderung durchführt, erleichtert die Verwaltungsübertretung und ist nach § 7 VStG (Beihilfe) selbst strafbar."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach § 33 Abs. 6a KFG 1967 ist das Deaktivieren oder Entfernen emissionsmindernder Einrichtungen unzulässig, ebenso das Anbieten der Durchführung solcher Änderungen. Verstöße sind nach § 134 Abs. 1 strafbar, auch der Versuch. Fachlich richtig ist, die Ursache der Filterprobleme nach Herstellervorgabe zu diagnostizieren und zu beheben."
+    },
+    {
+     "id": "mt-ma-02",
+     "titel": "Leistungssteigerung legal",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde möchte bei seinem Pkw per Software mehr Leistung. Unter welcher Voraussetzung ist das nach § 33 Abs. 6a KFG 1967 zulässig und genehmigungsfähig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Wenn die Leistung um weniger als ein Zehntel steigt",
+       "warum": "Das KFG kennt keine solche Bagatellgrenze; entscheidend ist der Nachweis der Emissionen."
+      },
+      {
+       "id": "b",
+       "text": "Wenn der Software-Anbieter eine schriftliche Garantie auf den Motor gibt",
+       "warum": "Eine Motorgarantie sagt nichts über die Einhaltung der Emissionsvorschriften aus."
+      },
+      {
+       "id": "c",
+       "text": "Mit Prüfbericht eines benannten technischen Dienstes zu Abgas und CO2"
+      },
+      {
+       "id": "d",
+       "text": "Wenn das Fahrzeug die nächste Begutachtung ohne Mangel besteht",
+       "warum": "Die Begutachtung prüft nicht alle Emissionsvorschriften und ersetzt keinen Prüfbericht."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Chiptuning ist nach § 33 Abs. 6a KFG 1967 nur zulässig und darf nur genehmigt werden, wenn ein Prüfbericht eines benannten technischen Dienstes nachweist, dass alle relevanten Emissionsvorschriften eingehalten werden und keine Zunahme der Treibhausgasemissionen eintritt. Die Änderung ist zudem nach § 33 Abs. 1 dem Landeshauptmann anzuzeigen."
+    },
+    {
+     "id": "mt-ma-03",
+     "titel": "Ausnahme vom Verbot",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Nach Art. 5 Abs. 2 der VO (EG) Nr. 715/2007 sind Abschalteinrichtungen grundsätzlich unzulässig. Welcher Zweck kann nach dieser Vorschrift eine Ausnahme begründen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Senkung des Kraftstoffverbrauchs und der CO2-Emissionen im Alltagsbetrieb",
+       "warum": "Verbrauchsvorteile sind kein in Art. 5 Abs. 2 genannter Ausnahmegrund."
+      },
+      {
+       "id": "b",
+       "text": "Schutz des Motors vor Beschädigung oder Unfall und sicherer Betrieb"
+      },
+      {
+       "id": "c",
+       "text": "Verringerung des AdBlue-Verbrauchs für den Kunden",
+       "warum": "Kostenersparnis beim Reagenzmittel ist kein Ausnahmegrund."
+      },
+      {
+       "id": "d",
+       "text": "Mehr Leistung beim Überholen auf der Freilandstraße",
+       "warum": "Leistungsgewinn ist kein Ausnahmegrund, auch wenn er subjektiv der Sicherheit dient."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Art. 5 Abs. 2 lit. a VO 715/2007 lässt eine Abschalteinrichtung nur zu, wenn sie notwendig ist, um den Motor vor Beschädigung oder Unfall zu schützen und den sicheren Betrieb zu gewährleisten. Weitere Ausnahmen betreffen nur den Anlassvorgang und Bedingungen, die im Prüfverfahren enthalten sind. Verbrauch, Kosten oder Leistung zählen nicht dazu."
+    },
+    {
+     "id": "mt-ma-04",
+     "titel": "Befund bei der Begutachtung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei der Begutachtung eines Diesel-Pkw nach § 57a KFG 1967 stellt der Prüfer fest: Im Gehäuse des Partikelfilters fehlt der Filtereinsatz, es ist nur ein Leerrohr verbaut. Im Fehlerspeicher steht nichts. Wie ist das nach PBStV einzustufen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kein Mangel, weil kein Fehler gespeichert ist",
+       "warum": "Fehlende Fehlercodes ändern nichts daran, dass das Nachbehandlungssystem fehlt."
+      },
+      {
+       "id": "b",
+       "text": "Leichter Mangel mit Hinweis an den Zulassungsbesitzer",
+       "warum": "Für ein fehlendes Abgasnachbehandlungssystem sieht die PBStV keinen leichten Mangel vor."
+      },
+      {
+       "id": "c",
+       "text": "Schwerer Mangel oder Gefahr im Verzug (SM bzw. GV)"
+      },
+      {
+       "id": "d",
+       "text": "Vorschriftsmangel, der nur bei Lkw bewertet wird",
+       "warum": "Der Prüfpunkt 8.2.2.1 gilt nicht nur für schwere Fahrzeuge und lautet SM, GV."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "PBStV Anlage 6, Punkt 8.2.2.1: Ein vom Hersteller eingebautes Abgasnachbehandlungssystem, das fehlt oder offensichtlich defekt ist, ist je nach Ausmaß als schwerer Mangel (SM) oder als Mangel mit Gefahr im Verzug (GV) einzustufen; die Zuordnung trifft das prüfende Organ. In beiden Fällen gibt es keine Begutachtungsplakette (§ 57a Abs. 5a KFG 1967; PBStV § 10 Abs. 2). Dass im Fehlerspeicher nichts steht, ist eher ein Hinweis auf zusätzlich manipulierte Software."
+    },
+    {
+     "id": "mt-ma-05",
+     "titel": "Fahrzeug mit stillgelegter AGR",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Diesel kommt wegen unrunden Laufs in die Werkstatt. Beim Auslesen fällt auf, dass die AGR-Funktion softwareseitig deaktiviert und das Ventil mechanisch verschlossen ist; der Kunde sagt, das habe „ein Bekannter“ gemacht. Was ist die fachlich und rechtlich richtige Einordnung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zulässig, weil ein Bekannter nicht gewerblich gehandelt hat",
+       "warum": "Das Verbot in § 33 Abs. 6a richtet sich gegen die Änderung selbst, nicht nur gegen Gewerbebetriebe."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig, weil die AGR den Motor nur verschmutzt",
+       "warum": "Die AGR senkt die NOx-Bildung; ihre Stilllegung setzt das Emissionsverhalten herab."
+      },
+      {
+       "id": "c",
+       "text": "Unzulässige Änderung, Rückbau in Serienzustand anbieten"
+      },
+      {
+       "id": "d",
+       "text": "Nur unzulässig, wenn die Motorkontrollleuchte leuchtet",
+       "warum": "Die Zulässigkeit hängt nicht von einer Warnlampe ab, sondern vom Eingriff in das Emissionssystem."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Die AGR senkt durch rückgeführtes Abgas die Verbrennungstemperatur und damit die NOx-Bildung. Ihre Stilllegung ist eine Änderung, die das Emissionsverhalten herabsetzen kann, und damit nach § 33 Abs. 6a KFG 1967 unzulässig. Die Werkstatt dokumentiert den Befund, informiert den Kunden und bietet den Rückbau nach Herstellervorgabe an."
+    },
+    {
+     "id": "mt-ma-06",
+     "titel": "Strafdrohung im KFG",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Welche Strafdrohung sieht § 134 Abs. 1 KFG 1967 für Zuwiderhandlungen gegen das KFG, etwa gegen § 33 Abs. 6a, vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Geldstrafe bis zu 10 000 Euro, auch der Versuch ist strafbar"
+      },
+      {
+       "id": "b",
+       "text": "Nur eine Verwarnung ohne Geldstrafe, der Versuch bleibt straffrei",
+       "warum": "§ 134 Abs. 1 sieht eine Geldstrafe vor und erklärt ausdrücklich auch den Versuch für strafbar."
+      },
+      {
+       "id": "c",
+       "text": "Nur Entzug der Begutachtungsplakette, keine Geldstrafe",
+       "warum": "§ 134 sieht eine Verwaltungsstrafe vor, nicht nur Folgen bei der Begutachtung."
+      },
+      {
+       "id": "d",
+       "text": "Freiheitsstrafe bis zu drei Jahren nach dem Strafgesetzbuch",
+       "warum": "§ 134 regelt Verwaltungsübertretungen; die Ersatzfreiheitsstrafe beträgt bis zu sechs Wochen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "§ 134 Abs. 1 KFG 1967: Wer dem Bundesgesetz zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro, bei Uneinbringlichkeit mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Ausdrücklich ist auch der Versuch strafbar."
+    },
+    {
+     "id": "mt-ma-07",
+     "titel": "Was ist eine Abschalteinrichtung?",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Welche der folgenden Einrichtungen erfüllt die Definition einer Abschalteinrichtung nach Art. 3 Nr. 10 VO (EG) Nr. 715/2007?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein zusätzlicher Dämpfer im Auspuff, der das Mündungsgeräusch senkt",
+       "warum": "Ein Schalldämpfer beeinflusst das Geräusch, nicht die Wirksamkeit des Emissionskontrollsystems."
+      },
+      {
+       "id": "b",
+       "text": "Software, die bei bestimmter Drehzahl die AGR im Alltag abschaltet"
+      },
+      {
+       "id": "c",
+       "text": "Ein Ölabscheider in der Kurbelgehäuseentlüftung",
+       "warum": "Er erfasst keine Betriebsparameter, um das Emissionskontrollsystem zu verändern."
+      },
+      {
+       "id": "d",
+       "text": "Eine Lambdasonde, die das Gemisch im Alltag dauerhaft auf λ = 1 regelt",
+       "warum": "Die Lambdaregelung ist Teil des Emissionskontrollsystems und erhöht dessen Wirksamkeit."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Art. 3 Nr. 10 definiert eine Abschalteinrichtung als Konstruktionsteil, das Parameter wie Drehzahl oder Temperatur ermittelt, um einen Teil des Emissionskontrollsystems zu verändern oder zu deaktivieren, wodurch dessen Wirksamkeit unter normalen Betriebsbedingungen verringert wird. Eine Software, die die AGR drehzahlabhängig im Alltag abschaltet, erfüllt genau das."
+    },
+    {
+     "id": "mt-ma-08",
+     "titel": "Bußgeldrahmen auf EU-Ebene",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Die EU-Kommission stellt fest, dass ein Wirtschaftsakteur 40 nichtkonforme Fahrzeuge in Verkehr gebracht hat. Wie hoch ist das höchstmögliche Kommissions-Bußgeld nach Art. 85 VO (EU) 2018/858 in Euro (ganze Euro)?",
+     "einheit": "€",
+     "wert": 1200000,
+     "fehlbilder": [
+      {
+       "wert": 30000,
+       "warum": "Der Höchstbetrag gilt je nichtkonformes Fahrzeug, nicht für den ganzen Fall."
+      },
+      {
+       "wert": 400000,
+       "warum": "Mit dem österreichischen Strafrahmen von 10 000 Euro gerechnet, der hier nicht anwendbar ist."
+      }
+     ],
+     "erklaerung": "Art. 85 Abs. 1 VO 2018/858 begrenzt die Kommissions-Bußgelder auf 30 000 EUR je nichtkonformes Fahrzeug. Höchstbetrag = 40 · 30 000 EUR = 1 200 000 EUR. Die Bußgelder werden nicht zusätzlich zu nationalen Sanktionen nach Art. 84 für denselben Verstoß verhängt."
+    },
+    {
+     "id": "mt-ma-09",
+     "titel": "Rückbau in den Serienzustand",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein Kunde lässt ein Fahrzeug mit entferntem Partikelfilter und veränderter Software in den Serienzustand zurückbauen. Ordne die Arbeitsschritte.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Ist-Zustand dokumentieren: Sichtbefund, Fehlerspeicher, Software-Stand"
+      },
+      {
+       "id": "s2",
+       "text": "Originalbauteile und Serien-Software nach Herstellervorgabe wiederherstellen"
+      },
+      {
+       "id": "s3",
+       "text": "Prüfbereitschaftstests (Readiness) nach Herstellervorgabe durchlaufen lassen"
+      },
+      {
+       "id": "s4",
+       "text": "OBD prüfen: kein abgasrelevanter Fehler, alle unterstützten Readiness-Tests durchgeführt"
+      }
+     ],
+     "erklaerung": "Der Ausgangszustand muss vor jedem Eingriff dokumentiert sein, sonst lässt er sich später nicht mehr belegen. Erst nach Wiederherstellung von Bauteil und Software können die Eigendiagnosen sinnvoll laufen. Die abschließende OBD-Prüfung entspricht den Bedingungen der PBStV für die Begutachtung."
+    }
+   ]
+  },
+  {
+   "id": "mt-gas-bz",
+   "titel": "Gasantriebe (CNG, LPG) und Brennstoffzellenfahrzeuge",
+   "gebiet": "Motor und Abgas",
+   "quellen": [
+    "r110",
+    "r67",
+    "r134",
+    "fbhm099",
+    "dguv319",
+    "dguv5109",
+    "omv",
+    "dinG95",
+    "aschg"
+   ],
+   "funktion": "<p>Gasfahrzeuge nutzen Kraftstoffe, die bei Umgebungsbedingungen gasförmig sind. Daraus folgen zwei Kernthemen für die Werkstatt: <b>hoher Druck</b> im Speicher und das <b>Verhalten des Gases</b> bei einem Austritt.</p><dl><dt>CNG (Compressed Natural Gas, verdichtetes Erdgas)</dt><dd>Erdgas besteht hauptsächlich aus Methan und wird auf ca. 200 bar verdichtet. UN R110 definiert den Arbeitsdruck eines CNG-Zylinders mit 20 MPa bei 15 °C; der maximale Fülldruck beträgt 26 MPa. Erdgas ist leichter als Luft; sein Zünd- und Explosionsbereich liegt bei etwa 5 bis 15 Vol.-% in Luft.</dd><dt>LPG (Liquefied Petroleum Gas, Flüssiggas, Autogas)</dt><dd>Gemisch aus Propan und Butan, im Tank flüssig. Bei 20 °C stellt sich ein Tankdruck von ca. 8 bar ein, bei 50 °C ca. das Doppelte. LPG ist im gasförmigen Zustand <b>schwerer als Luft</b> und sammelt sich in Gruben, Schächten und Kellern.</dd><dt>CGH2 (Druckwasserstoff) und Brennstoffzelle</dt><dd>Wasserstoff wird mit einem Tankdruck bis 700 bar (bei 15 °C) gespeichert und ist leichter als Luft. Im <b>Brennstoffzellensystem</b> wird Wasserstoff mit Luft umgesetzt, als Abgas entsteht Wasserdampf. Die Brennstoffzelle liefert elektrische Energie für einen elektrischen Antrieb mit <b>Hochvoltsystem</b>; Arbeiten daran nur mit Qualifikation und nach Herstellervorgabe.</dd></dl><h3>Rechtsrahmen und Regeln</h3><ul><li>Bauteile und Einbau: UN R110 (CNG), UN R67 (LPG), UN R134 (Wasserstoff).</li><li>In Österreich behandelt die ÖVGW-Richtlinie G 95 „CNG-Kraftstoffanlagen für Kraftfahrzeuge und Arbeitsfahrzeuge“ Ausführung, Einbau, Genehmigung und Betrieb; maßgeblich ist die jeweils aktuelle Ausgabe der ÖVGW. Tankstellen verweisen darauf: Die OMV-Tankanleitung erlaubt keine Selbstbedienung für Fahrzeuge, deren CNG-System nicht ECE-R 110 oder ÖVGW G 95 entspricht.</li><li>Arbeitsschutz: Der Arbeitgeber muss die Gefahren ermitteln und beurteilen (§ 4 ASchG) und die Arbeitnehmer nachweislich unterweisen, unter anderem vor Aufnahme der Tätigkeit und bei Einführung neuer Arbeitsmittel (§ 14 ASchG).</li></ul>",
+   "aufbau": "<h3>CNG-Anlage</h3><p>Druckzylinder mit Ventilen und Sicherheitseinrichtungen, Hochdruckleitungen, Druckregler und Gaseinblasventile. Jeder Zylinder ist nach UN R110 nach Inbetriebnahme mindestens alle 48 Monate und bei jedem Wiedereinbau visuell auf äußere Schäden zu prüfen, auch unter den Halterungen, und zwar durch eine von der Behörde zugelassene oder anerkannte Stelle nach Angaben des Herstellers.</p><h3>LPG-Anlage</h3><p>Behälter mit Mehrventil, darin das <b>80-%-Füllstoppventil</b>, das die Füllmenge auf 80 % des Rauminhalts begrenzt. Elektrisch betätigte Ventile müssen nach UN R67 bei abgeschalteter Energieversorgung geschlossen sein. Dazu kommen Verdampfer-Druckregler und Einblasventile.</p><h3>Wasserstoff-Brennstoffzellenfahrzeug</h3><ul><li><b>Speichersystem:</b> nach UN R134 Nennbetriebsdruck (NWP, bezogen auf 15 °C) höchstens 70 MPa; Lebensdauer nach Herstellerangabe (Außerbetriebnahmedatum am Behälter, höchstens 25 Jahre nach Herstellung); der höchstzulässige Betankungsdruck (MFP), also der maximale Druck beim Betanken, beträgt 125 % des NWP.</li><li><b>TPRD</b> (thermisch ausgelöste Druckentlastungseinrichtung): öffnet bei einer bestimmten Temperatur und lässt das Gas ab; sie schließt danach nicht wieder.</li><li><b>Absperrventil</b> am Behälter: ist ohne Stromversorgung standardmäßig geschlossen.</li><li>Brennstoffzellenstapel, Hochvoltbatterie, Leistungselektronik und Elektromotor. Arbeiten daran nur mit Qualifikation und nach Herstellervorgabe.</li></ul><table class='tab'><thead><tr><th>Gas</th><th>Speicherung</th><th>Dichte im Vergleich zu Luft</th></tr></thead><tbody><tr><td>Erdgas (CNG)</td><td>ca. 200 bar</td><td>leichter, steigt auf</td></tr><tr><td>Flüssiggas (LPG)</td><td>flüssig, ca. 8 bar bei 20 °C</td><td>schwerer, sinkt ab</td></tr><tr><td>Wasserstoff (CGH2)</td><td>bis 700 bar bei 15 °C</td><td>leichter, steigt auf</td></tr></tbody></table>",
+   "fehler": "<h3>Gefahren erkennen</h3><ul><li><b>LPG-Austritt:</b> Das Gas fließt in Vertiefungen wie Gruben und Schächte und verdrängt dort die Luft; es entstehen zündfähige Gemische und Erstickungsgefahr. Fahrzeug mit Gasgeruch nicht über eine Grube stellen, tiefer gelegene Bereiche kontrollieren.</li><li><b>CNG- oder H2-Austritt:</b> Das Gas steigt auf. Zündquellen können sich weit über der Austrittsstelle befinden, etwa Hallenbeleuchtung, Heizstrahler oder Lüfter.</li><li><b>Hoher Druck:</b> Beschädigte Leitungen oder Zylinder können schlagartig versagen. Bei jedem Wiedereinbau wird ein CNG-Zylinder visuell geprüft; nach einer Kollision ist er zusätzlich von einer vom Hersteller autorisierten Stelle erneut zu prüfen (UN R110).</li><li><b>Hochvolt (Brennstoffzellenfahrzeug):</b> Zusätzlich zur Gas-Qualifikation ist eine Hochvolt-Qualifizierung nötig. Freischalten und alle Arbeiten am HV-System nur mit Qualifikation und nach Herstellervorgabe.</li></ul><h3>Typische Kundenanliegen</h3><dl><dt>„Der LPG-Tank wird nie ganz voll.“</dt><dd>Normal: Das 80-%-Füllstoppventil begrenzt auf 80 % des Rauminhalts. Kein Fehler, kein Eingriff.</dd><dt>Gasgeruch nach dem Tanken</dt><dd>Fahrzeug ins Freie, Zündquellen fernhalten, Dichtheitsprüfung nur durch qualifiziertes Personal nach Herstellervorgabe.</dd><dt>Unfallschaden am Unterboden eines CNG-Fahrzeugs</dt><dd>Nach einer Kollision die Zylinder von einer vom Hersteller autorisierten Stelle erneut prüfen lassen (UN R110), sofern die Behörde nichts anderes anordnet; beschädigte Zylinder gehen zur Begutachtung an den Hersteller. Werden Zylinder aus- und wieder eingebaut, kommt die Sichtprüfung beim Wiedereinbau hinzu.</dd></dl><h3>Organisation im Betrieb</h3><p>Nach § 4 ASchG Gefahren ermitteln und beurteilen, daraus Maßnahmen festlegen (Abstellplatz für Fahrzeuge mit Gasaustritt, Lüftung, Zündquellen, Gasmessgeräte), nach § 14 ASchG nachweislich unterweisen. Die deutsche Fachinformation FBHM-099 beschreibt dazu abgestufte Qualifizierungen vom Bedienen bis zu Arbeiten am Gassystem; sie ist eine fachliche Orientierung, für Österreich gelten ASchG und die Herstellervorgaben.</p>",
+   "faelle": [
+    {
+     "id": "mt-gs-01",
+     "titel": "Gasgeruch über der Grube",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Fahrzeug mit Autogas-Anlage (LPG) soll für einen Ölwechsel über die Arbeitsgrube. Beim Hereinfahren riecht der Mitarbeiter deutlich Gas. Was ist die richtige Sofortmaßnahme?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Über die Grube fahren und von unten die Leckstelle suchen",
+       "warum": "LPG sammelt sich gerade in der Grube und verdrängt dort die Luft; das ist der gefährlichste Ort."
+      },
+      {
+       "id": "b",
+       "text": "Fahrzeug ins Freie, nicht über die Grube, Zündquellen fernhalten"
+      },
+      {
+       "id": "c",
+       "text": "Hallentore schließen, damit kein Gas nach außen in die Umgebung dringt",
+       "warum": "Geschlossene Tore verhindern die Verdünnung und erhöhen die Gefahr in der Halle."
+      },
+      {
+       "id": "d",
+       "text": "Hallenbeleuchtung einschalten, um die Leckstelle besser zu sehen",
+       "warum": "Schalten elektrischer Geräte kann eine Zündquelle sein und hilft beim Gas nicht."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Flüssiggas ist im gasförmigen Zustand wesentlich schwerer als Luft und fließt in Vertiefungen wie Gruben, wo es die Luft verdrängt. Deshalb gehört das Fahrzeug ins Freie und nicht über die Grube, Zündquellen sind fernzuhalten. Die Dichtheitsprüfung erfolgt danach durch qualifiziertes Personal nach Herstellervorgabe."
+    },
+    {
+     "id": "mt-gs-02",
+     "titel": "Wohin steigt das Gas?",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "In einer Halle mit hoher Decke steht ein CNG-Fahrzeug mit vermutetem Leck am Druckregler. Wo müssen besonders Zündquellen beachtet werden?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur in der Arbeitsgrube und in den Bodenabläufen unter dem Fahrzeug",
+       "warum": "Das gilt für LPG; Erdgas ist leichter als Luft und steigt auf."
+      },
+      {
+       "id": "b",
+       "text": "Auch weit über der Austrittsstelle, etwa Beleuchtung und Heizstrahler"
+      },
+      {
+       "id": "c",
+       "text": "Nirgends, weil Erdgas in Luft nicht zündfähig ist",
+       "warum": "Erdgas ist in Luft etwa zwischen 5 und 15 Vol.-% zünd- und explosionsfähig."
+      },
+      {
+       "id": "d",
+       "text": "Nur direkt am Auspuffendrohr, weil dort das Gas aus dem Fahrzeug austritt",
+       "warum": "Das Leck sitzt am Druckregler, und das Gas verteilt sich nach oben."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Erdgas ist leichter als Luft und steigt auf. Die DGUV weist darauf hin, dass Zündquellen sich auch weit über der Austrittsstelle befinden können, etwa Hallenbeleuchtung, Heizstrahler oder Lüfter. Der Explosionsbereich liegt bei etwa 5 bis 15 Vol.-%."
+    },
+    {
+     "id": "mt-gs-03",
+     "titel": "Arbeitsdruck eines CNG-Zylinders",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Wie definiert UN R110 den Arbeitsdruck eines CNG-Zylinders?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "26 MPa bei jeder beliebigen Temperatur direkt nach dem Füllen",
+       "warum": "26 MPa ist der maximale Fülldruck, nicht der Arbeitsdruck bei Bezugstemperatur."
+      },
+      {
+       "id": "b",
+       "text": "20 MPa bei einer gleichmäßigen Temperatur von 15 °C"
+      },
+      {
+       "id": "c",
+       "text": "70 MPa bei einer gleichmäßigen Temperatur von 15 °C",
+       "warum": "70 MPa ist der Höchstwert für den Nenn-Betriebsdruck von Wasserstoffspeichern nach UN R134."
+      },
+      {
+       "id": "d",
+       "text": "8 bar bei einer Temperatur von 20 °C",
+       "warum": "Das ist der ungefähre Tankdruck von LPG bei 20 °C."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "UN R110 definiert den Arbeitsdruck bei CNG-Zylindern als stabilisierten Druck von 20 MPa bei einer gleichmäßigen Temperatur von 15 °C. Weil der Druck mit der Temperatur steigt, wird ein Bezugswert gebraucht; direkt nach dem Füllen sind bis zu 26 MPa zulässig."
+    },
+    {
+     "id": "mt-gs-04",
+     "titel": "CNG-Fahrzeug nach Karosseriereparatur",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Für eine Unterbodenreparatur (kein Unfallschaden am Gassystem) müssen bei einem CNG-Pkw ein Gaszylinder samt Halterung aus- und wieder eingebaut werden. Was ist nach UN R110 vor dem Wiederbetrieb erforderlich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts Besonderes, wenn der Zylinder äußerlich sauber aussieht",
+       "warum": "UN R110 verlangt die Sichtprüfung ausdrücklich auch bei einem Wiedereinbau."
+      },
+      {
+       "id": "b",
+       "text": "Sichtprüfung durch eine zugelassene oder anerkannte Stelle"
+      },
+      {
+       "id": "c",
+       "text": "Ein Wasserdruckversuch durch den Lehrling nach Augenmaß",
+       "warum": "Die Prüfung ist einer zugelassenen oder anerkannten Stelle nach Herstellerangaben vorbehalten."
+      },
+      {
+       "id": "d",
+       "text": "Nur eine Prüfung bei der nächsten regulären Frist",
+       "warum": "Der Wiedereinbau ist ein eigener Prüfanlass, unabhängig von der regulären Frist."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach UN R110 ist jeder Zylinder mindestens alle 48 Monate und bei einem Wiedereinbau visuell auf äußere Schäden zu prüfen, auch unter den Halterungen. Die Sichtprüfung ist von einer zugelassenen oder anerkannten Stelle nach den Angaben des Herstellers durchzuführen. Als Meister plant man diese Prüfung bei der Reparatur gleich ein."
+    },
+    {
+     "id": "mt-gs-05",
+     "titel": "Brennstoffzellen-Pkw in der Werkstatt",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Brennstoffzellen-Pkw kommt mit einer Störung am elektrischen Antrieb. Ein Mitarbeiter hat eine Schulung für Gasanlagen, aber keine Hochvolt-Schulung. Was gilt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Gasschulung reicht, weil das Fahrzeug mit Wasserstoff fährt",
+       "warum": "Brennstoffzellenfahrzeuge haben zusätzlich ein Hochvoltsystem mit eigener Qualifikationsanforderung."
+      },
+      {
+       "id": "b",
+       "text": "Arbeiten am HV-System nur mit HV-Qualifikation und nach Herstellervorgabe"
+      },
+      {
+       "id": "c",
+       "text": "Er darf arbeiten, wenn der Wasserstofftank vorher leer gefahren ist",
+       "warum": "Ein leerer Tank beseitigt nicht die Gefahr durch die Hochvoltanlage."
+      },
+      {
+       "id": "d",
+       "text": "Er darf arbeiten, solange die 12-V-Bordnetzbatterie vorher sicher abgeklemmt ist",
+       "warum": "Das Abklemmen der Bordnetzbatterie ersetzt nicht das Freischalten des HV-Systems nach Herstellervorgabe."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Kommen bei Gasfahrzeugen zusätzlich Hochvoltsysteme zum Einsatz, wie beim Brennstoffzellenfahrzeug, ist laut DGUV FBHM-099 zusätzlich eine Hochvolt-Qualifizierung erforderlich. Arbeiten am HV-System erfolgen nur mit Qualifikation und nach Herstellervorgabe. Der Arbeitgeber muss das nach §§ 4 und 14 ASchG organisieren."
+    },
+    {
+     "id": "mt-gs-06",
+     "titel": "LPG-Tank wird nicht voll",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Ein Kunde beschwert sich, sein 60-Liter-LPG-Tank nehme an jeder Tankstelle nur etwa 48 Liter auf, dann stoppe die Zapfsäule. Die Anlage arbeitet sonst einwandfrei. Was ist die Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Mehrventil am Behälter ist verstopft und muss getauscht werden",
+       "warum": "Eine Verstopfung würde den Durchfluss bremsen, aber nicht reproduzierbar bei 80 % stoppen."
+      },
+      {
+       "id": "b",
+       "text": "Das 80-%-Füllstoppventil begrenzt die Füllung bestimmungsgemäß"
+      },
+      {
+       "id": "c",
+       "text": "Der Tank ist innen korrodiert und hat Volumen verloren",
+       "warum": "Korrosion verringert das Nennvolumen nicht auf genau 80 %."
+      },
+      {
+       "id": "d",
+       "text": "Die Zapfsäulen sind falsch eingestellt",
+       "warum": "Der Stopp passiert an allen Tankstellen gleich, also liegt er am Fahrzeug."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "UN R67 schreibt ein 80-%-Füllstoppventil vor, das die Füllmenge auf 80 % des Rauminhalts begrenzt. Bei 60 l Rauminhalt sind das 48 l; der Rest dient als Ausdehnungsraum für das flüssige Gas. Das Verhalten ist normal und kein Mangel."
+    },
+    {
+     "id": "mt-gs-07",
+     "titel": "Füllmenge LPG",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Ein LPG-Behälter hat einen Rauminhalt von 75 Litern. Wie viele Liter Flüssiggas lässt das 80-%-Füllstoppventil höchstens einfüllen (ganze Liter)?",
+     "einheit": "l",
+     "wert": 60,
+     "fehlbilder": [
+      {
+       "wert": 75,
+       "warum": "Das ist der volle Rauminhalt; das Füllstoppventil begrenzt aber auf 80 %."
+      },
+      {
+       "wert": 94,
+       "warum": "Durch 0,8 geteilt statt mit 0,8 multipliziert."
+      }
+     ],
+     "erklaerung": "Höchstfüllmenge = 75 l · 80 % = 75 l · 0,8 = 60 l. Die übrigen 15 l des Rauminhalts bleiben ungefüllt."
+    },
+    {
+     "id": "mt-gs-08",
+     "titel": "Betankungsdruck Wasserstoff",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Ein Wasserstoffspeicher hat einen Nennbetriebsdruck (NWP) von 70 MPa. Wie hoch ist der höchstzulässige Betankungsdruck (MFP) nach UN R134 in MPa (eine Nachkommastelle)?",
+     "einheit": "MPa",
+     "wert": 87.5,
+     "fehlbilder": [
+      {
+       "wert": 70.0,
+       "warum": "Das ist der NWP; der MFP liegt nach UN R134 bei 125 % davon."
+      },
+      {
+       "wert": 56.0,
+       "warum": "Mit 80 % statt 125 % gerechnet (Verwechslung mit der LPG-Füllgrenze)."
+      }
+     ],
+     "erklaerung": "UN R134 legt den höchstzulässigen Betankungsdruck mit 125 Prozent des Nennbetriebsdrucks fest. MFP = 70 MPa · 1,25 = 87,5 MPa. Der MFP ist der maximale Druck, der während des Betankens auf das Drucksystem ausgeübt wird, der NWP dagegen der auf 15 °C bezogene Nenndruck."
+    },
+    {
+     "id": "mt-gs-09",
+     "titel": "Gasfahrzeuge neu im Betrieb",
+     "typ": "reihenfolge",
+     "stufe": 3,
+     "symptom": "Dein Betrieb will künftig auch Erdgas- und Autogasfahrzeuge warten. Ordne die Schritte, die das ASchG dafür vorgibt.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Gefahren für Sicherheit und Gesundheit der Arbeitnehmer ermitteln und beurteilen"
+      },
+      {
+       "id": "s2",
+       "text": "Auf dieser Grundlage Maßnahmen zur Gefahrenverhütung festlegen"
+      },
+      {
+       "id": "s3",
+       "text": "Arbeitnehmer während der Arbeitszeit nachweislich unterweisen"
+      },
+      {
+       "id": "s4",
+       "text": "Arbeiten an Gasfahrzeugen aufnehmen"
+      }
+     ],
+     "erklaerung": "§ 4 Abs. 1 ASchG verlangt zuerst die Ermittlung und Beurteilung der Gefahren, nach § 4 Abs. 3 werden auf dieser Grundlage die Maßnahmen festgelegt. Die Unterweisung muss nach § 14 ASchG vor Aufnahme der Tätigkeit und nachweislich erfolgen. Erst dann wird mit den Arbeiten begonnen."
+    }
+   ],
+   "hv": true
+  },
+  {
+   "id": "mt-zuendung",
+   "titel": "Zündanlage, Zündkerze und Zündoszillogramm",
+   "gebiet": "Motor und Abgas",
+   "quellen": [
+    "denso",
+    "beruZk",
+    "beruZs",
+    "hellaZs",
+    "hellaZk"
+   ],
+   "funktion": "<p>Die Zündanlage muss zum richtigen Zeitpunkt einen Funken mit ausreichender Spannung und Energie an der Zündkerze erzeugen. Grundlage ist die <b>Induktion</b>: Ändert sich der Strom in einer Spule, entsteht eine Spannung.</p><h3>Transistorzündung</h3><p>Ein Transistor (elektronischer Schalter) in der Endstufe schaltet den Strom durch die <b>Primärwicklung</b>. Während der <b>Schließzeit</b> (Verweildauer) baut sich ein Magnetfeld auf; die Aufladezeit beträgt laut Denso typisch ca. 4 ms bei älteren und ca. 1,5 ms bei vielen modernen Spulen. Moderne Anlagen regeln die Schließzeit elektronisch und begrenzen den Strom; man spricht von Zündanlagen mit konstanter Energie. Im Zündzeitpunkt schaltet der Transistor ab, das Magnetfeld bricht zusammen. In der Primärwicklung entstehen einige hundert Volt (Hella: 300 bis 400 V), die <b>Sekundärwicklung</b> mit rund hundertfacher Windungszahl liefert die Hochspannung.</p><h3>Zündzeitpunkt</h3><p>Der Motor gibt im Allgemeinen die höchste Leistung ab, wenn der höchste Zylinderdruck bei ca. 10° nach OT auftritt. Zwischen Funke und Druckspitze vergehen Zündverzug und Flammenausbreitung, laut Denso im Bereich von 2 ms. Weil sich die Kurbelwelle bei höherer Drehzahl in derselben Zeit weiter dreht, muss früher gezündet werden: Denso nennt bei 1.500 U/min 18° Kurbelwinkel in 2 ms und damit Zündung 8° vor OT, bei 3.000 U/min Zündung 26° vor OT. Last, Gemisch und Abgasrückführung beeinflussen den Verzug zusätzlich; das Steuergerät berechnet den Zündzeitpunkt aus diesen Größen.</p><h3>Funke</h3><p>Die Spannung steigt, bis das Gemisch zwischen den Elektroden ionisiert und leitfähig wird: typisch 10 bis 40 kV, bei manchen Motoren bis 45 kV. Danach brennt der Funke etwa 1 ms oder länger bei ca. 300 V, bis die gespeicherte Energie nicht mehr ausreicht.</p>",
+   "aufbau": "<h3>Zündspulen-Bauarten</h3><ul><li><b>Einzelfunken- bzw. Stabzündspule:</b> eine Zündspule pro Zylinder, direkt auf der Zündkerze; die Endstufe kann integriert sein.</li><li><b>Mehrfunken- bzw. Doppelfunkenzündspule:</b> eine Spule versorgt zwei Zylinder; ein Funke fällt in den Verdichtungstakt (Zündfunke), der andere energiearm in den Ausstoßtakt. Geeignet nur für gerade Zylinderzahlen.</li></ul><p>Typische Kennwerte (Denso): Primärwicklung 150 bis 300 Windungen, Sekundärwicklung 15.000 bis 30.000 Windungen. Die Funkenenergie moderner Spulen liegt laut BERU bei 50 bis 100 mJ, bei neuesten Spulen bis 200 mJ. Die Funkenzahl je Minute beim Viertaktmotor ist F = Drehzahl · Zylinderzahl / 2.</p><h3>Zündkerze</h3><p>Anschlussmutter, Isolator, Mittelelektrode (oft mit Kupferkern), Entstörwiderstand, Gehäuse mit Gewinde und Dichtsitz, Masseelektrode. Der <b>Elektrodenabstand</b> ist der kürzeste Abstand zwischen Mittel- und Masseelektrode; der optimale Wert wird mit dem Motoren- bzw. Fahrzeughersteller ermittelt und gilt <b>nach Herstellervorgabe</b>.</p><p>Der <b>Wärmewert</b> ist ein Maß für die thermische Auslegung der Kerze, also wie gut sie Wärme ableitet. Die Kerze soll im Betrieb ihre Selbstreinigungstemperatur erreichen, ohne zu überhitzen:</p><table class='tab'><thead><tr><th>Temperatur am Isolatorfuß (BERU)</th><th>Folge</th></tr></thead><tbody><tr><td>unter ca. 400 °C (Freibrenngrenze)</td><td>Verrußung, Nebenschluss, Zündaussetzer</td></tr><tr><td>600 bis 700 °C</td><td>Arbeitsbereich</td></tr><tr><td>ab ca. 850 °C</td><td>hoher Elektrodenverschleiß</td></tr><tr><td>ab ca. 1.000 °C</td><td>Glühzündung</td></tr></tbody></table><p>Die Wärmewert-Kennzahlen sind je Kerzenhersteller verschieden und laufen teils in entgegengesetzter Richtung: Bei Hella gilt „je höher der Index, desto kühler die Zündkerze“, während BERU eine zu hohe Kennziffer mit Glühzündungen verbindet. Deshalb Kerzen nur <b>nach Herstellervorgabe</b> oder Vergleichstabelle auswählen.</p>",
+   "fehler": "<h3>Zündspannungsbedarf: was ihn erhöht oder senkt (Denso)</h3><ul><li><b>Höher:</b> größerer Elektrodenabstand, abgerundete oder verschlissene Elektroden, höherer Verdichtungsdruck bzw. Last, mageres Gemisch, hohe Luftfeuchtigkeit.</li><li><b>Niedriger:</b> höhere Elektroden- und Gemischtemperatur, fetteres Gemisch.</li></ul><p>BERU: Ein vergrößerter Elektrodenabstand vervielfacht die Arbeitslast der Zündanlage und kann Zündaussetzer und Schäden an anderen Zündkomponenten verursachen.</p><h3>Sekundäroszillogramm lesen</h3><dl><dt>Zündnadel</dt><dd>Spannungsspitze beim Durchbruch des Funkens; ihre Höhe zeigt den Zündspannungsbedarf dieses Zylinders. Im Zylindervergleich deutet eine deutlich höhere Nadel auf großen Elektrodenabstand, verschlissene Elektroden oder mageres Gemisch, eine deutlich niedrigere auf geringen Spannungsbedarf, etwa durch niedrigen Verdichtungsdruck.</dd><dt>Brennspannung und Brenndauer</dt><dd>Nach dem Durchbruch brennt der Funke bei ca. 300 V (induktive Phase), etwa 1 ms oder länger; BERU nennt für Spulen eine Funkendauer von 1,3 bis 2,0 ms. Da die gespeicherte Energie begrenzt ist, bleibt bei hoher Zündnadel tendenziell weniger Energie für die Brenndauer.</dd><dt>Ausschwingvorgang</dt><dd>Reicht die Energie nicht mehr für den Funken, reißt er ab und die Restenergie schwingt im Zündkreis aus. Form und Dauer werden mit dem Sollbild des Testers und den anderen Zylindern verglichen.</dd></dl><h3>Prüfmethoden</h3><ol><li>Fehlerspeicher und Aussetzerzähler je Zylinder lesen; viele Motorsteuerungen schalten bei erkannten Verbrennungsaussetzern zum Schutz des Katalysators die Einspritzung des betroffenen Zylinders ab (Strategie nach Herstellervorgabe).</li><li>Zylindervergleich im Oszillogramm, Zündkerzen tauschen bzw. umstecken, um Kerze und Spule zu trennen.</li><li>Sichtprüfung der Spule auf Risse und Überschlagspuren, Widerstände <b>nach Herstellervorgabe</b>.</li><li>Zündkerzengesicht beurteilen: verrußt, überhitzt, verschlissen.</li></ol><p><b>Sicherheit:</b> Wegen der hohen Funkenenergie besteht laut BERU Lebensgefahr beim Berühren von Hochspannungsteilen; die Sicherheitsvorschriften des Fahrzeugherstellers sind einzuhalten. Arbeiten an der Zündanlage nur bei ausgeschalteter Zündung, Messungen am laufenden Motor nur mit geeigneten Messmitteln, mit Qualifikation und nach Herstellervorgabe.</p>",
+   "faelle": [
+    {
+     "id": "mt-zd-01",
+     "titel": "Zündnadel und Brenndauer im Vergleich",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Das Sekundäroszillogramm eines Vierzylinders zeigt bei Zylinder 2 eine deutlich höhere Zündnadel und eine kürzere Brenndauer als bei den anderen Zylindern. Kompression und Einspritzung sind in Ordnung, die Kerzen haben hohe Laufleistung. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zündkerze von Zylinder 2 hat einen zu kleinen Elektrodenabstand",
+       "warum": "Ein kleinerer Abstand senkt den Spannungsbedarf und würde die Zündnadel niedriger machen."
+      },
+      {
+       "id": "b",
+       "text": "Vergrößerter Elektrodenabstand durch verschlissene Elektroden"
+      },
+      {
+       "id": "c",
+       "text": "Zu fettes Gemisch auf Zylinder 2",
+       "warum": "Fettes Gemisch senkt nach Denso den Spannungsbedarf, die Nadel wäre niedriger."
+      },
+      {
+       "id": "d",
+       "text": "Zu hohe Gemischtemperatur auf Zylinder 2",
+       "warum": "Höhere Gemischtemperatur senkt den Spannungsbedarf und erklärt keine höhere Nadel."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Der Spannungsbedarf steigt nach Denso mit dem Elektrodenabstand und mit abgerundeten, verschlissenen Elektroden. Weil die gespeicherte Energie begrenzt ist, bleibt bei hohem Durchbruchbedarf tendenziell weniger für die Brennphase übrig; die kürzere Brenndauer passt dazu, ist aber für sich allein kein Beweis. BERU beschreibt, dass ein vergrößerter Abstand die Arbeitslast der Zündanlage vervielfacht."
+    },
+    {
+     "id": "mt-zd-02",
+     "titel": "Auffällig niedrige Zündnadel",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Im Zylindervergleich des Sekundäroszillogramms ist die Zündnadel von Zylinder 4 deutlich niedriger als bei den anderen, die Brenndauer etwas länger. Zündkerze und Zündspule wurden bereits mit Zylinder 1 getauscht, das Bild bleibt bei Zylinder 4. Der Motor läuft leicht unrund. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Elektrodenabstand aller Kerzen auf größeren Wert einstellen",
+       "warum": "Das verändert alle Zylinder und behandelt nicht die Ursache an Zylinder 4."
+      },
+      {
+       "id": "b",
+       "text": "Kompressionsdruck bzw. Druckverlust an Zylinder 4"
+      },
+      {
+       "id": "c",
+       "text": "Gemisch von Zylinder 4 auf Abmagerung prüfen",
+       "warum": "Mageres Gemisch erhöht den Spannungsbedarf; die Nadel wäre höher, nicht niedriger."
+      },
+      {
+       "id": "d",
+       "text": "Zündspule von Zylinder 4 erneut tauschen",
+       "warum": "Spule und Kerze wurden schon getauscht, ohne dass der Fehler mitwanderte."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Der Zündspannungsbedarf steigt nach Denso mit dem Verdichtungsdruck; ein Zylinder mit zu wenig Druck braucht daher weniger Spannung. Weil Kerze und Spule getauscht wurden und der Befund am Zylinder bleibt, spricht das für eine Ursache am Zylinder; eine niedrige Nadel kann auch von fettem Gemisch kommen, deshalb ist die Kompressionsprüfung der nächste Eingrenzungsschritt, nicht schon die Diagnose. Kompressionsprüfung und Druckverlusttest klären das."
+    },
+    {
+     "id": "mt-zd-03",
+     "titel": "Andere Kerzenmarke",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde hat sich Zündkerzen einer anderen Marke gekauft, weil die „Zahl auf der Kerze“ dieselbe ist wie bei den alten. Nach kurzer Zeit klagt er über schlechtes Fahrverhalten unter Volllast. Die ausgebauten Kerzen zeigen einen kalkig weißen Isolator und Blasenbildung an den Elektroden. Was ist die fachlich richtige Erklärung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Gleiche Kennzahl bedeutet bei allen Marken gleichen Wärmewert",
+       "warum": "Die Vergleichstabelle von Hella zeigt, dass die Kennzahlen der Hersteller unterschiedlich und teils gegenläufig zählen."
+      },
+      {
+       "id": "b",
+       "text": "Die Kerzen sind zu kalt und erreichen die Freibrenngrenze nicht",
+       "warum": "Zu kalte Kerzen verrußen; sie zeigen kein weißes Überhitzungsbild mit Blasen an den Elektroden."
+      },
+      {
+       "id": "c",
+       "text": "Wärmewert-Kennzahlen sind markenabhängig, die Kerze ist zu heiß"
+      },
+      {
+       "id": "d",
+       "text": "Weiße Isolatoren sind normal und zeigen nur sauberen Kraftstoff an",
+       "warum": "Ein kalkig weißer Isolator mit Blasen an den Elektroden ist laut BERU ein Überhitzungsbild."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "BERU nennt als Ursache dieses Überhitzungsbilds unter anderem einen falschen Wärmewertbereich. Die Wärmewert-Kennzahlen sind je Hersteller verschieden; bei Hella gilt „je höher der Index, desto kühler“, BERU verbindet eine zu hohe Kennziffer mit Glühzündungen. Eine zu heiße Kerze leitet die Wärme nicht schnell genug ab, sodass die Kerze statt des Funkens das Gemisch entflammt. Die Auswahl erfolgt nach Herstellervorgabe oder Vergleichstabelle."
+    },
+    {
+     "id": "mt-zd-04",
+     "titel": "Verrußte Kerzen im Kurzstreckenbetrieb",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Fahrzeug fährt nur kurze Strecken im Stadtverkehr. Die Kerzen sind trocken verrußt, kalt startet der Motor mit Aussetzern. Zuvor wurden Kerzen mit anderem Wärmewert als vorgeschrieben eingebaut. Welche Ursache passt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Kerzen sind zu heiß und überschreiten den Arbeitsbereich",
+       "warum": "Überhitzte Kerzen zeigen weiße, blasige Isolatoren, nicht Ruß."
+      },
+      {
+       "id": "b",
+       "text": "Die Kerzen erreichen ihre Freibrenntemperatur nicht"
+      },
+      {
+       "id": "c",
+       "text": "Der Elektrodenabstand ist durch Verschleiß zu groß",
+       "warum": "Verschleiß erklärt keinen Ruß; die Kerzen sind zudem frisch eingebaut."
+      },
+      {
+       "id": "d",
+       "text": "Die Zündspule liefert zu viel Funkenenergie",
+       "warum": "Mehr Energie würde eher besser zünden und keine Verrußung verursachen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Ist die Wärmewert-Kennziffer zu niedrig gewählt, wird laut BERU bei geringer Motorleistung die zur Selbstreinigung nötige Freibrenntemperatur von ca. 400 °C nicht erreicht. Folgen sind Verrußung, Zündaussetzer und höherer Verbrauch. Abhilfe: Kerzen nach Herstellervorgabe einbauen."
+    },
+    {
+     "id": "mt-zd-05",
+     "titel": "Was im Zündzeitpunkt passiert",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Was geschieht in einer Transistorzündung genau im Zündzeitpunkt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Transistor schaltet den Primärstrom ein und lädt die Spule magnetisch auf",
+       "warum": "Das Einschalten beginnt die Schließzeit; gezündet wird erst beim Abschalten."
+      },
+      {
+       "id": "b",
+       "text": "Der Transistor schaltet den Primärstrom ab, das Magnetfeld bricht zusammen"
+      },
+      {
+       "id": "c",
+       "text": "Die Sekundärwicklung wird an die Batterie angeschlossen",
+       "warum": "Die Sekundärwicklung ist nie direkt mit der Batterie verbunden; sie erhält ihre Spannung durch Induktion."
+      },
+      {
+       "id": "d",
+       "text": "Ein Kondensator gibt seine Ladung direkt an die Kerze ab",
+       "warum": "Das beschreibt eine kapazitive Zündung, nicht die induktive Transistorzündung."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Während der Schließzeit fließt Strom durch die Primärwicklung und baut ein Magnetfeld auf. Im Zündzeitpunkt schaltet der Transistor ab, das Feld bricht schnell zusammen und induziert in der Sekundärwicklung mit vielfacher Windungszahl die Hochspannung."
+    },
+    {
+     "id": "mt-zd-06",
+     "titel": "Zündwinkel aus der Verzugszeit",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein Motor läuft mit 2400 1/min. Vom Funken bis zum höchsten Zylinderdruck vergehen 2,0 ms, der höchste Druck soll bei 10° nach OT liegen. Wie viel Grad vor OT muss gezündet werden (eine Nachkommastelle)?",
+     "einheit": "° vor OT",
+     "wert": 18.8,
+     "fehlbilder": [
+      {
+       "wert": 28.8,
+       "warum": "Nur den Kurbelwinkel während des Verzugs gerechnet und die 10° nach OT nicht abgezogen."
+      },
+      {
+       "wert": 38.8,
+       "warum": "Die 10° nach OT addiert statt abgezogen."
+      }
+     ],
+     "erklaerung": "Kurbelwinkel je Sekunde = 2400 / 60 · 360° = 14 400°/s. In 2,0 ms dreht die Kurbelwelle 14 400°/s · 0,002 s = 28,8°. Da die Druckspitze 10° nach OT liegen soll: 28,8° - 10° = 18,8° vor OT. Zum Vergleich nennt Denso bei 1.500 U/min 18° in 2 ms und Zündung 8° vor OT."
+    },
+    {
+     "id": "mt-zd-07",
+     "titel": "Funken pro Minute",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Ein Vierzylinder-Viertaktmotor läuft mit 3000 1/min. Wie viele Zündfunken werden je Minute insgesamt erzeugt (Einzelfunkenspulen, ganze Zahl)?",
+     "einheit": "1/min",
+     "wert": 6000,
+     "fehlbilder": [
+      {
+       "wert": 12000,
+       "warum": "Die Division durch 2 fehlt: Beim Viertakt zündet jeder Zylinder nur jede zweite Umdrehung."
+      },
+      {
+       "wert": 1500,
+       "warum": "Durch 2 geteilt, aber die Zylinderzahl vergessen."
+      }
+     ],
+     "erklaerung": "F = n · z / 2 = 3000 1/min · 4 / 2 = 6000 Funken pro Minute. Jeder Zylinder zündet einmal pro Arbeitsspiel, also alle zwei Kurbelwellenumdrehungen."
+    },
+    {
+     "id": "mt-zd-08",
+     "titel": "Spannung über das Windungsverhältnis",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten (ideale Spule, Verluste vernachlässigt): Eine Zündspule hat 180 Primär- und 18 000 Sekundärwindungen. Beim Abschalten werden in der Primärwicklung 350 V induziert. Welche Sekundärspannung ergibt sich in kV (eine Nachkommastelle)?",
+     "einheit": "kV",
+     "wert": 35.0,
+     "fehlbilder": [
+      {
+       "wert": 3.5,
+       "warum": "Durch das Windungsverhältnis geteilt statt multipliziert (350 V / 100 = 3,5 V) und das Ergebnis zusätzlich als kV eingegeben."
+      },
+      {
+       "wert": 0.4,
+       "warum": "Primärspannung in kV angegeben, das Windungsverhältnis aber vergessen."
+      }
+     ],
+     "erklaerung": "Windungsverhältnis = 18 000 / 180 = 100. U2 = U1 · 100 = 350 V · 100 = 35 000 V = 35,0 kV. Ob tatsächlich so viel Spannung entsteht, hängt vom Spannungsbedarf an der Kerze ab: Der Funke springt über, sobald der Durchbruch erreicht ist."
+    },
+    {
+     "id": "mt-zd-09",
+     "titel": "Ablauf eines Zündvorgangs",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ordne die Vorgänge eines Zündvorgangs in einer Transistorzündung, wie sie im Oszillogramm sichtbar werden.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Endstufe schaltet den Primärstrom ein, das Magnetfeld baut sich auf (Schließzeit)"
+      },
+      {
+       "id": "s2",
+       "text": "Endstufe schaltet den Primärstrom ab, die Sekundärspannung steigt steil an"
+      },
+      {
+       "id": "s3",
+       "text": "Durchbruch zwischen den Elektroden: Zündnadel"
+      },
+      {
+       "id": "s4",
+       "text": "Funke brennt bei niedriger Brennspannung (Brenndauer)"
+      },
+      {
+       "id": "s5",
+       "text": "Energie reicht nicht mehr, der Funke reißt ab, Restenergie schwingt aus"
+      }
+     ],
+     "erklaerung": "Ohne aufgebautes Magnetfeld kann beim Abschalten keine Spannung induziert werden. Die Spannung steigt bis zum Durchbruch, danach hält eine niedrigere Brennspannung den Funken, bis die gespeicherte Energie verbraucht ist. Denso beschreibt genau diese Phasen vom Abschalten bis zum Ende der Entladung."
+    },
+    {
+     "id": "mt-zd-10",
+     "titel": "Stabzündspule sicher ausbauen",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Ordne die Schritte beim Ausbau einer Stabzündspule zur Prüfung (Einzelheiten nach Herstellervorgabe).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Zündung ausschalten"
+      },
+      {
+       "id": "s2",
+       "text": "Stecker der Zündspule entriegeln und abziehen"
+      },
+      {
+       "id": "s3",
+       "text": "Zündspule aus dem Kerzenschacht ziehen"
+      },
+      {
+       "id": "s4",
+       "text": "Spule auf Risse und Überschlagspuren sichtprüfen und nach Herstellervorgabe messen"
+      }
+     ],
+     "erklaerung": "Die Zündung muss aus sein, bevor man den Stecker löst, damit keine Hochspannung erzeugt werden kann. Erst ohne Stecker lässt sich die Spule gefahrlos herausziehen, und erst ausgebaut sind Schaft und Gehäuse vollständig sichtbar. BERU weist auf die Lebensgefahr durch Hochspannungsteile hin."
+    }
+   ],
+   "bereich": "elektrik"
+  }
+ ]
+}

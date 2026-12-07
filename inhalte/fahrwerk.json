@@ -1,0 +1,2467 @@
+{
+ "bereich": "fahrwerk",
+ "quellen": {
+  "kfg57a": "KFG 1967 § 57a (Wiederkehrende Begutachtung), RIS, Fassung vom 06.12.2026 (gültig 30.07.2026 bis 18.05.2027, zuletzt geändert durch BGBl. I Nr. 79/2026): https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=57a&FassungVom=2026-12-06",
+  "kfg57a2027": "KFG 1967 § 57a in der ab 19.05.2027 geltenden Fassung (BGBl. I Nr. 79/2026), RIS, Fassung vom 01.06.2027: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=57a&FassungVom=2027-06-01",
+  "kfg132": "KFG 1967 § 132 Abs. 37 (Übergangsbestimmungen zu § 57a Abs. 3 idF BGBl. I Nr. 79/2026), RIS, Fassung vom 01.06.2027: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=132&FassungVom=2027-06-01",
+  "kfg135": "KFG 1967 § 135 Abs. 51 (Inkrafttreten BGBl. I Nr. 79/2026), RIS, Fassung vom 06.12.2026: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=135&FassungVom=2026-12-06",
+  "kfg57": "KFG 1967 § 57 Abs. 8 (Gefahr im Verzug), RIS, Fassung vom 06.12.2026: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=57&FassungVom=2026-12-06",
+  "kfg33": "KFG 1967 § 33 (Änderungen an einzelnen Fahrzeugen), RIS, Fassung vom 06.12.2026: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=33&FassungVom=2026-12-06",
+  "kfg6": "KFG 1967 § 6 (Bremsanlagen), RIS, Fassung vom 06.12.2026: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=6&FassungVom=2026-12-06",
+  "pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV), BGBl. II Nr. 78/1998, RIS, gesamte Rechtsvorschrift, Fassung vom 06.12.2026 (§§ 3, 4, 5, 9, 10, Anlage 2a, Anlage 6 Katalog der Prüfpositionen): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794&FassungVom=2026-12-06",
+  "r13h": "UN-Regelung Nr. 13-H – Einheitliche Bedingungen für die Genehmigung von Personenkraftwagen hinsichtlich der Bremsen [2026/502], EUR-Lex, deutsche Fassung: https://eur-lex.europa.eu/eli/reg/2026/502/oj/deu",
+  "r90": "UN/ECE-Regelung Nr. 90 – Ersatz-Bremsbelag-Einheiten, Ersatz-Bremsscheiben und -trommeln (Änderungsserie 02), ABl. L 185 vom 13.7.2012, EUR-Lex, deutsche Fassung: https://eur-lex.europa.eu/eli/reg/2012/90/oj/deu",
+  "fmvss116": "49 CFR § 571.116, Federal Motor Vehicle Safety Standard No. 116 – Motor vehicle brake fluids, eCFR (abgerufen 06.12.2026): https://www.ecfr.gov/current/title-49/subtitle-B/chapter-V/part-571/subpart-B/section-571.116",
+  "hella-bf": "HELLA TechWorld, Technische Information „Bremsflüssigkeit“ (PDF): https://hella.com/techworld/de/ti/pdf/bremsfluessigkeit/bremsfluessigkeit.pdf",
+  "openstax-pascal": "OpenStax, College Physics 2e (Rice University), Kap. 11.5 Pascal’s Principle: https://openstax.org/books/college-physics-2e/pages/11-5-pascals-principle",
+  "openstax-druck": "OpenStax, College Physics 2e, Kap. 11.6 Gauge Pressure, Absolute Pressure, and Pressure Measurement (Umrechnungstabelle Druckeinheiten): https://openstax.org/books/college-physics-2e/pages/11-6-gauge-pressure-absolute-pressure-and-pressure-measurement",
+  "openstax-hooke": "OpenStax, College Physics 2e, Kap. 16.1 Hooke’s Law: Stress and Strain Revisited: https://openstax.org/books/college-physics-2e/pages/16-1-hookes-law-stress-and-strain-revisited",
+  "openstax-daempf": "OpenStax, College Physics 2e, Kap. 16.7 Damped Harmonic Motion: https://openstax.org/books/college-physics-2e/pages/16-7-damped-harmonic-motion",
+  "bosch-tmc": "Bosch Mobility, Produktseite Tandem-Hauptbremszylinder: https://www.bosch-mobility.com/de/loesungen/bremssysteme/tandem-hauptbremszylinder/",
+  "bosch-bkv": "Bosch Mobility, Produktseite Vakuum-Bremskraftverstärker: https://www.bosch-mobility.com/de/loesungen/bremssysteme/vakuum-bremskraftverstaerker/",
+  "bosch-abs": "Bosch Mobility, Produktseite Antiblockiersystem (ABS): https://www.bosch-mobility.com/de/loesungen/bremssysteme/antiblockiersystem/",
+  "bosch-esp": "Bosch Mobility, Produktseite Elektronisches Stabilitäts-Programm (ESP): https://www.bosch-mobility.com/de/loesungen/bremssysteme/elektronisches-stabilitaets-programm/",
+  "bosch-epsc": "Bosch Mobility, Elektrolenkung mit Servoeinheit an der Lenksäule (EPSc): https://www.bosch-mobility.com/de/loesungen/lenksysteme/elektrolenkung-mit-servoeinheit-an-der-lenksaeule/",
+  "bosch-epsp": "Bosch Mobility, Elektrolenkung mit Servoeinheit an einem Ritzel (EPSp): https://www.bosch-mobility.com/de/loesungen/lenksysteme/elektrolenkung-mit-servoeinheit-an-einem-ritzel/",
+  "bosch-epsdp": "Bosch Mobility, Elektrolenkung mit Servoeinheit an einem zweiten Ritzel (EPSdp): https://www.bosch-mobility.com/de/loesungen/lenksysteme/elektrolenkung-mit-servoeinheit-an-einem-zweiten-ritzel/",
+  "bosch-epsapa": "Bosch Mobility, Elektrolenkung mit achsparalleler Servoeinheit (EPSapa): https://www.bosch-mobility.com/de/loesungen/lenksysteme/elektrolenkung-mit-achsparalleler-servoeinheit/",
+  "bosch-servocom": "Bosch Mobility, Hydraulisches Lenksystem Servocom (Kugelmutter-Hydrolenkung): https://www.bosch-mobility.com/de/loesungen/lenksysteme/servocom/",
+  "bosch-sbw": "Bosch Mobility, Steer-by-Wire: https://www.bosch-mobility.com/de/loesungen/lenksysteme/steer-by-wire/",
+  "bosch-lws": "Bosch Mobility, Lenkwinkelsensor: https://www.bosch-mobility.com/de/loesungen/sensoren/lenkwinkelsensor/",
+  "agvs": "AGVS Ausbildungszentrum Berner Oberland (Auto Gewerbe Verband Schweiz), Fahrwerk – Achsvermessung, Grundlagen und Diagnose, Kursunterlage AF 2.1, Stand 11.01.2017 (Kopie auf privater Website, Bildquelle Beissbarth): https://julianehehl.de/r230/sl55amg1/bilder/vermessung/agvs-2017.pdf",
+  "krafthand": "Sternbeck, J.: Vermessen und Einstellen von Pkw-Fahrwerken, KRAFTHAND-Praxiswissen Band 15, Krafthand Medien 2016, ISBN 978-3-87441-138-7, Leseprobe: https://krafthand-shop.de/wp-content/uploads/2023/04/15_Vermessen_Pkw_Fahrwerke_Leseprobe.pdf",
+  "zf-drehstab": "Deutsche Offenlegungsschrift DE 19828513 A1, ZF Friedrichshafen AG, Elektrisch unterstützte Hilfskraftlenkung für Kraftfahrzeuge (Drehstab und Drehmomentsensor), Google Patents: https://patents.google.com/patent/DE19828513",
+  "ep0921386": "Europäische Patentschrift EP 0921386 B1, Verfahren und Vorrichtung zum Prüfen von eingebauten Stoßdämpfern (Beschreibung der EUSAMA-Methode), Google Patents: https://patents.google.com/patent/EP0921386B1/de"
+ },
+ "werte": [
+  {
+   "key": "pkwFristAlt",
+   "t": "Begutachtungsfristen nach § 57a Abs. 3 Z 3 (u. a. Pkw M1 ohne Taxi/Rettung, Klasse L, Anhänger bis 3 500 kg über 25 km/h) bis 18.05.2027",
+   "v": null,
+   "u": null,
+   "text": "3 Jahre nach der ersten Zulassung, 2 Jahre nach der ersten Begutachtung, danach jährlich („3-2-1“)",
+   "s": "belegt",
+   "q": "kfg57a",
+   "zitat": "drei Jahre nach der ersten Zulassung, zwei Jahre nach der ersten Begutachtung und ein Jahr nach der zweiten und nach jeder weiteren Begutachtung,",
+   "n": "§ 57a Abs. 3 Z 3 KFG 1967 in der bis 18.05.2027 geltenden Fassung"
+  },
+  {
+   "key": "pkwFristNeu",
+   "t": "Begutachtungsfristen nach § 57a Abs. 3 Z 3 (u. a. Pkw M1 ohne Taxi/Rettung, Klasse L, Anhänger bis 3 500 kg über 25 km/h) ab 19.05.2027",
+   "v": null,
+   "u": null,
+   "text": "4 Jahre nach der ersten Zulassung, jeweils 2 Jahre nach der ersten, zweiten und dritten Begutachtung, danach jährlich („4-2-2-2-1“)",
+   "s": "belegt",
+   "q": "kfg57a2027",
+   "zitat": "vier Jahre nach der ersten Zulassung, jeweils zwei Jahre nach der ersten, zweiten und dritten Begutachtung und ein Jahr nach der vierten und nach jeder weiteren Begutachtung,",
+   "n": "§ 57a Abs. 3 Z 3 idF BGBl. I Nr. 79/2026; Inkrafttreten laut § 135 Abs. 51 KFG mit 19. Mai 2027"
+  },
+  {
+   "key": "inkraft57a3",
+   "t": "Inkrafttreten der neuen Begutachtungsfristen",
+   "v": null,
+   "u": null,
+   "text": "19. Mai 2027",
+   "s": "belegt",
+   "q": "kfg135",
+   "zitat": "§ 57a Abs. 3 und § 132 Abs. 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2026 treten mit 19. Mai 2027 in Kraft;"
+  },
+  {
+   "key": "kfzJaehrlich",
+   "t": "Begutachtungsfrist übrige Kraftfahrzeuge (z. B. N1, Taxis)",
+   "v": null,
+   "u": null,
+   "text": "jährlich (Kraftfahrzeuge, ausgenommen solche nach Z 3 und historische)",
+   "s": "belegt",
+   "q": "kfg57a",
+   "zitat": "bei Kraftfahrzeugen, ausgenommen solche nach Z 3 und historische Kraftfahrzeuge gemäß Z 4, jährlich,"
+  },
+  {
+   "key": "toleranzAltZ3",
+   "t": "Begutachtungszeitraum Fahrzeuge nach § 57a Abs. 3 Z 3 bis Z 5 (u. a. Pkw, Klasse L, leichte Anhänger, historische Fahrzeuge) bis 18.05.2027",
+   "v": null,
+   "u": null,
+   "text": "vom Beginn des Kalendermonats vor dem vorgesehenen Zeitpunkt bis zum Ablauf des vierten darauffolgenden Kalendermonats",
+   "s": "belegt",
+   "q": "kfg57a",
+   "zitat": "bei den in Z 3 bis Z 5 genannten Fahrzeugen auch in der Zeit vom Beginn des dem vorgesehenen Zeitpunkt vorausgehenden Kalendermonates bis zum Ablauf des vierten darauffolgenden Kalendermonates vorgenommen werden."
+  },
+  {
+   "key": "toleranzAltZ1",
+   "t": "Begutachtungszeitraum jährlich zu begutachtende Kfz und Anhänger bis 18.05.2027",
+   "v": 3,
+   "u": "Monate",
+   "text": null,
+   "s": "belegt",
+   "q": "kfg57a",
+   "zitat": "bei den in Z 1 und Z 2 genannten Fahrzeugen auch in einem Zeitraum von drei Monaten vor dem vorgesehenen Begutachtungsmonat",
+   "n": "nur davor, kein Zeitraum danach"
+  },
+  {
+   "key": "toleranzNeu",
+   "t": "Begutachtungszeitraum alle Fahrzeuge ab 19.05.2027",
+   "v": 4,
+   "u": "Monate",
+   "text": null,
+   "s": "belegt",
+   "q": "kfg57a2027",
+   "zitat": "Die Begutachtung kann – ohne Wirkung für den Zeitpunkt der nächsten Begutachtung – auch in einem Zeitraum von vier Monaten vor dem vorgesehenen Begutachtungsmonat vorgenommen werden.",
+   "n": "nur davor, kein Zeitraum danach"
+  },
+  {
+   "key": "smFrist",
+   "t": "Weiterverwendung bei schweren Mängeln",
+   "v": 2,
+   "u": "Monate",
+   "text": null,
+   "s": "belegt",
+   "q": "kfg57a",
+   "zitat": "Ein solches Fahrzeug darf noch längstens zwei Monate nach dieser Begutachtung jedoch nicht über die auf der bisherigen Plakette angegebenen Frist hinausgehend, verwendet werden.",
+   "n": "§ 57a Abs. 5a KFG 1967"
+  },
+  {
+   "key": "uebergangErst",
+   "t": "Übergang: erste Begutachtung bei noch nie begutachteten Fahrzeugen",
+   "v": 4,
+   "u": "Jahre nach Erstzulassung",
+   "text": null,
+   "s": "belegt",
+   "q": "kfg132",
+   "zitat": "Für Fahrzeuge, die bislang noch keine erste Begutachtung absolviert haben, erfolgt die erste Begutachtung vier Jahre nach der erstmaligen Zulassung"
+  },
+  {
+   "key": "uebergangWeitere",
+   "t": "Übergang: bereits begutachtete Fahrzeuge",
+   "v": null,
+   "u": null,
+   "text": "nächste und jede weitere Begutachtung 2 Jahre nach der letzten, spätestens ab dem zehnten Jahr nach Erstzulassung jährlich",
+   "s": "belegt",
+   "q": "kfg132",
+   "zitat": "Wurden bereits eine oder mehrere Begutachtungen durchgeführt, so erfolgt die nächste und jede weitere Begutachtung zwei Jahre nach der letzten Begutachtung, wobei spätestens im zehnten Jahr nach der Erstzulassung und danach, jährlich eine Begutachtung zu erfolgen hat."
+  },
+  {
+   "key": "austauschKosten",
+   "t": "Kostenersatz Austauschplakette ohne Begutachtung (zusätzlich zum Plakettenpreis)",
+   "v": 10,
+   "u": "€ (höchstens)",
+   "text": null,
+   "s": "belegt",
+   "q": "kfg132",
+   "zitat": "neben dem jedenfalls zu verrechnenden Plakettenpreis einen Kostenersatz von maximal 10 Euro einheben."
+  },
+  {
+   "key": "gg3500",
+   "t": "Gesamtgewichtsgrenze für zusätzliche Vorschriftsprüfung",
+   "v": 3500,
+   "u": "kg",
+   "text": null,
+   "s": "belegt",
+   "q": "kfg57a",
+   "zitat": "Fahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg sowie historische Fahrzeuge (§ 2 Abs. 1 Z 43) sind außerdem, soweit das durch das prüfende Organ beurteilt werden kann, zu begutachten, ob sie den Vorschriften dieses Bundesgesetzes"
+  },
+  {
+   "key": "grundausbildung",
+   "t": "Grundausbildung geeignete Person § 57a",
+   "v": 24,
+   "u": "Stunden (mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "über den erfolgreichen Besuch einer theoretischen und praktischen Grundausbildung im Ausmaß von mindestens 24 Stunden;",
+   "n": "§ 3 Abs. 3 Z 1 PBStV"
+  },
+  {
+   "key": "schulungMK",
+   "t": "Schulung Mängelkatalog bis 3 500 kg",
+   "v": 12,
+   "u": "Stunden (mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "über den erfolgreichen Besuch einer Schulung im Ausmaß von mindestens zwölf Stunden über",
+   "n": "§ 3 Abs. 3 Z 2 PBStV"
+  },
+  {
+   "key": "weiterbildung",
+   "t": "Periodische Weiterbildung geeignete Person",
+   "v": null,
+   "u": null,
+   "text": "mindestens alle 3 Jahre, Kurs im Ausmaß von 8 Stunden",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "mindestens alle drei Jahre an folgenden Kursen mit Erfolg teilnehmen: […] an einem Weiterbildungskurs über Neuerungen auf rechtlichem und technischem Gebiet der Fahrzeugkategorien, die begutachtet werden, im Ausmaß von acht Stunden",
+   "n": "§ 3 Abs. 4 Z 1 PBStV"
+  },
+  {
+   "key": "zM1",
+   "t": "Mindestabbremsung Betriebsbremse M1 bis 3 500 kg",
+   "v": 58,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Klasse M1 bis 3 500 kg:…………………………….……………………………………. 58 %",
+   "n": "PBStV Anlage 6 Pos. 1.2.2; darunter SM"
+  },
+  {
+   "key": "zM1alt",
+   "t": "Mindestabbremsung M1 mit Erstzulassung vor 25.07.2010",
+   "v": 50,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "50% bei Fahrzeugen mit erstmaliger Zulassung vor dem 25.07.2010"
+  },
+  {
+   "key": "zN1",
+   "t": "Mindestabbremsung Klasse N1",
+   "v": 50,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Klasse N1: ……………………………………………………………………………….. 50 %"
+  },
+  {
+   "key": "zGV",
+   "t": "Gefahr im Verzug Betriebsbremse",
+   "v": null,
+   "u": null,
+   "text": "Abbremsung unter der Hälfte der geforderten Mindestbremswirksamkeit",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Abbremswirkung der Betriebsbremse, bezogen auf die zulässige Höchstmasse oder, im Fall von Sattelanhängern, auf die Summe der zulässigen Achslasten, wenn durchführbar, von weniger als der Hälfte der für die Betriebsbremsanlage geforderten Mindestbremswirksamkeit"
+  },
+  {
+   "key": "lrLM",
+   "t": "Bremskraftunterschied gleiche Achse – leichter Mangel",
+   "v": 85,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Bremskraft an einem Rad beträgt weniger als 85% der größten an einem anderen Rad derselben Achse gemessenen Höchstbremskraft",
+   "n": "darunter LM"
+  },
+  {
+   "key": "lrSM",
+   "t": "Bremskraftunterschied gleiche Achse – schwerer Mangel",
+   "v": 70,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Bremskraft an einem Rad beträgt weniger als 70% der größten an einem anderen Rad derselben Achse gemessenen Höchstbremskraft",
+   "n": "darunter SM"
+  },
+  {
+   "key": "lrGV",
+   "t": "Bremskraftunterschied gleiche Achse – Gefahr im Verzug",
+   "v": 50,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Bremskraft an einem Rad beträgt weniger als 50% der größten an einem anderen Rad derselben Achse gemessenen Bremskraft",
+   "n": "darunter GV"
+  },
+  {
+   "key": "unrund",
+   "t": "Bremskraftschwankung je Radumdrehung (Unrundheit)",
+   "v": 20,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "starke Schwankung der Bremskraft (mehr als 20% Abweichung von der gemessenen Höchstbremskraft) während jeder vollen Radumdrehung",
+   "n": "SM"
+  },
+  {
+   "key": "fbSM",
+   "t": "Feststellbremse Mindestabbremsung (Kfz allein) – SM darunter",
+   "v": 16,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "für alle Fahrzeugklassen eine Abbremswirkung von weniger als 16% im Verhältnis zur zulässigen Höchstmasse"
+  },
+  {
+   "key": "fbGV",
+   "t": "Feststellbremse – GV darunter",
+   "v": 10,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "für alle Fahrzeugklassen eine Abbremswirkung von weniger als 10% im Verhältnis zur zulässigen Höchstmasse"
+  },
+  {
+   "key": "traeg90",
+   "t": "Tragbild Bremsscheibe/-trommel leichter Mangel",
+   "v": 90,
+   "u": "% der Reibfläche",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Bremstrommel oder Bremsscheibe trägt nur auf weniger als 90% der Reibfläche",
+   "n": "LM"
+  },
+  {
+   "key": "traeg75",
+   "t": "Tragbild Bremsscheibe/-trommel schwerer Mangel",
+   "v": 75,
+   "u": "% der Reibfläche",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Bremstrommel oder Bremsscheibe trägt nur auf weniger als 75% der Reibfläche",
+   "n": "SM"
+  },
+  {
+   "key": "bfLM",
+   "t": "Bremsflüssigkeit leichter Mangel",
+   "v": null,
+   "u": null,
+   "text": "Siedepunkt unter 180 °C bzw. Wasseranteil über 1,5 %",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Siedepunkt niedriger als 180° C/ Wasseranteil größer als 1,5 %"
+  },
+  {
+   "key": "bfSM",
+   "t": "Bremsflüssigkeit schwerer Mangel",
+   "v": null,
+   "u": null,
+   "text": "Siedepunkt unter 150 °C bzw. Wassergehalt über 2 %",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Siedepunkt niedriger als 150°C/ Wassergehalt größer als 2 %"
+  },
+  {
+   "key": "rolleMy",
+   "t": "Reibungskoeffizient Rolle–Rad am Rollenbremsprüfstand",
+   "v": 0.5,
+   "u": "(mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Der Reibungskoeffizient zwischen den Rollen und den Fahrzeugrädern darf unter allen Betriebsbedingungen nicht kleiner als 0,5 sein;",
+   "n": "PBStV Anlage 2a Z 3 lit. e"
+  },
+  {
+   "key": "lenkspiel",
+   "t": "Übermäßiges Lenkungsspiel",
+   "v": null,
+   "u": null,
+   "text": "Bewegung eines Punktes am Lenkradkranz über einem Fünftel des Lenkraddurchmessers",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "übermäßiges freies Spiel in der Lenkung (z. B. Bewegung eines Punktes auf dem Lenkradkranz liegt über einem Fünftel des Lenkraddurchmessers oder nicht vorschriftsmäßig)",
+   "n": "SM, GV, VM"
+  },
+  {
+   "key": "boden9",
+   "t": "Bodenfreiheit ohne Genehmigung – schwerer Mangel",
+   "v": 9,
+   "u": "cm",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Unterschreitung der Bodenfreiheit von 9 cm ohne entsprechende Genehmigung",
+   "n": "SM"
+  },
+  {
+   "key": "boden7",
+   "t": "Bodenfreiheit ohne Genehmigung mit Schleifspuren – Gefahr im Verzug",
+   "v": 7,
+   "u": "cm",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Unterschreitung der Bodenfreiheit von 7 cm ohne entsprechende Genehmigung und Erkennbarkeit von Schleifspuren",
+   "n": "GV"
+  },
+  {
+   "key": "restfeder",
+   "t": "Restfederweg (relevant für Prüfungen nach § 56 und § 58 KFG)",
+   "v": 25,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Restfederweg unter 25 mm",
+   "n": "SM, GV; laut Anlage 6 für Prüfungen nach § 56 KFG und § 58 KFG relevant"
+  },
+  {
+   "key": "g",
+   "t": "Erdbeschleunigung in UN-R13-H",
+   "v": 9.81,
+   "u": "m/s²",
+   "text": null,
+   "s": "belegt",
+   "q": "r13h",
+   "zitat": "Erdbeschleunigung g = 9,81 m/s 2"
+  },
+  {
+   "key": "zDef",
+   "t": "Definition Abbremsung",
+   "v": null,
+   "u": null,
+   "text": "z = J/g (Verzögerung durch Erdbeschleunigung)",
+   "s": "belegt",
+   "q": "r13h",
+   "zitat": "Abbremsung des Fahrzeugs = J/g"
+  },
+  {
+   "key": "warn155",
+   "t": "Rote Warnleuchte bei Ausfall eines Teils der hydraulischen Übertragung",
+   "v": 15.5,
+   "u": "bar (Differenzdruck, höchstens)",
+   "text": null,
+   "s": "belegt",
+   "q": "r13h",
+   "zitat": "Der Ausfall eines Teils einer hydraulischen Übertragungseinrichtung ist dem Fahrer durch eine rote Kontrollleuchte anzuzeigen, die aufleuchtet, bevor oder während zwischen der wirksamen und der ausgefallenen Bremsausrüstung ein Differenzdruck von nicht mehr als 15,5 bar, gemessen am Hauptbremszylinderausgang, entsteht"
+  },
+  {
+   "key": "dot100",
+   "t": "DOT-Kennzeichnung am Ausgleichsbehälter",
+   "v": 100,
+   "u": "mm (höchstens Abstand zur Einfüllöffnung)",
+   "text": null,
+   "s": "belegt",
+   "q": "r13h",
+   "zitat": "Das Symbol und das Kennzeichen müssen an sichtbarer Stelle in dauerhafter Form höchstens 100 mm von den Einfüllöffnungen der Flüssigkeitsbehälter entfernt angebracht sein"
+  },
+  {
+   "key": "fb20",
+   "t": "Feststellbremse bei Typgenehmigung Pkw",
+   "v": 20,
+   "u": "% Steigung/Gefälle",
+   "text": null,
+   "s": "belegt",
+   "q": "r13h",
+   "zitat": "Das Feststellbremssystem muss das beladene Fahrzeug auf einer Steigung oder in einem Gefälle von 20 % im Stillstand halten können."
+  },
+  {
+   "key": "schlupf100",
+   "t": "Blockiertes Rad",
+   "v": 100,
+   "u": "% Schlupf",
+   "text": null,
+   "s": "belegt",
+   "q": "r13h",
+   "zitat": "k lock Kraftschlussbeiwert bei 100 % Schlupf",
+   "n": "Kraftschlussmaximum (k peak) liegt laut R13-H Anhang 6 nicht bei 100 % Schlupf"
+  },
+  {
+   "key": "r90_15",
+   "t": "Vergleich Ersatz- zu Original-Bremsbelag (mittlere Vollverzögerung)",
+   "v": 15,
+   "u": "% (höchstens Abweichung)",
+   "text": null,
+   "s": "belegt",
+   "q": "r90",
+   "zitat": "wenn die bei derselben Betätigungskraft oder demselben Bremsleitungsdruck in den oberen zwei Dritteln der ermittelten Kurve erreichten Werte der mittleren Vollverzögerung nicht um mehr als 15 % von den Werten abweichen, die mit der Original-Bremsbelag-Einheit erreicht werden."
+  },
+  {
+   "key": "dot3",
+   "t": "Mindestsiedepunkte DOT 3 (trocken/nass)",
+   "v": null,
+   "u": null,
+   "text": "205 °C / 140 °C",
+   "s": "belegt",
+   "q": "fmvss116",
+   "zitat": "(a) DOT 3: 205 °C. (401 °F.). […] (a) DOT 3: 140 °C. (284 °F.)."
+  },
+  {
+   "key": "dot4",
+   "t": "Mindestsiedepunkte DOT 4 (trocken/nass)",
+   "v": null,
+   "u": null,
+   "text": "230 °C / 155 °C",
+   "s": "belegt",
+   "q": "fmvss116",
+   "zitat": "(b) DOT 4: 230 °C. (446 °F.). […] (b) DOT 4: 155 °C. (311 °F.)."
+  },
+  {
+   "key": "dot5",
+   "t": "Mindestsiedepunkte DOT 5 (Silikon) und DOT 5.1 (trocken/nass)",
+   "v": null,
+   "u": null,
+   "text": "260 °C / 180 °C",
+   "s": "belegt",
+   "q": "fmvss116",
+   "zitat": "(c) DOT 5: 260 °C. (500 °F.). […] (c) DOT 5: 180 °C. (356 °F.).",
+   "n": "Im eCFR steht beim Nasssiedepunkt vor 180 ein Fußnotenzeichen; DOT 5.1 ist laut FMVSS 116 eine Untergruppe der Klasse DOT 5 („DOT 5.1 NON-SILICONE BASE“); HELLA nennt für DOT 5.1 ebenfalls über 260/über 180 °C"
+  },
+  {
+   "key": "bar",
+   "t": "Umrechnung bar",
+   "v": null,
+   "u": null,
+   "text": "1 bar = 100 000 N/m² (= 10 N/cm² = 0,1 N/mm²)",
+   "s": "belegt",
+   "q": "openstax-druck",
+   "zitat": "1.0 bar = 1.000 × 10 5 N/m 2",
+   "n": "Umrechnung in N/cm² und N/mm² ist reine Flächenumrechnung"
+  },
+  {
+   "key": "abs40",
+   "t": "ABS-Regelfrequenz",
+   "v": 40,
+   "u": "Mal pro Sekunde (bis zu)",
+   "text": null,
+   "s": "belegt",
+   "q": "bosch-abs",
+   "zitat": "bis zu 40 Mal pro Sekunde senkt das ABS den Bremsdruck beim Blockieren der Räder und hebt ihn anschließend wieder an."
+  },
+  {
+   "key": "esp25",
+   "t": "ESP-Vergleich Soll-/Istbewegung",
+   "v": 25,
+   "u": "Mal pro Sekunde",
+   "text": null,
+   "s": "belegt",
+   "q": "bosch-esp",
+   "zitat": "Daraus errechnet das Steuergerät die tatsächliche Bewegung des Fahrzeugs und vergleicht diese 25 Mal pro Sekunde mit der gewünschten Fahrtrichtung."
+  },
+  {
+   "key": "lenk20",
+   "t": "Lenkeinschlag für die Messung von Spurdifferenzwinkel, Nachlauf und Spreizung",
+   "v": 20,
+   "u": "° (Lenkeinschlag des Kurveninnenrades)",
+   "text": null,
+   "s": "sekundaer",
+   "q": "agvs",
+   "zitat": "Die Messung erfolgt bei 20° Lenkeinschlag des Kurveninnenrades.",
+   "n": "Messroutine des Achsmessgeräts; Ablauf nach Gerätehersteller"
+  },
+  {
+   "key": "nachpruef4w",
+   "t": "Frist für vereinfachte Nachprüfung",
+   "v": 4,
+   "u": "Wochen",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "Im Falle einer Wiedervorführung des Fahrzeugs in derselben Prüf- oder Begutachtungsstelle innerhalb eines Zeitraumes von vier Wochen gerechnet ab dem Tag nach der seinerzeitigen Begutachtung müssen nur die Prüfpositionen neuerlich geprüft werden, bei denen diese Mängel festgestellt worden sind,",
+   "n": "§ 10 Abs. 3a PBStV"
+  },
+  {
+   "key": "nachpruef1000",
+   "t": "Höchste Fahrstrecke bis zur vereinfachten Nachprüfung",
+   "v": 1000,
+   "u": "km",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "sofern seither nicht mehr als 1 000 km zurückgelegt worden sind",
+   "n": "§ 10 Abs. 3a PBStV"
+  },
+  {
+   "key": "plak40",
+   "t": "Anbringungshöhe Begutachtungsplakette – unterster Punkt",
+   "v": 40,
+   "u": "cm (mindestens über Fahrbahn)",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "dass ihr unterster Punkt nicht weniger als 40 cm und ihr oberster Punkt nicht mehr als 190 cm über der Fahrbahn liegt.",
+   "n": "§ 9 Abs. 2 PBStV"
+  },
+  {
+   "key": "plak190",
+   "t": "Anbringungshöhe Begutachtungsplakette – oberster Punkt",
+   "v": 190,
+   "u": "cm (höchstens über Fahrbahn)",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "dass ihr unterster Punkt nicht weniger als 40 cm und ihr oberster Punkt nicht mehr als 190 cm über der Fahrbahn liegt.",
+   "n": "§ 9 Abs. 2 PBStV"
+  },
+  {
+   "key": "kmh50",
+   "t": "Schwerfahrzeuge: Grenze für Erweiterungsschulung und Spezialkurs Bremsen",
+   "v": null,
+   "u": null,
+   "text": "über 3 500 kg und Bauartgeschwindigkeit über 50 km/h",
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "bei Begutachtungen von Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg und einer Bauartgeschwindigkeit von mehr als 50 km/h zusätzlich über den erfolgreichen Besuch einer Erweiterungsschulung",
+   "n": "§ 3 Abs. 3 Z 3 PBStV"
+  },
+  {
+   "key": "spezial12",
+   "t": "Spezialkurs Bremsanlagen von Schwerfahrzeugen",
+   "v": 12,
+   "u": "Stunden (mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "pbstv",
+   "zitat": "sowie über den erfolgreichen Besuch eines Spezialkurses über Bremsanlagen von Schwerfahrzeugen durch einen Fahrzeug- oder Bremsenhersteller im Ausmaß von mindestens zwölf Stunden.",
+   "n": "§ 3 Abs. 3 Z 3 PBStV"
+  },
+  {
+   "key": "uebergang2027",
+   "t": "Übergang 2027 je nach Stichtag",
+   "v": null,
+   "u": null,
+   "text": "Stichtag Februar bis Juli: alte Begutachtungszeiträume gelten 2027 weiter; Stichtag August bis Oktober: zusätzlich Fristverlängerung bis inklusive November 2027",
+   "s": "belegt",
+   "q": "kfg132",
+   "zitat": "Für Fahrzeuge, deren Stichtag für die wiederkehrende Begutachtung in den Monaten August bis Oktober liegt, gilt für die Begutachtung im Jahr 2027 zusätzlich eine Fristverlängerung bis inklusive November 2027.",
+   "n": "§ 132 Abs. 37 Z 3 KFG"
+  },
+  {
+   "key": "austauschSperre",
+   "t": "Keine Austauschplakette",
+   "v": null,
+   "u": null,
+   "text": "wenn das letzte gespeicherte Gutachten einen schweren Mangel oder Gefahr im Verzug ausweist",
+   "s": "belegt",
+   "q": "kfg132",
+   "zitat": "Eine Austauschplakette darf nicht ausgestellt werden, wenn das letzte in der Begutachtungsplakettendatenbank gespeicherte Gutachten gemäß § 57a oder § 56 einen schweren Mangel oder einen Mangel mit Gefahr im Verzug ausweist.",
+   "n": "§ 132 Abs. 37 Z 4 KFG"
+  },
+  {
+   "key": "hooke",
+   "t": "Hookesches Gesetz",
+   "v": null,
+   "u": null,
+   "text": "F = k · x (Kraft proportional zum Federweg); gespeicherte Energie E = ½ · k · x²",
+   "s": "belegt",
+   "q": "openstax-hooke",
+   "zitat": "PE el = 1 2 kx 2 , […] where PE el is the elastic potential energy stored in any deformed system that obeys Hooke’s law",
+   "n": "OpenStax schreibt F = −kx (Rückstellkraft entgegen der Auslenkung); für Beträge F = k · x"
+  },
+  {
+   "key": "schlechtgedaempft",
+   "t": "Dämpfung entzieht Energie",
+   "v": null,
+   "u": null,
+   "text": "Dämpfungskraft entzieht mechanische Energie, meist als Wärme",
+   "s": "belegt",
+   "q": "openstax-daempf",
+   "zitat": "This occurs because the non-conservative damping force removes energy from the system, usually in the form of thermal energy."
+  },
+  {
+   "key": "drehstab",
+   "t": "Drehmomentmessung über Drehstab (Elektrolenkung)",
+   "v": null,
+   "u": null,
+   "text": "Verdrehwinkel des Drehstabs zwischen Eingangswelle und Ritzelwelle ist ein Maß für das Lenkmoment",
+   "s": "sekundaer",
+   "q": "zf-drehstab",
+   "zitat": "Dieser Verdrehwinkel ist ein Maß für das Drehmoment und wird von der Sensor-Einheit 15 gemessen.",
+   "n": "Patentschrift eines Lenkungsherstellers; konkrete Ausführung herstellerabhängig"
+  }
+ ],
+ "themen": [
+  {
+   "id": "fw-bremshydraulik",
+   "titel": "Hydraulische Bremsanlage und Bremsflüssigkeit",
+   "gebiet": "Fahrwerk",
+   "quellen": [
+    "kfg6",
+    "openstax-pascal",
+    "openstax-druck",
+    "bosch-tmc",
+    "bosch-bkv",
+    "r13h",
+    "fmvss116",
+    "hella-bf",
+    "pbstv"
+   ],
+   "funktion": "<p>Die Bremsanlage muss das Fahrzeug bei jeder Beladung sicher verzögern und im Stand halten. § 6 Abs. 1 KFG 1967 verlangt bei Kraftfahrzeugen mindestens zwei Bremsanlagen, jede aus <b>Betätigungseinrichtung</b>, <b>Übertragungseinrichtung</b> und den auf die Räder wirkenden Bremsen. Sie müssen ihre Wirksamkeit „trotz Erschütterung, Alterung, Abnützung und Korrosion“ behalten. Beim Pkw ist die Übertragung der Betriebsbremse hydraulisch.</p><h3>Physik: Prinzip von Pascal</h3><p>Eine Druckänderung in einer eingeschlossenen Flüssigkeit wird <b>unvermindert</b> an alle Stellen der Flüssigkeit weitergegeben. Druck ist Kraft je Fläche: <b>p = F / A</b>. Der Hauptbremszylinder (kleine Kolbenfläche A₁) erzeugt aus der Kolbenkraft F₁ den Druck. Jeder Bremssattel- oder Radbremszylinderkolben (große Fläche A₂) macht daraus wieder eine Kraft: <b>F₂ = p · A₂</b>. Daraus folgt <b>F₂ / F₁ = A₂ / A₁</b>: Die Kraft wird im Verhältnis der Kolbenflächen übersetzt. Geschenkt wird dabei nichts – der große Kolben bewegt sich entsprechend weniger weit. Die Fläche eines runden Kolbens ist A = π · d² / 4.</p><p>Einheiten: 1 bar = 100 000 N/m² = 10 N/cm² = 0,1 N/mm². Wer in N/mm² rechnet, muss bar also durch 10 teilen.</p><h3>Warum Luft und Wasser gefährlich sind</h3><p>Eine Flüssigkeit lässt sich praktisch nicht zusammendrücken, Gas schon. Ist Luft oder Dampf im System, wird der Pedalweg verbraucht, um das Gas zu verdichten, statt Druck aufzubauen – das Pedal wird weich. Glykolbasierte Bremsflüssigkeit (DOT 3, DOT 4, DOT 5.1) ist laut HELLA <b>hygroskopisch</b>: Sie nimmt Feuchtigkeit aus der Umgebung auf, meist durch Diffusion über Bremsschläuche und Ausgleichsbehälter. Mit steigendem Wasseranteil sinkt der Siedepunkt; an heißen Bremsen bilden sich Dampfblasen. Deshalb legt die US-Norm FMVSS 116 Mindestsiedepunkte für neue („trocken“) und definiert befeuchtete („nass“) Flüssigkeit fest. Bei der § 57a-Begutachtung wird die Flüssigkeit nach Siedepunkt oder Wassergehalt beurteilt (PBStV Anlage 6, Position 1.8).</p>",
+   "aufbau": "<h3>Kraftkette</h3><p>Fußkraft → Pedalhebel → Bremskraftverstärker → Tandem-Hauptbremszylinder → Bremsleitungen und -schläuche → Bremssattel- bzw. Radbremszylinderkolben → Beläge → Scheibe bzw. Trommel.</p><h3>Tandem-Hauptbremszylinder</h3><p>Laut Bosch wandelt er „die vom Bremskraftverstärker verstärkte Fußkraft des Fahrers in hydraulischen Druck um“ und leitet Bremsflüssigkeit in die <b>Bremskreise</b>. Tandem heißt: zwei Kolben hintereinander versorgen zwei getrennte Kreise. Fällt ein Kreis aus, bremst der andere mit geringerer Wirkung weiter. Nach UN-Regelung 13-H muss der Ausfall eines Teils der hydraulischen Übertragungseinrichtung mit einer <b>roten Kontrollleuchte</b> angezeigt werden, spätestens bei 15,5 bar Differenzdruck am Hauptzylinderausgang.</p><h3>Vakuum-Bremskraftverstärker</h3><p>Zwei Kammern, getrennt durch eine bewegliche Membran. Unbetätigt ist der Verstärker evakuiert. Beim Bremsen strömt Umgebungsluft in die hintere Kammer; der Druckunterschied drückt den Membranteller zum Hauptzylinder und unterstützt die Fußkraft (Bosch). Ohne Unterdruck bleibt nur die reine Fußkraft – das Pedal wird hart. Vakuumunabhängig arbeiten elektromechanische Verstärker (z. B. Bosch iBooster).</p><h3>Radbremsen</h3><table class='tab'><thead><tr><th>Bauart</th><th>Prinzip</th><th>Prüfpunkte laut PBStV Anlage 6</th></tr></thead><tbody><tr><td>Scheibenbremse</td><td>Kolben im Bremssattel pressen die Beläge seitlich gegen die mitdrehende Scheibe</td><td>Belagstärke, Tragbild der Reibfläche, Risse, Riefen, Öl/Fett</td></tr><tr><td>Trommelbremse</td><td>Radbremszylinder drückt die Bremsbacken von innen gegen die Trommel</td><td>Radbremszylinder dicht und leichtgängig, Beläge, Trommel, Nachstellung</td></tr></tbody></table><h3>Bremsflüssigkeit nach FMVSS 116 (Mindestwerte)</h3><table class='tab'><thead><tr><th>Klasse</th><th>Basis</th><th>Trockensiedepunkt</th><th>Nasssiedepunkt</th></tr></thead><tbody><tr><td>DOT 3</td><td>Glykol</td><td>205 °C</td><td>140 °C</td></tr><tr><td>DOT 4</td><td>Glykol</td><td>230 °C</td><td>155 °C</td></tr><tr><td>DOT 5.1</td><td>Glykol („non-silicone base“)</td><td>260 °C</td><td>180 °C</td></tr><tr><td>DOT 5</td><td>Silikon, Farbe violett</td><td>260 °C</td><td>180 °C</td></tr></tbody></table><p>Welche Flüssigkeit eingefüllt werden darf, steht laut UN-R13-H als DOT-Kennzeichen höchstens 100 mm von der Einfüllöffnung entfernt. Sorte und Wechselintervall: nach Herstellervorgabe. <b>Entlüften</b> (Luft an den Entlüftungsventilen der Radbremsen ausschieben): Verfahren und Reihenfolge nach Herstellervorgabe.</p><p><b>Ausgleichsbehälter:</b> Nach UN-R13-H muss sein Fassungsvermögen grundsätzlich die Flüssigkeit liefern, die alle Kolben beim Nachrücken von neuen auf verschlissene Beläge brauchen. Ein langsam sinkender Stand kann daher normaler Belagverschleiß sein – oder ein Leck.</p>",
+   "fehler": "<dl><dt>Weiches, schwammiges Pedal, langer Pedalweg</dt><dd>Ursache: zusammendrückbares Gas (Luft nach Arbeiten, Dampfblasen durch Wasser in der Flüssigkeit), Leck oder Ausfall eines Kreises. Prüfung: rote Warnleuchte? Flüssigkeitsstand, Sichtprüfung auf Undichtheit an Leitungen, Schläuchen, Sätteln, Wassergehalt bzw. Siedepunkt messen. Tritt das Symptom nur bei heißen Bremsen auf (Passabfahrt) und verschwindet nach dem Abkühlen, deutet das auf Dampfblasen.</dd><dt>Hartes Pedal, hohe Fußkraft, kurzer Pedalweg</dt><dd>Der Bremskraftverstärker unterstützt nicht: Unterdruckversorgung prüfen (Schlauch, Rückschlagventil, Unterdruckquelle). Einfacher Funktionstest: Motor aus, Pedal mehrmals treten (Restunterdruck abbauen), Pedal halten, Motor starten – mit funktionierendem Verstärker gibt das Pedal spürbar nach.</dd><dt>Fahrzeug zieht beim Bremsen zu einer Seite</dt><dd>Bremskraft links und rechts ungleich, z. B. schwergängiger Kolben, verölte Beläge, Schlauch beult unter Druck aus. Am Rollenprüfstand den Seitenvergleich messen (siehe Thema Bremsprüfung). Auch Fahrwerksfehler kommen in Frage.</dd><dt>Pulsieren oder Rubbeln im Pedal</dt><dd>Bremskraft schwankt bei jeder Radumdrehung, z. B. durch ungleichmäßige Scheibe oder unrunde Trommel. Am Prüfstand bei konstanter Pedalkraft beobachten: Mehr als 20 % Schwankung der Höchstbremskraft je Umdrehung ist laut Anlage 6 ein schwerer Mangel. Pulsieren während einer ABS-Regelbremsung ist dagegen normal.</dd><dt>Flüssigkeitsstand sinkt</dt><dd>Zuerst Belagstärke prüfen (Nachrücken der Kolben), dann Leck suchen. Nicht einfach auffüllen: Beim nächsten Belagwechsel läuft der Behälter sonst über, und ein echtes Leck bleibt unentdeckt. Undichter Hauptzylinder, Leitungen oder Radbremszylinder sind laut Anlage 6 SM bis GV.</dd></dl>",
+   "faelle": [
+    {
+     "id": "fw-bh-1",
+     "titel": "Kraftübersetzung in der Bremshydraulik",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt: „Warum drückt der Bremssattelkolben viel stärker auf die Beläge, als der Kolben im Hauptzylinder geschoben wird?“ Welche Erklärung ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der gleiche Druck wirkt im Sattel auf eine größere Kolbenfläche"
+      },
+      {
+       "id": "b",
+       "text": "Der Druck steigt in der Leitung bis zum Rad weiter an",
+       "warum": "Nach Pascal wird der Druck unvermindert weitergegeben, er wächst auf dem Weg nicht."
+      },
+      {
+       "id": "c",
+       "text": "Der Sattelkolben legt einen längeren Weg zurück als der andere",
+       "warum": "Umgekehrt: Mehr Kraft gibt es nur gegen weniger Weg, sonst entstünde Energie aus dem Nichts."
+      },
+      {
+       "id": "d",
+       "text": "Die Flüssigkeit wird im Bremssattel stärker zusammengedrückt",
+       "warum": "Bremsflüssigkeit ist praktisch inkompressibel; Zusammendrücken würde nur Pedalweg kosten."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach dem Prinzip von Pascal herrscht im geschlossenen System überall derselbe Druck p = F/A. Am größeren Kolben ergibt derselbe Druck eine größere Kraft F₂ = p · A₂. Dafür bewegt sich der große Kolben weniger weit – die Arbeit bleibt gleich."
+    },
+    {
+     "id": "fw-bh-2",
+     "titel": "Druck im Hauptbremszylinder",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Auf den Kolben eines Hauptbremszylinders mit 22 mm Durchmesser wirkt eine Kraft von 2 000 N (Fußkraft samt Pedalhebel und Verstärker). Wie groß ist der Druck in bar? Runde auf eine Nachkommastelle.",
+     "einheit": "bar",
+     "wert": 52.6,
+     "fehlbilder": [
+      {
+       "wert": 13.2,
+       "warum": "Fläche mit π · d² statt π · d² / 4 gerechnet – das ergibt die vierfache Fläche und ein Viertel des Drucks."
+      },
+      {
+       "wert": 5.3,
+       "warum": "Das ist der Druck in N/mm². 1 N/mm² sind 10 bar, die Umrechnung fehlt."
+      }
+     ],
+     "erklaerung": "Kolbenfläche A = π · d² / 4 = π · (22 mm)² / 4 ≈ 380,1 mm². Druck p = F / A = 2 000 N / 380,1 mm² ≈ 5,26 N/mm². Da 1 bar = 0,1 N/mm² ist, gilt p ≈ 5,26 · 10 = 52,6 bar."
+    },
+    {
+     "id": "fw-bh-3",
+     "titel": "Pedal nach der Passabfahrt",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kunde: „Bei der Abfahrt vom Großglockner wurde das Bremspedal plötzlich weich und ging weit durch. Nach einer Pause war alles wieder normal.“ Befund: Flüssigkeitsstand zwischen MIN und MAX, keine Leckspuren, Bremsflüssigkeit laut Serviceheft seit fünf Jahren nicht gewechselt. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Luft dringt über einen undichten Hauptzylinder dauernd ein",
+       "warum": "Eingedrungene Luft verschwindet beim Abkühlen nicht; das Pedal bliebe auch kalt weich."
+      },
+      {
+       "id": "b",
+       "text": "Dampfblasen, weil gealterte Flüssigkeit Wasser aufgenommen hat"
+      },
+      {
+       "id": "c",
+       "text": "Bremskraftverstärker verliert bei Hitze seinen Unterdruck",
+       "warum": "Ein ausgefallener Verstärker macht das Pedal hart, nicht weich und lang."
+      },
+      {
+       "id": "d",
+       "text": "Bremsbeläge sind bis auf die Trägerplatte abgefahren",
+       "warum": "Das gäbe Schleifgeräusche und dauerhaft schlechte Wirkung, aber kein Pedal, das sich nach dem Abkühlen erholt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Glykolbasierte Bremsflüssigkeit ist hygroskopisch; mit dem Wasseranteil sinkt der Siedepunkt. Bei langen Bremsungen kocht die Flüssigkeit am Sattel, Dampf ist zusammendrückbar – das Pedal geht durch. Kühlt sie ab, kondensiert der Dampf wieder. Prüfung: Siedepunkt oder Wassergehalt messen; laut PBStV Anlage 6 ist unter 150 °C bzw. über 2 % Wasser ein schwerer Mangel."
+    },
+    {
+     "id": "fw-bh-4",
+     "titel": "Niedriger Stand im Ausgleichsbehälter",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beim Service steht die Bremsflüssigkeit knapp über MIN. Pedalgefühl normal, keine Warnleuchte, an Leitungen, Schläuchen und Sätteln keine Feuchtigkeit sichtbar. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sofort bis MAX auffüllen, damit wieder Reserve da ist",
+       "warum": "Ohne Ursache zu kennen ist Auffüllen falsch; bei verschlissenen Belägen läuft der Behälter beim Belagwechsel über."
+      },
+      {
+       "id": "b",
+       "text": "Bremsanlage vorsorglich an allen Rädern entlüften",
+       "warum": "Es gibt kein Luftsymptom (Pedal normal), Entlüften behebt keinen sinkenden Stand."
+      },
+      {
+       "id": "c",
+       "text": "Belagstärke an allen Rädern messen"
+      },
+      {
+       "id": "d",
+       "text": "Hauptbremszylinder vorsorglich erneuern lassen",
+       "warum": "Teiletausch ohne Befund ist keine Diagnose; es gibt keinen Hinweis auf einen Defekt."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Nach UN-R13-H muss der Behälter grundsätzlich die Flüssigkeit für das Nachrücken der Kolben bis zu verschlissenen Belägen fassen (sonst ist eine rote Warnung bei zu niedrigem Stand vorgeschrieben). Ein niedriger Stand ohne Leck und ohne Pedalsymptom spricht zuerst für Belagverschleiß. Sind die Beläge in Ordnung, muss gezielt nach einem Leck gesucht werden."
+    },
+    {
+     "id": "fw-bh-5",
+     "titel": "Mindestsiedepunkte nach FMVSS 116",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Welche Mindestwerte schreibt FMVSS 116 für Bremsflüssigkeit der Klasse DOT 4 vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Trocken mindestens 205 °C, nass mindestens 140 °C",
+       "warum": "Das sind die Werte für DOT 3."
+      },
+      {
+       "id": "b",
+       "text": "Trocken mindestens 230 °C, nass mindestens 155 °C"
+      },
+      {
+       "id": "c",
+       "text": "Trocken mindestens 260 °C, nass mindestens 180 °C",
+       "warum": "Das sind die Werte der Klasse DOT 5 (Silikon und DOT 5.1)."
+      },
+      {
+       "id": "d",
+       "text": "Trocken mindestens 155 °C, nass mindestens 230 °C",
+       "warum": "Vertauscht: Wasseraufnahme senkt den Siedepunkt, der Nasswert ist immer der niedrigere."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "FMVSS 116 legt für DOT 4 einen Gleichgewichts-Rückfluss-Siedepunkt von mindestens 230 °C (neue Flüssigkeit) und 155 °C nach genormter Befeuchtung fest. Der Nasssiedepunkt ist niedriger, weil Wasser den Siedepunkt senkt."
+    },
+    {
+     "id": "fw-bh-6",
+     "titel": "Kundenwunsch: andere Bremsflüssigkeit",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde mit sportlicher Fahrweise verlangt, statt der am Behälter angegebenen DOT 4 „die bessere DOT 5 mit Silikon“ einzufüllen, weil deren Siedepunkt höher ist. Wie entscheidest du als verantwortlicher Meister?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einfüllen, weil eine höhere DOT-Zahl immer die bessere Wahl ist",
+       "warum": "DOT 5 ist silikonbasiert, also chemisch anders; eine höhere Zahl sagt nichts über die Eignung für dieses System."
+      },
+      {
+       "id": "b",
+       "text": "Einfüllen, aber nur auffüllen und mit der alten DOT 4 mischen",
+       "warum": "Mischen verschiedener Basisflüssigkeiten ohne Herstellerfreigabe ist erst recht keine sichere Lösung."
+      },
+      {
+       "id": "c",
+       "text": "Nur die vom Hersteller vorgeschriebene Flüssigkeit verwenden"
+      },
+      {
+       "id": "d",
+       "text": "Einfüllen, wenn der Kunde schriftlich auf Gewährleistung verzichtet",
+       "warum": "Eine Unterschrift macht eine ungeeignete Flüssigkeit nicht verkehrssicher; die Verantwortung für die Arbeit bleibt beim Betrieb."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "FMVSS 116 verlangt auf jedem Gebinde den Hinweis, beim Nachfüllen den Empfehlungen des Fahrzeugherstellers zu folgen. UN-R13-H schreibt das zulässige DOT-Kennzeichen am Behälter vor. Die PBStV stuft „Bremsflüssigkeit unbrauchbar, z. B. Verwendung nicht geeigneter Flüssigkeiten“ als Gefahr im Verzug ein. Dem Kunden erklärt man: Gegen Dampfblasen hilft eine vom Hersteller freigegebene Flüssigkeit mit höherem Siedepunkt und regelmäßiger Wechsel."
+    },
+    {
+     "id": "fw-bh-7",
+     "titel": "Kraftfluss in der Betriebsbremse",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Bringe die Stationen in die Reihenfolge, in der die Fußkraft des Fahrers bis zur Bremsscheibe übertragen wird.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Bremspedal mit Pedalhebel"
+      },
+      {
+       "id": "s2",
+       "text": "Bremskraftverstärker"
+      },
+      {
+       "id": "s3",
+       "text": "Tandem-Hauptbremszylinder"
+      },
+      {
+       "id": "s4",
+       "text": "Bremsleitungen und Bremsschläuche"
+      },
+      {
+       "id": "s5",
+       "text": "Kolben im Bremssattel"
+      },
+      {
+       "id": "s6",
+       "text": "Bremsbeläge auf der Bremsscheibe"
+      }
+     ],
+     "erklaerung": "Der Pedalhebel übersetzt die Fußkraft mechanisch, der Verstärker unterstützt sie, der Hauptzylinder wandelt sie in Druck um. Leitungen und Schläuche übertragen den Druck, der Sattelkolben macht daraus wieder eine Kraft, die die Beläge an die Scheibe presst. Bei der Fehlersuche hilft diese Kette, das Symptom einem Abschnitt zuzuordnen."
+    },
+    {
+     "id": "fw-bh-8",
+     "titel": "Pedal hart, Bremswirkung schwach",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beanstandung: Das Bremspedal ist bei laufendem Motor ungewöhnlich hart, gute Verzögerung nur mit sehr hoher Fußkraft. Pedalweg kurz, keine Warnleuchte, Flüssigkeitsstand in Ordnung, kein Ziehen. Welche Baugruppe prüfst du zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unterdruckversorgung des Bremskraftverstärkers"
+      },
+      {
+       "id": "b",
+       "text": "Bremsanlage auf Luft im System prüfen und entlüften",
+       "warum": "Luft macht das Pedal weich und lang, nicht hart und kurz."
+      },
+      {
+       "id": "c",
+       "text": "Einen Kreis des Tandem-Hauptzylinders",
+       "warum": "Ein ausgefallener Kreis verlängert den Pedalweg und schaltet die rote Warnleuchte."
+      },
+      {
+       "id": "d",
+       "text": "Raddrehzahlsensoren des ABS",
+       "warum": "Ein ABS-Fehler zeigt sich mit Warnleuchte; die Grundbremse bleibt dabei voll wirksam."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Hartes Pedal mit kurzem Weg bedeutet: Die Hydraulik ist fest gefüllt, aber die Unterstützung fehlt. Der Vakuum-Bremskraftverstärker braucht den Druckunterschied zwischen seinen Kammern; fehlt der Unterdruck (Schlauch, Rückschlagventil, Quelle), bleibt nur die reine Fußkraft. Der Funktionstest (Pedal halten, Motor starten) bestätigt die Diagnose."
+    },
+    {
+     "id": "fw-bh-9",
+     "titel": "Rote Bremswarnleuchte nach Steinschlag",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde ruft an: Nach einem lauten Schlag von unten leuchtet die rote Bremswarnleuchte, das Pedal geht deutlich weiter durch als sonst, bremst aber noch. Er will die 30 km nach Hause fahren und morgen kommen. Was rätst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Fahren ist kein Problem, der zweite Bremskreis bremst ja noch",
+       "warum": "Mit einem Kreis bleibt nur eine Restbremswirkung mit deutlich längerem Bremsweg; das ist keine normale Betriebsbremse."
+      },
+      {
+       "id": "b",
+       "text": "Bremsflüssigkeit auffüllen und dann vorsichtig heimfahren",
+       "warum": "Das Leck bleibt; die Flüssigkeit läuft wieder aus und der Kreis fällt erneut aus."
+      },
+      {
+       "id": "c",
+       "text": "Nicht weiterfahren, Abschleppen anbieten, Hinweis dokumentieren"
+      },
+      {
+       "id": "d",
+       "text": "Warnleuchte über das Diagnosegerät löschen lassen",
+       "warum": "Die Leuchte meldet einen echten hydraulischen Ausfall; Löschen beseitigt nicht die Ursache."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Die rote Leuchte zeigt nach UN-R13-H den Ausfall eines Teils der hydraulischen Übertragung an. Wahrscheinlich ist eine Leitung beschädigt; laut PBStV Anlage 6 sind undichte oder beschädigte Bremsleitungen SM bis GV. Als Meister informierst du den Kunden klar über die Gefahr, bietest Abschleppen an und hältst die Empfehlung fest."
+    },
+    {
+     "id": "fw-bh-10",
+     "titel": "Spannkraft am Bremssattelkolben",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: In der Bremsanlage herrscht ein Druck von 50 bar. Der Kolben eines Festsattels hat 54 mm Durchmesser. Welche Kraft drückt dieser eine Kolben auf den Belag? Gib das Ergebnis in N an, gerundet auf ganze Newton.",
+     "einheit": "N",
+     "wert": 11451,
+     "fehlbilder": [
+      {
+       "wert": 114511,
+       "warum": "50 bar wurden als 50 N/mm² eingesetzt; richtig sind 5 N/mm² (1 bar = 0,1 N/mm²)."
+      },
+      {
+       "wert": 45804,
+       "warum": "Der Durchmesser wurde wie ein Radius verwendet (A = π · d²); die Fläche ist dann viermal zu groß."
+      }
+     ],
+     "erklaerung": "Druck umrechnen: 50 bar = 50 · 0,1 N/mm² = 5 N/mm². Kolbenfläche A = π · (54 mm)² / 4 ≈ 2 290,2 mm². Kraft F = p · A = 5 N/mm² · 2 290,2 mm² ≈ 11 451 N, also rund 11,5 kN je Kolben."
+    }
+   ]
+  },
+  {
+   "id": "fw-bremspruefung",
+   "titel": "Bremsprüfung, ABS/ESP und Ersatzteile",
+   "gebiet": "Fahrwerk",
+   "quellen": [
+    "pbstv",
+    "r13h",
+    "bosch-abs",
+    "bosch-esp",
+    "r90",
+    "kfg6"
+   ],
+   "funktion": "<p>Bei der Bremsprüfung werden zwei Dinge getrennt beurteilt: die <b>Wirkung</b> (bremst jedes Rad gleichmäßig, abstufbar, ohne Schwankung?) und die <b>Wirksamkeit</b> (reicht die gesamte Bremskraft für das Fahrzeug?). Die PBStV regelt beides in Anlage 6, Positionen 1.2 bis 1.4. Für die Begutachtung von Pkw (M1) verlangt Anlage 2a einen <b>Rollenbremsprüfstand</b> (welche Geräte nötig sind, hängt laut Tabelle der Anlage 2a von der Fahrzeugklasse ab); der Reibungskoeffizient zwischen Rolle und Rad muss mindestens 0,5 betragen.</p><h3>Abbremsung z</h3><p>UN-R13-H definiert die Abbremsung als <b>z = J / g</b> (Fahrzeugverzögerung J durch Erdbeschleunigung g = 9,81 m/s²). Weil die Summe der Bremskräfte das Fahrzeug verzögert (ΣF = m · J), gilt <b>z = ΣF / (m · g)</b>, angegeben in Prozent. Laut Anlage 6 wird die Abbremswirkung auf die <b>zulässige Höchstmasse</b> bezogen. Beispiel der Logik: 58 % heißt, die Bremskräfte zusammen erreichen 58 % der Gewichtskraft des voll beladenen Fahrzeugs.</p><h3>Schlupf, ABS und ESP</h3><p>Ein Rad überträgt Bremskraft nur, solange es noch rollt und dabei etwas langsamer dreht, als das Fahrzeug fährt. Diese Abweichung heißt <b>Bremsschlupf</b>: 0 % = frei rollend, 100 % = Rad steht, Fahrzeug rutscht. Das Kraftschlussmaximum liegt nicht bei 100 % Schlupf – UN-R13-H unterscheidet ausdrücklich das Maximum der Kurve (k peak) vom Wert bei 100 % Schlupf (k lock). Die Antiblockiervorrichtung ist laut R13-H ein Teil der Betriebsbremse, der „selbsttätig den Schlupf in Drehrichtung der Räder“ regelt. Bosch: Blockierende Räder „reduzieren die Übertragung der gewünschten Bremskraft und machen das Fahrzeug unlenkbar“; ABS senkt den Druck am betroffenen Rad und hebt ihn wieder an, bis zu 40 Mal pro Sekunde. ESP vergleicht 25 Mal pro Sekunde den Fahrerwunsch (Lenkwinkel) mit der tatsächlichen Bewegung (Raddrehzahlen, Drehrate, Querbeschleunigung), reduziert das Motormoment und bremst bei Bedarf einzelne Räder.</p><h3>Nicht herstellerkonforme Bauteile</h3><p>UN-Regelung 90 regelt die Genehmigung von <b>Ersatz</b>-Bremsbelägen, -scheiben und -trommeln. Eine der Prüfungen: In der Vergleichsprüfung gilt ein Ersatzbelag als „ähnlich in den Funktionseigenschaften“, wenn seine mittlere Vollverzögerung bei gleicher Betätigung um nicht mehr als 15 % von der des Originalbelags abweicht. Genehmigte Teile tragen ein Genehmigungszeichen (E im Kreis mit Länderkennzahl, „90R“ und Nummer). Anlage 6 stuft „falscher Belag oder Klotz“ als SM oder GV ein.</p>",
+   "aufbau": "<h3>Grenzwerte Betriebsbremse laut PBStV Anlage 6 (Auszug)</h3><table class='tab'><thead><tr><th>Prüfpunkt</th><th>Grenze</th><th>Mangel</th></tr></thead><tbody><tr><td>Bremskraft eines Rades im Vergleich zum stärksten Rad derselben Achse</td><td>unter 85 %</td><td>LM</td></tr><tr><td></td><td>unter 70 %</td><td>SM</td></tr><tr><td></td><td>unter 50 %</td><td>GV</td></tr><tr><td>Schwankung je Radumdrehung</td><td>mehr als 20 % der Höchstbremskraft</td><td>SM</td></tr><tr><td>Abbremsung M1 bis 3 500 kg</td><td>unter 58 % (Erstzulassung vor 25.07.2010: 50 %)</td><td>SM</td></tr><tr><td>Abbremsung N1</td><td>unter 50 %</td><td>SM</td></tr><tr><td>Abbremsung allgemein</td><td>unter der Hälfte des Mindestwerts</td><td>GV</td></tr><tr><td>Feststellbremse (Kfz allein)</td><td>unter 16 % / unter 10 %</td><td>SM / GV</td></tr></tbody></table><p>Zum Vergleich: Bei der Typgenehmigung verlangt UN-R13-H, dass die Feststellbremse das beladene Fahrzeug auf 20 % Steigung hält – die Begutachtung prüft dagegen den Zustand im Betrieb.</p><h3>Ablauf am Rollenprüfstand</h3><ol><li>Achse gerade und mittig auf die Rollen fahren.</li><li>Rollen bei gelöster Bremse laufen lassen: Rollwiderstand bzw. schleifende Bremse erkennen.</li><li>Pedalkraft schrittweise bis zur Höchstbremskraft steigern (Anlage 6, Position 1.2.1): Abstufbarkeit, Ansprechen, Gleichmäßigkeit beobachten.</li><li>Bei konstanter Betätigung die Schwankung je Radumdrehung beurteilen.</li><li>Höchstbremskräfte links/rechts ablesen, Seitenverhältnis bilden; alle Achsen summieren, Abbremsung berechnen; Feststellbremse ebenso.</li></ol><h3>ABS-Bauteile (Bosch)</h3><p>Zentrale Komponente ist das <b>Hydraulikaggregat</b> mit Ventilen zur Druckregelung je Rad, einer Rückförderpumpe und dem Steuergerät; an jedem Rad misst ein <b>Raddrehzahlsensor</b> die Drehgeschwindigkeit. Anlage 6 Position 1.6: Warneinrichtung defekt oder meldet Störung, Sensoren fehlen oder schadhaft, Kabel beschädigt – jeweils SM.</p><h3>Ersatzscheiben nach UN-R90</h3><p><b>Identische</b> Scheibe: chemisch und physikalisch gleich wie das Original, nur ohne Marke des Fahrzeugherstellers. <b>Gleichwertige</b> Scheibe: gleiche Abmessungen, Geometrie, Konstruktionsmerkmale und Werkstoffuntergruppe. Mindestdicke und Verschleißgrenzen: nach Herstellervorgabe.</p>",
+   "fehler": "<dl><dt>Großer Seitenunterschied an einer Achse</dt><dd>Ursache an der schwächeren Seite suchen: verölte oder falsche Beläge, schwergängige Kolben bzw. Führungen, Schlauch beult aus.</dd><dt>Anzeige geht nach dem Lösen nur langsam zurück, Rad wird heiß</dt><dd>Bremse löst nicht: Sattelkolben oder Führungsbolzen schwergängig, Feststellbremsseil hängt. Rollwiderstand mit gelöster Bremse vergleichen.</dd><dt>Bremskraft schwankt periodisch</dt><dd>Unrundheit: Scheibe oder Trommel prüfen (Dicke, Schlag, Tragbild). Über 20 % Schwankung = SM.</dd><dt>Bremskraft nicht abstufbar („Rupfen“)</dt><dd>Bremse greift schlagartig statt dosierbar: z. B. Beläge mit Öl oder Fett verschmutzt, mechanische Teile schwergängig. Anlage 6: SM oder GV.</dd><dt>Abbremsung zu gering trotz gleichmäßiger Verteilung</dt><dd>Alle Räder schwach: Bremskraftverstärker, verglaste oder ungeeignete Beläge (Genehmigungszeichen prüfen), Hydraulik. Erst Rechnung prüfen: richtige Masse (zulässige Höchstmasse) eingesetzt?</dd><dt>ABS-Warnleuchte</dt><dd>Fehlerspeicher auslesen, Sensor und Kabel prüfen, Sensorring auf Beschädigung und Verschmutzung. Die Grundbremse bleibt wirksam, die Blockierverhinderung fehlt – laut Anlage 6 trotzdem SM.</dd></dl><p><b>Merke:</b> Bei mehreren Mängeln richtet sich die Einstufung nach dem schwersten Mangel (§ 10 Abs. 3 PBStV). Die Begutachtung erfolgt ohne Demontage; der Prüfstand zeigt also die Wirkung, die Ursache findet die Werkstatt erst durch Zerlegen und Messen nach Herstellervorgabe.</p>",
+   "faelle": [
+    {
+     "id": "fw-bp-1",
+     "titel": "Abbremsung aus Prüfstandswerten",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Pkw (M1), zulässige Höchstmasse 1 720 kg. Gemessene Höchstbremskräfte: vorne links 3 150 N, vorne rechts 2 950 N, hinten links 1 350 N, hinten rechts 1 250 N. Berechne die Abbremsung in Prozent mit g = 9,81 m/s². Runde auf eine Nachkommastelle.",
+     "einheit": "%",
+     "wert": 51.6,
+     "fehlbilder": [
+      {
+       "wert": 36.2,
+       "warum": "Nur die Vorderachse (6 100 N) eingesetzt. Die Abbremsung bezieht sich auf die Summe aller Bremskräfte."
+      },
+      {
+       "wert": 505.8,
+       "warum": "Durch die Masse statt durch die Gewichtskraft geteilt – g = 9,81 m/s² fehlt."
+      }
+     ],
+     "erklaerung": "Summe der Bremskräfte: 3 150 + 2 950 + 1 350 + 1 250 = 8 700 N. Gewichtskraft bei zulässiger Höchstmasse: 1 720 kg · 9,81 m/s² = 16 873 N. z = 8 700 N / 16 873 N ≈ 0,516 = 51,6 %."
+    },
+    {
+     "id": "fw-bp-2",
+     "titel": "Einstufung der Abbremsung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Der Pkw aus dem Rechenbeispiel (M1, Erstzulassung 2015) erreicht bei der § 57a-Begutachtung eine Abbremsung der Betriebsbremse von 51,6 %. Wie ist das nach PBStV Anlage 6 einzustufen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kein Mangel, für Pkw reichen 50 % Abbremsung",
+       "warum": "50 % gelten nur für M1 mit Erstzulassung vor dem 25.07.2010."
+      },
+      {
+       "id": "b",
+       "text": "Schwerer Mangel, weil der Mindestwert von 58 % fehlt"
+      },
+      {
+       "id": "c",
+       "text": "Gefahr im Verzug, weil der Mindestwert unterschritten ist",
+       "warum": "GV gilt erst unter der Hälfte des Mindestwerts, hier also unter 29 %."
+      },
+      {
+       "id": "d",
+       "text": "Leichter Mangel, weil die Abweichung nur gering ist",
+       "warum": "Für die Abbremsung kennt Anlage 6 keine LM-Stufe; unter dem Mindestwert ist es SM."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Anlage 6 Position 1.2.2 verlangt für M1 bis 3 500 kg mindestens 58 % (50 % nur bei Erstzulassung vor dem 25.07.2010). Unterschreiten ist ein schwerer Mangel; Gefahr im Verzug liegt erst unter der Hälfte der Mindestwirksamkeit vor. Folge: keine Plakette, Ursache suchen und beheben."
+    },
+    {
+     "id": "fw-bp-3",
+     "titel": "Seitenvergleich an der Vorderachse",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Am Rollenprüfstand erreicht vorne links das Rad 2 600 N, vorne rechts 3 400 N Höchstbremskraft. Wie viel Prozent der größeren Bremskraft erreicht das schwächere Rad? Runde auf eine Nachkommastelle.",
+     "einheit": "%",
+     "wert": 76.5,
+     "fehlbilder": [
+      {
+       "wert": 23.5,
+       "warum": "Das ist der Unterschied in Prozent. Anlage 6 vergleicht, wie viel Prozent das schwächere Rad vom stärkeren erreicht."
+      },
+      {
+       "wert": 130.8,
+       "warum": "Verkehrt herum geteilt: Bezugsgröße ist die größte Bremskraft derselben Achse."
+      }
+     ],
+     "erklaerung": "Bezugsgröße ist laut Anlage 6 die größte an einem Rad derselben Achse gemessene Höchstbremskraft: 2 600 N / 3 400 N ≈ 0,765 = 76,5 %. Der Wert liegt unter 85 %, aber nicht unter 70 %."
+    },
+    {
+     "id": "fw-bp-4",
+     "titel": "Mängelgruppe beim Seitenunterschied",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Das schwächere Vorderrad erreicht 76,5 % der Bremskraft des stärkeren (Rechenbeispiel). Wie stuft Anlage 6 der PBStV diesen Befund ein?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kein Mangel, solange beide Räder überhaupt bremsen",
+       "warum": "Unter 85 % sieht Anlage 6 bereits einen Mangel vor, weil das Fahrzeug beim Bremsen ziehen kann."
+      },
+      {
+       "id": "b",
+       "text": "Leichter Mangel, unter 85 % aber nicht unter 70 %"
+      },
+      {
+       "id": "c",
+       "text": "Schwerer Mangel, weil die Grenze von 85 % unterschritten ist",
+       "warum": "SM beginnt erst unter 70 %; 85 % ist die Grenze zum leichten Mangel."
+      },
+      {
+       "id": "d",
+       "text": "Gefahr im Verzug, weil das Fahrzeug stark ziehen kann",
+       "warum": "GV gilt erst unter 50 % der Bremskraft des stärkeren Rades."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Anlage 6 Position 1.2.1: unter 85 % = LM, unter 70 % = SM, unter 50 % = GV. Mit 76,5 % liegt ein leichter Mangel vor: Plakette möglich, der Kunde ist aber darauf hinzuweisen, dass der Mangel behoben werden sollte."
+    },
+    {
+     "id": "fw-bp-5",
+     "titel": "Auffälliges Lösen am Prüfstand",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Am Rollenprüfstand fällt auf: Nach dem Loslassen des Pedals geht die Anzeige vorne rechts nur sehr langsam auf den Ausgangswert zurück. Nach der Probefahrt ist diese Felge deutlich wärmer als links. Pedalgefühl normal. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Raddrehzahlsensor vorne rechts liefert kein Signal",
+       "warum": "Der Sensor beeinflusst nur die ABS-Regelung, nicht das Lösen der Grundbremse."
+      },
+      {
+       "id": "b",
+       "text": "Luft im Bremssystem durch fehlerhaftes Entlüften",
+       "warum": "Luft macht das Pedal weich und betrifft das Druckaufbauen, nicht ein einzelnes schleifendes Rad."
+      },
+      {
+       "id": "c",
+       "text": "Wasser in der Bremsflüssigkeit senkt den Siedepunkt",
+       "warum": "Das führt zu Dampfblasen bei Hitze, nicht zu einer Bremse, die von sich aus nicht löst."
+      },
+      {
+       "id": "d",
+       "text": "Sattelkolben oder Führung vorne rechts ist schwergängig"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Wenn ein einzelnes Rad nach dem Lösen weiter bremst und heiß wird, kann der Kolben nicht zurück oder der Sattel nicht frei gleiten. Anlage 6 kennt dafür „Radbremszylinder … schwergängig“ (SM bis GV). Prüfung: Kolben und Führungen auf Leichtgängigkeit, Manschetten auf Beschädigung."
+    },
+    {
+     "id": "fw-bp-6",
+     "titel": "Periodische Bremskraftschwankung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei konstanter Pedalkraft schwankt am Prüfstand die Bremskraft beider Vorderräder bei jeder Radumdrehung um etwa 30 % der Höchstbremskraft. Kunde: „Lenkrad zittert beim Bremsen aus höherer Geschwindigkeit.“ Was folgt daraus?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Scheiben prüfen; über 20 % Schwankung ist ein schwerer Mangel"
+      },
+      {
+       "id": "b",
+       "text": "Normal, das ist die ABS-Regelung am Prüfstand",
+       "warum": "ABS regelt nur bei Blockierneigung; die Schwankung tritt hier im Takt der Radumdrehung bei konstanter Betätigung auf."
+      },
+      {
+       "id": "c",
+       "text": "Leichter Mangel, weil die Bremskraft insgesamt reicht",
+       "warum": "Anlage 6 bewertet mehr als 20 % Schwankung je Umdrehung unabhängig von der Gesamtwirkung als SM."
+      },
+      {
+       "id": "d",
+       "text": "Stoßdämpfer vorne tauschen, weil sie das Zittern verursachen",
+       "warum": "Ein Zittern im Takt der Radumdrehung beim Bremsen kommt von der Bremse selbst, nicht vom Dämpfer."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Eine Schwankung, die sich mit jeder Radumdrehung wiederholt, zeigt eine Unrundheit an Scheibe oder Trommel. Anlage 6 Position 1.2.1 stuft mehr als 20 % Abweichung von der Höchstbremskraft während jeder vollen Radumdrehung als schweren Mangel ein. Scheiben auf Dicke, Schlag und Tragbild prüfen."
+    },
+    {
+     "id": "fw-bp-7",
+     "titel": "Aufgabe des ABS",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Was regelt eine Antiblockiervorrichtung (ABS) laut UN-Regelung 13-H?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Den Schlupf der Räder in Drehrichtung während der Bremsung"
+      },
+      {
+       "id": "b",
+       "text": "Den Pedalweg, damit der Fahrer weniger Kraft braucht",
+       "warum": "Das ist die Aufgabe des Bremskraftverstärkers."
+      },
+      {
+       "id": "c",
+       "text": "Den Druck aller Räder gemeinsam auf einen festen Wert",
+       "warum": "ABS regelt je Rad, nur dort, wo Blockierneigung besteht."
+      },
+      {
+       "id": "d",
+       "text": "Die Bremskraftverteilung allein nach der Beladung",
+       "warum": "Das ist die Aufgabe eines Bremskraftreglers; ABS reagiert auf das Raddrehverhalten."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "R13-H definiert die Antiblockiervorrichtung als Teil der Betriebsbremse, der „selbsttätig den Schlupf in Drehrichtung der Räder“ regelt. So bleibt das Rad im Bereich guter Kraftübertragung, und das Fahrzeug bleibt lenkbar."
+    },
+    {
+     "id": "fw-bp-8",
+     "titel": "Bremsschlupf von 100 %",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Was bedeutet ein Bremsschlupf von 100 %?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Rad rollt frei und überträgt keine Bremskraft",
+       "warum": "Frei rollend entspricht 0 % Schlupf."
+      },
+      {
+       "id": "b",
+       "text": "Das Rad steht still, das Fahrzeug rutscht weiter"
+      },
+      {
+       "id": "c",
+       "text": "Das Rad überträgt jetzt die größte mögliche Bremskraft",
+       "warum": "R13-H unterscheidet das Maximum der Kraftschlusskurve (k peak) vom Wert bei 100 % Schlupf (k lock)."
+      },
+      {
+       "id": "d",
+       "text": "Das Rad dreht doppelt so schnell, wie das Auto fährt",
+       "warum": "Das wäre Antriebsschlupf (durchdrehendes Rad), nicht Bremsschlupf."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Bremsschlupf beschreibt, wie viel langsamer das Rad dreht, als das Fahrzeug fährt. Bei 100 % steht das Rad – es ist blockiert. Blockierende Räder übertragen laut Bosch weniger Bremskraft und machen das Fahrzeug unlenkbar."
+    },
+    {
+     "id": "fw-bp-9",
+     "titel": "Mitgebrachte Bremsbeläge",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde bringt online gekaufte Bremsbeläge mit und will sie einbauen lassen. Auf Belägen und Verpackung findest du kein Genehmigungszeichen, nur „passend für“ seinen Fahrzeugtyp. Wie gehst du vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einbauen, weil Form und Abmessungen genau passen",
+       "warum": "Die Passform sagt nichts über Reibwert und Bremswirkung; genau das prüft die Genehmigung nach UN-R90."
+      },
+      {
+       "id": "b",
+       "text": "Einbauen; die nächste Begutachtung prüft die Beläge ohnehin",
+       "warum": "Die Begutachtung erfolgt ohne Demontage; Herkunft und Reibwert des Belags sind dabei nicht prüfbar."
+      },
+      {
+       "id": "c",
+       "text": "Nur Original- oder nach UN-R90 genehmigte Beläge verbauen"
+      },
+      {
+       "id": "d",
+       "text": "Einbauen, wenn der Kunde schriftlich die Haftung übernimmt",
+       "warum": "Eine Unterschrift ändert nichts an der Verkehrssicherheit; der Betrieb bleibt für seine Arbeit verantwortlich."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Ersatzbeläge nach UN-R90 müssen in der Vergleichsprüfung eine mittlere Vollverzögerung erreichen, die höchstens 15 % vom Originalbelag abweicht, und tragen ein Genehmigungszeichen. Ohne Nachweis ist die Bremswirkung unbekannt; Anlage 6 der PBStV wertet „falscher Belag oder Klotz“ als SM oder GV. Dem Kunden den Grund erklären und ein geeignetes Teil anbieten."
+    },
+    {
+     "id": "fw-bp-10",
+     "titel": "Ablauf der Rollenprüfstandsmessung",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte der Betriebsbremsprüfung am Rollenprüfstand (Achse für Achse, danach Auswertung) in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Achse gerade und mittig auf die Prüfrollen fahren"
+      },
+      {
+       "id": "s2",
+       "text": "Rollen bei gelöster Bremse laufen lassen und Rollwiderstand beobachten"
+      },
+      {
+       "id": "s3",
+       "text": "Pedalkraft schrittweise bis zur Höchstbremskraft steigern"
+      },
+      {
+       "id": "s4",
+       "text": "Höchstbremskräfte links und rechts ablesen und vergleichen"
+      },
+      {
+       "id": "s5",
+       "text": "Bremskräfte aller Achsen summieren und Abbremsung berechnen"
+      },
+      {
+       "id": "s6",
+       "text": "Ergebnisse mit Anlage 6 vergleichen und Mängelgruppe zuordnen"
+      }
+     ],
+     "erklaerung": "Nur mittig stehende Räder werden richtig gemessen. Der Rollwiderstand bei gelöster Bremse zeigt schleifende Bremsen und muss vor dem Bremsen erfasst werden. Anlage 6 verlangt die schrittweise Steigerung bis zur maximalen Bremskraft. Seitenvergleich und Abbremsung brauchen die abgelesenen Höchstwerte; erst danach ist die Einstufung möglich."
+    },
+    {
+     "id": "fw-bp-11",
+     "titel": "Ergebnis der Feststellbremse",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Die Feststellbremse eines Pkw erreicht am Prüfstand zusammen 2 600 N, beide Seiten gleich. Zulässige Höchstmasse 1 800 kg; das ergibt eine Abbremsung von rund 14,7 %. Kein Anhängerbetrieb. Wie ist das einzustufen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kein Mangel, weil beide Seiten gleich stark bremsen",
+       "warum": "Gleichmäßigkeit ersetzt nicht die geforderte Wirksamkeit von mindestens 16 %."
+      },
+      {
+       "id": "b",
+       "text": "Gefahr im Verzug, weil 16 % nicht erreicht werden",
+       "warum": "GV gilt erst unter 10 % Abbremsung der Feststellbremse."
+      },
+      {
+       "id": "c",
+       "text": "Leichter Mangel, weil die Abweichung unter 2 % liegt",
+       "warum": "Für die Wirksamkeit der Feststellbremse kennt Anlage 6 nur SM (unter 16 %) und GV (unter 10 %)."
+      },
+      {
+       "id": "d",
+       "text": "Schwerer Mangel, weil weniger als 16 % erreicht werden"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Anlage 6 Position 1.4.1: Abbremsung der Feststellbremse unter 16 % der zulässigen Höchstmasse = SM, unter 10 % = GV. 2 600 N / (1 800 kg · 9,81 m/s²) ≈ 14,7 % liegt dazwischen. Typische Ursachen: Seilzug zu lang oder schwergängig, verglaste Beläge, falsch eingestellte Nachstellung."
+    }
+   ]
+  },
+  {
+   "id": "fw-lenkung",
+   "titel": "Lenksysteme: mechanisch, hydraulisch, elektrisch, elektronisch",
+   "gebiet": "Fahrwerk",
+   "quellen": [
+    "bosch-epsc",
+    "bosch-epsp",
+    "bosch-epsdp",
+    "bosch-epsapa",
+    "bosch-servocom",
+    "bosch-sbw",
+    "bosch-lws",
+    "bosch-esp",
+    "zf-drehstab",
+    "pbstv"
+   ],
+   "funktion": "<p>Die Lenkung setzt den Fahrerwunsch am Lenkrad in einen Einschlag der Vorderräder um und meldet gleichzeitig die Kräfte von der Straße zurück („Lenkgefühl“). Sie ist eines der sicherheitskritischsten Systeme: Die PBStV-Anlage 6 (Position 2) kennt bei der Lenkung fast nur schwere Mängel (SM) oder Gefahr im Verzug (GV), etwa „Fahrzeug nicht sicher lenkbar“ (GV).</p><h3>Mechanische Grundlage: Zahnstangenlenkung</h3><p>Die Lenkwelle treibt ein <b>Ritzel</b> an, das in die <b>Zahnstange</b> greift. Die Drehbewegung wird so zur Querbewegung; Spurstangen übertragen sie auf die Achsschenkel. Bei hydraulischer und elektromechanischer Servolenkung bleibt diese mechanische Verbindung erhalten: Fällt die Unterstützung aus, bleibt das Fahrzeug lenkbar, der Fahrer muss die Lenkkraft dann aber allein aufbringen.</p><h3>Hydraulische Servolenkung</h3><p>Eine Pumpe fördert einen Ölstrom zu einem <b>Drehschieberventil</b>. In Neutralstellung fließt das Öl über offene Steuerkanten zurück. Dreht der Fahrer am Lenkrad, wird der Drehschieber gegenüber der Steuerbuchse verdreht und leitet den Ölstrom in den Zylinderraum, der die Drehbewegung unterstützt. So beschreibt es Bosch für die Kugelmutter-Hydrolenkung Servocom (eine Lenkung für schwere Nutzfahrzeuge); eine integrierte hydraulische Lenkbegrenzung schützt dort Lenkgestänge, Radanschlag und Lenkungspumpe.</p><h3>Elektromechanische Lenkung (EPS)</h3><p>Ein Elektromotor mit Steuergerät („Steering Control Unit“) erzeugt das Unterstützungsmoment. Eingangswelle und Ritzelwelle sind über einen <b>Drehstab</b> verbunden. Lenkt der Fahrer, verdreht sich der Drehstab ein wenig; dieser Verdrehwinkel ist ein Maß für das Lenkmoment und wird von einer Sensoreinheit gemessen (ZF-Patent DE 19828513). Über das erfasste Moment wird die Unterstützung geregelt. Weil die EPS elektrisch angesteuert wird, ist sie laut Bosch die Grundlage für Fahrerassistenzfunktionen (z. B. automatisches Einparken oder Spurhalten).</p><h3>Steer-by-Wire</h3><p>Hier entfällt die mechanische Verbindung zwischen Lenkrad und Lenkgetriebe komplett. Ein Lenkradaktuator erzeugt das Lenkgefühl und gibt den Fahrerwunsch „by wire“ an den Zahnstangenaktuator weiter. Bosch nennt als Grundlage der Sicherheit eine redundant ausgeführte fahrzeugseitige Daten- und Spannungsversorgung – nötig, weil es keine mechanische Rückfallebene gibt.</p><h3>Lenkwinkelsensor</h3><p>ESP leitet aus dem Lenkwinkel die gewünschte Fahrtrichtung ab (Bosch). Stimmt die Nulllage des Sensors nach Arbeiten an Lenkung oder Spur nicht mehr mit der tatsächlichen Geradeausstellung überein, vergleicht ESP mit einem falschen Fahrerwunsch. Deshalb ist nach solchen Arbeiten die Kalibrierung bzw. Grundeinstellung nach Herstellervorgabe durchzuführen, wenn der Hersteller sie vorschreibt.</p>",
+   "aufbau": "<h3>EPS-Bauformen nach Lage der Servoeinheit (Bosch)</h3><table class='tab'><thead><tr><th>Bauform</th><th>Wo wirkt der Motor?</th><th>Einsatz laut Bosch</th></tr></thead><tbody><tr><td>EPSc (Column)</td><td>In der Lenksäule; Schraubradgetriebe auf die Lenkwelle, über Zwischenwelle mit Kreuzgelenken zur mechanischen Zahnstangenlenkung</td><td>geringere bis mittlere Lenkkräfte, bis Mittelklasse</td></tr><tr><td>EPSp (Pinion)</td><td>Über ein Schraubradgetriebe auf dasselbe Ritzel, über das auch das Fahrermoment läuft</td><td>Kompaktklasse bis SUV</td></tr><tr><td>EPSdp (Dual Pinion)</td><td>Über ein zweites Ritzel auf die Zahnstange; Sensoreinheit und Servoeinheit räumlich getrennt</td><td>Kompaktklasse bis SUV</td></tr><tr><td>EPSapa (achsparallel)</td><td>Motor parallel zur Zahnstange; Zahnriemen und Kugelgewindetrieb wandeln die Drehung in Längsbewegung der Zahnstange</td><td>Mittelklasse, Sportwagen, SUV, leichte Nutzfahrzeuge</td></tr></tbody></table><p>Die EPSc ist laut Bosch für Fahrzeuge mit geringeren bis mittleren Lenkkräften entwickelt. Die EPSapa gibt es zusätzlich als „highload“-Variante mit erhöhter Zahnstangenkraft für schwere SUVs, Transporter und geländetaugliche Pick-ups.</p><h3>Hydraulische Lenkung – Bauteile</h3><ul><li>Lenkungspumpe und Vorratsbehälter mit Flüssigkeit nach Herstellervorgabe</li><li>Drehschieberventil (Steuerventil) an der Lenkwelle</li><li>Arbeitszylinder mit Kolben an der Zahnstange bzw. Kugelmutter</li><li>Druck- und Rücklaufleitungen</li></ul><h3>Lenkwinkelsensor (Beispiel Bosch)</h3><p>Die Lenksäule treibt zwei Messzahnräder mit unterschiedlicher Zähnezahl an; Magnete in den Zahnrädern und GMR-Elemente erfassen deren Winkel. Aus beiden Winkeln wird der Gesamtwinkel über mehrere Lenkradumdrehungen berechnet und plausibilisiert. Lenkwinkel und Lenkwinkelgeschwindigkeit gehen über CAN an die Steuergeräte.</p><h3>Prüfpunkte nach PBStV Anlage 6 (Position 2)</h3><table class='tab'><thead><tr><th>Position</th><th>Beispiele</th><th>Mangel</th></tr></thead><tbody><tr><td>2.1.3 Lenkgestänge, Gelenke</td><td>übermäßiger Verschleiß an Verbindungsstellen, Bauteil verformt</td><td>SM, GV</td></tr><tr><td>2.1.5 Servolenkung</td><td>Flüssigkeitsleck, Flüssigkeit unzureichend</td><td>SM, GV bzw. LM, SM</td></tr><tr><td>2.3 Lenkungsspiel</td><td>Punkt am Lenkradkranz bewegt sich mehr als ein Fünftel des Lenkraddurchmessers</td><td>SM, GV, VM</td></tr><tr><td>2.6 EPS</td><td>Störungsanzeige, Lenkhilfe ohne Funktion, Fehler über die Fahrzeugschnittstelle</td><td>SM</td></tr><tr><td>2.6 EPS</td><td>Unstimmigkeit zwischen Lenkradwinkel und Radwinkel</td><td>SM, GV</td></tr></tbody></table>",
+   "fehler": "<dl><dt>Lenkung schwergängig (hydraulisch)</dt><dd>Flüssigkeitsstand und Dichtheit prüfen (Behälter, Leitungen, Lenkgetriebe), Antrieb der Pumpe prüfen. Geräusche beim Lenken und Schaum im Behälter deuten auf Luft oder zu wenig Flüssigkeit. Füllen und Entlüften nach Herstellervorgabe.</dd><dt>Lenkung schwergängig, Warnleuchte (EPS)</dt><dd>Fehlerspeicher des Lenkungssteuergeräts auslesen; Spannungsversorgung, Steckverbindungen und Sensorwerte (Lenkmoment, Lenkwinkel) mit dem Diagnosegerät prüfen. Lenkhilfe ohne Funktion ist laut Anlage 6 ein schwerer Mangel, auch wenn das Fahrzeug mechanisch lenkbar bleibt.</dd><dt>Spiel in der Lenkung, Klappern</dt><dd>Bei belasteter Achse (Räder am Boden bzw. auf dem Spieldetektor, den Anlage 2a der PBStV als Gerät zur Prüfung der Rad-Achs-Aufhängung ohne Entlastung der Achse nennt) das Lenkrad hin- und herbewegen und Gelenke, Spurstangen, Lenkgetriebebefestigung und Zwischenwelle einzeln beobachten. Grenze: ein Fünftel des Lenkraddurchmessers am Kranz.</dd><dt>Nach Spureinstellung: ESP-Leuchte, unerwartete Bremseingriffe</dt><dd>Lenkwinkelsignal bei Geradeausfahrt im Diagnosegerät ansehen. Weicht es von der Geradeausstellung ab, Grundeinstellung des Lenkwinkelsensors nach Herstellervorgabe durchführen.</dd><dt>Lenkrad steht schief</dt><dd>Nicht das Lenkrad umsetzen, sondern die Ursache in der Achsgeometrie suchen (siehe Thema Fahrwerksvermessung).</dd><dt>Ölfeucht am Lenkgetriebe, Manschette eingerissen</dt><dd>Leckage am Lenkgetriebe ist LM bis SM, beschädigte Staubmanschetten am Lenkgetriebe SM. Durch eine beschädigte Manschette können Schmutz und Wasser an Zahnstange und Dichtungen gelangen – deshalb frühzeitig erneuern.</dd></dl>",
+   "faelle": [
+    {
+     "id": "fw-lk-1",
+     "titel": "Merkmal einer EPS-Bauform",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Was kennzeichnet die elektromechanische Lenkung mit Servoeinheit an einem zweiten Ritzel (EPSdp)?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Motor sitzt in der Lenksäule und treibt die Lenkwelle an",
+       "warum": "Das beschreibt die Säulenlenkung EPSc."
+      },
+      {
+       "id": "b",
+       "text": "Der Motor treibt ein eigenes zweites Ritzel an der Zahnstange an"
+      },
+      {
+       "id": "c",
+       "text": "Der Motor treibt über Riemen einen Kugelgewindetrieb an",
+       "warum": "Das ist die achsparallele Bauform EPSapa."
+      },
+      {
+       "id": "d",
+       "text": "Zwischen Lenkrad und Zahnstange gibt es keine Lenkwelle mehr",
+       "warum": "Das ist Steer-by-Wire; bei EPS bleibt die mechanische Verbindung."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Bei der EPSdp überträgt laut Bosch ein Ritzel das Fahrermoment auf die Zahnstange (Sensoreinheit), der Elektromotor wirkt über ein Schraubradgetriebe auf ein zweites Ritzel (Servoeinheit). Sensor- und Servoeinheit sind dadurch räumlich getrennt."
+    },
+    {
+     "id": "fw-lk-2",
+     "titel": "Drehstab und Sensorik in der EPS",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Wozu dienen bei einer elektromechanischen Lenkung der Drehstab und die Sensorik daneben?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sie messen die Raddrehzahl für die Unterstützung",
+       "warum": "Raddrehzahlen liefern die ABS-Sensoren an den Rädern."
+      },
+      {
+       "id": "b",
+       "text": "Sie begrenzen mechanisch den Lenkeinschlag",
+       "warum": "Den Einschlag begrenzen die Lenkanschläge, nicht der Drehstab."
+      },
+      {
+       "id": "c",
+       "text": "Sie erfassen das Lenkmoment des Fahrers"
+      },
+      {
+       "id": "d",
+       "text": "Sie dämpfen Lenkradschwingungen ohne Elektronik",
+       "warum": "Der Drehstab ist Teil der Messung; die Unterstützung kommt vom geregelten Motor."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Der Drehstab verbindet Eingangswelle und Ritzelwelle und verdreht sich unter dem Lenkmoment des Fahrers. Im ZF-Patent DE 19828513 heißt es: „Dieser Verdrehwinkel ist ein Maß für das Drehmoment und wird von der Sensor-Einheit 15 gemessen.“ Über das erfasste Moment regelt das Steuergerät die Unterstützung durch den Elektromotor."
+    },
+    {
+     "id": "fw-lk-3",
+     "titel": "Bremseingriffe nach Fahrwerksarbeit",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach Tausch einer Spurstange und neuer Spureinstellung meldet der Kunde: Auf gerader Autobahn bremst das Auto manchmal kurz von selbst, die ESP-Kontrollleuchte flackert. Raddrehzahlen im Diagnosegerät plausibel. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Lenkwinkelsignal bei Geradeausfahrt mit dem Diagnosegerät"
+      },
+      {
+       "id": "b",
+       "text": "Alle vier Raddrehzahlsensoren vorsorglich tauschen",
+       "warum": "Die Raddrehzahlen sind plausibel; Teiletausch ohne Befund ist keine Diagnose."
+      },
+      {
+       "id": "c",
+       "text": "Spur nochmals verstellen, bis die Eingriffe aufhören",
+       "warum": "Die Spur wurde nach Sollwerten eingestellt; Verstellen verschlechtert das Fahrwerk, statt die Ursache zu finden."
+      },
+      {
+       "id": "d",
+       "text": "ESP-Steuergerät erneuern und neu codieren",
+       "warum": "Ohne Nachweis eines Steuergerätefehlers ist das teuer und trifft vermutlich nicht die Ursache."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "ESP leitet aus dem Lenkwinkel die gewünschte Fahrtrichtung ab. Nach Arbeiten an Spurstange und Spur kann die gespeicherte Nulllage des Lenkwinkelsensors von der neuen Geradeausstellung abweichen; ESP erkennt dann scheinbar eine Abweichung und greift ein. Zeigt das Signal bei Geradeausfahrt einen Winkel, ist die Grundeinstellung nach Herstellervorgabe fällig."
+    },
+    {
+     "id": "fw-lk-4",
+     "titel": "Schwergängige Hydrolenkung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Älterer Pkw mit hydraulischer Servolenkung: Beim Rangieren ist die Lenkung schwer, bei vollem Einschlag pfeift es. Der Vorratsbehälter ist außen ölfeucht, der Stand liegt unter MIN. Was ist der richtige nächste Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "EPS-Steuergerät auslesen und Lenkmomentsensor anlernen",
+       "warum": "Das Fahrzeug hat eine hydraulische Lenkung; ein EPS-Steuergerät ist nicht die Ursache."
+      },
+      {
+       "id": "b",
+       "text": "Undichtheit suchen und Flüssigkeit nach Herstellervorgabe ergänzen"
+      },
+      {
+       "id": "c",
+       "text": "Spur einstellen, weil falsche Spur die Lenkung schwer macht",
+       "warum": "Die Befunde (niedriger Stand, Ölfeuchte, Pfeifen) zeigen auf die Hydraulik, nicht auf die Spur."
+      },
+      {
+       "id": "d",
+       "text": "Reifendruck deutlich erhöhen, damit die Lenkung leichter geht",
+       "warum": "Das überdeckt das Symptom und verändert das Fahrverhalten; die Ursache bleibt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Fehlt Flüssigkeit, saugt die Pumpe Luft, die Unterstützung bricht ein, es entstehen Geräusche. Anlage 6 stuft „Flüssigkeit unzureichend“ als LM bis SM und ein Flüssigkeitsleck an der Servolenkung als SM bis GV ein. Erst die Undichtheit finden, dann füllen und entlüften nach Herstellervorgabe."
+    },
+    {
+     "id": "fw-lk-5",
+     "titel": "Grenzwert Lenkungsspiel",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Das Lenkrad eines Pkw hat 370 mm Durchmesser. Ab welchem freien Spiel – gemessen als Weg eines Punktes am Lenkradkranz – liegt laut PBStV Anlage 6 übermäßiges Lenkungsspiel vor? Angabe in mm, ganze Zahl.",
+     "einheit": "mm",
+     "wert": 74,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 37,
+       "warum": "Ein Fünftel vom Radius gerechnet; Anlage 6 bezieht sich auf den Durchmesser."
+      },
+      {
+       "wert": 232,
+       "warum": "Ein Fünftel des Umfangs (π · d) gerechnet; gemeint ist der Durchmesser."
+      }
+     ],
+     "erklaerung": "Anlage 6 Position 2.3 nennt als Beispiel übermäßigen Spiels eine Bewegung eines Punktes am Lenkradkranz von mehr als einem Fünftel des Lenkraddurchmessers: 370 mm / 5 = 74 mm. Mehr Spiel ist SM, GV oder VM."
+    },
+    {
+     "id": "fw-lk-6",
+     "titel": "Sicherheitskonzept Steer-by-Wire",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde fragt, warum ein Fahrzeug mit Steer-by-Wire eine doppelt ausgeführte Daten- und Spannungsversorgung für die Lenkung hat, ein Fahrzeug mit EPS aber nicht. Was antwortest du fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Bei Steer-by-Wire gibt es keine mechanische Rückfallebene zum Rad"
+      },
+      {
+       "id": "b",
+       "text": "Steer-by-Wire braucht viel höhere Lenkkräfte als jede EPS",
+       "warum": "Die Redundanz hat nichts mit der Kraft zu tun, sondern mit dem Wegfall der mechanischen Verbindung."
+      },
+      {
+       "id": "c",
+       "text": "Steer-by-Wire arbeitet zusätzlich mit einer Hydraulikpumpe",
+       "warum": "Steer-by-Wire besteht laut Bosch aus Lenkradaktuator, Zahnstangenaktuator und Software, nicht aus Hydraulik."
+      },
+      {
+       "id": "d",
+       "text": "Doppelte Versorgung ist nur eine Komfortfunktion für das Lenkgefühl",
+       "warum": "Ohne Versorgung wäre das Fahrzeug nicht lenkbar; die Redundanz ist sicherheitsrelevant."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Bei EPS bleibt die mechanische Verbindung über Lenkwelle und Zahnstange bestehen – fällt die Elektrik aus, kann der Fahrer mit mehr Kraft weiterlenken. Bei Steer-by-Wire entfällt die mechanische Verbindung komplett; deshalb sind Daten- und Spannungsversorgung laut Bosch redundant ausgeführt."
+    },
+    {
+     "id": "fw-lk-7",
+     "titel": "Arbeitsablauf nach Spurstangenkopftausch",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein Spurstangenkopf ist ausgeschlagen. Bringe die Arbeitsschritte in die fachlich richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Lage des alten Spurstangenkopfs auf der Spurstange markieren bzw. Maß nehmen"
+      },
+      {
+       "id": "s2",
+       "text": "Spurstangenkopf tauschen, Verschraubungen nach Herstellervorgabe anziehen"
+      },
+      {
+       "id": "s3",
+       "text": "Achsvermessung: Spur einstellen, Lenkrad in Mittelstellung gerade"
+      },
+      {
+       "id": "s4",
+       "text": "Lenkwinkelsensor-Grundeinstellung, falls vom Hersteller vorgeschrieben"
+      },
+      {
+       "id": "s5",
+       "text": "Probefahrt und Fehlerspeicher prüfen"
+      }
+     ],
+     "erklaerung": "Die Markierung muss vor dem Ausbau erfolgen, sonst ist die alte Stellung verloren; sie dient nur als grobe Ausgangslage. Die Spur wird erst mit den neuen Teilen eingestellt. Der Lenkwinkelsensor kann erst kalibriert werden, wenn die endgültige Geradeausstellung feststeht. Probefahrt und Fehlerspeicher bestätigen am Ende das Ergebnis."
+    },
+    {
+     "id": "fw-lk-8",
+     "titel": "Ausfall der Lenkhilfe bei der Begutachtung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei der § 57a-Begutachtung leuchtet die EPS-Störungsanzeige, die Lenkhilfe funktioniert nicht. Das Fahrzeug ist mit erhöhter Kraft mechanisch einwandfrei lenkbar, kein Spiel. Wie ist das nach PBStV Anlage 6 einzustufen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Leichter Mangel, weil die Lenkhilfe nur dem Komfort dient",
+       "warum": "Anlage 6 Position 2.6 stuft „Lenkhilfe funktioniert nicht“ ausdrücklich als SM ein."
+      },
+      {
+       "id": "b",
+       "text": "Kein Mangel, solange das Fahrzeug mechanisch lenkbar bleibt",
+       "warum": "Eine leuchtende EPS-Störungsanzeige allein ist bereits als SM aufgeführt."
+      },
+      {
+       "id": "c",
+       "text": "Gefahr im Verzug, weil die Lenkung nicht mehr funktioniert",
+       "warum": "GV ist bei EPS für eine Unstimmigkeit zwischen Lenkrad- und Radwinkel vorgesehen; hier lenkt das Fahrzeug korrekt."
+      },
+      {
+       "id": "d",
+       "text": "Schwerer Mangel, daher keine Begutachtungsplakette"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Anlage 6 Position 2.6 (elektrische Servolenkung): „EPS-Störungsanzeige weist auf Fehler im System hin“ und „Lenkhilfe funktioniert nicht“ – jeweils SM. Mit einem schweren Mangel gibt es keine Plakette; der Kunde muss den Fehler beheben lassen. Dem Kunden erklärt man: Bei plötzlichem Ausfall in einer Kurve steigt die nötige Lenkkraft schlagartig."
+    },
+    {
+     "id": "fw-lk-9",
+     "titel": "Spiel im Lenkgestänge lokalisieren",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Der Kunde beanstandet ein Klackern beim Lenken auf unebener Straße. Am Lenkradkranz ist spürbares Spiel. Mit welcher Methode findest du die Stelle am zuverlässigsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur Probefahrt, weil sich Spiel im Stand nicht zeigt",
+       "warum": "Gerade im Stand bei belasteter Achse lässt sich Spiel gezielt an jedem Gelenk beobachten; die Probefahrt lokalisiert nichts."
+      },
+      {
+       "id": "b",
+       "text": "Bei belasteter Achse am Lenkrad rütteln und Gelenke beobachten"
+      },
+      {
+       "id": "c",
+       "text": "Fehlerspeicher auslesen, weil die Lenkung Spiel als Code meldet",
+       "warum": "Mechanisches Spiel in Gelenken erkennt kein Steuergerät."
+      },
+      {
+       "id": "d",
+       "text": "Achsvermessung durchführen, weil sich Spiel als Spurfehler zeigt",
+       "warum": "Vor einer Vermessung muss Spiel bereits ausgeschlossen sein; die Vermessung ist kein Spielprüfverfahren."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Spiel zeigt sich, wenn Kräfte über das Gestänge laufen. Bei belasteter Achse (Räder am Boden oder auf dem Spieldetektor, den Anlage 2a der PBStV als Gerät zur Prüfung der Rad-Achs-Aufhängung ohne Entlastung der Achse nennt) bewegt ein Helfer das Lenkrad; man beobachtet bzw. tastet jedes Gelenk, die Spurstangen, die Lenkgetriebebefestigung und die Zwischenwelle einzeln ab."
+    }
+   ]
+  },
+  {
+   "id": "fw-geometrie",
+   "titel": "Lenkgeometrie und Fahrwerksvermessung",
+   "gebiet": "Fahrwerk",
+   "quellen": [
+    "agvs",
+    "krafthand",
+    "pbstv"
+   ],
+   "funktion": "<p>Die Radstellung bestimmt Geradeauslauf, Haftung in Kurven und Reifenverschleiß. Sie wird durch Radstand, Spurweite, Spur, Sturz, Spreizung, Nachlauf, Lenkrollhalbmesser und Spurdifferenzwinkel festgelegt. Alle Sollwerte und Toleranzen sind <b>herstellerabhängig</b>; sie stehen in den Daten des Achsmessgeräts bzw. des Herstellers.</p><h3>Bezugsachsen</h3><ul><li><b>Symmetrieachse:</b> Mittellinie des Fahrzeugs in Längsrichtung. Auf sie wird die Spur der Hinterräder bezogen.</li><li><b>Geometrische Fahrachse:</b> die Winkelhalbierende der Hinterachs-Gesamtspur – also die Richtung, in die die Hinterachse das Fahrzeug „schiebt“. Auf sie wird die Spur der Vorderräder bezogen. Nur dann fährt das Auto bei gerade stehendem Lenkrad geradeaus.</li></ul><h3>Die Winkel und ihre Aufgabe</h3><dl><dt>Spur</dt><dd>Stellung der Räder zueinander in der Draufsicht. <b>Vorspur</b> (positiv): Räder stehen vorne näher zusammen als hinten; <b>Nachspur</b> (negativ): umgekehrt. Die Spur baut Seitenführungskraft auf, hebt Gelenkspiel auf und stellt die Räder während der Fahrt parallel.</dd><dt>Sturz</dt><dd>Neigung der Radmittelebene zur Senkrechten, von vorne gesehen. Positiv, wenn das Rad oben nach außen geneigt ist. Negativer Sturz verbessert die Seitenführung in Kurven.</dd><dt>Spreizung</dt><dd>Neigung der Lenkdrehachse zur Senkrechten in Querrichtung. Beim Einschlagen wird das Fahrzeug angehoben; die Gewichtskraft stellt die Lenkung zurück.</dd><dt>Nachlauf</dt><dd>Neigung der Lenkdrehachse zur Senkrechten in Längsrichtung. Bei positivem Nachlauf läuft der Radaufstandspunkt dem Durchstoßpunkt der Lenkdrehachse nach – das Rad wird „gezogen“ wie bei einem Einkaufswagen. Das stabilisiert den Geradeauslauf und stellt die Lenkung nach der Kurve zurück.</dd><dt>Lenkrollhalbmesser</dt><dd>Abstand von der Mitte der Radaufstandsfläche bis zum Durchstoßpunkt der verlängerten Lenkdrehachse auf der Fahrbahn. Ein negativer Lenkrollhalbmesser lenkt bei ungleicher Bremswirkung selbsttätig gegen.</dd><dt>Spurdifferenzwinkel</dt><dd>Das kurveninnere Rad schlägt stärker ein als das äußere (Lenktrapez). Er wird mit einer Lenkeinschlag-Routine gemessen, laut AGVS-Unterlage bei 20° Einschlag des Kurveninnenrades.</dd><dt>Kombinierter Winkel</dt><dd>Summe aus Spreizung und Sturz; er dient nur der Diagnose verbogener Teile.</dd></dl><p>Rechtlich: Die PBStV-Anlage 6 (Position 2.4) wertet eine Spureinstellung, die „offensichtlich nicht den Herstellerangaben“ entspricht, als LM, SM oder VM.</p>",
+   "aufbau": "<h3>Achsmessgerät</h3><p>Ein Achsmessgerät besteht laut AGVS-Kursunterlage aus Computer, vier Messwertaufnehmern mit Halterung, zwei Drehplatten für die Vorderachse und zwei Schiebeplatten für die Hinterachse. Die Drehplatten erlauben das Einschlagen der Räder, die Schiebeplatten lassen die Hinterräder frei, damit das Fahrwerk nicht verspannt.</p><h3>Was muss vor der Messung stimmen?</h3><ul><li>Reifendruck, Reifen- und Felgengröße, Profiltiefe und Verschleißbild</li><li>Spiel in Lenkungsteilen, Radlagerspiel, Zustand der Aufhängungsteile, Stoßdämpfer und Federung</li><li>waagrechter Messplatz, Beladung bzw. Tankfüllung nach Herstellerangabe</li><li>Felgenschlagkompensation: erfasst Seitenschlag der Felge und Aufspannfehler des Messwertaufnehmers über eine Radumdrehung</li><li>Fahrzeug durchfedern, Bremse mit Bremspedalspanner blockieren</li></ul><p>Krafthand warnt: Wer ein <b>verschränktes</b> Fahrwerk vermisst und einstellt, hat es im Zweifel nach der Vermessung auf der Straße wieder verstellt. Daher vor der Messbühne einige Male kurz vor- und zurückfahren und abbremsen, damit sich das Fahrwerk in Geradeausstellung entspannt.</p><h3>Ablauf (AGVS)</h3><ol><li>Vorbereitende Maßnahmen (siehe oben)</li><li>Eingangsvermessung: Istzustand aufnehmen</li><li>Einstellarbeiten: immer zuerst die Hinterachse, sofern einstellbar; dann die Vorderachse auf die geometrische Fahrachse</li><li>Lenkrad in Mittelstellung des Lenkgetriebes waagrecht; ein schiefes Lenkrad nur über die Spurstangen korrigieren</li><li>Ausgangsvermessung zur Kontrolle, Ausdruck zum Werkstattauftrag</li></ol><h3>Fehlerwirkungen (AGVS)</h3><table class='tab'><thead><tr><th>Abweichung</th><th>Wirkung</th></tr></thead><tbody><tr><td>Nachspur (negative Spur)</td><td>Reifenverschleiß innen, schwammiges Fahrverhalten</td></tr><tr><td>Vorspur zu groß (positive Spur)</td><td>Reifenverschleiß außen, nervöser Geradeauslauf</td></tr><tr><td>Sturz zu stark negativ</td><td>Erwärmung der Reifenschulter bei hoher Geschwindigkeit und Last, Verschleiß innen</td></tr><tr><td>Nachlauf zu positiv</td><td>hohe Lenk- und Haltekräfte</td></tr><tr><td>Nachlauf zu negativ</td><td>schlechte Rückstellung, Schiefziehen, Radflattern, Seitenwindempfindlichkeit</td></tr><tr><td>Nachlauf oder Spreizung links/rechts unterschiedlich</td><td>Neigung zum Schiefziehen</td></tr><tr><td>Hinterachs-Einzelspur ungleich</td><td>„Dackellauf“, Lenkrad steht schief</td></tr></tbody></table>",
+   "fehler": "<h3>Diagnose nach Symptom</h3><dl><dt>Reifen innen abgefahren</dt><dd>In Frage kommen Nachspur und zu stark negativer Sturz. Erst die Messwerte entscheiden: Spur und Sturz einzeln mit den Herstellerwerten vergleichen. Vor dem Einstellen Spiel, Lager und verbogene Teile ausschließen, sonst stimmt die Einstellung nur kurz.</dd><dt>Reifen außen abgefahren</dt><dd>Typisch für zu viel Vorspur. Zu geringer Sturz erhöht den Außenverschleiß laut AGVS nur zusammen mit Vorspurfehlern.</dd><dt>Lenkrad steht bei Geradeausfahrt schief</dt><dd>Hinterachs-Einzelspur prüfen. Sind die Einzelspurwerte hinten ungleich, ist die geometrische Fahrachse gegenüber der Symmetrieachse verdreht. Die Vorderräder müssen dann für Geradeausfahrt eingeschlagen werden – das Lenkrad steht schief und das Fahrzeug fährt leicht schräg („Dackellauf“). Lösung: Hinterachse in den Sollwert bringen bzw. die Ursache an der Hinterachse beheben, danach die Vorderachse auf die Fahrachse einstellen. Das Lenkrad auf der Verzahnung umzusetzen, beseitigt die Ursache nicht.</dd><dt>Fahrzeug zieht zu einer Seite</dt><dd>Erst die einfachen Ursachen ausschließen: Reifendruck, Reifen (Konizität; zum Test Räder seitenweise tauschen), schleifende Bremse. Dann Nachlauf und Spreizung links/rechts vergleichen – unterschiedliche Werte führen laut AGVS zum Schiefziehen. Weil diese Winkel oft nicht einstellbar sind, verbogene oder ausgeschlagene Teile suchen.</dd><dt>Nach einem Unfall</dt><dd>Kombinierten Winkel und Spreizung vergleichen. Ist der kombinierte Winkel verändert, die Spreizung aber in Ordnung, deutet das auf ein krummes Federbein oder einen krummen Achsschenkel. Stimmt der kombinierte Winkel noch, kann man das ausschließen – dann ist laut AGVS meist der Querlenker krumm.</dd><dt>Hohe Lenkkräfte, schlechte Rückstellung</dt><dd>Nachlauf und Spreizung prüfen: zu groß ergibt hohe Lenk- und Haltekräfte, zu klein schlechte Rückstellung. Vorher Schwergängigkeit der Lenkung selbst ausschließen.</dd></dl><p><b>Merke:</b> Die Achsvermessung ist eine Einstellarbeit, kein Reparaturersatz. Spiel, Verschleiß und verbogene Teile müssen vorher behoben sein. Einstellwerte immer nach Herstellervorgabe.</p>",
+   "faelle": [
+    {
+     "id": "fw-ge-1",
+     "titel": "Neigung der Lenkdrehachse in Längsrichtung",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Wie heißt die Neigung der Lenkdrehachse gegenüber der Senkrechten in Fahrzeuglängsrichtung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Spreizung",
+       "warum": "Spreizung ist die Neigung in Fahrzeugquerrichtung."
+      },
+      {
+       "id": "b",
+       "text": "Sturz",
+       "warum": "Sturz ist die Neigung der Radmittelebene, nicht der Lenkdrehachse."
+      },
+      {
+       "id": "c",
+       "text": "Nachlauf"
+      },
+      {
+       "id": "d",
+       "text": "Spurdifferenz",
+       "warum": "Der Spurdifferenzwinkel beschreibt den unterschiedlichen Einschlag von innerem und äußerem Rad."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut AGVS-Unterlage ist der Nachlauf „die Schrägstellung der Lenkdrehachse gegenüber einer Senkrechten in Richtung der Fahrzeuglängsachse“. Die Spreizung ist dieselbe Schrägstellung in Richtung der Querachse."
+    },
+    {
+     "id": "fw-ge-2",
+     "titel": "Einseitiges Reifenverschleißbild vorne",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Beide Vorderreifen sind innen stark abgefahren. Eingangsvermessung: Sturz links und rechts im Sollbereich, Gesamtspur vorne −0,40° (Hersteller verlangt Vorspur). Spiel und Lager in Ordnung. Was ist die Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zu viel Vorspur an der Vorderachse",
+       "warum": "Zu viel Vorspur verursacht laut AGVS Verschleiß außen; gemessen wurde zudem ein negativer Wert."
+      },
+      {
+       "id": "b",
+       "text": "Zu stark negativer Sturz an beiden Rädern",
+       "warum": "Der Sturz liegt laut Messung im Sollbereich."
+      },
+      {
+       "id": "c",
+       "text": "Zu großer Nachlauf an beiden Rädern",
+       "warum": "Zu großer Nachlauf führt zu hohen Lenk- und Haltekräften, nicht zu Innenverschleiß."
+      },
+      {
+       "id": "d",
+       "text": "Nachspur statt der verlangten Vorspur"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Ein negativer Gesamtspurwert bedeutet Nachspur. Nachspur führt laut AGVS zu Reifenverschleiß innen und schwammigem Fahrverhalten. Da der Sturz stimmt, bleibt die Spur als Ursache; sie wird auf den Herstellerwert eingestellt."
+    },
+    {
+     "id": "fw-ge-3",
+     "titel": "Schiefes Lenkrad trotz eingestellter Vorderachse",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Der Kunde beanstandet, dass das Lenkrad bei Geradeausfahrt schief steht und das Auto leicht schräg läuft. Gemessen: Einzelspur hinten links +0,25°, hinten rechts −0,05° (Soll laut Hersteller je +0,10°). Vorderachse im Soll. Was tust du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Lenkrad auf der Verzahnung der Lenkwelle gerade umsetzen, fertig",
+       "warum": "Das versteckt nur das Symptom; die Fahrachse bleibt verdreht und das Auto läuft weiter schräg."
+      },
+      {
+       "id": "b",
+       "text": "Hinterachse korrigieren, dann Vorderachse auf die Fahrachse"
+      },
+      {
+       "id": "c",
+       "text": "Nur die rechte Vorderrad-Spurstange verstellen, bis es passt",
+       "warum": "Ohne Korrektur der Hinterachse bleibt der Dackellauf; einseitiges Verstellen verschiebt nur die Lenkradstellung."
+      },
+      {
+       "id": "d",
+       "text": "Sturz an der Vorderachse auf beiden Seiten negativer stellen",
+       "warum": "Der Sturz beeinflusst nicht die Richtung der Fahrachse und damit nicht das schiefe Lenkrad."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Ungleiche Einzelspurwerte hinten verdrehen die geometrische Fahrachse gegenüber der Symmetrieachse. Damit das Auto geradeaus fährt, müssen die Vorderräder eingeschlagen werden – Lenkrad schief, „Dackellauf“. Die Einstellung erfolgt immer von der spurbestimmenden Hinterachse aus; danach wird die Vorderachse auf die Fahrachse eingestellt."
+    },
+    {
+     "id": "fw-ge-4",
+     "titel": "Seitenzug bei Geradeausfahrt",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Ein Pkw zieht auf ebener Straße deutlich nach rechts. Reifendruck korrekt, Räder wurden seitenweise getauscht – keine Änderung. Bremsen schleifen nicht. Vermessung: Spur, Sturz und Spreizung beidseitig im Soll, Nachlauf links 7,4°, rechts 5,6° (Soll 6,5° ± 0,5°). Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ungleicher Nachlauf links/rechts durch verbogene Teile"
+      },
+      {
+       "id": "b",
+       "text": "Falscher Spurdifferenzwinkel durch verbogenen Spurstangenhebel",
+       "warum": "Der Spurdifferenzwinkel wirkt bei Lenkeinschlag (Kurvenfahrt), er erklärt keinen Seitenzug auf gerader Strecke."
+      },
+      {
+       "id": "c",
+       "text": "Positiver Lenkrollhalbmesser, der beim Rollen gegenlenkt",
+       "warum": "Der Lenkrollhalbmesser wirkt vor allem bei ungleicher Bremswirkung; die Bremsen sind hier in Ordnung."
+      },
+      {
+       "id": "d",
+       "text": "Konizität eines Reifens, die das Fahrzeug zur Seite zieht",
+       "warum": "Der seitenweise Tausch der Räder brachte keine Änderung; ein Reifenfehler ist damit unwahrscheinlich."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut AGVS macht ein links und rechts unterschiedlicher Nachlauf das Fahrzeug „anfällig auf Schiefziehen“. Reifen, Druck und Bremse wurden ausgeschlossen, die übrigen Werte stimmen. Da der Nachlauf oft nicht einstellbar ist, sucht man verbogene Lenker, ausgeschlagene Lager oder einen verschobenen Achsträger."
+    },
+    {
+     "id": "fw-ge-5",
+     "titel": "Gesamtspur aus Abstandsmessung",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: An den Felgenhörnern einer Vorderachse misst du vorne 1438 mm und hinten 1441 mm Abstand. Vorzeichenregel: Vorspur positiv, Gesamtspur = hinterer minus vorderer Abstand. Wie groß ist die Gesamtspur in mm (mit Vorzeichen, ganze Zahl)?",
+     "einheit": "mm",
+     "wert": 3,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": -3,
+       "warum": "Vorzeichen vertauscht: vorne kleiner als hinten bedeutet Vorspur, also positiv."
+      },
+      {
+       "wert": 1.5,
+       "warum": "Das wäre der halbe Wert, also ein Rad allein; gefragt ist die Gesamtspur der Achse."
+      }
+     ],
+     "erklaerung": "Die Gesamtspur ergibt sich aus der Differenz zwischen vorderem und hinterem Abstand: 1441 mm − 1438 mm = +3 mm. Die Räder stehen vorne näher zusammen, also Vorspur. Ob das passt, entscheidet der Herstellerwert."
+    },
+    {
+     "id": "fw-ge-6",
+     "titel": "Abweichung der Fahrachse",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Einzelspur hinten links +0,25°, hinten rechts −0,05° (positiv = Vorspur, also Rad vorne zur Fahrzeugmitte gedreht). Um wie viel Grad weicht die geometrische Fahrachse (Winkelhalbierende der Hinterachs-Gesamtspur) von der Symmetrieachse ab? Betrag in Grad, zwei Nachkommastellen.",
+     "einheit": "°",
+     "wert": 0.15,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 0.1,
+       "warum": "Das ist der Mittelwert der Einzelspurwerte, also die halbe Gesamtspur – nicht die Richtung der Fahrachse."
+      },
+      {
+       "wert": 0.3,
+       "warum": "Die Differenz wurde nicht halbiert; die Fahrachse liegt genau in der Mitte zwischen beiden Radrichtungen."
+      }
+     ],
+     "erklaerung": "Das linke Rad zeigt mit +0,25° Vorspur um 0,25° nach rechts, das rechte Rad mit −0,05° (Nachspur) um 0,05° nach rechts. Die Winkelhalbierende liegt in der Mitte: (0,25° + 0,05°) / 2 = 0,15° nach rechts gegenüber der Symmetrieachse. Allgemein: (Einzelspur links − Einzelspur rechts) / 2 = (0,25 − (−0,05)) / 2 = 0,15°."
+    },
+    {
+     "id": "fw-ge-7",
+     "titel": "Ablauf einer Achsvermessung",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte einer Achsvermessung in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Reifen, Spiel, Lager, Federung prüfen; Fahrzeug auf waagrechten Messplatz"
+      },
+      {
+       "id": "s2",
+       "text": "Messwertaufnehmer anbringen und Felgenschlagkompensation durchführen"
+      },
+      {
+       "id": "s3",
+       "text": "Eingangsvermessung: Istzustand aufnehmen"
+      },
+      {
+       "id": "s4",
+       "text": "Hinterachse einstellen, sofern einstellbar"
+      },
+      {
+       "id": "s5",
+       "text": "Vorderachse einstellen, Lenkrad in Lenkgetriebe-Mitte waagrecht"
+      },
+      {
+       "id": "s6",
+       "text": "Ausgangsvermessung und Ausdruck zum Auftrag"
+      }
+     ],
+     "erklaerung": "Ohne Vorprüfung und Felgenschlagkompensation sind die Messwerte nicht genau. Die Eingangsvermessung dokumentiert den Istzustand. Eingestellt wird immer zuerst die spurbestimmende Hinterachse, weil die Vorderachse auf deren Fahrachse bezogen wird. Die Ausgangsvermessung kontrolliert das Ergebnis."
+    },
+    {
+     "id": "fw-ge-8",
+     "titel": "Unfallfahrzeug: welches Bauteil ist verbogen?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Nach einem Bordsteinanprall vorne links: Sturz und Spreizung links weichen vom Sollwert ab, der kombinierte Winkel (Spreizung + Sturz) links liegt aber im Soll und entspricht der rechten Seite. Welches Bauteil ist laut AGVS am wahrscheinlichsten verbogen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Federbein",
+       "warum": "Ein krummes Federbein würde den kombinierten Winkel verändern; der stimmt hier."
+      },
+      {
+       "id": "b",
+       "text": "Der Achsschenkel",
+       "warum": "Auch ein krummer Achsschenkel würde den kombinierten Winkel verändern."
+      },
+      {
+       "id": "c",
+       "text": "Der Querlenker"
+      },
+      {
+       "id": "d",
+       "text": "Die Felge",
+       "warum": "Ein Felgenschlag wird durch die Felgenschlagkompensation erfasst und betrifft nicht die Lenkdrehachse."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Der kombinierte Winkel ist die Summe aus Spreizung und Sturz und dient nur der Diagnose. AGVS: „Stimmt der Kombinierte Winkel nach einem Unfall noch, so kann man ein krummes Federbein bzw. ein krummer Achsschenkel ausschliessen. Der Querlenker ist dann meistens krumm.“ Er kippt die ganze Einheit, ohne den Winkel zwischen Rad und Lenkdrehachse zu ändern."
+    },
+    {
+     "id": "fw-ge-9",
+     "titel": "Messung nach dem Rangieren",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Lehrling fährt das Auto mit eingeschlagener Lenkung rückwärts auf die Messbühne, montiert sofort die Messköpfe und beginnt mit der Einstellung. Nach der Probefahrt passen die Werte nicht mehr. Was hat er versäumt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Vorderachse vor der Hinterachse einzustellen",
+       "warum": "Richtig ist umgekehrt: Eingestellt wird von der spurbestimmenden Hinterachse aus."
+      },
+      {
+       "id": "b",
+       "text": "Das verschränkte Fahrwerk vor dem Messen zu entspannen"
+      },
+      {
+       "id": "c",
+       "text": "Den Reifendruck nach der Vermessung wieder abzusenken",
+       "warum": "Der Reifendruck wird vor der Messung auf Sollwert gebracht und danach nicht verändert."
+      },
+      {
+       "id": "d",
+       "text": "Die Bremse während der gesamten Messung zu lösen",
+       "warum": "Laut AGVS wird die Bremse mit dem Bremspedalspanner blockiert, nicht gelöst."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Beim Rangieren verschränkt sich das Fahrwerk, besonders bei vielen Gummi-Metall-Lagern. Krafthand: Wird ein verschränktes Fahrwerk vermessen und eingestellt, ist es im Zweifel nach der Vermessung auf der Straße wieder verstellt. Abhilfe: Fahrzeug gerade vor die Bühne fahren, einige Male kurz vor- und zurückfahren und abbremsen, außerdem das Fahrzeug auf der Bühne durchfedern."
+    },
+    {
+     "id": "fw-ge-10",
+     "titel": "Wirkung des positiven Nachlaufs",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Welche Wirkung hat ein positiver Nachlauf an der Vorderachse?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Er verringert den Reifenverschleiß an der Außenschulter",
+       "warum": "Der Außenverschleiß hängt vor allem mit zu viel Vorspur zusammen."
+      },
+      {
+       "id": "b",
+       "text": "Er stabilisiert den Geradeauslauf und stellt die Lenkung zurück"
+      },
+      {
+       "id": "c",
+       "text": "Er sorgt dafür, dass das innere Rad stärker einschlägt",
+       "warum": "Das ist der Spurdifferenzwinkel des Lenktrapezes."
+      },
+      {
+       "id": "d",
+       "text": "Er hebt das Radlagerspiel auf und verbessert die Seitenführung",
+       "warum": "Das nennt AGVS als Aufgaben des Sturzes."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Bei positivem Nachlauf läuft der Radaufstandspunkt dem Durchstoßpunkt der Lenkdrehachse nach – die Räder werden gezogen. Das wirkt spurstabilisierend und stellt die Lenkung nach Kurven zurück. Zu viel Nachlauf erhöht Lenk- und Haltekräfte."
+    }
+   ]
+  },
+  {
+   "id": "fw-57a",
+   "titel": "Wiederkehrende Begutachtung nach § 57a KFG („Pickerl“)",
+   "gebiet": "Fahrwerk",
+   "quellen": [
+    "kfg57a",
+    "kfg57a2027",
+    "kfg132",
+    "kfg135",
+    "kfg57",
+    "pbstv"
+   ],
+   "funktion": "<p>Die wiederkehrende Begutachtung prüft, ob ein Fahrzeug den Erfordernissen der <b>Verkehrs- und Betriebssicherheit</b> entspricht und ob es nicht übermäßig Lärm, Rauch, üblen Geruch oder schädliche Luftverunreinigungen verursachen kann (§ 57a Abs. 1 KFG). Verpflichtet ist der <b>Zulassungsbesitzer</b>: Er muss das Fahrzeug gereinigt vorführen und den Zulassungsschein vorlegen (Abs. 1a). Fahrzeuge über 3 500 kg höchstes zulässiges Gesamtgewicht und historische Fahrzeuge werden zusätzlich darauf begutachtet, ob sie den Vorschriften entsprechen.</p><h3>Fristen – Achtung, Rechtsänderung am 19. Mai 2027</h3><p>Stichtag ist der Jahrestag der ersten Zulassung (auch im Ausland) oder ein von der Behörde festgelegter Tag (Abs. 3).</p><table class='tab'><thead><tr><th>Fahrzeug</th><th>bis 18.05.2027</th><th>ab 19.05.2027 (BGBl. I Nr. 79/2026)</th></tr></thead><tbody><tr><td>Pkw M1 (ohne Taxi, Rettung, Krankentransport), Klasse L und die übrigen Fahrzeuge nach § 57a Abs. 3 Z 3 (z. B. Anhänger bis 3 500 kg über 25 km/h, Zugmaschinen und Motorkarren über 25 bis 40 km/h)</td><td>3 – 2 – 1: drei Jahre nach Erstzulassung, zwei Jahre nach der ersten Begutachtung, danach jährlich</td><td>4 – 2 – 2 – 2 – 1: vier Jahre nach Erstzulassung, je zwei Jahre nach der ersten, zweiten und dritten Begutachtung, danach jährlich</td></tr><tr><td>übrige Kraftfahrzeuge (z. B. N1, Taxis)</td><td>jährlich</td><td>jährlich (unverändert)</td></tr></tbody></table><h3>Begutachtungszeitraum („Toleranz“)</h3><p>Die Begutachtung darf auch etwas früher oder später erfolgen, <b>ohne</b> dass sich der nächste Termin verschiebt:</p><ul><li><b>Bis 18.05.2027:</b> Fahrzeuge nach Z 3 bis Z 5 (u. a. Pkw, Klasse L, leichte Anhänger, historische Fahrzeuge) vom Beginn des Kalendermonats vor dem Termin bis zum Ablauf des vierten darauffolgenden Monats; jährlich zu begutachtende Kraftfahrzeuge und Anhänger drei Monate vor dem Begutachtungsmonat.</li><li><b>Ab 19.05.2027:</b> für alle Fahrzeuge einheitlich vier Monate vor dem Begutachtungsmonat – ein Zeitraum danach ist nicht mehr vorgesehen.</li></ul><h3>Übergang (§ 132 Abs. 37 KFG)</h3><p>Die neuen Fristen gelten auch für Fahrzeuge, die vor dem 19.05.2027 zugelassen wurden. Wer nach neuem Recht eine längere Frist hat, kann eine <b>Austauschplakette</b> ohne Begutachtung verlangen (Kostenersatz höchstens 10 € zusätzlich zum Plakettenpreis). Nicht möglich ist sie, wenn das letzte gespeicherte Gutachten einen schweren Mangel oder Gefahr im Verzug ausweist. Noch nie begutachtete Fahrzeuge: erste Begutachtung vier Jahre nach Erstzulassung. Bereits begutachtete: zwei Jahre nach der letzten Begutachtung, spätestens ab dem zehnten Jahr nach Erstzulassung jährlich. Bis zur Anbringung der Austauschplakette gilt die alte Lochung. Für Stichtage Februar bis Juli gelten 2027 die alten Zeiträume weiter; bei Stichtagen August bis Oktober verlängert sich die Frist 2027 bis inklusive November 2027.</p>",
+   "aufbau": "<h3>Wer darf begutachten?</h3><p>Der <b>Landeshauptmann</b> ermächtigt auf Antrag Ziviltechniker, Ingenieurbüros, Vereine oder Kfz-Reparaturbetriebe, die über geeignetes Personal und die nötigen Einrichtungen verfügen; die Ermächtigung darf nur vertrauenswürdigen Personen verliehen werden (§ 57a Abs. 2). Der Landeshauptmann prüft regelmäßig und achtet besonders bei Reparaturbetrieben auf die <b>Objektivität</b> (Abs. 2a).</p><h3>Geeignete Person (§ 3 PBStV)</h3><p>Bei jeder Begutachtung muss eine geeignete Person anwesend sein. Die Meisterprüfung im Kraftfahrzeugtechnikerhandwerk ist eine der möglichen Voraussetzungen. Dazu kommen Nachweise über</p><ul><li>eine theoretische und praktische Grundausbildung von mindestens 24 Stunden,</li><li>eine Schulung von mindestens 12 Stunden (Mängelkatalog bis 3 500 kg, Begutachtungsformblatt und Programme, Recht, Übungen),</li><li>über 3 500 kg und über 50 km/h zusätzlich Erweiterungsschulung und Spezialkurs Bremsanlagen,</li><li>Weiterbildung mindestens alle drei Jahre (Kurs von 8 Stunden).</li></ul><h3>Einrichtungen</h3><p>Jede Begutachtungsstelle braucht mindestens die in Anlage 2a PBStV für die jeweiligen Fahrzeugkategorien vorgesehenen Einrichtungen und muss sie verwenden (§ 4 PBStV). Die Liste umfasst zum Beispiel Rollenbremsprüfstand, Spieldetektor (Prüfung der Rad-Achs-Aufhängung ohne Entlastung der Achse), Gerät zur Prüfung der Bremsflüssigkeit und Plakettenstanzgerät.</p><h3>Gutachten und Plakette</h3><ul><li><b>Gutachten:</b> wird über den Zustand <b>vor</b> Behebung festgestellter Mängel auf dem Begutachtungsformblatt ausgestellt und ist eine <b>öffentliche Urkunde</b> (§ 57a Abs. 4).</li><li><b>Speicherung:</b> Die Plakette darf erst nach vollständiger Speicherung des Gutachtens in der zentralen Begutachtungsplakettendatenbank ausgegeben oder angebracht werden (§ 5 PBStV).</li><li><b>Plakette:</b> ebenfalls öffentliche Urkunde (§ 57a Abs. 5). Lochung von Jahr und Monat der nächsten Begutachtung; bei Pkw im rechten Seitenbereich der Windschutzscheibe, unterster Punkt mindestens 40 cm, oberster höchstens 190 cm über der Fahrbahn (§ 9 PBStV).</li><li><b>Prüfumfang:</b> Positionen nach Anlage 6 PBStV, mit aktuellen Methoden und Geräten und ohne Demontage von Fahrzeugteilen (§ 10 Abs. 3 PBStV).</li></ul>",
+   "fehler": "<h3>Mängelgruppen (§ 10 Abs. 2 PBStV)</h3><table class='tab'><thead><tr><th>Gruppe</th><th>Bedeutung</th><th>Plakette?</th></tr></thead><tbody><tr><td>ohne Mängel</td><td>entspricht den Vorschriften</td><td>ja</td></tr><tr><td>LM – leichter Mangel</td><td>kein nennenswerter Einfluss auf die Sicherheit; Hinweis, dass behoben werden sollte</td><td>ja</td></tr><tr><td>SM – schwerer Mangel</td><td>beeinträchtigt die Verkehrs- und Betriebssicherheit; Behebung in der nächsten Werkstätte</td><td>nein</td></tr><tr><td>GV – Gefahr im Verzug</td><td>direkte und unmittelbare Gefährdung; umgehend beheben</td><td>nein</td></tr><tr><td>VM – Vorschriftsmangel</td><td>nicht vorschriftsmäßig bzw. nicht genehmigter Zustand; nur bei Prüfungen nach § 56 KFG oder über 3 500 kg</td><td>nein</td></tr></tbody></table><p>Bei mehreren Mängeln richtet sich die Einstufung nach dem <b>schwersten</b> Mangel; mehrere Mängel derselben Gruppe können bei verstärkter Wirkung eine Gruppe höher eingestuft werden (§ 10 Abs. 3).</p><h3>Was folgt aus SM und GV?</h3><ul><li><b>SM:</b> keine Plakette. Das Fahrzeug darf noch längstens zwei Monate nach der Begutachtung verwendet werden, jedoch nicht über die Frist der bisherigen Plakette hinaus; das Datum steht auf dem Gutachtensausdruck (§ 57a Abs. 5a).</li><li><b>GV:</b> keine Plakette. Der Lenker ist darauf hinzuweisen, dass eine weitere Verwendung eine direkte und unmittelbare Gefährdung darstellt. Zulassungsschein und Kennzeichentafeln werden bei Prüfungen an Ort und Stelle (§ 58, § 58a KFG) abgenommen bzw. von der Behörde nach § 57 Abs. 8 – nicht von der Begutachtungsstelle bei der § 57a-Begutachtung.</li><li><b>Nachprüfung:</b> Wird das Fahrzeug innerhalb von vier Wochen in derselben Stelle wieder vorgeführt ist es seither nicht mehr als 1 000 km gefahren und zeigt es keine offensichtlichen neuen Mängel, werden nur die bemängelten Positionen erneut geprüft; für das positive Gutachten zählt das Datum der Nachprüfung (§ 10 Abs. 3a PBStV).</li></ul><h3>Typische Fehler in der Praxis</h3><ul><li>Mängel vor dem Gutachten „schnell“ beheben – das Gutachten beschreibt den Zustand <b>vor</b> der Behebung.</li><li>Plakette anbringen, bevor das Gutachten vollständig in der Datenbank gespeichert ist.</li><li>Fristen nach altem Recht rechnen, obwohl der Termin nach dem 18.05.2027 liegt – oder umgekehrt.</li><li>Den Begutachtungszeitraum als Verlängerung der Frist missverstehen: Er ändert den nächsten Termin nicht.</li></ul>",
+   "faelle": [
+    {
+     "id": "fw-57-1",
+     "titel": "Dritte Begutachtung nach bisherigem Recht",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Pkw (M1, kein Taxi) wurde im Juni 2019 erstmals zugelassen. In welchem Jahr war nach der bis 18.05.2027 geltenden Regel die dritte wiederkehrende Begutachtung fällig (pünktliche Begutachtungen vorausgesetzt)? Angabe als Jahreszahl.",
+     "einheit": "Jahr",
+     "wert": 2025,
+     "toleranz": 0.0001,
+     "fehlbilder": [
+      {
+       "wert": 2026,
+       "warum": "Nach der zweiten Begutachtung gilt nicht mehr zwei Jahre, sondern jährlich."
+      },
+      {
+       "wert": 2024,
+       "warum": "2024 war die zweite Begutachtung, nicht die dritte."
+      }
+     ],
+     "erklaerung": "Regel 3 – 2 – 1 nach § 57a Abs. 3 Z 3 in der bis 18.05.2027 geltenden Fassung. Erste Begutachtung drei Jahre nach Erstzulassung (2019 + 3 = 2022), zweite zwei Jahre danach (2022 + 2 = 2024), dritte ein Jahr danach (2024 + 1 = 2025)."
+    },
+    {
+     "id": "fw-57-2",
+     "titel": "Fünfte Begutachtung nach neuem Recht",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Pkw (M1) wird im September 2028 erstmals zugelassen. In welchem Jahr ist nach der ab 19.05.2027 geltenden Regel die fünfte wiederkehrende Begutachtung fällig (pünktliche Begutachtungen vorausgesetzt)? Angabe als Jahreszahl.",
+     "einheit": "Jahr",
+     "wert": 2039,
+     "toleranz": 0.0001,
+     "fehlbilder": [
+      {
+       "wert": 2040,
+       "warum": "Nach der vierten Begutachtung gilt jährlich, nicht mehr zwei Jahre."
+      },
+      {
+       "wert": 2036,
+       "warum": "2036 ist erst die dritte Begutachtung."
+      }
+     ],
+     "erklaerung": "Regel 4 – 2 – 2 – 2 – 1 nach § 57a Abs. 3 Z 3 idF BGBl. I Nr. 79/2026. Erste 2028 + 4 = 2032, zweite 2032 + 2 = 2034, dritte 2034 + 2 = 2036, vierte 2036 + 2 = 2038, fünfte 2038 + 1 = 2039."
+    },
+    {
+     "id": "fw-57-3",
+     "titel": "Mängelgruppe und Plakette",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Bei welcher Mängelgruppe darf nach § 10 PBStV trotz festgestelltem Mangel eine Begutachtungsplakette ausgefolgt werden?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Schwerer Mangel (SM)",
+       "warum": "Bei SM fehlt laut § 10 Abs. 2 Z 3 PBStV die Voraussetzung für eine Plakette."
+      },
+      {
+       "id": "b",
+       "text": "Leichter Mangel (LM)"
+      },
+      {
+       "id": "c",
+       "text": "Vorschriftsmangel (VM)",
+       "warum": "Auch bei VM fehlt die Voraussetzung für die Plakette."
+      },
+      {
+       "id": "d",
+       "text": "Gefahr im Verzug (GV)",
+       "warum": "Bei GV ist das Fahrzeug nicht verkehrs- und betriebssicher; keine Plakette."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Fahrzeuge mit leichten Mängeln „weisen dann die Voraussetzung zur Erlangung einer Begutachtungsplakette“ auf (§ 10 Abs. 2 Z 2 PBStV). Der Lenker oder Zulassungsbesitzer ist darauf hinzuweisen, dass diese Mängel behoben werden sollten."
+    },
+    {
+     "id": "fw-57-4",
+     "titel": "Begutachtungszeitraum bei Pkw",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispiel: Die Plakette eines Pkw (M1) ist auf Oktober 2026 gelocht. In welchem Zeitraum darf die Begutachtung nach der derzeit (bis 18.05.2027) geltenden Fassung erfolgen, ohne den nächsten Termin zu verschieben?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "1. September 2026 bis 28. Februar 2027"
+      },
+      {
+       "id": "b",
+       "text": "1. Juli 2026 bis 31. Oktober 2026",
+       "warum": "Drei Monate davor gilt nur für jährlich zu begutachtende Fahrzeuge nach Z 1 und Z 2, nicht für Pkw."
+      },
+      {
+       "id": "c",
+       "text": "1. Oktober 2026 bis 31. Jänner 2027",
+       "warum": "Der Zeitraum beginnt schon mit dem Vormonat und reicht bis zum Ablauf des vierten Folgemonats."
+      },
+      {
+       "id": "d",
+       "text": "1. Juni 2026 bis 31. Oktober 2026",
+       "warum": "Vier Monate davor ist die Regel ab 19.05.2027, nicht die derzeitige."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Für Pkw (Z 3) gilt bis 18.05.2027 der Zeitraum vom Beginn des Kalendermonats vor dem Termin bis zum Ablauf des vierten darauffolgenden Kalendermonats: ab 1. September 2026; vier Folgemonate nach Oktober sind November, Dezember, Jänner, Februar – also bis 28. Februar 2027. Der nächste Termin bleibt unverändert."
+    },
+    {
+     "id": "fw-57-5",
+     "titel": "Frist für einen Kastenwagen",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde mit einem Kastenwagen der Klasse N1 (Erstzulassung vor zwei Jahren) fragt, ob für ihn auch die Pkw-Fristen gelten. Was stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ja, N1 wird wie Pkw nach dem Muster 3 – 2 – 1 begutachtet",
+       "warum": "Z 3 nennt N1 nicht: Von den Kraftwagen erfasst Z 3 nur M1 (ohne Taxis, Rettungs- und Krankentransportfahrzeuge), daneben die Klasse L, leichte Anhänger sowie langsamere Zugmaschinen und Arbeitsmaschinen."
+      },
+      {
+       "id": "b",
+       "text": "Nein, N1 muss alle zwei Jahre zur Begutachtung",
+       "warum": "Alle zwei Jahre gilt für historische Fahrzeuge (Z 4), nicht für N1."
+      },
+      {
+       "id": "c",
+       "text": "Nein, als Kraftfahrzeug außerhalb von Z 3 gilt jährlich"
+      },
+      {
+       "id": "d",
+       "text": "Nein, N1 ist bis 3 500 kg von der Begutachtung befreit",
+       "warum": "Eine solche Ausnahme gibt es nicht; ausgenommen sind die in § 57a Abs. 1 genannten langsamen Fahrzeuge (und nach Abs. 1b selbst begutachtete Fahrzeuge von Gebietskörperschaften) – für N1 bis 3 500 kg gibt es keine Befreiung."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "§ 57a Abs. 3 Z 1: „bei Kraftfahrzeugen, ausgenommen solche nach Z 3 und historische Kraftfahrzeuge gemäß Z 4, jährlich“. Klasse N1 fällt nicht unter Z 3. Diese Regel bleibt auch ab 19.05.2027 unverändert."
+    },
+    {
+     "id": "fw-57-6",
+     "titel": "Weiterfahren nach negativem Gutachten",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei der Begutachtung wird ein schwerer Mangel festgestellt (Bremskraftunterschied an der Vorderachse). Der Kunde fragt, wie lange er das Auto noch benutzen darf. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unbegrenzt, bis die Reparatur gemacht ist, weil die alte Plakette bleibt",
+       "warum": "§ 57a Abs. 5a begrenzt die Weiterverwendung ausdrücklich."
+      },
+      {
+       "id": "b",
+       "text": "Höchstens vier Wochen, denn so lange gilt die Nachprüfung",
+       "warum": "Die vier Wochen betreffen die vereinfachte Nachprüfung (§ 10 Abs. 3a PBStV), nicht die Benutzungsdauer."
+      },
+      {
+       "id": "c",
+       "text": "Höchstens zwei Monate, aber nicht über die Frist der alten Plakette hinaus"
+      },
+      {
+       "id": "d",
+       "text": "Gar nicht, die Begutachtungsstelle nimmt sofort die Kennzeichen ab",
+       "warum": "Das ist bei SM nicht vorgesehen; Kennzeichenabnahme betrifft GV bei Prüfungen an Ort und Stelle bzw. die Behörde."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "§ 57a Abs. 5a: „Ein solches Fahrzeug darf noch längstens zwei Monate nach dieser Begutachtung jedoch nicht über die auf der bisherigen Plakette angegebenen Frist hinausgehend, verwendet werden.“ Das Datum der Zweimonatsfrist steht auf dem Gutachtensausdruck. Der Mangel ist in der nächsten Werkstätte zu beheben."
+    },
+    {
+     "id": "fw-57-7",
+     "titel": "Unmittelbare Gefährdung bei der Begutachtung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei der § 57a-Begutachtung in deiner Werkstatt stellst du einen Mangel mit Gefahr im Verzug fest (Bremsleitung durchgerostet, Flüssigkeit tritt aus). Der Kunde will sofort wegfahren. Was ist deine Pflicht nach PBStV?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zulassungsschein und Kennzeichentafeln selbst abnehmen",
+       "warum": "Die Abnahme ist bei Prüfungen an Ort und Stelle nach § 58/58a bzw. durch die Behörde nach § 57 Abs. 8 vorgesehen, nicht bei der § 57a-Begutachtung."
+      },
+      {
+       "id": "b",
+       "text": "Plakette mit Vermerk ausgeben, weil der Kunde reparieren will",
+       "warum": "Bei GV gibt es keine Plakette."
+      },
+      {
+       "id": "c",
+       "text": "Den Lenker auf die unmittelbare Gefährdung hinweisen, keine Plakette"
+      },
+      {
+       "id": "d",
+       "text": "Den Mangel beheben und dann ein Gutachten ohne Mängel ausstellen",
+       "warum": "Das Gutachten beschreibt den Zustand vor Behebung der Mängel (§ 57a Abs. 4)."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "§ 10 Abs. 2 Z 4 PBStV: Der Lenker ist darauf hinzuweisen, dass das Fahrzeug nicht verkehrs- und betriebssicher ist und eine weitere Verwendung eine direkte und unmittelbare Gefährdung darstellt; solche Mängel sind umgehend zu beheben. Eine Plakette gibt es nicht. Das Gutachten wird über den Zustand vor der Reparatur ausgestellt."
+    },
+    {
+     "id": "fw-57-8",
+     "titel": "Ablauf bei Mängeln und Reparatur",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein Fahrzeug hat bei der Begutachtung einen schweren Mangel; der Kunde lässt gleich bei dir reparieren. Bringe die Schritte in die rechtlich richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Begutachtung nach Anlage 6 PBStV durchführen"
+      },
+      {
+       "id": "s2",
+       "text": "Gutachten über den Zustand vor Behebung ausstellen (SM, keine Plakette)"
+      },
+      {
+       "id": "s3",
+       "text": "Mangel in der Werkstatt beheben"
+      },
+      {
+       "id": "s4",
+       "text": "Nachprüfung bzw. neue Begutachtung, positives Gutachten"
+      },
+      {
+       "id": "s5",
+       "text": "Gutachten vollständig in der Begutachtungsplakettendatenbank speichern"
+      },
+      {
+       "id": "s6",
+       "text": "Gelochte Plakette anbringen bzw. ausfolgen"
+      }
+     ],
+     "erklaerung": "Das Gutachten muss den Zustand vor Behebung festgestellter Mängel beschreiben (§ 57a Abs. 4). Erst nach der Reparatur kann ein positives Gutachten entstehen. Die Plakette darf erst nach vollständiger Speicherung des Gutachtens in der zentralen Datenbank angebracht werden (§ 5 Abs. 1 PBStV)."
+    },
+    {
+     "id": "fw-57-9",
+     "titel": "Voraussetzungen zum Begutachten",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Du hast die Kfz-Techniker-Meisterprüfung bestanden und willst in deinem ermächtigten Betrieb Pkw nach § 57a begutachten. Was brauchst du laut § 3 PBStV zusätzlich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts, die Meisterprüfung allein genügt",
+       "warum": "§ 3 Abs. 2 verlangt zusätzlich den Nachweis der Schulungen nach Abs. 3."
+      },
+      {
+       "id": "b",
+       "text": "Grundausbildung 24 h, Schulung 12 h, alle drei Jahre Weiterbildung"
+      },
+      {
+       "id": "c",
+       "text": "Eine eigene Ermächtigung durch das Ministerium für deine Person",
+       "warum": "Ermächtigt wird der Betrieb durch den Landeshauptmann; die Person muss die Eignung nachweisen."
+      },
+      {
+       "id": "d",
+       "text": "Nur den Spezialkurs Bremsanlagen von zwölf Stunden",
+       "warum": "Der Spezialkurs ist nur für Fahrzeuge über 3 500 kg und über 50 km/h zusätzlich nötig."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Meisterprüfung im Kraftfahrzeugtechnikerhandwerk ist eine der Voraussetzungen nach § 3 Abs. 2 Z 4 PBStV. Zusätzlich sind nachzuweisen: Grundausbildung mindestens 24 Stunden und Schulung mindestens 12 Stunden (Abs. 3), danach Weiterbildung mindestens alle drei Jahre im Ausmaß von 8 Stunden (Abs. 4)."
+    },
+    {
+     "id": "fw-57-10",
+     "titel": "Austauschplakette nach der Reform",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispiel: Ein Pkw (M1) mit Erstzulassung August 2024 war noch nie bei der Begutachtung; die Plakette ist auf August 2027 gelocht. Im Juni 2027 fragt der Kunde, was die neue Regel für ihn bedeutet. Was stimmt nach § 132 Abs. 37 KFG?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Austauschplakette ohne Begutachtung möglich, erste Begutachtung 2028"
+      },
+      {
+       "id": "b",
+       "text": "Er muss trotzdem im August 2027 begutachten, die alte Lochung gilt fix",
+       "warum": "Er kann eine Austauschplakette verlangen; die alte Lochung gilt nur bis zu deren Anbringung."
+      },
+      {
+       "id": "c",
+       "text": "Austauschplakette nur mit vollständiger Begutachtung, erste 2029",
+       "warum": "Die Austauschplakette gibt es ohne Begutachtung; die erste Begutachtung ist vier Jahre nach Erstzulassung, also 2028."
+      },
+      {
+       "id": "d",
+       "text": "Die neuen Fristen gelten nur für ab 19.05.2027 zugelassene Fahrzeuge",
+       "warum": "§ 132 Abs. 37 Z 1: Die neuen Fristen gelten auch für bereits vor dem 19. Mai 2027 zugelassene Fahrzeuge."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Für noch nie begutachtete Fahrzeuge erfolgt die erste Begutachtung vier Jahre nach der Erstzulassung: 2024 + 4 = 2028 (August). Die Austauschplakette kann ohne Begutachtung verlangt werden; die Stelle darf zusätzlich zum Plakettenpreis höchstens 10 € Kostenersatz verlangen. Bis zur Anbringung gilt die alte Lochung."
+    }
+   ]
+  },
+  {
+   "id": "fw-federung",
+   "titel": "Federung und Dämpfung: Prüfung, Fehler, Tieferlegung",
+   "gebiet": "Fahrwerk",
+   "quellen": [
+    "openstax-hooke",
+    "openstax-daempf",
+    "ep0921386",
+    "pbstv",
+    "kfg33"
+   ],
+   "funktion": "<p>Federn und Stoßdämpfer haben zwei unterschiedliche Aufgaben, die man in der Diagnose sauber trennen muss:</p><dl><dt>Feder: trägt und speichert</dt><dd>Die Feder trägt das Fahrzeuggewicht und nimmt Stöße auf. Für eine Schraubenfeder gilt das Hookesche Gesetz: Die Kraft ist proportional zum Federweg, F = k · x. <b>k</b> ist die Federrate (Federsteifigkeit), zum Beispiel in N/mm. Eine zusammengedrückte Feder speichert Energie: E = ½ · k · x². Deshalb ist eine vorgespannte Feder beim Zerlegen eines Federbeins gefährlich.</dd><dt>Dämpfer: baut Schwingungen ab</dt><dd>Ohne Dämpfung würde die Karosserie nach jeder Bodenwelle lange nachschwingen. Der Stoßdämpfer erzeugt eine Kraft, die der Bewegung entgegenwirkt, und entzieht dem System mechanische Energie – meist als Wärme (OpenStax). Ein herkömmlicher Dämpfer (ohne Niveauregulierung) trägt <b>kein</b> Fahrzeuggewicht: Ist er defekt, ändert sich die Fahrzeughöhe im Stand nicht wesentlich – bei einer gebrochenen oder ermüdeten Feder schon.</dd></dl><h3>Warum ist das sicherheitsrelevant?</h3><p>Für Haftung und Bremsen zählt die Kraft, mit der das Rad auf die Straße drückt (Radlast). Ein schlecht gedämpftes Rad springt auf unebener Fahrbahn; die Radlast schwankt stark und sinkt zeitweise weit unter die statische Radlast. Genau das bewerten Schwingplatten-Prüfstände nach dem EUSAMA-Verfahren: Sie messen zuerst die statische Radlast, regen das Rad dann zu Schwingungen an und werten das Minimum der dynamischen Radlast als Maß für die Bodenhaftung aus.</p><p>OpenStax beschreibt das Ziel beim Fahrzeug so: Die Federung soll möglichst schnell wieder zur Ruhelage zurückkehren. Bei <b>kritischer Dämpfung</b> geschieht das am schnellsten, ohne mehrfaches Überschwingen; bei zu schwacher Dämpfung schwingt das System lange nach, bei zu starker kriecht es langsam zurück.</p><p>Rechtlich bewertet die PBStV-Anlage 6 (Position 5.3) Federn, Stoßdämpfer, Bodenfreiheit und Restfederweg. Änderungen am Fahrwerk wie eine Tieferlegung berühren außerdem § 33 KFG.</p>",
+   "aufbau": "<h3>Bauteile der Aufhängung (Begriffe nach Anlage 6)</h3><ul><li>Federn und Stabilisatoren (5.3.1)</li><li>Stoßdämpfer mit Kolbenstangenschutz (5.3.2)</li><li>Drehstäbe, Führungslenker, Dreiecklenker und Aufhängungsarme (5.3.3)</li><li>Aufhängungsgelenke, Achsschenkelbolzen, Traggelenke</li><li>Aufschlaggummi (Anschlagpuffer)</li></ul><h3>Prüfmethoden</h3><dl><dt>Sichtprüfung</dt><dd>Federbruch, Korrosion, Befestigung, Ölspuren am Dämpfer, Kolbenstangenschutz, Aufschlaggummi, Fahrzeughöhe links/rechts vergleichen.</dd><dt>Schwingplatten-Prüfstand (EUSAMA)</dt><dd>Das Rad steht auf einer Platte, die vertikal schwingt; Sensoren messen die dynamische Radlast. Laut Patentschrift EP 0921386 hängt das Ergebnis aber nicht nur vom Dämpfer ab, sondern auch vom Verhältnis gefederte zu ungefederter Masse, Reifentyp, <b>Reifendruck</b>, Bauart der Aufhängung, Beladung sowie Umgebungs- und Dämpfertemperatur; besonders leichte Fahrzeuge liefern schlechte Werte. Deshalb vor der Messung Reifendruck nach Herstellervorgabe einstellen und vor allem den Vergleich links/rechts an einer Achse bewerten.</dd><dt>Probefahrt</dt><dd>Nachschwingen nach Bodenwellen, Poltern, Ziehen beim Bremsen auf unebener Straße.</dd></dl><h3>Grenzwerte und Einstufung (PBStV Anlage 6, Position 5.3)</h3><table class='tab'><thead><tr><th>Befund</th><th>Mangel</th></tr></thead><tbody><tr><td>Federbauteil beschädigt oder gebrochen, Feder fehlt</td><td>SM, GV</td></tr><tr><td>Aufschlaggummi wirkungslos oder fehlt</td><td>SM</td></tr><tr><td>Bodenfreiheit unter 9 cm ohne entsprechende Genehmigung</td><td>SM</td></tr><tr><td>Bodenfreiheit unter 7 cm ohne Genehmigung und Schleifspuren erkennbar</td><td>GV</td></tr><tr><td>Restfederweg unter 25 mm (für Prüfungen nach § 56 und § 58 KFG relevant)</td><td>SM, GV</td></tr><tr><td>Stoßdämpfer beschädigt, wesentliche Leckage oder Funktionsstörung</td><td>SM, GV</td></tr><tr><td>Stoßdämpfer fehlt</td><td>GV</td></tr><tr><td>Erheblicher Unterschied der Dämpfung zwischen links und rechts</td><td>SM</td></tr><tr><td>Kolbenstangenschutz gebrochen oder defekt</td><td>LM</td></tr><tr><td>Spurverbreiterung mit Distanzscheiben oder -bolzen (Position 5.2.2), ausgenommen genehmigt</td><td>SM, GV</td></tr></tbody></table>",
+   "fehler": "<h3>Diagnose nach Symptom</h3><dl><dt>Fahrzeug steht an einer Ecke tiefer</dt><dd>Feder auf Bruch prüfen, Federteller und Aufnahme kontrollieren. Bei herkömmlichen Dämpfern erklärt ein undichter Dämpfer allein keine geringere Standhöhe, weil er das Gewicht nicht trägt.</dd><dt>Nachschwingen, Poltern, Ölspuren am Dämpfer</dt><dd>Dämpfer auf Leckage und Funktion prüfen, Prüfstandswerte links/rechts vergleichen. Ein erheblicher Unterschied zwischen links und rechts ist SM. Tausch nach Herstellervorgabe.</dd><dt>Schlechte Prüfstandswerte an einem Rad</dt><dd>Vor einem Teiletausch Reifendruck und Beladung prüfen und neu messen – beide beeinflussen das EUSAMA-Ergebnis.</dd><dt>Aufsetzen, Schleifspuren am Unterboden</dt><dd>Bodenfreiheit messen; Tieferlegung ohne Genehmigung ist bei unter 9 cm SM, bei unter 7 cm mit Schleifspuren GV.</dd></dl><h3>Arbeitssicherheit am Federbein</h3><p>Die gespeicherte Energie einer vorgespannten Feder ist erheblich. <b>Rechenbeispiel:</b> Eine Feder mit 28 N/mm, die um 100 mm zusammengedrückt ist, speichert E = ½ · 28 000 N/m · (0,1 m)² = 140 J. Darum nur mit geeignetem, unbeschädigtem Federspanner arbeiten, die Kolbenstangenmutter erst lösen, wenn der Federteller entlastet ist, und Anzugsmomente nach Herstellervorgabe einhalten.</p><h3>Tieferlegung und Umbauten (§ 33 KFG)</h3><p>Änderungen an einem genehmigten Fahrzeug, die die Verkehrs- und Betriebssicherheit beeinflussen können, muss der <b>Zulassungsbesitzer</b> unverzüglich dem Landeshauptmann anzeigen (§ 33 Abs. 1). Per Verordnung kann festgelegt werden, dass bestimmte Teile nicht angezeigt werden müssen, etwa wenn sie typengenehmigt sind und keine wesentlichen Merkmale der Type betreffen. Betrifft die Änderung wesentliche technische Merkmale der Type, braucht das Fahrzeug eine Einzelgenehmigung (Abs. 2). Änderungen, die die Wirkung von Teilen im Sinne der Verkehrs- oder Betriebssicherheit herabsetzen können, sind unzulässig (Abs. 6). Bei der Begutachtung achtet man daher auf Genehmigungsnachweise für Federn, Fahrwerke, Distanzscheiben und Räder.</p>",
+   "faelle": [
+    {
+     "id": "fw-fd-1",
+     "titel": "Aufgabe des Stoßdämpfers",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Welche Aufgabe hat der Stoßdämpfer in einer herkömmlichen Radaufhängung mit Schraubenfedern (ohne Niveauregulierung)?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Er trägt einen Teil des Fahrzeuggewichts mit",
+       "warum": "Das Gewicht trägt die Feder; der Dämpfer trägt keine statische Last."
+      },
+      {
+       "id": "b",
+       "text": "Er entzieht der Schwingung Energie"
+      },
+      {
+       "id": "c",
+       "text": "Er bestimmt die Standhöhe der Karosserie",
+       "warum": "Die Standhöhe ergibt sich aus Feder und Last, nicht aus dem Dämpfer."
+      },
+      {
+       "id": "d",
+       "text": "Er speichert Energie für das Ausfedern",
+       "warum": "Energie speichert die Feder; der Dämpfer wandelt sie in Wärme um."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Der Dämpfer erzeugt eine der Bewegung entgegengesetzte Kraft und entzieht dem schwingenden System mechanische Energie, meist als Wärme. So kommen Karosserie und Rad nach einer Bodenwelle schnell zur Ruhe. Die Feder trägt und speichert."
+    },
+    {
+     "id": "fw-fd-2",
+     "titel": "Einfederung unter Zuladung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Eine Schraubenfeder hat die Federrate 28 N/mm. Durch Zuladung steigt die Kraft auf diese Feder um 1260 N. Um wie viele mm federt sie zusätzlich ein? Ganze Zahl.",
+     "einheit": "mm",
+     "wert": 45,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 35280,
+       "warum": "Kraft und Federrate wurden multipliziert statt dividiert."
+      },
+      {
+       "wert": 0.022,
+       "warum": "Federrate durch Kraft gerechnet; richtig ist Kraft durch Federrate."
+      }
+     ],
+     "erklaerung": "Hookesches Gesetz F = k · x, umgestellt x = F / k. Eingesetzt: 1260 N / 28 N/mm = 45 mm. Die Einheiten N kürzen sich, übrig bleibt mm."
+    },
+    {
+     "id": "fw-fd-3",
+     "titel": "Prüfstandsergebnis an der Hinterachse",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Pkw mit Schraubenfedern, ohne Niveauregulierung. Am Schwingplatten-Prüfstand ist der Wert hinten links deutlich schlechter als hinten rechts. Reifendruck korrekt. Der Dämpfer hinten links ist außen ölnass, die Fahrzeughöhe links und rechts gleich. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Feder hinten links gebrochen oder ermüdet",
+       "warum": "Ein Federbruch zeigt sich meist an geringerer Standhöhe; die Höhe ist hier beidseitig gleich."
+      },
+      {
+       "id": "b",
+       "text": "Dämpfer hinten links undicht"
+      },
+      {
+       "id": "c",
+       "text": "Reifendruck hinten rechts zu hoch",
+       "warum": "Der Reifendruck wurde als korrekt geprüft."
+      },
+      {
+       "id": "d",
+       "text": "Stabilisator hinten zu steif ausgelegt",
+       "warum": "Ein Stabilisator verursacht weder Ölspuren noch einen einseitig schlechteren Dämpfungswert."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Ölverlust und einseitig schlechter Prüfwert bei gleicher Standhöhe zeigen auf den Dämpfer. Anlage 6: wesentliche Leckage ist SM oder GV, ein erheblicher Unterschied zwischen links und rechts SM. Der Tausch erfolgt nach Herstellervorgabe."
+    },
+    {
+     "id": "fw-fd-4",
+     "titel": "Eine Fahrzeugecke steht tiefer",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde meldet: Das Auto (Schraubenfedern, keine Niveauregulierung) steht vorne rechts sichtbar tiefer und es klappert beim Einfedern. Reifendruck in Ordnung, Dämpfer trocken. Woran liegt das am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Stoßdämpfer vorne rechts innen verschlissen",
+       "warum": "Ein verschlissener Dämpfer ändert die Standhöhe nicht wesentlich, weil er kein Gewicht trägt."
+      },
+      {
+       "id": "b",
+       "text": "Spur vorne rechts verstellt",
+       "warum": "Die Spur ändert nicht die Fahrzeughöhe."
+      },
+      {
+       "id": "c",
+       "text": "Schraubenfeder vorne rechts gebrochen"
+      },
+      {
+       "id": "d",
+       "text": "Lenkrollhalbmesser vorne rechts negativ",
+       "warum": "Der Lenkrollhalbmesser ist eine Konstruktionsgröße und erklärt weder Tieferstand noch Klappern."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Die Feder trägt das Gewicht. Bricht sie, sinkt die Ecke ab, und das gebrochene Ende kann beim Einfedern klappern. Anlage 6 Position 5.3.1: „Federbauteil beschädigt oder gebrochen“ ist SM oder GV."
+    },
+    {
+     "id": "fw-fd-5",
+     "titel": "Auffälliger Prüfstandswert an einem Rad",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Am Schwingplatten-Prüfstand (EUSAMA) liefert vorne links ein deutlich schlechteres Ergebnis als vorne rechts. Bei der Kontrolle danach stellst du fest, dass der Reifendruck vorne links weit über dem Sollwert liegt. Dämpfer sind trocken. Was ist der richtige nächste Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Dämpfer vorne links tauschen, weil der Prüfwert eindeutig ist",
+       "warum": "Das Ergebnis hängt auch vom Reifendruck ab; der Messwert ist unter falschen Bedingungen entstanden."
+      },
+      {
+       "id": "b",
+       "text": "Reifendruck nach Vorgabe einstellen und neu messen"
+      },
+      {
+       "id": "c",
+       "text": "Beide Dämpfer der Vorderachse vorsorglich tauschen",
+       "warum": "Ohne gültige Messung ist ein Tausch nicht begründet."
+      },
+      {
+       "id": "d",
+       "text": "Wert rechts als Fehler ansehen und rechts tauschen",
+       "warum": "Für die rechte Seite gibt es keinen Hinweis auf einen Fehler."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Patentschrift EP 0921386 hängen EUSAMA-Ergebnisse unter anderem vom Reifentyp, vom Reifendruck, von der Beladung und von der Temperatur ab. Ein falscher Reifendruck verfälscht die gemessene dynamische Radlast. Erst nach Korrektur auf den Sollwert ist der Vergleich links/rechts aussagekräftig."
+    },
+    {
+     "id": "fw-fd-6",
+     "titel": "Federbein zerlegen",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein ausgebautes McPherson-Federbein soll einen neuen Dämpfer bekommen. Bringe die Schritte in die sichere Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Federbein in einen geeigneten Federspanner einsetzen"
+      },
+      {
+       "id": "s2",
+       "text": "Feder spannen, bis der obere Federteller entlastet ist"
+      },
+      {
+       "id": "s3",
+       "text": "Kolbenstangenmutter lösen und Teile abnehmen"
+      },
+      {
+       "id": "s4",
+       "text": "Neuen Dämpfer einsetzen, Teile montieren, Mutter nach Herstellervorgabe anziehen"
+      },
+      {
+       "id": "s5",
+       "text": "Feder langsam und vollständig entspannen, Sitz in den Tellern prüfen"
+      }
+     ],
+     "erklaerung": "Eine vorgespannte Feder speichert viel Energie (E = ½ · k · x²). Die Kolbenstangenmutter darf erst gelöst werden, wenn die Feder den Teller nicht mehr belastet; sonst schleudert die Feder Teile weg. Erst nach dem Zusammenbau wird die Feder entspannt und ihr Sitz kontrolliert."
+    },
+    {
+     "id": "fw-fd-7",
+     "titel": "Kunde will tieferlegen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde lässt bei dir kürzere Sportfedern einbauen. Danach fragt er, ob er „irgendwas melden“ muss. Was stimmt nach § 33 KFG?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Werkstatt muss den Umbau der Behörde melden",
+       "warum": "Anzeigepflichtig ist der Zulassungsbesitzer, nicht die Werkstatt."
+      },
+      {
+       "id": "b",
+       "text": "Nein, Fahrwerksteile sind nie anzeigepflichtig",
+       "warum": "Änderungen, die die Verkehrssicherheit beeinflussen können, sind grundsätzlich anzuzeigen."
+      },
+      {
+       "id": "c",
+       "text": "Er muss es erst bei der nächsten Begutachtung angeben, nicht früher",
+       "warum": "Die Anzeige hat unverzüglich zu erfolgen, nicht erst beim nächsten Pickerl."
+      },
+      {
+       "id": "d",
+       "text": "Er muss es unverzüglich dem Landeshauptmann anzeigen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "§ 33 Abs. 1 KFG: Änderungen, die die Verkehrs- und Betriebssicherheit beeinflussen können, hat der Zulassungsbesitzer unverzüglich dem Landeshauptmann anzuzeigen. Per Verordnung können bestimmte Teile von der Anzeigepflicht ausgenommen sein. Ohne Genehmigung kann bei der Begutachtung zum Beispiel eine zu geringe Bodenfreiheit als SM eingestuft werden."
+    },
+    {
+     "id": "fw-fd-8",
+     "titel": "Bodenfreiheit bei der Begutachtung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Bei der § 57a-Begutachtung eines tiefergelegten Pkw misst du eine Bodenfreiheit von 8 cm. Eine Genehmigung liegt nicht vor, Schleifspuren gibt es nicht. Wie ist das einzustufen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Leichter Mangel",
+       "warum": "Anlage 6 stuft die Unterschreitung von 9 cm ohne Genehmigung als SM ein."
+      },
+      {
+       "id": "b",
+       "text": "Schwerer Mangel"
+      },
+      {
+       "id": "c",
+       "text": "Gefahr im Verzug",
+       "warum": "GV gilt erst unter 7 cm mit erkennbaren Schleifspuren."
+      },
+      {
+       "id": "d",
+       "text": "Vorschriftsmangel",
+       "warum": "VM ist bei einem Pkw unter 3 500 kg in der § 57a-Begutachtung nicht in Betracht zu ziehen (§ 10 Abs. 2 PBStV)."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Anlage 6 Position 5.3.1: „Unterschreitung der Bodenfreiheit von 9 cm ohne entsprechende Genehmigung“ ist SM. GV wäre es erst bei Unterschreitung von 7 cm mit Schleifspuren. Mit SM gibt es keine Plakette."
+    },
+    {
+     "id": "fw-fd-9",
+     "titel": "Warum ein schwacher Dämpfer gefährlich ist",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde meint: „Der Dämpfer ist halt weich, das ist nur eine Komfortsache.“ Welche Erklärung ist fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Stimmt, die Dämpfung beeinflusst nur den Komfort",
+       "warum": "Anlage 6 stuft beeinträchtigte Dämpfung als SM oder GV ein – das wäre bei reiner Komfortfrage nicht so."
+      },
+      {
+       "id": "b",
+       "text": "Das Fahrzeug steht dadurch dauerhaft tiefer und setzt auf",
+       "warum": "Der Dämpfer trägt kein Gewicht; die Standhöhe bleibt weitgehend gleich."
+      },
+      {
+       "id": "c",
+       "text": "Die Radlast schwankt, das Rad haftet zeitweise schlechter"
+      },
+      {
+       "id": "d",
+       "text": "Die Feder wird dadurch härter und bricht früher",
+       "warum": "Die Federrate ist eine Eigenschaft der Feder und ändert sich durch den Dämpfer nicht."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Ein schlecht gedämpftes Rad schwingt auf unebener Fahrbahn nach; die dynamische Radlast sinkt zeitweise weit unter die statische. Genau dieses Minimum werten Schwingplatten-Prüfstände als Maß für die Bodenhaftung aus. Weniger Radlast bedeutet weniger übertragbare Brems- und Seitenführungskraft."
+    }
+   ]
+  }
+ ]
+}

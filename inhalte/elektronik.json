@@ -1,0 +1,3272 @@
+{
+ "bereich": "elektronik",
+ "quellen": {
+  "vo2015-758": "Verordnung (EU) 2015/758 über Anforderungen für die Typgenehmigung zur Einführung des auf dem 112-Notruf basierenden bordeigenen eCall-Systems, EUR-Lex (gelesen 06.12.2026): https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32015R0758",
+  "vo2019-2144": "Verordnung (EU) 2019/2144 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich ihrer allgemeinen Sicherheit, EUR-Lex (gelesen 06.12.2026): https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32019R2144",
+  "vo661-2009": "Verordnung (EG) Nr. 661/2009 (allgemeine Sicherheit, durch VO (EU) 2019/2144 aufgehoben; historische Fundstelle der ESP-Pflicht), EUR-Lex: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32009R0661",
+  "vo2018-858": "Verordnung (EU) 2018/858 über die Genehmigung und Marktüberwachung von Kraftfahrzeugen, Kapitel XIV (Art. 61 ff.), EUR-Lex (gelesen 06.12.2026): https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32018R0858",
+  "vo2021-1244": "Delegierte Verordnung (EU) 2021/1244 zur Änderung des Anhangs X der VO (EU) 2018/858 (Zugang zu sicherheitsrelevanten RMI, SERMI), EUR-Lex: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32021R1244",
+  "unr21": "UN-Regelung Nr. 21 (Innenausstattung), Abschnitt 5.8 kraftbetätigte Fenster, ABl. L 188 vom 16.7.2008, Stand Ergänzung 3 zur Änderungsserie 01, EUR-Lex: https://eur-lex.europa.eu/eli/reg/2008/21(2)/oj/eng/pdf",
+  "pyrotg": "Pyrotechnikgesetz 2010 (PyroTG 2010), BGBl. I Nr. 131/2009, RIS, Fassung vom 06.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006629",
+  "iso15031-3": "ISO 15031-3 (Diagnoseanschluss, verweist auf SAE J1962), Normvorschau ISO/DIS 15031-3:2015 über iTeh Standards: https://cdn.standards.iteh.ai/samples/64636/992ffb4926454457b0b04054cc2fc1dd/ISO-15031-3-2016.pdf",
+  "iso15031-5": "ISO 15031-5:2015 (Emissionsrelevante Diagnosedienste), Normvorschau mit Inhaltsverzeichnis über iTeh Standards: https://cdn.standards.iteh.ai/samples/66368/af45af0d47a04229b10823ad31ba60a6/ISO-15031-5-2015.pdf",
+  "iso15031-6": "ISO 15031-6:2005 (Definitionen der Fehlercodes, beruht auf SAE J2012; aktuelle Ausgabe 2015), Normvorschau über iTeh Standards: https://cdn.standards.iteh.ai/samples/29109/73551482cf634b85bd19bf5281b9d099/ISO-15031-6-2005.pdf",
+  "iso14229-1": "ISO 14229-1:2020 Unified Diagnostic Services (UDS), Kurzfassung im Normenkatalog iTeh Standards: https://standards.iteh.ai/catalog/standards/iso/5806338c-5bcf-4c4d-805a-62301d9399f4/iso-14229-1-2020",
+  "msm": "MS Motorservice International (Rheinmetall), Broschüre „Schadstoffreduzierung und OBD“, Kapitel 2 On-Board-Diagnosen: https://www.ms-motorservice.com/MediaAssets/schadstoffreduzierung-und-obd_52461.pdf",
+  "intrepid": "Intrepid Control Systems (Hersteller von Fahrzeug-Netzwerkschnittstellen), neoVI ION Handbuch, Kapitel Connector Pinouts (OBD/J1962-Kabel): https://guide.intrepidcs.com/docs/neoVI-ION/Reference_Connector_Pinouts_and_Cable_Signal_Mappings.html",
+  "herner": "Herner/Riehl, Kfz-Elektrik (Vogel Fachbuch), Leseprobe Kapitel 1 Datenbussysteme inkl. 1.11 Programmieren, Codieren, Personalisieren: https://www.autofachmann.de/media/pdf/d1/0c/df/Seiten-aus-Herner_Riehl_Kfz-Elektrik_150dpi-RGB-2.pdf",
+  "hella-klemmen": "Hella KGaA Hueck & Co., Technische Information „Klemmenbezeichnungen DIN 72552“ (27.10.2009): https://www.hella.com/tibi/ti/de/electrics/ti_d_electrics_Klemmenbezeichnung.pdf",
+  "hella-masse": "Hella KGaA Hueck & Co., Technische Information „Fehlersuche Masse (31) – oftmals vernachlässigt“: https://www.hella.com/tibi/ti/de/electrics/ti_d_electrics_fehlersuche_masse1.pdf",
+  "hella-kts": "HELLA TECH WORLD, Checking the coolant temperature sensor (Prüfschritte Versorgung und Leitungen): https://www.hella.com/techworld/uk/technical/sensors-and-actuators/test-coolant-temperature-sensor/",
+  "hella-airbag": "HELLA TECH WORLD, Car airbag system (Komponenten, Fehlersuche): https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/car-airbag-system/",
+  "hella-bpc": "HELLA TECH WORLD, Battery chargers (Hella Gutmann BPC-Ladegeräte): https://www.hella.com/techworld/en/workshop-equipment/testing-and-adjustment-solutions/battery-chargers/",
+  "hella-keyless": "HELLA TECH WORLD, Keyless Go (Beispiel VW Passat B6): https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/keyless-go/",
+  "vcds-sfd": "VCDS.de Wiki (Diagnosesoftware-Vertrieb), Komponentenschutz / SFD (Volkswagen-Konzern): https://wiki-online.vcds.de/de/Allgemein/Komponentenschutz-SFD-UNECE",
+  "hella-rds2000": "Hella KGaA Hueck & Co., Technische Information „Raddrehzahlsensoren“ (29.08.2000): https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_raddrehzahlsensoren1.pdf",
+  "hella-rds-ki": "HELLA, Kurz-Info Raddrehzahlsensoren (J01884/04.22): https://hella.com/partnerworld/assets/documents/1884_KI_Raddrehzahlsensoren_HELLA_DE.pdf",
+  "hella-abs-sensor": "HELLA TECH WORLD, Check and change ABS and wheel speed sensors: https://www.hella.com/techworld/uk/Technical/Sensors-and-actuators/Check-change-ABS-sensor-4074/",
+  "hella-impulsring": "HELLA, Technische Information „Bremsscheiben mit Radlager und Impulsring“: https://hella.com/techworld/de/ti/pdf/bremsscheiben-mit-radlager-und-impulsring/bremsscheiben_mit_radlager_und_impulsring.pdf",
+  "hella-kwg": "Hella KGaA Hueck & Co., Technische Information „Kurbelwellensensor“ (29.08.2000): https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_kurbelwellensensor1.pdf",
+  "hella-absesp": "HELLA TECH WORLD, ABS/ESP control units for braking and driving dynamics: https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/abs-esp-control-units-for-braking-and-driving-dynamics/",
+  "bosch-abs": "Bosch Mobility, Antilock braking system (ABS), Operation principle: https://www.bosch-mobility.com/en/solutions/driving-safety/antilock-braking-system/",
+  "bosch-esp": "Bosch Mobility, Electronic stability program (ESP), Operation principle: https://www.bosch-mobility.com/en/solutions/driving-safety/electronic-stability-program/",
+  "tesla-srs": "Tesla Model 3 Servicehandbuch (Herstellerunterlage, Beispiel), „Airbag und zusätzliches Rückhaltesystem (SRS) – Vorsichtsmaßnahmen“: https://service.tesla.com/docs/Model3/ServiceManual/de-de/GUID-2AC2EEC1-B968-4A37-BC64-2C5A7CC1B3DD.html",
+  "hella-adas": "HELLA TECH WORLD, ADAS and autonomous driving: a comprehensive overview for automotive professionals: https://www.hella.com/techworld/en/technical/adas/",
+  "hgs-kalib": "Hella Gutmann Solutions, Pressemitteilung „Multimarken-Kalibriertool“ (20.01.2017): https://www.hella.com/press/assets/media_global/2017.01.20_HGS%20PM04_de_Multimarken-Kalibriertool.pdf",
+  "hella-lca": "HELLA TECH WORLD, Lane change assist (24-GHz-Radar, Diagnose und Kalibrierung): https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/lane-change-assist/",
+  "hella-keys": "HELLA TECH WORLD, Programming car keys and changing batteries: https://www.hella.com/techworld/en/technical/car-electronics-and-electrics/programming-car-keys-and-changing-batteries/",
+  "hella-fh-golf": "Hella KGaA Hueck & Co., Blitz-Info „VW Golf IV, Bora – Fensterscheibe schließt nicht komplett“ (18.01.2006): https://hella.com/tibi/bi/de/electronics/bi_d_electronics_vw_golf_bora_fensterheber.pdf",
+  "hella-blower": "HELLA TECH WORLD, Interior blower regulators (Funktionsweise im Klimaregelkreis): https://www.hella.com/techworld/en/car-parts/thermal-management/interior-blower-regulators/",
+  "vo2024-1180": "Delegierte Verordnung (EU) 2024/1180 zur Änderung der VO (EU) 2015/758 (eCall über paketvermittelte Netze), EUR-Lex (gelesen 07.12.2026): https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32024R1180"
+ },
+ "werte": [
+  {
+   "key": "obdPolig",
+   "t": "OBD-Diagnosesteckdose: Anzahl der Pole",
+   "v": 16,
+   "u": "Pole",
+   "text": null,
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Die Diagnosesteckdose ist 16-polig."
+  },
+  {
+   "key": "obdPin4",
+   "t": "OBD-Buchse: Pin der Fahrzeugmasse",
+   "v": 4,
+   "u": "Pin",
+   "text": null,
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Pin 4 Fahrzeugmasse",
+   "n": "Gleichlautend Intrepid: „4 Chassis GND Chassis Ground“."
+  },
+  {
+   "key": "obdPin5",
+   "t": "OBD-Buchse: Pin der Signalmasse",
+   "v": 5,
+   "u": "Pin",
+   "text": null,
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Pin 5 Signalmasse",
+   "n": "Intrepid: „5 Signal GND Signal Ground“."
+  },
+  {
+   "key": "obdPin16",
+   "t": "OBD-Buchse: Pin für Batterie-Plus",
+   "v": 16,
+   "u": "Pin",
+   "text": null,
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Pin 16 Batterie-Plus (Klemme 30 oder Klemme 15)",
+   "n": "Intrepid beschreibt Pin 16 als „Unswitched Vehicle Battery Positive“; ob Kl. 30 oder 15 anliegt, ist fahrzeugabhängig."
+  },
+  {
+   "key": "obdPin6",
+   "t": "OBD-Buchse: Pin CAN-High",
+   "v": 6,
+   "u": "Pin",
+   "text": null,
+   "s": "belegt",
+   "q": "intrepid",
+   "zitat": "6 CAN H High Speed CAN channel, high"
+  },
+  {
+   "key": "obdPin14",
+   "t": "OBD-Buchse: Pin CAN-Low",
+   "v": 14,
+   "u": "Pin",
+   "text": null,
+   "s": "belegt",
+   "q": "intrepid",
+   "zitat": "14 CAN L High Speed CAN channel, low"
+  },
+  {
+   "key": "obdPin7",
+   "t": "OBD-Buchse: Pin K-Leitung (ISO 9141-2)",
+   "v": 7,
+   "u": "Pin",
+   "text": null,
+   "s": "belegt",
+   "q": "intrepid",
+   "zitat": "7 ISO9141/K ISO 9141-2 K-Line",
+   "n": "MS Motorservice: „Pin 7 +15 Datenübertragung nach DIN ISO 9141-2“."
+  },
+  {
+   "key": "obdPin15",
+   "t": "OBD-Buchse: Pin L-Leitung (ISO 9141-2)",
+   "v": 15,
+   "u": "Pin",
+   "text": null,
+   "s": "belegt",
+   "q": "intrepid",
+   "zitat": "15 ISO L ISO 9141-2 L-Line"
+  },
+  {
+   "key": "obdFrei",
+   "t": "OBD-Buchse: übrige Pins herstellerspezifisch",
+   "v": null,
+   "u": null,
+   "text": "Die nicht genormten Anschlüsse darf der Fahrzeughersteller anderweitig belegen.",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Die restlichen Anschlüsse können vom Fahrzeughersteller anderweitig belegt werden."
+  },
+  {
+   "key": "obdEthernet",
+   "t": "ISO 15031-3: Ethernet-Belegung nach ISO 13400-4",
+   "v": null,
+   "u": null,
+   "text": "ISO 15031-3 verweist für eine Ethernet-Belegung der Diagnosesteckdose auf ISO 13400-4.",
+   "s": "belegt",
+   "q": "iso15031-3",
+   "zitat": "The requirements of Ethernet pin assignment option #1 and #2 are specified in ISO 13400-4."
+  },
+  {
+   "key": "obdProtokolle",
+   "t": "OBD-Protokolle nach ISO 15031-5",
+   "v": null,
+   "u": null,
+   "text": "ISO 9141-2, ISO 14230-4, SAE J1850 und ISO 15765-4 (DoCAN)",
+   "s": "belegt",
+   "q": "iso15031-5",
+   "zitat": "Data bytes definition of ISO 9141-2, ISO 14230-4, SAE J1850, and ISO 15765-4"
+  },
+  {
+   "key": "udsScope",
+   "t": "UDS (ISO 14229-1): Zweck",
+   "v": null,
+   "u": null,
+   "text": "Datenverbindungsunabhängige Diagnosedienste, mit denen ein Tester (Client) Diagnosefunktionen in einem Steuergerät (Server) steuert.",
+   "s": "belegt",
+   "q": "iso14229-1",
+   "zitat": "This document specifies data link independent requirements of diagnostic services, which allow a diagnostic tester (client) to control diagnostic functions in an on-vehicle electronic control unit (ECU, server)"
+  },
+  {
+   "key": "obdService01",
+   "t": "OBD-Service 01",
+   "v": 1,
+   "u": "Service",
+   "text": null,
+   "s": "belegt",
+   "q": "iso15031-5",
+   "zitat": "Service 0116 — Request current powertrain diagnostic data",
+   "n": "Index 16 = hexadezimal. MS Motorservice: „Modus 1 Auslesen der aktuellen Betriebsdaten (Ist-Daten) z.B. Motordrehzahl, Lambdasondensignal, Readinesscode“."
+  },
+  {
+   "key": "obdService02",
+   "t": "OBD-Service 02",
+   "v": 2,
+   "u": "Service",
+   "text": null,
+   "s": "belegt",
+   "q": "iso15031-5",
+   "zitat": "Service 0216 — Request powertrain freeze frame data",
+   "n": "MS Motorservice: „Modus 2 Auslesen der Betriebsdaten, bei denen ein Fehler auftrat („Freeze Frame“)“."
+  },
+  {
+   "key": "obdService03",
+   "t": "OBD-Service 03",
+   "v": 3,
+   "u": "Service",
+   "text": null,
+   "s": "belegt",
+   "q": "iso15031-5",
+   "zitat": "Service 0316 — Request emission-related diagnostic trouble codes",
+   "n": "MS Motorservice: Angezeigt werden nur „entprellte“ d.h. bestätigte Fehler."
+  },
+  {
+   "key": "obdService04",
+   "t": "OBD-Service 04",
+   "v": 4,
+   "u": "Service",
+   "text": null,
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Löschen der Fehlercodes, der „Freeze Frames“-Werte und des Readinesscodes",
+   "n": "ISO 15031-5: „Service 0416 — Clear/reset emission-related diagnostic information“."
+  },
+  {
+   "key": "obdService04Hinweis",
+   "t": "Löschen nur mit nachfolgender Reparatur und Fahrzyklus",
+   "v": null,
+   "u": null,
+   "text": "Löschen ist nur zulässig, wenn danach repariert und ein neuer Fahrzyklus gefahren wird.",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Achtung: Nur zulässig, wenn nachfolgend eine Reparatur und ein erneuter Fahrzyklus erfolgen"
+  },
+  {
+   "key": "obdService07",
+   "t": "OBD-Service 07",
+   "v": 7,
+   "u": "Service",
+   "text": null,
+   "s": "belegt",
+   "q": "iso15031-5",
+   "zitat": "Service 0716 — Request emission-related diagnostic trouble codes detected during current or last completed driving cycle",
+   "n": "MS Motorservice: „Modus 7 Auslesen der „sporadischen Fehler“ … nur „nicht entprellte“ d.h. nicht bestätigte Fehler“."
+  },
+  {
+   "key": "obdService09",
+   "t": "OBD-Service 09",
+   "v": 9,
+   "u": "Service",
+   "text": null,
+   "s": "belegt",
+   "q": "iso15031-5",
+   "zitat": "Service 0916 — Request vehicle information",
+   "n": "MS Motorservice: „z.B. Motorcode, Fahrgestellnummer“."
+  },
+  {
+   "key": "dtcStellen",
+   "t": "Fehlercode: Anzahl der Stellen",
+   "v": 5,
+   "u": "Stellen",
+   "text": null,
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Die Fehlercodes sind fünfstellig."
+  },
+  {
+   "key": "dtcSystem",
+   "t": "Fehlercode: erste Stelle (System)",
+   "v": null,
+   "u": null,
+   "text": "P = Antrieb, B = Karosserie, C = Fahrwerk, U = Netzwerk/Datenbus",
+   "s": "belegt",
+   "q": "iso15031-6",
+   "zitat": "The diagnostic trouble code consists of an alphanumeric designator, B0-B3 for body, C0-C3 for chassis, P0-P3 for powertrain, and U0-U3 for network communication, followed by three characters."
+  },
+  {
+   "key": "dtcZweite",
+   "t": "Fehlercode: zweite Stelle",
+   "v": null,
+   "u": null,
+   "text": "0 = genormter Code, 1 = herstellerspezifischer Code; nach ISO 15031-6 gibt es zusätzlich 2 und 3 (P2 genormt, P3 teils herstellerspezifisch, teils reserviert)",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Genormte Fehlercodes nach SAE J 2012/ISO 9141-2 sind an der 2. Stelle mit „0“ gekennzeichnet. Herstellerspezifische Fehlercodes sind an der 2. Stelle mit „1“ gekennzeichnet.",
+   "n": "ISO 15031-6:2005, Abschnitt 5.6: „P0XXX ISO/SAE controlled“, „P1XXX manufacturer control“, „P2XXX ISO/SAE controlled“, „P3XXX manufacturer controlled and ISO/SAE reserved“."
+  },
+  {
+   "key": "dtcDritte3",
+   "t": "Fehlercode: dritte Stelle 3 (Antrieb)",
+   "v": 3,
+   "u": "Ziffer",
+   "text": null,
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "3 = Zündsystem / Verbrennungsaussetzer"
+  },
+  {
+   "key": "dtcHex",
+   "t": "Fehlercode: hexadezimale Zählung",
+   "v": null,
+   "u": null,
+   "text": "Die Bereiche sind durch das Hexadezimalsystem über 100 Nummern hinaus erweitert.",
+   "s": "belegt",
+   "q": "iso15031-6",
+   "zitat": "Ranges have been expanded beyond 100 numbers by using the hexadecimal base 16 number system."
+  },
+  {
+   "key": "dtcBeispielP0400",
+   "t": "Beispielcode P0400",
+   "v": null,
+   "u": null,
+   "text": "P0400 = Abgasrückführung, Funktionsstörung",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "P0400 Abgasrückführung Fehlfunktion"
+  },
+  {
+   "key": "dtcBeispielP0117",
+   "t": "Beispielcode P0117",
+   "v": null,
+   "u": null,
+   "text": "P0117 = Kühlmittel-Temperatursensor, Signal zu niedrig",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "P0117 Kühlmittel-Temperatursensor Signal zu niedrig"
+  },
+  {
+   "key": "dtcLowInput",
+   "t": "Definition „low input“ (Signal zu niedrig)",
+   "v": null,
+   "u": null,
+   "text": "Am Eingangspin des Steuergeräts gemessene Größe unterhalb des normalen Bereichs.",
+   "s": "belegt",
+   "q": "iso15031-6",
+   "zitat": "circuit voltage, frequency, or other characteristic measured at the control module input terminal or pin that is below the normal operating range"
+  },
+  {
+   "key": "readiness",
+   "t": "Readiness-Code: Bedeutung",
+   "v": null,
+   "u": null,
+   "text": "Zeigt, ob Diagnosen beendet wurden; gibt keine Auskunft, ob Fehler vorliegen.",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Der Readinesscode gibt keine Auskunft darüber, ob Fehler im System vorliegen."
+  },
+  {
+   "key": "readinessReset",
+   "t": "Readiness nach Löschen/Steuergerätetausch",
+   "v": null,
+   "u": null,
+   "text": "Liefert einen Hinweis, ob seit dem letzten Löschen bzw. Steuergerätetausch alle Diagnosen gelaufen sind; Randbedingungen des Fahrzyklus herstellerabhängig.",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Er liefert einen Hinweis darauf, ob seit dem letzten Löschen des Fehlerspeichers bzw. Austausch des Steuergeräts zu allen Einzelsystemen ein Diagnoseergebnis vorliegt."
+  },
+  {
+   "key": "readinessFahrzyklus",
+   "t": "Readiness: Randbedingungen des Fahrzyklus",
+   "v": null,
+   "u": null,
+   "text": "herstellerabhängig",
+   "s": "herstellerabhaengig",
+   "q": "msm",
+   "zitat": "Die Randbedingungen eines solchen Fahrzyklus sind je nach Fahrzeughersteller unterschiedlich."
+  },
+  {
+   "key": "readinessAU",
+   "t": "Readiness wird bei der Abgasuntersuchung ausgelesen",
+   "v": null,
+   "u": null,
+   "text": "Bei der Abgasuntersuchung wird der Readiness-Code ausgelesen.",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Beim Durchführen einer Abgasuntersuchung (AU) wird der „Readinesscode“ ausgelesen.",
+   "n": "Aussage aus deutscher Herstellerbroschüre; österreichisches Prüfverfahren hier nicht belegt."
+  },
+  {
+   "key": "milBlinkt",
+   "t": "MIL blinkt",
+   "v": null,
+   "u": null,
+   "text": "Blinken bei Fehlern wie Zündaussetzern, die zur Zylinderabschaltung oder Katalysatorschädigung führen.",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Die Fehlerlampe blinkt (1/s), wenn Fehler auftreten z. B. Zündaussetzer, die zur Zylinderabschaltung oder zur Schädigung/Zerstörung des Katalysators führen."
+  },
+  {
+   "key": "art61",
+   "t": "Art. 61 Abs. 1 VO (EU) 2018/858: Zugang zu OBD- und RMI-Informationen",
+   "v": null,
+   "u": null,
+   "text": "uneingeschränkter, standardisierter und diskriminierungsfreier Zugang für unabhängige Wirtschaftsakteure, auch zu Ferndiagnosediensten",
+   "s": "belegt",
+   "q": "vo2018-858",
+   "zitat": "Die Hersteller gewähren unabhängigen Wirtschaftsakteuren uneingeschränkten, standardisierten und diskriminierungsfreien Zugang zu Fahrzeug-OBD-Informationen, Diagnose- und anderen Geräten und Instrumenten einschließlich der vollständigen Referenzinformationen und verfügbaren Downloads für die zu verwendende Software sowie zu Fahrzeugreparatur- und -wartungsinformationen."
+  },
+  {
+   "key": "art61Fern",
+   "t": "Art. 61 Abs. 1: Ferndiagnose",
+   "v": null,
+   "u": null,
+   "text": "Unabhängige Marktteilnehmer erhalten Zugang zu den Ferndiagnosediensten.",
+   "s": "belegt",
+   "q": "vo2018-858",
+   "zitat": "Unabhängige Marktteilnehmer erhalten Zugang zu den Ferndiagnosediensten, die von Herstellern sowie Vertragshändlern und -werkstätten genutzt werden."
+  },
+  {
+   "key": "unabhWA",
+   "t": "Begriff „unabhängiger Wirtschaftsakteur“",
+   "v": null,
+   "u": null,
+   "text": "Wer kein Vertragshändler bzw. keine Vertragswerkstatt ist und an Wartung und Reparatur beteiligt ist, u. a. Reparaturbetriebe.",
+   "s": "belegt",
+   "q": "vo2018-858",
+   "zitat": "„unabhängiger Wirtschaftsakteur“ eine natürliche oder juristische Person, die kein Vertragshändler oder keine Vertragswerkstatt ist und direkt oder indirekt an der Wartung und Reparatur von Fahrzeugen beteiligt ist, einschließlich Reparaturbetriebe"
+  },
+  {
+   "key": "sermiRMI",
+   "t": "Sicherheitsrelevante RMI (SERMI)",
+   "v": null,
+   "u": null,
+   "text": "Informationen und Funktionen gegen Diebstahl/Wegfahren, zur Rückverfolgung und Wiederinbesitznahme",
+   "s": "belegt",
+   "q": "vo2021-1244",
+   "zitat": "bezeichnet die Informationen, Software, Funktionen und Dienstleistungen, die für die Reparatur und Wartung der vom Hersteller in einem Fahrzeug eingebauten Funktionen erforderlich sind, um zu verhindern, dass das Fahrzeug gestohlen oder weggefahren wird bzw. um zu ermöglichen, dass das Fahrzeug zurückverfolgt und wieder in Besitz genommen werden kann."
+  },
+  {
+   "key": "sermiAb",
+   "t": "SERMI-Regeln gelten ab",
+   "v": null,
+   "u": null,
+   "text": "30. Juli 2023",
+   "s": "belegt",
+   "q": "vo2021-1244",
+   "zitat": "gilt ab dem 30. Juli 2023."
+  },
+  {
+   "key": "sermiDauer",
+   "t": "SERMI: Gültigkeit Zulassung Betrieb / Autorisierung Mitarbeiter",
+   "v": 60,
+   "u": "Monate",
+   "text": null,
+   "s": "belegt",
+   "q": "vo2021-1244",
+   "zitat": "Die Zulassung der unabhängigen Wirtschaftsakteure und die Autorisierung der IO-Mitarbeiter werden für einen Zeitraum von 60 Monaten ab dem Datum der Ausstellung der entsprechenden Prüfbescheinigungen erteilt."
+  },
+  {
+   "key": "kl30",
+   "t": "Klemme 30",
+   "v": 30,
+   "u": "Klemme",
+   "text": null,
+   "s": "belegt",
+   "q": "hella-klemmen",
+   "zitat": "30 Eingang von Batterie Plus direkt"
+  },
+  {
+   "key": "kl15",
+   "t": "Klemme 15",
+   "v": 15,
+   "u": "Klemme",
+   "text": null,
+   "s": "belegt",
+   "q": "hella-klemmen",
+   "zitat": "15 Batterie Plus über Schalter, Zündschloss, Sicherung",
+   "n": "Unter Zündanlage: „15 geschaltetes Plus nach Batterie“."
+  },
+  {
+   "key": "kl31",
+   "t": "Klemme 31",
+   "v": 31,
+   "u": "Klemme",
+   "text": null,
+   "s": "belegt",
+   "q": "hella-klemmen",
+   "zitat": "31 Fahrzeugmasse, Batterie Minus"
+  },
+  {
+   "key": "kl50",
+   "t": "Klemme 50",
+   "v": 50,
+   "u": "Klemme",
+   "text": null,
+   "s": "belegt",
+   "q": "hella-klemmen",
+   "zitat": "50 Startersteuerung"
+  },
+  {
+   "key": "sensor5V",
+   "t": "Sensorversorgung vom Steuergerät (Referenzwert am Sensorstecker, Beispiel Kühlmitteltemperatursensor)",
+   "v": 5,
+   "u": "V",
+   "text": null,
+   "s": "belegt",
+   "q": "hella-kts",
+   "zitat": "Reference value: approx. 5 V.",
+   "n": "Gemessen am abgezogenen Sensorstecker bei gestecktem Steuergerät und eingeschalteter Zündung; genaue Sollwerte nach Herstellervorgabe."
+  },
+  {
+   "key": "sensor5Vnicht",
+   "t": "Wenn Versorgungswert nicht erreicht",
+   "v": null,
+   "u": null,
+   "text": "Spannungsversorgung und Masse des Steuergeräts nach Schaltplan prüfen.",
+   "s": "belegt",
+   "q": "hella-kts",
+   "zitat": "the voltage supply of the control unit and the ground supply must be checked according to the circuit diagram."
+  },
+  {
+   "key": "masseUebergang",
+   "t": "Masse: Übergangswiderstände",
+   "v": null,
+   "u": null,
+   "text": "Übergangswiderstände verursachen Spannungsabfälle, Fehlfunktionen und Fehldiagnosen; Spannungsabfall möglichst unter Last messen.",
+   "s": "belegt",
+   "q": "hella-masse",
+   "zitat": "Durch die Bildung von Übergangswiderständen kann es zu Spannungsabfällen und Kriechströmen kommen. Diese führen zu Fehlfunktionen und Fehldiagnosen."
+  },
+  {
+   "key": "masseLast",
+   "t": "Masse: Prüfumfang",
+   "v": null,
+   "u": null,
+   "text": "Widerstandsprüfung und Messen des Spannungsabfalls (möglichst unter Last)",
+   "s": "belegt",
+   "q": "hella-masse",
+   "zitat": "Eine Widerstandsüberprüfung mit dem Multimeter gehört genauso zum Prüfumfang wie das Messen des Spannungsabfalls (möglichst unter Last)."
+  },
+  {
+   "key": "pruefadapter",
+   "t": "Messen am Steckerpin: keine selbstgebauten Prüfadapter",
+   "v": null,
+   "u": null,
+   "text": "Keine aufgebogenen Büroklammern; passende Prüfspitzen verwenden, sonst Kontaktschäden und neue Fehler.",
+   "s": "belegt",
+   "q": "hella-airbag",
+   "zitat": "Do not use any “home-made” test adapters (paper clips which have been bent open) to connect the test lines to the connectors. They could damage the sensitive plug contacts and may cause new faults which go unnoticed."
+  },
+  {
+   "key": "gateway",
+   "t": "Gateway: Definition",
+   "v": null,
+   "u": null,
+   "text": "Rechner, der Daten aus einem Netz in die Form eines anderen Netzes umsetzt.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Als Gateway bezeichnet man einen Rechner, der Daten aus einem Netz in die Form eines anderen Netzes umsetzen kann."
+  },
+  {
+   "key": "gatewayDiag",
+   "t": "Zentrales Gateway als Zugang für Diagnose und Programmierung",
+   "v": null,
+   "u": null,
+   "text": "Über das zentrale Gateway kann für Diagnose und Programmierung auf alle Steuergeräte zugegriffen werden.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Durch den Anschluss an das zentrale Bordnetz-Steuergerät, das das Gateway zu allen Bussystemen ist, kann sowohl für die Diagnose als auch für die Programmierung auf alle Steuergeräte zugegriffen werden."
+  },
+  {
+   "key": "wakeup",
+   "t": "Sleep-Modus und Wake-up",
+   "v": null,
+   "u": null,
+   "text": "Steuergeräte werden über CAN-Botschaften in den Sleep-Modus versetzt und über Wake-up-Signale geweckt; Buswecker entladen die Batterie.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Beim Eintreten bestimmter Signale, z. B. Türkontakt oder Funksignal, werden die Steuergeräte am CAN-Bus über Wake-up-Signale (wake-up, engl.: aufwachen) wieder eingeschaltet."
+  },
+  {
+   "key": "buswecker",
+   "t": "Buswecker finden",
+   "v": null,
+   "u": null,
+   "text": "Den Verursacher durch einzelnes Abstecken der Steuergeräte nacheinander finden.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Derjenige Verursacher, der das «Einschlafen» der Steuergeräte am entsprechenden CAN-Bus verhindert, kann auch durch einzelnes (nacheinander) Abstecken der Steuergeräte gefunden werden."
+  },
+  {
+   "key": "programmieren",
+   "t": "Programmieren (Flashen)",
+   "v": null,
+   "u": null,
+   "text": "Ein neues Programm bzw. ein neuer Datenstand wird in ein Steuergerät übertragen.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Hierbei wird über einen Diagnosecomputer/-tester ein neues Programm bzw. ein neuer Datenstand in ein Steuergerät übertragen."
+  },
+  {
+   "key": "codieren",
+   "t": "Codieren",
+   "v": null,
+   "u": null,
+   "text": "Bereits geladene Kennfelder, Länderausführungen, Ausstattungen werden aktiviert.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Dies bedeutet, dass bestimmte bereits geladene Kennfelder oder Kennlinien, Länderausführungen, Fahrzeugausstattungen usw. aktiviert werden."
+  },
+  {
+   "key": "personalisieren",
+   "t": "Personalisieren/Individualisieren",
+   "v": null,
+   "u": null,
+   "text": "Kundenindividuelle Einstellungen werden gespeichert (z. B. Tippblinken, Tagfahrlicht).",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Es werden kundenindividuelle Einstellungen (z. B. Tippblinken, Tagfahrlicht, Verriegelungseinstellungen usw.) in elektronischen Systemen gespeichert."
+  },
+  {
+   "key": "progFehlerfrei",
+   "t": "Programmieren: Fahrzeug fehlerfrei",
+   "v": null,
+   "u": null,
+   "text": "Vor jeder Programmierung Fehlerspeicherabfrage und notwendige Reparatur.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Das Fahrzeug muss fehlerfrei sein, d. h., vor jeder Programmierung muss erst eine Fehlerspeicherabfrage und evtl. notwendige Reparatur durchgeführt werden."
+  },
+  {
+   "key": "progLader",
+   "t": "Programmieren: Ladegerät",
+   "v": null,
+   "u": null,
+   "text": "Gleichzeitig ein geeignetes Batterieladegerät anschließen; Herstellervorschriften beachten; Spannungsschwelle herstellerabhängig.",
+   "s": "herstellerabhaengig",
+   "q": "herner",
+   "zitat": "Deshalb immer gleichzeitig ein geeignetes Batterieladegerät anschließen. Dazu gibt es in der Regel von den Kraftfahrzeugherstellern genaue Vorschriften."
+  },
+  {
+   "key": "progAbbruch",
+   "t": "Programmieren: Zustandsänderung führt zum Abbruch",
+   "v": null,
+   "u": null,
+   "text": "Türe öffnen, Klemmenwechsel oder Verbraucher einschalten führt meist zum Abbruch, im Extremfall Steuergerätetausch.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Während einer Programmierung darf keine Änderung des Fahrzeugzustandes erfolgen z. B. durch Öffnen/Schließen einer Tür, einen Klemmenwechsel oder Einschalten eines Verbrauchers."
+  },
+  {
+   "key": "progKunde",
+   "t": "Programmieren: Kunde vorher informieren",
+   "v": null,
+   "u": null,
+   "text": "Neue Datenstände können Funktions- oder Bedienungsänderungen bewirken; Kunde vorher informieren; Einstellungen/Adaptionen können verloren gehen.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Neue Programm- oder Codierdatenstände können auch zu Funktions- oder Bedienungsänderungen führen, die der Kunde wahrnimmt. Der Kunde muss darüber vor dem Beginn der Programmierung/Codierung/Individualisierung informiert werden."
+  },
+  {
+   "key": "progKabel",
+   "t": "Programmieren: Kabel statt Funk",
+   "v": null,
+   "u": null,
+   "text": "Feste Kabelverbindung ist einer Funkverbindung vorzuziehen.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Eine feste Verbindung zwischen Programmiersystem und Fahrzeug über Kabel ist bei einer Programmierung/Codierung einer Funkverbindung vorzuziehen."
+  },
+  {
+   "key": "progAblauf",
+   "t": "Programmieren: Ablauf",
+   "v": null,
+   "u": null,
+   "text": "Nach Vorarbeiten und Anschließen: zuerst Identifizierung von Fahrzeug und Steuergeräten, dann Maßnahmenplan, dann Abarbeitung.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Nach den Vorarbeiten und Anschließen des Diagnose- bzw. Programmiersystems erfolgt grundsätzlich zuerst eine Identifizierung der Fahrzeugdetails und der verbauten Steuergeräte"
+  },
+  {
+   "key": "progKompatibel",
+   "t": "Kompatible Software- und Codierstände",
+   "v": null,
+   "u": null,
+   "text": "Alle Steuergeräte brauchen einen kompatiblen Software- und Codierdatenstand.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Alle Steuergeräte eines Fahrzeuges müssen einen kompatiblen Software- und Codierdatenstand besitzen, da sonst einzelne oder alle Funktionen gestört sein könnten."
+  },
+  {
+   "key": "progAuth",
+   "t": "Programmieren: Authentisierung",
+   "v": null,
+   "u": null,
+   "text": "Zum Schreiben von Daten ins Fahrzeug ist eine erfolgreiche Authentisierung nötig.",
+   "s": "belegt",
+   "q": "herner",
+   "zitat": "Zum Schreiben der Daten (Programmierung) ins Fahrzeug ist eine erfolgreiche Authentisierung notwendig."
+  },
+  {
+   "key": "bpcFlash",
+   "t": "Ladegerät für das Flashen",
+   "v": null,
+   "u": null,
+   "text": "Werkstattladegerät mit Versorgungsfunktion: gleichmäßige Ladung ohne Spannungsspitzen für das Flashen von Steuergeräten.",
+   "s": "belegt",
+   "q": "hella-bpc",
+   "zitat": "Consistent charging without voltage peaks for flashing control units"
+  },
+  {
+   "key": "onlineWFS",
+   "t": "Steuergeräte der Wegfahrsperre: Anlernen nur online",
+   "v": null,
+   "u": null,
+   "text": "Im Beispielfahrzeug können Steuergeräte der Wegfahrsperre nur online angelernt werden.",
+   "s": "belegt",
+   "q": "hella-keyless",
+   "zitat": "the control units (e.g. comfort control unit, engine control unit) that are part of the immobiliser system can now only be taught online."
+  },
+  {
+   "key": "sfd",
+   "t": "Komponentenschutz / SFD (VW-Konzern)",
+   "v": null,
+   "u": null,
+   "text": "Für Codierung/Anpassung muss das Steuergerät vorab mit einem Token freigeschaltet werden, das nur über ein offizielles Herstellerkonto erhältlich ist.",
+   "s": "sekundaer",
+   "q": "vcds-sfd",
+   "zitat": "Um hier Zugang zu Anpassungen/Codierung zu erhalten, muss das Steuergerät vorab mit einem speziellen Token freigeschaltet werden."
+  },
+  {
+   "key": "rdsPassiv",
+   "t": "Passiver (induktiver) Raddrehzahlsensor",
+   "v": null,
+   "u": null,
+   "text": "Keine Spannungsversorgung nötig; Wechselspannung, Frequenz und Amplitude proportional zur Raddrehzahl.",
+   "s": "belegt",
+   "q": "hella-rds-ki",
+   "zitat": "Induktive passive Sensoren benötigen keine separate Spannungsversorgung durch das Steuergerät."
+  },
+  {
+   "key": "rdsPassivSignal",
+   "t": "Passiver Sensor: Signal",
+   "v": null,
+   "u": null,
+   "text": "Frequenz und Amplitude stehen im Verhältnis zur Raddrehzahl.",
+   "s": "belegt",
+   "q": "hella-rds-ki",
+   "zitat": "Die Frequenz und Amplituden dieser Wechselspannung stehen im Verhältnis zur Raddrehzahl."
+  },
+  {
+   "key": "rdsAktiv",
+   "t": "Aktiver Raddrehzahlsensor",
+   "v": null,
+   "u": null,
+   "text": "Näherungssensor mit integrierter Elektronik, vom ABS-Steuergerät versorgt; magnetoresistive oder Hall-Elemente; digitales Signal als pulsweitenmoduliertes Stromsignal.",
+   "s": "belegt",
+   "q": "hella-abs-sensor",
+   "zitat": "The active sensor is a proximity sensor with integrated electronics"
+  },
+  {
+   "key": "rdsAktivPWM",
+   "t": "Aktiver Sensor: Signalform",
+   "v": null,
+   "u": null,
+   "text": "Digitales Signal, übertragen als Stromsignal nach dem Pulsweitenmodulationsverfahren",
+   "s": "belegt",
+   "q": "hella-abs-sensor",
+   "zitat": "converted by the electronics in the sensor into a digital signal"
+  },
+  {
+   "key": "rdsAktivR",
+   "t": "Aktiver Sensor: kein Innenwiderstand messbar",
+   "v": null,
+   "u": null,
+   "text": "Bei aktiven Sensoren kann der Innenwiderstand nicht gemessen werden.",
+   "s": "belegt",
+   "q": "hella-abs-sensor",
+   "zitat": "the internal resistance cannot be measured on active sensors"
+  },
+  {
+   "key": "encoder",
+   "t": "Multipolring (Encoder) im Radlagerdichtring",
+   "v": null,
+   "u": null,
+   "text": "Magnete mit wechselnder Polrichtung im Dichtring des Radlagers",
+   "s": "belegt",
+   "q": "hella-impulsring",
+   "zitat": "Als Impulsrad kann zum Beispiel auch ein Multipolring (Encoder-Rad) verwendet werden, der gleichzeitig im Dichtring des Radlagers verbaut ist. In diesem Dichtring sind Magnete mit wechselnder Polrichtung eingesetzt."
+  },
+  {
+   "key": "impulsMontage",
+   "t": "Montagefehler an Lager/Impulsring",
+   "v": null,
+   "u": null,
+   "text": "Fehlerhafte Montage kann Lager und Impulsring beschädigen und eine ABS-Fehlfunktion verursachen.",
+   "s": "belegt",
+   "q": "hella-impulsring",
+   "zitat": "Ein Montagefehler beeinflusst die Lebensdauer des Radlagers oder verursacht eine Fehlfunktion des Antiblockiersystems."
+  },
+  {
+   "key": "ohmHall",
+   "t": "Ohmmeter am Hallgeber",
+   "v": null,
+   "u": null,
+   "text": "Ein Ohmmeter kann einen Hallgeber zerstören; Bauart vor der Prüfung klären.",
+   "s": "belegt",
+   "q": "hella-rds2000",
+   "zitat": "Solange die Bauart nicht eindeutig identifiziert ist, muß auf ein Ohmmeter bei der Überprüfung verzichtet werden, da dieses einen Hallgeber zerstören könnte."
+  },
+  {
+   "key": "rdsUrsachen",
+   "t": "Ausfallursachen Raddrehzahlsensor",
+   "v": null,
+   "u": null,
+   "text": "innere Kurzschlüsse, Leitungsunterbrechung, Leitungskurzschluss, beschädigtes Geberrad, Verschmutzung, erhöhtes Radlagerspiel",
+   "s": "belegt",
+   "q": "hella-rds2000",
+   "zitat": "innere Kurzschlüsse • Leitungsunterbrechungen • Leitungskurzschluß • mechanische Beschädigungen des Geberrades • Verschmutzungen • erhöhtes Radlagerspiel"
+  },
+  {
+   "key": "absPrinzip",
+   "t": "ABS: Funktionsprinzip",
+   "v": null,
+   "u": null,
+   "text": "Hydroaggregat mit Ventilen je Rad, Rückförderpumpe und Steuergerät; bei Blockierneigung wird der Druck am einzelnen Rad abgesenkt.",
+   "s": "belegt",
+   "q": "bosch-abs",
+   "zitat": "The hydraulic unit is the central component of an ABS system. It includes valves that control braking pressure at each individual wheel, a return pump, and an electronic control unit."
+  },
+  {
+   "key": "absBlockier",
+   "t": "Warum ABS",
+   "v": null,
+   "u": null,
+   "text": "Blockierende Räder verringern die Haftung und machen das Fahrzeug unlenkbar.",
+   "s": "belegt",
+   "q": "bosch-abs",
+   "zitat": "Locking wheels reduce the adhesion between tires and the road surface and make the vehicle unsteerable."
+  },
+  {
+   "key": "hydroDruck",
+   "t": "Hydroaggregat: drei Druckzustände",
+   "v": null,
+   "u": null,
+   "text": "Druck aufbauen, halten, abbauen",
+   "s": "belegt",
+   "q": "hella-absesp",
+   "zitat": "building up pressure, maintaining pressure, reducing pressure"
+  },
+  {
+   "key": "absespRechner",
+   "t": "ABS/ESP-Steuergerät: zwei Rechner",
+   "v": 2,
+   "u": "Rechner",
+   "text": null,
+   "s": "belegt",
+   "q": "hella-absesp",
+   "zitat": "the system consists of two computers with their own power supply and diagnostic interface, which use the same software."
+  },
+  {
+   "key": "absespAus",
+   "t": "Elektrischer Fehler: ABS/ESP aus, Bremse arbeitet normal",
+   "v": null,
+   "u": null,
+   "text": "ABS/ESP wird abgeschaltet, die Bremsanlage arbeitet weiter, Kontrollleuchte zeigt den Fehler.",
+   "s": "belegt",
+   "q": "hella-absesp",
+   "zitat": "The ABS/ESP system is switched off. The brake system continues to work in the usual way."
+  },
+  {
+   "key": "grundeinst",
+   "t": "Grundeinstellung von Sensoren der Fahrdynamikregelung",
+   "v": null,
+   "u": null,
+   "text": "Sensoren werden nach Herstellerwerten eingestellt/angepasst; Voraussetzung ist ein einwandfreies System.",
+   "s": "belegt",
+   "q": "hella-absesp",
+   "zitat": "The prerequisite for a basic setting is a vehicle system in perfect working order."
+  },
+  {
+   "key": "absAnpassen",
+   "t": "ABS-Steuergerät nach Einbau anpassen",
+   "v": null,
+   "u": null,
+   "text": "Nach dem Einbau muss das ABS-Steuergerät an das Fahrzeug angepasst werden.",
+   "s": "belegt",
+   "q": "hella-absesp",
+   "zitat": "After installation of the ABS control unit, it is necessary to adapt it to the vehicle!"
+  },
+  {
+   "key": "espPrinzip",
+   "t": "ESP: Sensoren und Regelung",
+   "v": null,
+   "u": null,
+   "text": "Lenkwinkel = gewünschte Richtung; Raddrehzahlen, Gierrate, Querbeschleunigung = tatsächliche Bewegung; Vergleich 25-mal pro Sekunde; Motorleistung reduzieren, einzelne Räder bremsen.",
+   "s": "belegt",
+   "q": "bosch-esp",
+   "zitat": "On the basis of the steering angle, the system recognizes the desired direction of travel. Speed sensors on each wheel measure wheel speed. At the same time, yaw-rate sensors measure vehicle rotation around its vertical axis, as well as lateral acceleration."
+  },
+  {
+   "key": "esp25",
+   "t": "ESP: Vergleichshäufigkeit",
+   "v": 25,
+   "u": "mal pro Sekunde",
+   "text": null,
+   "s": "belegt",
+   "q": "bosch-esp",
+   "zitat": "25 times per second the ESP® control unit compares the actual movement of the vehicle with the desired direction of travel."
+  },
+  {
+   "key": "espEingriff",
+   "t": "ESP: Eingriff",
+   "v": null,
+   "u": null,
+   "text": "Zuerst Motorleistung reduzieren, wenn nicht ausreichend zusätzlich einzelne Räder bremsen.",
+   "s": "belegt",
+   "q": "bosch-esp",
+   "zitat": "It reduces engine power in order to restore vehicle stability. If that is not sufficient, then it additionally brakes individual wheels."
+  },
+  {
+   "key": "espUmfang",
+   "t": "ESP umfasst ABS und ASR",
+   "v": null,
+   "u": null,
+   "text": "ESP enthält die Funktionen von ABS und Antriebsschlupfregelung.",
+   "s": "belegt",
+   "q": "bosch-esp",
+   "zitat": "It comprises the functions of the antilock braking system (ABS) and the traction control system, but can do considerably more."
+  },
+  {
+   "key": "espPflicht661",
+   "t": "ESP-Pflicht M1/N1 nach VO (EG) 661/2009 Art. 12",
+   "v": null,
+   "u": null,
+   "text": "Fahrzeuge der Klassen M1 und N1 müssen mit ESP ausgerüstet werden.",
+   "s": "belegt",
+   "q": "vo661-2009",
+   "zitat": "Fahrzeuge der Klassen M 1 und N 1 müssen mit einem elektronischen Fahrdynamik-Regelsystem ausgerüstet werden"
+  },
+  {
+   "key": "espNeueTypen",
+   "t": "ESP: Verweigerung Typgenehmigung neuer Typen M1/N1 ab",
+   "v": null,
+   "u": null,
+   "text": "1. November 2011",
+   "s": "belegt",
+   "q": "vo661-2009",
+   "zitat": "Ab dem 1. November 2011 versagen die nationalen Behörden aus Gründen, die elektronische Fahrdynamik-Regelsysteme betreffen, die EG-Typgenehmigung und die Betriebserlaubnis mit nationaler Geltung für neue Typen von Fahrzeugen der Klassen M 1 und N 1"
+  },
+  {
+   "key": "espNeueFzg",
+   "t": "ESP: Zulassungsverbot neuer, nicht konformer Fahrzeuge ab",
+   "v": null,
+   "u": null,
+   "text": "1. November 2014 (Art. 13 Abs. 5, umfasst Art. 12 Abs. 1)",
+   "s": "belegt",
+   "q": "vo661-2009",
+   "zitat": "Ab dem 1. November 2014 und aus Gründen, die sich auf die Bestimmungen der Artikel 5, 6, 7 und 8, Artikel 9 Absätze 1 bis 4, Artikel 11, Artikel 12 Absatz 1"
+  },
+  {
+   "key": "espHeute",
+   "t": "ESP heute: VO (EU) 2019/2144 Anhang II Position C7",
+   "v": null,
+   "u": null,
+   "text": "C7 Fahrdynamik-Regelsystem, UN-Regelung Nr. 13 bzw. Nr. 140",
+   "s": "belegt",
+   "q": "vo2019-2144",
+   "zitat": "C7 Fahrdynamik-Regelsystem UN-Regelung Nr. 13 UN-Regelung Nr. 140"
+  },
+  {
+   "key": "pyroDef",
+   "t": "Pyrotechnische Gegenstände für Fahrzeuge (§ 4 Z 19 PyroTG 2010)",
+   "v": null,
+   "u": null,
+   "text": "Komponenten von Sicherheitsvorrichtungen in Fahrzeugen mit pyrotechnischen Stoffen",
+   "s": "belegt",
+   "q": "pyrotg",
+   "zitat": "Pyrotechnische Gegenstände für Fahrzeuge sind Komponenten von Sicherheitsvorrichtungen in Fahrzeugen, die pyrotechnische Stoffe enthalten, die zur Aktivierung dieser oder anderer Vorrichtungen verwendet werden."
+  },
+  {
+   "key": "pyroP1",
+   "t": "Kategorie P1 (§ 13 Z 1 PyroTG 2010)",
+   "v": null,
+   "u": null,
+   "text": "Sonstige pyrotechnische Gegenstände, die eine geringe Gefahr darstellen",
+   "s": "belegt",
+   "q": "pyrotg",
+   "zitat": "Kategorie P1: Sonstige pyrotechnische Gegenstände, die eine geringe Gefahr darstellen"
+  },
+  {
+   "key": "pyro32a",
+   "t": "§ 32a Abs. 1 PyroTG 2010: Bewilligungspflicht",
+   "v": null,
+   "u": null,
+   "text": "Erwerb, Besitz und Verwendung von P1-Gegenständen für Fahrzeuge einschließlich Airbags und Gurtstraffern bedürfen der behördlichen Bewilligung.",
+   "s": "belegt",
+   "q": "pyrotg",
+   "zitat": "Erwerb, Besitz und Verwendung sonstiger pyrotechnischer Gegenstände der Kategorie P1 für Fahrzeuge, einschließlich Airbags und Vorspannsysteme für Sicherheitsgurte bedürfen der behördlichen Bewilligung."
+  },
+  {
+   "key": "pyro32a3",
+   "t": "§ 32a Abs. 3 PyroTG 2010: keine Bewilligung nötig",
+   "v": null,
+   "u": null,
+   "text": "für die in § 3 Abs. 2 Z 5 genannten Personen und für den Einbau in ein Fahrzeug",
+   "s": "belegt",
+   "q": "pyrotg",
+   "zitat": "Einer Bewilligung gemäß Abs. 1 bedürfen nicht 1. die in § 3 Abs. 2 Z 5 genannten Personen und 2. der Einbau der in Abs. 1 genannten pyrotechnischen Gegenstände in ein Fahrzeug oder in einen größeren, abtrennbaren Fahrzeugteil."
+  },
+  {
+   "key": "pyro3Z5",
+   "t": "§ 3 Abs. 2 Z 5 und 6 PyroTG 2010",
+   "v": null,
+   "u": null,
+   "text": "Gewerberechtlich Befugte (Erzeugen, Instandsetzen, Einbauen, Handel von Fahrzeug-Pyrotechnik) und deren betriebsintern unterwiesene Beschäftigte",
+   "s": "belegt",
+   "q": "pyrotg",
+   "zitat": "Personen, die nach den gewerberechtlichen Vorschriften befugt sind, pyrotechnische Gegenstände für die Fahrzeugindustrie zu erzeugen, zu bearbeiten, instand zu setzen, einzubauen oder Handel mit diesen zu treiben"
+  },
+  {
+   "key": "pyro3Z6",
+   "t": "§ 3 Abs. 2 Z 6 PyroTG 2010: unterwiesene Beschäftigte",
+   "v": null,
+   "u": null,
+   "text": "Beschäftigte, die im sicheren Umgang betriebsintern hinreichend unterwiesen wurden",
+   "s": "belegt",
+   "q": "pyrotg",
+   "zitat": "Personen, die bei Einrichtungen, Unternehmen oder Personen im Sinne der Z 1 bis 5 beschäftigt sind und von diesen im sicheren Umgang mit den betreffenden pyrotechnischen Gegenständen oder Sätzen betriebsintern hinreichend unterwiesen wurden"
+  },
+  {
+   "key": "airbagKond",
+   "t": "Airbag-Steuergerät: Zündenergie aus Kondensator",
+   "v": null,
+   "u": null,
+   "text": "Versorgt die Zündkreise über einen Kondensator unabhängig von der Fahrzeugbatterie.",
+   "s": "belegt",
+   "q": "hella-airbag",
+   "zitat": "Providing the power supply to the firing circuits using the capacitor, independently of the vehicle battery."
+  },
+  {
+   "key": "airbagWarten",
+   "t": "Wartezeit nach Trennen der Spannungsversorgung",
+   "v": null,
+   "u": null,
+   "text": "nach Herstellervorgabe (Grund: Energiespeicherkondensatoren müssen sich entladen)",
+   "s": "herstellerabhaengig",
+   "q": "tesla-srs",
+   "zitat": "Warten Sie 1 Minute, damit sich die Energiespeicherkondensatoren entladen können.",
+   "n": "Zeitwert gilt nur für dieses Fahrzeug; in den Texten nur „nach Herstellervorgabe“."
+  },
+  {
+   "key": "airbagZweiSensoren",
+   "t": "Airbag: zwei unabhängige Sensoren",
+   "v": null,
+   "u": null,
+   "text": "Zur Vermeidung unbeabsichtigter Auslösung müssen zwei unabhängige Sensoren die Auslöseinformation liefern; Frontsensoren doppelt.",
+   "s": "belegt",
+   "q": "hella-airbag",
+   "zitat": "two sensors that operate independently from one another must always send the information to deploy the airbag(s)."
+  },
+  {
+   "key": "airbagTuerfolie",
+   "t": "Seitenaufprall-Drucksensoren: Türfolien",
+   "v": null,
+   "u": null,
+   "text": "Türfolien nach Ausbau korrekt wieder anbringen, sonst Funktion der Drucksensoren beeinträchtigt.",
+   "s": "belegt",
+   "q": "hella-airbag",
+   "zitat": "When working on vehicles that use these pressure sensors, it is essential to properly refit the door sealing foils following their removal."
+  },
+  {
+   "key": "airbagStecker",
+   "t": "Typische Ursache: Stecker unter den Vordersitzen",
+   "v": null,
+   "u": null,
+   "text": "Lose Steckverbindungen zu Gurtstraffern/Seitenairbags durch Sitzverstellung, Übergangswiderstand",
+   "s": "belegt",
+   "q": "hella-airbag",
+   "zitat": "One common fault cause is a poor plug connection to the seat belt tensioners or side airbags in the area of the front seats."
+  },
+  {
+   "key": "airbagWickelfeder",
+   "t": "Typische Ursache: Wickelfeder",
+   "v": null,
+   "u": null,
+   "text": "Die Wickelfeder (Lenkrad) wird bei jeder Lenkbewegung belastet und kann ausfallen.",
+   "s": "belegt",
+   "q": "hella-airbag",
+   "zitat": "The spring can fail because it is placed under load each time the steering wheel is turned."
+  },
+  {
+   "key": "airbagMessen",
+   "t": "Leitungsprüfung im Airbagsystem",
+   "v": null,
+   "u": null,
+   "text": "Nur bei abgeklemmter Batterie und vom Kabelbaum getrennten Sensoren und Steuergerät",
+   "s": "belegt",
+   "q": "hella-airbag",
+   "zitat": "In the process, always ensure that the vehicle battery is disconnected and the sensors and control unit are disconnected from the wiring harness."
+  },
+  {
+   "key": "srsAblegen",
+   "t": "Airbagmodul ablegen (Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "Auslöseseite nach oben",
+   "s": "belegt",
+   "q": "tesla-srs",
+   "zitat": "Lagern Sie das Airbagmodul so, dass die Auslöseseite nach oben zeigt."
+  },
+  {
+   "key": "srsMultimeter",
+   "t": "Kein Multimeter an SRS-Komponenten (Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "Für SRS-Komponenten kein Multimeter/Mehrzweckprüfgerät; nur empfohlene Diagnosegeräte",
+   "s": "belegt",
+   "q": "tesla-srs",
+   "zitat": "Verwenden Sie für SRS-Komponenten kein Multimeter oder ein anderes Mehrzweckprüfgerät."
+  },
+  {
+   "key": "srsGebraucht",
+   "t": "Keine gebrauchten SRS-Komponenten (Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "Nie gebrauchte SRS-Komponenten aus einem anderen Fahrzeug einbauen, nie reparieren",
+   "s": "belegt",
+   "q": "tesla-srs",
+   "zitat": "Bauen Sie niemals gebrauchte SRS-Komponenten von einem anderen Fahrzeug ein, und versuchen Sie niemals, SRS-Komponenten zu reparieren."
+  },
+  {
+   "key": "srsFallen",
+   "t": "SRS-Komponenten nicht fallen lassen (Herstellerbeispiel)",
+   "v": null,
+   "u": null,
+   "text": "Nie fallen lassen; Komponenten kühl, trocken und sauber halten",
+   "s": "belegt",
+   "q": "tesla-srs",
+   "zitat": "Lassen Sie eine Airbag- oder SRS-Komponente niemals herunterfallen."
+  },
+  {
+   "key": "adasArt6",
+   "t": "VO (EU) 2019/2144 Art. 6 Abs. 1: Pflicht-ADAS für alle Kraftfahrzeugklassen",
+   "v": null,
+   "u": null,
+   "text": "intelligenter Geschwindigkeitsassistent, Vorrichtung für alkoholempfindliche Wegfahrsperre, Müdigkeitswarner, Warnsystem bei nachlassender Konzentration, Notbremslicht, Rückfahrassistent, ereignisbezogene Datenaufzeichnung",
+   "s": "belegt",
+   "q": "vo2019-2144",
+   "zitat": "a) intelligenter Geschwindigkeitsassistent b) Vorrichtung zum Einbau einer alkoholempfindlichen Wegfahrsperre c) Warnsystem bei Müdigkeit und nachlassender Aufmerksamkeit des Fahrers d) hochentwickeltes Warnsystem bei nachlassender Konzentration des Fahrers e) Notbremslicht f) Rückfahrassistent und g) ereignisbezogene Datenaufzeichnung."
+  },
+  {
+   "key": "adasArt7",
+   "t": "VO (EU) 2019/2144 Art. 7: zusätzlich für M1 und N1",
+   "v": null,
+   "u": null,
+   "text": "hochentwickeltes Notbremsassistenzsystem (zwei Phasen) und Notfall-Spurhalteassistent",
+   "s": "belegt",
+   "q": "vo2019-2144",
+   "zitat": "Fahrzeuge der Klassen M 1 und N 1 müssen auch mit einem Notfall-Spurhalteassistenten ausgerüstet sein."
+  },
+  {
+   "key": "adasArt7Aus",
+   "t": "Art. 7 Abs. 4: Abschalten und Normalbetrieb",
+   "v": null,
+   "u": null,
+   "text": "Notbremsassistent und Notfall-Spurhalteassistent nur durch eine Abfolge von Handlungen abschaltbar; bei jeder Aktivierung des Hauptkontrollschalters im Normalbetrieb",
+   "s": "belegt",
+   "q": "vo2019-2144",
+   "zitat": "Die Systeme müssen sich bei jeder Aktivierung des Hauptkontrollschalters des Fahrzeugs im Normalbetrieb befinden."
+  },
+  {
+   "key": "vo2144Ab",
+   "t": "VO (EU) 2019/2144 gilt ab",
+   "v": null,
+   "u": null,
+   "text": "6. Juli 2022 (Zeitpunkte je Anforderung nach Anhang II gestaffelt)",
+   "s": "belegt",
+   "q": "vo2019-2144",
+   "zitat": "Sie gilt ab dem 6. Juli 2022."
+  },
+  {
+   "key": "adasSensoren",
+   "t": "ADAS-Sensoren",
+   "v": null,
+   "u": null,
+   "text": "Kamera: visuelle Information; Radar: Abstand und Geschwindigkeit, auch bei schlechter Sicht; Lidar: Laserpulse; Ultraschall: Laufzeit reflektierter Schallimpulse im Nahbereich",
+   "s": "belegt",
+   "q": "hella-adas",
+   "zitat": "Ultrasonic sensors : measure distances to objects at close range by recording the time it takes reflective sound pulses that they have emitted to travel."
+  },
+  {
+   "key": "adasKalibPflicht",
+   "t": "Kalibrierung nach Eingriffen",
+   "v": null,
+   "u": null,
+   "text": "Fahrwerk (z. B. Tieferlegung), Stoßfänger, Windschutzscheibe, andere Reifendurchmesser beeinflussen die Sensorlage; danach statische oder dynamische Kalibrierung nach Herstellervorgabe.",
+   "s": "belegt",
+   "q": "hella-adas",
+   "zitat": "After such interventions, a static or dynamic calibration in accordance with the manufacturer’s specifications is mandatory."
+  },
+  {
+   "key": "adasKalibBed",
+   "t": "Kalibrierung: Bedingungen",
+   "v": null,
+   "u": null,
+   "text": "Kalibriertafeln exakt positionieren, Abstände/Höhen/Winkel einhalten, Umgebungsbedingungen wie Beleuchtung und ebene Fläche beachten",
+   "s": "belegt",
+   "q": "hella-adas",
+   "zitat": "particular care must be taken to ensure that the calibration panels are positioned correctly, that the prescribed distances, heights and angles are adhered to exactly and that the ambient conditions – such as sufficient lighting and a level, stable surface – are observed."
+  },
+  {
+   "key": "adasDoku",
+   "t": "Pre-Scan, Post-Scan, Dokumentation",
+   "v": null,
+   "u": null,
+   "text": "Erstdiagnose (Pre-Scan) und Abschlussprüfung (Post-Scan) dokumentieren",
+   "s": "belegt",
+   "q": "hella-adas",
+   "zitat": "This applies to both the initial diagnosis (pre-scan) and also the final inspection (post-scan) after repair or calibration is complete."
+  },
+  {
+   "key": "adasFusion",
+   "t": "Fehlercode im Fusions- oder Gateway-Steuergerät",
+   "v": null,
+   "u": null,
+   "text": "Der Code kann statt im verursachenden Sensor im zentralen Assistenz- oder Gateway-Steuergerät stehen.",
+   "s": "belegt",
+   "q": "hella-adas",
+   "zitat": "This may result in the fault code being stored not in the sensor that caused the fault, but in the central assistance system or gateway control unit."
+  },
+  {
+   "key": "adasSchmutz",
+   "t": "Verschmutzte Sensoren",
+   "v": null,
+   "u": null,
+   "text": "Signalqualität sinkt, bleibt aber oft innerhalb elektrischer Grenzwerte; sporadische, wetterabhängige Fehler",
+   "s": "belegt",
+   "q": "hella-adas",
+   "zitat": "The signal quality deteriorates, yet often remains within electrical limit values."
+  },
+  {
+   "key": "hgsFahrachse",
+   "t": "Statische Kalibrierung: Ausrichtung auf geometrische Fahrachse",
+   "v": null,
+   "u": null,
+   "text": "Kalibriertafeln werden auf die geometrische Fahrachse (Hinterachse) ausgerichtet; dynamisch = definierte Kalibrierfahrt.",
+   "s": "belegt",
+   "q": "hgs-kalib",
+   "zitat": "Dies umfasst sowohl dynamische Kamerakalibrierungen (definierte Kalibrierfahrten) als auch statische Kalibrierungen unter Einsatz markenspezifischer Kalibriertafeln (Targets)."
+  },
+  {
+   "key": "lcaGHz",
+   "t": "Spurwechselassistent (Beispiel Hella): Radar-Frequenzband",
+   "v": null,
+   "u": null,
+   "text": "24-GHz-Schmalbandradar, Frequenzbereich 24,05 bis 24,25 GHz",
+   "s": "belegt",
+   "q": "hella-lca",
+   "zitat": "in a frequency range of between 24.05 and 24.25 GHz"
+  },
+  {
+   "key": "lcaKalib",
+   "t": "Spurwechselassistent: Kalibrierung nötig nach",
+   "v": null,
+   "u": null,
+   "text": "Tausch eines oder beider Steuergeräte, Karosseriearbeiten hinten, geänderter Lage des hinteren Stoßfängers, geänderter Einbaulage",
+   "s": "belegt",
+   "q": "hella-lca",
+   "zitat": "If one or both control units have been replaced If repair work has been carried out on the body at the rear If the position of the rear bumper has been changed"
+  },
+  {
+   "key": "lcaDoppler",
+   "t": "Spurwechselassistent: Kalibriermittel",
+   "v": null,
+   "u": null,
+   "text": "Diagnosegerät, Doppler-Generator (simuliert bewegtes Objekt) und Kalibriertafel",
+   "s": "belegt",
+   "q": "hella-lca",
+   "zitat": "Calibrating the system requires not just a diagnostic unit but also a Doppler generator and a calibration panel."
+  },
+  {
+   "key": "lcaLack",
+   "t": "Stoßfänger: nur freigegebene Lacke",
+   "v": null,
+   "u": null,
+   "text": "Nicht freigegebene Lacke können die Funktion einschränken.",
+   "s": "belegt",
+   "q": "hella-lca",
+   "zitat": "The bumper may only be painted using paints approved by the vehicle manufacturer."
+  },
+  {
+   "key": "keylessLF",
+   "t": "Keyless (Beispiel Passat B6): LF-Ortung",
+   "v": 125,
+   "u": "kHz",
+   "text": null,
+   "s": "belegt",
+   "q": "hella-keyless",
+   "zitat": "the signal sent by the vehicle via the LF antennas on the 125 kHz frequency is also used to clearly locate the ID transmitter."
+  },
+  {
+   "key": "keylessUHF",
+   "t": "Keyless (Beispiel Passat B6): Antwort des Schlüssels",
+   "v": null,
+   "u": null,
+   "text": "UHF 433 MHz oder 315 MHz (regionsabhängig)",
+   "s": "belegt",
+   "q": "hella-keyless",
+   "zitat": "receives a response on a UHF frequency (433 MHz or 315 MHz)."
+  },
+  {
+   "key": "funkEU",
+   "t": "Funkfernbedienung europäischer Fahrzeuge",
+   "v": null,
+   "u": null,
+   "text": "normalerweise 433 MHz oder 434 MHz",
+   "s": "belegt",
+   "q": "hella-keys",
+   "zitat": "In the case of European vehicles, hand-held radio transmitters normally use a frequency of 433 MHz or 434 MHz."
+  },
+  {
+   "key": "keylessKap",
+   "t": "Keyless: Annäherungssensoren im Türgriff",
+   "v": null,
+   "u": null,
+   "text": "kapazitive Sensoren",
+   "s": "belegt",
+   "q": "hella-keyless",
+   "zitat": "The proximity sensors work according to the principle of capacitive sensors."
+  },
+  {
+   "key": "keylessDiag",
+   "t": "Keyless: Diagnose",
+   "v": null,
+   "u": null,
+   "text": "Nur mit geeignetem Diagnosegerät und Herstellerunterlagen möglich",
+   "s": "belegt",
+   "q": "hella-keyless",
+   "zitat": "troubleshooting is not possible without a suitable diagnostic unit and manufacturer-specific documentation such as repair instructions, circuit diagrams, and functional descriptions."
+  },
+  {
+   "key": "transponder",
+   "t": "Transponder und Wegfahrsperre",
+   "v": null,
+   "u": null,
+   "text": "Der Transponder im Schlüssel ist nötig, um die Wegfahrsperre vor dem Start zu deaktivieren.",
+   "s": "belegt",
+   "q": "hella-keys",
+   "zitat": "The integrated transponder is required in order to deactivate the immobiliser before starting the engine."
+  },
+  {
+   "key": "funkAnlernen",
+   "t": "Funkschlüssel anlernen",
+   "v": null,
+   "u": null,
+   "text": "Alle Schlüssel und Diagnosegerät nötig; bereits angelernte Handsender werden durch neues Anlernen gelöscht.",
+   "s": "belegt",
+   "q": "hella-keys",
+   "zitat": "All the hand-held radio transmitters that have already gone through the learning process for the vehicle will have their programs deleted by this new programming."
+  },
+  {
+   "key": "fhInit",
+   "t": "Fensterheber: Initialisierung nach Spannungsunterbrechung (Beispiel VW Golf IV)",
+   "v": null,
+   "u": null,
+   "text": "Nach Abklemmen/Tausch von Batterie, Motor oder Sicherung muss neu initialisiert werden; Haltezeiten nach Herstellervorgabe.",
+   "s": "belegt",
+   "q": "hella-fh-golf",
+   "zitat": "ist eine mögliche Ursache eine Spannungsunterbrechung durch abklemmen oder austauschen der Batterie, des Fensterhebermotors oder der zugehörigen Sicherung."
+  },
+  {
+   "key": "r21Reversier",
+   "t": "UN-R 21 Abs. 5.8.3.1.1: Einklemmschutz",
+   "v": null,
+   "u": null,
+   "text": "Umkehr vor einer Klemmkraft von mehr als 100 N im Öffnungsbereich 200 mm bis 4 mm über der Oberkante",
+   "s": "belegt",
+   "q": "unr21",
+   "zitat": "This device shall reverse the window/roof panel/partition before it exerts a pinch force of more than 100 N within the opening of 200 mm to 4 mm above the top edge of a power-operated window/partition"
+  },
+  {
+   "key": "r21Kraft",
+   "t": "UN-R 21: Kraftgrenze Einklemmschutz",
+   "v": 100,
+   "u": "N",
+   "text": null,
+   "s": "belegt",
+   "q": "unr21",
+   "zitat": "before it exerts a pinch force of more than 100 N"
+  },
+  {
+   "key": "r21Zone",
+   "t": "UN-R 21: Prüfbereich Einklemmschutz",
+   "v": null,
+   "u": null,
+   "text": "200 mm bis 4 mm über der Fensteroberkante",
+   "s": "belegt",
+   "q": "unr21",
+   "zitat": "within the opening of 200 mm to 4 mm above the top edge"
+  },
+  {
+   "key": "klimaRegel",
+   "t": "Klimaautomatik als Regelkreis",
+   "v": null,
+   "u": null,
+   "text": "Gebläseregler passt in Automatiksystemen die Luftmenge laufend anhand der Innenraum-Sensorwerte an.",
+   "s": "belegt",
+   "q": "hella-blower",
+   "zitat": "Feedback loop: In automatic systems, the regulator continuously adjusts airflow based on interior sensor readings."
+  },
+  {
+   "key": "ecallKlassen",
+   "t": "eCall: Fahrzeugklassen",
+   "v": null,
+   "u": null,
+   "text": "M1 und N1",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "(1) Diese Verordnung gilt für Fahrzeuge der Klassen M 1 und N 1"
+  },
+  {
+   "key": "ecallNeueTypen",
+   "t": "eCall: alle neuen Fahrzeugtypen fest ausgerüstet",
+   "v": null,
+   "u": null,
+   "text": "Hersteller müssen nachweisen, dass alle neuen Fahrzeugtypen mit fest eingebautem eCall ausgerüstet sind.",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "Die Hersteller müssen nachweisen, dass alle neuen Fahrzeugtypen, auf die in Artikel 2 Bezug genommen wird"
+  },
+  {
+   "key": "ecallAb",
+   "t": "eCall: Geltung der Ausrüstungsvorschriften ab",
+   "v": null,
+   "u": null,
+   "text": "31. März 2018",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "Alle anderen als die in Absatz 2 dieses Artikels genannten Artikel gelten ab dem 31. März 2018."
+  },
+  {
+   "key": "ecallAuto",
+   "t": "eCall: automatische und manuelle Auslösung über 112",
+   "v": null,
+   "u": null,
+   "text": "Automatisch bei schwerem Unfall (Sensoren), zusätzlich von Hand auslösbar",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "dass bei einem schweren Unfall, der durch Aktivierung eines oder mehrerer Sensoren oder Prozessoren im Fahrzeug erkannt wird und der sich auf dem Gebiet der Europäischen Union ereignet, automatisch ein eCall über die einheitliche europäische Notrufnummer 112 ausgelöst wird."
+  },
+  {
+   "key": "ecall112",
+   "t": "eCall: Notrufnummer",
+   "v": 112,
+   "u": "Rufnummer",
+   "text": null,
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "ein eCall über die einheitliche europäische Notrufnummer 112 auch von Hand ausgelöst werden kann."
+  },
+  {
+   "key": "ecallSystem",
+   "t": "eCall: Definition bordeigenes System",
+   "v": null,
+   "u": null,
+   "text": "Übermittelt über öffentliche Mobilfunknetze einen Mindestdatensatz und baut eine Tonverbindung zur Notrufabfragestelle auf.",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "durch das über öffentliche Mobilfunknetze ein Mindestdatensatz übermittelt und eine auf die Nummer 112 gestützte Tonverbindung zwischen den Fahrzeuginsassen und einer eCall-Notrufabfragestelle hergestellt wird"
+  },
+  {
+   "key": "ecallMSD",
+   "t": "eCall: Mindestdatensatz (MSD)",
+   "v": null,
+   "u": null,
+   "text": "Informationen nach EN 15722:2011; keine weiteren Daten",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "Der vom auf dem 112-Notruf basierenden bordeigenen eCall-System übermittelte MSD enthält ausschließlich die Mindestinformationen gemäß der Norm EN 15722:2011"
+  },
+  {
+   "key": "ecallSpur",
+   "t": "eCall: keine Rückverfolgung",
+   "v": null,
+   "u": null,
+   "text": "nicht rückverfolgbar, keine dauerhafte Verfolgung",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "Die Hersteller tragen dafür Sorge, dass das auf dem 112-Notruf basierende bordeigene eCall-System nicht rückverfolgbar ist und dass keine dauerhafte Verfolgung erfolgt."
+  },
+  {
+   "key": "ecallPos",
+   "t": "eCall: gespeicherte Positionen",
+   "v": 3,
+   "u": "Positionen",
+   "text": null,
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "Lediglich die drei letzten Positionen des Fahrzeugs dürfen gespeichert werden, soweit es für die Bestimmung der momentanen Position und der Fahrtrichtung zum Zeitpunkt des Vorfalls unerlässlich ist."
+  },
+  {
+   "key": "ecallVorher",
+   "t": "eCall: Daten vor Auslösung",
+   "v": null,
+   "u": null,
+   "text": "vor Auslösung für keine Einrichtung außerhalb des Systems zugänglich",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "Bevor der eCall ausgelöst wird, dürfen diese Daten außerhalb des auf dem 112-Notruf basierenden bordeigenen eCall-Systems für keine Einrichtung zugänglich sein."
+  },
+  {
+   "key": "ecallGNSS",
+   "t": "eCall: Ortung",
+   "v": null,
+   "u": null,
+   "text": "Empfänger kompatibel mit Galileo und EGNOS",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "Die Hersteller tragen dafür Sorge, dass die Empfänger in den auf dem 112-Notruf basierenden bordeigenen eCall-Systemen mit den von Galileo und EGNOS erbrachten Ortungsdiensten kompatibel sind."
+  },
+  {
+   "key": "ecallBA",
+   "t": "eCall: Information in der Betriebsanleitung",
+   "v": null,
+   "u": null,
+   "text": "u. a. Rechtsgrundlage, standardmäßig automatische Aktivierung, keine dauerhafte Verfolgung",
+   "s": "belegt",
+   "q": "vo2015-758",
+   "zitat": "Die Hersteller geben in der Betriebsanleitung klare und umfassende Informationen über die Verarbeitung von Daten durch das auf dem 112-Notruf basierende bordeigene eCall-System."
+  },
+  {
+   "key": "rdsOszi",
+   "t": "Prüfung von Raddrehzahlsensoren mit dem Oszilloskop",
+   "v": null,
+   "u": null,
+   "text": "Induktiver Sensor: Sinussignal in ausreichender Stärke; Hallgeber: Versorgungsspannung und Rechtecksignal abhängig von der Radumfangsgeschwindigkeit prüfen.",
+   "s": "belegt",
+   "q": "hella-rds2000",
+   "zitat": "Die Überprüfung mit einem Oszilloskop muß ein Sinussignal in ausreichender stärke ergeben. Bei einem Hallgeber ist lediglich die Signal-spannung in Form eines Rechtecksignal und die Versorgungsspannung zu überprüfen."
+  },
+  {
+   "key": "rdsAbstand",
+   "t": "Abstand Sensor – Impulsrad",
+   "v": null,
+   "u": null,
+   "text": "Der Abstand zwischen Sensor und Impulsrad ist durch die Achskonstruktion vorgegeben; bei der Montage auf korrekten Abstand und Sitz achten.",
+   "s": "belegt",
+   "q": "hella-rds-ki",
+   "zitat": "Der Abstand (A) zwischen Sensor und Impulsrad wird durch die Achskonstruktion vorgegeben",
+   "n": "Hella TI 2000: „Auf korrekten Abstand zum Geberrad und Sitz des Sensors achten.“"
+  },
+  {
+   "key": "absespSicht",
+   "t": "ABS/ESP-Fehlersuche: Sichtprüfung zuerst",
+   "v": null,
+   "u": null,
+   "text": "Vor aufwendiger Diagnose immer Sichtprüfung (Undichtigkeiten, beschädigte Bauteile); danach Diagnosegerät: Fehlerspeicher, Istwerte, Stellglieddiagnose, Grundeinstellung.",
+   "s": "belegt",
+   "q": "hella-absesp",
+   "zitat": "A visual inspection should always be carried out in every case before complex and time-consuming diagnostics work is undertaken. During such inspection, particular attention should be paid to checking whether any leaks are present or whether components are damaged."
+  },
+  {
+   "key": "absespLampe",
+   "t": "ABS/ESP-Ausfall: Anzeige",
+   "v": null,
+   "u": null,
+   "text": "Ein Ausfall des ABS/ESP-Systems wird durch dauerhaft leuchtende Kontrollleuchte angezeigt.",
+   "s": "belegt",
+   "q": "hella-absesp",
+   "zitat": "If the ABS/ESP system fails, this will be indicated by the control lamp lighting up permanently."
+  },
+  {
+   "key": "keylessNotschl",
+   "t": "Keyless: mechanischer Notschlüssel",
+   "v": null,
+   "u": null,
+   "text": "Der ID-Geber enthält einen mechanischen Notschlüssel, mit dem z. B. bei leerer Senderbatterie die Fahrertür entriegelt werden kann.",
+   "s": "belegt",
+   "q": "hella-keyless",
+   "zitat": "It also contains a mechanical emergency key that can be used to unlock the driver door if the battery in the radio transmitter runs out, for example."
+  },
+  {
+   "key": "keylessInnen",
+   "t": "Keyless: Innen/Außen-Unterscheidung",
+   "v": null,
+   "u": null,
+   "text": "Der ID-Geber misst die empfangene LF-Feldstärke in allen drei Raumrichtungen und kann so Innenraum und Außenbereich unterscheiden.",
+   "s": "belegt",
+   "q": "hella-keyless",
+   "zitat": "A 3D LF antenna and an LF pre-selector IC with an integrated microcontroller allow precise measurement of the received field strengths in all three spatial directions. This enables the system to differentiate precisely between the interior and exterior of the vehicle."
+  },
+  {
+   "key": "keylessBatt",
+   "t": "Keyless: Batterieüberwachung im ID-Geber",
+   "v": null,
+   "u": null,
+   "text": "Bei kritischem Batteriezustand des ID-Gebers erscheint eine Warnmeldung im Fahrzeugdisplay.",
+   "s": "belegt",
+   "q": "hella-keyless",
+   "zitat": "If the battery condition reaches a critical level, a warning message appears on the vehicle’s display."
+  },
+  {
+   "key": "pyro3Abs2",
+   "t": "PyroTG 2010 § 3 Abs. 2: Ausnahmen für Besitz und Verwendung",
+   "v": null,
+   "u": null,
+   "text": "Die Bestimmungen des 3. Hauptstücks über Besitz und Verwendung gelten u. a. nicht für gewerberechtlich Befugte nach Z 5 und deren betriebsintern hinreichend unterwiesene Beschäftigte nach Z 6, soweit sie im Rahmen dieser Tätigkeit damit umgehen.",
+   "s": "belegt",
+   "q": "pyrotg",
+   "zitat": "Dieses Bundesgesetz findet hinsichtlich der im 3. Hauptstück enthaltenen Bestimmungen betreffend Besitz und Verwendung durch sowie Überlassung an keine Anwendung auf"
+  },
+  {
+   "key": "r21Auto",
+   "t": "UN R21: Reversiereinrichtung statt Betriebseinschränkungen",
+   "v": null,
+   "u": null,
+   "text": "Ist ein elektrisch betätigtes Fenster, Dach oder eine Trennwand mit Reversiereinrichtung ausgerüstet, entfallen die Einschränkungen des Normalbetriebs nach Absatz 5.8.2.",
+   "s": "belegt",
+   "q": "unr21",
+   "zitat": "None of the requirements in paragraph 5.8.2 shall apply, if a power-operated window/roof panel system/partition system is fitted with an auto-reversing device."
+  },
+  {
+   "key": "r21OneTouch",
+   "t": "UN R21: Ein-Tipp-Schließen ohne Reversiereinrichtung",
+   "v": null,
+   "u": null,
+   "text": "Ein-Tipp-Schließen ist (ohne Reversiereinrichtung) nur für das Fenster der Fahrertür und das Dach erlaubt.",
+   "s": "belegt",
+   "q": "unr21",
+   "zitat": "One-touch closing shall be permitted only for the power-operated window of the driver’s door and the roof panel"
+  },
+  {
+   "key": "airbagHeiss",
+   "t": "Ausgelöste Airbags und Gurtstraffer sind heiß",
+   "v": null,
+   "u": null,
+   "text": "Unmittelbar nach dem Auslösen sind Airbags und Gurtstraffer sehr heiß; Wartezeit vor dem Anfassen nach Herstellervorgabe.",
+   "s": "herstellerabhaengig",
+   "q": "tesla-srs",
+   "zitat": "Unmittelbar nach dem Auslösen sind Airbags und Gurtstraffer sehr heiß.",
+   "n": "Die Herstellerunterlage nennt eine Mindestzeit; sie gilt nur für dieses Fahrzeug, deshalb im Text „nach Herstellervorgabe“."
+  },
+  {
+   "key": "srsHV",
+   "t": "Abschalten vor SRS-Arbeiten bei Hochvoltfahrzeug (Beispiel)",
+   "v": null,
+   "u": null,
+   "text": "Vor Arbeiten am SRS führt die Herstellerunterlage des Beispielfahrzeugs das HV-Abschaltverfahren durch und wartet die Entladung der Energiespeicherkondensatoren ab.",
+   "s": "belegt",
+   "q": "tesla-srs",
+   "zitat": "Führen Sie das HV-Abschaltverfahren von Fahrzeugen durch.",
+   "n": "HV-Arbeitsschritte nur mit Qualifikation und nach Herstellervorgabe."
+  },
+  {
+   "key": "obdPin2u10",
+   "t": "OBD-Buchse: Pin 2 und 10",
+   "v": null,
+   "u": null,
+   "text": "Datenübertragung nach SAE J1850",
+   "s": "belegt",
+   "q": "msm",
+   "zitat": "Pin 2 + 10 Datenübertragung nach SAE J 1850"
+  },
+  {
+   "key": "ngEcallTyp",
+   "t": "Next Generation eCall: neue Typgenehmigungen",
+   "v": null,
+   "u": null,
+   "text": "ab 1. Jänner 2026 nur noch nach der geänderten Fassung der VO (EU) 2015/758",
+   "s": "belegt",
+   "q": "vo2024-1180",
+   "zitat": "Ab dem 1. Januar 2026 versagen die nationalen Behörden die Erteilung neuer Typgenehmigungen oder Erweiterungen bestehender Genehmigungen für Fahrzeuge, Systeme, Bauteile oder selbstständige technische Einheiten, wenn diese der Verordnung (EU) 2015/758 in der durch die vorliegende Verordnung geänderten Fassung nicht entsprechen."
+  },
+  {
+   "key": "ngEcallNeu",
+   "t": "Next Generation eCall: neue Fahrzeuge",
+   "v": null,
+   "u": null,
+   "text": "ab 1. Jänner 2027 Übereinstimmungsbescheinigung ohne CEN/TS 17184:2022 und CEN/TS 17240:2018 nicht mehr gültig",
+   "s": "belegt",
+   "q": "vo2024-1180",
+   "zitat": "Mit Wirkung vom 1. Januar 2027 betrachten die nationalen Behörden bei Neufahrzeugen, die nach dem 31. März 2018 gemäß der Verordnung (EU) 2015/758 genehmigt wurden und die nicht den technischen Spezifikationen von CEN/TS 17184:2022 und CEN/TS 17240:2018 entsprechen, die Übereinstimmungsbescheinigungen als nicht mehr gültig"
+  },
+  {
+   "key": "vo2144CodeB",
+   "t": "VO (EU) 2019/2144 Anhang II, Code B",
+   "v": null,
+   "u": null,
+   "text": "neue Typen ab 6. Juli 2022, Zulassung neuer Fahrzeuge ab 7. Juli 2024",
+   "s": "belegt",
+   "q": "vo2019-2144",
+   "zitat": "B: Tag der Verweigerung der EU-Typgenehmigung: 6. Juli 2022 Tag des Verbots der Zulassung von Kraftfahrzeugen sowie der Markteinführung und der Inbetriebnahme von Bauteilen und selbständigen technischen Einheiten: 7. Juli 2024"
+  },
+  {
+   "key": "vo2144CodeC",
+   "t": "VO (EU) 2019/2144 Anhang II, Code C",
+   "v": null,
+   "u": null,
+   "text": "neue Typen ab 7. Juli 2024, Zulassung neuer Fahrzeuge ab 7. Juli 2026",
+   "s": "belegt",
+   "q": "vo2019-2144",
+   "zitat": "C: Tag der Verweigerung der EU-Typgenehmigung: 7. Juli 2024 Tag des Verbots der Zulassung von Kraftfahrzeugen sowie der Markteinführung und der Inbetriebnahme von Bauteilen und selbständigen technischen Einheiten: 7. Juli 2026"
+  }
+ ],
+ "themen": [
+  {
+   "id": "ek-obd",
+   "titel": "OBD-Diagnose: Stecker, Protokolle, Fehlercodes und Zugangsrecht",
+   "gebiet": "Diagnose und Assistenz",
+   "quellen": [
+    "msm",
+    "intrepid",
+    "iso15031-3",
+    "iso15031-5",
+    "iso15031-6",
+    "iso14229-1",
+    "vo2018-858",
+    "vo2021-1244",
+    "hella-adas"
+   ],
+   "funktion": "<p><b>OBD</b> (On-Board-Diagnose) bedeutet: Das Motorsteuergerät überwacht laufend selbst, ob die abgasrelevanten Bauteile richtig arbeiten. Gemessen wird dabei nicht das Abgas, sondern die <b>Funktion der Bauteile</b> (Sensoren, Stellglieder, Katalysator, Lambdasonden). Erkennt das Steuergerät eine Abweichung, speichert es einen <b>Fehlercode</b> (DTC, Diagnostic Trouble Code) samt Umgebungsdaten und schaltet bei bestätigten abgasrelevanten Fehlern die <b>Fehlerlampe</b> (MIL, Malfunction Indicator Light, Motorsymbol) ein. Über die genormte Diagnosesteckdose kann jedes OBD-fähige Auslesegerät („Scan Tool“) diese Daten herstellerübergreifend lesen.</p><p><b>Wichtigster Denkschritt für die Diagnose:</b> Ein Fehlercode beschreibt, was das Steuergerät <b>an seinem eigenen Eingang</b> gesehen hat. ISO 15031-6 definiert „low input“ als Spannung, Frequenz oder andere Größe, gemessen am Eingangspin des Steuergeräts, die unter dem normalen Bereich liegt. Der Code „Signal zu niedrig“ heißt also nur: Am Steuergerät kommt zu wenig an. Ursache kann der Sensor sein, genauso aber Leitung, Stecker, Masse oder Versorgung. Bei vernetzten Systemen kann der Eintrag sogar in einem anderen Steuergerät stehen als im verursachenden Bauteil, etwa im Gateway oder im Steuergerät, das die Sensordaten zusammenführt (Hella). Merksatz: <b>Fehlerspeicher ist ein Hinweis, kein Urteil über ein Bauteil.</b></p><p><b>Rechtsrahmen:</b> Nach Art. 61 Abs. 1 VO (EU) 2018/858 müssen Hersteller unabhängigen Wirtschaftsakteuren – dazu zählen freie Reparaturbetriebe – uneingeschränkten, standardisierten und diskriminierungsfreien Zugang zu OBD-Informationen, Diagnosegeräten, Software-Downloads sowie Reparatur- und Wartungsinformationen (RMI) gewähren, auch zu Ferndiagnosediensten. Für <b>sicherheitsrelevante RMI</b> (alles, was Diebstahl und Wegfahren verhindert, z. B. Schlüssel und Wegfahrsperre) gilt seit 30. Juli 2023 das SERMI-Verfahren nach der Delegierten VO (EU) 2021/1244: Der Betrieb wird zugelassen, die einzelne Mitarbeiterin bzw. der einzelne Mitarbeiter persönlich autorisiert, beides für 60 Monate.</p>",
+   "aufbau": "<h3>Diagnosesteckdose nach ISO 15031-3 / SAE J1962</h3><p>Die Steckdose ist 16-polig. Genormt sind:</p><table class='tab'><thead><tr><th>Pin</th><th>Belegung</th></tr></thead><tbody><tr><td>2 / 10</td><td>Datenleitungen nach SAE J1850</td></tr><tr><td>4</td><td>Fahrzeugmasse</td></tr><tr><td>5</td><td>Signalmasse (Bezugsmasse der Datenleitungen)</td></tr><tr><td>6 / 14</td><td>CAN-High / CAN-Low</td></tr><tr><td>7 / 15</td><td>K-Leitung / L-Leitung nach ISO 9141-2</td></tr><tr><td>16</td><td>Batterie-Plus; nach SAE J1962 ungeschaltet (Dauerplus), bei manchen Fahrzeugen über Klemme 15 geschaltet</td></tr></tbody></table><p>Die übrigen Pins darf der Hersteller selbst belegen. ISO 15031-3 verweist zusätzlich auf eine Ethernet-Belegung nach ISO 13400-4; über diesen schnellen Zugang wird bei neueren Fahrzeugen programmiert.</p><h3>Protokolle</h3><p>Für die abgasrelevante Diagnose nennt ISO 15031-5 die Protokolle ISO 9141-2 und ISO 14230-4 (beide über K-Leitung), SAE J1850 und ISO 15765-4 (Diagnose über CAN). Für die herstellerspezifische Diagnose aller Steuergeräte wird <b>UDS</b> (Unified Diagnostic Services, ISO 14229-1) verwendet: Ein Tester (Client) steuert damit Diagnosefunktionen im Steuergerät (Server), etwa Fehler lesen und löschen, Messwerte lesen, Stellglieder ansteuern.</p><h3>OBD-Services (früher „Modi“)</h3><table class='tab'><thead><tr><th>Service</th><th>Inhalt</th></tr></thead><tbody><tr><td>01</td><td>aktuelle Messwerte (Istwerte), auch Readiness</td></tr><tr><td>02</td><td>Freeze Frame: Betriebsdaten im Moment des Fehlers</td></tr><tr><td>03</td><td>bestätigte abgasrelevante Fehlercodes</td></tr><tr><td>04</td><td>Löschen von Fehlercodes, Freeze Frames und Readiness</td></tr><tr><td>07</td><td>noch nicht bestätigte (sporadische) Fehler</td></tr><tr><td>09</td><td>Fahrzeuginformation, z. B. Fahrgestellnummer</td></tr></tbody></table><h3>Aufbau des Fehlercodes</h3><p>Fünfstellig, z. B. P0400 (Abgasrückführung, Funktionsstörung). 1. Stelle: P Antrieb, C Fahrwerk, B Karosserie, U Netzwerk. 2. Stelle: 0 bis 3. Bei P-Codes: 0 und 2 = genormter (ISO/SAE-)Code, 1 = herstellerspezifisch, 3 = teils herstellerspezifisch, teils für ISO/SAE reserviert. Bei B-, C- und U-Codes ist die 0 genormt, 1 und 2 sind herstellerspezifisch. Bei P-Codes nennt die 3. Stelle die Baugruppe, z. B. 3 = Zündsystem/Verbrennungsaussetzer. Gezählt wird hexadezimal, damit mehr Codes Platz haben.</p><h3>Readiness-Code</h3><p>Er zeigt, ob die Prüfroutinen (z. B. Katalysator, Lambdasonden, Abgasrückführung) seit dem letzten Löschen oder Steuergerätetausch durchgelaufen sind. Er sagt <b>nicht</b>, ob ein Fehler vorliegt. Die Fahrbedingungen, unter denen die Routinen laufen, legt der Hersteller fest.</p>",
+   "fehler": "<dl><dt>Fehlerlampe leuchtet, Code „Signal zu niedrig“ für einen Sensor (z. B. P0117 Kühlmittel-Temperatursensor)</dt><dd>Der Code beschreibt das Eingangssignal am Steuergerät. Prüfung: Freeze Frame sichern, Istwert auf Plausibilität ansehen, dann nach Schaltplan Versorgung, Masse und Signal am Sensorstecker und am Steuergerätestecker messen. Erst wenn Leitungen und Versorgung in Ordnung sind, ist der Sensor verdächtig.</dd><dt>Fehlerlampe blinkt</dt><dd>Blinken bedeutet Fehler wie Zündaussetzer, die den Katalysator schädigen können. Kunden informieren, Fahrzeug schonen, Verbrennungsaussetzer gezielt eingrenzen (Zündung, Einspritzung, Kompression).</dd><dt>Scan Tool startet nicht oder findet kein Steuergerät</dt><dd>Zuerst die Versorgung des Testers an der Buchse messen: Pin 16 gegen Pin 4. Fehlt sie, Sicherung und Leitung nach Schaltplan prüfen. Ist sie vorhanden, Protokoll und Fahrzeugauswahl im Tester prüfen, dann die CAN-Leitungen an Pin 6 und 14.</dd><dt>Fehler kommt nach dem Löschen sofort wieder</dt><dd>Löschen ist keine Reparatur. Laut MS Motorservice ist Löschen nur zulässig, wenn danach repariert und ein neuer Fahrzyklus gefahren wird. Ursache zuerst finden.</dd><dt>Fehlerspeicher leer, aber Readiness „nicht abgeschlossen“</dt><dd>Typisch nach Löschen, Batterie abklemmen oder Steuergerätetausch: Die Prüfroutinen sind noch nicht gelaufen. Fahrzyklus nach Herstellervorgabe fahren und erneut auslesen. Bei der Abgasuntersuchung wird der Readiness-Code ausgelesen (Angabe einer deutschen Herstellerbroschüre; das österreichische Prüfverfahren bei der § 57a-Begutachtung ist hier nicht belegt).</dd><dt>Code steht im Gateway oder in einem anderen Steuergerät als erwartet</dt><dd>Bei Sensorfusion kann der Eintrag im zentralen Assistenz- oder Gateway-Steuergerät landen (Hella). Systemübergreifend diagnostizieren: alle Steuergeräte auslesen, Busstrukturplan lesen.</dd><dt>Code P1xxx: generischer Tester zeigt keinen Text</dt><dd>Herstellerspezifischer Code. Bedeutung und Prüfplan aus den Herstellerunterlagen, die nach Art. 61 VO (EU) 2018/858 auch freien Werkstätten zugänglich sein müssen.</dd></dl><p><b>Diagnosestrategie:</b> Beanstandung genau aufnehmen → alle Fehlerspeicher mit Freeze Frame sichern → Istwerte und Plausibilität → gezielt messen (Schaltplan, Steuergerätepin) → Ursache beheben → löschen → Fahrzyklus → erneut auslesen und dokumentieren.</p>",
+   "faelle": [
+    {
+     "id": "ek-obd-1",
+     "titel": "Tester bleibt dunkel",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Du steckst das Scan Tool an die OBD-Buchse eines Pkw an. Das Gerät bekommt keinen Strom und bleibt dunkel. Ein anderes Fahrzeug funktioniert mit demselben Tester. Zwischen welchen Pins der Fahrzeugbuchse misst du zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zwischen Pin 16 und Pin 4"
+      },
+      {
+       "id": "b",
+       "text": "Zwischen Pin 6 und Pin 14",
+       "warum": "Das sind CAN-High und CAN-Low; dort liegt das Datensignal, nicht die Versorgung des Testers."
+      },
+      {
+       "id": "c",
+       "text": "Zwischen Pin 7 und Pin 15",
+       "warum": "Das sind K- und L-Leitung für ältere Protokolle; sie versorgen den Tester nicht."
+      },
+      {
+       "id": "d",
+       "text": "Zwischen Pin 5 und Pin 14",
+       "warum": "Pin 5 ist zwar Signalmasse, Pin 14 aber CAN-Low; eine Versorgungsspannung lässt sich so nicht prüfen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Pin 16 führt Batterie-Plus, Pin 4 ist Fahrzeugmasse. Wenn der Tester dunkel bleibt, fehlt meist diese Versorgung, z. B. wegen einer Sicherung. Erst wenn Spannung anliegt, lohnt die Prüfung der Datenleitungen an Pin 6 und 14."
+    },
+    {
+     "id": "ek-obd-2",
+     "titel": "Signal zu niedrig – und jetzt?",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Fehlerlampe an. Gespeichert: P0117 „Kühlmittel-Temperatursensor – Signal zu niedrig“, Status bestätigt. Der Kunde will den Sensor sofort getauscht haben. Was ist dein nächster fachlich richtiger Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sensor tauschen, Fehler löschen und den Kunden fahren lassen",
+       "warum": "Der Code beschreibt das Signal am Steuergerät; Leitung, Stecker oder Masse können genauso die Ursache sein."
+      },
+      {
+       "id": "b",
+       "text": "Freeze Frame sichern und Signal, Versorgung und Masse nach Schaltplan messen"
+      },
+      {
+       "id": "c",
+       "text": "Fehler löschen und abwarten, ob er beim nächsten Fahren wiederkommt",
+       "warum": "Löschen ohne Ursache verwirft die Freeze-Frame-Daten und ist keine Reparatur."
+      },
+      {
+       "id": "d",
+       "text": "Motorsteuergerät neu programmieren, weil der Code im Steuergerät steht",
+       "warum": "Der Speicherort des Codes sagt nichts darüber, dass das Steuergerät selbst defekt ist."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "„Signal zu niedrig“ heißt nach ISO 15031-6: Die am Eingangspin des Steuergeräts gemessene Größe liegt unter dem Normalbereich. Deshalb werden zuerst die Umgebungsdaten gesichert und dann Leitung, Versorgung, Masse und Signal gemessen. Erst danach wird über einen Bauteiltausch entschieden."
+    },
+    {
+     "id": "ek-obd-3",
+     "titel": "Daten im Fehlermoment",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Fehler tritt nur sporadisch auf. Du willst wissen, bei welcher Drehzahl, Last und Kühlmitteltemperatur er gespeichert wurde. Welchen OBD-Service nutzt du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Service 01 (aktuelle Istwerte)",
+       "warum": "Service 01 zeigt die Werte jetzt, nicht die Werte im Moment der Fehlerspeicherung."
+      },
+      {
+       "id": "b",
+       "text": "Service 02 (Freeze Frame)"
+      },
+      {
+       "id": "c",
+       "text": "Service 04 (Fehler löschen)",
+       "warum": "Service 04 löscht Fehlercodes und Freeze Frames – genau die gesuchten Daten wären dann weg."
+      },
+      {
+       "id": "d",
+       "text": "Service 09 (Fahrzeuginformation)",
+       "warum": "Service 09 liefert Fahrzeugdaten wie die Fahrgestellnummer, keine Betriebsdaten zum Fehler."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Service 02 liefert die „Freeze Frame“-Daten, also die Betriebsbedingungen, unter denen der Fehler gespeichert wurde. Damit lässt sich ein sporadischer Fehler gezielt nachstellen, etwa bei einer Probefahrt unter denselben Bedingungen."
+    },
+    {
+     "id": "ek-obd-4",
+     "titel": "Unbekannter Code",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein einfacher Universaltester zeigt den Code P1xxx ohne Klartext an. Was sagt dir die zweite Stelle, und wie gehst du weiter vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Fahrwerksfehler; Raddrehzahlsensoren prüfen",
+       "warum": "Die erste Stelle P steht für Antrieb, Fahrwerkscodes beginnen mit C."
+      },
+      {
+       "id": "b",
+       "text": "Genormter Code; Bedeutung in der ISO-Liste suchen",
+       "warum": "Die 1 an zweiter Stelle kennzeichnet einen herstellerspezifischen Code; genormte P-Codes haben dort 0 oder 2."
+      },
+      {
+       "id": "c",
+       "text": "Herstellercode; Bedeutung aus Herstellerunterlagen holen"
+      },
+      {
+       "id": "d",
+       "text": "Netzwerkfehler; CAN-Leitungen an Pin 6 und 14 messen",
+       "warum": "Netzwerkcodes beginnen mit U; die zweite Stelle sagt nichts über den Bus."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "P steht für Antrieb, die 1 an zweiter Stelle für einen herstellerspezifischen Code. Seine Bedeutung und der Prüfplan stehen in den Herstellerunterlagen bzw. im Herstellertester. Nach Art. 61 VO (EU) 2018/858 müssen diese Informationen auch freien Werkstätten zugänglich sein."
+    },
+    {
+     "id": "ek-obd-5",
+     "titel": "Kein Fehler, trotzdem nicht bereit",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde kommt nach einem Batterietausch zur Überprüfung, bevor er zur Begutachtung fährt. Fehlerspeicher: leer. Readiness: Katalysator und Lambdasonden „nicht abgeschlossen“, alle anderen Monitore abgeschlossen. Was folgerst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Katalysator defekt, weil sein Monitor nicht abgeschlossen ist",
+       "warum": "Readiness sagt nur, ob die Prüfung gelaufen ist, nicht ob ein Fehler vorliegt."
+      },
+      {
+       "id": "b",
+       "text": "Prüfroutinen noch nicht gelaufen; Fahrzyklus nach Vorgabe fahren"
+      },
+      {
+       "id": "c",
+       "text": "Steuergerät hat Daten verloren und muss getauscht werden",
+       "warum": "Das Zurücksetzen nach einer Spannungsunterbrechung ist normal und kein Steuergerätedefekt."
+      },
+      {
+       "id": "d",
+       "text": "Mit Service 04 erneut löschen, dann sind alle Monitore bereit",
+       "warum": "Service 04 setzt die Readiness zurück – sie wird danach erst recht „nicht abgeschlossen“ zeigen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Der Readiness-Code zeigt, ob seit dem letzten Löschen bzw. seit einer Spannungsunterbrechung alle Prüfroutinen ein Ergebnis haben. Er gibt keine Auskunft über Fehler. Die Routinen laufen nur unter herstellerabhängigen Fahrbedingungen; danach wird erneut ausgelesen."
+    },
+    {
+     "id": "ek-obd-6",
+     "titel": "Schlüssel in der freien Werkstatt",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Eine Kundin will einen Ersatzschlüssel in deiner freien Werkstatt anlernen lassen. Dafür sind sicherheitsrelevante Reparatur- und Wartungsinformationen (RMI) des Herstellers nötig. Was gilt nach EU-Recht?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur Vertragswerkstätten dürfen Schlüssel anlernen, freie Betriebe nie",
+       "warum": "Art. 61 VO (EU) 2018/858 verlangt Zugang auch für unabhängige Betriebe, für Sicherheitsfunktionen über SERMI."
+      },
+      {
+       "id": "b",
+       "text": "Jeder mit passendem Tester darf es ohne weitere Voraussetzung tun",
+       "warum": "Für sicherheitsrelevante RMI braucht es Zulassung des Betriebs und Autorisierung der Person."
+      },
+      {
+       "id": "c",
+       "text": "Zugang über SERMI: Betrieb zugelassen, Person persönlich autorisiert"
+      },
+      {
+       "id": "d",
+       "text": "Der Hersteller darf ablehnen, weil die Regeln nur Abgasbauteile betreffen",
+       "warum": "Art. 61 umfasst ausdrücklich Reparatur- und Wartungsinformationen und das Sicherheitssystem, nicht nur Abgas."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Art. 61 Abs. 1 VO (EU) 2018/858 verpflichtet Hersteller zu Zugang für unabhängige Wirtschaftsakteure, auch für Arbeiten am Sicherheitssystem. Für Diebstahlschutzfunktionen gilt seit 30. Juli 2023 das SERMI-Verfahren (Delegierte VO (EU) 2021/1244): Der Betrieb wird zugelassen, die Mitarbeiterin bzw. der Mitarbeiter autorisiert, jeweils für 60 Monate."
+    },
+    {
+     "id": "ek-obd-7",
+     "titel": "Kunde mit Fehlercodeliste",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde hat mit einem Billig-Adapter den Code für ein Bauteil ausgelesen, im Internet nachgesehen und verlangt nun nur den Teiletausch ohne Diagnosezeit. Wie berätst du ihn fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Teil tauschen wie gewünscht, der Code nennt das defekte Bauteil eindeutig",
+       "warum": "Der Code beschreibt ein Signal am Steuergerät; Leitung, Stecker oder Masse sind genauso mögliche Ursachen."
+      },
+      {
+       "id": "b",
+       "text": "Code ist Hinweis; vor dem Tausch Ursache messen, Kosten vorab nennen"
+      },
+      {
+       "id": "c",
+       "text": "Ablehnen, weil Codes aus fremden Geräten rechtlich nicht verwertbar sind",
+       "warum": "Es gibt keinen solchen Grundsatz; der Code ist ein brauchbarer Ausgangspunkt für die eigene Diagnose."
+      },
+      {
+       "id": "d",
+       "text": "Fehler löschen und dem Kunden sagen, das Problem sei damit behoben",
+       "warum": "Löschen beseitigt nur die Anzeige; laut MS Motorservice ist es nur mit nachfolgender Reparatur zulässig."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach ISO 15031-6 beschreibt ein Code wie „Signal zu niedrig“ eine Größe am Eingangspin des Steuergeräts, nicht den Zustand des Bauteils. Bei vernetzten Systemen kann der Eintrag sogar in einem anderen Steuergerät stehen (Hella). Ein Meisterbetrieb erklärt das, schätzt den Diagnoseaufwand vorab und vermeidet so teure Fehltausche."
+    },
+    {
+     "id": "ek-obd-8",
+     "titel": "Ablauf einer OBD-Fehlersuche",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Arbeitsschritte bei einer Fehlersuche mit gespeichertem abgasrelevantem Fehler in die fachlich richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Beanstandung mit dem Kunden aufnehmen (wann, wie oft, unter welchen Bedingungen)"
+      },
+      {
+       "id": "s2",
+       "text": "Alle Fehlerspeicher auslesen und Codes mit Freeze Frame sichern"
+      },
+      {
+       "id": "s3",
+       "text": "Istwerte auf Plausibilität prüfen und nach Schaltplan gezielt messen"
+      },
+      {
+       "id": "s4",
+       "text": "Ursache beheben"
+      },
+      {
+       "id": "s5",
+       "text": "Fehlerspeicher löschen"
+      },
+      {
+       "id": "s6",
+       "text": "Fahrzyklus fahren, Fehlerspeicher und Readiness erneut prüfen und dokumentieren"
+      }
+     ],
+     "erklaerung": "Die Umgebungsdaten müssen gesichert sein, bevor irgendetwas gelöscht wird, sonst gehen sie verloren. Gemessen wird vor dem Tausch, damit nicht auf Verdacht repariert wird. Gelöscht wird erst, wenn die Ursache behoben ist; MS Motorservice betont, dass Löschen nur zusammen mit einer Reparatur und einem anschließenden Fahrzyklus zulässig ist. Erst der Fahrzyklus zeigt, ob der Fehler wirklich weg ist."
+    },
+    {
+     "id": "ek-obd-9",
+     "titel": "Diagnosezeit verrechnen",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Die Fehlersuche hat 1 h 30 min gedauert. Der Stundensatz für Diagnosearbeit beträgt 96 € netto. Wie hoch ist der Nettobetrag für die Diagnosezeit? Runde auf ganze Cent.",
+     "einheit": "€",
+     "wert": 144,
+     "fehlbilder": [
+      {
+       "wert": 124.8,
+       "warum": "1 h 30 min wurde als 1,3 h gerechnet; 30 Minuten sind aber 0,5 Stunden."
+      },
+      {
+       "wert": 8640,
+       "warum": "Es wurde mit 90 Minuten statt mit 1,5 Stunden multipliziert; der Stundensatz gilt pro Stunde."
+      }
+     ],
+     "erklaerung": "Zeit in Stunden umrechnen: 30 min = 30 / 60 h = 0,5 h, also 1 h 30 min = 1,5 h. Betrag: 1,5 h × 96 €/h = 144,00 € netto."
+    }
+   ]
+  },
+  {
+   "id": "ek-steuergeraet",
+   "titel": "Steuergeräte: Versorgung, Pinbelegung, Codierung und Programmierung",
+   "gebiet": "Diagnose und Assistenz",
+   "quellen": [
+    "hella-klemmen",
+    "hella-masse",
+    "hella-kts",
+    "hella-airbag",
+    "herner",
+    "hella-bpc",
+    "hella-keyless",
+    "vcds-sfd",
+    "vo2018-858"
+   ],
+   "funktion": "<p>Ein Steuergerät ist ein kleiner Rechner: Es liest Sensoren ein, rechnet nach seinem Programm und steuert Stellglieder an. Damit das zuverlässig klappt, braucht es eine saubere <b>Spannungsversorgung</b> über genormte Klemmen nach DIN 72552: <b>Klemme 30</b> ist Plus direkt von der Batterie (Dauerplus, z. B. für Speicher und Weckfunktionen), <b>Klemme 15</b> ist Plus über Schalter bzw. Zündschloss, <b>Klemme 31</b> ist Fahrzeugmasse bzw. Batterie-Minus.</p><p>Viele Sensoren werden vom Steuergerät selbst versorgt: Es liefert eine Referenzspannung (am Sensorstecker typisch etwa 5 V, genaue Sollwerte nach Herstellervorgabe) und eine eigene <b>Signalmasse</b> und misst die zurückkommende Signalspannung. Das Steuergerät kann nur Spannungen vergleichen. Liegt in der Masseverbindung ein <b>Übergangswiderstand</b>, entsteht dort bei Stromfluss ein Spannungsabfall (U = R · I). Das verfälscht Messwerte und führt laut Hella zu Fehlfunktionen und Fehldiagnosen. Deshalb gehört die Masse genauso in die Prüfung wie das Plus.</p><p>Moderne Fahrzeuge haben mehrere Bussysteme. Ein <b>Gateway</b> ist ein Rechner, der Daten aus einem Netz in die Form eines anderen Netzes umsetzt (Herner/Riehl). Das zentrale Gateway ist oft auch der Zugang für Diagnose und Programmierung. Damit die Batterie im Stand nicht leer wird, schicken CAN-Botschaften die Steuergeräte in den <b>Sleep-Modus</b>; Signale wie Türkontakt oder Funkschlüssel wecken sie wieder (<b>Wake-up</b>).</p><p><b>Programmieren</b> (Flashen) heißt: ein neues Programm bzw. ein neuer Datenstand wird in das Steuergerät übertragen. <b>Codieren</b> heißt: bereits geladene Kennfelder, Länderausführungen oder Ausstattungen werden aktiviert. Beim Schreiben ins Fahrzeug ist eine Authentisierung nötig. Rechtlich müssen Hersteller nach Art. 61 VO (EU) 2018/858 auch freien Werkstätten Zugang zu Diagnosegeräten und Software-Downloads geben.</p>",
+   "aufbau": "<h3>Klemmen nach DIN 72552 (Auszug)</h3><table class='tab'><thead><tr><th>Klemme</th><th>Bedeutung</th></tr></thead><tbody><tr><td>30</td><td>Eingang von Batterie-Plus direkt</td></tr><tr><td>15</td><td>Batterie-Plus über Schalter, Zündschloss, Sicherung</td></tr><tr><td>31</td><td>Fahrzeugmasse, Batterie-Minus</td></tr><tr><td>50</td><td>Startersteuerung</td></tr></tbody></table><h3>Pinbelegung lesen und messen</h3><p>Die Belegung des Steuergerätesteckers steht im Schaltplan des Herstellers (Pin-Nummer, Leitungsfarbe, Signal). Gemessen wird am Pin mit <b>passenden Prüfspitzen oder einer Adapterleitung bzw. Pinbox</b>, die zwischen Stecker und Steuergerät geschaltet wird. Hella warnt ausdrücklich vor selbstgebauten Adaptern wie aufgebogenen Büroklammern: Sie beschädigen die empfindlichen Kontakte und verursachen neue, oft unbemerkte Fehler.</p><h3>Sensorstromkreis (Beispiel Temperatursensor)</h3><ul><li>Leitungen bei abgezogenem Steuergerätestecker auf Durchgang und Masseschluss prüfen.</li><li>Versorgung am abgezogenen Sensorstecker bei eingeschalteter Zündung messen (Referenzwert laut Hella etwa 5 V).</li><li>Fehlt sie: Versorgung und Masse des Steuergeräts nach Schaltplan prüfen.</li></ul><h3>Codierung und Programmierung – Voraussetzungen (Herner/Riehl)</h3><ul><li>Fahrzeug fehlerfrei: vorher Fehlerspeicher abfragen und reparieren.</li><li>Geeignetes Ladegerät mit Versorgungsfunktion anschließen (gleichmäßige Spannung ohne Spitzen), Herstellervorgaben beachten.</li><li>Verbraucher aus, Fahrzeug gesichert; Kabel statt Funkverbindung.</li><li>Während des Vorgangs keine Tür öffnen, keinen Klemmenwechsel, keine Verbraucher schalten.</li><li>Kunden vorher informieren: Funktionen und Bedienung können sich ändern, Einstellungen und Anpassungswerte können verloren gehen.</li><li>Alle Steuergeräte brauchen kompatible Software- und Codierstände.</li></ul><h3>Diebstahlschutz und Online-Zugang</h3><p>Steuergeräte der Wegfahrsperre lassen sich bei manchen Fahrzeugen nur online beim Hersteller anlernen (Hella, Beispiel VW Passat B6). Im VW-Konzern muss bei Fahrzeugen mit „Schutz Fahrzeug Diagnose“ (SFD, ab der Plattform MQB evo) ein Steuergerät für Anpassungen und Codierungen vorher mit einem Token freigeschaltet werden; laut VCDS-Wiki (Stand 2020) gibt es den Token nur über ein offizielles Herstellerkonto.</p>",
+   "fehler": "<dl><dt>Mehrere Sensorfehler gleichzeitig, sporadisch, oft bei Nässe oder hoher Last</dt><dd>Verdacht auf gemeinsame Masse oder Versorgung. Spannungsabfall an Masse- und Plusleitung <b>unter Last</b> messen, Masseverbindungen auf festen Sitz, Korrosion und Sauberkeit prüfen. Hella empfiehlt neben der Widerstandsprüfung ausdrücklich die Messung des Spannungsabfalls möglichst unter Last.</dd><dt>Am Sensorstecker keine Versorgungsspannung</dt><dd>Leitung vom Steuergerätepin zum Sensorstecker auf Durchgang und Kurzschluss prüfen, dann Versorgung (Klemme 30/15) und Masse (Klemme 31) des Steuergeräts selbst. Ein Steuergerät ohne eigene Versorgung kann keinen Sensor versorgen.</dd><dt>Neue Fehler nach einer Messung am Stecker</dt><dd>Aufgeweitete oder beschädigte Kontakte durch ungeeignete Prüfspitzen. Kontakte prüfen bzw. nach Herstellervorgabe instand setzen; künftig Adapterleitung verwenden.</dd><dt>Batterie über Nacht leer, Ruhestrom bleibt hoch</dt><dd>Ein Steuergerät verhindert das Einschlafen des Busses (Buswecker). Ruhestrom nach Ablauf der Einschlafzeit messen und Steuergeräte bzw. Sicherungen einzeln nacheinander trennen, bis der Strom fällt.</dd><dt>Programmierung bricht ab</dt><dd>Ursachen: zu niedrige Bordspannung ohne Ladegerät, geänderter Fahrzeugzustand (Tür, Klemme, Verbraucher), Funkverbindung. Im schlimmsten Fall ist das Steuergerät danach nicht mehr ansprechbar und muss getauscht werden.</dd><dt>Nach Steuergerätetausch Funktionen gestört</dt><dd>Software- oder Codierstand nicht kompatibel, Steuergerät nicht codiert oder nicht online angelernt (Wegfahrsperre). Herstellerablauf vollständig durchführen.</dd></dl><p><b>Strategie:</b> Erst Versorgung und Masse des Steuergeräts, dann Leitungen und Stecker, dann Sensor bzw. Stellglied, ganz zuletzt das Steuergerät selbst.</p>",
+   "faelle": [
+    {
+     "id": "ek-sg-1",
+     "titel": "Geschaltetes Plus",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Steuergerät soll nur bei eingeschalteter Zündung Spannung bekommen. An welcher Klemme nach DIN 72552 ist es dafür angeschlossen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Klemme 30",
+       "warum": "Klemme 30 ist Plus direkt von der Batterie, also auch bei ausgeschalteter Zündung vorhanden."
+      },
+      {
+       "id": "b",
+       "text": "Klemme 15"
+      },
+      {
+       "id": "c",
+       "text": "Klemme 31",
+       "warum": "Klemme 31 ist Fahrzeugmasse bzw. Batterie-Minus, kein Plus."
+      },
+      {
+       "id": "d",
+       "text": "Klemme 50",
+       "warum": "Klemme 50 ist die Startersteuerung und führt nur beim Starten Spannung."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Hella-Tabelle zu DIN 72552 ist Klemme 15 „Batterie Plus über Schalter, Zündschloss, Sicherung“. Klemme 30 ist Dauerplus, Klemme 31 Masse, Klemme 50 Startersteuerung."
+    },
+    {
+     "id": "ek-sg-2",
+     "titel": "Sensorstecker ohne Spannung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Fehler „Signal zu niedrig“ am Kühlmittel-Temperatursensor. Am abgezogenen Sensorstecker misst du bei gestecktem Steuergerät und eingeschalteter Zündung keine Spannung statt des Referenzwerts. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sensor tauschen, weil er keine Spannung liefert",
+       "warum": "Am abgezogenen Stecker misst du die Versorgung vom Steuergerät, nicht den Sensor."
+      },
+      {
+       "id": "b",
+       "text": "Leitung, Versorgung und Masse des Steuergeräts prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Steuergerät sofort tauschen, weil der Ausgang tot ist",
+       "warum": "Ohne Prüfung von Leitung, Versorgung und Masse des Steuergeräts ist das ein teurer Verdachtstausch."
+      },
+      {
+       "id": "d",
+       "text": "Messung bei ausgeschalteter Zündung wiederholen",
+       "warum": "Ohne Zündung ist das Steuergerät meist nicht aktiv und liefert keine Sensorversorgung."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Hella gibt am Sensorstecker einen Referenzwert von etwa 5 V an. Wird er nicht erreicht, sind laut Hella Spannungsversorgung und Masse des Steuergeräts nach Schaltplan zu prüfen – zusammen mit der Leitung zwischen Steuergerätepin und Sensorstecker."
+    },
+    {
+     "id": "ek-sg-3",
+     "titel": "Messen am Steckerpin",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kollege will die Signalspannung am Steuergerätestecker messen und dazu eine aufgebogene Büroklammer von hinten in den Stecker schieben. Was sagst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Passt, solange die Büroklammer gut isoliert ist",
+       "warum": "Das Problem ist nicht die Isolierung, sondern die mechanische Beschädigung der Kontakte."
+      },
+      {
+       "id": "b",
+       "text": "Passende Prüfspitzen oder Adapterleitung (Pinbox) verwenden"
+      },
+      {
+       "id": "c",
+       "text": "Passt, wenn danach der Fehlerspeicher gelöscht wird",
+       "warum": "Beschädigte Kontakte verursachen neue Fehler, die durch Löschen nicht verschwinden und oft unbemerkt bleiben."
+      },
+      {
+       "id": "d",
+       "text": "Nur mit abgeklemmter Batterie messen, dann ist es egal",
+       "warum": "Ohne Versorgung gibt es keine Signalspannung zu messen, und die Kontakte würden trotzdem beschädigt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Hella warnt ausdrücklich vor selbstgebauten Prüfadaptern wie aufgebogenen Büroklammern: Sie beschädigen die empfindlichen Steckkontakte und verursachen neue, oft unbemerkte Fehler. Richtig sind passende Prüfspitzen oder eine Adapterleitung, die zwischen Stecker und Steuergerät geschaltet wird."
+    },
+    {
+     "id": "ek-sg-4",
+     "titel": "Nachgerüstete Funktion",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Nach dem Einbau einer Anhängevorrichtung soll eine im Steuergerät bereits vorhandene Anhängerfunktion freigeschaltet werden. Wie nennt man diesen Vorgang?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Programmieren (Flashen)",
+       "warum": "Beim Programmieren wird ein neues Programm übertragen; hier ist die Funktion bereits geladen."
+      },
+      {
+       "id": "b",
+       "text": "Personalisieren",
+       "warum": "Personalisieren speichert Kundenwünsche wie Tippblinken, keine Ausstattungsänderung."
+      },
+      {
+       "id": "c",
+       "text": "Codieren"
+      },
+      {
+       "id": "d",
+       "text": "Grundeinstellung",
+       "warum": "Eine Grundeinstellung gleicht Sensoren oder Stellglieder ab, sie schaltet keine Ausstattung frei."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Codieren bedeutet laut Herner/Riehl, dass bereits geladene Kennfelder, Länderausführungen oder Fahrzeugausstattungen aktiviert werden. Programmieren überträgt dagegen einen neuen Datenstand in das Steuergerät."
+    },
+    {
+     "id": "ek-sg-5",
+     "titel": "Sporadische Fehler mehrerer Sensoren",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Motorsteuergerät meldet sporadisch unplausible Werte an drei verschiedenen Sensoren, besonders beim Starten und bei eingeschalteten Großverbrauchern. Die Sensoren selbst messen sich in Ordnung. Wo suchst du zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Alle drei Sensoren vorsorglich tauschen",
+       "warum": "Drei gleichzeitige Fehler deuten auf eine gemeinsame Ursache hin, nicht auf drei defekte Sensoren."
+      },
+      {
+       "id": "b",
+       "text": "Software des Steuergeräts beim Hersteller aktualisieren",
+       "warum": "Ein Softwarefehler erklärt nicht, warum die Fehler gerade bei hoher Last auftreten."
+      },
+      {
+       "id": "c",
+       "text": "Masse und Versorgung des Steuergeräts unter Last"
+      },
+      {
+       "id": "d",
+       "text": "Isolationswiderstand der Sensorleitungen messen",
+       "warum": "Ein Isolationsfehler einzelner Leitungen erklärt nicht, dass alle Fehler mit der Last zusammenhängen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Hella erzeugen Übergangswiderstände an Masseverbindungen Spannungsabfälle, die zu Fehlfunktionen und Fehldiagnosen führen. Weil der Spannungsabfall mit dem Strom steigt, ist er unter Last zu messen. Eine gemeinsame Masse oder Versorgung erklärt Fehler an mehreren Sensoren gleichzeitig."
+    },
+    {
+     "id": "ek-sg-6",
+     "titel": "Softwareupdate – was muss der Kunde wissen?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Für ein Infotainment- und Komfortproblem gibt es ein Softwareupdate des Herstellers. Welche Information musst du dem Kunden vor Beginn der Programmierung geben?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Dass sich nichts ändert, weil nur bekannte Fehler behoben werden",
+       "warum": "Neue Datenstände können sehr wohl Funktions- und Bedienungsänderungen bringen."
+      },
+      {
+       "id": "b",
+       "text": "Dass sich Funktionen ändern und Einstellungen verloren gehen können"
+      },
+      {
+       "id": "c",
+       "text": "Dass er während des Updates im Auto sitzen und die Zündung halten muss",
+       "warum": "Während der Programmierung darf der Fahrzeugzustand gerade nicht verändert werden."
+      },
+      {
+       "id": "d",
+       "text": "Dass ein Update ohne Ladegerät schneller und deshalb billiger ist",
+       "warum": "Ohne Ladegerät droht ein Programmierabbruch; ein geeignetes Ladegerät gehört dazu."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Herner/Riehl: Neue Programm- oder Codierdatenstände können Funktions- oder Bedienungsänderungen bewirken, über die der Kunde vorher zu informieren ist. Kundenspezifische Einstellungen und Anpassungswerte können verloren gehen. Das schützt vor Reklamationen und gehört zur Auftragsklärung."
+    },
+    {
+     "id": "ek-sg-7",
+     "titel": "Gebrauchtes Steuergerät vom Verwerter",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde bringt ein gebrauchtes Komfortsteuergerät aus einem Unfallfahrzeug mit. Es gehört bei seinem Fahrzeug zur Wegfahrsperre. Er will nur den Einbau bezahlen. Was klärst du vor der Annahme des Auftrags?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts – bei gleicher Teilenummer funktioniert es sofort nach dem Einbau",
+       "warum": "Steuergeräte der Wegfahrsperre sind fahrzeugbezogen angelernt und müssen neu angepasst werden."
+      },
+      {
+       "id": "b",
+       "text": "Ob es online beim Hersteller angelernt werden kann, samt Kosten"
+      },
+      {
+       "id": "c",
+       "text": "Nur ob das Gehäuse unbeschädigt ist",
+       "warum": "Ein intaktes Gehäuse sagt nichts über Software, Codierung und Wegfahrsperren-Anlernung."
+      },
+      {
+       "id": "d",
+       "text": "Ob man die Wegfahrsperre dauerhaft abschalten kann",
+       "warum": "Das Abschalten eines Diebstahlschutzes ist keine fachgerechte Reparatur."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Hella können Steuergeräte, die Teil der Wegfahrsperre sind, z. B. beim VW Passat B6 nur online angelernt werden. Dazu kommen kompatible Software- und Codierstände (Herner/Riehl). Wer das vorher klärt und die Kosten nennt, vermeidet Streit über eine „nicht funktionierende“ Reparatur."
+    },
+    {
+     "id": "ek-sg-8",
+     "titel": "Ablauf einer Steuergeräteprogrammierung",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte einer Steuergeräteprogrammierung über das Diagnosesystem in die fachlich richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Vorarbeiten: Fehlerspeicher abfragen und Fehler beheben, geeignetes Ladegerät anschließen, Verbraucher aus, Fahrzeug sichern"
+      },
+      {
+       "id": "s2",
+       "text": "Diagnosesystem per Kabel verbinden, Fahrzeug und Steuergeräte identifizieren"
+      },
+      {
+       "id": "s3",
+       "text": "Maßnahmenplan erstellen und prüfen"
+      },
+      {
+       "id": "s4",
+       "text": "Programmierung ablaufen lassen, ohne den Fahrzeugzustand zu ändern"
+      },
+      {
+       "id": "s5",
+       "text": "Fehlerspeicher erneut prüfen und Funktionen kontrollieren"
+      }
+     ],
+     "erklaerung": "Herner/Riehl: Das Fahrzeug muss fehlerfrei und vorbereitet sein, deshalb zuerst Fehlerspeicher, Reparatur, Ladegerät und Sicherung. Dann folgen Anschluss und Identifizierung von Fahrzeug und Steuergeräten, erst dann der Maßnahmenplan und seine Abarbeitung. Eine Zustandsänderung während der Programmierung führt zum Abbruch. Am Ende wird kontrolliert, ob alles fehlerfrei funktioniert."
+    },
+    {
+     "id": "ek-sg-9",
+     "titel": "Spannungsabfall an der Masse",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Eine korrodierte Masseverbindung eines Steuergeräts hat einen Übergangswiderstand von 100 mΩ. Unter Last fließen 15 A über diese Verbindung. Wie groß ist der Spannungsabfall an der Masseverbindung? Angabe in Volt, auf eine Nachkommastelle.",
+     "einheit": "V",
+     "wert": 1.5,
+     "fehlbilder": [
+      {
+       "wert": 1500,
+       "warum": "Die 100 mΩ wurden nicht in Ohm umgerechnet (100 mΩ = 0,1 Ω)."
+      },
+      {
+       "wert": 150,
+       "warum": "Strom durch Widerstand geteilt statt multipliziert; nach dem ohmschen Gesetz gilt U = R · I."
+      }
+     ],
+     "erklaerung": "Umrechnen: 100 mΩ = 0,1 Ω. Ohmsches Gesetz: U = R · I = 0,1 Ω · 15 A = 1,5 V. Diese Spannung fehlt dem Steuergerät bzw. verschiebt sein Massepotenzial – genug, um Sensorwerte zu verfälschen."
+    },
+    {
+     "id": "ek-sg-10",
+     "titel": "Batterie über Nacht leer",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Die Batterie eines Pkw ist nach einem Wochenende Standzeit leer. Nach dem Verriegeln sinkt der Ruhestrom auch nach der Einschlafzeit nicht ab; das Bussystem bleibt aktiv. Wie findest du den Verursacher am sinnvollsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Batterie tauschen, weil sie die Ladung nicht hält",
+       "warum": "Der dauerhaft hohe Ruhestrom zeigt einen Verbraucher, der die Batterie entlädt, nicht eine schwache Batterie."
+      },
+      {
+       "id": "b",
+       "text": "Bei laufender Strommessung Steuergeräte nacheinander trennen"
+      },
+      {
+       "id": "c",
+       "text": "Lichtmaschine prüfen, weil sie nicht richtig lädt",
+       "warum": "Ein Ladefehler erklärt nicht, warum im Stand ein hoher Ruhestrom fließt."
+      },
+      {
+       "id": "d",
+       "text": "Alle Fehlerspeicher löschen, damit die Geräte einschlafen",
+       "warum": "Löschen beseitigt nicht die Ursache, die das Einschlafen verhindert."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Steuergeräte werden über CAN-Botschaften in den Sleep-Modus versetzt und durch Wake-up-Signale geweckt. Hält ein Gerät den Bus wach (Buswecker), steigt der Ruhestrom. Herner/Riehl: Den Verursacher findet man durch einzelnes Abstecken der Steuergeräte nacheinander, während der Ruhestrom gemessen wird."
+    }
+   ]
+  },
+  {
+   "id": "ek-fahrwerkregelsysteme",
+   "titel": "ABS und ESP: Raddrehzahlsensoren, Regelung und Diagnose",
+   "gebiet": "Diagnose und Assistenz",
+   "quellen": [
+    "bosch-abs",
+    "bosch-esp",
+    "hella-absesp",
+    "hella-rds2000",
+    "hella-rds-ki",
+    "hella-abs-sensor",
+    "hella-impulsring",
+    "vo661-2009",
+    "vo2019-2144"
+   ],
+   "funktion": "<p><b>ABS</b> (Antiblockiersystem) verhindert, dass Räder beim Bremsen blockieren. Blockierende Räder verringern laut Bosch die Haftung zwischen Reifen und Fahrbahn und machen das Fahrzeug <b>unlenkbar</b>. Das Steuergerät überwacht dazu ständig die Drehzahl jedes Rades. Dreht ein Rad deutlich langsamer als das Fahrzeug fährt, hat es zu viel <b>Schlupf</b> (Unterschied zwischen Radumfangs- und Fahrzeuggeschwindigkeit) und neigt zum Blockieren. Dann regelt das <b>Hydroaggregat</b> den Bremsdruck an genau diesem Rad in drei Phasen: Druck aufbauen, Druck halten, Druck abbauen.</p><p><b>ESP</b> (Elektronisches Stabilitätsprogramm, in der EU-Verordnung „Fahrdynamik-Regelsystem“) enthält laut Bosch die Funktionen von ABS und Antriebsschlupfregelung und kann noch mehr: Aus dem <b>Lenkwinkel</b> erkennt es die gewünschte Fahrtrichtung. Raddrehzahlsensoren, <b>Gierratensensor</b> (Drehung des Fahrzeugs um die Hochachse) und Querbeschleunigungssensor zeigen die tatsächliche Bewegung. 25-mal pro Sekunde vergleicht das Steuergerät Soll und Ist. Weicht das Fahrzeug ab (Schleudern), reduziert ESP zuerst die Motorleistung und bremst, wenn das nicht reicht, zusätzlich einzelne Räder.</p><p><b>Ausrüstungspflicht:</b> Nach VO (EG) Nr. 661/2009 müssen Fahrzeuge der Klassen M1 und N1 ein Fahrdynamik-Regelsystem haben. Für neue Typen galt das ab 1. November 2011, für alle neuen Fahrzeuge ab 1. November 2014. Heute steht die Anforderung in der VO (EU) 2019/2144, Anhang II, Punkt C7 (Verweis auf UN-Regelung Nr. 13 bzw. Nr. 140).</p><p><b>Bei einem Systemfehler</b> wird ABS/ESP abgeschaltet und die Kontrollleuchte leuchtet dauerhaft. Die Bremsanlage arbeitet laut Hella weiter wie gewohnt – nur ohne Blockierschutz und Stabilisierung.</p>",
+   "aufbau": "<h3>Hauptbauteile</h3><ul><li><b>Hydroaggregat</b> mit Ventilen für jedes Rad, Rückförderpumpe und elektronischem Steuergerät (Bosch). Bei manchen Systemen besteht das Steuergerät aus 2 Rechnern mit eigener Versorgung und Diagnoseschnittstelle, die dieselbe Software nutzen (Hella).</li><li><b>Raddrehzahlsensoren</b> an jedem Rad.</li><li>Beim ESP zusätzlich <b>Lenkwinkelsensor</b> sowie <b>Gierraten- und Querbeschleunigungssensor</b>.</li></ul><h3>Passive und aktive Raddrehzahlsensoren</h3><table class='tab'><thead><tr><th></th><th>passiv (induktiv)</th><th>aktiv (Hall oder magnetoresistiv)</th></tr></thead><tbody><tr><td>Versorgung</td><td>keine, erzeugt selbst Spannung</td><td>vom ABS-Steuergerät versorgt</td></tr><tr><td>Signal</td><td>Wechselspannung; Frequenz und Amplitude steigen mit der Raddrehzahl</td><td>digitales Signal, als pulsweitenmoduliertes Stromsignal übertragen</td></tr><tr><td>Prüfung</td><td>Widerstand, Masseschluss, Oszilloskop (Sinussignal)</td><td>Versorgungsspannung und Rechtecksignal; Innenwiderstand nicht messbar</td></tr></tbody></table><p>Der passive Sensor tastet ein Zahnrad (Impulsrad) ab. Aktive Sensoren arbeiten oft mit einem <b>Multipolring (Encoder)</b>: Magnete mit wechselnder Polrichtung sitzen im Dichtring des Radlagers. Damit wird das Radlager Teil des Sensorsystems. Der Abstand zwischen Sensor und Impulsrad ist durch die Achskonstruktion vorgegeben; bei der Montage auf korrekten Abstand und Sitz achten. <b>Wichtig:</b> Solange die Bauart nicht eindeutig feststeht, kein Ohmmeter verwenden – es kann einen Hallgeber zerstören (Hella).</p><h3>Diagnosefunktionen</h3><p>Mit dem Diagnosegerät: Fehlerspeicher, Istwerte (z. B. alle Raddrehzahlen bei Probefahrt vergleichen), Stellglieddiagnose (Ventile und Pumpe einzeln ansteuern), Grundeinstellung (Sensoren des Fahrdynamiksystems nach Herstellerwerten einstellen oder anpassen – Voraussetzung ist ein einwandfreies System). Ein neues ABS-Steuergerät muss nach dem Einbau an das Fahrzeug angepasst werden.</p>",
+   "fehler": "<dl><dt>ABS/ESP-Leuchte dauerhaft an</dt><dd>Erst Sichtprüfung: Undichtigkeiten, beschädigte Leitungen, Stecker und Sensoren (Hella). Dann Fehlerspeicher, Istwerte und gezielte Messung.</dd><dt>Fehler Raddrehzahlsensor, Signal fehlt oder unplausibel</dt><dd>Mögliche Ursachen laut Hella: innere Kurzschlüsse, Leitungsunterbrechung, Leitungskurzschluss, beschädigtes Geberrad, Verschmutzung, erhöhtes Radlagerspiel. Bei sporadischem Ausfall besonders an Radlagerspiel, Verschmutzung und Leitungsunterbrechung an bewegten Leitungsabschnitten denken.</dd><dt>Nach Radlager- oder Bremsscheibentausch kein Signal</dt><dd>Bei Encoder-Lagern ist der Magnetring Teil des Sensorsystems. Ein Montagefehler kann laut Hella die Lebensdauer des Lagers verkürzen oder eine ABS-Fehlfunktion verursachen. Einbaulage und Zustand nach Herstellervorgabe prüfen.</dd><dt>Aktiver Sensor mit dem Ohmmeter geprüft – danach tot</dt><dd>Ein Ohmmeter kann einen Hallgeber zerstören. Aktive Sensoren werden über Versorgungsspannung und Signal (Oszilloskop bzw. Istwert im Tester) geprüft.</dd><dt>ESP greift bei Geradeausfahrt ein oder meldet Lenkwinkelfehler</dt><dd>Mögliche Ursache: Ein Sensor des Fahrdynamiksystems, etwa der Lenkwinkelsensor, ist nicht nach Herstellervorgabe angepasst. Grundeinstellung mit Diagnosegerät nach Herstellervorgabe – vorher alle anderen Fehler beheben, denn Voraussetzung ist ein einwandfreies System.</dd><dt>Neues Steuergerät eingebaut, Fehler bleibt</dt><dd>Steuergerät nicht an das Fahrzeug angepasst bzw. codiert. Herstellerablauf vollständig durchführen.</dd></dl><p><b>Kundenhinweis:</b> Die Grundbremse funktioniert bei ABS/ESP-Ausfall, aber ohne Blockierschutz kann das Fahrzeug bei einer Vollbremsung unlenkbar werden. Fehler deshalb bald beheben lassen.</p>",
+   "faelle": [
+    {
+     "id": "ek-abs-1",
+     "titel": "Sensor ohne Versorgung",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Raddrehzahlsensor hat nur zwei Anschlüsse. Das Steuergerät liefert ihm keine Versorgungsspannung, trotzdem kommt bei drehendem Rad ein Signal an. Um welche Bauart handelt es sich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Passiver induktiver Sensor"
+      },
+      {
+       "id": "b",
+       "text": "Aktiver Hallsensor",
+       "warum": "Aktive Sensoren haben integrierte Elektronik und werden vom ABS-Steuergerät versorgt."
+      },
+      {
+       "id": "c",
+       "text": "Magnetoresistiver Sensor",
+       "warum": "Magnetoresistive Sensoren gehören zu den aktiven Sensoren und brauchen eine Versorgung."
+      },
+      {
+       "id": "d",
+       "text": "Gierratensensor",
+       "warum": "Der Gierratensensor misst die Drehung um die Hochachse, nicht die Raddrehzahl."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Induktive passive Sensoren benötigen laut Hella keine separate Spannungsversorgung durch das Steuergerät. Das drehende Impulsrad ändert den Magnetfluss durch die Spule und induziert eine Wechselspannung, deren Frequenz und Amplitude mit der Raddrehzahl steigen."
+    },
+    {
+     "id": "ek-abs-2",
+     "titel": "Aktiven Sensor richtig prüfen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Fehlerspeicher: „Raddrehzahlsensor hinten links – kein Signal“. Es ist ein aktiver Sensor verbaut. Ein Kollege will den Innenwiderstand mit dem Ohmmeter messen. Wie prüfst du fachgerecht?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Innenwiderstand messen und mit dem Sollwert vergleichen",
+       "warum": "Bei aktiven Sensoren kann der Innenwiderstand nicht gemessen werden; ein Ohmmeter kann einen Hallgeber zerstören."
+      },
+      {
+       "id": "b",
+       "text": "Versorgungsspannung am Stecker und Signal mit Oszilloskop prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Sensor mit einer Prüflampe auf Durchgang testen",
+       "warum": "Eine Prüflampe zeigt weder das Rechtecksignal noch die Höhe der Versorgungsspannung."
+      },
+      {
+       "id": "d",
+       "text": "Sensor ohne Prüfung tauschen, weil aktive Sensoren nicht prüfbar sind",
+       "warum": "Versorgung und Signal lassen sich prüfen; ohne Prüfung bleibt eine Leitungsursache unentdeckt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Hella: Beim Hallgeber sind die Versorgungsspannung und das Rechtecksignal zu prüfen, das sich abhängig von der Radumfangsgeschwindigkeit ergeben muss. Der Innenwiderstand aktiver Sensoren ist nicht messbar, und ein Ohmmeter kann einen Hallgeber zerstören."
+    },
+    {
+     "id": "ek-abs-3",
+     "titel": "Neues Radlager, neuer Fehler",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Tausch eines Radlagers vorne rechts leuchtet die ABS-Leuchte. Fehler: „Raddrehzahlsensor vorne rechts – kein Signal“. Sensor und Leitung sind unverändert und messen sich in Ordnung. Das Fahrzeug hat aktive Sensoren mit Multipolring. Wo liegt die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Steuergerät defekt, weil der Fehler erst jetzt auftritt",
+       "warum": "Der zeitliche Zusammenhang mit dem Radlagertausch weist auf das Lager, nicht auf das Steuergerät."
+      },
+      {
+       "id": "b",
+       "text": "Sensor muss nach jedem Lagertausch neu codiert werden",
+       "warum": "Ein Raddrehzahlsensor wird nicht codiert; das Signal kommt vom Magnetring des Lagers."
+      },
+      {
+       "id": "c",
+       "text": "Einbaulage oder Zustand des Encoder-Radlagers prüfen"
+      },
+      {
+       "id": "d",
+       "text": "Bremsflüssigkeit wechseln, weil Luft im Hydroaggregat ist",
+       "warum": "Luft im System erzeugt kein fehlendes Drehzahlsignal."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Beim Encoder sitzen Magnete mit wechselnder Polrichtung im Dichtring des Radlagers – das Lager ist Teil des Sensorsystems. Laut Hella kann ein Montagefehler eine Fehlfunktion des Antiblockiersystems verursachen. Einbaulage und Zustand des Magnetrings nach Herstellervorgabe prüfen."
+    },
+    {
+     "id": "ek-abs-4",
+     "titel": "Signal fällt nur manchmal aus",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Die ABS-Leuchte geht sporadisch an, meist auf schlechter Fahrbahn. Gespeichert: „Raddrehzahlsensor hinten rechts – Signal unplausibel, sporadisch“. Der Sensor misst sich in der Werkstatt in Ordnung. Was prüfst du zusätzlich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Radlagerspiel, Verschmutzung, Leitung beim Einfedern"
+      },
+      {
+       "id": "b",
+       "text": "Nur den Reifendruck, weil er die gemessene Raddrehzahl verändert",
+       "warum": "Ein falscher Reifendruck erklärt keinen sporadischen Signalausfall auf schlechter Fahrbahn."
+      },
+      {
+       "id": "c",
+       "text": "Das Hydroaggregat, weil es bei Erschütterung abschaltet",
+       "warum": "Der Fehler betrifft das Sensorsignal; das Hydroaggregat liefert kein Drehzahlsignal."
+      },
+      {
+       "id": "d",
+       "text": "Nichts weiter – Fehler löschen und beobachten",
+       "warum": "Ohne Prüfung der typischen mechanischen Ursachen wird der Kunde mit einem bekannten Fehler weggeschickt."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Hella nennt als Ursachen u. a. Leitungsunterbrechungen, mechanische Beschädigungen des Geberrades, Verschmutzungen und erhöhtes Radlagerspiel. Auf schlechter Fahrbahn verändern Lagerspiel und Federbewegung den Abstand bzw. belasten die Leitung – das passt zum sporadischen Fehlerbild."
+    },
+    {
+     "id": "ek-abs-5",
+     "titel": "Woher kennt ESP den Fahrerwunsch?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "ESP vergleicht laufend, wohin der Fahrer fahren will, mit dem, was das Fahrzeug tatsächlich tut. Welcher Sensor liefert den Fahrerwunsch?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Gierratensensor",
+       "warum": "Er misst die tatsächliche Drehung des Fahrzeugs um die Hochachse, also das Ist."
+      },
+      {
+       "id": "b",
+       "text": "Querbeschleunigungssensor",
+       "warum": "Er misst die tatsächliche Seitenbeschleunigung, also ebenfalls das Ist."
+      },
+      {
+       "id": "c",
+       "text": "Lenkwinkelsensor"
+      },
+      {
+       "id": "d",
+       "text": "Raddrehzahlsensoren",
+       "warum": "Sie messen die tatsächlichen Raddrehzahlen und gehören zur Ist-Bewegung."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Bosch erkennt ESP aus dem Lenkwinkel die gewünschte Fahrtrichtung. Raddrehzahlen, Gierrate und Querbeschleunigung beschreiben die tatsächliche Bewegung. Der Vergleich läuft 25-mal pro Sekunde."
+    },
+    {
+     "id": "ek-abs-6",
+     "titel": "Ab wann war ESP Pflicht?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde fragt, seit wann ein Fahrdynamik-Regelsystem (ESP) für neue Pkw und leichte Nutzfahrzeuge (M1, N1) in der EU vorgeschrieben ist. Welche Aussage stimmt nach VO (EG) Nr. 661/2009?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Neue Typen ab 1. November 2011, alle neuen Fahrzeuge ab 1. November 2014"
+      },
+      {
+       "id": "b",
+       "text": "Neue Typen ab 1. November 2014, alle neuen Fahrzeuge ab 1. November 2011",
+       "warum": "Die Reihenfolge ist vertauscht; neue Typen kamen zuerst an die Reihe."
+      },
+      {
+       "id": "c",
+       "text": "Erst ab 6. Juli 2022 mit der VO (EU) 2019/2144",
+       "warum": "Die VO (EU) 2019/2144 hat die bestehende Pflicht übernommen (Anhang II, C7), nicht neu eingeführt."
+      },
+      {
+       "id": "d",
+       "text": "Nie – ESP ist bis heute eine freiwillige Sonderausstattung",
+       "warum": "Art. 12 VO (EG) Nr. 661/2009 schreibt das Fahrdynamik-Regelsystem für M1 und N1 vor."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "VO (EG) Nr. 661/2009 schreibt das Fahrdynamik-Regelsystem für M1 und N1 vor. Ab 1. November 2011 wurden neue Typen ohne ESP nicht mehr genehmigt, ab 1. November 2014 betraf das alle neuen Fahrzeuge. Heute steht die Anforderung in Anhang II, Punkt C7 der VO (EU) 2019/2144."
+    },
+    {
+     "id": "ek-abs-7",
+     "titel": "Kundin mit gelber Warnleuchte",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Eine Kundin ruft an: Die ABS- und ESP-Leuchte leuchtet dauerhaft. Sie fragt, ob sie noch bremsen kann und ob sie bis nächste Woche warten darf. Welche Auskunft ist fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Bremsen fallen aus; Fahrzeug darf keinen Meter mehr bewegt werden",
+       "warum": "Laut Hella arbeitet die Bremsanlage bei ABS/ESP-Ausfall wie gewohnt weiter."
+      },
+      {
+       "id": "b",
+       "text": "Grundbremse wirkt, Blockierschutz und ESP fehlen; bald prüfen lassen"
+      },
+      {
+       "id": "c",
+       "text": "Nur eine Anzeige ohne Bedeutung, sie kann sie ignorieren",
+       "warum": "Ohne ABS können Räder blockieren und das Fahrzeug wird bei Vollbremsung unlenkbar."
+      },
+      {
+       "id": "d",
+       "text": "Fehler mit einem Handy-Adapter selbst löschen, dann ist alles wieder gut",
+       "warum": "Löschen beseitigt keine Ursache; der Fehler kommt wieder und das System bleibt abgeschaltet."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Bei einem Fehler wird ABS/ESP abgeschaltet, die Bremsanlage arbeitet aber weiter (Hella). Blockierende Räder verringern jedoch die Haftung und machen das Fahrzeug unlenkbar (Bosch). Die Kundin soll vorsichtig fahren und den Fehler bald beheben lassen."
+    },
+    {
+     "id": "ek-abs-8",
+     "titel": "Voraussetzung für die Grundeinstellung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Tausch eines ESP-Sensors verlangt die Herstelleranleitung eine Grundeinstellung mit dem Diagnosegerät. Im Fehlerspeicher steht zusätzlich noch ein Fehler „Drucksensor – Signal unplausibel“. Was tust du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Grundeinstellung sofort durchführen, der andere Fehler stört nicht",
+       "warum": "Voraussetzung für eine Grundeinstellung ist ein einwandfreies System; der offene Fehler kann das Ergebnis verfälschen."
+      },
+      {
+       "id": "b",
+       "text": "Erst den Drucksensor-Fehler beheben, dann die Grundeinstellung"
+      },
+      {
+       "id": "c",
+       "text": "Grundeinstellung weglassen, ESP lernt den Sensor beim Fahren",
+       "warum": "Die Herstelleranleitung verlangt die Grundeinstellung; ohne sie arbeitet ESP mit falschen Bezugswerten."
+      },
+      {
+       "id": "d",
+       "text": "Fehlerspeicher löschen und dann die Grundeinstellung starten",
+       "warum": "Löschen beseitigt den Drucksensorfehler nicht; das System ist dadurch nicht einwandfrei."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "In der Grundeinstellung werden Sensoren des Fahrdynamiksystems nach Herstellerwerten eingestellt oder angepasst. Laut Hella ist die Voraussetzung dafür ein einwandfrei funktionierendes System. Deshalb wird zuerst der offene Fehler behoben."
+    },
+    {
+     "id": "ek-abs-9",
+     "titel": "Fehlersuche bei leuchtender ABS/ESP-Leuchte",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte der Fehlersuche bei dauerhaft leuchtender ABS/ESP-Kontrollleuchte in die fachlich richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Sichtprüfung auf Undichtigkeiten und beschädigte Bauteile, Leitungen und Stecker"
+      },
+      {
+       "id": "s2",
+       "text": "Fehlerspeicher mit dem Diagnosegerät auslesen und sichern"
+      },
+      {
+       "id": "s3",
+       "text": "Istwerte prüfen, z. B. alle Raddrehzahlen vergleichen"
+      },
+      {
+       "id": "s4",
+       "text": "Verdächtigen Kreis gezielt prüfen (Versorgung, Signal, Stellglieddiagnose)"
+      },
+      {
+       "id": "s5",
+       "text": "Ursache beheben, Fehlerspeicher löschen, Probefahrt und erneut auslesen"
+      }
+     ],
+     "erklaerung": "Hella: Vor aufwendiger Diagnose immer eine Sichtprüfung, erst dann das Diagnosegerät. Fehlerspeicher und Istwerte zeigen, welcher Kreis verdächtig ist; danach wird gezielt gemessen. Gelöscht wird erst nach der Reparatur, und die Probefahrt zeigt, ob der Fehler wirklich behoben ist."
+    },
+    {
+     "id": "ek-abs-10",
+     "titel": "Signalfrequenz eines Raddrehzahlsensors",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein Impulsrad hat 48 Zähne. Das Rad dreht mit 600 1/min. Jeder Zahn erzeugt eine Signalperiode. Welche Signalfrequenz liefert der Sensor? Angabe in Hz, ganzzahlig.",
+     "einheit": "Hz",
+     "wert": 480,
+     "fehlbilder": [
+      {
+       "wert": 28800,
+       "warum": "Die Drehzahl wurde nicht von 1/min in 1/s umgerechnet (durch 60 teilen)."
+      },
+      {
+       "wert": 12.5,
+       "warum": "Drehzahl in 1/min durch die Zähnezahl geteilt (600 ÷ 48), statt sie in 1/s umzurechnen und mit der Zähnezahl zu multiplizieren."
+      }
+     ],
+     "erklaerung": "Drehzahl umrechnen: 600 1/min ÷ 60 = 10 1/s. Frequenz = Zähnezahl × Umdrehungen pro Sekunde = 48 × 10 1/s = 480 Hz. Je schneller das Rad dreht, desto höher die Frequenz – genau das wertet das ABS-Steuergerät aus."
+    }
+   ]
+  },
+  {
+   "id": "ek-airbag-adas",
+   "titel": "Airbag, Gurtstraffer und Fahrerassistenzsysteme (ADAS)",
+   "gebiet": "Diagnose und Assistenz",
+   "quellen": [
+    "hella-airbag",
+    "tesla-srs",
+    "pyrotg",
+    "vo2019-2144",
+    "hella-adas",
+    "hgs-kalib",
+    "hella-lca"
+   ],
+   "funktion": "<p><b>Airbag und Gurtstraffer</b> gehören zum Rückhaltesystem (SRS, Supplemental Restraint System). Das Airbag-Steuergerät wertet Crashsensoren aus und zündet die pyrotechnischen Gasgeneratoren. Damit nicht versehentlich ausgelöst wird, müssen laut Hella immer zwei voneinander unabhängige Sensoren die Auslöseinformation liefern. Für Seitenaufprall nutzen manche Fahrzeuge Drucksensoren in den Türen. Das Steuergerät kann die Zündkreise über einen <b>Kondensator</b> unabhängig von der Fahrzeugbatterie versorgen – deshalb ist das System nach dem Abklemmen nicht sofort spannungsfrei.</p><p><b>Rechtliches in Österreich (PyroTG 2010):</b> Airbags und Gurtstraffer sind pyrotechnische Gegenstände für Fahrzeuge der Kategorie P1 (§ 4 und § 13). Nach § 32a Abs. 1 bedürfen Erwerb, Besitz und Verwendung dieser Gegenstände der behördlichen Bewilligung. Keine Bewilligung brauchen nach § 32a Abs. 3 die gewerberechtlich Befugten nach § 3 Abs. 2 Z 5 (z. B. Betriebe, die solche Teile einbauen oder instand setzen) sowie der Einbau in ein Fahrzeug. Die Ausnahmen des § 3 Abs. 2 (Z 5: gewerberechtlich Befugte; Z 6: deren Beschäftigte, wenn sie betriebsintern hinreichend unterwiesen wurden) gelten für die Besitz- und Verwendungsbestimmungen des 3. Hauptstücks. § 32a steht im 4. Hauptstück („Verbote“) und nimmt in Abs. 3 ausdrücklich nur die Personen nach § 3 Abs. 2 Z 5 und den Einbau in ein Fahrzeug aus.</p><p><b>ADAS</b> (Advanced Driver Assistance Systems, Fahrerassistenzsysteme) nutzen Kamera, Radar, Lidar und Ultraschall. Nach VO (EU) 2019/2144 (gilt ab 6. Juli 2022; nach Anhang II gilt für M1 und N1 bei den meisten dieser Systeme der Code B: keine neuen Typgenehmigungen ohne das System ab 6. Juli 2022, keine Zulassung neuer Fahrzeuge ohne das System ab 7. Juli 2024; beim Warnsystem bei nachlassender Konzentration und Aufmerksamkeit Code C: 7. Juli 2024 bzw. 7. Juli 2026) müssen Kraftfahrzeuge u. a. einen intelligenten Geschwindigkeitsassistenten, einen Müdigkeits- und Aufmerksamkeitswarner, einen Warner bei nachlassender Konzentration, ein Notbremslicht, einen Rückfahrassistenten und eine ereignisbezogene Datenaufzeichnung haben (Art. 6). M1 und N1 brauchen zusätzlich einen Notbremsassistenten und einen Notfall-Spurhalteassistenten (Art. 7); diese müssen bei jedem Start im Normalbetrieb sein. Abstandsregeltempomat und Spurwechselassistent sind für Pkw dort nicht vorgeschrieben.</p><p>Die Sensoren funktionieren nur richtig, wenn sie exakt zur Fahrachse ausgerichtet sind. Deshalb ist nach bestimmten Arbeiten eine <b>Kalibrierung</b> nach Herstellervorgabe Pflicht.</p>",
+   "aufbau": "<h3>Rückhaltesystem</h3><ul><li>Airbag-Steuergerät mit Crashsensoren, Energiereserve (Kondensator) und Fehlerspeicher</li><li>Front-, Seiten- und Kopfairbags, pyrotechnische Gurtstraffer</li><li>Weitere Crashsensoren, teils Drucksensoren in den Türen: Türfolien nach dem Ausbau korrekt wieder anbringen, sonst ist die Funktion der Drucksensoren beeinträchtigt (Hella)</li><li>Wickelfeder im Lenkrad: verbindet den Fahrerairbag mit dem Kabelbaum und wird bei jeder Lenkbewegung belastet</li></ul><h3>Sicher arbeiten am SRS</h3><ul><li>Spannungsversorgung nach Herstellervorgabe trennen und die vorgegebene Wartezeit einhalten, damit sich die Kondensatoren entladen. Bei Hochvoltfahrzeugen gehört dazu das HV-Abschaltverfahren – <b>nur mit Qualifikation und nach Herstellervorgabe</b>.</li><li>Leitungen nur bei abgeklemmter Batterie und vom Kabelbaum getrennten Sensoren und Steuergerät messen (Hella). Für SRS-Komponenten selbst kein Multimeter verwenden, nur das vorgeschriebene Diagnosegerät (Herstellerunterlage).</li><li>Airbagmodul mit der Auslöseseite nach oben ablegen, nie fallen lassen; Komponenten kühl, trocken und sauber halten.</li><li>Nie gebrauchte SRS-Komponenten aus einem anderen Fahrzeug einbauen und nie SRS-Komponenten reparieren (Herstellerunterlage).</li><li>Ausgelöste Airbags und Gurtstraffer sind sehr heiß; vor dem Anfassen die Wartezeit nach Herstellervorgabe abwarten.</li></ul><h3>ADAS-Sensoren</h3><table class='tab'><thead><tr><th>Sensor</th><th>misst</th></tr></thead><tbody><tr><td>Kamera</td><td>visuelle Information (Spur, Schilder, Objekte)</td></tr><tr><td>Radar</td><td>Abstand und Geschwindigkeit, auch bei schlechter Sicht</td></tr><tr><td>Lidar</td><td>Umgebung über Laserpulse</td></tr><tr><td>Ultraschall</td><td>Abstand im Nahbereich über die Laufzeit reflektierter Schallimpulse</td></tr></tbody></table><p>Beispiel Spurwechselassistent: 24-GHz-Radarsensoren im hinteren Stoßfänger. Kalibriert wird mit Diagnosegerät, Doppler-Generator (simuliert ein bewegtes Objekt) und Kalibriertafel.</p><h3>Kalibrierung</h3><p><b>Statisch:</b> in der Werkstatt mit Kalibriertafeln (Targets), die auf die geometrische Fahrachse ausgerichtet werden. <b>Dynamisch:</b> definierte Kalibrierfahrt nach Herstellervorgabe. Hella: Tafeln exakt positionieren, Abstände, Höhen und Winkel genau einhalten, auf ausreichende Beleuchtung und eine ebene, feste Fläche achten. Pre-Scan und Post-Scan dokumentieren.</p>",
+   "fehler": "<dl><dt>Airbagleuchte an nach Sitzausbau oder Sitzverstellung</dt><dd>Häufige Ursache laut Hella: schlechte Steckverbindung zu Gurtstraffern oder Seitenairbags im Bereich der Vordersitze (Übergangswiderstand). Stecker nach Herstellervorgabe prüfen und sichern.</dd><dt>Fehler Fahrerairbag-Zündkreis, tritt beim Lenken auf</dt><dd>Wickelfeder verdächtig: Sie wird bei jeder Lenkbewegung belastet und kann ausfallen (Hella).</dd><dt>Fehler Seitenaufprallsensor nach Türreparatur</dt><dd>Türfolie nicht korrekt angebracht – bei Drucksensoren beeinträchtigt das die Funktion.</dd><dt>ADAS-Fehler sporadisch, oft bei Nässe oder Schmutz</dt><dd>Verschmutzte oder beschädigte Sensoren: Die Signalqualität sinkt, bleibt aber oft innerhalb der elektrischen Grenzwerte. Sensorflächen reinigen und prüfen.</dd><dt>Assistenzfehler steht im Gateway statt im Sensor</dt><dd>Bei Sensorfusion kann der Code im zentralen Assistenz- oder Gateway-Steuergerät gespeichert sein (Hella). Alle Steuergeräte auslesen.</dd><dt>Spurhalte- oder Notbremsassistent warnt falsch nach Reparatur</dt><dd>Kalibrierung fehlt oder ist falsch. Nach Arbeiten an Fahrwerk (z. B. Tieferlegung), Stoßfänger, Windschutzscheibe oder bei anderem Reifendurchmesser ist eine statische oder dynamische Kalibrierung nach Herstellervorgabe Pflicht.</dd><dt>Spurwechselassistent ohne Funktion nach Lackierung des Stoßfängers</dt><dd>Nur vom Hersteller freigegebene Lacke verwenden; nicht freigegebene Lacke können die Radarfunktion einschränken. Nach Arbeiten am hinteren Stoßfänger kalibrieren.</dd></dl>",
+   "faelle": [
+    {
+     "id": "ek-air-1",
+     "titel": "Warum nach dem Abklemmen warten?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Bevor du ein Airbagmodul ausbaust, schreibt der Hersteller nach dem Trennen der Spannungsversorgung eine Wartezeit vor. Warum?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Damit die Bremsflüssigkeit abkühlt",
+       "warum": "Das Rückhaltesystem hat mit der Bremsanlage nichts zu tun."
+      },
+      {
+       "id": "b",
+       "text": "Damit das Steuergerät seinen Fehlerspeicher sichern kann",
+       "warum": "Der Grund ist die gespeicherte Zündenergie, nicht das Speichern von Fehlern."
+      },
+      {
+       "id": "c",
+       "text": "Damit sich der Energiespeicher-Kondensator entlädt"
+      },
+      {
+       "id": "d",
+       "text": "Damit die Gasgeneratoren abkühlen können",
+       "warum": "Nicht ausgelöste Gasgeneratoren sind nicht heiß; heiß sind nur bereits ausgelöste Teile."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Das Airbag-Steuergerät kann die Zündkreise über einen Kondensator unabhängig von der Fahrzeugbatterie versorgen (Hella). Erst wenn er entladen ist, ist das System sicher. Die Wartezeit gilt nach Herstellervorgabe."
+    },
+    {
+     "id": "ek-air-2",
+     "titel": "Leuchte nach Sitzausbau",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Ausbau des Beifahrersitzes für eine Teppichreinigung leuchtet die Airbagleuchte. Fehler: „Gurtstraffer Beifahrer – Widerstand zu groß“, manchmal „sporadisch“. Was prüfst du zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Steckverbindung zum Gurtstraffer unter dem Sitz"
+      },
+      {
+       "id": "b",
+       "text": "Airbag-Steuergerät tauschen, weil es falsch misst",
+       "warum": "Der Zusammenhang mit dem Sitzausbau weist auf die Steckverbindung, nicht auf das Steuergerät."
+      },
+      {
+       "id": "c",
+       "text": "Gurtstraffer mit dem Multimeter direkt durchmessen",
+       "warum": "SRS-Komponenten selbst dürfen nicht mit dem Multimeter gemessen werden."
+      },
+      {
+       "id": "d",
+       "text": "Fehler löschen; er kommt vom Reinigungsmittel",
+       "warum": "Ein Widerstandsfehler im Zündkreis verschwindet nicht durch Löschen; die Ursache bleibt."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Hella nennt als häufige Ursache eine schlechte Steckverbindung zu Gurtstraffern oder Seitenairbags im Bereich der Vordersitze, die zu Übergangswiderstand führt. Nach einem Sitzausbau ist sie der erste Verdacht. Gemessen werden höchstens Leitungen bei abgeklemmter Batterie und getrennten Komponenten."
+    },
+    {
+     "id": "ek-air-3",
+     "titel": "Fehler nur beim Lenken",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Die Airbagleuchte geht nur manchmal an, auffällig oft beim Rangieren mit starkem Lenkeinschlag. Gespeichert: „Zündkreis Fahrerairbag – Widerstand unplausibel, sporadisch“. Welches Bauteil ist am verdächtigsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Seitenairbag in der Fahrertür",
+       "warum": "Der Fehler betrifft den Zündkreis des Fahrerairbags und hängt mit der Lenkbewegung zusammen."
+      },
+      {
+       "id": "b",
+       "text": "Wickelfeder im Lenkrad"
+      },
+      {
+       "id": "c",
+       "text": "Gurtstraffer Beifahrer",
+       "warum": "Er gehört zu einem anderen Zündkreis und wird beim Lenken nicht bewegt."
+      },
+      {
+       "id": "d",
+       "text": "Crashsensor im Frontbereich",
+       "warum": "Ein Sensorfehler würde nicht als Zündkreis-Widerstandsfehler des Fahrerairbags erscheinen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Wickelfeder verbindet den drehenden Fahrerairbag mit dem Kabelbaum. Laut Hella kann sie ausfallen, weil sie bei jeder Lenkbewegung belastet wird. Ein sporadischer Widerstandsfehler beim Lenken passt genau dazu."
+    },
+    {
+     "id": "ek-air-4",
+     "titel": "Airbag für den Eigenbedarf",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Privatkunde will einen neuen, losen Fahrerairbag im Internet kaufen, ihn zu Hause lagern und später von dir einbauen lassen. Was gilt nach dem österreichischen PyroTG 2010?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Erlaubt, Airbags fallen nicht unter das Pyrotechnikgesetz",
+       "warum": "§ 32a PyroTG 2010 nennt Airbags und Gurtstraffer ausdrücklich als pyrotechnische Gegenstände für Fahrzeuge."
+      },
+      {
+       "id": "b",
+       "text": "Erwerb und Besitz brauchen Bewilligung, der Einbau nicht"
+      },
+      {
+       "id": "c",
+       "text": "Völlig verboten, auch Werkstätten dürfen Airbags nicht einbauen",
+       "warum": "§ 32a Abs. 3 nimmt gewerberechtlich Befugte und den Einbau in ein Fahrzeug von der Bewilligungspflicht aus."
+      },
+      {
+       "id": "d",
+       "text": "Erlaubt, wenn der Airbag originalverpackt ist",
+       "warum": "Die Verpackung ändert nichts an der Bewilligungspflicht für Erwerb und Besitz."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach § 32a Abs. 1 PyroTG 2010 bedürfen Erwerb, Besitz und Verwendung von P1-Gegenständen für Fahrzeuge, einschließlich Airbags und Gurtstraffer, der behördlichen Bewilligung. Ausgenommen sind nach Abs. 3 die gewerberechtlich Befugten (§ 3 Abs. 2 Z 5) und der Einbau in ein Fahrzeug. Sinnvoll ist daher, dass der Betrieb das Teil selbst beschafft."
+    },
+    {
+     "id": "ek-air-5",
+     "titel": "Neue Windschutzscheibe",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei einem Pkw mit Frontkamera für Spurhalte- und Notbremsassistent wurde die Windschutzscheibe getauscht. Der Fehlerspeicher ist leer. Was ist vor der Übergabe nötig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts, solange kein Fehler gespeichert ist",
+       "warum": "Eine leicht verschobene Kamera erzeugt nicht zwingend einen Fehler, misst aber falsch."
+      },
+      {
+       "id": "b",
+       "text": "Kamera reinigen und eine Probefahrt ohne Diagnosegerät machen",
+       "warum": "Eine Probefahrt ersetzt die vom Hersteller vorgeschriebene Kalibrierung nicht."
+      },
+      {
+       "id": "c",
+       "text": "Kalibrierung der Kamera nach Herstellervorgabe, dokumentiert"
+      },
+      {
+       "id": "d",
+       "text": "Nur den Fehlerspeicher löschen und Steuergerät neu starten",
+       "warum": "Löschen und Neustart richten die Kamera nicht zur Fahrachse aus."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Hella beeinflussen u. a. Arbeiten an der Windschutzscheibe die Sensorlage; danach ist eine statische oder dynamische Kalibrierung nach Herstellervorgabe Pflicht. Pre-Scan und Post-Scan werden dokumentiert."
+    },
+    {
+     "id": "ek-air-6",
+     "titel": "Was schreibt die EU vor?",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde fragt, welche Assistenzsysteme in neuen Pkw nach VO (EU) 2019/2144 Pflicht sind. Welches der folgenden Systeme ist dort NICHT vorgeschrieben?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Notbremsassistent",
+       "warum": "Art. 7 schreibt für M1 und N1 ein hochentwickeltes Notbremsassistenzsystem vor."
+      },
+      {
+       "id": "b",
+       "text": "Notfall-Spurhalteassistent",
+       "warum": "Art. 7 schreibt für M1 und N1 einen Notfall-Spurhalteassistenten vor."
+      },
+      {
+       "id": "c",
+       "text": "Intelligenter Geschwindigkeitsassistent",
+       "warum": "Art. 6 nennt den intelligenten Geschwindigkeitsassistenten als Pflichtsystem."
+      },
+      {
+       "id": "d",
+       "text": "Abstandsregeltempomat"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Art. 6 VO (EU) 2019/2144 nennt u. a. intelligenten Geschwindigkeitsassistenten, Müdigkeitswarner, Notbremslicht, Rückfahrassistent und ereignisbezogene Datenaufzeichnung. Art. 7 verlangt für M1 und N1 zusätzlich Notbremsassistent und Notfall-Spurhalteassistent. Ein Abstandsregeltempomat ist nicht vorgeschrieben."
+    },
+    {
+     "id": "ek-air-7",
+     "titel": "Stoßfänger hinten repariert",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Nach einer Unfallreparatur am hinteren Stoßfänger (Teil lackiert, Radarsensoren aus- und eingebaut) meldet der Spurwechselassistent einen Fehler. Was ist fachlich nötig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sensoren tauschen, da sie beim Ausbau beschädigt wurden",
+       "warum": "Ohne Kalibrierung und Prüfung des Lacks ist der Tausch ein Verdachtstausch."
+      },
+      {
+       "id": "b",
+       "text": "Kalibrieren mit Doppler-Generator und Tafel; Lackfreigabe prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Fehler löschen, der Sensor lernt seine Lage beim Fahren",
+       "warum": "Hella nennt Arbeiten am hinteren Stoßfänger ausdrücklich als Anlass für eine Kalibrierung."
+      },
+      {
+       "id": "d",
+       "text": "Lackschicht mit Ultraschall prüfen, weil Radar Ultraschall nutzt",
+       "warum": "Der Spurwechselassistent nutzt Radar, kein Ultraschall."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Hella ist eine Kalibrierung u. a. nach Karosseriearbeiten hinten und bei geänderter Lage des hinteren Stoßfängers nötig. Dazu braucht es Diagnosegerät, Doppler-Generator und Kalibriertafel. Der Stoßfänger darf nur mit vom Hersteller freigegebenen Lacken lackiert werden."
+    },
+    {
+     "id": "ek-air-8",
+     "titel": "Assistent mit Wetterlaune",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Der Notbremsassistent meldet im Winter immer wieder „vorübergehend nicht verfügbar“. In der Werkstatt ist alles in Ordnung, der Fehler ist sporadisch gespeichert. Was ist die naheliegende erste Prüfung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sensor auf Schmutz, Eis und Schäden prüfen"
+      },
+      {
+       "id": "b",
+       "text": "Radarsensor sofort gegen ein Neuteil tauschen",
+       "warum": "Ein sporadischer, wetterabhängiger Fehler spricht zuerst für Verschmutzung, nicht für einen Defekt."
+      },
+      {
+       "id": "c",
+       "text": "Steuergerät mit neuer Software programmieren",
+       "warum": "Ohne Hinweis auf einen Softwarefehler ist das keine gezielte Diagnose."
+      },
+      {
+       "id": "d",
+       "text": "System für den Winter dauerhaft abschalten",
+       "warum": "Der Notbremsassistent muss sich nach Art. 7 VO (EU) 2019/2144 bei jedem Start im Normalbetrieb befinden."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Hella sinkt bei verschmutzten oder beschädigten Sensoren die Signalqualität, bleibt aber oft innerhalb der elektrischen Grenzwerte. Das führt zu sporadischen, wetterabhängigen Fehlern. Erst nach Reinigung und Sichtprüfung folgt die weitere Diagnose."
+    },
+    {
+     "id": "ek-air-9",
+     "titel": "Ablauf einer statischen Kamerakalibrierung",
+     "typ": "reihenfolge",
+     "stufe": 3,
+     "symptom": "Bringe die Schritte einer statischen Kalibrierung der Frontkamera in die fachlich richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Pre-Scan dokumentieren und Voraussetzungen herstellen: ebene, feste Fläche, Beleuchtung, Fahrzeugzustand nach Herstellervorgabe"
+      },
+      {
+       "id": "s2",
+       "text": "Kalibriertafel auf die Fahrachse ausrichten, Abstände, Höhen und Winkel nach Herstellervorgabe"
+      },
+      {
+       "id": "s3",
+       "text": "Kalibrierung mit dem Diagnosegerät durchführen"
+      },
+      {
+       "id": "s4",
+       "text": "Post-Scan und Funktionsprüfung, Ergebnis dokumentieren"
+      }
+     ],
+     "erklaerung": "Vor der Kalibrierung müssen alle Fehler bekannt sein (Pre-Scan), und Umgebung und Fahrzeug müssen den Vorgaben entsprechen, bevor die Tafel ausgerichtet wird, sonst stimmt die Ausrichtung nicht. Erst dann startet die Kalibrierung, danach folgen Post-Scan und Dokumentation (Hella, Hella Gutmann)."
+    },
+    {
+     "id": "ek-air-10",
+     "titel": "Airbagmodul ausbauen",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte beim Ausbau eines Fahrerairbagmoduls in die fachlich richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Spannungsversorgung nach Herstellervorgabe trennen (bei HV-Fahrzeugen nur mit Qualifikation und nach Herstellervorgabe)"
+      },
+      {
+       "id": "s2",
+       "text": "Wartezeit nach Herstellervorgabe abwarten"
+      },
+      {
+       "id": "s3",
+       "text": "Modul lösen und Steckverbindung trennen"
+      },
+      {
+       "id": "s4",
+       "text": "Modul herausnehmen, ohne es fallen zu lassen"
+      },
+      {
+       "id": "s5",
+       "text": "Modul mit der Auslöseseite nach oben ablegen"
+      }
+     ],
+     "erklaerung": "Erst wenn die Versorgung getrennt und der Kondensator entladen ist, darf am Zündkreis gearbeitet werden. Das Modul darf nie fallen gelassen werden und wird mit der Auslöseseite nach oben abgelegt (Herstellerunterlage)."
+    },
+    {
+     "id": "ek-air-11",
+     "titel": "Abstand per Ultraschall",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein Ultraschall-Parksensor misst vom Senden bis zum Empfang des Echos 6 ms. Als Schallgeschwindigkeit wird der Beispielwert 343 m/s angenommen. Wie weit ist das Hindernis entfernt? Angabe in m, auf zwei Nachkommastellen.",
+     "einheit": "m",
+     "wert": 1.03,
+     "fehlbilder": [
+      {
+       "wert": 2.06,
+       "warum": "Der Schall läuft hin und zurück; die Strecke muss halbiert werden."
+      },
+      {
+       "wert": 1029,
+       "warum": "6 ms wurden als 6 s gerechnet bzw. das Ergebnis ist in mm statt in m angegeben."
+      }
+     ],
+     "erklaerung": "Zeit umrechnen: 6 ms = 0,006 s. Schallweg hin und zurück: 343 m/s × 0,006 s = 2,058 m. Abstand = halber Weg: 2,058 m ÷ 2 = 1,029 m, gerundet 1,03 m. Ultraschallsensoren messen genau diese Laufzeit reflektierter Schallimpulse."
+    }
+   ],
+   "hv": true
+  },
+  {
+   "id": "ek-komfort-ecall",
+   "titel": "Komfortsysteme, Wegfahrsperre und eCall",
+   "gebiet": "Diagnose und Assistenz",
+   "quellen": [
+    "hella-keyless",
+    "hella-keys",
+    "hella-fh-golf",
+    "unr21",
+    "vo2018-858",
+    "hella-blower",
+    "vo2015-758",
+    "herner",
+    "vo2024-1180"
+   ],
+   "funktion": "<p><b>Zentralverriegelung und Keyless:</b> Beim Funkschlüssel sendet der Handsender auf Knopfdruck; europäische Fahrzeuge nutzen normalerweise 433 MHz oder 434 MHz. Bei <b>Keyless</b> (schlüsselloses Öffnen und Starten) erkennt ein kapazitiver Sensor im Türgriff die Hand. Das Fahrzeug sendet über LF-Antennen (Niederfrequenz, 125 kHz) eine Anfrage, der ID-Geber antwortet per UHF (433 MHz oder 315 MHz, je nach Region). Über die LF-Feldstärke in drei Raumrichtungen wird der Geber geortet, so unterscheidet das System Innenraum und Außenbereich (Hella).</p><p><b>Wegfahrsperre:</b> Ein Transponder im Schlüssel ist nötig, um die Wegfahrsperre vor dem Start zu deaktivieren. Die beteiligten Steuergeräte (z. B. Komfort- und Motorsteuergerät) sind aufeinander angelernt; bei manchen Fahrzeugen (Beispiel Hella: VW Passat B6) geht das Anlernen nur online beim Hersteller.</p><p><b>Elektrische Fensterheber</b> von Pkw (Klasse M1) müssen die UN-Regelung Nr. 21, Absatz 5.8 erfüllen (heute über VO (EU) 2019/2144, Anhang II, Position A1 „Innenausstattung“). Hat das Fenster eine Reversiereinrichtung (Einklemmschutz), muss sie die Scheibe umkehren, bevor sie im Bereich 200 mm bis 4 mm über der Fensteroberkante eine Klemmkraft von mehr als 100 N ausübt. Dafür muss das Steuergerät die Endlagen kennen – nach einer Spannungsunterbrechung wird deshalb neu initialisiert (normiert).</p><p><b>Klimaautomatik als Regelkreis:</b> Der Fahrer gibt die Wunschtemperatur vor (Sollwert), Innenraumsensoren melden den Istwert, das Steuergerät passt laufend Gebläse und Luftverteilung an (Hella).</p><p><b>eCall</b> (VO (EU) 2015/758): Bei einem schweren Unfall, den Sensoren im Fahrzeug erkennen, wird automatisch ein Notruf über die 112 ausgelöst; von Hand geht es auch. Das System sendet über das Mobilfunknetz einen Mindestdatensatz (MSD) und baut eine Sprechverbindung zur Notrufabfragestelle auf. Pflicht für alle neuen Fahrzeugtypen der Klassen M1 und N1 ab 31. März 2018. Seit 1. Jänner 2026 werden neue Typgenehmigungen nur noch erteilt, wenn das System der durch die Delegierte VO (EU) 2024/1180 geänderten Fassung entspricht (eCall über paketvermittelte Mobilfunknetze, „Next Generation eCall“); ab 1. Jänner 2027 verlieren Übereinstimmungsbescheinigungen neuer Fahrzeuge ohne CEN/TS 17184:2022 und CEN/TS 17240:2018 ihre Gültigkeit.</p>",
+   "aufbau": "<h3>Keyless-System (Beispiel Hella, VW Passat)</h3><ul><li>Komfortsteuergerät: Zentralverriegelung, Komfortöffnen und -schließen der Fenster, Alarmanlage, Wegfahrsperre, Fehlerspeicher</li><li>Türgriffe mit Antennen sowie Annäherungs- und Verriegelungssensoren (kapazitiv)</li><li>Antennen außen und im Innenraum</li><li>ID-Geber mit Elektronik, Antennen, Tasten, Batterieüberwachung und mechanischem Notschlüssel (öffnet z. B. bei leerer Senderbatterie die Fahrertür)</li></ul><p>Die Fehlersuche ist laut Hella ohne geeignetes Diagnosegerät und Herstellerunterlagen (Reparaturanleitung, Schaltplan, Funktionsbeschreibung) nicht möglich.</p><h3>Schlüssel anlernen</h3><p>Für das Anlernen von Funk-Handsendern sind alle Schlüssel und ein Diagnosegerät nötig: Beim neuen Anlernen werden alle bereits angelernten Handsender gelöscht (Hella). Für Arbeiten an Diebstahlschutzfunktionen gilt der Zugang über SERMI (siehe Thema OBD).</p><h3>Fensterheber-Initialisierung</h3><p>Die Initialisierung lernt die obere und untere Endlage. Der genaue Ablauf und die Haltezeiten sind herstellerabhängig. Beim Beispiel VW Golf IV laut Hella: Zündung ein, Schalter „Schließen“ halten, loslassen, nochmals halten (oberer Abschaltpunkt), dann für den unteren Abschaltpunkt mit „Öffnen“ wiederholen, an allen Fenstern und am Schiebedach.</p><h3>eCall-Bausteine</h3><table class='tab'><thead><tr><th>Baustein</th><th>Inhalt laut VO (EU) 2015/758</th></tr></thead><tbody><tr><td>Auslösung</td><td>automatisch bei schwerem Unfall, zusätzlich von Hand</td></tr><tr><td>Verbindung</td><td>Mindestdatensatz über öffentliche Mobilfunknetze plus Tonverbindung über die 112</td></tr><tr><td>MSD</td><td>nur die Mindestinformationen nach EN 15722 (Art. 6 nennt die Ausgabe 2011; die Normenliste in Art. 5 Abs. 8 verweist seit der Delegierten VO (EU) 2024/1180 auf EN 15722:2020)</td></tr><tr><td>Ortung</td><td>Empfänger kompatibel mit Galileo und EGNOS</td></tr><tr><td>Datenschutz</td><td>nicht rückverfolgbar, keine dauerhafte Verfolgung; nur die drei letzten Positionen dürfen gespeichert werden; vor der Auslösung kein Zugriff von außen</td></tr></tbody></table><p>Die Hersteller müssen in der Betriebsanleitung über die Datenverarbeitung informieren.</p>",
+   "fehler": "<dl><dt>Fenster schließt nach Batterietausch nicht mehr komplett oder Ein-Tipp-Funktion fehlt</dt><dd>Spannungsunterbrechung (Batterie, Motor oder Sicherung) – Endlagen verloren. Fensterheber nach Herstellervorgabe neu initialisieren (Hella).</dd><dt>Nach dem Anlernen eines neuen Funkschlüssels geht der alte nicht mehr</dt><dd>Neues Anlernen löscht alle zuvor angelernten Handsender. Alle Schlüssel gemeinsam anlernen.</dd><dt>Keyless reagiert nicht, Kontroll-LED im Schlüssel bleibt dunkel</dt><dd>Senderbatterie prüfen (bei kritischem Zustand zeigt das Fahrzeug meist eine Warnung). Notöffnung mit dem mechanischen Notschlüssel. Danach Diagnose mit Tester und Herstellerunterlagen.</dd><dt>Motor startet nicht, Wegfahrsperre aktiv</dt><dd>Transponder nicht erkannt oder Steuergerät nicht angelernt (z. B. nach Tausch). Anlernen nach Herstellervorgabe, oft nur online.</dd><dt>Gebläse läuft auch bei ausgeschalteter Zündung oder Stufen fehlen</dt><dd>Laut Hella typische Zeichen eines defekten Gebläsereglers.</dd><dt>Klimaautomatik regelt falsch</dt><dd>Istwert prüfen: Innenraumsensoren, Steuergerät und Stellglieder systematisch mit Diagnosegerät prüfen.</dd><dt>eCall-Kontrollanzeige meldet einen Fehler</dt><dd>Fehlerspeicher auslesen, Ursache nach Herstellerunterlagen eingrenzen; der Kunde muss wissen, dass der automatische Notruf bis zur Reparatur womöglich nicht funktioniert.</dd></dl><p><b>Kundenberatung zu Codierung und Datenschutz:</b> Vor dem Codieren oder Personalisieren (z. B. Verriegelungseinstellungen) den Kundenwunsch schriftlich festhalten und über mögliche Funktionsänderungen informieren. Beim eCall erklären: Daten verlassen das Fahrzeug erst beim Notruf, und dann nur der Mindestdatensatz.</p>",
+   "faelle": [
+    {
+     "id": "ek-kom-1",
+     "titel": "Wo ist der Schlüssel?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Keyless-System muss erkennen, ob der ID-Geber innerhalb oder außerhalb des Fahrzeugs ist. Welches Signal nutzt es dafür laut Hella?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das LF-Signal des Fahrzeugs auf 125 kHz"
+      },
+      {
+       "id": "b",
+       "text": "Die UHF-Antwort des Schlüssels auf 433 MHz",
+       "warum": "Über UHF antwortet der Geber; zur genauen Ortung dient das LF-Signal des Fahrzeugs."
+      },
+      {
+       "id": "c",
+       "text": "Das GNSS-Signal des eCall-Systems",
+       "warum": "Die Satellitenortung bestimmt die Fahrzeugposition, nicht die Lage des Schlüssels zum Fahrzeug."
+      },
+      {
+       "id": "d",
+       "text": "Den Transponder im Zündschloss",
+       "warum": "Der Transponder deaktiviert die Wegfahrsperre; er ortet den Geber nicht."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Das Fahrzeug sendet über LF-Antennen auf 125 kHz. Der ID-Geber misst die Feldstärke in drei Raumrichtungen, dadurch kann das System genau zwischen Innenraum und Außenbereich unterscheiden. Die Antwort kommt per UHF."
+    },
+    {
+     "id": "ek-kom-2",
+     "titel": "Fenster nach Batterietausch",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach einem Batterietausch beanstandet die Kundin: Die Fenster schließen trotz gedrücktem Schalter nicht mehr ganz, die Komfortfunktion geht nicht. Kein Fehler im Speicher. Was tust du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Fensterhebermotor tauschen",
+       "warum": "Der Zusammenhang mit dem Batterietausch spricht für verlorene Endlagen, nicht für einen Motordefekt."
+      },
+      {
+       "id": "b",
+       "text": "Fensterheber nach Vorgabe neu initialisieren"
+      },
+      {
+       "id": "c",
+       "text": "Fensterführung schmieren, weil die Scheibe hängt",
+       "warum": "Die Beschwerde begann mit dem Batterietausch; eine Schwergängigkeit erklärt das nicht."
+      },
+      {
+       "id": "d",
+       "text": "Einklemmschutz per Codierung abschalten",
+       "warum": "Der Einklemmschutz schützt vor Verletzungen und ist nach UN-Regelung Nr. 21 an Bedingungen geknüpft."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Hella ist eine Spannungsunterbrechung durch Abklemmen oder Tauschen von Batterie, Fensterhebermotor oder Sicherung eine mögliche Ursache. Abhilfe ist die Neuinitialisierung, bei der das Steuergerät die Endlagen lernt. Ablauf und Haltezeiten nach Herstellervorgabe."
+    },
+    {
+     "id": "ek-kom-3",
+     "titel": "Zweiter Schlüssel plötzlich tot",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde ließ in einer anderen Werkstatt einen neuen Funkschlüssel anlernen und hatte dabei nur diesen dabei. Seitdem öffnet der alte Zweitschlüssel per Funk nicht mehr, seine Batterie ist neu. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der alte Schlüssel ist durch die neue Batterie defekt",
+       "warum": "Der zeitliche Zusammenhang mit dem Anlernen spricht für eine gelöschte Anlernung."
+      },
+      {
+       "id": "b",
+       "text": "Das Komfortsteuergerät ist ausgefallen",
+       "warum": "Der neue Schlüssel funktioniert, also arbeitet das Steuergerät."
+      },
+      {
+       "id": "c",
+       "text": "Beim neuen Anlernen wurden alte Handsender gelöscht"
+      },
+      {
+       "id": "d",
+       "text": "Der alte Schlüssel sendet auf einer anderen Frequenz",
+       "warum": "Beide Schlüssel gehören zum selben Fahrzeug; die Funkfrequenz hat sich nicht geändert."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Hella: Alle Handsender, die bereits für das Fahrzeug angelernt waren, werden durch ein neues Anlernen gelöscht. Deshalb müssen beim Anlernen alle Schlüssel vorhanden sein. Der alte Schlüssel wird gemeinsam mit dem neuen nochmals angelernt."
+    },
+    {
+     "id": "ek-kom-4",
+     "titel": "Was sendet eCall?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Nach einem schweren Unfall löst das eCall-System automatisch aus. Was passiert laut VO (EU) 2015/758?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Es schickt eine SMS an die eingespeicherten Angehörigen",
+       "warum": "eCall ruft die Notrufabfragestelle über die 112 an, nicht private Kontakte."
+      },
+      {
+       "id": "b",
+       "text": "Mindestdatensatz senden und Sprechverbindung zur 112"
+      },
+      {
+       "id": "c",
+       "text": "Es überträgt die gesamte Fahrtroute der letzten Stunden",
+       "warum": "Nur die drei letzten Positionen dürfen gespeichert werden; eine dauerhafte Verfolgung ist verboten."
+      },
+      {
+       "id": "d",
+       "text": "Es informiert nur die Herstellerzentrale, die dann entscheidet",
+       "warum": "Der 112-eCall verbindet direkt mit einer eCall-Notrufabfragestelle."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Das 112-eCall-System übermittelt über öffentliche Mobilfunknetze einen Mindestdatensatz (MSD) und stellt eine Tonverbindung zwischen den Insassen und einer eCall-Notrufabfragestelle her. Ausgelöst wird automatisch bei schwerem Unfall oder von Hand."
+    },
+    {
+     "id": "ek-kom-5",
+     "titel": "Wird mein Auto überwacht?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Eine Kundin hat gelesen, dass ihr Neuwagen ein eCall-System hat, und befürchtet, dass ihre Fahrten laufend aufgezeichnet und gesendet werden. Wie berätst du sie richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ja, eCall sendet ständig die Position zur Unfallvorsorge",
+       "warum": "Die VO verlangt, dass eCall nicht rückverfolgbar ist und keine dauerhafte Verfolgung erfolgt."
+      },
+      {
+       "id": "b",
+       "text": "Nur beim Notruf: Mindestdatensatz, höchstens drei letzte Positionen"
+      },
+      {
+       "id": "c",
+       "text": "eCall lässt sich in der Werkstatt einfach dauerhaft abschalten",
+       "warum": "Die VO sieht standardmäßig die automatische Aktivierung vor; Abschalten ist keine Beratung zum Datenschutz."
+      },
+      {
+       "id": "d",
+       "text": "Die Daten gehören dem Hersteller, darüber gibt es keine Information",
+       "warum": "Hersteller müssen in der Betriebsanleitung klar über die Datenverarbeitung informieren."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach Art. 6 VO (EU) 2015/758 ist das 112-eCall-System nicht rückverfolgbar, und es erfolgt keine dauerhafte Verfolgung. Vor der Auslösung sind die Daten außerhalb des Systems für niemanden zugänglich. Der MSD enthält nur Mindestinformationen nach EN 15722:2011, gespeichert werden höchstens die drei letzten Positionen. Details stehen in der Betriebsanleitung."
+    },
+    {
+     "id": "ek-kom-6",
+     "titel": "Ab wann gilt eCall?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde mit einem Pkw-Oldtimer fragt, ob er eCall nachrüsten muss. Was regelt die VO (EU) 2015/758?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Alle Fahrzeuge im Verkehr müssen bis 2018 nachgerüstet werden",
+       "warum": "Die Verordnung betrifft die Typgenehmigung neuer Fahrzeugtypen, keine Nachrüstung des Bestands."
+      },
+      {
+       "id": "b",
+       "text": "Pflicht für neue Fahrzeugtypen M1 und N1 ab 31. März 2018"
+      },
+      {
+       "id": "c",
+       "text": "Pflicht für alle Fahrzeugklassen einschließlich schwerer Lkw ab 2015",
+       "warum": "Die Verordnung gilt für die Klassen M1 und N1."
+      },
+      {
+       "id": "d",
+       "text": "eCall ist freiwillig und nur bei Premiumfahrzeugen üblich",
+       "warum": "Nach Art. 4 und 5 müssen Hersteller neue Typen M1 und N1 mit dem 112-eCall ausrüsten, nach Art. 7 wird die Typgenehmigung sonst nicht erteilt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die VO (EU) 2015/758 gilt für Fahrzeuge der Klassen M1 und N1. Hersteller müssen nachweisen, dass alle neuen Fahrzeugtypen mit dem 112-eCall-System ausgerüstet sind; die Bestimmungen gelten ab 31. März 2018. Eine Nachrüstpflicht für ältere Fahrzeuge enthält sie nicht."
+    },
+    {
+     "id": "ek-kom-7",
+     "titel": "Anforderung an den Einklemmschutz",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein elektrischer Fensterheber hat eine Reversiereinrichtung (Einklemmschutz). Was verlangt die UN-Regelung Nr. 21 von ihr?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Umkehr vor über 100 N Klemmkraft, Bereich 200 bis 4 mm"
+      },
+      {
+       "id": "b",
+       "text": "Umkehr erst, wenn der Motor an der Scheibe blockiert",
+       "warum": "Die Regelung begrenzt die Klemmkraft; ein blockierter Motor kann viel mehr Kraft ausüben."
+      },
+      {
+       "id": "c",
+       "text": "Umkehr nur, wenn die Zündung ausgeschaltet ist",
+       "warum": "Die Reversierpflicht ist nicht an den Zündungszustand gebunden."
+      },
+      {
+       "id": "d",
+       "text": "Ein Warnton reicht, eine Umkehr ist nicht gefordert",
+       "warum": "Absatz 5.8.3.1.1 verlangt ausdrücklich das Umkehren der Scheibe."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach Absatz 5.8.3.1.1 der UN-Regelung Nr. 21 muss die Reversiereinrichtung die Scheibe umkehren, bevor sie im Bereich von 200 mm bis 4 mm über der Fensteroberkante eine Klemmkraft von mehr als 100 N ausübt. Mit einer solchen Einrichtung entfallen die Einschränkungen des Normalbetriebs nach Absatz 5.8.2."
+    },
+    {
+     "id": "ek-kom-8",
+     "titel": "Regelkreis der Klimaautomatik",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Bei einer Klimaautomatik stellt der Fahrer 21 °C ein (Beispielwert). Woher bekommt das Steuergerät den Istwert, mit dem es diese Vorgabe vergleicht?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Vom Drehregler am Bedienteil",
+       "warum": "Der Drehregler liefert den Sollwert, nicht den Istwert."
+      },
+      {
+       "id": "b",
+       "text": "Vom Innenraumtemperatursensor"
+      },
+      {
+       "id": "c",
+       "text": "Vom Gebläseregler",
+       "warum": "Der Gebläseregler ist ein Stellglied, das die Luftmenge anpasst."
+      },
+      {
+       "id": "d",
+       "text": "Von der Kühlmitteltemperatur des Motors",
+       "warum": "Sie beschreibt den Motor, nicht die Temperatur im Innenraum."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Im Regelkreis ist die eingestellte Temperatur der Sollwert und der Messwert der Innenraumsensoren der Istwert. Laut Hella passt der Gebläseregler in Automatiksystemen die Luftmenge laufend anhand der Innenraum-Sensorwerte an."
+    },
+    {
+     "id": "ek-kom-9",
+     "titel": "Keyless tot vor der Haustür",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde ruft an: Sein Keyless-Fahrzeug lässt sich weder per Türgriff noch per Taste öffnen, die Kontroll-LED im Schlüssel leuchtet beim Drücken nicht. Was rätst du ihm zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Abschleppen lassen, das Komfortsteuergerät ist defekt",
+       "warum": "Die dunkle LED im Schlüssel weist zuerst auf die Senderbatterie, nicht auf das Fahrzeug."
+      },
+      {
+       "id": "b",
+       "text": "Mit Notschlüssel öffnen, Senderbatterie prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Fahrzeugbatterie abklemmen und wieder anklemmen",
+       "warum": "Das hilft nicht bei leerer Senderbatterie und kann z. B. Fensterheber-Endlagen löschen."
+      },
+      {
+       "id": "d",
+       "text": "Den Schlüssel neu anlernen lassen",
+       "warum": "Ohne Prüfung der Batterie ist das unnötig; neues Anlernen löscht zudem andere angelernte Handsender."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Hella leuchtet die LED im ID-Geber bei kritischem Batteriezustand beim Drücken nicht mehr. Der Geber enthält einen mechanischen Notschlüssel, mit dem z. B. bei leerer Senderbatterie die Fahrertür entriegelt werden kann. Danach wird die Batterie getauscht und die Funktion geprüft."
+    },
+    {
+     "id": "ek-kom-10",
+     "titel": "Fensterheber initialisieren (Beispiel VW Golf IV)",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte der Fensterheber-Initialisierung beim VW Golf IV laut Hella-Information in die richtige Reihenfolge (Haltezeiten nach Herstellervorgabe). Ausgangslage: Scheibe geschlossen.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Zündung einschalten"
+      },
+      {
+       "id": "s2",
+       "text": "Schalter in Stellung „Schließen“ halten"
+      },
+      {
+       "id": "s3",
+       "text": "Schalter loslassen"
+      },
+      {
+       "id": "s4",
+       "text": "Schalter nochmals in Stellung „Schließen“ halten – oberer Abschaltpunkt ist gelernt"
+      },
+      {
+       "id": "s5",
+       "text": "Scheibe bis zum unteren Abschaltpunkt öffnen und den Vorgang in Stellung „Öffnen“ wiederholen"
+      },
+      {
+       "id": "s6",
+       "text": "Vorgang an allen anderen Fensterhebern und am Schiebedach wiederholen"
+      }
+     ],
+     "erklaerung": "Ohne eingeschaltete Zündung reagiert der Fensterheber nicht. Zuerst wird der obere Abschaltpunkt durch zweimaliges Halten in „Schließen“ gelernt, danach der untere in „Öffnen“. Jeder Fensterheber und das Schiebedach werden einzeln initialisiert (Hella Blitz-Info)."
+    },
+    {
+     "id": "ek-kom-11",
+     "titel": "Ruhestrom über das Wochenende",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten: Ein Steuergerät schläft nicht ein, der Ruhestrom bleibt bei 0,35 A. Das Fahrzeug steht 48 h. Wie viel Ladung wird der Batterie in dieser Zeit entnommen? Angabe in Ah, auf eine Nachkommastelle.",
+     "einheit": "Ah",
+     "wert": 16.8,
+     "fehlbilder": [
+      {
+       "wert": 8.4,
+       "warum": "Es wurde nur mit 24 h statt mit 48 h gerechnet."
+      },
+      {
+       "wert": 16800,
+       "warum": "Das Ergebnis ist in mAh, gefragt ist Ah."
+      }
+     ],
+     "erklaerung": "Entnommene Ladung Q = I · t = 0,35 A · 48 h = 16,8 Ah. Bei einer kleineren Batterie kann das schon einen großen Teil der nutzbaren Kapazität ausmachen – ein Buswecker fällt deshalb oft nach einem Wochenende auf."
+    }
+   ]
+  }
+ ]
+}

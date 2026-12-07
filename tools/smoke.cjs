@@ -650,6 +650,7 @@ server.listen(0, "127.0.0.1", async () => {
       for (const n of Object.values(K.NETZE)) for (const f of (n.faelle || [])) if (f.id === id) return f.loesung;
       for (const l of Object.values(K.SIGNAL_FAELLE)) for (const f of l) if (f.id === id) return f.loesung;
       for (const l of Object.values(K.VERSTAENDNIS)) for (const f of l) if (f.id === id) return f.loesung;
+      for (const l of Object.values(K.AUFGABEN)) for (const f of l) if (f.id === id && f.loesung) return f.loesung;
       const g = K.GEN_FAELLE.find(f => f.id === id); return g ? K.genFehler(g.fehler).kategorie : null;
     }, id);
     const falscheWahl = async () => {
@@ -672,8 +673,15 @@ server.listen(0, "127.0.0.1", async () => {
     for (const c of await p.$$(".prGebiet")) if ((await c.getAttribute("value")) !== "KFZ-Elektronik: Bussysteme") await c.uncheck();
     await p.selectOption("#prAnzahl", "10"); await p.click("#prStart"); await p.waitForSelector("#uhr");
     pruefe(/Restzeit 1[45]:\d\d/.test(await txt("#uhr")), "Prüfung läuft mit Zeitlimit 15 min");
-    const pr = await p.evaluate(() => JSON.parse(sessionStorage.getItem("kfz-elektronik-trainer.pruefung")));
+    let pr = await p.evaluate(() => JSON.parse(sessionStorage.getItem("kfz-elektronik-trainer.pruefung")));
     pruefe(pr.fragen.length === 10 && pr.fragen.every(q => q.gebiet === "KFZ-Elektronik: Bussysteme") && new Set(pr.fragen.map(q => q.id)).size === 10, "10 verschiedene Fragen aus dem gewählten Gebiet");
+    // Die Ziehung ist zufällig: Fragen mit Auswahlantwort nach vorn, damit die folgenden Klickschritte immer passen
+    const mitAuswahl = [];
+    for (const q of pr.fragen) mitAuswahl.push(q.id && (await loesung(q.id)) != null);
+    pr.fragen = pr.fragen.map((q, i) => [q, mitAuswahl[i]]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
+    pruefe(mitAuswahl.filter(Boolean).length >= 3, "Prüfung enthält Auswahlfragen");
+    await p.evaluate(x => sessionStorage.setItem("kfz-elektronik-trainer.pruefung", JSON.stringify(x)), pr);
+    await p.reload(); await p.waitForSelector("#uhr");
     pruefe(!(await p.$("#pruefen")) && !/Richtig!/.test(await txt("main")), "Prüfung: keine Lösung vor der Abgabe");
     const l1 = await loesung(pr.fragen[0].id); await waehle(l1);
     const frage = n => p.waitForFunction(n => new RegExp("Frage " + n + " von").test(document.querySelector(".brot").textContent), n);
@@ -692,8 +700,9 @@ server.listen(0, "127.0.0.1", async () => {
     await p.goto(base + "index.html#/fortschritt"); await p.waitForSelector(".ga-tab");
     const gaTabs = await p.$$(".ga-tab");
     const bZeilen = await gaTabs[0].$$("tbody tr"), lZeilen = await gaTabs[1].$$("tbody tr"), bTxt = await gaTabs[0].textContent(), lTxt = await gaTabs[1].textContent();
-    pruefe(bZeilen.length === 8 && /5\. KFZ-Elektrik/.test(bTxt) && /noch keine Inhalte – geplant in Paket M1/.test(bTxt) && !/Ohne Zuordnung/.test(bTxt), "Auswertung nach den 8 Qualifikationsbereichen (leere sichtbar)");
-    pruefe(lZeilen.length === 8 && /KFZ-Elektronik: Bussysteme/.test(lTxt) && /KFZ-Elektrik: Hochvolt/.test(lTxt) && /KFZ-Elektrik: Beleuchtung und Signale/.test(lTxt), "Auswertung nach 8 Lerngebieten");
+    const nLeer = await p.evaluate(() => window.KERN.MEISTER_BEREICHE.filter(b => !b.themen.length).length);
+    pruefe(bZeilen.length === 8 && /5\. KFZ-Elektrik/.test(bTxt) && (nLeer === 0 || /noch keine Inhalte – geplant in Paket/.test(bTxt)) && !/Ohne Zuordnung/.test(bTxt), "Auswertung nach den 8 Qualifikationsbereichen (leere sichtbar)");
+    pruefe(lZeilen.length >= 8 && /KFZ-Elektronik: Bussysteme/.test(lTxt) && /KFZ-Elektrik: Hochvolt/.test(lTxt) && /KFZ-Elektrik: Beleuchtung und Signale/.test(lTxt), "Auswertung nach Lerngebieten");
     pruefe(/Prüfungen/.test(await txt("main")) && /1 \/ 10/.test(await txt("main")), "Prüfungsverlauf auf der Fortschrittsseite");
     await shot("lernen-fortschritt.png");
     const norm = await p.evaluate(() => {
@@ -706,7 +715,7 @@ server.listen(0, "127.0.0.1", async () => {
     // Paket M0: Meisterprüfung
     await p.goto(base + "index.html#/"); await p.waitForSelector("main h3");
     const startTxt = await txt("main");
-    pruefe(/5\. KFZ-Elektrik/.test(startTxt) && /7\. KFZ-Elektronik/.test(startTxt) && /Weitere Bereiche der Meisterprüfung/.test(startTxt) && (await p.$$("a.karte[href^='#/meister/']")).length === 6, "Startseite nach Qualifikationsbereichen, 6 leere Bereiche verlinkt");
+    pruefe(/5\. KFZ-Elektrik/.test(startTxt) && /7\. KFZ-Elektronik/.test(startTxt) && (nLeer === 0 || /Weitere Bereiche der Meisterprüfung/.test(startTxt)) && (await p.$$("a.karte[href^='#/meister/']")).length === nLeer, "Startseite nach Qualifikationsbereichen, leere Bereiche verlinkt");
     pruefe(await p.evaluate(() => window.TRAINER.THEMEN.every(t => window.KERN.meisterBereichVon(t.id))), "Jedes Thema ist einem Qualifikationsbereich zugeordnet");
     pruefe(await p.evaluate(() => { const ids = []; window.KERN.MEISTER_BEREICHE.forEach(b => b.themen.forEach(t => ids.push(t))); return new Set(ids).size === ids.length && ids.every(id => window.TRAINER.THEMEN.some(t => t.id === id)); }), "Bereichszuordnung ohne Doppelte und ohne unbekannte Themen");
     await p.goto(base + "index.html#/meister"); await p.waitForSelector(".mp-noten");
@@ -724,7 +733,7 @@ server.listen(0, "127.0.0.1", async () => {
     await p.selectOption("select[data-mpn='m2b']", "5");
     pruefe(/nicht bestanden/.test(await txt(".mp-ergebnis")) && /negativ bewerteten/.test(await txt(".mp-ergebnis")), "Note 5 → nicht bestanden mit Wiederholungshinweis");
     await p.goto(base + "index.html#/meister/fahrwerk"); await p.waitForSelector("#b-fahrwerk");
-    pruefe(/geplant in Paket M2/.test(await txt("#b-fahrwerk")), "Direktlink auf einen Bereich");
+    pruefe(!!(await p.$("#b-fahrwerk a[href='#/thema/fw-57a']")), "Direktlink auf einen Bereich mit seinen Themen");
     const mnorm = await p.evaluate(() => window.TRAINER.normalisiere({ app: "kfz-elektronik-trainer", version: 1, meister: { anrechnung: "toString", noten: { m1a: 6, m1b1: 2, m3ft: "1", m4: "ja", m5: "nicht", fremd: 1 } } }).meister);
     pruefe(JSON.stringify(mnorm) === '{"anrechnung":"keine","noten":{"m1b1":2,"m5":"nicht"}}', "Import prüft Meister-Daten");
     for (const w of [360, 390]) {

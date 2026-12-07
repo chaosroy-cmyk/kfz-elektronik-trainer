@@ -1,0 +1,2123 @@
+{
+ "bereich": "antrieb",
+ "quellen": {
+  "kfg102": "KFG 1967 § 102 (Pflichten des Kraftfahrzeuglenkers), Abs. 8a, RIS, Fassung ab 01.10.2026 (BGBl. I Nr. 79/2026), abgerufen 12/2026 : https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=102",
+  "kfg33": "KFG 1967 § 33 (Änderungen an einzelnen Fahrzeugen genehmigter Typen), RIS, abgerufen 12/2026 : https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=33",
+  "kdv4": "KDV 1967 § 4 (Reifen), RIS, Fassung ab 29.03.2024, abgerufen 12/2026 : https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385&Paragraf=4",
+  "abgb924": "ABGB § 924 (Vermutung der Mangelhaftigkeit), RIS, abgerufen 12/2026 : https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=924",
+  "abgb933": "ABGB § 933 (Gewährleistungsfrist; Verjährung), RIS, Fassung ab 01.01.2022, abgerufen 12/2026 : https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=933",
+  "abgb1167": "ABGB § 1167 (Gewährleistung beim Werkvertrag), RIS, abgerufen 12/2026 : https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=1167",
+  "abgb1168a": "ABGB § 1168a (Warnpflicht des Unternehmers), RIS, abgerufen 12/2026 : https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001622&Paragraf=1168a",
+  "eu740": "Verordnung (EU) 2020/740 über die Kennzeichnung von Reifen in Bezug auf die Kraftstoffeffizienz und andere Parameter, EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32020R0740",
+  "unr30": "UN-Regelung Nr. 30 (Luftreifen für Kraftfahrzeuge und Anhänger), deutsche Fassung ABl. L 201 vom 30.7.2008, EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:42008X0730(01)",
+  "eu661": "Verordnung (EG) Nr. 661/2009 über die Typgenehmigung hinsichtlich der allgemeinen Sicherheit (aufgehoben durch VO (EU) 2019/2144), EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32009R0661",
+  "eu2144": "Verordnung (EU) 2019/2144 über die Typgenehmigung hinsichtlich der allgemeinen Sicherheit, konsolidierte Fassung vom 07.07.2024, EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:02019R2144-20240707",
+  "unr141": "UN-Regelung Nr. 141 (Reifendrucküberwachungssysteme), deutsche Fassung ABl. L 323 vom 13.9.2021, EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:42021X1463",
+  "luk-nio": "LuK-Aftermarket Service, Kupplung – Schadensdiagnose Pkw, 7. Aufl., 2002 (Schaeffler-Medienbibliothek) : https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/publication/downloads_18/luk_kupplung_nio_pkw.pdf",
+  "luk-zms": "Reik, Seebacher, Kooy: Das Zweimassenschwungrad, LuK-Kolloquium 1998 (Schaeffler) : https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/4_ZMS_1.pdf",
+  "schaeffler-zms": "Schaeffler Automotive Aftermarket, Dual Mass Flywheel – Technology/Failure Diagnosis, 09/2013 : https://lott.de/media/documents/tecdoc_broschuere/16730792_broschuere_154619593049371.pdf",
+  "schaeffler-tdk": "Schaeffler Automotive Aftermarket, Die trockene Doppelkupplung – Technik/Spezialwerkzeuge, 10/2014 : https://lott.de/media/documents/tecdoc_broschuere/86932861_broschuere_26039066562954248989202.pdf",
+  "luk-dkg": "Reik u. a.: Die Kupplung – das Herz des Doppelkupplungsgetriebes, LuK/Schaeffler, Fachvortrag : https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/technicalpresentation/downloads_20/luk_dr_reik.pdf",
+  "schaeffler-kol14": "Kroll, Hausner, Seebacher: Mission CO2-Reduktion – Die Zukunft des manuellen Schaltgetriebes, Schaeffler Kolloquium 2014, Beitrag 04 : https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/Schaeffler_Kolloquium_2014_04_de.pdf",
+  "vw-dsg": "Volkswagen Österreich, Technologie einfach erklärt: DSG-Getriebe : https://www.volkswagen.at/modelle/technologie/automatikgetriebe/dsg",
+  "vw-automatik": "Volkswagen Österreich, Technologie einfach erklärt: Automatikgetriebe : https://www.volkswagen.at/modelle/technologie/automatikgetriebe",
+  "vw-wandler": "Volkswagen Österreich, Technologie einfach erklärt: Drehmomentwandler : https://www.volkswagen.at/modelle/technologie/drehmomentwandler",
+  "vw-diff": "Volkswagen Österreich, Technologie einfach erklärt: Differential : https://www.volkswagen.at/modelle/technologie/differential",
+  "zf2017": "ZF Friedrichshafen AG, Pkw-Getriebebroschüre 2017 (8HP, 9HP) : https://www.zf.com/public/org/zf_pkw_getriebebroschuere2017_de_web_72250.pdf",
+  "luk-cvt": "Faust, Linnenbrügger: CVT-Entwicklung bei LuK, LuK-Kolloquium 1998 (Schaeffler) : https://www.schaeffler.com/remotemedien/media/_shared_media/08_media_library/01_publications/schaeffler_2/symposia_1/downloads_11/7_CVT_1.pdf",
+  "ruoss": "Ruoss: Zahnradberechnung für Ravigneaux-Planetengetriebe, antriebstechnik 12/2016 : https://hexagon.de/pdf/ant_ravi.pdf",
+  "at267335": "Patent AT267335B, Steyr-Daimler-Puch AG, Sperrsynchronisiereinrichtung, veröffentlicht 27.12.1968 : https://patents.google.com/patent/AT267335B/de",
+  "fag-gelenk": "Schaeffler Automotive Aftermarket (FAG), Function and Failure Diagnosis of CV Joints, 07/2019 : https://media-vls.schaeffler.com/_storage/asset/248221/storage/master",
+  "gkn-manschette": "GKN Automotive, Factsheet Manschetten, 09/2025 : https://www.gknautomotive.com/media/vk0jwoep/gkn-068-24-factsheet-manschetten-de-250926-screen.pdf",
+  "tuw-gelenk": "Stachel (TU Wien): Das Gleichlauf-Kugelgelenk, Tagungsband SDG-Symposium Dresden 2000 : https://www.geometrie.tuwien.ac.at/stachel/087_Gleichlauf.pdf",
+  "rial": "RIAL (Leichtmetallräder-Hersteller): Einpresstiefe – what is ET? : https://rial.de/en/2020/03/04/einpresstiefe/",
+  "conti-tpms": "Continental Aftermarket, TPMS PRO Bedienungsanleitung (RDKS-Servicegerät) : https://www.continental-aftermarket.com/media/3428/continental_tpms_pro_bedienungsanleitung_de.pdf",
+  "haw-rdks": "Jaganjac: Untersuchung zur Kundenakzeptanz und Wirksamkeit von Reifendruckkontrollsystemen, Bachelorarbeit HAW Hamburg 2025 : https://reposit.haw-hamburg.de/bitstream/20.500.12738/19329/1/BA_Untersuchung%20zur%20Kundenakzeptanz%20und%20Wirksamkeit%20von%20Reifendruckkontrollsystemen_geschw%c3%a4rzt.pdf"
+ },
+ "werte": [
+  {
+   "key": "lukBeanstandung",
+   "t": "Kupplung: Zahl der Beanstandungsgründe nach LuK",
+   "v": 5,
+   "u": "Beanstandungsgründe",
+   "text": "trennt nicht, rutscht, rupft, macht Geräusche, Betätigung schwergängig",
+   "s": "belegt",
+   "q": "luk-nio",
+   "zitat": "Die fünf möglichen Beanstandungsgründe im Kupplungsbereich:",
+   "n": "Die Aufzählung folgt im Original als Liste: Kupplung trennt nicht, rutscht, rupft, macht Geräusche, Kupplungsbetätigung ist schwergängig."
+  },
+  {
+   "key": "lukAblauf",
+   "t": "Kupplung: Schritte der Fehlerbehebung nach LuK",
+   "v": 4,
+   "u": "Schritte",
+   "text": "Beanstandungsgrund, Fehlersuche, Schadensdiagnose, Fehlerbehebung",
+   "s": "belegt",
+   "q": "luk-nio",
+   "zitat": "1. Beanstandungsgrund 2. Fehlersuche 3. Schadensdiagnose 4. Fehlerbehebung"
+  },
+  {
+   "key": "lukRutschtest",
+   "t": "Kupplung rutscht: Schnelltest, eingelegter Gang",
+   "v": 4,
+   "u": "Gang",
+   "text": "Motor starten, Handbremse anziehen, 4. Gang einlegen, Gas geben und langsam einkuppeln; geht der Motor nicht aus, rutscht die Kupplung",
+   "s": "belegt",
+   "q": "luk-nio",
+   "zitat": "Motor starten Handbremse anziehen 4. Gang einlegen Gas geben und langsam einkuppeln",
+   "n": "Im Schaubild folgt die Prüffrage „Motor geht nicht aus?“."
+  },
+  {
+   "key": "dkgTeilgetriebe",
+   "t": "Doppelkupplungsgetriebe: Zahl der Teilgetriebe",
+   "v": 2,
+   "u": "Teilgetriebe",
+   "text": null,
+   "s": "belegt",
+   "q": "schaeffler-tdk",
+   "zitat": "Das DKG besteht aus 2 voneinander unabhängigen Teilgetrieben"
+  },
+  {
+   "key": "zf8hpRadsaetze",
+   "t": "ZF 8HP: Zahl der Radsätze (Planetensätze)",
+   "v": 4,
+   "u": "Radsätze",
+   "text": null,
+   "s": "belegt",
+   "q": "zf2017",
+   "zitat": "With four wheel sets, the 8HP has only five shift elements."
+  },
+  {
+   "key": "zf8hpSchaltelemente",
+   "t": "ZF 8HP: Schaltelemente (3 Lamellenkupplungen, 2 Bremsen)",
+   "v": 5,
+   "u": "Schaltelemente",
+   "text": "drei Lamellenkupplungen und zwei Bremsen",
+   "s": "belegt",
+   "q": "zf2017",
+   "zitat": "In combination with three multidisk clutches and two brakes"
+  },
+  {
+   "key": "zf8hpGaenge",
+   "t": "ZF 8HP: Zahl der Vorwärtsgänge",
+   "v": 8,
+   "u": "Gänge",
+   "text": null,
+   "s": "belegt",
+   "q": "zf2017",
+   "zitat": "8 0.640 … R -3.456",
+   "n": "Übersetzungstabelle der ZF-Broschüre 2017 (Zeilen Gang 1 bis 8 und R; letzte Vorwärtszeile „8 0.640“); die Zahl 8 steckt auch in der Typbezeichnung 8HP."
+  },
+  {
+   "key": "zf8hpSpreizung",
+   "t": "ZF 8HP: Getriebespreizung (Übersetzung 1. Gang : höchster Gang)",
+   "v": 7.81,
+   "u": null,
+   "text": null,
+   "s": "belegt",
+   "q": "zf2017",
+   "zitat": "Larger transmission ratio spread of 7.81"
+  },
+  {
+   "key": "abgb933Frist",
+   "t": "Gewährleistungsfrist bewegliche Sachen",
+   "v": 2,
+   "u": "Jahre",
+   "text": null,
+   "s": "belegt",
+   "q": "abgb933",
+   "zitat": "Der Übergeber leistet Gewähr für jeden Mangel, der bei Übergabe der Sache vorliegt und innerhalb von zwei Jahren, bei einer unbeweglichen Sache innerhalb von drei Jahren nach diesem Zeitpunkt hervorkommt."
+  },
+  {
+   "key": "abgb933Unbeweglich",
+   "t": "Gewährleistungsfrist unbewegliche Sachen",
+   "v": 3,
+   "u": "Jahre",
+   "text": null,
+   "s": "belegt",
+   "q": "abgb933",
+   "zitat": "bei einer unbeweglichen Sache innerhalb von drei Jahren nach diesem Zeitpunkt hervorkommt"
+  },
+  {
+   "key": "abgb924Vermutung",
+   "t": "Vermutung der Mangelhaftigkeit nach Übergabe",
+   "v": 6,
+   "u": "Monate",
+   "text": null,
+   "s": "belegt",
+   "q": "abgb924",
+   "zitat": "Dies wird bis zum Beweis des Gegenteils vermutet, wenn der Mangel innerhalb von sechs Monaten nach der Übergabe hervorkommt."
+  },
+  {
+   "key": "abgb1167Werk",
+   "t": "Gewährleistung beim Werkvertrag (Reparatur)",
+   "v": null,
+   "u": null,
+   "text": "Für Mängel des Werkes gelten §§ 922 bis 933b ABGB",
+   "s": "belegt",
+   "q": "abgb1167",
+   "zitat": "Bei Mängeln des Werkes kommen die für entgeltliche Verträge überhaupt geltenden Bestimmungen (§§ 922 bis 933b) zur Anwendung."
+  },
+  {
+   "key": "abgb1168aWarn",
+   "t": "Warnpflicht des Unternehmers",
+   "v": null,
+   "u": null,
+   "text": "Haftung bei Misslingen wegen untauglichen Stoffes oder unrichtiger Anweisung des Bestellers, wenn nicht gewarnt wurde",
+   "s": "belegt",
+   "q": "abgb1168a",
+   "zitat": "Mißlingt aber das Werk infolge offenbarer Untauglichkeit des vom Besteller gegebenen Stoffes oder offenbar unrichtiger Anweisungen des Bestellers, so ist der Unternehmer für den Schaden verantwortlich, wenn er den Besteller nicht gewarnt hat."
+  },
+  {
+   "key": "fagFestgelenk",
+   "t": "Festgelenk (radseitig): Beugewinkel bis",
+   "v": 53,
+   "u": "°",
+   "text": null,
+   "s": "belegt",
+   "q": "fag-gelenk",
+   "zitat": "permitting bending angles of up to 53° depending on the vehicle type",
+   "n": "Je nach Fahrzeugtyp; Angabe für Festgelenke an der Radseite von Fronttrieblern."
+  },
+  {
+   "key": "fagTripode",
+   "t": "Tripode-Verschiebegelenk: Beugewinkel bis",
+   "v": 18,
+   "u": "°",
+   "text": null,
+   "s": "belegt",
+   "q": "fag-gelenk",
+   "zitat": "Bending angles of up to 18° are possible."
+  },
+  {
+   "key": "gknGummi",
+   "t": "Achsmanschette Gummi: Temperatur bis",
+   "v": 80,
+   "u": "°C",
+   "text": null,
+   "s": "belegt",
+   "q": "gkn-manschette",
+   "zitat": "Material Gummi (bis 80 °C) oder TPE (bis 140 °C) nach OE-Vorgabe"
+  },
+  {
+   "key": "gknTpe",
+   "t": "Achsmanschette TPE: Temperatur bis",
+   "v": 140,
+   "u": "°C",
+   "text": null,
+   "s": "belegt",
+   "q": "gkn-manschette",
+   "zitat": "Material Gummi (bis 80 °C) oder TPE (bis 140 °C) nach OE-Vorgabe"
+  },
+  {
+   "key": "diffDrehzahl",
+   "t": "Ausgleichsgetriebe: Drehzahlbeziehung",
+   "v": null,
+   "u": null,
+   "text": "n(links) + n(rechts) = 2 · n(Korb); abgeleitet aus der Willis-Gleichung mit Standübersetzung i0 = –1 (Kegelrad-Ausgleichsgetriebe)",
+   "s": "sekundaer",
+   "q": "ruoss",
+   "zitat": "i0 = (nS – nC)/(nH – nC)",
+   "n": "Die Willis-Gleichung steht bei Ruoss für Planetenstufen; die Anwendung auf das Kegelrad-Differenzial (beide Achswellenräder gleich groß, i0 = –1) ist eigene Herleitung und deckt sich mit VW: Geradeausfahrt = Korb und beide Achswellenräder gleich schnell."
+  },
+  {
+   "key": "kdvProfilPkw",
+   "t": "Mindestprofiltiefe (Kfz über 25 km/h, Anhänger)",
+   "v": 1.6,
+   "u": "mm",
+   "text": "am gesamten Umfang, im mittleren Bereich (etwa drei Viertel der Laufflächenbreite)",
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "im mittleren Bereich der Lauffläche, der etwa drei Viertel der Laufflächenbreite einnimmt, 1. bei Kraftfahrzeugen mit einer Bauartgeschwindigkeit von mehr als 25 km/h, ausgenommen Motorfahrräder, und bei Anhängern, mit denen eine Geschwindigkeit von 25 km/h überschritten werden darf, am gesamten Umfang mindestens 1,6 mm"
+  },
+  {
+   "key": "kdvBauart25",
+   "t": "Grenze Bauartgeschwindigkeit für die Profilregel",
+   "v": 25,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "bei Kraftfahrzeugen mit einer Bauartgeschwindigkeit von mehr als 25 km/h"
+  },
+  {
+   "key": "kdvProfilSchwer",
+   "t": "Mindestprofiltiefe über 3 500 kg hzG",
+   "v": 2,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "jeweils mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg mindestens 2 mm"
+  },
+  {
+   "key": "kdvGrenze3500",
+   "t": "Gewichtsgrenze höchstes zulässiges Gesamtgewicht",
+   "v": 3500,
+   "u": "kg",
+   "text": null,
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg"
+  },
+  {
+   "key": "kdvWinterRadial",
+   "t": "Winterreifen Radialbauart bis 3 500 kg: Mindestprofiltiefe",
+   "v": 4,
+   "u": "mm",
+   "text": "gilt bei Verwendung nach § 102 Abs. 8a KFG 1967 oder straßenpolizeilicher Anordnung",
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "mindestens 5 mm bei Reifen in Diagonalbauart oder mindestens 4 mm bei Reifen in Radialbauart"
+  },
+  {
+   "key": "kdvWinterDiagonal",
+   "t": "Winterreifen Diagonalbauart bis 3 500 kg: Mindestprofiltiefe",
+   "v": 5,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "mindestens 5 mm bei Reifen in Diagonalbauart oder mindestens 4 mm bei Reifen in Radialbauart"
+  },
+  {
+   "key": "kdvWinterSchwerRadial",
+   "t": "Winterreifen Radialbauart über 3 500 kg: Mindestprofiltiefe",
+   "v": 5,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "mindestens 6 mm bei Reifen in Diagonalbauart oder mindestens 5 mm bei Reifen in Radialbauart"
+  },
+  {
+   "key": "kdvWinterSchwerDiagonal",
+   "t": "Winterreifen Diagonalbauart über 3 500 kg: Mindestprofiltiefe",
+   "v": 6,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "mindestens 6 mm bei Reifen in Diagonalbauart oder mindestens 5 mm bei Reifen in Radialbauart"
+  },
+  {
+   "key": "kdvIndikatoren",
+   "t": "Pkw-Reifen: Mindestzahl der Verschleißindikatoren am Umfang",
+   "v": 4,
+   "u": "Stellen",
+   "text": "zeigen das Erreichen von 1,6 mm in den Hauptprofilrillen",
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "Diese müssen an mindestens vier gleichmäßig über den Umfang des Reifens verteilten Stellen so angeordnet sein, dass sie dauerhaft und deutlich erkennbar machen, ob die Mindesttiefe der Hauptprofilrillen von 1,6 mm erreicht oder unterschritten ist."
+  },
+  {
+   "key": "kdv4b40",
+   "t": "Gleiche Reifenbauart und -größe: Kraftwagen bis 3 500 kg mit Bauartgeschwindigkeit über",
+   "v": 40,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "Kraftwagen mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3 500 kg und einer Bauartgeschwindigkeit von mehr als 40 km/h und Anhänger, die mit solchen Kraftwagen gezogen werden dürfen, müssen mit Reifen gleicher Bauart (Diagonal, Gürtelreifen mit Diagonalkarkasse, Radial, verstärkte Reifen) und Größe ausgerüstet sein"
+  },
+  {
+   "key": "kdvWinter160",
+   "t": "Winterreifen: Mindest-Geschwindigkeitseignung bei Bauartgeschwindigkeit über 160 km/h",
+   "v": 160,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "kdv4",
+   "zitat": "müssen unbeschadet ihrer Profiltiefe der Bauartgeschwindigkeit des Fahrzeuges entsprechen; beträgt diese mehr als 160 km/h, so müssen sie mindestens dieser Geschwindigkeit entsprechen.",
+   "n": "§ 4 Abs. 4c KDV 1967; zusätzlich Abs. 4e: Anschrift der zulässigen Höchstgeschwindigkeit im Bereich des Lenkerplatzes, wenn die Reifengeschwindigkeit unter der Bauartgeschwindigkeit liegt."
+  },
+  {
+   "key": "kfgWinterZeitraum",
+   "t": "Winterausrüstungszeitraum (Z 1, gilt auch für M1/N1 bei winterlichen Verhältnissen)",
+   "v": null,
+   "u": null,
+   "text": "1. November bis 15. April",
+   "s": "belegt",
+   "q": "kfg102",
+   "zitat": "während des Zeitraumes von jeweils 1. November bis 15. April"
+  },
+  {
+   "key": "kfgKetten",
+   "t": "Schneeketten statt Winterreifen (M1/N1): Mindestzahl Antriebsräder",
+   "v": 2,
+   "u": "Antriebsräder",
+   "text": "nur bei zusammenhängender oder nicht nennenswert unterbrochener Schnee- oder Eisschicht",
+   "s": "belegt",
+   "q": "kfg102",
+   "zitat": "Schneeketten auf mindestens zwei Antriebsrädern angebracht sind"
+  },
+  {
+   "key": "r30Formel",
+   "t": "Außendurchmesser Reifen",
+   "v": null,
+   "u": null,
+   "text": "D = d + 2 H mit H = 0,01 · S1 · Ra (S1 Nennbreite in mm, Ra Höhen-Breiten-Verhältnis)",
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "Der Außendurchmesser eines Reifens wird mit folgender Formel bestimmt: D = d + 2 H"
+  },
+  {
+   "key": "r30Zoll",
+   "t": "Umrechnung Felgendurchmesser-Code in mm",
+   "v": 25.4,
+   "u": "mm je Codeeinheit",
+   "text": null,
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "Wird die Kennzahl als Code angegeben, so erhält man den Wert in mm durch Multiplikation dieser Zahl mit 25,4."
+  },
+  {
+   "key": "r30LI91",
+   "t": "Tragfähigkeitsindex 91",
+   "v": 615,
+   "u": "kg",
+   "text": null,
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "89 580 90 600 91 615 92 630",
+   "n": "Ausschnitt aus der Tabelle Tragfähigkeitsindex – größte Tragfähigkeit in kg."
+  },
+  {
+   "key": "r30LI88",
+   "t": "Tragfähigkeitsindex 88",
+   "v": 560,
+   "u": "kg",
+   "text": null,
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "87 545 88 560 89 580",
+   "n": "Ausschnitt aus der Tabelle Tragfähigkeitsindex – größte Tragfähigkeit in kg."
+  },
+  {
+   "key": "r30V",
+   "t": "Geschwindigkeitssymbol V",
+   "v": 240,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "V 240"
+  },
+  {
+   "key": "r30T",
+   "t": "Geschwindigkeitssymbol T",
+   "v": 190,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "T 190"
+  },
+  {
+   "key": "r30Q",
+   "t": "Geschwindigkeitssymbol Q",
+   "v": 160,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "Q 160"
+  },
+  {
+   "key": "r30H",
+   "t": "Geschwindigkeitssymbol H",
+   "v": 210,
+   "u": "km/h",
+   "text": null,
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "H 210"
+  },
+  {
+   "key": "r30Datum",
+   "t": "Herstellungsdatum am Reifen",
+   "v": 4,
+   "u": "Ziffern",
+   "text": "erste beiden Ziffern Woche, letzte beiden Jahr",
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "das Herstellungsdatum als vierstellige Zahl, bei der die ersten beiden Ziffern die Woche und die letzten beiden das Jahr der Herstellung angeben."
+  },
+  {
+   "key": "r30Radial",
+   "t": "Radialreifen: Winkel der Kordlagen zur Laufflächenmitte (etwa)",
+   "v": 90,
+   "u": "°",
+   "text": null,
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "ein Reifen, dessen von Wulst zu Wulst verlaufende Kordlagen im Winkel von etwa 90° zur Mittellinie der Lauffläche gelegt sind und dessen Karkasse durch einen weitgehend undehnbaren umlaufenden Gürtel stabilisiert wird"
+  },
+  {
+   "key": "r30Twi",
+   "t": "Verschleißanzeiger zeigen Restprofil",
+   "v": 1.6,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "unr30",
+   "zitat": "dass die Profilrillen der Lauffläche nur noch 1,6 mm tief sind"
+  },
+  {
+   "key": "eu740Gilt",
+   "t": "Reifenlabel VO (EU) 2020/740 gilt ab",
+   "v": null,
+   "u": null,
+   "text": "1. Mai 2021",
+   "s": "belegt",
+   "q": "eu740",
+   "zitat": "Sie gilt ab dem 1. Mai 2021."
+  },
+  {
+   "key": "eu740Klassen",
+   "t": "Reifenlabel: Klassen",
+   "v": null,
+   "u": null,
+   "text": "Kraftstoffeffizienz A bis E, Nasshaftung A bis E, externes Rollgeräusch A bis C mit Messwert in dB",
+   "s": "belegt",
+   "q": "eu740",
+   "zitat": "a) Kraftstoffeffizienzklasse (Buchstaben „A“ bis „E“); b) Nasshaftungsklasse (Buchstaben „A“ bis „E“); c) Klasse des externen Rollgeräuschs und Messwert (dB)",
+   "n": "Zitat aus Anhang IV (Informationen im technischen Werbematerial); die Klassen selbst und ihre Skalen stehen in Anhang I Teil A (Kraftstoffeffizienz A–E), Teil B (Nasshaftung A–E) und Teil C (externes Rollgeräusch, drei Klassen)."
+  },
+  {
+   "key": "eu740NassA",
+   "t": "C1-Reifen: Nasshaftungsindex G für Klasse A",
+   "v": 1.55,
+   "u": "G (mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "eu740",
+   "zitat": "1,55 ≤ G",
+   "n": "Anhang I Teil B, Tabelle C1-Reifen; Klasse E: G ≤ 1,09."
+  },
+  {
+   "key": "rialBeispiel",
+   "t": "Felgenbezeichnung Beispiel des Herstellers",
+   "v": 35,
+   "u": "mm (ET)",
+   "text": "8 J x 18 H2 ET35 LK 5×120 hat eine Einpresstiefe von 35 mm",
+   "s": "belegt",
+   "q": "rial",
+   "zitat": "For example, a wheel rim with the designation 8 J x 18 H2 ET35 LK 5×120 has an ET of 35 millimeters."
+  },
+  {
+   "key": "eu661NeuTyp",
+   "t": "RDKS-Pflicht M1 (VO 661/2009): neue Fahrzeugtypen ab",
+   "v": null,
+   "u": null,
+   "text": "1. November 2012",
+   "s": "belegt",
+   "q": "eu661",
+   "zitat": "Ab dem 1. November 2012 versagen die nationalen Behörden aus Gründen, die sich auf die Bestimmungen der Artikel 5 bis 8, Artikel 9 Absatz 2 und Artikel 11 für die Sicherheit von Fahrzeugen und für Reifen beziehen",
+   "n": "Art. 13 Abs. 2: Versagung der Typgenehmigung für neue Typen; Art. 9 Abs. 2 ist die RDKS-Pflicht für M1."
+  },
+  {
+   "key": "eu661Zulassung",
+   "t": "RDKS-Pflicht M1 (VO 661/2009): Zulassung neuer Fahrzeuge ab",
+   "v": null,
+   "u": null,
+   "text": "1. November 2014",
+   "s": "belegt",
+   "q": "eu661",
+   "zitat": "Ab dem 1. November 2014 und aus Gründen, die sich auf die Bestimmungen der Artikel 5, 6, 7 und 8, Artikel 9 Absätze 1 bis 4",
+   "n": "Art. 13 Abs. 5: Zulassung, Verkauf und Inbetriebnahme nicht entsprechender neuer Fahrzeuge werden untersagt."
+  },
+  {
+   "key": "eu661Pflicht",
+   "t": "RDKS-Pflicht Klasse M1 nach VO 661/2009",
+   "v": null,
+   "u": null,
+   "text": "M1 muss ein präzises Reifendrucküberwachungssystem haben, das bei Druckverlust warnt",
+   "s": "belegt",
+   "q": "eu661",
+   "zitat": "Fahrzeuge der Klasse M 1 müssen mit einem präzisen System zur Überwachung des Reifendrucks ausgerüstet sein, das den Fahrer im Fahrzeug im Interesse eines optimalen Kraftstoffverbrauchs und der Gewährleistung der Sicherheit im Straßenverkehr warnt, wenn es in einem Reifen zu einem Druckverlust kommt."
+  },
+  {
+   "key": "eu2144Art5",
+   "t": "RDKS-Pflicht nach VO (EU) 2019/2144 Art. 5",
+   "v": null,
+   "u": null,
+   "text": "Fahrzeuge müssen ein präzises RDKS haben; Neueinstellung bei geringem Druck soll vermieden werden",
+   "s": "belegt",
+   "q": "eu2144",
+   "zitat": "Fahrzeuge müssen mit einem präzisen Reifendrucküberwachungssystem ausgerüstet sein, das den Fahrer im Fahrzeug bei unterschiedlichsten Straßen- und Umgebungsverhältnissen warnt, wenn es in einem Reifen zu einem Druckverlust kommt."
+  },
+  {
+   "key": "eu2144Gilt",
+   "t": "VO (EU) 2019/2144 gilt ab",
+   "v": null,
+   "u": null,
+   "text": "6. Juli 2022",
+   "s": "belegt",
+   "q": "eu2144",
+   "zitat": "Sie gilt ab dem 6. Juli 2022."
+  },
+  {
+   "key": "eu2144Schwer",
+   "t": "RDKS schwere Fahrzeuge (M2, M3, N2, N3, O3, O4): Zulassungsverbot ohne RDKS ab",
+   "v": null,
+   "u": null,
+   "text": "7. Juli 2024 (neue Typen: 6. Juli 2022)",
+   "s": "belegt",
+   "q": "eu2144",
+   "zitat": "B: Tag der Verweigerung der EU-Typgenehmigung: 6. Juli 2022 Tag des Verbots der Zulassung von Kraftfahrzeugen sowie des Inverkehrbringens und der Inbetriebnahme von Bauteilen und selbstständigen technischen Einheiten: 7. Juli 2024",
+   "n": "Anhang II, Zeile C14 (RDKS schwere Fahrzeuge) mit Umsetzungsdatum B; für M1 bis 3 500 kg (C13) gilt Datum A, für N1 Datum B."
+  },
+  {
+   "key": "r141Prozent",
+   "t": "RDKS-Prüfung plötzlicher Druckverlust: Druckabfall",
+   "v": 20,
+   "u": "%",
+   "text": "oder Mindestdruck 150 kPa, je nachdem, welcher Wert höher ist",
+   "s": "belegt",
+   "q": "unr141",
+   "zitat": "nachdem der Betriebsdruck in einem der Reifen des Fahrzeugs um zwanzig Prozent gesunken ist oder einen Mindestdruck von 150 kPa erreicht hat, je nachdem, welcher Wert höher ist."
+  },
+  {
+   "key": "r141Min",
+   "t": "RDKS-Prüfung: Mindestdruck (C1-Reifen)",
+   "v": 150,
+   "u": "kPa",
+   "text": null,
+   "s": "belegt",
+   "q": "unr141",
+   "zitat": "einen Mindestdruck von 150 kPa erreicht hat"
+  },
+  {
+   "key": "r141Zeit",
+   "t": "RDKS-Prüfung plötzlicher Druckverlust: Warnung spätestens nach kumulierter Fahrzeit",
+   "v": 10,
+   "u": "min",
+   "text": null,
+   "s": "belegt",
+   "q": "unr141",
+   "zitat": "muss das Reifendrucküberwachungssystem das in Absatz 5.5 beschriebene Warnsignal innerhalb von höchstens zehn Minuten der kumulierten Fahrzeit zum Aufleuchten bringen"
+  },
+  {
+   "key": "r141Diffusion",
+   "t": "RDKS-Prüfung schleichender Druckverlust (Diffusion): Warnung spätestens nach",
+   "v": 60,
+   "u": "min",
+   "text": null,
+   "s": "belegt",
+   "q": "unr141",
+   "zitat": "innerhalb von höchstens 60 Minuten der kumulierten Fahrzeit zum Aufleuchten bringen"
+  },
+  {
+   "key": "r141Stoerung",
+   "t": "RDKS: Störungswarnung spätestens nach",
+   "v": 10,
+   "u": "min",
+   "text": null,
+   "s": "belegt",
+   "q": "unr141",
+   "zitat": "das in Absatz 5.5 beschriebene Warnsignal spätestens innerhalb von zehn Minuten zum Aufleuchten bringen, nachdem eine Störung aufgetreten ist"
+  },
+  {
+   "key": "r141Blinken",
+   "t": "RDKS: Störungsanzeige mit gemeinsamer Warnleuchte",
+   "v": null,
+   "u": null,
+   "text": "Leuchte blinkt nach Zündung ein, danach Dauerlicht, solange die Störung besteht",
+   "s": "belegt",
+   "q": "unr141",
+   "zitat": "muss das Warnsignal blinken, um eine Störung anzuzeigen. Nach kurzer Zeit muss das Warnsignal so lange ununterbrochen leuchten, wie die Störung vorhanden ist"
+  },
+  {
+   "key": "conti433",
+   "t": "Funkfrequenz RDKS-Sensoren Europa (in der Regel)",
+   "v": 433,
+   "u": "MHz",
+   "text": null,
+   "s": "belegt",
+   "q": "conti-tpms",
+   "zitat": "Sie beträgt in der Regel 433 MHz für Europa und 315 MHz für die USA und Japan."
+  }
+ ],
+ "themen": [
+  {
+   "id": "ak-kupplung",
+   "titel": "Kupplung, Zweimassenschwungrad und Doppelkupplung",
+   "gebiet": "Antriebsstrang",
+   "quellen": [
+    "luk-nio",
+    "luk-zms",
+    "schaeffler-zms",
+    "schaeffler-tdk",
+    "luk-dkg",
+    "schaeffler-kol14",
+    "vw-dsg",
+    "abgb1168a"
+   ],
+   "funktion": "<p>Die <b>Kupplung</b> verbindet den Motor mit dem Getriebe und kann diese Verbindung trennen. Sie macht das <b>Anfahren</b> möglich (der laufende Motor wird über eine gezielt rutschende Kupplung – <i>Schlupf</i> = Drehzahlunterschied zwischen den Reibpartnern – an das stehende Fahrzeug angekoppelt), sie unterbricht beim <b>Schalten</b> den Kraftfluss, damit das Getriebe ohne Last den Gang wechseln kann, und sie hilft, Drehschwingungen des Motors vom Getriebe fernzuhalten.</p>\n<h3>Prinzip Reibschluss</h3>\n<p>Die <b>Einscheiben-Trockenkupplung</b> überträgt das Drehmoment durch Reibung: Eine <i>Tellerfeder</i> (kegelförmige Ringfeder) in der Kupplungsdruckplatte presst die beidseitig belegte Kupplungsscheibe zwischen Schwungrad und Anpressplatte. Das übertragbare Moment steigt mit der Anpresskraft, dem Reibwert der Beläge und dem wirksamen Reibradius. Sinkt der Reibwert (Öl oder Fett auf dem Belag) oder die Anpresskraft (Verschleiß, Fehler in der Betätigung), rutscht die Kupplung. LuK betont, dass schon geringe Fett- oder Ölspuren die Funktion erheblich beeinträchtigen.</p>\n<h3>Zweimassenschwungrad (ZMS)</h3>\n<p>Beim ZMS ist das Schwungrad in eine Primärmasse (am Motor) und eine Sekundärmasse (an der Kupplung) geteilt; dazwischen arbeitet ein Feder-Dämpfer-System mit Bogenfedern. Laut LuK wird die gute Schwingungsisolation erreicht, weil die große Sekundärmasse die <b>Resonanzfrequenz unter die Leerlaufdrehzahl</b> verschiebt; beim Motorstart muss diese Resonanz allerdings durchlaufen werden. Weil das ZMS selbst dämpft, wird laut Schaeffler normalerweise eine starre Kupplungsscheibe ohne Torsionsdämpfer verwendet.</p>\n<h3>Doppelkupplung</h3>\n<p>Ein Doppelkupplungsgetriebe (DKG) besteht aus zwei voneinander unabhängigen Teilgetrieben mit je einer Kupplung. Im Fahrbetrieb ist immer eine Kupplung geschlossen; im anderen Teilgetriebe ist der nächste Gang schon vorgewählt. Beim Gangwechsel öffnet die eine Kupplung, gleichzeitig schließt die andere – fast ohne Zugkraftunterbrechung (Schaeffler). Nach LuK ist bei Trockenkupplungen die begrenzte thermische Belastbarkeit die Grenze, bei Nasskupplungen der durch die Ölpumpe verringerte Wirkungsgrad und die höheren Kosten; die Beläge nasser Kupplungen verschleißen kaum, das Öl wird aber stark beansprucht, Ölwechsel sind nötig (Intervall nach Herstellervorgabe).</p>\n<h3>Elektronisch betätigte Kupplung</h3>\n<p>Ein Kupplungssteuergerät steuert einen Aktor. Es verarbeitet Daten vom Fahrzeug (CAN-Bus), den Fahrerwunsch (Pedalstellung) und Sensoren wie Drehzahlen; damit lassen sich z. B. Missbrauch oder Abwürgen beim Anfahren verhindern. Bei Clutch-by-Wire wirkt die Ausrückkraft nicht mehr auf das Pedal, deshalb braucht es eine Pedalkraftemulation (Schaeffler Kolloquium 2014).</p>",
+   "aufbau": "<h3>Bauteile der Einscheiben-Trockenkupplung</h3>\n<ul>\n<li><b>Schwungrad</b> (einteilig oder ZMS): Reibpartner der Kupplungsscheibe.</li>\n<li><b>Kupplungsdruckplatte</b> mit Gehäuse, Anpressplatte, Tellerfeder und Tangentialblattfedern; geknickte Tangentialblattfedern verursachen laut LuK Trennprobleme.</li>\n<li><b>Kupplungsscheibe</b> mit Reibbelägen und Belagfederung, bei einteiligem Schwungrad mit <i>Torsionsdämpfer</i> (Federn in der Scheibe, die Drehschwingungen dämpfen); die Nabe sitzt verschiebbar auf dem Profil der Getriebeeingangswelle.</li>\n<li><b>Ausrücklager</b> auf einer Führungshülse oder als <b>Zentralausrücker</b>.</li>\n<li><b>Pilotlager</b> (wo vorhanden): Ein fehlendes Pilotlager lässt laut LuK die Getriebeeingangswelle taumeln und zerstört Torsionsdämpfer und Lager.</li>\n</ul>\n<h3>Betätigungsarten</h3>\n<table class='tab'><thead><tr><th>Art</th><th>Aufbau</th><th>Werkstatthinweis</th></tr></thead><tbody>\n<tr><td>Seilzug</td><td>Pedal, Kupplungszug, Ausrückhebel, Ausrücklager</td><td>Zug ist Verschleißteil, laut LuK bei jedem Kupplungswechsel erneuern, nicht knicken, korrekt verlegen.</td></tr>\n<tr><td>Hydraulisch</td><td>Geberzylinder am Pedal, Leitung, Nehmerzylinder, Ausrückhebel</td><td>Fehler im hydraulischen Ausrücksystem verursachen Trenn- oder Rupfprobleme; entlüften nach Herstellervorgabe.</td></tr>\n<tr><td>Zentralausrücker</td><td>Nehmerzylinder und Ausrücklager als ein Bauteil, konzentrisch zur Getriebeeingangswelle in der Kupplungsglocke</td><td>Verschleiß laut LuK optisch nicht immer sicher erkennbar, Überholung nicht vorgesehen; LuK: Druckplatte, Scheibe und Zentralausrücker gemeinsam erneuern.</td></tr>\n<tr><td>Elektronisch</td><td>Steuergerät und Aktor</td><td>Anlern- oder Grundeinstellroutinen nach Herstellervorgabe.</td></tr>\n</tbody></table>\n<h3>Trockene und nasse Doppelkupplung</h3>\n<p>VW setzt trockene Doppelkupplungen in DSG für niedrigere Drehmomente ein, nasse Doppelkupplungen im Ölbad für höhere Drehmomente. Die trockene Doppelkupplung von Schaeffler ist „normally open“, also ohne Betätigung offen, und gleicht den Belagverschleiß durch eine integrierte Selbstnachstellung aus. Das vorgeschaltete ZMS hat statt einer Reibfläche einen Flansch mit Innenverzahnung. Arbeiten am trockenen Doppelkupplungssystem sind immer mit geeigneten Spezialwerkzeugen durchzuführen.</p>\n<h3>Automatisierte Betätigung beim Handschalter</h3>\n<p>Beim elektronischen Kupplungsmanagement (EKM) schaltet der Fahrer selbst, muss aber nicht mehr kuppeln. Clutch-by-Wire behält das Pedal, trennt es aber mechanisch von der Kupplung. Bei MTplus wird parallel zum vorhandenen Ausrücksystem ein Aktor angeordnet. Solche Teilautomatisierungen ermöglichen Fahrstrategien wie das „Segeln“ (Schaeffler Kolloquium 2014).</p>",
+   "fehler": "<p>LuK schreibt eine feste Reihenfolge vor: <b>Beanstandungsgrund → Fehlersuche → Schadensdiagnose → Fehlerbehebung</b>. Ein häufiger Fehler ist, sofort mit der Demontage zu beginnen. Also: Beanstandung genau erfragen, am Fahrzeug eingrenzen (Probefahrt, Schnelltest, Betätigung, Umfeld), erst dann zerlegen und die ausgebauten Teile beurteilen. Die Beanstandungen lassen sich laut LuK auf fünf Gründe zurückführen.</p>\n<dl>\n<dt>Kupplung rutscht</dt><dd>Drehzahl steigt beim Beschleunigen, das Fahrzeug folgt nicht. Schnelltest nach LuK: Motor starten, Handbremse anziehen, 4. Gang einlegen, Gas geben und langsam einkuppeln – geht der Motor nicht aus, rutscht die Kupplung. Ursachen: verschlissene oder verölte Beläge, Fehler in der Betätigung. Bei Öl immer die Quelle suchen und abdichten: Laut LuK sind undichte Wellendichtringe nach wie vor die Haupt-Ausfallursache.</dd>\n<dt>Kupplung rupft</dt><dd>Ruckeln beim Anfahren. Ursachen nach LuK: verölte Beläge, Fehler im hydraulischen Ausrücksystem, weiche oder defekte Motor- und Getriebelagerung (der Motor stützt sich beim Einkuppeln ab und schnellt zurück), fehlende Zentrierhülsen. Lagerung und Betätigung prüfen, bevor Kupplungsteile getauscht werden.</dd>\n<dt>Kupplung trennt nicht</dt><dd>Gänge lassen sich bei laufendem Motor nur schwer oder kratzend einlegen. Ursachen: Luft im Hydrauliksystem, klemmende Nabe auf dem Wellenprofil, defektes Pilotlager, geknickte Tangentialblattfedern. Zuerst Pedalweg und Hydraulik prüfen.</dd>\n<dt>Geräusche</dt><dd>Laut Schaeffler kann Rasseln auch von fehlendem, zu wenig oder falschem Getriebeöl kommen. Klicken beim Einkuppeln, Schalten und bei Lastwechseln kann aus dem Antriebsstrang stammen (Zahnspiel im Getriebe, Spiel in Gelenk- oder Antriebswellen, Differenzial) – dann ist das ZMS nicht schuld. Nachbarbauteile wie Abgasanlage, Hitzeschilde und Motorlager mit dem Stethoskop ausschließen. Brummen: Steigt im Stand die Vibration mit der Motordrehzahl, ist laut Schaeffler das ZMS (Unwucht) defekt.</dd>\n<dt>ZMS beim Kupplungswechsel</dt><dd>Immer prüfen, denn ein verschlissenes ZMS kann die neue Kupplung schädigen. Freiwinkel und Kippspiel mit den Herstellervorgaben vergleichen und erst nach vollständiger Prüfung über den Tausch entscheiden. Nachbearbeiten der Reibfläche ist unzulässig, ein heruntergefallenes ZMS darf nicht eingebaut werden.</dd>\n</dl>",
+   "faelle": [
+    {
+     "id": "ak-ku-1",
+     "titel": "Kupplungsscheibe ohne Dämpferfedern",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Beim Kupplungswechsel an einem Fahrzeug mit Zweimassenschwungrad fällt dem Lehrling auf, dass die neue Original-Kupplungsscheibe keine Torsionsdämpferfedern hat. Er hält das für eine Fehllieferung. Was erklärst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das ZMS dämpft mit seinem Feder-Dämpfer-System selbst, daher reicht eine starre Scheibe."
+      },
+      {
+       "id": "b",
+       "text": "Starre Scheiben übertragen mehr Moment, deshalb werden sie bei starken Motoren verbaut.",
+       "warum": "Das übertragbare Moment hängt von Anpresskraft, Reibwert und Reibradius ab, nicht vom fehlenden Dämpfer."
+      },
+      {
+       "id": "c",
+       "text": "Es ist eine Fehllieferung; ohne Dämpferfedern darf keine Scheibe verbaut werden.",
+       "warum": "Laut Schaeffler ist bei ZMS normalerweise gerade eine starre Scheibe ohne Torsionsdämpfer vorgesehen."
+      },
+      {
+       "id": "d",
+       "text": "Die Dämpfung übernimmt beim ZMS-Fahrzeug immer die weiche Motorlagerung.",
+       "warum": "Motorlager tragen das Aggregat; die Drehschwingungsisolation übernimmt das Feder-Dämpfer-System im ZMS."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Das ZMS hat ein integriertes Feder-Dämpfer-System zwischen Primär- und Sekundärmasse. Deshalb wird laut Schaeffler normalerweise eine starre Kupplungsscheibe ohne Torsionsdämpfer verwendet. Eine Scheibe mit Torsionsdämpfer braucht man beim einteiligen Schwungrad."
+    },
+    {
+     "id": "ak-ku-2",
+     "titel": "Drehzahl steigt, Fahrzeug folgt nicht",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kunde: „Beim Überholen dreht der Motor hoch, aber das Auto zieht nicht.“ Schnelltest nach LuK (Handbremse angezogen, 4. Gang, Gas, langsam einkuppeln): Der Motor geht nicht aus. Unten an der Kupplungsglocke sind frische Ölspuren. Was ist der fachgerechte nächste Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur die Kupplungsscheibe erneuern, weil die Beläge offensichtlich verschlissen sind.",
+       "warum": "Ohne die Ölquelle zu beseitigen, verölt auch die neue Scheibe und rutscht wieder."
+      },
+      {
+       "id": "b",
+       "text": "Ölquelle suchen (Wellendichtringe Motor und Getriebe), abdichten und Kupplung erneuern."
+      },
+      {
+       "id": "c",
+       "text": "Belag mit Bremsenreiniger entfetten und die alte Scheibe wieder einbauen.",
+       "warum": "Öl dringt in den Belag ein; Reinigen stellt den Reibwert nicht zuverlässig wieder her und beseitigt die Ursache nicht."
+      },
+      {
+       "id": "d",
+       "text": "Kupplungspedal nachstellen, weil das Rutschen vom Pedalspiel kommt.",
+       "warum": "Die Ölspuren zeigen eine konkrete Ursache für den Reibwertverlust, die eine Einstellung nicht behebt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Der Schnelltest bestätigt das Rutschen, die Ölspuren zeigen die wahrscheinliche Ursache: verölte Beläge. Laut LuK sind undichte Wellendichtringe die Haupt-Ausfallursache der Kupplung; schon geringe Ölspuren beeinträchtigen die Funktion erheblich. Deshalb erst die Quelle beseitigen, sonst wiederholt sich der Schaden."
+    },
+    {
+     "id": "ak-ku-3",
+     "titel": "Ruckeln trotz neuer Kupplung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach einem Kupplungswechsel rupft das Fahrzeug beim Anfahren weiterhin. Die Ölspuren-Prüfung ist unauffällig. Bei geöffneter Motorhaube siehst du beim Einkuppeln, dass der Motor deutlich kippt und zurückschnellt. Welche Ursache verfolgst du zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Neue Druckplatte ist zu stark; eine Ausführung mit weicherer Tellerfeder einbauen.",
+       "warum": "Die Druckplatte ist fahrzeugspezifisch; das sichtbare Kippen des Motors weist auf eine andere Ursache."
+      },
+      {
+       "id": "b",
+       "text": "Getriebeöl wechseln, weil altes Öl die Synchronisierung bremst.",
+       "warum": "Getriebeöl beeinflusst Schaltgefühl und Geräusche, aber nicht das Abstützen des Motors beim Anfahren."
+      },
+      {
+       "id": "c",
+       "text": "Motor- und Getriebelagerung prüfen, weil ein weich gelagerter Motor Rupfen auslöst."
+      },
+      {
+       "id": "d",
+       "text": "Neue Kupplungsscheibe ist zu dick; Scheibe abschleifen lassen.",
+       "warum": "Eine Bearbeitung von Kupplungsteilen ist nicht vorgesehen und würde die Ursache nicht treffen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "LuK beschreibt genau dieses Bild: Weiche Motorlagerungen führen dazu, dass sich der Motor beim Einkuppeln abstützt und zurückschnellt. Der Wechsel zwischen Haft- und Gleitreibung an den Belägen zeigt sich als Rupfen. Deshalb sind Lagerungen Teil der Fehlersuche, bevor man Kupplungsteile verdächtigt."
+    },
+    {
+     "id": "ak-ku-4",
+     "titel": "Gänge kratzen bei laufendem Motor",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Hydraulisch betätigte Kupplung: Im Stand bei laufendem Motor kratzt es beim Einlegen des ersten Gangs und des Rückwärtsgangs. Bei abgestelltem Motor lassen sich alle Gänge leicht schalten. Das Kupplungspedal fühlt sich weich an und geht tiefer als gewohnt. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Synchronringe aller Gänge prüfen und dazu das Getriebe zerlegen.",
+       "warum": "Das weiche Pedal und das Kratzen in mehreren Gängen sprechen für eine nicht trennende Kupplung; zerlegen kommt erst nach der Betätigung."
+      },
+      {
+       "id": "b",
+       "text": "Ausrückhydraulik auf Luft und Undichtheit prüfen, dann entlüften."
+      },
+      {
+       "id": "c",
+       "text": "Leerlaufdrehzahl erhöhen, damit sich die Getriebewelle schneller dreht.",
+       "warum": "Eine höhere Drehzahl verschlimmert das Kratzen, weil die Kupplung trotzdem nicht trennt."
+      },
+      {
+       "id": "d",
+       "text": "Schaltseile neu einstellen, weil die Gänge nicht vollständig einrasten.",
+       "warum": "Bei stehendem Motor schaltet alles leicht; die Schaltung ist also nicht das Problem."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Kratzen nur bei laufendem Motor bedeutet: Die Getriebeeingangswelle wird mitgeschleppt, die Kupplung trennt nicht. Das weiche, tiefe Pedal zeigt auf die Betätigung. LuK nennt Luft im Hydrauliksystem als Ursache für „Kupplung trennt nicht“. Diese Prüfung ist schnell und ohne Demontage möglich."
+    },
+    {
+     "id": "ak-ku-5",
+     "titel": "Klicken bei Lastwechsel",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde möchte das ZMS tauschen lassen, weil es beim Einkuppeln und bei jedem Lastwechsel (Gas geben, Gas wegnehmen) klickt. Im Stand ist bei Drehzahlerhöhung keine zunehmende Vibration feststellbar. Wie gehst du vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "ZMS sofort tauschen, da Klicken bei Lastwechsel immer vom ZMS kommt.",
+       "warum": "Laut Schaeffler kann dieses Klicken aus dem Antriebsstrang kommen; dann ist das ZMS nicht schuld."
+      },
+      {
+       "id": "b",
+       "text": "Spiel in Antriebswellen, Gelenkwellen, Differenzial und Getriebe prüfen."
+      },
+      {
+       "id": "c",
+       "text": "Kupplungsscheibe tauschen, weil die Belagfederung klickt.",
+       "warum": "Ein Klicken bei Lastwechsel auch ohne Kupplungsbetätigung passt nicht zur Belagfederung."
+      },
+      {
+       "id": "d",
+       "text": "Reibfläche des ZMS plandrehen, damit die Kupplung ruhiger greift.",
+       "warum": "Laut LuK und Schaeffler ist das Nachbearbeiten der ZMS-Reibfläche unzulässig."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Schaeffler: Klicken beim Einkuppeln, Schalten und bei Lastwechseln kann durch zu großes Zahnspiel im Getriebe oder Spiel in Gelenk-, Antriebswellen und Differenzial entstehen – das ZMS ist dann nicht defekt. Der Brummtest im Stand war unauffällig. Erst eingrenzen, dann tauschen, sonst bleibt das Geräusch nach teurer Reparatur."
+    },
+    {
+     "id": "ak-ku-6",
+     "titel": "Ablauf bei einer Kupplungsbeanstandung",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Bringe die Arbeitsschritte bei einer Kupplungsbeanstandung in die richtige Reihenfolge (Schritte 1 bis 4 nach LuK, zuletzt die Abschlusskontrolle).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Beanstandungsgrund genau erfragen (trennt nicht, rutscht, rupft, Geräusche, schwergängig)"
+      },
+      {
+       "id": "s2",
+       "text": "Fehlersuche am Fahrzeug: Probefahrt, Schnelltest, Betätigung und Umfeld prüfen"
+      },
+      {
+       "id": "s3",
+       "text": "Schadensdiagnose: Sichtprüfung und Kontrollmessung an den betroffenen Teilen"
+      },
+      {
+       "id": "s4",
+       "text": "Fehlerbehebung: Ursache beseitigen, Teile reparieren oder erneuern"
+      },
+      {
+       "id": "s5",
+       "text": "Abschließende Probefahrt und Übergabe mit Erklärung an den Kunden"
+      }
+     ],
+     "erklaerung": "LuK gibt die Reihenfolge Beanstandungsgrund, Fehlersuche, Schadensdiagnose, Fehlerbehebung vor. Wer sofort zerlegt, verliert die Hinweise aus dem eingebauten Zustand (z. B. Motorlager, Hydraulik, Ölquelle). Die Probefahrt am Ende bestätigt, dass die Beanstandung behoben ist."
+    },
+    {
+     "id": "ak-ku-7",
+     "titel": "ZMS-Befund beim Kupplungswechsel",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beim Kupplungswechsel misst du am ZMS Freiwinkel und Kippspiel; beide liegen außerhalb der Herstellervorgabe. Der Kunde will sparen und fragt nach Alternativen. Was empfiehlst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "ZMS-Reibfläche plandrehen lassen und mit neuer Kupplung wieder einbauen.",
+       "warum": "Plandrehen ist unzulässig und behebt den Verschleiß der Federn und Lager nicht."
+      },
+      {
+       "id": "b",
+       "text": "Umbausatz mit starrem Schwungrad und Kupplung einbauen, das ist billiger.",
+       "warum": "Laut Schaeffler entsprechen solche Sätze nicht den Herstellervorgaben und können Geräusche und Schwingungsschäden verursachen."
+      },
+      {
+       "id": "c",
+       "text": "Nur die Kupplung erneuern und das ZMS ohne Hinweis an den Kunden belassen.",
+       "warum": "Ein verschlissenes ZMS kann die neue Kupplung schädigen; ohne Information des Kunden verletzt man die Beratungspflicht."
+      },
+      {
+       "id": "d",
+       "text": "ZMS erneuern und Kunden über Folgeschäden eines verschlissenen ZMS informieren."
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Freiwinkel und Kippspiel sind Verschleißmerkmale; liegen sie außerhalb der Vorgabe, ist das ZMS verschlissen. Schaeffler warnt, dass ein verschlissenes ZMS die neue Kupplung schädigen kann, und lehnt Umbausätze mit starrem Schwungrad ab. Die Meisterlösung ist eine klare Empfehlung mit Begründung und Kostenvoranschlag."
+    },
+    {
+     "id": "ak-ku-8",
+     "titel": "Kunde bringt eigene Teile",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde bringt einen im Internet gekauften Kupplungssatz (Druckplatte und Scheibe) und verlangt ausdrücklich, dass der vorhandene Zentralausrücker wieder eingebaut wird. Wie handelst du richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ohne Kommentar einbauen, weil der Kunde die Teile selbst geliefert hat.",
+       "warum": "Nach § 1168a ABGB haftet der Unternehmer bei offenbar unrichtiger Anweisung, wenn er den Besteller nicht gewarnt hat."
+      },
+      {
+       "id": "b",
+       "text": "Alten Zentralausrücker in der Werkstatt prüfen und bei Dichtheit verwenden.",
+       "warum": "Laut LuK ist eine Funktionsprüfung des Ausrücklagers in der Werkstatt nicht möglich."
+      },
+      {
+       "id": "c",
+       "text": "Kunden nachweislich warnen, dass der alte Ausrücker erneuert werden sollte."
+      },
+      {
+       "id": "d",
+       "text": "Auftrag ablehnen, weil Kundenteile gesetzlich nicht verbaut werden dürfen.",
+       "warum": "Ein solches gesetzliches Verbot gibt es nicht; entscheidend ist die Warnpflicht."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "LuK verlangt bei Zentralausrückern, Druckplatte, Scheibe und Zentralausrücker gemeinsam zu erneuern, weil sein Verschleiß optisch nicht sicher zu erkennen ist und eine Überholung nicht vorgesehen ist. Die Anweisung, den alten Ausrücker zu belassen, ist damit fachlich bedenklich. § 1168a ABGB macht den Unternehmer verantwortlich, wenn er bei offenbar unrichtiger Anweisung nicht warnt – also warnen und die Warnung schriftlich festhalten."
+    },
+    {
+     "id": "ak-ku-9",
+     "titel": "Gang schon vorgewählt",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Wie kann ein Doppelkupplungsgetriebe den nächsten Gang einlegen, bevor geschaltet wird?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Beide Kupplungen sind geschlossen, das Steuergerät wählt den Gang elektrisch.",
+       "warum": "Wären beide Kupplungen geschlossen, wären zwei Gänge gleichzeitig im Kraftfluss und das Getriebe würde verspannen."
+      },
+      {
+       "id": "b",
+       "text": "Ein Drehmomentwandler trennt kurzzeitig den Kraftfluss zum nächsten Gang.",
+       "warum": "Ein DKG arbeitet mit Kupplungen statt mit Wandler."
+      },
+      {
+       "id": "c",
+       "text": "Die Kupplung des anderen Teilgetriebes ist offen, dort wird der Gang vorgewählt."
+      },
+      {
+       "id": "d",
+       "text": "Die Synchronisierung hält den Gang ohne Kupplung lastfrei.",
+       "warum": "Die Synchronisierung gleicht nur Drehzahlen an; lastfrei ist das Teilgetriebe, weil seine Kupplung offen ist."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Schaeffler ist im Fahrbetrieb immer eine Kupplung geschlossen und damit ein Teilgetriebe kraftschlüssig. Im anderen Teilgetriebe wird der Gang vorgewählt, weil dessen Kupplung noch offen ist. Beim Schalten öffnet die eine Kupplung, während die andere schließt."
+    },
+    {
+     "id": "ak-ku-10",
+     "titel": "Pedal ohne Gegenkraft",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Bei einem Clutch-by-Wire-System gibt es keine mechanische oder hydraulische Verbindung mehr zwischen Pedal und Kupplung. Warum braucht das Pedal trotzdem eine eigene Kraftnachbildung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Weil die Ausrückkraft der Kupplung nicht mehr auf das Pedal wirkt."
+      },
+      {
+       "id": "b",
+       "text": "Weil das Gesetz ein hydraulisches Kupplungspedal vorschreibt.",
+       "warum": "Eine solche Vorschrift gibt es nicht; der Grund ist das fehlende Pedalgefühl."
+      },
+      {
+       "id": "c",
+       "text": "Weil der Aktor ohne Pedalkraft keinen Strom erhält.",
+       "warum": "Der Aktor wird elektrisch versorgt; die Pedalkraft ist für den Fahrer, nicht für den Aktor."
+      },
+      {
+       "id": "d",
+       "text": "Weil die Tellerfeder sonst nicht nachstellen kann.",
+       "warum": "Die Nachstellung hat mit dem Pedalgefühl nichts zu tun."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Schaeffler beschreibt: Bei dieser Anordnung wirkt die Ausrückkraft der Kupplung nicht mehr auf das Pedal, womit eine Pedalkraftemulation notwendig ist. Der Fahrer braucht das gewohnte Pedalgefühl zum Dosieren. Das Steuergerät setzt die Pedalstellung über den Aktor in Kupplungsweg um."
+    }
+   ]
+  },
+  {
+   "id": "ak-getriebe",
+   "titel": "Schalt- und Automatikgetriebe, Übersetzung und Getriebediagnose",
+   "gebiet": "Antriebsstrang",
+   "quellen": [
+    "at267335",
+    "vw-automatik",
+    "vw-wandler",
+    "vw-dsg",
+    "zf2017",
+    "luk-cvt",
+    "ruoss",
+    "schaeffler-tdk",
+    "schaeffler-zms",
+    "luk-dkg",
+    "abgb933",
+    "abgb924",
+    "abgb1167",
+    "abgb1168a"
+   ],
+   "funktion": "<p>Das Getriebe passt laut VW die Drehzahl des Motors an die Fahrgeschwindigkeit an. Gleichzeitig wandelt es das Drehmoment: Was an Drehzahl verloren geht, kommt – abzüglich der Reibungsverluste – als Drehmoment dazu. Dazu ermöglicht es Rückwärtsfahrt und Leerlauf.</p>\n<h3>Übersetzung</h3>\n<p>Die <b>Übersetzung i</b> ist das Verhältnis von Eingangs- zu Ausgangsdrehzahl: <b>i = n(ein) : n(aus)</b>. Ist i größer als eins, dreht der Ausgang langsamer, das Drehmoment steigt im selben Verhältnis. Die Verluste erfasst der <i>Wirkungsgrad η</i> (Anteil der Leistung, der tatsächlich ankommt): <b>M(aus) = M(ein) · i · η</b>. Hintereinander geschaltete Übersetzungen werden <b>multipliziert</b>: Gesamtübersetzung = Gangübersetzung · Achsübersetzung. Die Raddrehzahl ergibt mit dem Abrollumfang die Fahrgeschwindigkeit: v = n(Rad) · U.</p>\n<h3>Synchronisierung im Handschaltgetriebe</h3>\n<p>Beim Schalten müssen Schaltmuffe und Gangrad erst gleich schnell drehen. Die Sperrsynchronisierung (Beispiel: Patent AT267335B von Steyr-Daimler-Puch) arbeitet so: Beim Verschieben der Schaltmuffe wird zuerst ein Reibring gegen die Gegenreibfläche am Gangrad gedrückt; das Reibmoment gleicht die Drehzahlen an. Solange ein Drehmoment am Sperrzahnkranz wirkt, sperrt er die Muffe. Erst bei Gleichlauf lässt er sie durch, und die Muffe greift formschlüssig in die Kupplungsverzahnung.</p>\n<h3>Wandler und Planetensatz</h3>\n<p>Der <b>Drehmomentwandler</b> überträgt die Kraft über Öl: Das Pumpenrad dreht mit dem Motor, das Turbinenrad gibt die Kraft an das Getriebe weiter, das Leitrad lenkt das zurückströmende Öl so um, dass es das Pumpenrad zusätzlich anschiebt – beim Anfahren kommt mehr Moment an den Rädern an. Bei annähernd gleichen Drehzahlen dreht das Leitrad frei mit, der Wandler wird zur Strömungskupplung. Die <b>Wandlerüberbrückungskupplung</b> verbindet dann mechanisch und vermeidet Schlupfverluste (VW).</p>\n<p>Ein <b>Planetensatz</b> besteht aus Sonnenrad, Planetenrädern auf einem Planetenträger und Hohlrad. Gänge entstehen durch Antreiben und Festbremsen bestimmter Glieder oder durch Verblocken des ganzen Satzes (Ruoss); verblockt läuft er als Block um, Ein- und Ausgang drehen gleich schnell.</p>\n<h3>CVT</h3>\n<p>Beim stufenlosen Getriebe (CVT) läuft ein Umschlingungsmittel (Kette oder Schubgliederband) zwischen zwei Kegelscheibenpaaren. Die Steuerung stellt laut LuK die Anpresskraft zwischen Kegelscheiben und Umschlingungsmittel sowie die Übersetzung des Variators ein. Es gibt keine festen Gangstufen (VW).</p>",
+   "aufbau": "<h3>Getriebebauarten im Überblick</h3>\n<table class='tab'><thead><tr><th>Bauart</th><th>Anfahrelement</th><th>Gangwechsel</th><th>Typische Merkmale</th></tr></thead><tbody>\n<tr><td>Handschaltgetriebe</td><td>Trockenkupplung</td><td>Fahrer über Schaltmuffen mit Synchronisierung</td><td>Zahnradpaare auf parallelen Wellen, Zugkraftunterbrechung beim Schalten</td></tr>\n<tr><td>Stufenautomat (Wandlerautomatik)</td><td>Drehmomentwandler mit Überbrückungskupplung</td><td>Lamellenkupplungen und Bremsen schalten Glieder der Planetensätze</td><td>Elektrohydraulische Steuerung; Beispiel ZF 8HP (aktuelle Generation laut ZF-Broschüre 2017): vier Radsätze, fünf Schaltelemente (drei Lamellenkupplungen, zwei Bremsen), acht Gänge, Spreizung 7,81</td></tr>\n<tr><td>Doppelkupplungsgetriebe</td><td>Doppelkupplung trocken oder nass</td><td>Überschneidendes Öffnen und Schließen der Kupplungen</td><td>Zwei Teilgetriebe, jedes funktionell wie ein Handschaltgetriebe aufgebaut</td></tr>\n<tr><td>CVT</td><td>Kupplung oder Wandler</td><td>Stufenlose Verstellung des Variators</td><td>Kegelscheibenpaare mit Umschlingungsmittel, Anpressung und Übersetzung hydraulisch geregelt</td></tr>\n</tbody></table>\n<p>Die <i>Spreizung</i> ist das Verhältnis der Übersetzung im ersten zum höchsten Gang. Eine große Spreizung erlaubt kräftiges Anfahren und niedrige Drehzahl bei hoher Geschwindigkeit.</p>\n<h3>Steuerung</h3>\n<p>Automatische Getriebe werden von einem Getriebesteuergerät geführt. Beim trockenen DKG berechnet es aus Daten wie Wählhebel-, Gaspedal- und Bremspedalinformation, welcher Gang geschaltet werden soll, und legt ihn mit Gangstellern über die Schaltgabeln ein (Schaeffler). Beim Stufenautomaten schaltet die Hydraulik die Lamellenkupplungen und Bremsen.</p>\n<h3>Getriebeöl</h3>\n<p>Ölsorte (Spezifikation), Füllmenge, Prüfverfahren und Wechselintervall immer <b>nach Herstellervorgabe</b>. Falsches Öl ist kein Detail: Schaeffler nennt fehlendes, zu wenig oder falsches Getriebeöl als Ursache für Rasselgeräusche. Bei nassen Doppelkupplungen wird das Öl laut LuK stark beansprucht, Ölwechsel sind notwendig.</p>\n<h3>Reparatur oder Austausch</h3>\n<p>Die Entscheidung hängt von Schadensumfang, Teile- und Arbeitskosten, Verfügbarkeit von Instandsetzungsteilen und Herstellervorgaben ab. Ob nach Instandsetzung oder Tausch eine Grundeinstellung oder Anpassung mit dem Diagnosegerät nötig ist und wie sie abläuft, legt der Hersteller fest. Für die eigene Arbeit gilt Gewährleistung: § 1167 ABGB verweist für Mängel des Werkes auf §§ 922 bis 933b ABGB, die Frist beträgt bei beweglichen Sachen zwei Jahre ab Übergabe (§ 933 Abs. 1 ABGB).</p>",
+   "fehler": "<p><b>Diagnosestrategie:</b> Beanstandung genau erfragen (wann, welcher Gang, kalt oder warm, unter Last oder im Schub), auf der Probefahrt nachvollziehen, dann Fehlerspeicher und Istwerte des Getriebesteuergeräts lesen, Ölstand und Ölzustand nach Herstellervorgabe prüfen. Erst danach zerlegen oder tauschen.</p>\n<dl>\n<dt>Kratzen beim Schalten in einen bestimmten Gang</dt><dd>Typisch für die Synchronisierung dieses Gangs (Reibring verschlissen, Sperrverzahnung beschädigt). Kratzen in allen Gängen bei laufendem Motor spricht dagegen für eine Kupplung, die nicht trennt – erst die Betätigung prüfen.</dd>\n<dt>Rasseln im Leerlauf</dt><dd>Schaeffler nennt neben ZMS-Problemen fehlendes, zu wenig oder falsches Getriebeöl. Nach einem Ölwechsel immer Sorte und Füllstand mit der Herstellervorgabe vergleichen.</dd>\n<dt>Klicken bei Lastwechsel</dt><dd>Kann aus zu großem Zahnspiel im Getriebe, aus Gelenk- und Antriebswellen oder dem Differenzial kommen (Schaeffler).</dd>\n<dt>Automatik: Drehzahl steigt beim Schalten kurz an</dt><dd>Die Motordrehzahl kann nur hochlaufen, wenn im Kraftfluss Schlupf entsteht, etwa an einem Schaltelement während der Überschneidung. Fehlerspeicher, Istwerte (Drehzahlen) und Öl prüfen; geführte Fehlersuche nach Herstellervorgabe.</dd>\n<dt>Automatik: Motordrehzahl im höchsten Gang bei Konstantfahrt höher als gewohnt</dt><dd>Kann bedeuten, dass die Wandlerüberbrückung nicht schließt, denn ohne Überbrückung arbeitet der Wandler mit Schlupf. Istwerte Motor- und Turbinendrehzahl vergleichen.</dd>\n</dl>\n<p><b>Reparatur oder Austausch – Meistersicht:</b> Dem Kunden die Optionen mit Kosten, Risiko und Gewährleistung erklären. Hervorkommende Mängel innerhalb von sechs Monaten nach Übergabe gelten bis zum Beweis des Gegenteils als schon bei Übergabe vorhanden (§ 924 ABGB). Die Entscheidung und den Kostenvoranschlag schriftlich festhalten.</p>",
+   "faelle": [
+    {
+     "id": "ak-gt-1",
+     "titel": "Motordrehzahl auf der Autobahn",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Pkw fährt mit 120 km/h im höchsten Gang. Gangübersetzung 0,8, Achsübersetzung 3,4, dynamischer Abrollumfang des Reifens 1,95 m. Wie hoch ist die Motordrehzahl in 1/min? Runde auf ganze 1/min.",
+     "einheit": "1/min",
+     "wert": 2790,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 821,
+       "warum": "Die Achsübersetzung wurde vergessen; die Gesamtübersetzung ist das Produkt aus Gang- und Achsübersetzung."
+      },
+      {
+       "wert": 377,
+       "warum": "Durch die Übersetzung dividiert statt multipliziert; der Motor dreht schneller als das Rad, wenn i größer als eins ist."
+      },
+      {
+       "wert": 46,
+       "warum": "Mit m/s gerechnet und das Ergebnis nicht mit 60 in 1/min umgerechnet."
+      }
+     ],
+     "erklaerung": "120 km/h = 120 000 m pro 60 min = 2 000 m/min. Raddrehzahl = 2 000 m/min : 1,95 m = 1 025,6 1/min. Gesamtübersetzung = 0,8 · 3,4 = 2,72. Motordrehzahl = 1 025,6 · 2,72 = 2 789,7 ≈ 2 790 1/min."
+    },
+    {
+     "id": "ak-gt-2",
+     "titel": "Moment an den Antriebsrädern",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Motordrehmoment 300 Nm, Übersetzung 1. Gang 4,0, Achsübersetzung 3,5, Gesamtwirkungsgrad des Antriebsstrangs 0,9. Wie groß ist das Drehmoment an beiden Antriebsrädern zusammen in Nm? Runde auf ganze Nm.",
+     "einheit": "Nm",
+     "wert": 3780,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 4200,
+       "warum": "Der Wirkungsgrad wurde vergessen; Reibungsverluste verringern das Moment."
+      },
+      {
+       "wert": 2025,
+       "warum": "Die Übersetzungen wurden addiert statt multipliziert."
+      },
+      {
+       "wert": 1890,
+       "warum": "Das ist das Moment je Rad bei gleicher Verteilung; gefragt war die Summe an beiden Rädern."
+      }
+     ],
+     "erklaerung": "Gesamtübersetzung = 4,0 · 3,5 = 14. Moment ohne Verluste = 300 Nm · 14 = 4 200 Nm. Mit Wirkungsgrad: 4 200 Nm · 0,9 = 3 780 Nm an beiden Antriebsrädern zusammen."
+    },
+    {
+     "id": "ak-gt-3",
+     "titel": "Gesamtübersetzung bestimmen",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Gangübersetzung 1,3, Achsübersetzung 3,2. Wie groß ist die Gesamtübersetzung? Runde auf zwei Nachkommastellen.",
+     "einheit": "–",
+     "wert": 4.16,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 4.5,
+       "warum": "Hintereinander geschaltete Übersetzungen werden multipliziert, nicht addiert."
+      },
+      {
+       "wert": 0.41,
+       "warum": "Die Übersetzungen wurden dividiert statt multipliziert."
+      }
+     ],
+     "erklaerung": "Gesamtübersetzung = Gangübersetzung · Achsübersetzung = 1,3 · 3,2 = 4,16. Der Motor dreht also 4,16-mal so schnell wie die Antriebsräder."
+    },
+    {
+     "id": "ak-gt-4",
+     "titel": "Ablauf der Sperrsynchronisierung",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Bringe die Vorgänge beim Einlegen eines Gangs mit Sperrsynchronisierung in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Fahrer verschiebt über die Schaltgabel die Schaltmuffe in Richtung Gangrad"
+      },
+      {
+       "id": "s2",
+       "text": "Reibring wird gegen die Gegenreibfläche (Reibkegel) am Gangrad gedrückt"
+      },
+      {
+       "id": "s3",
+       "text": "Reibmoment gleicht die Drehzahlen an, die Sperrverzahnung hält die Muffe zurück"
+      },
+      {
+       "id": "s4",
+       "text": "Bei Gleichlauf wirkt kein Moment mehr am Sperrzahnkranz, die Sperre gibt frei"
+      },
+      {
+       "id": "s5",
+       "text": "Schaltmuffe greift formschlüssig in die Kupplungsverzahnung des Gangrads"
+      }
+     ],
+     "erklaerung": "Zuerst muss Reibung die Drehzahlen angleichen, denn formschlüssige Verzahnungen lassen sich nur bei Gleichlauf geräuschlos verbinden. Die Sperrverzahnung verhindert das Durchschalten, solange ein Reibmoment wirkt. Erst bei Gleichlauf schaltet die Muffe durch – so beschreibt es auch das Patent AT267335B."
+    },
+    {
+     "id": "ak-gt-5",
+     "titel": "Mehr Moment beim Anfahren",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Warum liefert ein Drehmomentwandler beim Anfahren mehr Drehmoment an das Getriebe, als der Motor abgibt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Überbrückungskupplung schließt beim Anfahren und verstärkt das Moment.",
+       "warum": "Die Überbrückungskupplung verbindet starr bei Konstantfahrt; sie verstärkt nichts."
+      },
+      {
+       "id": "b",
+       "text": "Das Leitrad lenkt das Öl so um, dass es das Pumpenrad zusätzlich anschiebt."
+      },
+      {
+       "id": "c",
+       "text": "Das Turbinenrad dreht schneller als das Pumpenrad und erhöht die Leistung.",
+       "warum": "Beim Anfahren dreht das Turbinenrad langsamer; ein Wandler kann keine Leistung erzeugen."
+      },
+      {
+       "id": "d",
+       "text": "Der Planetensatz im Wandler übersetzt ins Langsame.",
+       "warum": "Im Wandler gibt es keinen Planetensatz; die Wandlung entsteht hydrodynamisch über das Leitrad."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut VW lenkt das Leitrad das zurückströmende Öl so um, dass es das Pumpenrad zusätzlich anschiebt; dadurch kommt beim Anfahren mehr Kraft an den Rädern an. Die Leistung bleibt dabei nicht größer als die Motorleistung: Das Turbinenrad dreht langsamer. Nähern sich die Drehzahlen an, dreht das Leitrad frei mit."
+    },
+    {
+     "id": "ak-gt-6",
+     "titel": "Kratzen nur in einem Gang",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Handschaltgetriebe: Beim zügigen Hochschalten vom zweiten in den dritten Gang kratzt es hörbar. Alle anderen Gänge lassen sich geräuschlos schalten, auch der Rückwärtsgang im Stand. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kupplung trennt nicht, weil die Hydraulik Luft gezogen hat.",
+       "warum": "Eine nicht trennende Kupplung würde das Schalten in allen Gängen erschweren, nicht nur in einem."
+      },
+      {
+       "id": "b",
+       "text": "Ausgeschlagene Motorlager, die das Getriebe beim Schalten verdrehen.",
+       "warum": "Defekte Motorlager verursachen eher Rupfen oder Schläge, kein gangspezifisches Kratzen."
+      },
+      {
+       "id": "c",
+       "text": "Verschlissene Synchronisierung des dritten Gangs."
+      },
+      {
+       "id": "d",
+       "text": "Zu niedriger Reifendruck an der Antriebsachse.",
+       "warum": "Der Reifendruck beeinflusst nicht den Gleichlauf im Getriebe."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Die Synchronisierung eines Gangs gleicht nur für diesen Gang die Drehzahlen an. Ist ihr Reibring verschlissen, reicht das Reibmoment beim schnellen Schalten nicht, und die Muffe trifft auf ungleich schnelle Verzahnung. Weil alle anderen Gänge einwandfrei sind, ist die Kupplung als Ursache unwahrscheinlich."
+    },
+    {
+     "id": "ak-gt-7",
+     "titel": "Rasseln nach dem Ölwechsel",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde kommt mit einem Handschalter-Pkw mit ZMS: Seit einem Getriebeölwechsel in einer anderen Werkstatt rasselt das Getriebe im Leerlauf. Vorher war es ruhig. Was prüfst du zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ölsorte und Füllstand mit der Herstellervorgabe vergleichen."
+      },
+      {
+       "id": "b",
+       "text": "ZMS sofort tauschen, weil Rasseln immer ein ZMS-Defekt ist.",
+       "warum": "Schaeffler nennt ausdrücklich auch fehlendes, zu wenig oder falsches Getriebeöl als Rasselursache."
+      },
+      {
+       "id": "c",
+       "text": "Leerlaufdrehzahl deutlich absenken, damit das Rasseln verschwindet.",
+       "warum": "Eine verstellte Leerlaufdrehzahl verdeckt höchstens das Symptom und kann neue Probleme schaffen."
+      },
+      {
+       "id": "d",
+       "text": "Getriebe zerlegen und alle Lager erneuern.",
+       "warum": "Ohne vorherige Prüfung des Öls wäre das ein teurer Schritt ins Blaue."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Der zeitliche Zusammenhang mit dem Ölwechsel ist der wichtigste Hinweis. Schaeffler führt fehlendes, zu wenig oder falsches Getriebeöl als Ursache für Rasseln an. Die Prüfung von Sorte und Füllstand ist schnell und billig und kommt deshalb vor jedem Teiletausch."
+    },
+    {
+     "id": "ak-gt-8",
+     "titel": "Getriebeschaden nach der Reparatur",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Deine Werkstatt hat vor 20 Monaten ein Automatikgetriebe instand gesetzt. Jetzt tritt derselbe Fehler wieder auf, der Kunde verlangt Gewährleistung. Welche Aussage trifft nach ABGB zu?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Gewährleistung gibt es nur für Neuteile, nicht für Reparaturarbeit.",
+       "warum": "§ 1167 ABGB wendet die Gewährleistungsregeln ausdrücklich auf Mängel des Werkes an."
+      },
+      {
+       "id": "b",
+       "text": "Die Frist für Kfz-Reparaturen beträgt drei Jahre wie bei Liegenschaften.",
+       "warum": "Drei Jahre gelten nach § 933 ABGB nur für unbewegliche Sachen."
+      },
+      {
+       "id": "c",
+       "text": "Gewähr besteht, wenn der Mangel schon bei Übergabe vorlag; Frist zwei Jahre."
+      },
+      {
+       "id": "d",
+       "text": "Ein Mangel nach 20 Monaten gilt gesetzlich als bei Übergabe vorhanden.",
+       "warum": "Die gesetzliche Vermutung nach § 924 ABGB gilt nur für Mängel, die innerhalb von sechs Monaten hervorkommen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "§ 1167 ABGB verweist für Mängel des Werkes auf §§ 922 bis 933b. Nach § 933 Abs. 1 ABGB leistet der Übergeber Gewähr für Mängel, die bei Übergabe vorliegen und innerhalb von zwei Jahren hervorkommen. Nach 20 Monaten greift die Vermutung des § 924 nicht mehr; es muss geklärt werden, ob der Mangel schon bei Übergabe angelegt war."
+    },
+    {
+     "id": "ak-gt-10",
+     "titel": "Mitgebrachtes Getriebeöl",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde bringt für den Ölwechsel an seinem Doppelkupplungsgetriebe mit nassen Kupplungen ein günstiges Getriebeöl mit. Laut Herstellerunterlagen hat dieses Öl keine Freigabe für sein Getriebe. Er besteht darauf, dass du es einfüllst. Wie handelst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einfüllen ohne Kommentar, weil der Kunde das Material selbst beigestellt hat.",
+       "warum": "Nach § 1168a ABGB haftet der Unternehmer bei offenbarer Untauglichkeit des beigestellten Stoffes, wenn er nicht gewarnt hat."
+      },
+      {
+       "id": "b",
+       "text": "Einfüllen und zusätzlich ein Additiv beimischen, damit das Öl passt.",
+       "warum": "Ein Zusatz macht aus einem nicht freigegebenen Öl kein freigegebenes; maßgeblich ist die Herstellervorgabe."
+      },
+      {
+       "id": "c",
+       "text": "Nachweislich warnen, das freigegebene Öl anbieten und alles dokumentieren."
+      },
+      {
+       "id": "d",
+       "text": "Einfüllen, weil Getriebeöle aller Marken untereinander gleichwertig sind.",
+       "warum": "Ölsorte und Spezifikation sind herstellerabhängig; bei nassen Kupplungen wird das Öl laut LuK stark beansprucht."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Getriebeöl ist nach Herstellervorgabe zu wählen; bei nassen Doppelkupplungen wird das Öl laut LuK stark beansprucht. Ein Öl ohne Freigabe ist für dieses Getriebe offenbar untauglicher Stoff. Nach § 1168a ABGB ist der Unternehmer für den Schaden verantwortlich, wenn er den Besteller nicht gewarnt hat – also warnen, Alternative anbieten und die Entscheidung des Kunden schriftlich festhalten."
+    },
+    {
+     "id": "ak-gt-9",
+     "titel": "Erhöhte Drehzahl bei Konstantfahrt",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Pkw mit Wandlerautomatik: Bei konstant 100 km/h im höchsten Gang liegt die Motordrehzahl laut Istwerten deutlich über der Turbinendrehzahl. Früher waren beide gleich. Welches Bauteil steht im Verdacht?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Turbinenrad ist beschädigt und dreht deshalb langsamer.",
+       "warum": "Bei geschlossener Überbrückung ist das Turbinenrad mechanisch mit dem Motor verbunden und kann nicht langsamer drehen."
+      },
+      {
+       "id": "b",
+       "text": "Wandlerüberbrückungskupplung schließt nicht oder rutscht."
+      },
+      {
+       "id": "c",
+       "text": "Synchronisierung des höchsten Gangs verschlissen.",
+       "warum": "Ein Stufenautomat schaltet über Lamellenkupplungen und Bremsen, nicht über Synchronringe."
+      },
+      {
+       "id": "d",
+       "text": "Achsübersetzung hat sich durch Verschleiß verändert.",
+       "warum": "Eine Übersetzung ändert sich durch Verschleiß nicht; sie ist durch die Zähnezahlen festgelegt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Bei Konstantfahrt verbindet die Überbrückungskupplung Pumpen- und Turbinenrad mechanisch, beide drehen gleich schnell. Ein bleibender Drehzahlunterschied bedeutet Schlupf, also schließt die Überbrückung nicht oder rutscht. Weitere Prüfung über Istwerte, Fehlerspeicher und Öl nach Herstellervorgabe."
+    }
+   ]
+  },
+  {
+   "id": "ak-wellen-differenzial",
+   "titel": "Gelenkwellen, Antriebswellen, Ausgleichsgetriebe und Allrad",
+   "gebiet": "Antriebsstrang",
+   "quellen": [
+    "fag-gelenk",
+    "gkn-manschette",
+    "tuw-gelenk",
+    "vw-diff",
+    "ruoss",
+    "schaeffler-zms",
+    "kfg33"
+   ],
+   "funktion": "<p>Wellen und Gelenke bringen das Drehmoment vom Getriebe oder Achsantrieb zu den Rädern, obwohl sich Räder beim Einfedern und Lenken bewegen. Das <b>Ausgleichsgetriebe</b> (Differenzial) erlaubt, dass sich die Räder einer Achse unterschiedlich schnell drehen – in der Kurve legt das äußere Rad einen längeren Weg zurück als das innere (VW).</p>\n<h3>Kreuzgelenk und Gleichlaufgelenk</h3>\n<p>Ein <b>Kreuzgelenk</b> (Kardangelenk) überträgt die Drehbewegung bei abgewinkelter Welle <i>ungleichförmig</i>: Die Abtriebswelle wird während jeder Umdrehung abwechselnd schneller und langsamer. Laut TU Wien (Stachel) lässt sich diese Ungleichförmigkeit aufheben, wenn zwei Kreuzgelenke mit gleichen Beugewinkeln hintereinandergeschaltet werden und die Gelenkgabeln der Zwischenwelle richtig zueinander stehen (Z- oder W-Anordnung). <b>Gleichlaufgelenke</b> (Kugel- oder Tripodegelenke) übertragen die Bewegung dagegen gleichförmig; deshalb sitzen sie an den Antriebswellen gelenkter Räder.</p>\n<p>Jede Antriebswelle braucht laut Schaeffler (FAG) ein <b>Verschiebegelenk</b> und ein <b>Festgelenk</b>: Das Verschiebegelenk am Getriebe gleicht Winkel und Längenänderung beim Einfedern aus, das Festgelenk am Rad erlaubt große Beugewinkel beim Lenken.</p>\n<h3>Ausgleichsgetriebe</h3>\n<p>Der Achsantrieb treibt über Kegelrad (Triebling) und Tellerrad den Differenzialkorb. Im Korb sitzen die Ausgleichskegelräder, die in die beiden Achswellenräder greifen. Geradeaus drehen Korb und beide Achswellenräder gleich schnell; die Ausgleichskegelräder kreisen mit, drehen sich aber nicht um die eigene Achse. In der Kurve drehen sie sich zusätzlich, damit das äußere Rad schneller laufen kann (VW).</p>\n<p>Daraus folgt die Drehzahlbeziehung <b>n(links) + n(rechts) = 2 · n(Korb)</b>: Was ein Rad schneller dreht, dreht das andere langsamer. Sie ergibt sich aus der Willis-Gleichung für Planetengetriebe (Ruoss) mit einer Standübersetzung von minus eins, weil beide Achswellenräder gleich groß sind. Weil das Ausgleichskegelrad wie ein Waagbalken auf beide Achswellenräder drückt, erhalten beim offenen Differenzial beide Räder (ohne Reibung gerechnet) das gleiche Moment – dreht ein Rad auf Eis durch, bekommt auch das andere nur dieses kleine Moment.</p>\n<h3>Sperren und Allrad</h3>\n<p>Sperrdifferenziale schränken den Ausgleich ein: Lamellenpakete erzeugen Reibung und begrenzen den Drehzahlunterschied; beim Torsen-Differenzial erzeugen Schraub- oder Schneckenräder durch Geometrie und Reibung eine selbsthemmende Wirkung. Die elektronische Differenzialsperre (EDS) bremst ein durchdrehendes Rad, damit mehr Kraft zum Rad mit Haftung fließt (VW). Beim Allrad braucht es zusätzlich einen Ausgleich zwischen den Achsen – ein Mittendifferenzial, oft im Verteilergetriebe, oder bei bedarfsgesteuerten Systemen eine elektronisch geregelte Lamellenkupplung, die variabel Kraft zur zweiten Achse leitet.</p>",
+   "aufbau": "<h3>Antriebswelle (Seitenwelle)</h3>\n<table class='tab'><thead><tr><th>Gelenk</th><th>Einbauort</th><th>Eigenschaften nach Schaeffler (FAG)</th></tr></thead><tbody>\n<tr><td>Kugel-Festgelenk</td><td>Radseite</td><td>Beugewinkel je nach Fahrzeugtyp bis 53°, keine Längenänderung</td></tr>\n<tr><td>Kugel-Verschiebegelenk</td><td>Getriebeseite</td><td>Winkel- und Axialbewegung</td></tr>\n<tr><td>Tripode-Verschiebegelenk</td><td>Getriebeseite</td><td>Drei Zapfen mit nadelgelagerten Rollen, geringe Reibung, Beugewinkel bis 18°, dämpft Schwingungen vom Motor</td></tr>\n</tbody></table>\n<p>Jedes Gelenk ist mit Fett gefüllt und durch eine <b>Achsmanschette</b> mit Spannbändern oder Schellen abgedichtet. Laut GKN besteht sie je nach Erstausrüstervorgabe aus Gummi (bis 80 °C) oder TPE, einem thermoplastischen Elastomer (bis 140 °C); im Ersatzfall auf exakte Passform und das vorgeschriebene Material achten.</p>\n<h3>Gelenkwelle (Kardanwelle)</h3>\n<p>Bei Heck- und Allradantrieb verbindet die Gelenkwelle Getriebe oder Verteilergetriebe mit dem Hinterachsdifferenzial. Mit Kreuzgelenken gilt: Beide Gelenke müssen gleiche Beugewinkel haben, damit sich die Ungleichförmigkeit aufhebt (TU Wien). Geänderte Einbauwinkel, etwa durch Fahrwerksänderungen, stören diesen Ausgleich.</p>\n<h3>Ausgleichsgetriebe und Sperren</h3>\n<table class='tab'><thead><tr><th>Bauart</th><th>Prinzip</th></tr></thead><tbody>\n<tr><td>Offenes Differenzial</td><td>Verteilt das Drehmoment auf beide Räder und lässt unterschiedliche Drehzahlen zu</td></tr>\n<tr><td>Lamellen-Sperrdifferenzial</td><td>Lamellenpakete begrenzen durch Reibung den Drehzahlunterschied</td></tr>\n<tr><td>Torsen-Differenzial</td><td>Schraub- oder Schneckenräder wirken selbsthemmend</td></tr>\n<tr><td>Zuschaltbare Sperre</td><td>Komplett gesperrt drehen beide Räder gleich schnell, für Gelände</td></tr>\n<tr><td>EDS</td><td>Bremseingriff am durchdrehenden Rad</td></tr>\n</tbody></table>\n<h3>Allrad</h3>\n<p>Permanenter Allrad mit Mittendifferenzial (fest, variabel oder selbstsperrend verteilend) oder bedarfsgesteuerter Allrad mit elektronisch geregelter Lamellenkupplung zur zweiten Achse (VW). Ölsorten und Wechselintervalle von Achsgetriebe, Verteilergetriebe und Allradkupplung nach Herstellervorgabe.</p>",
+   "fehler": "<p>Schaeffler (FAG) ordnet die Symptome so zu – vor dem Zerlegen immer zuerst Manschetten, Schellen und Umfeld prüfen:</p>\n<dl>\n<dt>Schläge oder Knacken in der Lenkung beim Einlenken in eine oder beide Richtungen</dt><dd>Innenschaden am äußeren Gelenk (Festgelenk), oft als Folge einer undichten Manschette. Weitere mögliche Ursachen: falsches Anzugsmoment der Achsmutter, Schäden an Motorlagern, Radaufhängung oder Fahrwerk.</dd>\n<dt>Vibrationen beim Anfahren und Bremsen, seitliche Bewegungen von Karosserie oder Lenkung</dt><dd>Innenschaden am inneren Gelenk (Verschiebegelenk), verbogene Welle, Reifenschäden oder Unwucht, Achsgeometrie außerhalb der Toleranz, defektes Motorlager.</dd>\n<dt>Gleichmäßiges Geräusch von den Rädern bei höherer Geschwindigkeit</dt><dd>Ungeeignetes oder verschmutztes Fett, Gelenk-Innenschaden, undichte Manschette, aber auch Radlager oder Reifen. Geräusch bei angehobenem Fahrzeug durch Drehen der Räder nachstellen.</dd>\n</dl>\n<h3>Manschettenschaden</h3>\n<p>Laut GKN sind verzogene, verschobene oder undichte Manschetten die häufigste Schadensursache für Gelenkausfälle an Antriebswellen. Schaeffler schreibt, dass besonders das äußere Gelenk betroffen ist, weil der größere Beugewinkel die Manschette stärker belastet. Durch einen Riss tritt Fett aus, Schmutz und Wasser dringen ein. Prüfung: Manschette bei vollem Lenkeinschlag rundum auf Risse und Porosität ansehen, Fett-Schleuderspuren im Radhaus suchen, Schellensitz prüfen. Nur neue Schellen verwenden und die Reparaturanleitung des Fahrzeugherstellers beachten. Ist das Gelenk schon laut, reicht eine neue Manschette nicht mehr.</p>\n<h3>Weitere Ursachen</h3>\n<p>Schaeffler (FAG) weist darauf hin, dass nach dem Aus- und Einbau von Motor oder Getriebe die Aggregate korrekt zentriert werden müssen, weil eine veränderte Arbeitslänge der Welle die Gelenke schädigt. Liegt der maximale Lenkeinschlag außerhalb des Gelenk-Beugewinkels, droht ebenfalls die Zerstörung des Gelenks. Klicken bei Lastwechsel kann aus Spiel in Gelenk- und Antriebswellen oder im Differenzial kommen – nicht vorschnell das ZMS verdächtigen.</p>",
+   "faelle": [
+    {
+     "id": "ak-wd-1",
+     "titel": "Welches Gelenk sitzt am Rad?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Warum sitzt bei einem Fronttriebler an der Radseite der Antriebswelle ein Kugel-Festgelenk und kein Tripode-Verschiebegelenk?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Festgelenk lässt die großen Beugewinkel beim Lenken zu."
+      },
+      {
+       "id": "b",
+       "text": "Das Festgelenk gleicht die Längenänderung beim Einfedern aus.",
+       "warum": "Die Längenänderung übernimmt das Verschiebegelenk an der Getriebeseite."
+      },
+      {
+       "id": "c",
+       "text": "Das Tripodegelenk ist für Antriebswellen nicht zugelassen.",
+       "warum": "Tripodegelenke sind an der Getriebeseite üblich; sie sind nur für große Lenkwinkel nicht ausgelegt."
+      },
+      {
+       "id": "d",
+       "text": "Das Festgelenk ist billiger und leichter als jedes andere Gelenk.",
+       "warum": "Die Wahl folgt den Anforderungen an Winkel und Längenausgleich, nicht dem Preis."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Schaeffler (FAG) erlauben Festgelenke an der Radseite je nach Fahrzeugtyp Beugewinkel bis 53°, Tripode-Verschiebegelenke nur bis 18°. Beim Lenken braucht das Radgelenk die großen Winkel. Die Längenänderung beim Einfedern gleicht das Verschiebegelenk am Getriebe aus."
+    },
+    {
+     "id": "ak-wd-2",
+     "titel": "Drehzahl des kurvenäußeren Rads",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: In einer Kurve dreht der Differenzialkorb mit 500 1/min, das kurveninnere Rad mit 470 1/min. Mit welcher Drehzahl dreht das kurvenäußere Rad? Ergebnis in 1/min, ganze Zahl.",
+     "einheit": "1/min",
+     "wert": 530,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 970,
+       "warum": "Korb- und Raddrehzahl wurden addiert; richtig ist n(außen) = 2 · n(Korb) – n(innen)."
+      },
+      {
+       "wert": 470,
+       "warum": "Gleiche Drehzahl wie innen – genau das verhindert das Differenzial in der Kurve."
+      },
+      {
+       "wert": 30,
+       "warum": "Das ist nur der Drehzahlunterschied zum Korb, nicht die Drehzahl des äußeren Rads."
+      }
+     ],
+     "erklaerung": "Für das Kegelrad-Ausgleichsgetriebe gilt n(links) + n(rechts) = 2 · n(Korb). Also n(außen) = 2 · 500 – 470 = 1 000 – 470 = 530 1/min. Das äußere Rad dreht um so viel schneller als der Korb, wie das innere langsamer dreht (je 30 1/min)."
+    },
+    {
+     "id": "ak-wd-3",
+     "titel": "Knacken beim Einparken",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Fronttriebler knackt rhythmisch, wenn der Kunde mit voll eingeschlagener Lenkung nach links anfährt. Auf der Hebebühne siehst du: Die äußere Manschette der linken Antriebswelle ist eingerissen, im Radhaus sind Fettspritzer. Was ist die fachgerechte Reparatur?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur die Manschette erneuern und das alte Fett im Gelenk lassen.",
+       "warum": "Das Knacken zeigt einen Innenschaden; Schmutz und Wasser sind schon eingedrungen, eine neue Manschette heilt das Gelenk nicht."
+      },
+      {
+       "id": "b",
+       "text": "Differenzial zerlegen, weil das Knacken aus dem Ausgleichsgetriebe kommt.",
+       "warum": "Die Beobachtung bei vollem Einschlag und die gerissene Manschette zeigen auf das äußere Gelenk."
+      },
+      {
+       "id": "c",
+       "text": "Äußeres Gelenk bzw. Antriebswelle links nach Herstellervorgabe erneuern."
+      },
+      {
+       "id": "d",
+       "text": "Radlager links erneuern, weil es bei Kurvenfahrt belastet wird.",
+       "warum": "Ein Radlagerschaden äußert sich eher als gleichmäßiges Geräusch, nicht als Knacken bei Volleinschlag."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Schaeffler (FAG) ordnet Schläge in der Lenkung beim Einlenken einem Innenschaden am äußeren Gelenk zu, häufig nach Manschettenschaden. Das äußere Gelenk ist wegen des großen Beugewinkels besonders betroffen. Ist das Gelenk schon hörbar, ist es geschädigt und muss erneuert werden; zusätzlich Umfeld wie Lager und Aufhängung prüfen."
+    },
+    {
+     "id": "ak-wd-4",
+     "titel": "Räder drehen gegenläufig",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Fronttriebler steht mit angehobener Vorderachse auf der Hebebühne, Motor aus, Gang eingelegt. Ein Lehrling dreht das linke Vorderrad vorwärts und sieht, dass sich das rechte gleich schnell rückwärts dreht. Er meldet einen Differenzialschaden. Was stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Differenzial ist defekt, die Ausgleichskegelräder sind gebrochen.",
+       "warum": "Gebrochene Räder würden die Bewegung blockieren oder Geräusche verursachen, nicht ein sauberes gegenläufiges Drehen."
+      },
+      {
+       "id": "b",
+       "text": "Das ist normal: Der Korb steht still, daher drehen die Räder gegenläufig."
+      },
+      {
+       "id": "c",
+       "text": "Das zeigt eine eingebaute Sperre, die die Räder koppelt.",
+       "warum": "Bei stehendem Korb würde eine voll gesperrte Sperre das Rad blockieren und eine Reibsperre es deutlich bremsen; leichtes gegenläufiges Drehen spricht gegen eine Sperre."
+      },
+      {
+       "id": "d",
+       "text": "Die Antriebswellen sind links und rechts vertauscht eingebaut.",
+       "warum": "Die Einbauseite ändert nichts an der Drehrichtungsbeziehung im Differenzial."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Mit eingelegtem Gang und stehendem Motor steht der Differenzialkorb still. Aus n(links) + n(rechts) = 2 · n(Korb) = 0 folgt n(rechts) = – n(links): Das andere Rad dreht gleich schnell rückwärts. Die Ausgleichskegelräder drehen sich dabei um ihre eigene Achse, genau wie in der Kurve."
+    },
+    {
+     "id": "ak-wd-5",
+     "titel": "Warum der Bremseingriff hilft",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Pkw mit offenem Differenzial steht mit dem rechten Antriebsrad auf Eis, das linke auf griffigem Asphalt. Das rechte Rad dreht durch, das Auto bewegt sich kaum. Die elektronische Differenzialsperre (EDS) bremst nun das rechte Rad ab. Warum kommt das Auto dann los?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Bremse erhöht die Haftung des Eisrads auf der glatten Fahrbahn.",
+       "warum": "Die Haftung zwischen Reifen und Eis ändert sich durch Bremsen nicht."
+      },
+      {
+       "id": "b",
+       "text": "Die Bremse schaltet das Differenzial mechanisch auf starren Durchtrieb um.",
+       "warum": "EDS arbeitet nur mit dem Bremssystem, es sperrt das Differenzial nicht mechanisch."
+      },
+      {
+       "id": "c",
+       "text": "Das Bremsmoment stützt das Differenzial ab, links steigt das Moment."
+      },
+      {
+       "id": "d",
+       "text": "Das Motorsteuergerät erhöht das Moment nur am linken Rad.",
+       "warum": "Das Motormoment kommt über den Korb und wird erst im Differenzial verteilt; der Motor kann nicht ein Rad gezielt antreiben."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Im offenen Differenzial bekommen beide Räder gleich viel Moment; das Eisrad kann nur wenig abstützen, also bekommt auch das linke Rad nur wenig. Bremst EDS das durchdrehende Rad, stützt sich das Differenzial am Bremsmoment ab, und das Moment am griffigen Rad steigt. VW beschreibt: Das Bremssystem bremst das durchdrehende Rad gezielt ab, damit fließt mehr Kraft zum Rad mit Grip."
+    },
+    {
+     "id": "ak-wd-6",
+     "titel": "Kraftfluss beim Heckantrieb",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Bringe die Bauteile im Kraftfluss eines Pkw mit Frontmotor und Hinterradantrieb in die richtige Reihenfolge, beginnend am Getriebe.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Schaltgetriebe (Getriebeausgang)"
+      },
+      {
+       "id": "s2",
+       "text": "Gelenkwelle (Kardanwelle)"
+      },
+      {
+       "id": "s3",
+       "text": "Antriebskegelrad (Triebling) und Tellerrad"
+      },
+      {
+       "id": "s4",
+       "text": "Differenzialkorb mit Ausgleichskegelrädern"
+      },
+      {
+       "id": "s5",
+       "text": "Achswellenräder"
+      },
+      {
+       "id": "s6",
+       "text": "Antriebswellen zu den Hinterrädern"
+      }
+     ],
+     "erklaerung": "Laut VW überträgt beim Heckantrieb eine Kardanwelle das Drehmoment vom Getriebe zum Hinterachsdifferenzial. Dort treibt der Triebling das Tellerrad, das fest mit dem Differenzialkorb verbunden ist. Die Ausgleichskegelräder im Korb greifen in die Achswellenräder, die über die Antriebswellen mit den Rädern verbunden sind."
+    },
+    {
+     "id": "ak-wd-7",
+     "titel": "Vibration nach Fahrwerksumbau",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Hecktriebler mit zweiteiliger Gelenkwelle und Kreuzgelenken wurde privat tiefergelegt. Seitdem vibriert es bei höherer Geschwindigkeit aus der Wagenmitte. Die Gelenke haben kein Spiel. Welche Erklärung ist technisch richtig, und was muss der Kunde rechtlich beachten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ungleiche Beugewinkel heben die Ungleichförmigkeit nicht auf; Umbau anzeigen."
+      },
+      {
+       "id": "b",
+       "text": "Die Kreuzgelenke sind verschlissen; Tieferlegung ist rechtlich ohne Belang.",
+       "warum": "Die Gelenke haben kein Spiel; zudem können solche Änderungen die Verkehrs- und Betriebssicherheit beeinflussen."
+      },
+      {
+       "id": "c",
+       "text": "Das Differenzial ist zu klein übersetzt; nur der Hersteller darf es tauschen.",
+       "warum": "Die Übersetzung hat mit der Vibration nach Winkeländerung nichts zu tun."
+      },
+      {
+       "id": "d",
+       "text": "Die Räder sind unwuchtig; eine Fahrwerksänderung muss nie gemeldet werden.",
+       "warum": "Eine Unwucht passt nicht zum zeitlichen Zusammenhang mit dem Umbau; und § 33 KFG 1967 kennt eine Anzeigepflicht."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Zwei Kreuzgelenke heben ihre Ungleichförmigkeit nur bei gleichen Beugewinkeln auf (TU Wien). Die Tieferlegung verändert die Winkel, die Welle läuft ungleichförmig und regt Schwingungen an. Nach § 33 Abs. 1 KFG 1967 hat der Zulassungsbesitzer Änderungen, die die Verkehrs- und Betriebssicherheit beeinflussen können, unverzüglich dem Landeshauptmann anzuzeigen."
+    },
+    {
+     "id": "ak-wd-8",
+     "titel": "Riss entdeckt, kein Geräusch",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beim Service entdeckst du an der äußeren Achsmanschette rechts einen frischen Riss. Das Gelenk ist noch völlig geräuschlos. Der Kunde will „erst reparieren, wenn es knackt“. Wie berätst du ihn?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zustimmen, weil ein Gelenk ohne Geräusch noch keinen Schaden hat.",
+       "warum": "Durch den Riss tritt Fett aus und Schmutz ein; wartet man auf das Geräusch, ist das Gelenk schon beschädigt."
+      },
+      {
+       "id": "b",
+       "text": "Die ganze Antriebswelle beidseitig sofort tauschen, weil Gelenke nie reparierbar sind.",
+       "warum": "Ist das Gelenk noch in Ordnung, ist der Manschettentausch mit Reinigung und neuem Fett nach Herstellervorgabe eine übliche Lösung."
+      },
+      {
+       "id": "c",
+       "text": "Riss mit Klebeband abdichten und beim nächsten Service wieder ansehen.",
+       "warum": "Ein Provisorium dichtet nicht dauerhaft und ersetzt keine fachgerechte Reparatur."
+      },
+      {
+       "id": "d",
+       "text": "Bald Manschette erneuern, Folgeschaden erklären und Empfehlung schriftlich festhalten."
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Laut GKN sind undichte Manschetten die häufigste Ursache für Gelenkausfälle an Antriebswellen. Solange das Gelenk unbeschädigt ist, ist die Reparatur noch günstig; nach eingedrungenem Schmutz wird ein neues Gelenk fällig. Die Meisteraufgabe ist, den Kunden verständlich zu informieren und die Empfehlung zu dokumentieren."
+    },
+    {
+     "id": "ak-wd-9",
+     "titel": "Prinzip der Lamellensperre",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Wie wirkt ein Lamellen-Sperrdifferenzial?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Es bremst über das ABS das durchdrehende Rad ab.",
+       "warum": "Das ist die elektronische Differenzialsperre (EDS), nicht die Lamellensperre."
+      },
+      {
+       "id": "b",
+       "text": "Lamellenpakete erzeugen Reibung und begrenzen den Drehzahlunterschied."
+      },
+      {
+       "id": "c",
+       "text": "Schneckenräder sperren durch Selbsthemmung ihrer Verzahnung.",
+       "warum": "Das beschreibt das Torsen-Differenzial."
+      },
+      {
+       "id": "d",
+       "text": "Ein Klauenring verbindet Korb und Achswelle starr per Knopfdruck.",
+       "warum": "Das ist eine zuschaltbare Vollsperre, keine reibschlüssige Lamellensperre."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut VW erzeugen beim Lamellen-Sperrdifferenzial Lamellenpakete Reibung und begrenzen so den Drehzahlunterschied zwischen den Rädern. Damit kann das Rad mit mehr Haftung mehr Moment übertragen. Torsen arbeitet mit selbsthemmenden Schnecken- oder Schraubrädern, EDS mit Bremseingriffen."
+    }
+   ]
+  },
+  {
+   "id": "ak-reifen",
+   "titel": "Reifen und Felgen: Bezeichnung, Recht und Kennzeichnung",
+   "gebiet": "Antriebsstrang",
+   "quellen": [
+    "unr30",
+    "kdv4",
+    "kfg102",
+    "eu740",
+    "rial"
+   ],
+   "funktion": "<p>Der Reifen ist die einzige Verbindung des Fahrzeugs zur Fahrbahn: Er überträgt Antriebs-, Brems- und Seitenführungskräfte, trägt die Last und federt mit. Das <b>Profil</b> leitet Wasser aus der Aufstandsfläche ab; deshalb schreibt das Gesetz eine Mindestprofiltiefe vor.</p>\n<h3>Rechtsrahmen in Österreich</h3>\n<ul>\n<li><b>§ 4 Abs. 4 KDV 1967</b>: Profiltiefe im mittleren Bereich der Lauffläche (etwa drei Viertel der Laufflächenbreite) am gesamten Umfang mindestens <b>1,6 mm</b> bei Kraftfahrzeugen über 25 km/h Bauartgeschwindigkeit, über 3 500 kg höchstes zulässiges Gesamtgewicht mindestens 2 mm. Winterreifen, die nach § 102 Abs. 8a KFG 1967 oder auf straßenpolizeiliche Anordnung verwendet werden: mindestens <b>4 mm</b> in Radialbauart (5 mm Diagonalbauart), über 3 500 kg 5 mm radial (6 mm diagonal). Pkw-Reifen brauchen Verschleißindikatoren an mindestens vier Stellen des Umfangs.</li>\n<li><b>§ 4 Abs. 4b KDV 1967</b>: Kraftwagen bis 3 500 kg und über 40 km/h brauchen Reifen gleicher Bauart und Größe. <b>Abs. 4c</b>: Ein Winterreifen darf nicht zusammen mit einem anderen Reifen an den Rädern einer Achse angebracht sein; Winterreifen müssen der Bauartgeschwindigkeit entsprechen, liegt diese über 160 km/h, mindestens 160 km/h. <b>Abs. 4e</b>: Ist die Reifengeschwindigkeit kleiner als die Bauartgeschwindigkeit, muss die zulässige Höchstgeschwindigkeit vom Lenkerplatz aus sichtbar angeschrieben sein.</li>\n<li><b>§ 102 Abs. 8a KFG 1967</b>: Lenker von M1, N1 und vierrädrigen Leichtkraftfahrzeugen mit geschlossenem, kabinenartigem Aufbau dürfen von 1. November bis 15. April bei winterlichen Fahrbahnverhältnissen (Schneefahrbahn, Schneematsch, Eis) das Fahrzeug nur in Betrieb nehmen, wenn an <b>allen Rädern</b> Winterreifen (Schnee- und Matschreifen mit entsprechender Profiltiefe) angebracht sind – oder bei geschlossener Schnee- oder Eisschicht Schneeketten auf mindestens zwei Antriebsrädern.</li>\n</ul>\n<h3>Reifenkennzeichnung (Label)</h3>\n<p>Die Verordnung (EU) 2020/740 gilt seit 1. Mai 2021. Das Label zeigt die Kraftstoffeffizienzklasse (A bis E, aus dem Rollwiderstand), die Nasshaftungsklasse (A bis E) und die Klasse des externen Rollgeräuschs (A bis C) mit Messwert in dB. Dazu kommen Piktogramme für Schneegriffigkeit (Mindestwerte nach UN-Regelung Nr. 117 erfüllt) und Eisgriffigkeit. Für Klasse A bei der Nasshaftung braucht ein Pkw-Reifen (Klasse C1) einen Nasshaftungsindex G von mindestens 1,55.</p>\n<h3>Bezeichnung nach UN-Regelung Nr. 30</h3>\n<p>Die Regelung legt fest, was auf der Seitenwand stehen muss: Größenbezeichnung, Betriebskennung aus Tragfähigkeitsindex und Geschwindigkeitssymbol, Bauart, Herstellungsdatum. Damit lässt sich der Außendurchmesser berechnen: <b>D = d + 2 · H</b>, mit H = Nennbreite · Höhen-Breiten-Verhältnis : 100 und d = Felgendurchmesser-Code · 25,4 mm.</p>",
+   "aufbau": "<h3>Aufbau des Radialreifens</h3>\n<ul>\n<li><b>Lauffläche</b>: der Teil, der mit dem Boden in Berührung kommt; trägt das Profil.</li>\n<li><b>Gürtel</b>: weitgehend undehnbare umlaufende Lagen, die die Karkasse stabilisieren.</li>\n<li><b>Karkasse</b>: trägt im aufgepumpten Zustand die Last; beim Radialreifen laufen die Kordlagen von Wulst zu Wulst im Winkel von etwa 90° zur Laufflächenmitte.</li>\n<li><b>Seitenwand</b>: zwischen Lauffläche und Wulst, trägt die Beschriftung.</li>\n<li><b>Wulst</b>: passt sich der Felge an und hält den Reifen darauf.</li>\n</ul>\n<h3>Reifenbezeichnung – Beispiel 205/55 R16 91V</h3>\n<table class='tab'><thead><tr><th>Teil</th><th>Bedeutung</th></tr></thead><tbody>\n<tr><td>205</td><td>Nennbreite in mm</td></tr>\n<tr><td>55</td><td>Höhen-Breiten-Verhältnis: Querschnittshöhe in Prozent der Breite</td></tr>\n<tr><td>R</td><td>Radialbauart, steht vor dem Felgendurchmesser</td></tr>\n<tr><td>16</td><td>Felgendurchmesser als Code (mal 25,4 ergibt mm)</td></tr>\n<tr><td>91</td><td>Tragfähigkeitsindex: 615 kg je Reifen</td></tr>\n<tr><td>V</td><td>Geschwindigkeitssymbol: 240 km/h</td></tr>\n</tbody></table>\n<p>Weitere Symbole: Q = 160 km/h, T = 190 km/h, H = 210 km/h. „REINFORCED“ oder „EXTRA LOAD“ kennzeichnen verstärkte Reifen, „M+S“ Reifen mit besserem Verhalten in Matsch und frischem Schnee. Das Herstellungsdatum ist eine vierstellige Zahl: Die ersten beiden Ziffern sind die Woche, die letzten beiden das Jahr. Verschleißanzeiger in den Hauptrillen zeigen, wenn nur noch 1,6 mm Profil übrig sind.</p>\n<h3>Felge</h3>\n<p>Beispiel aus der Herstellerangabe von RIAL: <b>8 J x 18 H2 ET35 LK 5×120</b>. Dabei ist ET die <i>Einpresstiefe</i>: der Abstand von der Felgenmitte zur inneren Anlagefläche an der Radnabe, hier 35 mm. Eine positive ET bedeutet, dass die Anlagefläche von der Mitte nach außen verschoben ist. Eine kleinere ET rückt das Rad also weiter nach außen, die Spur wird breiter. Die Angabe LK beschreibt den Lochkreis der Radbefestigung. Lochkreis, Mittenbohrung und Zentrierung müssen zum Fahrzeug passen; ob und welche Zentrierringe nötig sind, gibt der Rad- oder Fahrzeughersteller vor. Zulässige Rad-Reifen-Kombinationen, Anzugsmoment der Radschrauben und Reifendruck nach Herstellervorgabe.</p>",
+   "fehler": "<p><b>Prüfstrategie bei Reifen:</b> Profil an mehreren Stellen des Umfangs im mittleren Bereich messen, Verschleißbild deuten, Seitenwände auf Risse, Beulen und Ablösungen prüfen, Herstellungsdatum ablesen, Bezeichnung mit den Fahrzeugpapieren und der Herstellervorgabe vergleichen.</p>\n<dl>\n<dt>Profil an einer Stelle unter 1,6 mm</dt><dd>Nach § 4 Abs. 4 KDV 1967 muss die Mindesttiefe am gesamten Umfang erreicht sein; eine einzelne abgefahrene Stelle (z. B. nach Bremsplatten) genügt für die Unzulässigkeit.</dd>\n<dt>Winterreifen mit weniger als 4 mm (radial)</dt><dd>Gelten im Sinne von § 102 Abs. 8a KFG 1967 bei winterlichen Verhältnissen nicht mehr als ausreichende Winterausrüstung. Die 4-mm-Grenze gilt nach § 4 Abs. 4 Z 4 KDV 1967 nur bei dieser Verwendung; sonst gilt die allgemeine Grenze von 1,6 mm.</dd>\n<dt>Gemischte Bereifung auf einer Achse</dt><dd>Ein Winterreifen neben einem anderen Reifen auf derselben Achse ist nach § 4 Abs. 4c KDV 1967 unzulässig. Bei winterlichen Verhältnissen verlangt § 102 Abs. 8a KFG 1967 für M1 und N1 ohnehin Winterreifen an allen Rädern.</dd>\n<dt>Winterreifen mit niedrigerem Geschwindigkeitssymbol</dt><dd>Bei Bauartgeschwindigkeit über 160 km/h zulässig, wenn der Reifen mindestens 160 km/h verträgt; dann Hinweis auf die zulässige Höchstgeschwindigkeit im Sichtfeld des Lenkers anbringen (§ 4 Abs. 4c und 4e KDV 1967).</dd>\n<dt>Risse oder Ablösungen</dt><dd>Mit freiem Auge sichtbare Risse oder Ablösungen bis zum Unterbau machen den Reifen unzulässig (§ 4 Abs. 4 KDV 1967).</dd>\n<dt>Falsche Größe oder Felge</dt><dd>Außendurchmesser nachrechnen: Ein anderer Durchmesser verändert die Raddrehzahl bei gleicher Geschwindigkeit – darauf bauen Tachoanzeige und indirekte Reifendrucküberwachung auf. Nur Rad-Reifen-Kombinationen verwenden, die der Hersteller oder die Genehmigung zulässt.</dd>\n</dl>\n<p><b>Kunden informieren:</b> Messwert, gesetzliche Grenze und technische Empfehlung trennen. Das Gesetz nennt Mindestwerte; wie viel Reserve sinnvoll ist, erklärt man mit dem Zweck des Profils, Wasser und Schnee aufzunehmen.</p>",
+   "faelle": [
+    {
+     "id": "ak-rf-1",
+     "titel": "Außendurchmesser aus der Bezeichnung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Berechne den Außendurchmesser eines neuen Reifens 205/55 R16 nach der Formel der UN-Regelung Nr. 30 in mm. Runde auf eine Nachkommastelle.",
+     "einheit": "mm",
+     "wert": 631.9,
+     "toleranz": 0.01,
+     "fehlbilder": [
+      {
+       "wert": 519.2,
+       "warum": "Die Querschnittshöhe wurde nur einmal addiert; sie kommt oben und unten vor, also 2 · H."
+      },
+      {
+       "wert": 816.4,
+       "warum": "Die Nennbreite wurde als Querschnittshöhe genommen; H ist Breite mal Höhen-Breiten-Verhältnis durch 100."
+      },
+      {
+       "wert": 241.5,
+       "warum": "Der Felgen-Code 16 wurde nicht mit 25,4 in mm umgerechnet."
+      }
+     ],
+     "erklaerung": "d = 16 · 25,4 mm = 406,4 mm. H = 205 mm · 55 : 100 = 112,75 mm. D = d + 2 · H = 406,4 + 225,5 = 631,9 mm."
+    },
+    {
+     "id": "ak-rf-2",
+     "titel": "Betriebskennung lesen",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde fragt, was „91V“ auf seinem Reifen 205/55 R16 91V bedeutet.",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "91 = höchstens 91 kg Last je Reifen, V = Verstärkter Reifen.",
+       "warum": "Der Index ist ein Code, nicht die Last in kg; verstärkt wird mit REINFORCED oder EXTRA LOAD gekennzeichnet."
+      },
+      {
+       "id": "b",
+       "text": "91 = Tragfähigkeit 615 kg je Reifen, V = bis 240 km/h."
+      },
+      {
+       "id": "c",
+       "text": "91 = Herstellungswoche, V = Winterreifen.",
+       "warum": "Das Herstellungsdatum ist eine vierstellige Zahl aus Woche und Jahr, nicht Teil der Betriebskennung."
+      },
+      {
+       "id": "d",
+       "text": "91 = Tragfähigkeit 915 kg je Achse, V = Verschleißanzeiger.",
+       "warum": "Der Tragfähigkeitsindex gilt je Reifen und laut Tabelle entspricht 91 genau 615 kg."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Betriebskennung steht direkt nach der Größenbezeichnung und besteht aus Tragfähigkeitsindex und Geschwindigkeitssymbol. Laut Tabelle der UN-Regelung Nr. 30 entspricht Index 91 einer größten Tragfähigkeit von 615 kg je Reifen, das Symbol V einer Höchstgeschwindigkeit von 240 km/h."
+    },
+    {
+     "id": "ak-rf-3",
+     "titel": "Winterreifen im November",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ende November, Schneefahrbahn angesagt. An einem Pkw (M1) mit Radial-Winterreifen misst du an allen Reifen gleichmäßig 3,5 mm Profiltiefe (Messwert). Was sagst du dem Kunden?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Alles in Ordnung, die Grenze liegt für alle Reifen bei 1,6 mm.",
+       "warum": "1,6 mm ist die allgemeine Grenze; für Winterreifen bei winterlichen Verhältnissen gilt nach § 4 Abs. 4 Z 4 KDV 1967 mehr."
+      },
+      {
+       "id": "b",
+       "text": "Ausreichend, weil erst unter 3 mm keine Winterreifen mehr vorliegen.",
+       "warum": "Die gesetzliche Grenze für Radial-Winterreifen liegt bei 4 mm, nicht bei 3 mm."
+      },
+      {
+       "id": "c",
+       "text": "Bei Schneefahrbahn gelten sie nicht mehr als Winterreifen; neue nötig."
+      },
+      {
+       "id": "d",
+       "text": "Unzulässig, die Reifen dürfen auch im Sommer nicht mehr gefahren werden.",
+       "warum": "Die 4-mm-Grenze gilt nach § 4 Abs. 4 Z 4 KDV 1967 nur bei Verwendung als Winterausrüstung; sonst gilt die allgemeine Grenze von 1,6 mm."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Nach § 102 Abs. 8a KFG 1967 braucht ein M1 bei winterlichen Fahrbahnverhältnissen Winterreifen an allen Rädern. Wird ein Reifen so verwendet, muss er nach § 4 Abs. 4 Z 4 KDV 1967 in Radialbauart mindestens 4 mm Profil haben. Mit 3,5 mm erfüllt er das nicht mehr; als normaler Reifen bleibt er bis 1,6 mm zulässig. Bei geschlossener Schnee- oder Eisdecke erlaubt § 102 Abs. 8a KFG 1967 ersatzweise Schneeketten auf mindestens zwei Antriebsrädern; die dauerhafte Lösung sind neue Winterreifen."
+    },
+    {
+     "id": "ak-rf-4",
+     "titel": "Nur zwei Winterreifen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde mit Fronttriebler (M1) möchte aus Kostengründen nur auf der Vorderachse Winterreifen und hinten die Sommerreifen fahren. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zulässig, weil auf jeder Achse gleiche Reifen montiert sind.",
+       "warum": "§ 4 Abs. 4c KDV 1967 wäre zwar eingehalten, aber § 102 Abs. 8a KFG 1967 verlangt bei winterlichen Verhältnissen alle Räder."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig, weil Winterreifen nur auf der Antriebsachse Pflicht sind.",
+       "warum": "Die Regel „zumindest an den Rädern einer Antriebsachse“ gilt für N2, N3, M2 und M3, nicht für M1."
+      },
+      {
+       "id": "c",
+       "text": "Bei winterlichen Verhältnissen unzulässig, M1 braucht Winterreifen an allen Rädern."
+      },
+      {
+       "id": "d",
+       "text": "Unzulässig nur deshalb, weil Sommer- und Winterreifen verschiedene Größen haben.",
+       "warum": "Auch bei gleicher Größe bleibt die Pflicht zu Winterreifen an allen Rädern."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "§ 102 Abs. 8a KFG 1967 verlangt für M1 und N1 von 1. November bis 15. April bei winterlichen Fahrbahnverhältnissen Winterreifen an allen Rädern (oder bei geschlossener Schneedecke Ketten auf mindestens zwei Antriebsrädern). Die Antriebsachsen-Regel betrifft nur schwere Fahrzeuge."
+    },
+    {
+     "id": "ak-rf-5",
+     "titel": "Herstellungsdatum lesen",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Auf der Seitenwand eines Reifens steht als Datumsangabe die Ziffernfolge 0319. Was bedeutet das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Hergestellt im März 2019.",
+       "warum": "Die ersten beiden Ziffern bezeichnen nicht den Monat, sondern die Kalenderwoche."
+      },
+      {
+       "id": "b",
+       "text": "Hergestellt in der 3. Woche 2019."
+      },
+      {
+       "id": "c",
+       "text": "Hergestellt am 3. Jänner 2019.",
+       "warum": "Ein Tag wird nicht angegeben; die Angabe besteht aus Woche und Jahr."
+      },
+      {
+       "id": "d",
+       "text": "Hergestellt in der 19. Woche 2003.",
+       "warum": "Die Reihenfolge ist Woche vor Jahr, nicht umgekehrt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach UN-Regelung Nr. 30 ist das Herstellungsdatum eine vierstellige Zahl: Die ersten beiden Ziffern geben die Woche, die letzten beiden das Jahr an. 0319 heißt also dritte Kalenderwoche 2019. Bei der Beratung hilft das Datum, das Alter des Reifens einzuschätzen."
+    },
+    {
+     "id": "ak-rf-6",
+     "titel": "Felge mit anderer Einpresstiefe",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kunde will statt seiner Serienfelgen mit ET45 gebrauchte Felgen gleicher Größe mit ET30 montieren. Was ändert sich am Rad?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Rad rückt nach innen, die Spur wird schmäler.",
+       "warum": "Eine kleinere positive ET verschiebt die Anlagefläche näher zur Felgenmitte, das Rad wandert nach außen."
+      },
+      {
+       "id": "b",
+       "text": "Nichts, die Einpresstiefe betrifft nur die Optik der Felge.",
+       "warum": "Die ET bestimmt die Lage des Rads zur Nabe und damit Spurweite und Belastung von Lagern und Lenkung."
+      },
+      {
+       "id": "c",
+       "text": "Der Außendurchmesser wird um 15 mm kleiner.",
+       "warum": "Die ET ändert nicht den Durchmesser, sondern die seitliche Lage des Rads."
+      },
+      {
+       "id": "d",
+       "text": "Das Rad rückt nach außen, die Spur wird breiter."
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Laut RIAL ist die ET der Abstand von der Felgenmitte zur Anlagefläche an der Nabe; positive ET heißt, die Anlagefläche liegt außerhalb der Mitte. Wird die ET kleiner, liegt die Anlagefläche näher an der Mitte, die Felge steht weiter nach außen. Laut RIAL führt eine zu breite Spur zu mehr Verschleiß und schlechterem Fahrverhalten durch Belastung von Achsen und Lenkung."
+    },
+    {
+     "id": "ak-rf-7",
+     "titel": "Winterreifen für ein schnelles Auto",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Pkw hat laut Zulassungsschein eine Bauartgeschwindigkeit von 230 km/h. Der Kunde möchte Winterreifen mit Geschwindigkeitssymbol T montieren lassen. Was gilt nach KDV 1967?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unzulässig, Winterreifen müssen immer mindestens die Bauartgeschwindigkeit haben.",
+       "warum": "§ 4 Abs. 4c KDV 1967 lässt bei Bauartgeschwindigkeit über 160 km/h Winterreifen mit mindestens 160 km/h zu."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig ohne weitere Auflage, weil Winterreifen generell ausgenommen sind.",
+       "warum": "§ 4 Abs. 4e KDV 1967 verlangt eine Anschrift der zulässigen Höchstgeschwindigkeit am Lenkerplatz."
+      },
+      {
+       "id": "c",
+       "text": "Zulässig nur mit Spikes, weil diese höhere Geschwindigkeiten erlauben.",
+       "warum": "Spikes haben mit der Geschwindigkeitseignung nichts zu tun."
+      },
+      {
+       "id": "d",
+       "text": "Zulässig; die Höchstgeschwindigkeit muss am Lenkerplatz sichtbar stehen."
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "T steht für 190 km/h. Nach § 4 Abs. 4c KDV 1967 müssen Winterreifen bei einer Bauartgeschwindigkeit über 160 km/h mindestens 160 km/h vertragen – das ist erfüllt. Weil 190 km/h unter der Bauartgeschwindigkeit liegt, muss nach § 4 Abs. 4e die höchste zulässige Geschwindigkeit vom Lenkerplatz aus sichtbar und dauerhaft angeschrieben sein."
+    },
+    {
+     "id": "ak-rf-8",
+     "titel": "Aufbau der Reifenbezeichnung",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Bringe die Bestandteile einer Pkw-Reifenbezeichnung in die Reihenfolge, in der sie nach UN-Regelung Nr. 30 auf der Seitenwand stehen.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Nennbreite in mm"
+      },
+      {
+       "id": "s2",
+       "text": "Höhen-Breiten-Verhältnis"
+      },
+      {
+       "id": "s3",
+       "text": "Bauartkennzeichen R (Radial)"
+      },
+      {
+       "id": "s4",
+       "text": "Felgendurchmesser als Code"
+      },
+      {
+       "id": "s5",
+       "text": "Tragfähigkeitsindex"
+      },
+      {
+       "id": "s6",
+       "text": "Geschwindigkeitssymbol"
+      }
+     ],
+     "erklaerung": "Die Größenbezeichnung ist wie im Beispiel der Regelung (185/70 R 14) aufgebaut: Breite, Höhen-Breiten-Verhältnis, R vor dem Felgendurchmesser. Die Betriebskennung, also Tragfähigkeitsindex und Geschwindigkeitssymbol, muss direkt nach der Größenbezeichnung stehen."
+    },
+    {
+     "id": "ak-rf-9",
+     "titel": "Eine abgefahrene Stelle",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei der Reifenkontrolle eines Pkw misst du in der Laufflächenmitte rundum 2,5 mm, nur an einer Stelle (Bremsplatte) 1,3 mm (Messwerte). Wie beurteilst du den Reifen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zulässig, weil der Durchschnitt über dem Grenzwert liegt.",
+       "warum": "Das Gesetz verlangt die Mindestprofiltiefe am gesamten Umfang, nicht im Durchschnitt."
+      },
+      {
+       "id": "b",
+       "text": "Unzulässig, weil die 1,6 mm am gesamten Umfang erreicht sein müssen."
+      },
+      {
+       "id": "c",
+       "text": "Zulässig, solange die Verschleißindikatoren noch nicht erreicht sind.",
+       "warum": "Bei 1,3 mm sind die Indikatoren an dieser Stelle schon unterschritten."
+      },
+      {
+       "id": "d",
+       "text": "Zulässig, weil der Grenzwert nur für Winterreifen gilt.",
+       "warum": "1,6 mm ist die allgemeine Grenze für alle Reifen an Kraftfahrzeugen über 25 km/h."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "§ 4 Abs. 4 Z 1 KDV 1967 verlangt im mittleren Bereich der Lauffläche am gesamten Umfang mindestens 1,6 mm. Eine einzige Stelle darunter genügt, damit der Reifen nicht mehr zulässig ist. Dem Kunden erklärst du, dass das Gesetz keinen Durchschnitt kennt."
+    }
+   ]
+  },
+  {
+   "id": "ak-rdks",
+   "titel": "Reifendruckkontrollsysteme (RDKS)",
+   "gebiet": "Antriebsstrang",
+   "quellen": [
+    "eu661",
+    "eu2144",
+    "unr141",
+    "conti-tpms",
+    "haw-rdks"
+   ],
+   "funktion": "<p>Ein <b>Reifendruckkontrollsystem</b> (RDKS, englisch TPMS) warnt den Fahrer, wenn in einem Reifen Druck verloren geht. Zu wenig Druck verschlechtert Fahrsicherheit und Kraftstoffverbrauch; der Fahrer merkt einen schleichenden Verlust oft nicht.</p>\n<h3>Rechtsrahmen</h3>\n<ul>\n<li><b>VO (EG) Nr. 661/2009, Art. 9 Abs. 2</b>: Fahrzeuge der Klasse M1 müssen ein präzises System zur Überwachung des Reifendrucks haben, das bei Druckverlust warnt. Neue Typen ab 1. November 2012, Zulassung neuer Fahrzeuge ab 1. November 2014 (Art. 13).</li>\n<li><b>VO (EU) 2019/2144</b> gilt seit 6. Juli 2022 und hat die VO 661/2009 abgelöst. Art. 5: Fahrzeuge müssen ein präzises RDKS haben, das bei unterschiedlichsten Straßen- und Umgebungsverhältnissen warnt; eine Neueinstellung oder Neukalibrierung bei geringem Reifendruck soll durch die Auslegung vermieden werden. Laut Anhang II gilt die Pflicht nun auch für N1 und schwere Fahrzeuge (M2, M3, N2, N3, O3, O4), für diese mit Zulassungsverbot ohne RDKS ab 7. Juli 2024.</li>\n<li><b>UN-Regelung Nr. 141</b> (technische Prüfanforderungen): Bei M1 bis 3 500 kg und N1 mit Pkw-Reifen muss das Warnsignal bei einem plötzlichen Druckverlust innerhalb von höchstens 10 Minuten kumulierter Fahrzeit aufleuchten, nachdem der Druck um 20 % gesunken ist oder 150 kPa erreicht hat – je nachdem, welcher Wert höher ist. Bei schleichendem Verlust (Diffusion) sind es höchstens 60 Minuten. Eine Störung des Systems muss spätestens nach 10 Minuten angezeigt werden.</li>\n</ul>\n<h3>Messprinzipien</h3>\n<p><b>Indirekte Systeme</b> haben keine Sensoren im Reifen. Sie nutzen die Raddrehzahlsensoren von ABS und ESP: Mit sinkendem Druck nimmt der Abrollumfang ab, das Rad dreht bei gleicher Geschwindigkeit schneller. Der absolute Druck lässt sich so nicht messen und nicht anzeigen. Nach jeder Änderung an Bereifung oder Druck braucht das System eine Anlernphase, die nur bei zulässiger Bereifung mit korrektem Druck gestartet werden darf (HAW Hamburg, nach Fachliteratur).</p>\n<p><b>Direkte Systeme</b> haben in jedem Rad einen batteriebetriebenen Sensor, der Druck und Temperatur misst und zusammen mit seiner Sensor-ID per Funk an ein Steuergerät sendet. In Europa funken die Sensoren laut Continental in der Regel auf 433 MHz. Die Batterie hat eine begrenzte Lebensdauer.</p>\n<h3>Warnanzeige</h3>\n<p>Nach UN-Regelung Nr. 141 ist die Warnung ein optisches Signal, das beim Einschalten der Zündung zur Lampenkontrolle aufleuchten muss (ausgenommen, wenn die Kontrollleuchten in einem gemeinsamen Anzeigefeld angeordnet sind). Nutzt das System dieselbe Leuchte für Druckverlust und Störung, muss sie bei einer Störung nach dem Einschalten zuerst blinken und danach dauernd leuchten, solange die Störung besteht.</p>",
+   "aufbau": "<h3>Direkt und indirekt im Vergleich</h3>\n<table class='tab'><thead><tr><th>Merkmal</th><th>Direktes RDKS</th><th>Indirektes RDKS</th></tr></thead><tbody>\n<tr><td>Messung</td><td>Druck und Temperatur im Reifen</td><td>Raddrehzahlvergleich über ABS/ESP-Sensoren</td></tr>\n<tr><td>Bauteile</td><td>Sensor je Rad (oft mit Ventil), Empfänger, Steuergerät, Warnleuchte</td><td>Software im ABS/ESP-Steuergerät, Warnleuchte, Taste oder Menü zum Anlernen</td></tr>\n<tr><td>Anzeige absoluter Druck</td><td>möglich</td><td>nicht möglich</td></tr>\n<tr><td>Nach Rad- oder Reifenwechsel</td><td>Sensoren je nach Fahrzeug automatisch, manuell oder per OBD anlernen</td><td>Anlernen (Reset) bei korrektem Druck</td></tr>\n<tr><td>Schwachstellen</td><td>Batterie, Beschädigung bei Montage, falsche Sensor-Teilenummer, Funkstörungen</td><td>Fehlbedienung des Resets, Beladung und Fahrbahn beeinflussen den Abrollumfang</td></tr>\n</tbody></table>\n<h3>Sensor und Ventil</h3>\n<p>Der Sensor sitzt meist am Ventil innen auf der Felge. Wegen der hohen Fliehkräfte bei hoher Geschwindigkeit sind Spezialventile nötig (HAW Hamburg nach Fachliteratur). Jedes Fahrzeugmodell, sogar jede Ausführung, kann andere Sensoren haben – die richtige Teilenummer ist Voraussetzung (Continental). Ein Metallschaft am Ventil beweist noch keinen Sensor: Ein Schrader-Ventil kann mit einem RDKS-Ventil verwechselt werden.</p>\n<h3>Positionserkennung</h3>\n<p>Je nach System gibt es einen Empfänger je Rad oder einen zentralen Empfänger. Systeme ohne Eigenraderkennung brauchen ein manuelles Anlernen der Sensorpositionen; Systeme mit Eigenraderkennung ordnen die Sensoren über die Signalstärke selbst zu (HAW Hamburg nach Fachliteratur).</p>\n<h3>Servicegeräte</h3>\n<p>Ein RDKS-Servicegerät löst die Sensoren per Funk aus, liest ihre Daten und zeigt laut Continental für Marke, Modell und Baujahr an, welcher Anlernvorgang nötig ist: automatisch, manuell oder über OBD. Das Auslesen vor Arbeitsbeginn verändert die Fahrzeugeinstellungen nicht. Die Arbeitsschritte, Drücke und Anlernfahrten richten sich nach Herstellervorgabe.</p>",
+   "fehler": "<p><b>Diagnosestrategie:</b> Zuerst unterscheiden, ob das System einen <b>Druckverlust</b> oder eine <b>Störung</b> meldet. Bei gemeinsamer Warnleuchte gilt: Dauerlicht = Druckverlust, Blinken nach Zündung ein und danach Dauerlicht = Störung; andere Fahrzeuge zeigen Störungen getrennt oder als Text an. Dann Reifendrücke kalt messen, Fehlerspeicher lesen, bei direkten Systemen alle Sensoren mit dem Servicegerät auslösen.</p>\n<dl>\n<dt>Warnleuchte dauernd an, ein Reifen hat zu wenig Druck</dt><dd>Das System arbeitet richtig. Ursache des Druckverlusts suchen (Fremdkörper, Ventil, Felge), reparieren, Druck nach Herstellervorgabe einstellen, gegebenenfalls Anlernen nach Herstellervorgabe.</dd>\n<dt>Störung nach dem Räderwechsel (direktes System)</dt><dd>Häufig sind die Sensor-IDs der neu montierten Räder nicht angelernt, die Räder haben keine Sensoren oder die Sensoren haben die falsche Teilenummer oder Frequenz. Mit dem Servicegerät prüfen, ob jeder Sensor antwortet, dann das vorgeschriebene Anlernverfahren durchführen.</dd>\n<dt>Ein Sensor antwortet nicht</dt><dd>Mögliche Ursachen laut Continental: kein Sensor verbaut (z. B. Schrader-Ventil), Sensor oder Steuergerät beschädigt, andere Frequenz bei importierten Fahrzeugen, falsche Teilenummer. Bei älteren Sensoren kommt auch eine erschöpfte Batterie in Frage; der Ersatz erfolgt nach Herstellervorgabe.</dd>\n<dt>Indirektes System warnt nach Reifenwechsel ohne Druckverlust</dt><dd>Das Anlernen wurde nach der Änderung an der Bereifung nicht durchgeführt; das System vergleicht mit alten Abrollwerten. Druck einstellen, dann Reset und Anlernfahrt nach Herstellervorgabe.</dd>\n<dt>Indirektes System warnt nicht, obwohl ein Reifen zu wenig Druck hat</dt><dd>Typisch, wenn der Reset bei zu geringem Druck ausgelöst wurde: Das System hat falsche Referenzwerte gelernt. Deshalb verlangt Art. 5 Abs. 2 der VO (EU) 2019/2144, dass eine Neueinstellung bei geringem Reifendruck durch die Auslegung vermieden wird.</dd>\n</dl>\n<p><b>Kunden informieren:</b> Das RDKS ersetzt nicht die regelmäßige Druckkontrolle. Erklären, welches System verbaut ist, was bei einem Radwechsel zu tun ist, und dass ein Reset nur mit korrekt eingestelltem Druck sinnvoll ist. Bei direkten Systemen auf die begrenzte Lebensdauer der Sensorbatterie hinweisen.</p>",
+   "faelle": [
+    {
+     "id": "ak-rd-1",
+     "titel": "Wie misst das indirekte System?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde fragt, wie sein Auto ohne Sensoren im Reifen einen Druckverlust erkennen kann. Was erklärst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein Drucksensor im ABS-Hydroaggregat misst den Reifendruck mit.",
+       "warum": "Der Drucksensor im ABS misst Bremsdruck, nicht Reifendruck."
+      },
+      {
+       "id": "b",
+       "text": "Ein Rad mit weniger Druck hat kleineren Abrollumfang und dreht schneller."
+      },
+      {
+       "id": "c",
+       "text": "Die Fahrwerkshöhe wird an jedem Rad mit Ultraschall gemessen.",
+       "warum": "Indirekte Systeme verwenden die vorhandenen Raddrehzahlsensoren, keine Höhenmessung."
+      },
+      {
+       "id": "d",
+       "text": "Das System schätzt den Druck aus der Außentemperatur und dem Datum.",
+       "warum": "Temperatur allein sagt nichts über einen Druckverlust an einem einzelnen Reifen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Indirekte RDKS nutzen die Raddrehzahlsensoren von ABS und ESP. Mit sinkendem Druck nimmt der Abrollumfang ab, das Rad dreht bei gleicher Geschwindigkeit schneller. Das Steuergerät vergleicht die Raddrehzahlen; den absoluten Druck kann es nicht anzeigen."
+    },
+    {
+     "id": "ak-rd-2",
+     "titel": "Seit wann Pflicht?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ab wann durften nach VO (EG) Nr. 661/2009 neue Pkw (Klasse M1) ohne Reifendruckkontrollsystem nicht mehr zugelassen werden?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ab 1. November 2012",
+       "warum": "Ab diesem Tag wurden neue Fahrzeugtypen ohne RDKS nicht mehr genehmigt; die Zulassung aller neuen Fahrzeuge folgte später."
+      },
+      {
+       "id": "b",
+       "text": "Ab 6. Juli 2022",
+       "warum": "Das ist der Geltungsbeginn der VO (EU) 2019/2144, die die alte Verordnung abgelöst hat."
+      },
+      {
+       "id": "c",
+       "text": "Ab 1. November 2014"
+      },
+      {
+       "id": "d",
+       "text": "Ab 7. Juli 2024",
+       "warum": "Dieses Datum betrifft unter anderem die Zulassung schwerer Fahrzeuge ohne RDKS nach VO (EU) 2019/2144."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Art. 9 Abs. 2 der VO (EG) Nr. 661/2009 verlangt für M1 ein RDKS. Nach Art. 13 wurde ab 1. November 2012 die Typgenehmigung für neue Typen versagt, ab 1. November 2014 die Zulassung neuer, nicht entsprechender Fahrzeuge untersagt. Seit 6. Juli 2022 gilt die VO (EU) 2019/2144."
+    },
+    {
+     "id": "ak-rd-3",
+     "titel": "Ab welchem Druck muss gewarnt werden?",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Pkw (M1) mit Pkw-Reifen hat einen Betriebsdruck von 180 kPa. Ab welchem Reifendruck läuft nach UN-Regelung Nr. 141 bei der Prüfung auf plötzlichen Druckverlust die Frist, innerhalb derer das RDKS warnen muss? Ergebnis in kPa, ganze Zahl.",
+     "einheit": "kPa",
+     "wert": 150,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 144,
+       "warum": "Das ist nur der Wert nach 20 % Druckabfall; die Regelung verlangt den höheren der beiden Werte, also 150 kPa."
+      },
+      {
+       "wert": 36,
+       "warum": "Das ist der Druckverlust von 20 %, nicht der Druck, bei dem gewarnt werden muss."
+      }
+     ],
+     "erklaerung": "Nach Absatz 5.2.1 der UN-Regelung Nr. 141 muss gewarnt werden, wenn der Druck um 20 % gesunken ist oder 150 kPa erreicht hat, je nachdem, welcher Wert höher ist. 20 % von 180 kPa sind 36 kPa, 180 – 36 = 144 kPa. Der höhere Wert ist 150 kPa, ab Erreichen von 150 kPa muss das Warnsignal innerhalb von höchstens 10 Minuten kumulierter Fahrzeit aufleuchten."
+    },
+    {
+     "id": "ak-rd-4",
+     "titel": "Leuchte nach dem Räderwechsel",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Wechsel auf die Winterräder des Kunden (mit eigenen RDKS-Sensoren) blinkt die RDKS-Leuchte nach jedem Einschalten der Zündung kurz und leuchtet dann dauernd. Alle Drücke stimmen, das Servicegerät liest alle vier Sensoren einwandfrei aus. Was ist zu tun?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sensor-IDs der Winterräder mit dem vorgeschriebenen Verfahren anlernen."
+      },
+      {
+       "id": "b",
+       "text": "Alle vier Sensoren tauschen, weil die Leuchte nach dem Einschalten blinkt.",
+       "warum": "Die Sensoren antworten einwandfrei; das Fahrzeug kennt nur ihre IDs noch nicht."
+      },
+      {
+       "id": "c",
+       "text": "Reifendruck auf allen vier Rädern etwas über die Vorgabe erhöhen.",
+       "warum": "Die Drücke stimmen; Blinken mit Dauerlicht zeigt eine Störung, keinen Druckverlust."
+      },
+      {
+       "id": "d",
+       "text": "Warnleuchte im Kombiinstrument per Diagnosegerät deaktivieren.",
+       "warum": "Das beseitigt die Ursache nicht und schaltet ein vorgeschriebenes Warnsystem aus."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Blinken nach Zündung ein und danach Dauerlicht ist nach UN-Regelung Nr. 141 die Störungsanzeige. Da alle Sensoren funktionieren und die Drücke stimmen, fehlt das Anlernen der neuen IDs. Laut Continental ist je nach Fahrzeug ein automatisches, manuelles oder OBD-Anlernverfahren vorgeschrieben."
+    },
+    {
+     "id": "ak-rd-5",
+     "titel": "Warnung trotz richtigem Druck",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Fahrzeug mit indirektem RDKS bekam neue Reifen. Alle Drücke wurden nach Herstellervorgabe eingestellt. Nach einigen Kilometern meldet das System Druckverlust, obwohl alle Drücke stimmen. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein Sensor im Reifen hat eine leere Batterie.",
+       "warum": "Indirekte Systeme haben keine Sensoren im Reifen."
+      },
+      {
+       "id": "b",
+       "text": "Nach dem Reifenwechsel wurde das System nicht neu angelernt."
+      },
+      {
+       "id": "c",
+       "text": "Die neuen Reifen sind zu leicht für das Fahrzeug.",
+       "warum": "Das Gewicht des Reifens spielt für den Vergleich der Raddrehzahlen keine Rolle."
+      },
+      {
+       "id": "d",
+       "text": "Das ABS-Steuergerät ist defekt und muss getauscht werden.",
+       "warum": "Ein Steuergerätetausch ist erst nach dem Ausschluss einfacher Ursachen wie dem fehlenden Anlernen gerechtfertigt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Neue Reifen haben einen anderen Abrollumfang als die alten. Das indirekte System vergleicht noch mit den alten Werten und deutet die Abweichung als Druckverlust. Nach jeder Änderung an der Bereifung ist deshalb ein Anlernen nötig, gestartet bei korrektem Druck."
+    },
+    {
+     "id": "ak-rd-6",
+     "titel": "Ein Rad bleibt stumm",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Direktes RDKS, älteres Fahrzeug mit den Original-Sensoren: Die Leuchte zeigt eine Störung. Mit dem Servicegerät antworten drei Sensoren, der Sensor hinten links nicht. Am Ventil hinten links sitzt ein Metallventil wie an den anderen Rädern. Wie gehst du vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Steuergerät tauschen, weil es den einen Sensor nicht mehr empfangen kann.",
+       "warum": "Drei Sensoren werden empfangen; das Problem liegt wahrscheinlich beim einzelnen Rad."
+      },
+      {
+       "id": "b",
+       "text": "Fehlerspeicher löschen; die Störung verschwindet dann dauerhaft.",
+       "warum": "Ohne funktionierenden Sensor kommt die Störung wieder; Löschen ist keine Reparatur."
+      },
+      {
+       "id": "c",
+       "text": "Sensor hinten links prüfen (vorhanden, Teilenummer, Batterie), ersetzen."
+      },
+      {
+       "id": "d",
+       "text": "Andere drei Sensoren tauschen, damit alle gleich alt sind.",
+       "warum": "Funktionierende Sensoren vorsorglich zu tauschen ist eine Empfehlung, aber nicht die Lösung für den stummen Sensor."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Continental kann ein Ventil mit Metallschaft auch ein Schrader-Ventil ohne Sensor sein; außerdem kommen ein beschädigter Sensor oder eine falsche Teilenummer in Frage. Bei einem älteren Original-Sensor ist auch die begrenzte Batterielebensdauer ein Kandidat. Der Ersatz und das Anlernen erfolgen nach Herstellervorgabe."
+    },
+    {
+     "id": "ak-rd-7",
+     "titel": "Reifenservice bei direktem RDKS",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Arbeitsschritte beim Reifenwechsel an einem Fahrzeug mit direktem RDKS in eine sinnvolle, fachlich begründete Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Vor Arbeitsbeginn alle Sensoren mit dem Servicegerät auslösen und Zustand festhalten"
+      },
+      {
+       "id": "s2",
+       "text": "Räder demontieren und Reifen wechseln, Sensor und Ventil dabei schonen"
+      },
+      {
+       "id": "s3",
+       "text": "Räder montieren und Reifendruck nach Herstellervorgabe einstellen"
+      },
+      {
+       "id": "s4",
+       "text": "Vorgeschriebenes Anlernverfahren durchführen (automatisch, manuell oder OBD)"
+      },
+      {
+       "id": "s5",
+       "text": "Funktion prüfen (Warnleuchte aus, alle Sensoren erkannt) und Kunden informieren"
+      }
+     ],
+     "erklaerung": "Continental verlangt, alle Sensoren vor der Wartung auszulösen – so werden schon vorher beschädigte oder defekte Sensoren erkannt und können vorbeugend ersetzt werden; das Auslesen verändert laut Continental die Fahrzeugeinstellungen nicht. Den Befund festzuhalten, schützt zusätzlich vor späteren Diskussionen mit dem Kunden. Der Druck muss vor dem Anlernen stimmen, damit das System richtige Werte erhält. Die Funktionskontrolle steht am Schluss, weil erst dann alle Änderungen abgeschlossen sind."
+    },
+    {
+     "id": "ak-rd-8",
+     "titel": "Kunde will keine Sensoren",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde mit direktem RDKS (Erstzulassung 2018) will für seine Winterräder keine Sensoren kaufen und sagt: „Die Leuchte stört mich nicht, schalten Sie das System einfach ab.“ Wie reagierst du als Meister?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "System per Diagnosegerät abschalten, weil der Kunde zustimmt.",
+       "warum": "Das RDKS ist für die Genehmigung neuer Fahrzeuge vorgeschrieben; das Abschalten auf Kundenwunsch ändert nichts an dieser Ausrüstungspflicht."
+      },
+      {
+       "id": "b",
+       "text": "Abraten: RDKS ist vorgeschrieben, ohne Sensoren fehlt die Druckwarnung."
+      },
+      {
+       "id": "c",
+       "text": "Zustimmen, weil RDKS nur für Fahrzeuge ab 2024 vorgeschrieben ist.",
+       "warum": "Für M1 gilt die Pflicht nach VO (EG) Nr. 661/2009 schon seit 1. November 2014 für neue Fahrzeuge."
+      },
+      {
+       "id": "d",
+       "text": "Zustimmen, weil im Winter ohnehin öfter Druck kontrolliert wird.",
+       "warum": "Die Annahme ersetzt keine Warnung bei plötzlichem Druckverlust während der Fahrt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Für neue Pkw (M1) war ein RDKS nach VO (EG) Nr. 661/2009 ab 1. November 2014 Voraussetzung für die Zulassung; die VO (EU) 2019/2144 setzt das fort. Ohne Sensoren zeigt das System nur eine Störung und warnt nicht vor Druckverlust. Der Meister erklärt das, bietet Sensoren oder Kompletträder an und hält die Beratung schriftlich fest."
+    },
+    {
+     "id": "ak-rd-9",
+     "titel": "Plattfuß ohne Warnung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde beschwert sich: Sein Auto mit indirektem RDKS habe nicht gewarnt, obwohl ein Reifen deutlich zu wenig Druck hatte. Er hatte zwei Wochen vorher selbst nach dem Aufpumpen an der Tankstelle den Reset gedrückt; dabei war ein Reifen schon schleichend undicht. Was erklärst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das System ist defekt, weil es grundsätzlich jeden Druckverlust melden muss.",
+       "warum": "Ein indirektes System vergleicht mit gelernten Referenzwerten; mit falschen Referenzwerten kann es nicht richtig warnen."
+      },
+      {
+       "id": "b",
+       "text": "Der Reset hat den zu niedrigen Druck als Sollzustand gelernt."
+      },
+      {
+       "id": "c",
+       "text": "Indirekte Systeme warnen nur, wenn alle vier Reifen zugleich Druck verlieren.",
+       "warum": "Gerade ein einzelner Reifen mit weniger Druck dreht schneller als die anderen und ist dadurch erkennbar."
+      },
+      {
+       "id": "d",
+       "text": "Die Warnung kommt bei indirekten Systemen erst nach dem nächsten Service.",
+       "warum": "Die Warnung muss während der Fahrt kommen; die UN-Regelung Nr. 141 begrenzt die Zeit bis zur Warnung."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Das indirekte System lernt beim Reset die aktuellen Abrollwerte als Referenz. War dabei ein Reifen schon zu weich, gilt dieser Zustand als normal; laut HAW-Arbeit (nach Fachliteratur) birgt falsche Bedienung des Resets genau dieses Risiko. Deshalb verlangt Art. 5 Abs. 2 VO (EU) 2019/2144, eine Neueinstellung bei geringem Druck durch die Auslegung zu vermeiden. Dem Kunden erklären: Reset nur nach korrekt eingestelltem Druck an allen Rädern."
+    }
+   ]
+  }
+ ]
+}

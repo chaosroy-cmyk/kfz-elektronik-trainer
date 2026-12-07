@@ -92,6 +92,21 @@ Nächstes?“ mit konkreten Beobachtungen), ≥ 1 reihenfolge, ≥ 1 zahl, wenn 
 Typische Meisterprüfungsfragen (Fachgespräch Modul 2, schriftlich Modul 3) abdecken: Kunde informieren, Recht anwenden,
 Diagnose begründen, Arbeit planen.
 
+## Optionale Zusatzfelder je Thema (Paket P16)
+
+```json
+"offen": [ { "id": "<präfix>-o1", "stufe": 3, "frage": "Offene Prüfungsfrage …",
+             "erwartung": ["Erwartungspunkt 1", "Erwartungspunkt 2", "Erwartungspunkt 3"] } ],
+"begriffe": [ { "wort": "Tiefbettfelge", "kurz": "Erklärung in einem Satz" } ],
+"formeln":  [ { "name": "…", "formel": "F = m · a", "einheiten": "F in N, m in kg, a in m/s²",
+                "beispiel": "Rechenbeispiel: …" } ]
+```
+- `offen`: id im Muster `<präfix>-oN` (Präfix der Fall-IDs des Themas), `stufe` 2 oder 3, 3 bis 7 Erwartungspunkte. Jeder
+  Punkt ist eine prüfbare Aussage; Zahlen darin stehen in `werte` oder sind als Rechenbeispiel gekennzeichnet.
+- `begriffe`: Wort nur einmal je Thema; erscheinen im Glossar und in der Suche.
+- `formeln`: `beispiel` beginnt mit „Rechenbeispiel“; erscheinen in der Formelsammlung.
+- In allen drei Feldern kein Apostroph '. Die Formprüfung (`tools/inhalt-pruefen.mjs`) prüft das.
+
 ## Lange Prüfungsfälle (optional: `langfaelle`)
 Eine Datei darf neben `themen` ein Feld `langfaelle` haben (derzeit `inhalte/langfaelle.json`). Ein langer Fall ist ein
 Kundenauftrag über mehrere Schritte wie in Modul 3:

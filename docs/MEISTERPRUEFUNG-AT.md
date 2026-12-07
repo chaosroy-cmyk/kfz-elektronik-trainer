@@ -80,6 +80,38 @@ Abschnitt Paket 10). Mit Paket M8 gibt es den Fachgespräch-Trainer für Modul 2
 von Modul 3 und Zeichenaufgaben. Grenzen: Ein mündliches Gespräch und eine Zeichnung kann die App nicht bewerten (nur
 Selbsteinschätzung), und die Fälle sind kürzer als echte Prüfungsaufgaben.
 
+## Anlage 2: Lernergebnisse auf LAP-Niveau (Modul 1 A und 2 A) und Abdeckung
+
+Anlage 2 ist die Grundlage der Lernergebnisse nach §§ 5 und 10 und gilt, wenn Teil A nicht angerechnet wird (§ 3 Abs. 5:
+Anrechnung, „sofern die Inhalte der Anlage 2 erfüllt sind“). Die drei Lernergebnisse nach § 5 Abs. 2 und § 10 Abs. 2
+(Planen; Ausbau, Montage, Instandsetzung; Prüfung und Wartung mit Mess-, Prüf- und Diagnoseverfahren) sind in der App
+Themen zugeordnet (`LE_2A`); „Meine Prüfung“ zeigt dafür die Ampel. Legende wie oben.
+
+| Kenntnisse und Fertigkeiten laut Anlage 2 (gekürzt) | App | Stand |
+|---|---|---|
+| Arbeitsvorbereitung, Arbeitsablauf, Qualitätskontrolle; Grundsätze des betrieblichen Qualitätsmanagements | Fahrzeugannahme und Übergabe, Wartung und Inspektion, Meisterarbeit-Trainer (Zeitplan, Arbeitskarte) | 🟡 QM ohne eigenes Thema |
+| Werkstoffe (Metalle, Kunststoffe) und Hilfsstoffe | Werkstoffe im Fahrzeugbau, Korrosion, Fügeverfahren | ✅ |
+| Betriebsstoffe und Hilfsstoffe (Schmieröle, Gefrierschutz, Kältemittel, Bremsflüssigkeit) | Wartung und Inspektion, Motorschmierung und -kühlung, Bremshydraulik, Kältemittel | ✅ |
+| Fachzeichnen (Werkstattzeichnungen, elektrische Schaltskizzen, Entwurfsskizzen) | Schaltplan lesen, Planskizze und Schaltplan, Fertigungstechnik (Gewindeangaben) | 🟡 selbst zeichnen nur mit Selbstkontrolle |
+| Personenkraftwagen, Kraftradarten, Nutzfahrzeugarten und Anhänger mit Aufbau | alle Bereiche; Krafträder; Nutzfahrzeuge und Anhänger | ✅ |
+| Lärmmessungen | – | ⬜ |
+| angewandte Mathematik; Fachrechnen (Längen, Flächen, Volumen, Winkel, Arbeit, Leistung, Wärme, Kraft, Motorkenngrößen, Elektrik) | Technisches Fachrechnen, Rechentraining Elektrik, Rechenfälle in allen Bereichen, Formelsammlung | ✅ |
+| Motortechnik; Aufbau von Motoren und Einzelbaugruppen (Kolben, Lager, Kurbelwelle, Zylinderkopf, Motorsteuerung, Kraftstoff, Einspritzung, Abgas) | Motormechanik, Motorgrundlagen, Schmierung und Kühlung, Aufladung, Gemischbildung, Abgas, Sensoren, E-Gas | ✅ |
+| Kraftübertragung (Antriebe, Kupplung, Getriebe) | Kupplung, Getriebe, Wellen und Differenzial, Hybrid- und E-Antrieb | ✅ |
+| Fahrwerk und Karosserie (Rahmen, Federung, Radführung, Lenkung, Bremsen, Räder, Bereifung) | Bremsen, Lenkung, Geometrie, Federung, Reifen, Räder, Druckluftbremse, Karosserie | ✅ |
+| Kfz-Elektrik und -Elektronik (Starterbatterie, Generator, Zündung, Leuchtmittel, Diebstahlschutz, Cockpit, Zentralelektrik, Startanlage) | Labore Bordnetz, Generator, Start, Beleuchtung; Zündung; Wegfahrsperre und DWA | 🟡 Cockpit und Zentralelektrik ohne eigenes Thema |
+| Sicherheits-, Komfort- und Kommunikationselektronik; aktive und passive Sicherheit | ABS/ESP, Airbag und ADAS, Komfort, Infotainment, Bussysteme | ✅ |
+| Diagnose | Prüfmethoden und Diagnosestrategie, OBD, Messfälle in allen Themen, „Wo misst du als Nächstes?“ | ✅ |
+| Grundlagen der Mechanik (Statik, Dynamik, Festigkeitslehre, Hydraulik, Wärmelehre) | Fachrechnen (Kraft, Moment, Druck, Wärme), Werkstoffe (Festigkeit), Bremshydraulik | 🟡 Statik und Dynamik nur als Rechenfälle |
+| Werkzeuge, Maschinen, Vorrichtungen; Fertigungstechnik | Fertigungstechnik und Schraubverbindungen, mechanisches Messen, Arbeitsmittel sicher einsetzen | ✅ |
+| Hydraulik und Pneumatik | Bremshydraulik, Druckluftbremse | ✅ |
+| berufsspezifische Elektrik und Elektronik; Grundkenntnisse der Mess-, Steuer- und Regeltechnik | Grundlagen-Labore, Regelkreis bei Lambda- und Klimaregelung | 🟡 MSR ohne eigenes Thema |
+| betriebliche Risiken; Sicherheits-, Umwelt-, Gesundheits- und Hygienevorschriften | Bereich 8 (fünf Themen), HV-Sicherheit | ✅ |
+| Betriebs- und Hilfsmittel anwenden, warten und pflegen; service- und kundenorientiert arbeiten | Wartung und Inspektion, Fahrzeugannahme, Fachgespräch-Trainer | ✅ |
+
+Grenze: Die praktische Prüfarbeit (Modul 1 A) übt die App nicht am Fahrzeug; der Trainer übt Planung, Zeiteinteilung und
+Selbstkontrolle nach den Kriterien des § 5 Abs. 3.
+
 ## Vorschlag: Ausbau zur Meister-Lern-App
 
 Die Regeln bleiben: Jeder Fachwert mit Quelle und Status, Rechtsnormen aus dem RIS mit Fassungsdatum, keine erfundenen
@@ -100,6 +132,8 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 | M9 ✅ | Meisterarbeit-Trainer: Lernergebnisse nach §§ 7, 8, Wahl 4 bis 7, Zeitplan, Arbeitskarte, Selbstkontrolle nach den Bewertungskriterien | Modul 1 B |
 | M10 ✅ | Lange Prüfungsfälle: fünf Kundenaufträge über Annahme, Messung, Diagnose, Kostenvoranschlag und Rechtsfrage | Modul 3 |
 | P13 ✅ | Hochvolt vertiefen: HV-Batterie und BMS, Schütze und Vorladung, E-Maschine und Wechselrichter, DC/DC, Laden AC/DC, Hybridarten; Labore Vorladung und Ladesignal | Bereich 5 |
+| P16–P18 ✅ | Offene Aufgaben mit Selbstbewertung, strenge Probeprüfung, Meine Prüfung, Lernplan, Formelsammlung, Glossar, Suche; Modul 1 A im Trainer; zwölf Themen zum LAP-Stoff (Anlage 2) | Module 1 A, 2 A, 3 |
+| offen ⬜ | Lärmmessung, Mess-, Steuer- und Regeltechnik, Cockpit und Zentralelektrik, Qualitätsmanagement, technisches Zeichnen, Klimatechnik, Karosserie-Instandsetzung und Lack, Mitarbeiterführung | Anlage 1 und 2 |
 
 Modul 4 (Ausbilderprüfung) und Modul 5 (Unternehmerprüfung) haben eigene Prüfungsordnungen und sind nicht
 fahrzeugspezifisch. Sie kommen erst nach den fachlichen Modulen in Frage.

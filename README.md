@@ -297,156 +297,100 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   BGBl. I Nr. 79/2026, Next Generation eCall nach VO (EU) 2024/1180, Euro 7).
 - **HV-Hinweis:** Wissensthemen, die HV-Systeme behandeln, tragen `"hv": true` und zeigen oben auf Themen- und Fallseite den
   Sicherheitshinweis; ein Test erzwingt das.
-- **Umfang:** 50 Themen, 511 Fälle, 909 Fachwerte mit Quelle; dazu 5 lange Prüfungsfälle mit 29 Schritten (Paket M10).
+- **Umfang (Stand 07.12.2026):** 62 Themen, 739 Fälle, 1837 Fachwerte mit Quelle, 48 offene Prüfungsaufgaben, 120 Fachbegriffe,
+  74 Formeln; dazu 5 lange Prüfungsfälle mit 29 Schritten (Paket M10).
 
-| Bereich | Thema | Fälle | davon Rechnen | davon Reihenfolge |
-|---|---|---|---|---|
-| 1 Service und Inspektion | Fahrzeugannahme, Arbeitsauftrag, Kostenvoranschlag und Übergabe | 10 | 1 | 1 |
-| 1 Service und Inspektion | Gewährleistung, Garantie, Produkthaftung und Kulanz | 10 | 1 | 1 |
-| 1 Service und Inspektion | Prüfmethoden und Diagnosestrategie | 9 | 0 | 1 |
-| 1 Service und Inspektion | Ersatzteilarten, Kfz-GVO und Kundenaufklärung | 9 | 1 | 1 |
-| 1 Service und Inspektion | Kfz-Versicherung und Schadensabwicklung | 9 | 1 | 1 |
-| 1 Service und Inspektion | Fach- und Schadenskalkulation | 11 | 6 | 1 |
-| 2 Karosserie und Fahrzeugrahmen | Korrosion und Korrosionsschutz an der Karosserie | 10 | 1 | 1 |
-| 2 Karosserie und Fahrzeugrahmen | Fügeverfahren an der Karosserie (HV-Hinweis oben) | 9 | 1 | 1 |
-| 2 Karosserie und Fahrzeugrahmen | Karosserievermessung, Richtbank und Unfalldiagnose | 9 | 1 | 1 |
-| 2 Karosserie und Fahrzeugrahmen | Fahrzeugverglasung: Sicherheitsglas, Einkleben, Sensoren | 10 | 1 | 1 |
-| 2 Karosserie und Fahrzeugrahmen | Umbauten und Änderungen: Anzeige, Genehmigung, Eintragung | 10 | 1 | 1 |
-| 2 Karosserie und Fahrzeugrahmen | Planskizze und Schaltplan für Umbau und Typisierung | 9 | 1 | 1 |
-| 3 Motortechnik und Kraftstoffsysteme | Motorgrundlagen und mechanische Motordiagnose | 9 | 3 | 2 |
-| 3 Motortechnik und Kraftstoffsysteme | Gemischbildung und Kraftstoffsysteme | 9 | 1 | 2 |
-| 3 Motortechnik und Kraftstoffsysteme | Abgasnachbehandlung und Abgasuntersuchung | 9 | 2 | 1 |
-| 3 Motortechnik und Kraftstoffsysteme | Manipulation an emissionsrelevanten Bauteilen: Recht und Folgen | 9 | 1 | 1 |
-| 3 Motortechnik und Kraftstoffsysteme | Gasantriebe (CNG, LPG) und Brennstoffzellenfahrzeuge (HV-Hinweis oben) | 9 | 2 | 1 |
-| 3 Motortechnik und Kraftstoffsysteme | E-Gas und Glühanlage | 13 | 2 | 1 |
-| 3 Motortechnik und Kraftstoffsysteme | Luftmassenmesser, Saugrohrdruck- und Klopfsensor | 15 | 3 | 1 |
-| 4 Antriebsstrang und Kraftübertragung | Kupplung, Zweimassenschwungrad und Doppelkupplung | 11 | 1 | 1 |
-| 4 Antriebsstrang und Kraftübertragung | Schalt- und Automatikgetriebe, Übersetzung und Getriebediagnose | 10 | 3 | 1 |
-| 4 Antriebsstrang und Kraftübertragung | Gelenkwellen, Antriebswellen, Ausgleichsgetriebe und Allrad | 9 | 1 | 1 |
-| 4 Antriebsstrang und Kraftübertragung | Reifen und Felgen: Bezeichnung, Recht und Kennzeichnung | 9 | 1 | 1 |
-| 4 Antriebsstrang und Kraftübertragung | Reifendruckkontrollsysteme (RDKS) | 9 | 1 | 1 |
-| 5 KFZ-Elektrik | Zündanlage, Zündkerze und Zündoszillogramm | 10 | 3 | 2 |
-| 5 KFZ-Elektrik | Hochvolt-Batterie und Batteriemanagement (HV-Hinweis oben) | 11 | 2 | 1 |
-| 5 KFZ-Elektrik | HV-Schütze, Vorladung und Zwischenkreis (HV-Hinweis oben) | 11 | 3 | 1 |
-| 5 KFZ-Elektrik | E-Maschine, Wechselrichter und Rekuperation (HV-Hinweis oben) | 11 | 3 | 2 |
-| 5 KFZ-Elektrik | DC/DC-Wandler, 12-V-Bordnetz und HV-Nebenverbraucher (HV-Hinweis oben) | 11 | 3 | 1 |
-| 5 KFZ-Elektrik | Laden mit Wechsel- und Gleichstrom (AC/DC) (HV-Hinweis oben) | 12 | 3 | 1 |
-| 5 KFZ-Elektrik | Hybridantriebe: Bauarten und Betriebszustände (HV-Hinweis oben) | 11 | 2 | 1 |
-| 5 KFZ-Elektrik | Xenon, LED und Licht nachrüsten | 13 | 2 | 2 |
-| 6 Fahrwerk | Hydraulische Bremsanlage und Bremsflüssigkeit | 10 | 2 | 1 |
-| 6 Fahrwerk | Bremsprüfung, ABS/ESP und Ersatzteile | 11 | 2 | 1 |
-| 6 Fahrwerk | Lenksysteme: mechanisch, hydraulisch, elektrisch, elektronisch | 9 | 1 | 1 |
-| 6 Fahrwerk | Lenkgeometrie und Fahrwerksvermessung | 10 | 2 | 1 |
-| 6 Fahrwerk | Wiederkehrende Begutachtung nach § 57a KFG („Pickerl“) | 10 | 2 | 1 |
-| 6 Fahrwerk | Federung und Dämpfung: Prüfung, Fehler, Tieferlegung | 9 | 1 | 1 |
-| 7 KFZ-Elektronik | OBD-Diagnose: Stecker, Protokolle, Fehlercodes und Zugangsrecht | 9 | 1 | 1 |
-| 7 KFZ-Elektronik | Steuergeräte: Versorgung, Pinbelegung, Codierung und Programmierung | 10 | 1 | 1 |
-| 7 KFZ-Elektronik | ABS und ESP: Raddrehzahlsensoren, Regelung und Diagnose | 10 | 1 | 1 |
-| 7 KFZ-Elektronik | Airbag, Gurtstraffer und Fahrerassistenzsysteme (ADAS) (HV-Hinweis oben) | 11 | 1 | 2 |
-| 7 KFZ-Elektronik | Komfortsysteme, Wegfahrsperre und eCall | 11 | 1 | 1 |
-| 7 KFZ-Elektronik | Elektrische Parkbremse und Sitzheizung | 14 | 2 | 1 |
-| 7 KFZ-Elektronik | Infotainment, Antennen, Lautsprecher und Innenraumüberwachung | 16 | 3 | 1 |
-| 8 Sicherheit, Gesundheit, Umwelt | Arbeitnehmerschutz im Betrieb: Pflichten, Evaluierung, Unterweisung | 9 | 1 | 1 |
-| 8 Sicherheit, Gesundheit, Umwelt | Arbeitsmittel und Arbeitsstoffe sicher einsetzen (HV-Hinweis oben) | 9 | 1 | 1 |
-| 8 Sicherheit, Gesundheit, Umwelt | Kältemittel, Klimaservice und Fahrzeuge mit Gas- oder HV-Antrieb (HV-Hinweis oben) | 9 | 1 | 1 |
-| 8 Sicherheit, Gesundheit, Umwelt | Brandschutz, Fluchtwege und Erste Hilfe (HV-Hinweis oben) | 9 | 2 | 1 |
-| 8 Sicherheit, Gesundheit, Umwelt | Abfall und Gewässerschutz in der Kfz-Werkstatt (HV-Hinweis oben) | 9 | 1 | 1 |
+| Bereich | Thema | Fälle | davon Rechnen | davon Reihenfolge | offene Aufgaben |
+|---|---|---|---|---|---|
+| 1 Service und Inspektion | Technisches Fachrechnen: Motor, Kraft, Druck, Wärme und Kosten | 26 | 16 | 1 | 4 |
+| 1 Service und Inspektion | Mechanisches Messen und Prüfen: Messschieber, Messschraube, Messuhr, Toleranzen und Passungen | 20 | 6 | 1 | 4 |
+| 1 Service und Inspektion | Wartung und Inspektion: Serviceumfang, Betriebsstoffe prüfen, Verschleiß beurteilen | 17 | 4 | 1 | 4 |
+| 1 Service und Inspektion | Fahrzeugannahme, Arbeitsauftrag, Kostenvoranschlag und Übergabe | 10 | 1 | 1 | 0 |
+| 1 Service und Inspektion | Gewährleistung, Garantie, Produkthaftung und Kulanz | 10 | 1 | 1 | 0 |
+| 1 Service und Inspektion | Prüfmethoden und Diagnosestrategie | 9 | 0 | 1 | 0 |
+| 1 Service und Inspektion | Ersatzteilarten, Kfz-GVO und Kundenaufklärung | 9 | 1 | 1 | 0 |
+| 1 Service und Inspektion | Kfz-Versicherung und Schadensabwicklung | 9 | 1 | 1 | 0 |
+| 1 Service und Inspektion | Fach- und Schadenskalkulation | 11 | 6 | 1 | 0 |
+| 2 Karosserie und Fahrzeugrahmen | Fertigungstechnik, Gewinde und Schraubverbindungen | 20 | 5 | 2 | 4 |
+| 2 Karosserie und Fahrzeugrahmen | Korrosion und Korrosionsschutz an der Karosserie | 10 | 1 | 1 | 0 |
+| 2 Karosserie und Fahrzeugrahmen | Fügeverfahren an der Karosserie (HV-Hinweis oben) | 9 | 1 | 1 | 0 |
+| 2 Karosserie und Fahrzeugrahmen | Karosserievermessung, Richtbank und Unfalldiagnose | 9 | 1 | 1 | 0 |
+| 2 Karosserie und Fahrzeugrahmen | Fahrzeugverglasung: Sicherheitsglas, Einkleben, Sensoren | 10 | 1 | 1 | 0 |
+| 2 Karosserie und Fahrzeugrahmen | Umbauten und Änderungen: Anzeige, Genehmigung, Eintragung | 10 | 1 | 1 | 0 |
+| 2 Karosserie und Fahrzeugrahmen | Planskizze und Schaltplan für Umbau und Typisierung | 9 | 1 | 1 | 0 |
+| 2 Karosserie und Fahrzeugrahmen | Nutzfahrzeuge und Anhänger: Klassen, Gewichte, Kupplungen, Aufbauten | 18 | 5 | 1 | 4 |
+| 2 Karosserie und Fahrzeugrahmen | Werkstoffe im Fahrzeugbau: Stahl, Aluminium, Guss und Kunststoff | 17 | 4 | 1 | 4 |
+| 3 Motortechnik und Kraftstoffsysteme | Aufladung: Abgasturbolader, Ladedruckregelung und Ladeluftkühlung | 18 | 5 | 1 | 4 |
+| 3 Motortechnik und Kraftstoffsysteme | Motorschmierung und Motorkühlung | 19 | 4 | 2 | 4 |
+| 3 Motortechnik und Kraftstoffsysteme | Motorgrundlagen und mechanische Motordiagnose | 9 | 3 | 2 | 0 |
+| 3 Motortechnik und Kraftstoffsysteme | Gemischbildung und Kraftstoffsysteme | 9 | 1 | 2 | 0 |
+| 3 Motortechnik und Kraftstoffsysteme | Abgasnachbehandlung und Abgasuntersuchung | 9 | 2 | 1 | 0 |
+| 3 Motortechnik und Kraftstoffsysteme | Manipulation an emissionsrelevanten Bauteilen: Recht und Folgen | 9 | 1 | 1 | 0 |
+| 3 Motortechnik und Kraftstoffsysteme | Gasantriebe (CNG, LPG) und Brennstoffzellenfahrzeuge (HV-Hinweis oben) | 9 | 2 | 1 | 0 |
+| 3 Motortechnik und Kraftstoffsysteme | E-Gas und Glühanlage | 13 | 2 | 1 | 0 |
+| 3 Motortechnik und Kraftstoffsysteme | Luftmassenmesser, Saugrohrdruck- und Klopfsensor | 15 | 3 | 1 | 0 |
+| 3 Motortechnik und Kraftstoffsysteme | Motormechanik: Kurbeltrieb, Zylinderkopf, Ventil- und Steuertrieb | 18 | 4 | 1 | 4 |
+| 4 Antriebsstrang und Kraftübertragung | Kupplung, Zweimassenschwungrad und Doppelkupplung | 11 | 1 | 1 | 0 |
+| 4 Antriebsstrang und Kraftübertragung | Schalt- und Automatikgetriebe, Übersetzung und Getriebediagnose | 10 | 3 | 1 | 0 |
+| 4 Antriebsstrang und Kraftübertragung | Gelenkwellen, Antriebswellen, Ausgleichsgetriebe und Allrad | 9 | 1 | 1 | 0 |
+| 4 Antriebsstrang und Kraftübertragung | Reifen und Felgen: Bezeichnung, Recht und Kennzeichnung | 9 | 1 | 1 | 0 |
+| 4 Antriebsstrang und Kraftübertragung | Reifendruckkontrollsysteme (RDKS) | 9 | 1 | 1 | 0 |
+| 4 Antriebsstrang und Kraftübertragung | Krafträder: Kettenantrieb, Speichenräder, Reifen und Bremsen | 19 | 4 | 1 | 4 |
+| 4 Antriebsstrang und Kraftübertragung | Räder in der Werkstatt: Felgen, Montage, Auswuchten, Reparatur | 18 | 3 | 1 | 4 |
+| 5 KFZ-Elektrik | Zündanlage, Zündkerze und Zündoszillogramm | 10 | 3 | 2 | 0 |
+| 5 KFZ-Elektrik | Hochvolt-Batterie und Batteriemanagement (HV-Hinweis oben) | 11 | 2 | 1 | 0 |
+| 5 KFZ-Elektrik | HV-Schütze, Vorladung und Zwischenkreis (HV-Hinweis oben) | 11 | 3 | 1 | 0 |
+| 5 KFZ-Elektrik | E-Maschine, Wechselrichter und Rekuperation (HV-Hinweis oben) | 11 | 3 | 2 | 0 |
+| 5 KFZ-Elektrik | DC/DC-Wandler, 12-V-Bordnetz und HV-Nebenverbraucher (HV-Hinweis oben) | 11 | 3 | 1 | 0 |
+| 5 KFZ-Elektrik | Laden mit Wechsel- und Gleichstrom (AC/DC) (HV-Hinweis oben) | 12 | 3 | 1 | 0 |
+| 5 KFZ-Elektrik | Hybridantriebe: Bauarten und Betriebszustände (HV-Hinweis oben) | 11 | 2 | 1 | 0 |
+| 5 KFZ-Elektrik | Xenon, LED und Licht nachrüsten | 13 | 2 | 2 | 0 |
+| 6 Fahrwerk | Druckluftbremsanlage und Dauerbremsen bei Nutzfahrzeugen | 18 | 6 | 1 | 4 |
+| 6 Fahrwerk | Hydraulische Bremsanlage und Bremsflüssigkeit | 10 | 2 | 1 | 0 |
+| 6 Fahrwerk | Bremsprüfung, ABS/ESP und Ersatzteile | 11 | 2 | 1 | 0 |
+| 6 Fahrwerk | Lenksysteme: mechanisch, hydraulisch, elektrisch, elektronisch | 9 | 1 | 1 | 0 |
+| 6 Fahrwerk | Lenkgeometrie und Fahrwerksvermessung | 10 | 2 | 1 | 0 |
+| 6 Fahrwerk | Wiederkehrende Begutachtung nach § 57a KFG („Pickerl“) | 10 | 2 | 1 | 0 |
+| 6 Fahrwerk | Federung und Dämpfung: Prüfung, Fehler, Tieferlegung | 9 | 1 | 1 | 0 |
+| 7 KFZ-Elektronik | OBD-Diagnose: Stecker, Protokolle, Fehlercodes und Zugangsrecht | 9 | 1 | 1 | 0 |
+| 7 KFZ-Elektronik | Steuergeräte: Versorgung, Pinbelegung, Codierung und Programmierung | 10 | 1 | 1 | 0 |
+| 7 KFZ-Elektronik | ABS und ESP: Raddrehzahlsensoren, Regelung und Diagnose | 10 | 1 | 1 | 0 |
+| 7 KFZ-Elektronik | Airbag, Gurtstraffer und Fahrerassistenzsysteme (ADAS) (HV-Hinweis oben) | 11 | 1 | 2 | 0 |
+| 7 KFZ-Elektronik | Komfortsysteme, Wegfahrsperre und eCall | 11 | 1 | 1 | 0 |
+| 7 KFZ-Elektronik | Elektrische Parkbremse und Sitzheizung | 14 | 2 | 1 | 0 |
+| 7 KFZ-Elektronik | Infotainment, Antennen, Lautsprecher und Innenraumüberwachung | 16 | 3 | 1 | 0 |
+| 8 Sicherheit, Gesundheit, Umwelt | Arbeitnehmerschutz im Betrieb: Pflichten, Evaluierung, Unterweisung | 9 | 1 | 1 | 0 |
+| 8 Sicherheit, Gesundheit, Umwelt | Arbeitsmittel und Arbeitsstoffe sicher einsetzen (HV-Hinweis oben) | 9 | 1 | 1 | 0 |
+| 8 Sicherheit, Gesundheit, Umwelt | Kältemittel, Klimaservice und Fahrzeuge mit Gas- oder HV-Antrieb (HV-Hinweis oben) | 9 | 1 | 1 | 0 |
+| 8 Sicherheit, Gesundheit, Umwelt | Brandschutz, Fluchtwege und Erste Hilfe (HV-Hinweis oben) | 9 | 2 | 1 | 0 |
+| 8 Sicherheit, Gesundheit, Umwelt | Abfall und Gewässerschutz in der Kfz-Werkstatt (HV-Hinweis oben) | 9 | 1 | 1 | 0 |
 
-## Paket M8: Fachgespräch-Trainer, Probeprüfungen Modul 3, Zeichenaufgabe, Messstrategie
+## Pakete P16 bis P18: strenge Prüfung, LAP-Stoff, Lernplan
 
-- **Lernergebnisse als Daten** (`LE_2A`, `LE_2B`, `PROBE` im Kern): wörtlich aus der Prüfungsordnung (§ 10 Abs. 2, § 11 Abs. 3,
-  §§ 13–16), automatisch gegen den PDF-Text geprüft. Zeiten und Anzahlen (20–30, 45–60, 120/140, 60/90, 45/60 Minuten;
-  10–18 Lernergebnisse; 3 von 6 Wahl-Lernergebnissen) stehen in `FACTS.meister.gegenstaende`. Die Zuordnung der
-  Lernergebnisse zu App-Themen ist eine Lernhilfe der App.
-- **Fachgespräch-Trainer** (`#/fachgespraech`): Teil A mit allen 5 Lernergebnissen, Teil B mit 10 bis 18 zufällig gezogenen.
-  Je Lernergebnis ein Gesprächsanlass aus einem geprüften Fall, Leitfragen je Bewertungskriterium (ohne eigene
-  Fachaussagen), in Teil B eine Zusatzfrage zu Konflikt- und Stresssituationen, Gesprächsuhr mit Mindestdauer und Ende,
-  Selbsteinschätzung je Kriterium. Die App vergibt keine Note (§ 19: Schulnoten durch die Kommission).
-- **Probeprüfungen Modul 3** (`#/probe`): Fachtechnologie, Planung und Technisches Zeichnen, Fachkalkulation,
-  Schadenskalkulation. Fälle je Lernergebnis ohne Doppel (`probeZiehen`), Fachkalkulation nur Rechenfälle, Uhr mit
-  geplanter Zeit und spätestem Ende nach der Prüfungsordnung, Auswertung in Prozent je Lernergebnis, kein Notenschlüssel.
-- **Zeichenaufgabe** (`#/zeichnen/<id>`, auch als Teil der Probeprüfung Planung und Zeichnen): auf Papier zeichnen, danach
-  Selbstkontrolle mit Prüfpunkten je Kriterium nach § 14 Abs. 2. Die Prüfpunkte stammen aus dem Thema „Planskizze und
-  Schaltplan“ und aus § 11 KDV 1967.
-- **„Wo misst du als Nächstes?“** (`typ: "naechste"`, Fälle `gsk-w1` bis `gsk-w3`): Messpunkte selbst wählen, jeder Wert
-  kommt aus dem Schaltungsmodell. Richtig ist nur der richtige Befund mit den beweisenden Messungen und höchstens so vielen
-  Messungen, wie die Halbierungsmethode im ungünstigsten Fall braucht. Ein geratener Befund zählt nicht.
-- **Export im Artefakt-Viewer:** Dort speichert die Fähigkeit `downloads` die Fortschrittsdatei (der Betrachter bestätigt);
-  im Browser bleibt der normale Download.
-- **Offene TODO-PRÜFEN erledigt:** OVE R 19 (Stufen-Kurzbeschreibungen aus dem Vorwort der Ausgabe 2021, Stufen der Ausgabe
-  2024 laut Inhaltsverzeichnis, Zusätze der AUVA M 410), CAN-Pegel (NXP TJA1042, Microchip MCP2561/2), Anhänger-Pin 12
-  (Erich Jaeger: reserviert, ISO 11446:2012). Korrigiert: Sichtprüfung der CNG-Zylinder nach dem geltenden Wortlaut der
-  UN R110 (die frühere „zugelassene oder anerkannte Stelle“ steht dort nicht mehr).
-
-## Paket P13: Hochvolt vertiefen, Lücken aus P10 bis P12
-
-- **Sechs Hochvolt-Themen** in `inhalte/hochvolt.json` (Bereich 5, alle mit `"hv": true` und Sicherheitshinweis oben):
-  HV-Batterie und Batteriemanagement, HV-Schütze und Vorladung, E-Maschine/Wechselrichter/Rekuperation, DC/DC-Wandler und
-  HV-Nebenverbraucher, Laden AC/DC, Hybridantriebe. 67 Fälle, 190 Fachwerte mit wörtlichem Zitat (u. a. UN R100, AFIR in der
-  konsolidierten Fassung vom 08.01.2026, VO (EU) 2017/1151, UNECE M.R.2, Leitfaden Zentral-Arbeitsinspektorat/AUVA, BG Verkehr, TI, Infineon, Beckhoff, TU Darmstadt).
-  Schaltreihenfolge, Schwellen, Zellgrenzen und Wartezeiten eines Fahrzeugs stehen nur als „nach Herstellervorgabe“.
-- **Labor Vorladung** (`vorladung`, im Thema HV-Schütze): RC-Ladung über den Vorladewiderstand, mit und ohne Vorladung, Leckpfad
-  als Fehler (`K.vorladung`, `K.vorladeZeit`; Ersatzspannungsquelle U·Rp/(R+Rp), τ = (R ∥ Rp)·C). Alle Bauteilwerte und die
-  Schwelle 95 % sind Rechenbeispiele; Zweck der Vorladung nach TI SLVAFB0.
-- **Labor Ladesignal** (`ladesignal`, im Thema Laden): Control Pilot mit Zuständen A bis E, Tastgrad → höchstzulässiger Strom,
-  Kabelkodierung am Proximity Pilot, Fehler „Diode fehlt“ und „CP gegen PE“ (`K.cpPegel`, `K.cpStrom`, `K.ppStrom`,
-  `K.acLeistung`). Werte aus TI TIDUFE6A und Beckhoff EL6761 (Status sekundär, IEC 61851-1 selbst nicht eingesehen);
-  Diodenspannung 0,7 V und Ladeleistung sind Rechenbeispiele. Die Tastgradtabelle springt bei 85 % von 51 A auf über 52,5 A;
-  die Bereichsangabe „51 A to 80 A“ der Quellen ist dort ungenau.
-- **Inhaltsthemen mit Labor:** Ein Thema in `inhalte/*.json` kann `"animation": "<name>"` tragen; dann zeigt es den Reiter
-  Animation mit `LABORE[name]`.
-- **Lücken aus P10 bis P12 geschlossen:** Thema „E-Gas und Glühanlage“ (Bereich 3, EGAS-Überwachungskonzept, BERU, Hella,
-  Pierburg) und „Elektrische Parkbremse und Sitzheizung“ (Bereich 7, UN R13-H, TRW/ZF, Hella). Kupplung mit Rechenfall
-  übertragbares Moment (TU Darmstadt). Noch offen laut [docs/LEHRPLAN.md](docs/LEHRPLAN.md): eigene Themen zu Luftmassen-,
-  Saugrohrdruck- und Klopfsensor, Infotainment/Antennen/Lautsprecher, Innenraumüberwachung (inzwischen erledigt, siehe unten).
-
-## Restlücken P10 und P12
-
-- **Luftmassenmesser, Saugrohrdruck- und Klopfsensor** (Bereich 3): Verfahren der Lasterfassung (α-n, p-n, Luftmassenmessung),
-  Heißfilm-Luftmassenmesser mit analogem, Frequenz- oder digitalem Ausgang, ratiometrischer Drucksensor (Kennlinie am Beispiel
-  NXP MPX4250A), Klopfsensor und Klopfregelung, Diagnose nach Hella und Pierburg. 15 Fälle, 3 Rechenfälle.
-- **Infotainment, Antennen, Lautsprecher und Innenraumüberwachung** (Bereich 7): Headunit und Verstärker, MOST-Ring mit
-  Ringbruchdiagnose, Antennenverstärker mit Versorgung über das Koaxialkabel, Diversity, Fakra-Codierung, Impedanz und
-  Leistung, Masseschleife, Diebstahlwarnanlage nach UN R116/R163 (Signaldauer, Abschalten der Innenraumüberwachung,
-  höchstens 10 Alarme je Scharfschaltung). 16 Fälle, 3 Rechenfälle.
-- Damit sind P10 bis P13 laut [docs/LEHRPLAN.md](docs/LEHRPLAN.md) abgeschlossen.
-
-## Paket M9: Meisterarbeit-Trainer (Modul 1 Teil B)
-
-- **Lernergebnisse als Daten** (`MEISTERARBEIT` im Kern): § 7 Abs. 1 (Verarbeitungs- und Verbindungstechniken, 2
-  Lernergebnisse) und § 8 Abs. 1 und 2 (KFZ-Technik, 10 Pflicht- und 10 Wahl-Lernergebnisse) wörtlich aus der
-  Prüfungsordnung, gegen den PDF-Text geprüft. § 8 Abs. 2 Z 7 weicht im Wortlaut von § 11 Abs. 3 Z 17 ab („prüfen sowie
-  einfache Reparaturen“); die App übernimmt den Wortlaut von § 8, ein Test sichert das ab. Zeiten (8 h, Ende nach 9 h;
-  16 h, Ende nach 17 h) und die Wahl von 4 bis 7 Lernergebnissen stehen in `FACTS.meister.gegenstaende`.
-- **Meisterarbeit-Trainer** (`#/meisterarbeit`): Die App zieht wie die Kommission die Wahl-Lernergebnisse (Anzahl
-  wählbar oder zufällig 4 bis 7). Zeitplan je Auftrag mit Prüfung gegen die Aufgabenzeit und das späteste Ende
-  (`zeitplanPruefen`), Arbeitskarte je Auftrag (Kundenauftrag, Befund, Gutachten/Kostenvoranschlag, Leistungen,
-  Endkontrolle, Übergabe), Leitfragen und Selbstkontrolle nach den sechs Bewertungskriterien von § 7 Abs. 2 bzw. § 8 Abs. 3.
-  Der Stand gehört zum Fortschritt (Export, Import und „Fortschritt löschen“ schließen ihn ein) und wird beim Laden
-  geprüft: nur Lernergebnisse aus dem Kern, bekannte Felder, Minuten höchstens bis zum Prüfungsende. Eine ausgefüllte
-  Meisterarbeit wird erst nach Rückfrage ersetzt; schreibt ein zweites Fenster, übernimmt dieses Fenster dessen Stand. Nach dem Beenden gibt es eine Auswertung ohne Note und eine Druckansicht der
-  Arbeitskarten. Aufträge mit HV-Bezug zeigen den Sicherheitshinweis oben.
-- **Grenze:** Die Meisterarbeit ist eine praktische Prüfung am Fahrzeug. Der Trainer übt Planung, Zeiteinteilung und
-  Dokumentation, nicht die Arbeit selbst; Herstellervorgaben und Sollwerte kommen aus den Unterlagen des Fahrzeugs.
-
-## Paket M10: Lange Prüfungsfälle Modul 3
-
-- **Fünf Kundenaufträge mit 4 bis 7 Schritten** (`#/langfall`, Daten in `inhalte/langfaelle.json`): Batterie nach
-  Standzeit leer (Ruhestrom, Kostenvoranschlag, Konsumentenschutz), Pkw zieht beim Bremsen (Prüfstand, Abbremsung,
-  § 57a-Mangel, Zurückbehaltungsrecht), Unfallschaden (Direktanspruch, Reparaturkosten, Totalschaden, Zeitwert,
-  Wrackerlös nach OGH-Rechtssätzen), Partikelfilter verstopft (Ursachen, Befund, Kostenvoranschlag, Manipulation,
-  Warnpflicht) und Laden zu Hause zu langsam (Tastgrad, Ladeleistung, Fehlerbilder am Control Pilot, mit HV-Hinweis).
-- **Jeder Schritt ist ein normaler Fall** (Auswahl oder Zahl mit Fehlbildern) und nennt in `belege` die Fachwerte
-  (`gruppe.key`), auf denen er beruht. Die App zeigt nach jedem Schritt Lösung, Begründung und diese Fachwerte mit Quelle.
-  Messwerte und Preise sind als Rechenbeispiel gekennzeichnet. Die Langfälle nutzen nur bereits geprüfte Fachwerte und
-  Thementexte, es gibt keine neuen Fachaussagen.
-- **Tests:** Jeder Beleg löst in FACTS auf, Schritt-IDs kollidieren nicht mit Themenfällen, alle Rechenwerte werden
-  unabhängig aus FACTS bzw. den Modellen nachgerechnet (z. B. Tastgrad über `cpStrom`, Ladeleistung über `acLeistung`).
-  Das Ergebnis je Fall steht im Fortschritt und in der Exportdatei, aber nur für vollständig bearbeitete Fälle. Der
-  Bearbeitungsstand liegt im Speicher der Seite und zusätzlich in sessionStorage; er wird beim Laden geprüft (kein Sprung
-  über unbeantwortete Schritte).
-- **Grenze:** Echte Prüfungsaufgaben in Modul 3 sind offen gestellt. Die App gibt Antworten zur Auswahl vor und empfiehlt,
-  vorher die eigene Lösung mit Rechenweg aufzuschreiben.
+- **Offene Prüfungsaufgaben** (`offen` je Thema): Frage wie in der schriftlichen oder mündlichen Prüfung, eigene Antwort
+  frei schreiben, danach die Erwartungspunkte aufdecken und selbst abhaken. Maßstab der App (keine Note, die
+  Prüfungsordnung nennt keinen Punkteschlüssel): alle Punkte = vollständig, mindestens zwei Drittel = überwiegend, sonst
+  lückenhaft. Seite `#/offen`.
+- **Strenge Probeprüfung** (Modul 3, Schalter „streng“, vorbelegt): Fälle der Stufen 2 und 3 zuerst, dazu offene Aufgaben in
+  derselben Prüfungszeit (Fachtechnologie 2, Planung und Technisches Zeichnen 1, Schadenskalkulation 1, Fachkalkulation
+  keine, weil dort gerechnet wird). Leere Antworten zählen als falsch. **Strenger Maßstab erreicht** heißt: keine Frage offen,
+  in jedem Lernergebnis mindestens zwei Drittel richtig und jede offene Aufgabe mindestens „überwiegend“. Das ist ein
+  App-Maßstab, keine Note und keine Vorhersage des Prüfungsergebnisses.
+- **Meine Prüfung** (`#/meinepruefung`): Ampel je Modul, Gegenstand und Lernergebnis (grün ab 80 %, gelb ab 50 % aller Fälle
+  zuletzt richtig; nie bearbeitete Fälle zählen als nicht gelöst), „Jetzt üben“ mit den drei schwächsten Themen, Stand der
+  offenen Aufgaben. Ebenfalls App-Maßstab, keine Note.
+- **Lernplan:** Prüfungstermin eintragen; die App verteilt die noch nicht gelösten Fälle auf die Tage bis eine Woche vor dem
+  Termin (die letzte Woche ist für Lernkartei und strenge Probeprüfungen) und zeigt auf der Startseite die Karte „Heute“.
+- **Nachschlagen:** Formelsammlung (`#/formeln`, jede Formel mit Einheiten und gekennzeichnetem Rechenbeispiel), Glossar mit
+  Filter (`#/glossar`), Suche über Themen, Thementexte, Fälle, Formeln und Begriffe (`#/suche`, alle Wörter müssen vorkommen).
+- **Handy und Lernweise:** Schalter „Erst selbst formulieren“ (Antworten bleiben verdeckt, bis mindestens 20 Zeichen eigene
+  Antwort geschrieben sind), Knopf „Nächster Fall“, Rückmeldung rollt ins Bild, Navigation mit 44 px hohen Schaltflächen.
+- **Modul 1 A und 2 A (LAP-Niveau):** Die drei Lernergebnisse nach § 5 Abs. 2 bzw. § 10 Abs. 2 MPO sind den App-Themen
+  zugeordnet; der Meisterarbeit-Trainer zieht auch eine Prüfarbeit Modul 1 A mit den Kriterien nach § 5 Abs. 3 und der Zeit
+  nach § 5 Abs. 4 (3,5 h, Ende nach 4 h). Neue Themen zum Stoff der Anlage 2: Wartung und Inspektion, mechanisches Messen,
+  Motorschmierung und -kühlung, Aufladung, Motormechanik, Fertigungstechnik und Schraubverbindungen, Werkstoffe,
+  technisches Fachrechnen, Nutzfahrzeuge und Anhänger, Druckluftbremse, Krafträder, Räder in der Werkstatt. Abgleich Punkt
+  für Punkt: [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md), Abschnitt Anlage 2.
 
 ## Nachbesserung nach dem Rat (Dezember 2026)
 
@@ -491,6 +435,8 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - [x] **Restlücken P10/P12** Luftmassenmesser, Saugrohrdruck- und Klopfsensor; Infotainment, Antennen, Lautsprecher, Innenraumüberwachung
 - [x] **Paket M9** Meisterarbeit-Trainer (Modul 1 Teil B): Lernergebnisse nach §§ 7, 8, Zeitplan, Arbeitskarte, Selbstkontrolle
 - [x] **Paket M10** Lange Prüfungsfälle Modul 3: fünf mehrstufige Kundenaufträge mit belegten Fachwerten
+- [x] **Pakete P16–P18** offene Prüfungsaufgaben mit Selbstbewertung, strenge Probeprüfung, Meine Prüfung, Lernplan,
+      Formelsammlung, Glossar, Suche, Modul 1 A im Trainer, zwölf Themen zum LAP-Stoff (Anlage 2)
 - [ ] **Weiterer Ausbau**, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
 
 ## Offene Punkte und Grenzen
@@ -507,5 +453,9 @@ Seit Paket M8 steht in FACTS kein TODO-PRÜFEN mehr (ein Test erzwingt das). Bek
 - OVE R 19:2024: Den Detailwortlaut der Stufen enthält nur der kostenpflichtige Volltext; die App zeigt die
   Kurzbeschreibungen mit Quelle.
 - Anhängersteckdose Pin 12: Belegung in Normausgaben vor 2012 nicht frei zugänglich belegt.
+- Skizzen selbst zeichnen: Die App prüft eine Zeichnung nicht; Zeichenaufgaben haben nur Selbstkontrolle.
+- Noch ohne eigenes Thema (Anlage 2 und Anlage 1): Lärmmessung, Grundlagen der Mess-, Steuer- und Regeltechnik als
+  eigenes Thema, Cockpit und Zentralelektrik, Qualitätsmanagement, technisches Zeichnen (Werkstattzeichnung),
+  Klimatechnik, Karosserie-Instandsetzung und Lack, Mitarbeiterführung.
 
 Deploy: siehe [DEPLOY.md](DEPLOY.md).

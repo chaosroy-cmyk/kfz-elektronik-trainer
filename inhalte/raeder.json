@@ -1,0 +1,1557 @@
+{
+ "bereich": "antrieb",
+ "quellen": {
+  "ak-ra-kdv4": "KDV 1967 § 4 (Reifen, Spikes, Nachschneiden, Reparatur), RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385&Paragraf=4&FassungVom=2026-12-07",
+  "ak-ra-pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV), BGBl. II Nr. 78/1998, RIS, Fassung vom 07.12.2026, § 10 und Anlage 6 Position 5.2 (Räder und Reifen): https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794&FassungVom=2026-12-07",
+  "ak-ra-afvo": "Altfahrzeugeverordnung, BGBl. II Nr. 407/2002, § 4 (Vermeidung von Blei u. a.), RIS, Fassung vom 07.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002302&FassungVom=2026-12-07",
+  "ak-ra-elv": "Richtlinie 2000/53/EG über Altfahrzeuge, konsolidierte Fassung vom 30.03.2023, Anhang II, EUR-Lex: https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02000L0053-20230330",
+  "ak-ra-contiRep": "Continental Reifen Austria, Reifenwissen: Reifenreparatur (Webseite, abgerufen 07.12.2026): https://www.continental-tires.com/at/de/tire-knowledge/tire-repair/",
+  "ak-ra-contiMont": "Continental Reifen Austria, Sicherheitshinweise zur Reifenmontage (Webseite, abgerufen 07.12.2026): https://www.continental-tires.com/at/de/products/car/technical-services/tire-mounting-safety-instruction/",
+  "ak-ra-contiWucht": "Continental Reifen Austria, Reifenwissen: Auswuchtung der Reifen (Webseite, abgerufen 07.12.2026): https://www.continental-tires.com/at/de/tire-knowledge/balancing-tires/",
+  "ak-ra-contiNach": "Continental Reifen Austria, Reifenwissen: Radmuttern nachziehen (Webseite, abgerufen 07.12.2026): https://www.continental-tires.com/at/de/tire-knowledge/retorquing-wheels/",
+  "ak-ra-contiRatg": "Continental, Reifen-Ratgeber 2025 Pkw · 4x4 · Van, Kapitel Pkw-Felgen und Betriebshinweise (Reifen-Montage, Rad-Montage am Fahrzeug): https://www.continental-reifen.de/content/dam/conti-tires-cms/continental/market-content/de/b2b/h%C3%A4ndlerbereich/Conti_Ratgeber_2025_screen_DE.pdf.coredownload.pdf",
+  "ak-ra-wdk": "wdk (Wirtschaftsverband der deutschen Kautschukindustrie), Montage-/Demontageanleitung UHP- und Runflat-Reifen, 22.10.2007 (unter Beteiligung von Reifen- und Fahrzeugherstellern, BRV und Prüforganisationen): https://download.tyre24.com/MontageAnleitung.pdf",
+  "ak-ra-rema": "REMA TIP TOP, Reparaturanleitung MINICOMBI PREMIUM – Instandsetzung von Laufflächen-Stichverletzungen mit Kombireparaturkörper, 2024: https://rema-tiptop.de/wp-content/uploads/2026/02/5811710_RA_Minicombi_DE.pdf",
+  "ak-ra-dvr": "Deutscher Verkehrssicherheitsrat (DVR), Autofahrerinformationen zur fachgerechten Reparatur von Reifen, Vorstandsbeschluss vom 09.10.2023: https://www.dvr.de/fileadmin/downloads/Beschluesse/2023-10-00_Beschluss_Reparatur_von_Reifen.pdf",
+  "ak-ra-etrto": "E.T.R.T.O. (European Tyre and Rim Technical Organisation), Empfehlungen, Ausgabe 8. September 2025 (deutsche Übersetzung): https://www.etrto.org/media/cmdpkgpi/etrto-empfehlungen-ausgabe-8-september-2025.pdf",
+  "ak-ra-fluke": "Fluke, Dynamische Unwucht: Was sie ist, wodurch sie verursacht wird und wie sie behoben wird (Fachartikel, abgerufen 07.12.2026): https://www.fluke.com/de-de/mehr-erfahren/blog/trasse/dynamisches-ungleiches-was-es-ist-wie-man-repariert-i",
+  "ak-ra-pirelli": "Pirelli Deutschland, Reifen auswuchten (Fahrtipps, abgerufen 07.12.2026): https://www.pirelli.com/tyres/de-de/pkw/fahrtipps/instandhaltung/reifen-auswuchten",
+  "ak-ra-haweka": "HAWEKA, Produktinfo QuickPlate V – variable Typenspannplatte für Radauswuchtmaschinen, V1-1: https://cdn.esa.ch/_storage/asset/15748703/storage/master/507058_QuickPlateV_Produkt-Info_DE_V1-1.pdf",
+  "ak-ra-hofmann": "Hofmann (Snap-on), Product Line – Rad-Auswuchtmaschinen, Reifen-Montiermaschinen (geodyna 8250p, 9000p): https://hofmann-equipment.com/uploads/media-pdf-files/9402022_HOF_Product%20Line_D.pdf",
+  "ak-ra-ep564": "Europäische Patentanmeldung EP 2 075 564 A2 (Montage von Reifen auf Felgen mit Unwuchtoptimierung), veröffentlicht 01.07.2009: https://worldwide.espacenet.com/patent/search?q=pn%3DEP2075564A2",
+  "ak-ra-ep517": "Europäische Patentschrift EP 2 326 517 B1 (Felge aus Stahlwerkstoff), Stand der Technik Abs. [0002]–[0004], veröffentlicht 20.02.2013: https://worldwide.espacenet.com/patent/search?q=pn%3DEP2326517B1",
+  "ak-ra-openstax": "OpenStax, College Physics 2e, Abschnitt 6.3 Centripetal Force (Hochschullehrbuch, Rice University): https://openstax.org/books/college-physics-2e/pages/6-3-centripetal-force",
+  "ak-ra-audi": "AUDI AG, Audi Technology Portal: Räder (Fertigungsverfahren, Stand 2011): https://audi-technology-portal.de/de/download?file=348",
+  "ak-ra-kit": "KIT, Prof. F. Henning, Vorlesung Fahrzeugleichtbau – Werkstoffe für den Leichtbau (Magnesium, Titan), WS 2018/19: https://www.fast.kit.edu/download/DownloadsLeichtbautechnologie/3_Werkstoffe_WS18_19_Mg_Ti.pdf",
+  "ak-ra-alcar": "ALCAR (Radhersteller, Marken AEZ, DOTZ, DEZENT), Das DEZENT Felgen- und Reifen-ABC (Webseite, abgerufen 07.12.2026): https://www.alcar.de/news/dezent/dezent-rader-abc",
+  "ak-ra-adac": "ADAC Technik Zentrum, Felgen reparieren: Was ist bei Alufelgen-Reparatur erlaubt? (zur deutschen „Richtlinie zur Aufbereitung von Leichtmetallrädern für Pkw“; Sekundärquelle): https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/felgen-reparieren/",
+  "ak-ra-autec": "AUTEC GmbH & Co. KG (Radhersteller), Montageanleitung Leichtmetallräder: https://autec-wheels.de/fileadmin/data/images/downloads/Montageanleitung.pdf",
+  "ak-ra-ooe": "Amt der Oö. Landesregierung, Rad/Reifenkombination (Reifen/Felgen) – Kriterien für die Eintragung anderer Räder: https://www.land-oberoesterreich.gv.at/18394.htm"
+ },
+ "werte": [
+  {
+   "key": "ak-ra-repKDV",
+   "t": "Reifenreparatur: wer, wie, Nachweis",
+   "v": null,
+   "u": null,
+   "text": "nur nach Richtlinien des Erzeugers, nur durch berechtigten Gewerbetreibenden, schriftliche Bestätigung je Reifen",
+   "s": "belegt",
+   "q": "ak-ra-kdv4",
+   "zitat": "Reifen dürfen nur nach den Richtlinien des Erzeugers und nur von einem hiezu berechtigten Gewerbetreibenden repariert werden. Der Gewerbetreibende hat für jeden von ihm reparierten Reifen eine schriftliche Bestätigung darüber auszustellen.",
+   "n": "§ 4 Abs. 6 KDV 1967"
+  },
+  {
+   "key": "ak-ra-nachschneiden",
+   "t": "Pkw-Reifen nachschneiden",
+   "v": null,
+   "u": null,
+   "text": "Pkw- und Kraftradreifen dürfen nicht nachgeschnitten sein",
+   "s": "belegt",
+   "q": "ak-ra-kdv4",
+   "zitat": "bei Reifen, die nach ihrer Bauart für Krafträder oder für Personenkraftwagen bestimmt sind, nicht nachträglich vertieft (nachgeschnitten) worden sein",
+   "n": "§ 4 Abs. 6 KDV 1967"
+  },
+  {
+   "key": "ak-ra-spikesAlle",
+   "t": "Spikesreifen: an welchen Rädern",
+   "v": null,
+   "u": null,
+   "text": "an allen Rädern, die Kräfte auf die Fahrbahn übertragen",
+   "s": "belegt",
+   "q": "ak-ra-kdv4",
+   "zitat": "Fahrzeuge dürfen nur dann mit Spikesreifen versehen sein, wenn alle Räder, die Kräfte auf die Fahrbahn übertragen, Spikesreifen aufweisen.",
+   "n": "§ 4 Abs. 5 Z 2 lit. b KDV 1967; PBStV Anlage 6 Pos. 5.2.3: „Spikesreifen nicht auf allen Rädern SM“"
+  },
+  {
+   "key": "ak-ra-spikesSommer",
+   "t": "Spikesreifen: Verwendungsverbot",
+   "v": null,
+   "u": null,
+   "text": "nicht im Juni, Juli, August und September",
+   "s": "belegt",
+   "q": "ak-ra-kdv4",
+   "zitat": "Spikesreifen dürfen in den Sommermonaten (Juni, Juli, August und September) nicht verwendet werden.",
+   "n": "§ 4 Abs. 5 Z 2 lit. c KDV 1967"
+  },
+  {
+   "key": "ak-ra-spikes3500",
+   "t": "Spikesreifen: zulässige Fahrzeuge",
+   "v": 3500,
+   "u": "kg",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-kdv4",
+   "zitat": "Spikesreifen dürfen nur bei Kraftwagen mit einem höchsten zulässigen Gesamtgewicht von nicht mehr als 3500 kg",
+   "n": "§ 4 Abs. 5 Z 2 lit. a KDV 1967 (höchstes zulässiges Gesamtgewicht, höchstens)"
+  },
+  {
+   "key": "ak-ra-spikesEinsetzen",
+   "t": "Spikes einsetzen",
+   "v": null,
+   "u": null,
+   "text": "nur nach Richtlinien des Reifenerzeugers durch berechtigten Gewerbetreibenden; schriftliche Bestätigung je Reifen",
+   "s": "belegt",
+   "q": "ak-ra-kdv4",
+   "zitat": "Das Einsetzen der Spikes (Abs. 5) darf nur nach den Richtlinien des Reifenerzeugers unter Einhaltung der Bestimmungen des Abs. 5 Z 1 von einem hiezu berechtigten Gewerbetreibenden durchgeführt werden.",
+   "n": "§ 4 Abs. 5a KDV 1967; weiter: „Der Gewerbetreibende hat für jeden von ihm mit Spikes versehenen Reifen eine schriftliche Bestätigung darüber auszustellen“"
+  },
+  {
+   "key": "ak-ra-pbstvProfil",
+   "t": "Profiltiefe: Grenze für Gefahr im Verzug",
+   "v": 80,
+   "u": "%",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-pbstv",
+   "zitat": "Profiltiefe der Reifen nicht ausreichend oder vorschriftsmäßig SM, GV, VM GV ab < 80% des gesetzlich geforderten Wertes",
+   "n": "PBStV Anlage 6 Pos. 5.2.3: GV, wenn weniger als 80 % des gesetzlich geforderten Werts"
+  },
+  {
+   "key": "ak-ra-profil16",
+   "t": "Mindestprofiltiefe Kraftfahrzeuge über 25 km/h",
+   "v": 1.6,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-kdv4",
+   "zitat": "am gesamten Umfang mindestens 1,6 mm",
+   "n": "§ 4 Abs. 4 Z 1 KDV 1967; Einzelheiten und Winterreifen siehe Thema „Reifen und Felgen“"
+  },
+  {
+   "key": "ak-ra-pbstvGV",
+   "t": "Begriff Gefahr im Verzug (GV)",
+   "v": null,
+   "u": null,
+   "text": "direkte und unmittelbare Gefährdung der Verkehrssicherheit",
+   "s": "belegt",
+   "q": "ak-ra-pbstv",
+   "zitat": "Mängel mit Gefahr im Verzug (GV): Fahrzeuge mit Mängeln, die zu einer direkten und unmittelbaren Gefährdung der Verkehrssicherheit führen",
+   "n": "PBStV § 10 Abs. 3 Z 4 (Mängelgruppen)"
+  },
+  {
+   "key": "ak-ra-pbstvMutter",
+   "t": "Radmuttern bei der Begutachtung",
+   "v": null,
+   "u": null,
+   "text": "fehlend, locker oder offensichtlich falsch: SM bis GV",
+   "s": "belegt",
+   "q": "ak-ra-pbstv",
+   "zitat": "Radmuttern oder Radbolzen fehlen oder sind locker SM, GV offensichtlich falsche Radmuttern / Radschrauben SM, GV",
+   "n": "PBStV Anlage 6 Pos. 5.2.1"
+  },
+  {
+   "key": "ak-ra-pbstvHorn",
+   "t": "Felgenhorn deformiert",
+   "v": null,
+   "u": null,
+   "text": "SM bis GV",
+   "s": "belegt",
+   "q": "ak-ra-pbstv",
+   "zitat": "erhebliche Deformation des Felgenhornes, starker Schlag SM, GV",
+   "n": "PBStV Anlage 6 Pos. 5.2.2"
+  },
+  {
+   "key": "ak-ra-pbstvRiss",
+   "t": "Riss oder Bruch am Rad",
+   "v": null,
+   "u": null,
+   "text": "GV",
+   "s": "belegt",
+   "q": "ak-ra-pbstv",
+   "zitat": "Riss, Bruch oder offensichtlich defekte Schweißung GV",
+   "n": "PBStV Anlage 6 Pos. 5.2.2"
+  },
+  {
+   "key": "ak-ra-pbstvDistanz",
+   "t": "Distanzscheiben",
+   "v": null,
+   "u": null,
+   "text": "SM bis GV, außer genehmigt",
+   "s": "belegt",
+   "q": "ak-ra-pbstv",
+   "zitat": "Spurverbreiterung mittels Distanzbolzen oder Distanzscheibe SM, GV Ausnahme: genehmigt",
+   "n": "PBStV Anlage 6 Pos. 5.2.2"
+  },
+  {
+   "key": "ak-ra-bleiAFVO",
+   "t": "Blei in Fahrzeugbauteilen",
+   "v": null,
+   "u": null,
+   "text": "kein Blei, ausgenommen Fälle nach Anhang II der RL 2000/53/EG",
+   "s": "belegt",
+   "q": "ak-ra-afvo",
+   "zitat": "Werkstoffe und Bauteile von Fahrzeugen, die nach dem 1. Juli 2003 in Verkehr gesetzt werden, dürfen kein Blei, Quecksilber, Kadmium oder sechswertiges Chrom enthalten.",
+   "n": "§ 4 Abs. 1 und 1a Altfahrzeugeverordnung"
+  },
+  {
+   "key": "ak-ra-bleiErsatz",
+   "t": "Ersatzteil-Ausnahme gilt nicht für Auswuchtgewichte",
+   "v": null,
+   "u": null,
+   "text": "Ersatzteile für vor dem 1. Juli 2003 in Verkehr gebrachte Fahrzeuge sind ausgenommen – Auswuchtgewichte nicht",
+   "s": "belegt",
+   "q": "ak-ra-elv",
+   "zitat": "Nach dem 1. Juli 2003 in Verkehr gebrachte Ersatzteile (ausgenommen Auswuchtgewichte, Kohlebürsten für Elektromotoren und Bremsbeläge), die für vor dem 1. Juli 2003 in Verkehr gebrachte Fahrzeuge verwendet werden, sind von den Bestimmungen des Artikels 4 Absatz 2 Buchstabe a der Richtlinie 2000/53/EG ausgenommen.",
+   "n": "Anhang II, Einleitung; ein eigener Eintrag für Blei in Auswuchtgewichten ist in der konsolidierten Fassung nicht enthalten"
+  },
+  {
+   "key": "ak-ra-repBereich",
+   "t": "Reparaturbereich Pkw-Reifen",
+   "v": 6,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-contiRep",
+   "zitat": "Ein PKW-Reifen darf nur repariert werden, wenn das Loch kleiner als 6mm ist, sich im mittleren Dreiviertel der Lauffläche befindet und die innere Struktur des Reifens nicht beschädigt wurde.",
+   "n": "Loch kleiner als 6 mm, mittleres Dreiviertel der Lauffläche; Herstellerangabe Continental"
+  },
+  {
+   "key": "ak-ra-repSeite",
+   "t": "Seitenwand und Schulter",
+   "v": null,
+   "u": null,
+   "text": "nicht reparierbar, Reifen ersetzen",
+   "s": "belegt",
+   "q": "ak-ra-contiRep",
+   "zitat": "Jegliche Beschädigung der Seitenwand, der Schulter oder der inneren Karkassenfäden macht den Reifen irreparabel und er muss ersetzt werden.",
+   "n": "REMA beschreibt die Schulter als kritischen Reparaturbereich: „Er beschreibt einen kritischen Reparaturbereich, da dort erhöhte Temperaturen und unregelmäßige Bewegungen herrschen.“"
+  },
+  {
+   "key": "ak-ra-repDicht",
+   "t": "Nach Dichtmittel keine Reparatur",
+   "v": null,
+   "u": null,
+   "text": "nach Dichtmitteleinsatz keine Reparatur",
+   "s": "belegt",
+   "q": "ak-ra-contiRep",
+   "zitat": "Nach einbringen von Dichtmitteln darf kein Reifen mehr repariert werden.",
+   "n": "ebenso DVR: „Nach einer solchen temporären, behelfsmäßigen Maßnahme darf keine Instandsetzung erfolgen.“"
+  },
+  {
+   "key": "ak-ra-repStopfen",
+   "t": "Stopfen von außen",
+   "v": null,
+   "u": null,
+   "text": "nur Notlösung",
+   "s": "belegt",
+   "q": "ak-ra-contiRep",
+   "zitat": "Ein Reifenstopfen gilt nicht als vollständige Reparatur."
+  },
+  {
+   "key": "ak-ra-repDichtETRTO",
+   "t": "Dichtmittel ist keine dauerhafte Reparatur",
+   "v": null,
+   "u": null,
+   "text": "keine dauerhafte Reparatur; dauerhafte Reparatur verlangt Demontage und Untersuchung auf Sekundärschäden",
+   "s": "belegt",
+   "q": "ak-ra-etrto",
+   "zitat": "Der Einsatz von Dichtmitteln entspricht nicht diesen Anforderungen und die Industrie betrachtet ihn also nicht als dauerhafte Reparatur."
+  },
+  {
+   "key": "ak-ra-repDemont",
+   "t": "Demontage zur Beurteilung",
+   "v": null,
+   "u": null,
+   "text": "Reifen grundsätzlich demontieren",
+   "s": "belegt",
+   "q": "ak-ra-rema",
+   "zitat": "Zur Beurteilung der Reparaturwürdigkeit sowie zur Reparatur selbst ist der Reifen grundsätzlich von der Felge zu demontieren.",
+   "n": "Continental zu schleichendem Luftverlust: „Zur Beurteilung muss der Reifen vom Fachbetrieb demontiert und von innen begutachtet werden.“"
+  },
+  {
+   "key": "ak-ra-repWinkel",
+   "t": "Schadenswinkel",
+   "v": null,
+   "u": null,
+   "text": "90° ± 15° zur Oberfläche",
+   "s": "herstellerabhaengig",
+   "q": "ak-ra-rema",
+   "zitat": "Eine Reparatur ist bei 90° ±15° möglich.",
+   "n": "Herstellerangabe REMA TIP TOP für MINICOMBI"
+  },
+  {
+   "key": "ak-ra-repAbstand",
+   "t": "Abstand zwischen zwei Reparaturen",
+   "v": 15,
+   "u": "cm",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "ak-ra-rema",
+   "zitat": "Der axiale Abstand zwischen zwei Reparaturen muss mindestens 15 cm",
+   "n": "Herstellerangabe REMA TIP TOP für MINICOMBI"
+  },
+  {
+   "key": "ak-ra-repRunflat",
+   "t": "Runflat-Reifen: Restdruck",
+   "v": 1.0,
+   "u": "bar",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "ak-ra-rema",
+   "zitat": "Wurde die maximale Fahrstrecke überschritten, oder hatte der Reifen im Betrieb einen geringeren Restdruck als 1,0 bar, dann ist keine Reparatur möglich.",
+   "n": "Herstellerangabe REMA TIP TOP; weiter: „Bei Systemen mit verstärkten Seitenwänden können Risse und Faltenbildung in der Schulterzone, oder Seitenwand am Innerliner sichtbar werden.“"
+  },
+  {
+   "key": "ak-ra-repKombi",
+   "t": "Kombi-Reparaturkörper",
+   "v": null,
+   "u": null,
+   "text": "Pflaster und Kanalfüllung in einem Teil; nur Laufflächen-Stichverletzungen",
+   "s": "belegt",
+   "q": "ak-ra-rema",
+   "zitat": "Einteiliger Reparaturkörper, welcher gleichzeitig die Funktion des Reparaturpflasters und der Schadenkanalfüllung sicherstellt. Nur für Stichverletzungen im Laufflächenbereich einsetzbar."
+  },
+  {
+   "key": "ak-ra-springdruck",
+   "t": "Springdruck schlauchloser Pkw-Reifen",
+   "v": 3.3,
+   "u": "bar",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-contiMont",
+   "zitat": "Um Brüche des Wulstkerns zu vermeiden, darf der dazu notwendige „Springdruck“ von 3,3 bar nicht überschritten werden.",
+   "n": "weiter: „Gelingt der Vorgang bei diesem Druck nicht, muss der Druck reduziert und die Ursache gesucht und beseitigt werden.“ wdk: Reifen entlüften, neu einstreichen und befüllen"
+  },
+  {
+   "key": "ak-ra-setzdruck",
+   "t": "Setzdruck",
+   "v": 4.0,
+   "u": "bar",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-contiMont",
+   "zitat": "Dieser „Setzdruck“ darf 4,0 bar nicht überschreiten.",
+   "n": "Reifen-Ratgeber 2025: „darf jedoch 150 % des in den Tabellen angegebenen Höchstluftdrucks, maximal aber 4,0 bar nicht überschreiten“"
+  },
+  {
+   "key": "ak-ra-wulstsitz",
+   "t": "Wulstsitz nach dem Aufpumpen",
+   "v": null,
+   "u": null,
+   "text": "Wulstsitz kontrollieren",
+   "s": "belegt",
+   "q": "ak-ra-etrto",
+   "zitat": "Nach dem Aufpumpen sicherstellen, dass die Wulste richtig am Felgenhorn anliegen. Wenn das nicht befolgt wird, kann der Reifen im Betrieb defekt werden.",
+   "n": "wdk: Wulstsitz kontrollieren, Zentrierlinie parallel zum Felgenhorn"
+  },
+  {
+   "key": "ak-ra-paste",
+   "t": "Montagehilfsmittel",
+   "v": null,
+   "u": null,
+   "text": "nur von Reifenherstellern empfohlene Montagepaste",
+   "s": "belegt",
+   "q": "ak-ra-contiMont",
+   "zitat": "Verwenden Sie niemals Fette oder andere Pasten auf Silikon-, Mineralöl- oder Lösungsmittelbasis."
+  },
+  {
+   "key": "ak-ra-ventilNeu",
+   "t": "Ventil bei schlauchlosen Reifen",
+   "v": null,
+   "u": null,
+   "text": "bei jedem Reifenwechsel ersetzen",
+   "s": "belegt",
+   "q": "ak-ra-etrto",
+   "zitat": "Snap-in Ventile müssen bei jedem Reifenwechsel ersetzt werden.",
+   "n": "Continental: „Verwenden Sie beim Ersetzen schlauchloser Reifen aus Sicherheitsgründen immer neue Ventile.“"
+  },
+  {
+   "key": "ak-ra-snapin",
+   "t": "Höchster Fülldruck Snap-in-Ventil",
+   "v": 4.5,
+   "u": "bar",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-contiMont",
+   "zitat": "Der maximal zulässige Fülldruck bei Gummiventilen für schlauchlose Reifen (snap-in Ventile) liegt im Regelfall bei 450 kPa (4,5 bar)/65 psi.",
+   "n": "darüber Metallventile oder Snap-in-Hochdruckventile"
+  },
+  {
+   "key": "ak-ra-ventilStuetz",
+   "t": "Ventilabstützung",
+   "v": null,
+   "u": null,
+   "text": "bei vorgeschriebenen H-, V-, W- oder Y-Reifen Herstellervorgabe zur Ventilabstützung beachten",
+   "s": "belegt",
+   "q": "ak-ra-contiRatg",
+   "zitat": "Dies gilt, wenn für das Fahrzeug H-, V-, W- oder Y-Reifen vorgeschrieben sind.",
+   "n": "vorher: „Bei Verwendung von Gummiventilen für schlauchlose Reifen (Snap-in Ventilen) sind die Vorschriften der Fahrzeughersteller hinsichtlich einer Ventilabstützung unbedingt zu beachten.“"
+  },
+  {
+   "key": "ak-ra-falscheFelge",
+   "t": "Reifen auf falscher Felge",
+   "v": null,
+   "u": null,
+   "text": "verschrotten",
+   "s": "belegt",
+   "q": "ak-ra-contiMont",
+   "zitat": "Wenn ein Reifen auf der falschen Felge montiert wurde, muss der Reifen verschrottet werden, da er möglicherweise überdehnt wurde",
+   "n": "Beispiel der Quelle: 17-Zoll-Reifen nicht auf 17,5-Zoll-Felge"
+  },
+  {
+   "key": "ak-ra-kaefig",
+   "t": "Aufpumpen gesichert",
+   "v": null,
+   "u": null,
+   "text": "Felge auf der Maschine gesichert oder Sicherheitskäfig",
+   "s": "belegt",
+   "q": "ak-ra-contiMont",
+   "zitat": "befüllen Sie den Reifen in einem Sicherheitskäfig oder unter Verwendung einer anderen Rückhaltevorrichtungen."
+  },
+  {
+   "key": "ak-ra-ventileinsatz",
+   "t": "Vor der Demontage",
+   "v": null,
+   "u": null,
+   "text": "Ventileinsatz heraus, Luft vollständig ablassen",
+   "s": "belegt",
+   "q": "ak-ra-contiMont",
+   "zitat": "Schrauben Sie vor der Demontage eines Reifens den Ventileinsatz heraus und entnehmen Sie diesen, damit die Luft/das Füllgas vollständig entweicht."
+  },
+  {
+   "key": "ak-ra-humpPflicht",
+   "t": "Hump für schlauchlose Radialreifen",
+   "v": null,
+   "u": null,
+   "text": "Felge mit Hump oder Ledge",
+   "s": "belegt",
+   "q": "ak-ra-contiMont",
+   "zitat": "Schlauchlose Radial-Gürtelreifen dürfen nur auf Felgen montiert werden, die für Tubeless-Reifen ausgelegt sind. Die Felgen müssen über Humps oder Ledges verfügen."
+  },
+  {
+   "key": "ak-ra-hump",
+   "t": "Zweck des Humps",
+   "v": null,
+   "u": null,
+   "text": "fixiert die Wulste bei Minderdruck",
+   "s": "belegt",
+   "q": "ak-ra-contiRatg",
+   "zitat": "Felgen-Hump = umlaufende Erhöhung der Felgenschulter zur besseren Fixierung der Wulste von Schlauchlosreifen bei Minderdruck.",
+   "n": "Reifen-Ratgeber: „Der Springdruck ist erforderlich, damit der Reifenwulst über den äußeren und inneren Hump springt.“"
+  },
+  {
+   "key": "ak-ra-tiefbett",
+   "t": "Tiefbettfelge",
+   "v": 5,
+   "u": "°",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-contiRatg",
+   "zitat": "Tiefbettfelgen = einteilig, Bett wegen Reifenmontage vertieft, 5 °-Schulter, „x“ in der Größenbezeichnung der Felge.",
+   "n": "Neigung der Felgenschulter"
+  },
+  {
+   "key": "ak-ra-tiefbettSeite",
+   "t": "Montageseite",
+   "v": null,
+   "u": null,
+   "text": "von der Seite, die dem Tiefbett am nächsten ist",
+   "s": "belegt",
+   "q": "ak-ra-etrto",
+   "zitat": "Falls die Tiefbettmulde nicht auf dem Felgenprofil zentriert ist, muss die Montage und Demontage von der Seite erfolgen, die der Tiefbettmulde am nächsten ist."
+  },
+  {
+   "key": "ak-ra-rundlauf",
+   "t": "Rund- und Planlauf der Felge",
+   "v": 1.2,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-contiRatg",
+   "zitat": "Die in der Norm angegebenen maximalen Toleranzen von 1,20 mm, bezogen auf die Mitte der Reifensitzfläche bzw. die Mitte der Hornhöhe, sollten insbesondere für einen optimalen Rundlauf deutlich unterschritten werden.",
+   "n": "Höhen- und Seitenschlag, Rad ohne Reifen"
+  },
+  {
+   "key": "ak-ra-dynPkw",
+   "t": "Pkw-Räder auswuchten",
+   "v": null,
+   "u": null,
+   "text": "dynamisch",
+   "s": "belegt",
+   "q": "ak-ra-contiRatg",
+   "zitat": "Pkw-Räder sind dynamisch auszuwuchten."
+  },
+  {
+   "key": "ak-ra-laufrichtung",
+   "t": "Laufrichtungsgebundene Reifen",
+   "v": null,
+   "u": null,
+   "text": "in Pfeilrichtung bei Vorwärtsfahrt",
+   "s": "belegt",
+   "q": "ak-ra-contiRatg",
+   "zitat": "Laufrichtungsgebundene Reifen sollen am Fahrzeug so montiert werden, dass sie in Pfeilrichtung abrollen, wenn das Fahrzeug vorwärts fährt.",
+   "n": "Asymmetrische Reifen: „Asymmetrische Reifen müssen mit der Seitenwand „outside“ (Außenseite) nach außen am Fahrzeug montiert werden“"
+  },
+  {
+   "key": "ak-ra-hinterachse",
+   "t": "Neue Reifen auf welche Achse",
+   "v": null,
+   "u": null,
+   "text": "Hinterachse, sofern der Fahrzeughersteller nichts anderes vorgibt",
+   "s": "belegt",
+   "q": "ak-ra-etrto",
+   "zitat": "Wenn nur eine Achse neu bestückt wird, dann wird empfohlen, die neuen Reifen auf die Hinterachse zu montieren.",
+   "n": "ETRTO weiter: Fahrzeughersteller-Empfehlungen sind immer zu befolgen"
+  },
+  {
+   "key": "ak-ra-temp15",
+   "t": "Mindesttemperatur bei der Montage (UHP, Runflat)",
+   "v": 15,
+   "u": "°C",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-wdk",
+   "zitat": "Rad/Reifen-Einheit Reifenwaschanlage Siehe Anlage 1 Rades mindestens + 15 ° C",
+   "n": "Tabellenspalte „Unbedingt zu beachten“: Rad/Reifen-Einheit mindestens +15 °C; gilt für UHP-Reifen (Höhen-Breiten-Verhältnis höchstens 45 %, Geschwindigkeitssymbol ab V) und Runflat-Reifen"
+  },
+  {
+   "key": "ak-ra-sensorAbst",
+   "t": "RDKS-Sensor beim Montieren",
+   "v": 15,
+   "u": "cm",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-wdk",
+   "zitat": "Darauf achten, dass der Abstand zwischen Sensor Sensor und Traktionspunkt/Mitnahme- punkt 15 cm nicht unterschreitet",
+   "n": "Zeilenumbruch und Bildbeschriftung im Original; Sinn: Abstand Sensor zu Mitnahmepunkt mindestens 15 cm"
+  },
+  {
+   "key": "ak-ra-sensorDicht",
+   "t": "Sensor mit Dichtmittel benetzt",
+   "v": null,
+   "u": null,
+   "text": "Sensor austauschen, nicht abwischen",
+   "s": "belegt",
+   "q": "ak-ra-wdk",
+   "zitat": "wenn Sensor mit Pannen- dichtmittel benetzt - austauschen, nicht abwischen!"
+  },
+  {
+   "key": "ak-ra-sensorHerst",
+   "t": "RDKS-Sensor beim Reifenwechsel",
+   "v": null,
+   "u": null,
+   "text": "nach Herstellerempfehlung warten oder erneuern",
+   "s": "belegt",
+   "q": "ak-ra-contiMont",
+   "zitat": "Aus dieser geht hervor, ob der Sensor bei einem Reifenwechsel gewartet oder erneuert werden muss."
+  },
+  {
+   "key": "ak-ra-statisch",
+   "t": "Statische Unwucht",
+   "v": null,
+   "u": null,
+   "text": "Schwerpunkt neben der Drehachse; Ausgleich in einer Ebene",
+   "s": "belegt",
+   "q": "ak-ra-fluke",
+   "zitat": "Statische Unwucht tritt auf, wenn der Massenschwerpunkt eines Rotors von seiner Rotationsachse versetzt ist.",
+   "n": "Pirelli zum Auswuchtbock: „Das Rad wird nun gedreht und pendelt sich daraufhin aufgrund einer ungleichmäßigen Massenverteilung immer mit der schwereren Seite nach unten aus.“"
+  },
+  {
+   "key": "ak-ra-moment",
+   "t": "Momentenunwucht",
+   "v": 180,
+   "u": "°",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-fluke",
+   "zitat": "Zur Korrektur müssen zwei gleich große Gewichte in zwei Korrekturebenen im Abstand von 180 Grad angebracht werden.",
+   "n": "Momentenunwucht: Hauptträgheitsachse nicht auf der Rotationsachse, taumelnde Bewegung"
+  },
+  {
+   "key": "ak-ra-dynamisch",
+   "t": "Dynamische Unwucht",
+   "v": null,
+   "u": null,
+   "text": "Kombination aus statischer und Momentenunwucht",
+   "s": "belegt",
+   "q": "ak-ra-fluke",
+   "zitat": "Dynamische Unwucht ist eine Kombination aus statischer Unwucht und Momentenunwucht."
+  },
+  {
+   "key": "ak-ra-wuchtbock",
+   "t": "Statisches Wuchten im Auswuchtbock",
+   "v": null,
+   "u": null,
+   "text": "Messung in einer Ebene",
+   "s": "belegt",
+   "q": "ak-ra-pirelli",
+   "zitat": "Das Komplettrad wird in einem Auswuchtbock fixiert, um die Fliehkräfte in einer Ebene zu messen."
+  },
+  {
+   "key": "ak-ra-gewichte",
+   "t": "Art der Gewichte",
+   "v": null,
+   "u": null,
+   "text": "Stahl: Schlag- oder Clipsgewichte am Rand; Alu: Klebegewichte innen",
+   "s": "belegt",
+   "q": "ak-ra-pirelli",
+   "zitat": "Bei Stahlfelgen sind das in der Regel Schlag- oder Clipsgewichte am äußeren Rand, bei Alufelgen werden normalerweise Klebegewichte unsichtbar im Inneren angebracht."
+  },
+  {
+   "key": "ak-ra-pirelli200",
+   "t": "Größenordnung der Unwuchtkraft",
+   "v": null,
+   "u": null,
+   "text": "10 g: bei 100 km/h etwa 2,5 kg, bei 200 km/h etwa 10 kg",
+   "s": "sekundaer",
+   "q": "ak-ra-pirelli",
+   "zitat": "Eine Unwucht von 10 Gramm wirkt bei 100 Stundenkilometern auf der Landstraße wie zweieinhalb Kilogramm. Auf der Autobahn bei Tempo 200 werden daraus bereits ca. zehn Kilogramm",
+   "n": "Herstellerangabe ohne genannte Annahmen zu Radius und Raddurchmesser; nur als Größenordnung verwendet"
+  },
+  {
+   "key": "ak-ra-kontrolllauf",
+   "t": "Kontrolllauf",
+   "v": null,
+   "u": null,
+   "text": "Kontrolllauf nach dem Anbringen der Gewichte",
+   "s": "belegt",
+   "q": "ak-ra-pirelli",
+   "zitat": "Am Ende wird der Reifen mit den neu montierten Gewichten nochmals gedreht."
+  },
+  {
+   "key": "ak-ra-symptom",
+   "t": "Typische Unwuchtsymptome",
+   "v": null,
+   "u": null,
+   "text": "Lenkrad 80 bis 120 km/h, ganzes Fahrzeug ab 140 km/h",
+   "s": "belegt",
+   "q": "ak-ra-contiWucht",
+   "zitat": "Vibrationen im Lenkrad, insbesondere bei Geschwindigkeiten zwischen 80 und 120 km/h und im gesamten Fahrzeug ab 140 km/h, werden häufig durch unausgewogene Reifen mit ungleichmäßiger Gewichtsverteilung verursacht."
+  },
+  {
+   "key": "ak-ra-neuWuchten",
+   "t": "Wuchten nach der Montage",
+   "v": null,
+   "u": null,
+   "text": "nach jeder Reifenmontage neu wuchten",
+   "s": "belegt",
+   "q": "ak-ra-contiWucht",
+   "zitat": "Bei der Montage eines Reifens auf eine Felge empfiehlt Continental, den Reifen ordnungsgemäß neu auszuwuchten"
+  },
+  {
+   "key": "ak-ra-zentrierung",
+   "t": "Aufspannen an der Wuchtmaschine",
+   "v": null,
+   "u": null,
+   "text": "ungeeignete Aufspannung verfälscht das Ergebnis",
+   "s": "belegt",
+   "q": "ak-ra-haweka",
+   "zitat": "Die Felge kann verkannten, das Wuchtergebnis wird verfälscht.",
+   "n": "weiter: „Das perfekte Wuchten beginnt schon vor dem Start der Wuchtmaschine − bei der optimalen Zentrierung und dem richtigen Aufspannen des Rades!“ (Schreibweise „verkannten“ wie im Original)"
+  },
+  {
+   "key": "ak-ra-gewichtPos",
+   "t": "Gewichteposition an der Maschine",
+   "v": null,
+   "u": null,
+   "text": "Auswuchtmodus und Gewichteposition aus erfassten Felgenmaßen",
+   "s": "belegt",
+   "q": "ak-ra-hofmann",
+   "zitat": "automatischer Wahl von Auswuchtmodus und Gewichteposition",
+   "n": "geodyna 8250p: Felgenscanner mit automatischer Eingabe von Abstand und Felgendurchmesser"
+  },
+  {
+   "key": "ak-ra-hoehenschlag",
+   "t": "Diagnose-Wuchtmaschine",
+   "v": null,
+   "u": null,
+   "text": "Höhenschlagdiagnose; geometrisches Matchen gegen mechanische Vibrationsprobleme",
+   "s": "belegt",
+   "q": "ak-ra-hofmann",
+   "zitat": "Höhenschlagdiagnose und Unwuchtmessung in einem einzigen schnellen Messlauf",
+   "n": "weiter: „Geometrisches Matchen zum Beseitigen mechanischer Vibrationsprobleme“"
+  },
+  {
+   "key": "ak-ra-matching",
+   "t": "Matching von Reifen und Felge",
+   "v": null,
+   "u": null,
+   "text": "Unwuchtlagen von Felge und Reifen um 180° gegeneinander versetzen",
+   "s": "belegt",
+   "q": "ak-ra-ep564",
+   "zitat": "statische Unwuchtwinkellage der Felge und die des Reifens um 180",
+   "n": "Patentschrift, Stand der Technik und Ziel; Vorteil: „beim nachfolgenden dynamischen Auswuchten stets kleinere Ausgleichsgewichte an der Felge befestigt werden müssen“"
+  },
+  {
+   "key": "ak-ra-fliehkraft",
+   "t": "Fliehkraft (Zentripetalkraft)",
+   "v": null,
+   "u": null,
+   "text": "F = m · v² / r = m · r · ω²",
+   "s": "belegt",
+   "q": "ak-ra-openstax",
+   "zitat": "in terms of mass, velocity, angular velocity, and radius of curvature: F c = m v 2 r ; F c = mr ω 2"
+  },
+  {
+   "key": "ak-ra-flowforming",
+   "t": "Flowforming",
+   "v": 300,
+   "u": "°C",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-audi",
+   "zitat": "Hierbei wird das Felgenbett eines Gussrads unter hohem Druck und bei mehr als 300 Grad Celsius Temperatur über einem Zylinder ausgewalzt.",
+   "n": "weiter: „Dabei verdichtet sie das Material, was eine dünnere Wandstärke erlaubt – das Rad wird leichter und zugleich fester.“ (mehr als 300 °C)"
+  },
+  {
+   "key": "ak-ra-schmiede",
+   "t": "Schmiederäder",
+   "v": null,
+   "u": null,
+   "text": "nochmals leichter als Flowforming-Räder; wirkt bei ungefederten und rotierenden Massen",
+   "s": "belegt",
+   "q": "ak-ra-audi",
+   "zitat": "ein Vorsprung, der sich bei den ungefederten und rotierenden Massen, zu denen die Räder zählen, besonders stark auswirkt",
+   "n": "vorher: „Eine nochmals höhere Gewichtseinsparung erzielen Schmiederäder.“"
+  },
+  {
+   "key": "ak-ra-glanzgedreht",
+   "t": "Glanzgedrehte Räder",
+   "v": null,
+   "u": null,
+   "text": "Oberflächenausführung (Bicolor-Effekt)",
+   "s": "belegt",
+   "q": "ak-ra-audi",
+   "zitat": "glanzgedrehten Flächen samt Kontrastlackierung"
+  },
+  {
+   "key": "ak-ra-stahl",
+   "t": "Stahlräder",
+   "v": null,
+   "u": null,
+   "text": "günstig, gute Gebrauchseigenschaften; aus Felgenband und Radschüssel; warmgewalzter hochfester Stahl",
+   "s": "belegt",
+   "q": "ak-ra-ep517",
+   "zitat": "Stahlfelgen zeichnen sich dabei durch einen günstigen Herstellpreis und gute Gebrauchseigenschaften aus.",
+   "n": "Abs. [0002]–[0004]: Felgen „üblicherweise aus warmgewalztem Stahl hergestellt oder aus Leichtmetall gegossen oder geschmiedet“"
+  },
+  {
+   "key": "ak-ra-mgDichte",
+   "t": "Magnesium: Dichte",
+   "v": 1.75,
+   "u": "g/cm³",
+   "text": null,
+   "s": "belegt",
+   "q": "ak-ra-kit",
+   "zitat": "Dichte: 1,75 g/cm³",
+   "n": "„Das leichteste anwendungsrelevante Metall“; Nachteile laut Folie u. a. hohe Kerbempfindlichkeit, Korrosionsanfälligkeit, verhältnismäßig spröde; hauptsächlich Gussbauteile"
+  },
+  {
+   "key": "ak-ra-mgNachteil",
+   "t": "Magnesium: Nachteile",
+   "v": null,
+   "u": null,
+   "text": "kerbempfindlich, korrosionsanfällig, verhältnismäßig spröde",
+   "s": "belegt",
+   "q": "ak-ra-kit",
+   "zitat": "Hohe Kerbempfindlichkeit",
+   "n": "Folie zu den Nachteilen von Magnesium: auch „Korrosionsanfälligkeit“ und „Verhältnismäßig spröde“"
+  },
+  {
+   "key": "ak-ra-felgenbez",
+   "t": "Felgenbezeichnung 7,5Jx17H2",
+   "v": null,
+   "u": null,
+   "text": "7,5 Maulweite, J Felgenhorn, 17 Nenndurchmesser, H2 Doppelhump",
+   "s": "belegt",
+   "q": "ak-ra-alcar",
+   "zitat": "7,5.....Nennbreite (Felgenmaulweite)",
+   "n": "weiter: „J........Größe d. Felgenhorns“, „H2.....Doppelhump“; Maulweite „ist der innere Abstand der beiden Felgenhörner.“"
+  },
+  {
+   "key": "ak-ra-aufbereitung",
+   "t": "Aufbereitung von Leichtmetallrädern (Deutschland)",
+   "v": null,
+   "u": null,
+   "text": "höchstens 1 mm tief, höchstens 50 mm vom Felgenrand",
+   "s": "sekundaer",
+   "q": "ak-ra-adac",
+   "zitat": "dass die Beschädigung für eine Aufarbeitung nicht tiefer als 1 Millimeter und nicht weiter als 50 Millimeter vom Felgenrand entfernt sein darf",
+   "n": "nach der deutschen „Richtlinie zur Aufbereitung von Leichtmetallrädern für Pkw“, wiedergegeben vom ADAC"
+  },
+  {
+   "key": "ak-ra-reparaturverbot",
+   "t": "Reparaturverbot Leichtmetallräder (Deutschland)",
+   "v": null,
+   "u": null,
+   "text": "keine Eingriffe ins Gefüge, keine Wärmebehandlung, kein Schweißen, kein Rückverformen",
+   "s": "sekundaer",
+   "q": "ak-ra-adac",
+   "zitat": "Das schließt alle Eingriffe in das Materialgefüge, Wärmebehandlungen, Schweißen und Rückverformungen ein.",
+   "n": "Vorgaben des deutschen Verkehrsministeriums laut ADAC"
+  },
+  {
+   "key": "ak-ra-lack100",
+   "t": "Lackieren und Pulverbeschichten",
+   "v": 100,
+   "u": "°C",
+   "text": null,
+   "s": "sekundaer",
+   "q": "ak-ra-adac",
+   "zitat": "Bei Lackierarbeiten und Pulverbeschichtungen dürfen Einwirktemperaturen von 100 Grad Celsius nicht überschritten werden",
+   "n": "deutsche Richtlinie laut ADAC; Lackentfernung mit Strahlgeräten oder thermisch nicht zulässig"
+  },
+  {
+   "key": "ak-ra-dvrDicht",
+   "t": "Instandsetzung nach Pannenset",
+   "v": null,
+   "u": null,
+   "text": "nach Dichtmittel keine Instandsetzung",
+   "s": "belegt",
+   "q": "ak-ra-dvr",
+   "zitat": "Nach einer solchen temporären, behelfsmäßigen Maßnahme darf keine Instandsetzung erfolgen."
+  },
+  {
+   "key": "ak-ra-klemmkraft",
+   "t": "Schmutz an der Radverschraubung",
+   "v": null,
+   "u": null,
+   "text": "Klemmkraft wird nicht erreicht",
+   "s": "belegt",
+   "q": "ak-ra-contiNach",
+   "zitat": "Die aufgebrachte Kraft überwindet zwar den Reibungswiderstand, erreicht aber nicht die Klemmkraft.",
+   "n": "weiter: „durch normales Fahren kann es passieren, dass sie sich leicht setzen, während sich das Rad richtig auf der Nabe positioniert.“"
+  },
+  {
+   "key": "ak-ra-nabe",
+   "t": "Anlageflächen",
+   "v": null,
+   "u": null,
+   "text": "plan, sauber, frei von Korrosion und Grat; z. B. mit Messingbürste reinigen",
+   "s": "belegt",
+   "q": "ak-ra-autec",
+   "zitat": "Achten Sie darauf, dass die Anlageflächen der Fahrzeugnabe plan und sauber sowie frei von Korrosion, Grat, Verunreinigungen und Fremdteilen sind."
+  },
+  {
+   "key": "ak-ra-befestigung",
+   "t": "Befestigungsmittel",
+   "v": null,
+   "u": null,
+   "text": "passend zum Rad (Kugel- oder Kegelbund, Länge); laut Gutachten",
+   "s": "belegt",
+   "q": "ak-ra-autec",
+   "zitat": "Alle Befestigungsmittel wie bspw. Kugel-/ Kegelbund Schrauben oder Muttern, müssen exakt zum montierenden Rad passen."
+  },
+  {
+   "key": "ak-ra-zentrierring",
+   "t": "Zentrierringe",
+   "v": null,
+   "u": null,
+   "text": "wenn vorgesehen, Pflicht",
+   "s": "belegt",
+   "q": "ak-ra-autec",
+   "zitat": "In diesen Fällen dürfen die Räder nicht ohne die Ringe am Fahrzeug montiert werden."
+  },
+  {
+   "key": "ak-ra-anziehen",
+   "t": "Anziehen der Radschrauben",
+   "v": null,
+   "u": null,
+   "text": "kreuzweise mit Drehmomentschlüssel; Wert nach Herstellervorgabe bzw. Gutachten",
+   "s": "herstellerabhaengig",
+   "q": "ak-ra-autec",
+   "zitat": "alle Befestigungsmittel wiederum kreuzweise (Abb.3) mit einem Drehmomentschlüssel",
+   "n": "AUTEC zusätzlich: Befestigungsmittel von Hand andrehbar, „Keine Schmiermittel verwenden!“ (Vorgabe dieses Radherstellers)"
+  },
+  {
+   "key": "ak-ra-nachziehen",
+   "t": "Nachziehen",
+   "v": null,
+   "u": null,
+   "text": "nach etwa 50 bis 100 km",
+   "s": "belegt",
+   "q": "ak-ra-autec",
+   "zitat": "Nach etwa 50-100 km Fahrleistung sind die Radschrauben/-muttern auf das vorgeschriebene Anzugsdrehmoment mit dem Drehmomentschlüssel nachzuziehen.",
+   "n": "Continental: Setzen der Verbindung; „Die aufgebrachte Kraft überwindet zwar den Reibungswiderstand, erreicht aber nicht die Klemmkraft.“ bei Schmutz im Gewinde"
+  },
+  {
+   "key": "ak-ra-ooe",
+   "t": "Eintragung anderer Räder: technische Kriterien",
+   "v": null,
+   "u": null,
+   "text": "Felge für die Type freigegeben, Freigängigkeit, Indizes mindestens wie im Typenschein",
+   "s": "belegt",
+   "q": "ak-ra-ooe",
+   "zitat": "Tragfähigkeits- und Geschwindigkeitsindex des Reifens muss mindestens den Werten im Typenschein, Datenauszug bzw. Einzelgenehmigungsbescheid entsprechen.",
+   "n": "weiter: „Die Freigängigkeit der Reifen bei allen Belastungszuständen in den Radkästen muss gewährleistet sein.“"
+  }
+ ],
+ "themen": [
+  {
+   "id": "ak-raeder",
+   "titel": "Räder in der Werkstatt: Felgen, Montage, Auswuchten, Reparatur",
+   "gebiet": "Antriebsstrang",
+   "bereich": "antrieb",
+   "quellen": [
+    "ak-ra-kdv4",
+    "ak-ra-pbstv",
+    "ak-ra-afvo",
+    "ak-ra-elv",
+    "ak-ra-contiRep",
+    "ak-ra-contiMont",
+    "ak-ra-contiWucht",
+    "ak-ra-contiNach",
+    "ak-ra-contiRatg",
+    "ak-ra-wdk",
+    "ak-ra-rema",
+    "ak-ra-dvr",
+    "ak-ra-etrto",
+    "ak-ra-fluke",
+    "ak-ra-pirelli",
+    "ak-ra-haweka",
+    "ak-ra-hofmann",
+    "ak-ra-ep564",
+    "ak-ra-ep517",
+    "ak-ra-openstax",
+    "ak-ra-audi",
+    "ak-ra-kit",
+    "ak-ra-alcar",
+    "ak-ra-adac",
+    "ak-ra-autec",
+    "ak-ra-ooe"
+   ],
+   "funktion": "<p>Das <b>Rad</b> besteht aus Felge und Reifen. Es trägt die Last, überträgt Antriebs-, Brems- und Seitenkräfte und muss dabei rund und ruhig laufen. Reifenbezeichnung, Last- und Geschwindigkeitsindex, Mindestprofiltiefe und Winterreifenpflicht: siehe Thema „Reifen und Felgen: Bezeichnung, Recht und Kennzeichnung“. Reifendruck-Kontrollsysteme: siehe Thema „Reifendruckkontrollsysteme (RDKS)“. Eintragung anderer Räder: siehe Thema „Umbauten und Änderungen“.</p><h3>Warum Unwucht stört</h3><p>Sitzt eine Masse m im Abstand r von der Drehachse, entsteht beim Drehen die <b>Fliehkraft</b> F = m · r · ω². Die Winkelgeschwindigkeit ω wächst mit der Fahrgeschwindigkeit, die Kraft daher <b>quadratisch</b>: doppelte Geschwindigkeit, vierfache Kraft. Pirelli nennt als Größenordnung: 10 g Unwucht wirken bei 100 km/h wie etwa 2,5 kg, bei 200 km/h wie etwa 10 kg.</p><ul><li><b>Statische Unwucht</b>: Der Schwerpunkt liegt neben der Drehachse. Im Auswuchtbock pendelt das Rad mit der schweren Seite nach unten; Ausgleich in einer Ebene.</li><li><b>Momentenunwucht</b>: Zwei Unwuchten in verschiedenen Ebenen liegen einander gegenüber. Der Schwerpunkt bleibt auf der Achse, das Rad taumelt aber. Ausgleich mit zwei gleich großen Gewichten in zwei Ebenen, um 180° versetzt.</li><li><b>Dynamische Unwucht</b>: Kombination aus beiden, der Normalfall. Pkw-Räder werden deshalb dynamisch, also in zwei Ebenen, ausgewuchtet.</li></ul><h3>Rechtsrahmen in Österreich</h3><table class='tab'><thead><tr><th>Fundstelle</th><th>Inhalt</th></tr></thead><tbody><tr><td>§ 4 Abs. 6 KDV 1967</td><td>Reifen nur nach den Richtlinien des Erzeugers und nur durch einen berechtigten Gewerbetreibenden reparieren; für jeden Reifen eine schriftliche Bestätigung. Pkw-Reifen dürfen nicht nachgeschnitten sein.</td></tr><tr><td>§ 4 Abs. 5 und 5a KDV 1967</td><td>Spikesreifen nur bei Kraftwagen bis 3 500 kg höchstem zulässigem Gesamtgewicht, an allen Rädern, die Kräfte auf die Fahrbahn übertragen, nicht von Juni bis September. Spikes einsetzen darf nur ein berechtigter Gewerbetreibender.</td></tr><tr><td>§ 4 Altfahrzeugeverordnung mit Anhang II der RL 2000/53/EG</td><td>Kein Blei in Bauteilen von Fahrzeugen, die nach dem 1. Juli 2003 in Verkehr gesetzt werden. Die Ausnahme für Ersatzteile älterer Fahrzeuge gilt ausdrücklich nicht für Auswuchtgewichte.</td></tr></tbody></table><p>Bei der wiederkehrenden Begutachtung (Prüf- und Begutachtungsstellenverordnung, Anlage 6, Position 5.2) sind fehlende, lockere oder offensichtlich falsche Radmuttern und eine erhebliche Deformation des Felgenhorns schwere Mängel bis Gefahr im Verzug, ein Riss oder Bruch am Rad immer <b>Gefahr im Verzug</b>, also eine direkte und unmittelbare Gefährdung der Verkehrssicherheit. Bei der Profiltiefe gilt Gefahr im Verzug ab weniger als 80 % des gesetzlich geforderten Werts.</p><h3>Kurz gemerkt</h3><ul><li>Fliehkraft F = m · r · ω²: doppelte Geschwindigkeit, vierfache Unwuchtkraft.</li><li>Dynamische Unwucht = statische Unwucht + Momentenunwucht; Pkw-Räder in zwei Ebenen wuchten.</li><li>Reifenreparatur nur nach Erzeugerrichtlinie, durch Berechtigte, mit schriftlicher Bestätigung.</li><li>Keine Bleigewichte, auch nicht für alte Fahrzeuge.</li></ul>",
+   "aufbau": "<h3>Felge</h3><p>Pkw-Räder haben eine <b>Tiefbettfelge</b>: einteilig, das Bett ist vertieft, damit der Wulst bei der Montage hineinrutschen und über das Horn gehoben werden kann. Die Felgenschulter ist um 5° geneigt. Der <b>Hump</b> ist eine umlaufende Erhöhung der Schulter und hält den Wulst eines schlauchlosen Reifens bei Minderdruck fest. Schlauchlose Radialreifen gehören nur auf Felgen mit Hump oder Ledge. In der Bezeichnung 7,5Jx17H2 ist 7,5 die <b>Maulweite</b> (innerer Abstand der Felgenhörner), J die Form des Felgenhorns, x das Tiefbett, 17 der Nenndurchmesser und H2 der Doppelhump; Einpresstiefe und Lochkreis: siehe Thema „Reifen und Felgen“. Für Höhen- und Seitenschlag der Felge nennt die Norm höchstens 1,20 mm; für ruhigen Lauf soll der Wert deutlich darunter liegen.</p><table class='tab'><thead><tr><th>Ausführung</th><th>Herstellung</th><th>Eigenschaften</th></tr></thead><tbody><tr><td>Stahlrad</td><td>Felgenband und Radschüssel aus warmgewalztem Stahl</td><td>günstig, gute Gebrauchseigenschaften; Schlag- oder Clipsgewichte am Rand</td></tr><tr><td>Gussrad</td><td>Leichtmetall gegossen</td><td>Klebegewichte meist innen</td></tr><tr><td>Flowforming</td><td>Felgenbett eines Gussrads bei mehr als 300 °C über einem Zylinder ausgewalzt</td><td>verdichtet, dünnere Wand: leichter und fester</td></tr><tr><td>Schmiederad</td><td>geschmiedet</td><td>nochmals leichter; zählt zu den ungefederten und rotierenden Massen</td></tr><tr><td>Magnesiumrad</td><td>hauptsächlich gegossen</td><td>Dichte 1,75 g/cm³, aber kerbempfindlich, korrosionsanfällig, eher spröde</td></tr></tbody></table><p>„Glanzgedreht“ ist keine Bauart, sondern eine Oberfläche mit gedrehten Flächen und Kontrastlack.</p><h3>Reifen montieren</h3><ol><li>Ventileinsatz herausschrauben, Luft vollständig ablassen.</li><li>Von der Seite demontieren, die dem Tiefbett am nächsten liegt. Felge reinigen; nur saubere, rostfreie, unbeschädigte Felgen verwenden.</li><li>Reifen und Felge müssen im Durchmesser zusammenpassen und als Kombination genehmigt sein.</li><li>Neues Ventil; RDKS-Sensor nach Herstellervorgabe warten oder erneuern; Ventilabstützung bei vorgeschriebenen H-, V-, W- oder Y-Reifen nach Herstellervorgabe.</li><li>Wulste mit Montagepaste einstreichen, nie mit Fett oder Pasten auf Silikon-, Mineralöl- oder Lösungsmittelbasis.</li><li>Montieren: Laufrichtungspfeil oder „outside“ beachten, Sensor mindestens 15 cm vom Mitnahmepunkt.</li><li>Gesichert oder im Sicherheitskäfig aufpumpen: Springdruck höchstens 3,3 bar, Setzdruck höchstens 4,0 bar. Wulstsitz kontrollieren.</li><li>Betriebsdruck einstellen, dynamisch auswuchten.</li></ol><p>UHP- und Runflat-Reifen: Rad vor der Montage auf mindestens +15 °C bringen.</p><h3>Rad montieren</h3><p>Anlageflächen an Nabe und Rad plan, sauber und frei von Korrosion. Schrauben oder Muttern müssen genau zum Rad passen (Kugel- oder Kegelbund); vorgesehene Zentrierringe nicht weglassen. Kreuzweise mit dem Drehmomentschlüssel nach Herstellervorgabe anziehen und nach etwa 50 bis 100 km nachziehen. Ob Gewinde geschmiert werden dürfen, gibt der Hersteller vor; der Radhersteller AUTEC verbietet Schmiermittel.</p><h3>Kurz gemerkt</h3><ul><li>Tiefbett ermöglicht die Montage, der Hump hält den Wulst bei Minderdruck.</li><li>Springdruck höchstens 3,3 bar, Setzdruck höchstens 4,0 bar, nur gesichert aufpumpen.</li><li>Bei jedem Reifenwechsel neues Gummiventil, danach dynamisch wuchten.</li><li>Saubere Anlageflächen, passende Befestigung, kreuzweise anziehen, nachziehen.</li></ul>",
+   "fehler": "<p><b>Strategie:</b> Beobachtung genau erfassen (ab welcher Geschwindigkeit, wo spürbar, seit welcher Arbeit), dann vom Einfachen zum Aufwendigen prüfen: Sichtprüfung, Aufspannen und Wuchten, Rundlauf, erst dann Fahrwerk.</p><dl><dt>Lenkrad zittert zwischen 80 und 120 km/h</dt><dd>Typisch für Unwucht an der Vorderachse; Vibrationen im ganzen Fahrzeug ab 140 km/h passen ebenfalls zu Unwucht. Prüfen: verlorene Gewichte, Fremdkörper im Felgenbett, dann neu wuchten.</dd><dt>Wuchtmaschine zeigt nach jedem Aufspannen andere Werte</dt><dd>Das Rad sitzt nicht zentrisch oder verkantet, das Ergebnis wird verfälscht. Spannmittel passend zur Felge wählen, Anlageflächen reinigen, neu aufspannen.</dd><dt>Vibration trotz Wuchtergebnis null</dt><dd>Ursache ist dann oft Höhenschlag, nicht Masse. Rund- und Planlauf messen, Felge allein mit der Normgrenze vergleichen. Reifen auf der Felge verdrehen (Matching), sodass sich die Fehler von Reifen und Felge ausgleichen; Diagnose-Wuchtmaschinen messen Höhenschlag und Unwucht in einem Lauf.</dd><dt>Wulst springt beim Springdruck nicht auf</dt><dd>Nicht weiter erhöhen, sonst droht ein Bruch des Wulstkerns. Druck ablassen, Ursache suchen und beseitigen (Paste, Wulstlage, passende Felge), neu einstreichen und befüllen.</dd><dt>Schleichender Luftverlust</dt><dd>Mögliche Ursachen: kleiner Fremdkörper, defektes Ventil, Korrosion am Felgensitz. Reifen demontieren und von innen begutachten.</dd><dt>Rad lockert sich nach dem Radwechsel</dt><dd>Schmutz an Anlageflächen oder Gewinde: Der Drehmomentschlüssel überwindet nur die Reibung, die Klemmkraft wird nicht erreicht; die Verbindung setzt sich. Auch falscher Kugel- oder Kegelbund kommt infrage. Reinigen, passende Befestigung, nachziehen.</dd><dt>Reifen nach Panne</dt><dd>Reparierbar nur bei Loch kleiner als 6 mm im mittleren Dreiviertel der Lauffläche ohne inneren Schaden. Seitenwand, Schulter oder Karkassenfäden beschädigt, Dichtmittel eingefüllt, Runflat mit Restdruck unter 1,0 bar oder überschrittener Notlaufstrecke: ersetzen.</dd><dt>RDKS-Sensor mit Dichtmittel benetzt</dt><dd>Sensor austauschen, nicht abwischen.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Gleiche Werte bei jedem Aufspannen sind die Voraussetzung für ein gültiges Wuchtergebnis.</li><li>Vibration trotz null Gramm: an Höhenschlag denken, Matching statt mehr Gewicht.</li><li>Nie über den Springdruck hinaus pumpen; Ursache beseitigen.</li><li>Lockere Räder kommen meist von Schmutz, falscher Befestigung oder fehlendem Nachziehen.</li></ul>",
+   "faelle": [
+    {
+     "id": "ak-ra-1",
+     "titel": "Zwei Gewichte statt einem",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling wundert sich: Das breite Pkw-Rad steht im Auswuchtbock ruhig, trotzdem verlangt die Wuchtmaschine je ein Gewicht innen und außen. Warum?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Rad kann trotz Schwerpunkt auf der Achse taumeln; das gleichen nur zwei Ebenen aus"
+      },
+      {
+       "id": "b",
+       "text": "Zwei kleine Gewichte halten auf der Felge besser als ein einziges großes Gewicht",
+       "warum": "Die Haftung ist nicht der Grund; die Maschine rechnet Lage und Größe aus der gemessenen Unwucht."
+      },
+      {
+       "id": "c",
+       "text": "Die Maschine teilt das Gewicht nur auf, damit es von außen weniger auffällt",
+       "warum": "Die Aufteilung folgt der Physik, nicht der Optik; ein Gewicht in einer Ebene beseitigt keine Momentenunwucht."
+      },
+      {
+       "id": "d",
+       "text": "Innen und außen herrschen im Betrieb unterschiedliche Reifendrücke im Reifen",
+       "warum": "Der Druck ist im ganzen Reifen gleich und hat mit der Massenverteilung nichts zu tun."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Der Auswuchtbock zeigt nur die statische Unwucht, also einen Schwerpunkt neben der Achse. Liegen zwei Unwuchten in verschiedenen Ebenen gegenüber, bleibt der Schwerpunkt auf der Achse, das Rad taumelt aber (Momentenunwucht). Die dynamische Unwucht ist die Kombination aus beiden; deshalb werden Pkw-Räder dynamisch in zwei Ebenen ausgewuchtet."
+    },
+    {
+     "id": "ak-ra-2",
+     "titel": "Erhöhung an der Felgenschulter",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Auf der Felgenschulter eines Pkw-Rads läuft innen neben dem Horn eine flache, umlaufende Erhöhung. Welche Aufgabe hat sie?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sie schützt das Felgenhorn bei Bordsteinkontakt vor Kratzern",
+       "warum": "Den Bordstein berührt das Horn außen; die Erhöhung liegt innen auf der Schulter."
+      },
+      {
+       "id": "b",
+       "text": "Sie hält den Wulst bei Minderdruck auf der Schulter fest"
+      },
+      {
+       "id": "c",
+       "text": "Sie dichtet die Ventilbohrung gegen schleichenden Luftverlust ab",
+       "warum": "Das Ventil dichtet mit eigenem Gummikörper; die Erhöhung läuft am ganzen Umfang."
+      },
+      {
+       "id": "d",
+       "text": "Sie dient als ebene Auflagefläche für die Klebegewichte",
+       "warum": "Klebegewichte sitzen im Felgenbett oder hinter den Speichen, nicht auf der Schulter."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Erhöhung ist der Hump. Er fixiert die Wulste schlauchloser Reifen bei Minderdruck, damit der Wulst bei zu wenig Luft nicht von der Schulter ins Tiefbett rutscht. Schlauchlose Radialreifen dürfen deshalb nur auf Felgen mit Hump oder Ledge montiert werden."
+    },
+    {
+     "id": "ak-ra-3",
+     "titel": "Verfahren hinter einer Radbezeichnung",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde fragt, was „Flowforming“ im Prospekt seiner neuen Leichtmetallräder bedeutet. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Aus einem Aluminiumblock vollständig gefrästes Rad",
+       "warum": "Gefräste Räder sind ein anderes Verfahren; Flowforming verformt ein Gussrad."
+      },
+      {
+       "id": "b",
+       "text": "Felgenband und Radschüssel aus Stahlblech",
+       "warum": "Das beschreibt das Stahlrad, nicht ein Leichtmetallverfahren."
+      },
+      {
+       "id": "c",
+       "text": "Gussrad mit heiß ausgewalztem Felgenbett"
+      },
+      {
+       "id": "d",
+       "text": "Gegossenes und danach glanzgedrehtes Rad",
+       "warum": "Glanzgedreht ist eine Oberflächenausführung, kein Umformverfahren."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Beim Flowforming wird das Felgenbett eines Gussrads unter hohem Druck bei mehr als 300 °C über einem Zylinder ausgewalzt. Das verdichtet den Werkstoff, erlaubt eine dünnere Wand und macht das Rad leichter und fester. Schmiederäder sparen nochmals mehr Gewicht."
+    },
+    {
+     "id": "ak-ra-4",
+     "titel": "Kraft einer kleinen Unwucht",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Am Rad fehlt ein Gewicht von 30 g, das auf einem Radius von 0,20 m saß. Das Fahrzeug fährt 120 km/h, der Rollradius des Reifens beträgt 0,30 m. Wie groß ist die umlaufende Fliehkraft in Newton? Runde auf ganze Newton.",
+     "einheit": "N",
+     "wert": 74,
+     "fehlbilder": [
+      {
+       "wert": 960,
+       "warum": "Die Geschwindigkeit wurde nicht von km/h in m/s umgerechnet (ω = 120 : 0,30 = 400 statt 111,1)."
+      },
+      {
+       "wert": 0.67,
+       "warum": "ω wurde nicht quadriert; die Kraft wächst aber mit dem Quadrat der Winkelgeschwindigkeit."
+      },
+      {
+       "wert": 74074,
+       "warum": "Die Masse wurde in Gramm statt in Kilogramm eingesetzt."
+      }
+     ],
+     "erklaerung": "v = 120 km/h : 3,6 = 33,33 m/s. ω = v : Rollradius = 33,33 : 0,30 = 111,1 1/s, ω² = 12 346 1/s². F = m · r · ω² = 0,030 kg · 0,20 m · 12 346 1/s² = 74,07 N, gerundet 74 N. Das entspricht dem Gewicht von etwa 7,5 kg, das bei jeder Umdrehung einmal rundherum an Rad und Lenkung zieht."
+    },
+    {
+     "id": "ak-ra-5",
+     "titel": "Gewicht an anderer Stelle",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Die Wuchtmaschine verlangt außen 45 g auf einem Radius von 190 mm. Wegen der Speichenform kann das Klebegewicht nur auf einem Radius von 171 mm sitzen. Welche Masse brauchst du dort für dieselbe Ausgleichswirkung? Runde auf ganze Gramm.",
+     "einheit": "g",
+     "wert": 50,
+     "fehlbilder": [
+      {
+       "wert": 41,
+       "warum": "Umgekehrt gerechnet: Auf kleinerem Radius braucht es mehr Masse, nicht weniger."
+      },
+      {
+       "wert": 45,
+       "warum": "Die Wirkung hängt vom Produkt aus Masse und Radius ab, der Radius darf nicht ignoriert werden."
+      }
+     ],
+     "erklaerung": "Die Fliehkraft ist proportional zu m · r, also muss m1 · r1 = m2 · r2 gelten. m2 = 45 g · 190 mm : 171 mm = 8 550 : 171 = 50,0 g. In der Praxis erfasst die Maschine die Klebeposition über die Felgenmaße und rechnet das selbst um; falsche Maßeingabe führt deshalb zu falschen Gewichten."
+    },
+    {
+     "id": "ak-ra-6",
+     "titel": "Der Wulst bleibt unten",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beim Aufpumpen eines neu montierten schlauchlosen Pkw-Reifens zeigt das Manometer den Springdruck von 3,3 bar, eine Wulstseite ist aber noch nicht über den Hump gesprungen. Was tust du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Druck kurz auf 4,5 bar erhöhen, weil das Ventil das aushält",
+       "warum": "4,5 bar ist die Grenze des Snap-in-Ventils, nicht des Wulstkerns; über 3,3 bar droht Wulstkernbruch."
+      },
+      {
+       "id": "b",
+       "text": "Luft ablassen, Ursache suchen und beheben, neu befüllen"
+      },
+      {
+       "id": "c",
+       "text": "Mit dem Gummihammer auf die Flanke klopfen und weiterpumpen",
+       "warum": "Klopfen ändert nichts an der Ursache, und der Druck steigt über den zulässigen Springdruck."
+      },
+      {
+       "id": "d",
+       "text": "Auf Betriebsdruck stellen, der Wulst setzt sich beim Fahren",
+       "warum": "Ein nicht sitzender Wulst kann im Betrieb zum Reifendefekt führen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Der Springdruck von 3,3 bar darf nicht überschritten werden, sonst kann der Wulstkern brechen. Gelingt der Vorgang bei diesem Druck nicht, muss der Druck reduziert und die Ursache gesucht und beseitigt werden, etwa fehlende Montagepaste oder ein verklemmter Wulst. Erst wenn beide Wulste richtig am Horn anliegen, wird der Betriebsdruck eingestellt."
+    },
+    {
+     "id": "ak-ra-7",
+     "titel": "Zittern trotz null Gramm",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Wuchten zeigt die Maschine innen und außen 0 g. Trotzdem zittert das Lenkrad bei Autobahntempo. Die Diagnose-Wuchtmaschine meldet beim Komplettrad deutlichen Höhenschlag; die Felge allein läuft innerhalb der Normgrenze. Was ist der nächste Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zusätzliche Gewichte gegenüber der hohen Stelle kleben",
+       "warum": "Höhenschlag ist ein Formfehler; Gewichte gleichen Masse aus, nicht Unrundheit."
+      },
+      {
+       "id": "b",
+       "text": "Sofort eine Achsvermessung durchführen lassen",
+       "warum": "Die Messung zeigt bereits einen Radfehler; eine Achsvermessung beseitigt keinen Höhenschlag."
+      },
+      {
+       "id": "c",
+       "text": "Reifen auf der Felge verdrehen (Matching), neu messen"
+      },
+      {
+       "id": "d",
+       "text": "Radlager tauschen, weil das Rad ja ausgewuchtet ist",
+       "warum": "Null Gramm schließt Unwucht aus, nicht Höhenschlag; das Lager ist nicht als Ursache belegt."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Läuft die Felge in Ordnung, das Komplettrad aber unrund, liegt der Fehler am Reifen oder an der Paarung. Beim Matching wird der Reifen so auf der Felge verdreht, dass sich die Fehler von Reifen und Felge ausgleichen; danach wird neu gemessen und gewuchtet. Reicht das nicht, liegt die Ursache im Reifen selbst."
+    },
+    {
+     "id": "ak-ra-8",
+     "titel": "Schraube im Reifen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "In einem Pkw-Reifen steckt eine Schraube in der Schulter, das Loch ist etwa 4 mm groß (Beispielwert). Der Reifen wurde demontiert, innen ist keine weitere Beschädigung zu sehen. Wie entscheidest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Mit Kombi-Reparaturkörper reparieren, weil das Loch klein genug ist",
+       "warum": "Neben der Lochgröße zählt die Lage: Nur das mittlere Dreiviertel der Lauffläche ist reparierbar."
+      },
+      {
+       "id": "b",
+       "text": "Von außen einen Stopfen setzen und den Druck kontrollieren",
+       "warum": "Ein Stopfen gilt nicht als vollständige Reparatur, und die Schulter ist nicht reparierbar."
+      },
+      {
+       "id": "c",
+       "text": "Reifen ersetzen, weil Schäden in der Schulter nicht reparierbar sind"
+      },
+      {
+       "id": "d",
+       "text": "Pannendichtmittel einfüllen und den Reifen weiter verwenden",
+       "warum": "Dichtmittel ist keine dauerhafte Reparatur und schließt eine spätere Reparatur aus."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Continental erlaubt eine Reparatur nur bei einem Loch kleiner als 6 mm im mittleren Dreiviertel der Lauffläche ohne inneren Schaden. Jede Beschädigung der Seitenwand, der Schulter oder der Karkassenfäden macht den Reifen irreparabel. In der Schulter herrschen erhöhte Temperaturen und unregelmäßige Bewegungen."
+    },
+    {
+     "id": "ak-ra-9",
+     "titel": "Neuer Reifen auf Leichtmetallfelge",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Arbeitsschritte für den Wechsel eines schlauchlosen Pkw-Reifens auf einer Leichtmetallfelge in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Ventileinsatz herausschrauben und Luft vollständig ablassen"
+      },
+      {
+       "id": "s2",
+       "text": "Reifen demontieren, Felge reinigen und auf Schäden prüfen"
+      },
+      {
+       "id": "s3",
+       "text": "Neues Ventil einsetzen oder Sensor nach Herstellervorgabe warten"
+      },
+      {
+       "id": "s4",
+       "text": "Wulste und Felgensitz mit Montagepaste einstreichen"
+      },
+      {
+       "id": "s5",
+       "text": "Von der Tiefbettseite montieren, Laufrichtung beachten"
+      },
+      {
+       "id": "s6",
+       "text": "Gesichert aufpumpen: Springdruck und Setzdruck einhalten, Wulstsitz prüfen"
+      },
+      {
+       "id": "s7",
+       "text": "Betriebsdruck einstellen und dynamisch auswuchten"
+      }
+     ],
+     "erklaerung": "Ohne Ventileinsatz entweicht die Luft vollständig, erst dann ist die Demontage sicher. Ventil und Sensor kommen auf die gereinigte Felge, bevor der Reifen sie verdeckt; die Paste muss vor der Montage auf den Wulst. Nach dem Aufpumpen und der Kontrolle des Wulstsitzes wird mit Betriebsdruck gewuchtet, weil jede Montage die Massenverteilung ändert."
+    },
+    {
+     "id": "ak-ra-10",
+     "titel": "Unruhige Messwerte",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Du spannst dasselbe Rad dreimal auf die Wuchtmaschine. Jedes Mal zeigt sie andere Gramm-Werte und andere Positionen. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Reifendruck ist für die Messung etwas zu niedrig",
+       "warum": "Der Druck bleibt zwischen den Läufen gleich und erklärt keine wechselnden Werte."
+      },
+      {
+       "id": "b",
+       "text": "Das Rad sitzt nicht zentrisch oder verkantet auf der Welle"
+      },
+      {
+       "id": "c",
+       "text": "Die Felge hat einen zu großen Höhenschlag am Horn",
+       "warum": "Ein Schlag der Felge ist bei jedem Aufspannen gleich und führt zu gleichen Werten."
+      },
+      {
+       "id": "d",
+       "text": "Die Maschine misst Leichtmetallfelgen grundsätzlich ungenau",
+       "warum": "Die Maschine misst jede Felge; wechselnde Werte zeigen ein Aufspannproblem."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Wenn sich das Ergebnis mit jedem Aufspannen ändert, misst die Maschine die Lage des Rads auf der Welle mit. Kann die Felge verkanten, wird das Wuchtergebnis verfälscht. Abhilfe: passendes Spannmittel für Mittenbohrung oder Lochkreis, saubere Anlageflächen, neu aufspannen und Werte vergleichen."
+    },
+    {
+     "id": "ak-ra-11",
+     "titel": "Rad nach Pannenspray",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Eine Kundin hat nach einem Nagel Pannendichtmittel eingefüllt und ist damit in die Werkstatt gefahren. Das Loch liegt mitten in der Lauffläche und ist klein. Sie möchte den Reifen reparieren lassen. Was sagst du ihr?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Reifen reinigen und mit Kombi-Reparaturkörper reparieren",
+       "warum": "Lage und Größe würden passen, aber nach Dichtmittel ist keine Reparatur zulässig."
+      },
+      {
+       "id": "b",
+       "text": "Reifen ersetzen; nach Dichtmittel ist keine Reparatur zulässig"
+      },
+      {
+       "id": "c",
+       "text": "Dichtmittel im Reifen lassen, es gilt als dauerhafte Reparatur",
+       "warum": "Die Reifenindustrie betrachtet Dichtmittel nicht als dauerhafte Reparatur."
+      },
+      {
+       "id": "d",
+       "text": "Von außen einen Stopfen setzen, dann ist der Reifen wieder fertig",
+       "warum": "Ein Stopfen gilt nicht als vollständige Reparatur, und Dichtmittel schließt jede Reparatur aus."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach dem Einbringen von Dichtmitteln darf kein Reifen mehr repariert werden; auch der DVR schließt nach dieser behelfsmäßigen Maßnahme eine Instandsetzung aus. Die Reparatur müsste zudem nach § 4 Abs. 6 KDV 1967 nach den Richtlinien des Erzeugers erfolgen. Ein mit Dichtmittel benetzter RDKS-Sensor wird ausgetauscht."
+    },
+    {
+     "id": "ak-ra-12",
+     "titel": "Gewichte für einen Oldtimer",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde bringt einen Oldtimer (Baujahr 1972, Beispielwert) und neu gekaufte Bleigewichte. Er meint, für so alte Autos seien Bleigewichte erlaubt. Wie entscheidest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Bleigewichte sind erlaubt, weil das Auto vor 2003 zugelassen wurde",
+       "warum": "Die Ausnahme für Ersatzteile älterer Fahrzeuge nimmt Auswuchtgewichte ausdrücklich aus."
+      },
+      {
+       "id": "b",
+       "text": "Bleigewichte sind erlaubt, wenn sie innen verklebt werden",
+       "warum": "Der Einbauort ändert nichts am Werkstoff; das Verbot betrifft Blei im Bauteil."
+      },
+      {
+       "id": "c",
+       "text": "Keine Bleigewichte; die Ausnahme gilt nicht für Auswuchtgewichte"
+      },
+      {
+       "id": "d",
+       "text": "Bleigewichte sind erlaubt, wenn der Wagen als historisch gilt",
+       "warum": "Für historische Fahrzeuge gibt es bei Auswuchtgewichten keine eigene Ausnahme."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "§ 4 Abs. 1 Altfahrzeugeverordnung verbietet Blei in Werkstoffen und Bauteilen, Ausnahmen regelt Anhang II der Richtlinie 2000/53/EG. Dort sind Ersatzteile für vor dem 1. Juli 2003 in Verkehr gebrachte Fahrzeuge ausgenommen, ausdrücklich aber nicht Auswuchtgewichte. Also bleifreie Gewichte verwenden und dem Kunden den Grund erklären."
+    },
+    {
+     "id": "ak-ra-13",
+     "titel": "Radwechsel durch den Lehrling",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Lehrling montiert Zubehör-Leichtmetallräder: (1) Anlageflächen an der Nabe mit der Messingbürste gereinigt. (2) Die mitgelieferten Zentrierringe weggelassen, weil das Rad auch so auf die Nabe passt. (3) Kegelbundschrauben laut Gutachten verwendet. (4) Kreuzweise mit Drehmomentschlüssel nach Herstellervorgabe angezogen und den Kunden auf das Nachziehen hingewiesen. Welcher Schritt ist falsch?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Schritt 1: Reinigen der Anlageflächen an der Nabe",
+       "warum": "Saubere, plane und korrosionsfreie Anlageflächen sind vorgeschrieben."
+      },
+      {
+       "id": "b",
+       "text": "Schritt 2: Weglassen der mitgelieferten Zentrierringe"
+      },
+      {
+       "id": "c",
+       "text": "Schritt 3: Verwenden der Kegelbundschrauben laut Gutachten",
+       "warum": "Die Befestigungsmittel müssen genau zum Rad passen; das Gutachten legt sie fest."
+      },
+      {
+       "id": "d",
+       "text": "Schritt 4: Kreuzweises Anziehen mit dem Drehmomentschlüssel",
+       "warum": "Kreuzweise mit Drehmomentschlüssel und späteres Nachziehen sind richtig."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Sind Zentrierringe vorgesehen, dürfen die Räder nicht ohne die Ringe montiert werden, weil sonst die Zentrierung fehlt und das Rad unrund laufen kann. Alle anderen Schritte entsprechen der Montageanleitung des Radherstellers. Nach etwa 50 bis 100 km wird auf das vorgeschriebene Anzugsdrehmoment nachgezogen."
+    },
+    {
+     "id": "ak-ra-14",
+     "titel": "Beschädigtes Leichtmetallrad",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde ist mit dem Leichtmetallrad an einen Randstein gestoßen. Das Felgenhorn ist deutlich eingedrückt, das Rad hat Schlag. Er möchte, dass ein Betrieb es ausbeult, schweißt und neu lackiert. Wie berätst du ihn?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ausbeulen ist zulässig, wenn danach neu ausgewuchtet wird",
+       "warum": "Wuchten gleicht Masse aus, stellt aber das verformte und geschwächte Gefüge nicht wieder her."
+      },
+      {
+       "id": "b",
+       "text": "Schweißen ist zulässig, wenn die Naht danach poliert wird",
+       "warum": "Schweißen verändert das Gefüge; Polieren behebt das nicht."
+      },
+      {
+       "id": "c",
+       "text": "Rad ersetzen; aufbereitet werden nur oberflächliche Schäden"
+      },
+      {
+       "id": "d",
+       "text": "Pulverbeschichten genügt, weil die Schicht Risse sicher abdeckt",
+       "warum": "Eine Beschichtung verdeckt Risse, statt sie zu beseitigen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Nach der deutschen Richtlinie zur Aufbereitung von Leichtmetallrädern (wiedergegeben vom ADAC) sind Eingriffe ins Gefüge, Wärmebehandlung, Schweißen und Rückverformen ausgeschlossen; aufbereitet werden nur Schäden bis 1 mm Tiefe und höchstens 50 mm vom Felgenrand. Bei der Begutachtung in Österreich ist eine erhebliche Deformation des Felgenhorns ein schwerer Mangel bis Gefahr im Verzug. Das Rad gehört daher ersetzt."
+    },
+    {
+     "id": "ak-ra-15",
+     "titel": "Spikes am Fronttriebler",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde mit einem Pkw mit Vorderradantrieb will Spikesreifen nur vorne montiert haben, hinten sollen normale Winterreifen bleiben. Was gilt in Österreich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zulässig, weil nur die Vorderräder Antriebskräfte übertragen",
+       "warum": "Auch die Hinterräder übertragen Brems- und Seitenkräfte auf die Fahrbahn."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig, solange hinten Winterreifen gleicher Größe montiert sind",
+       "warum": "Die Regel verlangt Spikesreifen an allen Rädern, die Kräfte übertragen."
+      },
+      {
+       "id": "c",
+       "text": "Unzulässig; Spikesreifen gehören auf alle kraftübertragenden Räder"
+      },
+      {
+       "id": "d",
+       "text": "Unzulässig, weil Spikes nur auf der Hinterachse erlaubt sind",
+       "warum": "Es gibt keine Achsbeschränkung; verlangt werden Spikes an allen kraftübertragenden Rädern."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Nach § 4 Abs. 5 KDV 1967 dürfen Fahrzeuge nur dann Spikesreifen haben, wenn alle Räder, die Kräfte auf die Fahrbahn übertragen, Spikesreifen aufweisen; beim Pkw sind das alle vier Räder. Bei der Begutachtung ist „Spikesreifen nicht auf allen Rädern“ ein schwerer Mangel. Dazu gilt: nur bis 3 500 kg höchstem zulässigem Gesamtgewicht und nicht von Juni bis September."
+    },
+    {
+     "id": "ak-ra-16",
+     "titel": "Grenze bei der Begutachtung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Bei einem Pkw beträgt die gesetzlich geforderte Mindestprofiltiefe 1,6 mm. Unter welcher Profiltiefe liegt nach der Prüf- und Begutachtungsstellenverordnung Gefahr im Verzug vor? Gib den Grenzwert in mm an und runde auf zwei Nachkommastellen.",
+     "einheit": "mm",
+     "wert": 1.28,
+     "fehlbilder": [
+      {
+       "wert": 0.32,
+       "warum": "Das sind 20 % des Werts, also der Abstand zur Grenze, nicht die Grenze selbst."
+      },
+      {
+       "wert": 1.6,
+       "warum": "Unter 1,6 mm liegt ein Mangel vor; Gefahr im Verzug beginnt erst unter 80 % davon."
+      }
+     ],
+     "erklaerung": "Gefahr im Verzug gilt ab weniger als 80 % des gesetzlich geforderten Werts. 1,6 mm · 0,80 = 1,28 mm. Liegt die gemessene Profiltiefe unter 1,28 mm, ist das eine direkte und unmittelbare Gefährdung der Verkehrssicherheit; zwischen 1,28 mm und 1,6 mm liegt ein Mangel vor, aber noch keine Gefahr im Verzug."
+    },
+    {
+     "id": "ak-ra-17",
+     "titel": "Runflat nach Druckverlust",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Fahrzeug mit Runflat-Reifen kommt nach einer Druckwarnung. Der Kunde ist innerhalb der vom Hersteller angegebenen Notlaufstrecke geblieben. Laut Fahrzeugspeicher lag der Restdruck im Betrieb bei 0,6 bar (Beispielwert). Im Reifen steckt ein Nagel mitten in der Lauffläche. Wie entscheidest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Reparieren, weil die Notlaufstrecke eingehalten wurde",
+       "warum": "Beide Bedingungen zählen: Auch zu geringer Restdruck schließt die Reparatur aus."
+      },
+      {
+       "id": "b",
+       "text": "Ersetzen, weil der Restdruck im Betrieb unter 1,0 bar lag"
+      },
+      {
+       "id": "c",
+       "text": "Reparieren, weil der Nagel mitten in der Lauffläche sitzt",
+       "warum": "Die Lage allein genügt bei Runflat nicht; Restdruck und Strecke entscheiden zusätzlich."
+      },
+      {
+       "id": "d",
+       "text": "Ersetzen, weil Runflat-Reifen grundsätzlich nie reparierbar sind",
+       "warum": "Runflat-Reifen sind unter Bedingungen reparierbar; hier scheitert es am Restdruck."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach der Reparaturanleitung von REMA TIP TOP ist keine Reparatur möglich, wenn die maximale Fahrstrecke überschritten wurde oder der Restdruck im Betrieb unter 1,0 bar lag. Bei verstärkten Seitenwänden können dann Risse und Falten am Innerliner auftreten. Die Beurteilung erfolgt immer am demontierten Reifen."
+    },
+    {
+     "id": "ak-ra-18",
+     "titel": "Altes Ventil, neuer Reifen",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde lässt neue Reifen auf seine Leichtmetallfelgen montieren (Gummiventile, kein RDKS). Er fragt, ob die erst ein Jahr alten Ventile bleiben können.",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ja, Gummiventile halten so lange wie die Felge selbst",
+       "warum": "Ventile werden aus Sicherheitsgründen bei jedem Reifenwechsel erneuert, unabhängig vom Alter."
+      },
+      {
+       "id": "b",
+       "text": "Ja, es genügt, nur den Ventileinsatz zu erneuern",
+       "warum": "Der Einsatz ist nur ein Teil; der Gummikörper selbst muss erneuert werden."
+      },
+      {
+       "id": "c",
+       "text": "Nein, nur bei Winterreifen ist ein neues Ventil Pflicht",
+       "warum": "Die Regel gilt für jeden schlauchlosen Reifen, unabhängig von der Saison."
+      },
+      {
+       "id": "d",
+       "text": "Nein, Gummiventile werden bei jedem Reifenwechsel erneuert"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Snap-in-Ventile müssen bei jedem Reifenwechsel ersetzt werden; Continental verlangt beim Ersetzen schlauchloser Reifen aus Sicherheitsgründen immer neue Ventile. Bei vorgeschriebenen H-, V-, W- oder Y-Reifen ist zusätzlich die Herstellervorgabe zur Ventilabstützung zu beachten."
+    }
+   ],
+   "offen": [
+    {
+     "id": "ak-ra-o1",
+     "stufe": 2,
+     "frage": "Erkläre einem Lehrling, warum Pkw-Räder dynamisch ausgewuchtet werden, wie du dabei vorgehst und was das Ergebnis verfälschen kann.",
+     "erwartung": [
+      "Die dynamische Unwucht ist eine Kombination aus statischer Unwucht und Momentenunwucht, deshalb werden Pkw-Räder dynamisch in zwei Ebenen ausgewuchtet.",
+      "Bei der Momentenunwucht bleibt der Schwerpunkt auf der Achse, das Rad taumelt aber, und nur zwei Gewichte in zwei Ebenen gleichen das aus.",
+      "Das Rad muss zentrisch und ohne Verkanten aufgespannt werden, weil sonst das Wuchtergebnis verfälscht wird.",
+      "Die Maschine wählt Auswuchtmodus und Gewichteposition aus den erfassten Felgenmaßen, bei Stahlfelgen meist Schlag- oder Clipsgewichte am Rand, bei Alufelgen Klebegewichte innen.",
+      "Nach dem Anbringen der Gewichte folgt ein Kontrolllauf, und nach jeder Reifenmontage wird neu gewuchtet."
+     ]
+    },
+    {
+     "id": "ak-ra-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde kommt mit einem Nagel im Pkw-Reifen und fragt, ob der Reifen repariert werden kann. Beschreibe, wie du die Reparaturfähigkeit beurteilst und was rechtlich in Österreich gilt.",
+     "erwartung": [
+      "Zur Beurteilung wird der Reifen von der Felge demontiert und von innen begutachtet.",
+      "Reparierbar ist ein Pkw-Reifen nur, wenn das Loch kleiner als 6 mm ist, im mittleren Dreiviertel der Lauffläche liegt und die innere Struktur unbeschädigt ist.",
+      "Schäden an Seitenwand, Schulter oder Karkassenfäden sowie zuvor eingefülltes Pannendichtmittel schließen eine Reparatur aus.",
+      "Ein Stopfen von außen gilt nicht als vollständige Reparatur.",
+      "Nach § 4 Abs. 6 KDV 1967 darf der Reifen nur nach den Richtlinien des Erzeugers von einem berechtigten Gewerbetreibenden repariert werden, der für jeden Reifen eine schriftliche Bestätigung ausstellt.",
+      "Nach der Reparatur wird das Rad neu ausgewuchtet."
+     ]
+    },
+    {
+     "id": "ak-ra-o3",
+     "stufe": 2,
+     "frage": "Beschreibe die Montage eines neuen schlauchlosen Reifens auf eine Felge mit RDKS-Sensor und worauf du beim Aufpumpen achtest.",
+     "erwartung": [
+      "Vor der Demontage wird der Ventileinsatz herausgeschraubt, damit die Luft vollständig entweicht.",
+      "Montiert und demontiert wird von der Seite, die dem Tiefbett am nächsten liegt, und der Sensor bleibt mindestens 15 cm vom Mitnahmepunkt entfernt.",
+      "Ob der Sensor gewartet oder erneuert wird, richtet sich nach der Herstellervorgabe, und ein mit Dichtmittel benetzter Sensor wird ausgetauscht.",
+      "Wulste werden mit Montagepaste eingestrichen, nie mit Fett oder Pasten auf Silikon-, Mineralöl- oder Lösungsmittelbasis.",
+      "Aufgepumpt wird gesichert oder im Sicherheitskäfig, wobei der Springdruck 3,3 bar und der Setzdruck 4,0 bar nicht überschreiten dürfen.",
+      "Danach werden der Wulstsitz kontrolliert, der Betriebsdruck eingestellt und das Rad dynamisch gewuchtet."
+     ]
+    },
+    {
+     "id": "ak-ra-o4",
+     "stufe": 3,
+     "frage": "Ein Kunde will statt der Serienstahlräder Leichtmetallräder. Berate ihn zu den Werkstoffen und Herstellverfahren und nenne, was vor und bei der Montage technisch zu beachten ist.",
+     "erwartung": [
+      "Stahlräder sind günstig und haben gute Gebrauchseigenschaften, Leichtmetallräder werden gegossen, im Flowforming-Verfahren hergestellt oder geschmiedet.",
+      "Beim Flowforming wird das Felgenbett eines Gussrads heiß ausgewalzt und verdichtet, wodurch das Rad leichter und fester wird, und Schmiederäder sparen nochmals Gewicht.",
+      "Leichtere Räder wirken sich besonders aus, weil Räder zu den ungefederten und rotierenden Massen zählen.",
+      "Magnesium ist sehr leicht, aber kerbempfindlich und korrosionsanfällig.",
+      "Tragfähigkeits- und Geschwindigkeitsindex der Reifen müssen mindestens den Werten im Typenschein entsprechen, und die Freigängigkeit muss in allen Belastungszuständen gewährleistet sein.",
+      "Schrauben oder Muttern müssen genau zum Rad passen, vorgesehene Zentrierringe werden nicht weggelassen, und angezogen wird kreuzweise nach Herstellervorgabe."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Tiefbettfelge",
+     "kurz": "Einteilige Pkw-Felge mit vertieftem Bett, in das der Wulst bei der Montage rutscht; „x“ in der Felgenbezeichnung."
+    },
+    {
+     "wort": "Hump",
+     "kurz": "Umlaufende Erhöhung der Felgenschulter, die den Wulst schlauchloser Reifen bei Minderdruck festhält; H2 = Doppelhump."
+    },
+    {
+     "wort": "Maulweite",
+     "kurz": "Innerer Abstand der beiden Felgenhörner, die erste Zahl der Felgenbezeichnung."
+    },
+    {
+     "wort": "Springdruck",
+     "kurz": "Druck, bei dem der Wulst über den Hump auf die Schulter springt; beim Pkw höchstens 3,3 bar."
+    },
+    {
+     "wort": "Setzdruck",
+     "kurz": "Druck, mit dem der Wulst nach dem Springen sauber an Schulter und Horn gesetzt wird; höchstens 4,0 bar."
+    },
+    {
+     "wort": "Statische Unwucht",
+     "kurz": "Schwerpunkt liegt neben der Drehachse; das Rad pendelt mit der schweren Seite nach unten."
+    },
+    {
+     "wort": "Momentenunwucht",
+     "kurz": "Zwei gegenüberliegende Unwuchten in verschiedenen Ebenen; Schwerpunkt auf der Achse, das Rad taumelt."
+    },
+    {
+     "wort": "Dynamische Unwucht",
+     "kurz": "Kombination aus statischer Unwucht und Momentenunwucht; Ausgleich in zwei Ebenen."
+    },
+    {
+     "wort": "Matching",
+     "kurz": "Verdrehen des Reifens auf der Felge, damit sich Höhenschlag oder Unwucht von Reifen und Felge ausgleichen."
+    },
+    {
+     "wort": "Kombi-Reparaturkörper",
+     "kurz": "Einteiliges Reparaturteil, das Pflaster und Füllung des Schadenkanals vereint; nur für Stichverletzungen in der Lauffläche."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Fliehkraft einer Unwucht",
+     "formel": "F = m · r · ω²",
+     "einheiten": "F in N, m in kg, r in m, ω in 1/s",
+     "beispiel": "Rechenbeispiel: 0,030 kg · 0,20 m · (111,1 1/s)² = 74 N."
+    },
+    {
+     "name": "Winkelgeschwindigkeit des Rads",
+     "formel": "ω = v : Rollradius",
+     "einheiten": "v in m/s, Rollradius in m, ω in 1/s",
+     "beispiel": "Rechenbeispiel: 120 km/h = 33,3 m/s; 33,3 m/s : 0,30 m = 111,1 1/s."
+    },
+    {
+     "name": "Gleiche Ausgleichswirkung",
+     "formel": "m1 · r1 = m2 · r2",
+     "einheiten": "m in g, r in mm",
+     "beispiel": "Rechenbeispiel: 45 g · 190 mm : 171 mm = 50 g."
+    }
+   ]
+  }
+ ]
+}

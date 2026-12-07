@@ -92,6 +92,19 @@ Nächstes?“ mit konkreten Beobachtungen), ≥ 1 reihenfolge, ≥ 1 zahl, wenn 
 Typische Meisterprüfungsfragen (Fachgespräch Modul 2, schriftlich Modul 3) abdecken: Kunde informieren, Recht anwenden,
 Diagnose begründen, Arbeit planen.
 
+## Lange Prüfungsfälle (optional: `langfaelle`)
+Eine Datei darf neben `themen` ein Feld `langfaelle` haben (derzeit `inhalte/langfaelle.json`). Ein langer Fall ist ein
+Kundenauftrag über mehrere Schritte wie in Modul 3:
+- `id` mit Präfix `lf-`, `titel`, `gegenstand` (`m3ft`, `m3pz`, `m3fk` oder `m3sk`), `stufe`, `themen` (vorhandene
+  Themen-IDs), optional `"hv": true` (dann muss die `ausgangslage` „Qualifikation“ nennen; die App zeigt den
+  Sicherheitshinweis oben).
+- `ausgangslage`: Kunde, Fahrzeug, Beanstandung; Messwerte als Rechenbeispiel kennzeichnen.
+- `schritte`: 4–7 Fälle im Format oben, zusätzlich `phase` (Annahme, Kunde, Messung, Diagnose, Befund, Bewertung,
+  Kalkulation, Kostenvoranschlag, Recht) und `belege`: Liste von FACTS-Schlüsseln `"gruppe.key"` (z. B.
+  `"bereich_service.ust"`, `"hv.cpTastgrad"`), auf denen der Schritt beruht. Ein Test verlangt, dass jeder Schlüssel
+  existiert. Schritte, die nur auf Thementexten beruhen, haben `"belege": []`.
+- Keine neuen Fachaussagen in Langfällen: Werte und Regeln kommen aus `werte` oder aus geprüften Thementexten.
+
 ## Selbstkontrolle (vor dem Abliefern)
 - Jede Zahl in Texten und Fällen steht in `werte` (mit Quelle) oder ist als Rechenbeispiel gekennzeichnet.
 - Jede `zahl`-Lösung nachgerechnet (mit node), Rundung passt zur Toleranz.

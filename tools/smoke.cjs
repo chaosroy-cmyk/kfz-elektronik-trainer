@@ -829,6 +829,87 @@ server.listen(0, "127.0.0.1", async () => {
       pruefe(!/undefined|NaN/.test(await txt("main")) && (await txt("main")).length > 1500, "Neues Thema " + id + " wird angezeigt");
     }
 
+    // M9: Meisterarbeit-Trainer (Modul 1 Teil B)
+    await p.goto(base + "index.html#/meisterarbeit"); await p.waitForSelector("#maB");
+    pruefe(/4 bis 7/.test(await txt("main")) && /16 Stunden/.test(await txt("main")) && /keine Note/.test(await txt("main")), "Meisterarbeit: Start nennt Wahl 4 bis 7, 16 h und Grenze der App");
+    await p.selectOption("#maAnzahl", "5"); await p.click("#maB"); await p.waitForSelector(".ma-plan");
+    pruefe((await p.$$(".ma-plan .ma-min")).length === 15 && (await p.$$(".ma-plan .badge")).length === 5, "Meisterarbeit KFZ-Technik: 10 Pflicht- und 5 Wahl-Lernergebnisse");
+    pruefe(/§ 8 Abs\. 1 Z 1/.test(await txt(".ma-plan")) && /§ 8 Abs\. 1 Z 10/.test(await txt(".ma-plan")), "Meisterarbeit: Lernergebnisse mit Fundstelle");
+    pruefe(/15 Aufträge noch ohne Zeit/.test(await txt("#maZeit")), "Zeitplan: noch leer");
+    const mins = await p.$$(".ma-min");
+    for (const m of mins) await m.fill("70");
+    pruefe(/Zu lang/.test(await txt("#maZeit")) && /17:00 h/.test(await txt("#maZeit")), "Zeitplan: 15 × 70 min = 17:30 h ist länger als das Ende nach 17 h");
+    for (const m of mins) await m.fill("60");
+    pruefe(/Plan passt/.test(await txt("#maZeit")) && /Reserve 1:00 h/.test(await txt("#maZeit")), "Zeitplan: 15 × 60 min passt, Reserve 1 h");
+    await shot("meisterarbeit-plan.png");
+    await p.goto(base + "index.html#/meisterarbeit/7"); await p.waitForSelector(".ma-karte");
+    pruefe(/HV-Ausbildung/.test(await txt("main")) && (await txt("main")).indexOf("HV-Ausbildung") < (await txt("main")).indexOf("Er/Sie ist in der Lage"), "Meisterarbeit Z 7 (Laden für Elektrofahrzeuge): HV-Hinweis oben");
+    pruefe((await p.$$(".ma-karte textarea")).length === 6 && (await p.$$(".fg-krit")).length === 6, "Auftrag: Arbeitskarte mit 6 Feldern, Selbstkontrolle mit 6 Kriterien");
+    await p.fill("[data-feld='befund']", "Ruhestrom gemessen\nSollwert laut Herstellerunterlage");
+    await p.check(".fg-krit input[value='2']");
+    await p.reload(); await p.waitForSelector(".ma-karte");
+    pruefe((await p.inputValue("[data-feld='befund']")).startsWith("Ruhestrom gemessen") && await p.isChecked(".fg-krit input[value='2']"), "Arbeitskarte und Selbstkontrolle bleiben nach dem Neuladen erhalten");
+    await shot("meisterarbeit-auftrag.png");
+    await p.goto(base + "index.html#/meisterarbeit/ende"); await p.waitForSelector("#maBeenden");
+    await p.click("#maBeenden"); await p.waitForSelector(".ma-druck");
+    pruefe(/1 von 15 ausgefüllt/.test(await txt("main")) && /Ruhestrom gemessen/.test(await txt(".ma-druck")) && /keine Note/.test(await txt("main")), "Meisterarbeit: Auswertung mit Arbeitskarten, ohne Note");
+    pruefe(!/undefined|NaN/.test(await txt("main")), "Meisterarbeit: Auswertung ohne undefined/NaN");
+    await p.goto(base + "index.html#/meisterarbeit/3"); await p.waitForSelector(".ma-karte");
+    pruefe(await p.isDisabled(".ma-karte textarea"), "Nach dem Beenden gesperrt");
+    await p.goto(base + "index.html#/meisterarbeit"); await p.waitForSelector("#maA");
+    await p.click("#maA"); await p.waitForSelector(".ma-plan");
+    pruefe((await p.$$(".ma-plan .ma-min")).length === 2 && /§ 7 Abs\. 1 Z 2/.test(await txt(".ma-plan")), "Meisterarbeit Verarbeitungs- und Verbindungstechniken: 2 Lernergebnisse nach § 7");
+    await p.evaluate(() => localStorage.removeItem("kfz-elektronik-trainer.meisterarbeit"));
+
+    // M10: Lange Prüfungsfälle Modul 3
+    await p.goto(base + "index.html#/langfall"); await p.waitForSelector(".karten");
+    pruefe((await p.$$("a.karte[href^='#/langfall/']")).length === 5, "Lange Prüfungsfälle: 5 Fälle in der Liste");
+    const lfLoesung = async (id) => p.evaluate((x) => { const f = window.KERN.LANGFAELLE.flatMap((l) => l.schritte).find((s) => s.id === x); return f.typ === "zahl" ? String(f.wert).replace(".", ",") : f.loesung; }, id);
+    const lfSchritt = async (richtig) => {
+      const id = await p.getAttribute("#antwort", "data-fall"), w = await lfLoesung(id);
+      if (await p.$("#zahlWert")) await p.fill("#zahlWert", richtig ? w : "1");
+      else if (richtig) await p.check("#antwort input[value='" + w + "']");
+      else await p.check("#antwort input:not([value='" + w + "'])");
+      await p.click("#pruefen"); await p.waitForSelector("#lfWeiter");
+      return id;
+    };
+    await p.goto(base + "index.html#/langfall/lf-laden"); await p.waitForSelector("#pruefen");
+    const lfText = await txt("main");
+    pruefe(/HV-Ausbildung/.test(lfText) && lfText.indexOf("HV-Ausbildung") < lfText.indexOf("Ausgangslage"), "Langfall Laden: HV-Hinweis über der Ausgangslage");
+    pruefe(/Schritt 1 von 5/.test(lfText) && /Messung/.test(await txt(".lf-schritt")), "Langfall: Schritt und Phase sichtbar");
+    await p.fill("#zahlWert", "13,0"); await p.click("#pruefen"); await p.waitForSelector("#lfWeiter");
+    pruefe(/Richtig!/.test(await txt("#rueck")) && /Belegt durch/.test(await txt("#rueck")) && (await p.$$(".lf-belege a[href^='http']")).length > 0, "Langfall: 13,0 A richtig, Belege mit Quelle");
+    await shot("langfall-schritt.png");
+    await p.reload(); await p.waitForSelector("#lfWeiter");
+    pruefe(await p.isDisabled("#pruefen") && (await p.inputValue("#zahlWert")) === "13,0", "Langfall: beantworteter Schritt bleibt nach dem Neuladen erhalten");
+    await p.click("#lfWeiter"); await p.waitForSelector(".lf-verlauf");
+    pruefe(/Schritt 2 von 5/.test(await txt("main")) && /Ausgangslage/.test(await txt("main")), "Langfall: Ausgangslage bleibt bei Schritt 2 oben");
+    await lfSchritt(true); await p.click("#lfWeiter");
+    await lfSchritt(false); pruefe(/Nicht ganz/.test(await txt("#rueck")) && (await p.$$("#rueck .warum")).length === 1, "Langfall: falsche Antwort mit Begründung"); await p.click("#lfWeiter");
+    await lfSchritt(true); await p.click("#lfWeiter");
+    await lfSchritt(true); await p.click("#lfWeiter"); await p.waitForSelector("#lfNeu");
+    pruefe(/4 von 5/.test(await txt("main")) && /HV-Ausbildung/.test(await txt("main")) && !/undefined|NaN/.test(await txt("main")), "Langfall: Auswertung 4 von 5, ohne undefined/NaN");
+    pruefe(JSON.parse(await p.evaluate(() => localStorage.getItem("kfz-elektronik-trainer.v1"))).langfaelle["lf-laden"].richtig === 4, "Langfall: Ergebnis im Fortschritt gespeichert");
+    for (const id of ["lf-ruhestrom", "lf-bremse", "lf-totalschaden", "lf-partikelfilter"]) {
+      await p.goto(base + "index.html#/langfall/" + id); await p.waitForSelector("#pruefen");
+      let ok = !/HV-Ausbildung/.test(await txt("main")), n = 0;
+      while (await p.$("#pruefen")) {
+        await lfSchritt(true); n++;
+        ok = ok && /Richtig!/.test(await txt("#rueck")) && !/undefined|NaN/.test(await txt("main"));
+        await p.click("#lfWeiter"); await p.waitForTimeout(30);
+      }
+      pruefe(ok && n >= 4 && new RegExp(n + " von " + n).test(await txt("main")), "Langfall " + id + ": alle " + n + " Schritte mit der Lösung richtig");
+    }
+    await p.goto(base + "index.html#/fortschritt"); await p.waitForSelector(".ga-tab");
+    pruefe(/Lange Prüfungsfälle/.test(await txt("main")), "Fortschritt zeigt lange Prüfungsfälle");
+    await p.goto(base + "index.html#/langfall/lf-laden"); await p.waitForSelector("#lfNeu");
+    await p.click("#lfNeu"); await p.waitForSelector("#pruefen");
+    pruefe(/Schritt 1 von 5/.test(await txt("main")), "Langfall: noch einmal von vorn");
+    await p.goto(base + "index.html#/langfall/gibtsnicht"); await p.waitForSelector("main h2");
+    pruefe(/nicht gefunden/.test(await txt("main")), "Langfall: unbekannte ID");
+    await p.evaluate(() => sessionStorage.clear());
+
+
     await p.goto(base + "index.html#/fortschritt");
     const [dl] = await Promise.all([p.waitForEvent("download"), p.click("#exp")]);
     const exp = JSON.parse(fs.readFileSync(await dl.path(), "utf8"));

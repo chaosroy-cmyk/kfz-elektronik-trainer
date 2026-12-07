@@ -97,6 +97,8 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 | M6 ✅ | Karosserie, Werkstoffe und Verbindungstechnik, Verglasung, Umbauten und Typisierung | Bereich 2, Modul 1 B |
 | M7 ✅ | Arbeitssicherheit, Umweltschutz, Recht (ASchG, AWG, Altfahrzeuge, Klimagase) | Bereich 8 |
 | M8 ✅ | Fachgespräch-Trainer Modul 2 und Probeprüfungen Modul 3 mit den Zeiten der MPO | Module 2 und 3 |
+| M9 ✅ | Meisterarbeit-Trainer: Lernergebnisse nach §§ 7, 8, Wahl 4 bis 7, Zeitplan, Arbeitskarte, Selbstkontrolle nach den Bewertungskriterien | Modul 1 B |
+| M10 ✅ | Lange Prüfungsfälle: fünf Kundenaufträge über Annahme, Messung, Diagnose, Kostenvoranschlag und Rechtsfrage | Modul 3 |
 | P13 ✅ | Hochvolt vertiefen: HV-Batterie und BMS, Schütze und Vorladung, E-Maschine und Wechselrichter, DC/DC, Laden AC/DC, Hybridarten; Labore Vorladung und Ladesignal | Bereich 5 |
 
 Modul 4 (Ausbilderprüfung) und Modul 5 (Unternehmerprüfung) haben eigene Prüfungsordnungen und sind nicht
@@ -109,4 +111,7 @@ gelten seit M8 in den Probeprüfungen, die nach Lernergebnissen ziehen und je Le
 die Meisterprüfungsstelle.
 
 **Grenze der App:** Modul 1 ist eine praktische Prüfung von zusammen bis zu 30 Stunden. Die App kann Diagnosestrategie,
-Arbeitsplanung und Theorie trainieren, aber nicht die Arbeit am Fahrzeug ersetzen.
+Arbeitsplanung und Theorie trainieren, aber nicht die Arbeit am Fahrzeug ersetzen. Der Meisterarbeit-Trainer (M9) übt
+Zeiteinteilung und Dokumentation nach den Lernergebnissen und Bewertungskriterien der §§ 7, 8; Sollwerte und
+Arbeitsabläufe kommen in der Prüfung aus den Herstellerunterlagen. Die langen Prüfungsfälle (M10) geben Antworten zur
+Auswahl vor, während Modul 3 offene Aufgaben stellt; sie üben den Zusammenhang der Schritte, nicht das freie Formulieren.

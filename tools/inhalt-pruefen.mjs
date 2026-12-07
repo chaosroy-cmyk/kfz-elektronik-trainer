@@ -41,17 +41,24 @@ for (const t of d.themen || []) {
   const fa = t.faelle || [];
   if (fa.length < 8) F(wo + ": nur " + fa.length + " Fälle (mind. 8)");
   const typen = { auswahl: 0, zahl: 0, reihenfolge: 0 }; let s3 = 0;
-  for (const f of fa) {
-    const fw = wo + " Fall " + f.id;
+  for (const f of fa) { if (pruefeFall(f, wo + " Fall " + f.id, typen)) s3++; }
+  if (typen.auswahl < 4) F(wo + ": weniger als 4 Auswahlfälle");
+  if (typen.reihenfolge < 1) F(wo + ": kein Reihenfolge-Fall");
+  if (s3 < 2) F(wo + ": weniger als 2 Fälle stufe 3");
+  if (typen.zahl < 1) W(wo + ": kein Zahl-Fall");
+}
+/** Ein Fall (auch ein Schritt eines langen Prüfungsfalls). Ergebnis: true bei stufe 3. */
+function pruefeFall(f, fw, typen) {
+  {
     if (!f.id || ids.has(f.id)) F(fw + ": id fehlt/doppelt"); ids.add(f.id);
-    if (!(f.typ in typen)) { F(fw + ": typ ungültig"); continue; }
+    if (!(f.typ in typen)) { F(fw + ": typ ungültig"); return false; }
     typen[f.typ]++;
-    if (![1, 2, 3].includes(f.stufe)) F(fw + ": stufe 1/2/3 fehlt"); if (f.stufe === 3) s3++;
+    if (![1, 2, 3].includes(f.stufe)) F(fw + ": stufe 1/2/3 fehlt");
     txt(f.titel, fw + ".titel"); txt(f.symptom, fw + ".symptom"); txt(f.erklaerung, fw + ".erklaerung");
     if (f.typ === "auswahl") {
       const a = f.antworten || [];
       if (a.length < 3 || a.length > 5) F(fw + ": 3–5 Antworten nötig");
-      const ri = a.find(x => x.id === f.loesung); if (!ri) { F(fw + ": loesung passt zu keiner Antwort"); continue; }
+      const ri = a.find(x => x.id === f.loesung); if (!ri) { F(fw + ": loesung passt zu keiner Antwort"); return f.stufe === 3; }
       if (new Set(a.map(x => x.id)).size !== a.length) F(fw + ": Antwort-ids doppelt");
       for (const x of a) { txt(x.text, fw + " Antwort " + x.id); if (x.id !== f.loesung) txt(x.warum, fw + " warum bei " + x.id); }
       const L = ri.text.length, D = Math.max(...a.filter(x => x !== ri).map(x => x.text.length));
@@ -71,10 +78,31 @@ for (const t of d.themen || []) {
       if (new Set(s.map(x => x.id)).size !== s.length) F(fw + ": Schritt-ids doppelt");
     }
   }
-  if (typen.auswahl < 4) F(wo + ": weniger als 4 Auswahlfälle");
-  if (typen.reihenfolge < 1) F(wo + ": kein Reihenfolge-Fall");
-  if (s3 < 2) F(wo + ": weniger als 2 Fälle stufe 3");
-  if (typen.zahl < 1) W(wo + ": kein Zahl-Fall");
+  return f.stufe === 3;
+}
+// Lange Prüfungsfälle (Modul 3): Ausgangslage und 4–7 Schritte, jeder Schritt ist ein Fall nach den Regeln oben.
+// belege: Fachwerte „gruppe.key“ (FACTS-Gruppe, z. B. bereich_service.ust); ob sie existieren, prüft tools/test-engine.mjs.
+const PHASEN = new Set(["Annahme", "Kunde", "Messung", "Diagnose", "Befund", "Bewertung", "Kalkulation", "Kostenvoranschlag", "Recht"]);
+for (const l of d.langfaelle || []) {
+  const wo = "Langfall " + l.id;
+  if (!/^lf-[a-z0-9-]+$/.test(l.id || "") || ids.has(l.id)) F(wo + ": id ungültig/doppelt"); ids.add(l.id);
+  txt(l.titel, wo + ".titel"); txt(l.ausgangslage, wo + ".ausgangslage");
+  if (!["m3ft", "m3pz", "m3fk", "m3sk"].includes(l.gegenstand)) F(wo + ": gegenstand ungültig");
+  if (!Array.isArray(l.themen) || !l.themen.length) F(wo + ": themen fehlen");
+  if (/'/.test(l.ausgangslage + l.titel)) F(wo + ": Apostroph ' im Text");
+  if (!/Rechenbeispiel/.test(l.ausgangslage)) W(wo + ": Ausgangslage nennt kein Rechenbeispiel");
+  if (l.hv && !/Qualifikation/.test(l.ausgangslage)) F(wo + ": HV-Fall ohne Hinweis auf Qualifikation in der Ausgangslage");
+  const st = l.schritte || [];
+  if (st.length < 4 || st.length > 7) F(wo + ": 4–7 Schritte nötig");
+  const typen = { auswahl: 0, zahl: 0, reihenfolge: 0 };
+  for (const f of st) {
+    const fw = wo + " Schritt " + f.id;
+    if (!PHASEN.has(f.phase)) F(fw + ": phase ungültig " + f.phase);
+    if (!Array.isArray(f.belege) || f.belege.some(b => !/^[a-zA-Z_]+\.[a-zA-Z0-9]+$/.test(b))) F(fw + ": belege ungültig");
+    if (/'/.test(JSON.stringify(f))) F(fw + ": Apostroph ' im Text");
+    pruefeFall(f, fw, typen);
+  }
+  if (!typen.auswahl || !typen.zahl) W(wo + ": ohne Rechen- oder ohne Auswahlschritt");
 }
 console.log(fehler.length ? "FEHLER:\n- " + fehler.join("\n- ") : "Keine Formfehler.");
 if (warn.length) console.log("Hinweise:\n- " + warn.join("\n- "));

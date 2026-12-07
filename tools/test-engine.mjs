@@ -1368,8 +1368,8 @@ test("Paket M8: Lernergebnisse, Zeiten und Themen-Zuordnung der Module 2 und 3",
   const bekannt = new Set(K.MEISTER_BEREICHE.flatMap((b) => b.themen));
   [...K.LE_2A, ...K.LE_2B].forEach((x) => { assert.ok(x.themen.length, "LE " + x.nr + " ohne Thema"); x.themen.forEach((t) => assert.ok(bekannt.has(t), "LE " + x.nr + ": Thema " + t + " unbekannt")); });
   // Zeiten und Anzahlen kommen aus FACTS.meister (MPO §§ 10, 11, 13–16)
-  assert.deepEqual(j(K.meisterZeit("m2a")), { minuten: 20, ende: 30, leAuswahl: null, wahl: 0 });
-  assert.deepEqual(j(K.meisterZeit("m2b")), { minuten: 45, ende: 60, leAuswahl: [10, 18], wahl: 0 });
+  assert.deepEqual(j(K.meisterZeit("m2a")), { minuten: 20, ende: 30, leAuswahl: null, wahl: 0, wahlAuswahl: null });
+  assert.deepEqual(j(K.meisterZeit("m2b")), { minuten: 45, ende: 60, leAuswahl: [10, 18], wahl: 0, wahlAuswahl: null });
   assert.deepEqual([["m3ft", 120, 140], ["m3pz", 120, 140], ["m3fk", 60, 90], ["m3sk", 45, 60]].map(([k]) => { const z = K.meisterZeit(k); return [k, z.minuten, z.ende]; }),
     [["m3ft", 120, 140], ["m3pz", 120, 140], ["m3fk", 60, 90], ["m3sk", 45, 60]]);
   assert.equal(K.PROBE.m3ft.le.length, 12); assert.equal(K.PROBE.m3ft.wahl.length, 6); assert.equal(K.meisterZeit("m3ft").wahl, 3);
@@ -1405,6 +1405,100 @@ test("Paket M8: Lernergebnisse ziehen, Fälle ohne Doppel, Selbsteinschätzung",
   const r = K.fachgespraechAuswerten("m2a", [1, 2, 3], { 1: { "kundengerechte Kommunikation": 2 }, 2: { "kundengerechte Kommunikation": 0 } });
   assert.deepEqual(j(r["kundengerechte Kommunikation"]), { n: 3, sicher: 1, teilweise: 0, unsicher: 1, offen: 1 });
   assert.deepEqual(j(r["fachliche Kompetenz und Richtigkeit"]), { n: 3, sicher: 0, teilweise: 0, unsicher: 0, offen: 3 }, "nicht bewertet = offen, nicht unsicher");
+});
+
+test("Paket M9: Meisterarbeit – Lernergebnisse nach §§ 7, 8, Wahl 4 bis 7, Zeitplan", () => {
+  const MA = K.MEISTERARBEIT;
+  // Zeiten aus FACTS.meister (§ 7 Abs. 3: 8 h / 9 h; § 8 Abs. 4: 16 h / 17 h; § 8 Abs. 2: 4 bis 7)
+  assert.deepEqual(j(K.meisterZeit("m1b1")), { minuten: 480, ende: 540, leAuswahl: null, wahl: 0, wahlAuswahl: null });
+  assert.deepEqual(j(K.meisterZeit("m1b2")), { minuten: 960, ende: 1020, leAuswahl: null, wahl: 0, wahlAuswahl: [4, 7] });
+  assert.equal(MA.m1b1.le.length, 2); assert.equal(MA.m1b2.le.length, 10); assert.equal(MA.m1b2.wahl.length, 10);
+  assert.equal(MA.m1b1.kriterien.length, 6);
+  MA.m1b2.kriterien.forEach((k) => assert.ok(K.MA_LEITFRAGEN[k], "Leitfrage für " + k));
+  // Bezug auf § 11 Abs. 3: jede Nummer nur einmal, Abs. 1 und Abs. 2 überschneiden sich nicht
+  const bs = [...MA.m1b2.le, ...MA.m1b2.wahl].map((x) => x.b);
+  assert.equal(new Set(bs).size, 20);
+  // § 8 Abs. 2 Z 7 weicht im Wortlaut von § 11 Abs. 3 Z 17 ab („sowie“ statt „/“)
+  const z7 = K.meisterarbeitLEs("m1b2", 7, 1).concat(K.meisterarbeitLEs("m1b2", 7, 2), K.meisterarbeitLEs("m1b2", 7, 3), K.meisterarbeitLEs("m1b2", 7, 4))
+    .find((x) => x.ref === "§ 8 Abs. 2 Z 7");
+  if (z7) { assert.match(z7.text, /prüfen sowie einfache Reparaturen/); assert.doesNotMatch(z7.text, /\//); }
+  assert.match(K.LE_2B[16].text, / \/ einfache/);
+  // Ziehen: Pflicht immer, Wahl auf 4 bis 7 begrenzt, gleicher Seed = gleiches Ergebnis, Reihenfolge der Verordnung
+  for (const [n, soll] of [[0, 4], [4, 4], [6, 6], [7, 7], [12, 7]]) {
+    const les = K.meisterarbeitLEs("m1b2", n, 5);
+    assert.equal(les.length, 10 + soll, "Wahl " + n);
+    assert.equal(les.filter((x) => x.wahl).length, soll);
+    assert.equal(new Set(les.map((x) => x.id)).size, les.length);
+  }
+  const a = K.meisterarbeitLEs("m1b2", 5, 77);
+  assert.deepEqual(j(a), j(K.meisterarbeitLEs("m1b2", 5, 77)));
+  assert.deepEqual([...a.slice(0, 10).map((x) => x.ref)], [...MA.m1b2.le.map((x) => "§ 8 " + x.ref)]);
+  const wahlRefs = MA.m1b2.wahl.map((x) => "§ 8 " + x.ref), gezogen = a.filter((x) => x.wahl).map((x) => wahlRefs.indexOf(x.ref));
+  assert.deepEqual([...gezogen], [...gezogen].sort((x, y) => x - y), "Wahl in der Reihenfolge der Verordnung");
+  const varianten = new Set(); for (let s = 0; s < 30; s++) varianten.add(K.meisterarbeitLEs("m1b2", 4, s).filter((x) => x.wahl).map((x) => x.ref).join("|"));
+  assert.ok(varianten.size > 5);
+  assert.equal(K.meisterarbeitLEs("m1b1", 7, 1).length, 2, "§ 7 hat keine Wahl-Lernergebnisse");
+  // Themen jedes Lernergebnisses existieren
+  const bekannt = new Set(K.MEISTER_BEREICHE.flatMap((b) => b.themen));
+  K.meisterarbeitLEs("m1b2", 7, 9).forEach((le) => le.themen.forEach((t) => assert.ok(bekannt.has(t), le.ref + ": " + t)));
+  // Zeitplan
+  const les = K.meisterarbeitLEs("m1b1", 0, 1), [x, y] = les.map((l) => l.id);
+  assert.equal(K.zeitplanPruefen("m1b1", les, {}).status, "unvollstaendig");
+  assert.deepEqual(j(K.zeitplanPruefen("m1b1", les, { [x]: 240, [y]: 200 })), { summe: 440, offen: 0, geplant: 480, ende: 540, reserve: 40, status: "passt" });
+  assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: 300, [y]: 200 }).status, "ueberPlan");
+  assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: 300, [y]: 300 }).status, "ueberEnde");
+  assert.equal(K.zeitplanPruefen("m1b1", les, { [x]: -5, [y]: NaN }).offen, 2, "ungültige Minuten zählen als offen");
+  // Selbsteinschätzung: gleiche Auswertung wie beim Fachgespräch
+  const r = K.selbstAuswerten(["A", "B"], ["x", "y"], { x: { A: 2, B: 1 }, y: { A: 0 } });
+  assert.deepEqual(j(r), { A: { n: 2, sicher: 1, teilweise: 0, unsicher: 1, offen: 0 }, B: { n: 2, sicher: 0, teilweise: 1, unsicher: 0, offen: 1 } });
+  // Arbeitskarte: eindeutige Schlüssel, Bezug angegeben
+  assert.equal(new Set(K.MA_ARBEITSKARTE.map((f) => f.key)).size, K.MA_ARBEITSKARTE.length);
+  K.MA_ARBEITSKARTE.forEach((f) => assert.ok(f.bezug && f.hinweis && f.titel));
+});
+
+test("Paket M10: Lange Prüfungsfälle – Belege lösen auf, Rechenwerte stimmen, Auswertung", () => {
+  const L = K.LANGFAELLE, F = K.FACTS;
+  assert.equal(L.length, 5);
+  assert.equal(new Set(L.map((l) => l.id)).size, L.length);
+  const themen = new Set(K.MEISTER_BEREICHE.flatMap((b) => b.themen));
+  const fallIds = new Set(Object.values(K.AUFGABEN).flatMap((a) => a.map((f) => f.id)));
+  const schrittIds = new Set();
+  for (const l of L) {
+    assert.ok(["m3ft", "m3pz", "m3fk", "m3sk"].includes(l.gegenstand), l.id);
+    l.themen.forEach((t) => assert.ok(themen.has(t), l.id + ": Thema " + t));
+    assert.ok(l.schritte.length >= 4 && l.schritte.length <= 7, l.id);
+    if (l.hv) assert.match(l.ausgangslage, /Qualifikation/);
+    for (const f of l.schritte) {
+      assert.ok(!schrittIds.has(f.id) && !fallIds.has(f.id), "Schritt-ID eindeutig: " + f.id);
+      schrittIds.add(f.id);
+      assert.equal(f.setup.ohneLabor, true); assert.notEqual(f.typ, "auswahl");
+      K.langfallBelege(f).forEach((b) => assert.ok(b.e, f.id + ": Beleg " + b.key));
+      if (f.antworten) {
+        const r = f.antworten.find((x) => x.id === f.loesung);
+        assert.ok(r, f.id + ": Lösung unter den Antworten");
+        f.antworten.filter((x) => x.id !== f.loesung).forEach((x) => assert.ok(x.warum, f.id + ": warum zu " + x.id));
+      }
+    }
+  }
+  // Rechenwerte unabhängig aus FACTS und Modellen nachrechnen
+  const wert = (id) => L.flatMap((l) => l.schritte).find((f) => f.id === id).wert;
+  const ust = 1 + F.bereich_service.ust.v / 100;
+  assert.ok(Math.abs(wert("lf-ru-2") - 0.180 * 3 * 24) < 1e-9, "Ruhestrom 180 mA · 72 h");
+  assert.ok(Math.abs(wert("lf-ru-5") - (1.5 * 110 + 40 * 1.3) * ust) < 1e-9, "KV Alarmanlage");
+  assert.ok(Math.abs(wert("lf-br-1") - 2550 / 3400 * 100) < 1e-9);
+  assert.ok(wert("lf-br-1") < F.bereich_fahrwerk.lrLM.v, "75 % liegt unter dem Wert für den leichten Mangel");
+  assert.ok(Math.abs(wert("lf-br-3") - (2550 + 3400 + 1250 + 1300) / (1600 * F.bereich_fahrwerk.g.v) * 100) < 1e-9, "Abbremsung");
+  assert.ok(Math.abs(wert("lf-ts-2") - (3200 + 18 * 120 + 1150) * ust) < 1e-9);
+  assert.equal(wert("lf-ts-5"), 3000 - 500);
+  assert.ok(Math.abs(wert("lf-pf-5") - (900 * 1.3 + 2.5 * 120) * ust) < 1e-9);
+  assert.ok(Math.abs(wert("lf-ld-1") - K.cpStrom(21.7).a) < 1e-9, "Tastgrad 21,7 % → Strom aus dem CP-Modell");
+  assert.ok(Math.abs(wert("lf-ld-2") - K.acLeistung(13, 3) / 1000) < 1e-9, "Ladeleistung dreiphasig aus dem CP-Modell");
+  // Auswertung: aus den Antworten neu berechnet, fehlende Schritte offen
+  const lf = L.find((l) => l.id === "lf-ruhestrom"), s = lf.schritte;
+  const r = K.langfallAuswerten(lf, { [s[0].id]: s[0].loesung, [s[1].id]: "12,96", [s[2].id]: s[2].antworten.find((x) => x.id !== s[2].loesung).id });
+  assert.deepEqual([r.n, r.richtig, r.offen], [s.length, 2, s.length - 3]);
+  assert.equal(r.phasen.reduce((x, p) => x + p.n, 0), s.length);
+  assert.equal(K.langfallAuswerten(lf, {}).offen, s.length);
 });
 
 test("Paket M8: Zeichenaufgaben – Prüfpunkte nach § 14 Abs. 2, Zahlen aus FACTS", () => {

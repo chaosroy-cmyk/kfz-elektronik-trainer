@@ -56,7 +56,7 @@ Arbeiten nur mit Qualifikation und nach Herstellervorgabe.“
 | `icons/` | SVG-Quellen sowie PNGs (192, 512, maskable, apple-touch) |
 | `_headers` | Cache- und Sicherheits-Header für Cloudflare Pages |
 | `tools/test-engine.mjs` | `node --test tools/test-engine.mjs` prüft FACTS, Netzlisten, Fälle, Engine und alle Rechenmodelle gegen Handrechnung |
-| `inhalte/*.json` | geprüfte Lerninhalte je Qualifikationsbereich (Themen, Fälle, Fachwerte mit Quelle und Zitat) |
+| `inhalte/*.json` | geprüfte Lerninhalte je Qualifikationsbereich (Themen, Fälle, Fachwerte mit Quelle und Zitat); `inhalte/langfaelle.json` enthält die langen Prüfungsfälle Modul 3 |
 | `tools/inhalte-einbauen.py`, `tools/inhalt-pruefen.mjs` | Lerninhalte in `index.html` einbauen bzw. ihre Form prüfen |
 | `tools/smoke.cjs` | `node tools/smoke.cjs [--shots <ordner>]` ist der Browser-Rauchtest (Playwright) und prüft auch den Offline-Start |
 
@@ -297,7 +297,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   BGBl. I Nr. 79/2026, Next Generation eCall nach VO (EU) 2024/1180, Euro 7).
 - **HV-Hinweis:** Wissensthemen, die HV-Systeme behandeln, tragen `"hv": true` und zeigen oben auf Themen- und Fallseite den
   Sicherheitshinweis; ein Test erzwingt das.
-- **Umfang:** 50 Themen, 511 Fälle, 905 Fachwerte mit Quelle.
+- **Umfang:** 50 Themen, 511 Fälle, 905 Fachwerte mit Quelle; dazu 5 lange Prüfungsfälle mit 29 Schritten (Paket M10).
 
 | Bereich | Thema | Fälle | davon Rechnen | davon Reihenfolge |
 |---|---|---|---|---|
@@ -411,6 +411,39 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   höchstens 10 Alarme je Scharfschaltung). 16 Fälle, 3 Rechenfälle.
 - Damit sind P10 bis P13 laut [docs/LEHRPLAN.md](docs/LEHRPLAN.md) abgeschlossen.
 
+## Paket M9: Meisterarbeit-Trainer (Modul 1 Teil B)
+
+- **Lernergebnisse als Daten** (`MEISTERARBEIT` im Kern): § 7 Abs. 1 (Verarbeitungs- und Verbindungstechniken, 2
+  Lernergebnisse) und § 8 Abs. 1 und 2 (KFZ-Technik, 10 Pflicht- und 10 Wahl-Lernergebnisse) wörtlich aus der
+  Prüfungsordnung, gegen den PDF-Text geprüft. § 8 Abs. 2 Z 7 weicht im Wortlaut von § 11 Abs. 3 Z 17 ab („prüfen sowie
+  einfache Reparaturen“); die App übernimmt den Wortlaut von § 8, ein Test sichert das ab. Zeiten (8 h, Ende nach 9 h;
+  16 h, Ende nach 17 h) und die Wahl von 4 bis 7 Lernergebnissen stehen in `FACTS.meister.gegenstaende`.
+- **Meisterarbeit-Trainer** (`#/meisterarbeit`): Die App zieht wie die Kommission die Wahl-Lernergebnisse (Anzahl
+  wählbar oder zufällig 4 bis 7). Zeitplan je Auftrag mit Prüfung gegen die Aufgabenzeit und das späteste Ende
+  (`zeitplanPruefen`), Arbeitskarte je Auftrag (Kundenauftrag, Befund, Gutachten/Kostenvoranschlag, Leistungen,
+  Endkontrolle, Übergabe), Leitfragen und Selbstkontrolle nach den sechs Bewertungskriterien von § 7 Abs. 2 bzw. § 8 Abs. 3.
+  Der Stand bleibt auf dem Gerät gespeichert; nach dem Beenden gibt es eine Auswertung ohne Note und eine Druckansicht der
+  Arbeitskarten. Aufträge mit HV-Bezug zeigen den Sicherheitshinweis oben.
+- **Grenze:** Die Meisterarbeit ist eine praktische Prüfung am Fahrzeug. Der Trainer übt Planung, Zeiteinteilung und
+  Dokumentation, nicht die Arbeit selbst; Herstellervorgaben und Sollwerte kommen aus den Unterlagen des Fahrzeugs.
+
+## Paket M10: Lange Prüfungsfälle Modul 3
+
+- **Fünf Kundenaufträge mit 4 bis 7 Schritten** (`#/langfall`, Daten in `inhalte/langfaelle.json`): Batterie nach
+  Standzeit leer (Ruhestrom, Kostenvoranschlag, Konsumentenschutz), Pkw zieht beim Bremsen (Prüfstand, Abbremsung,
+  § 57a-Mangel, Zurückbehaltungsrecht), Unfallschaden (Direktanspruch, Reparaturkosten, Totalschaden, Zeitwert,
+  Wrackerlös nach OGH-Rechtssätzen), Partikelfilter verstopft (Ursachen, Befund, Kostenvoranschlag, Manipulation,
+  Warnpflicht) und Laden zu Hause zu langsam (Tastgrad, Ladeleistung, Fehlerbilder am Control Pilot, mit HV-Hinweis).
+- **Jeder Schritt ist ein normaler Fall** (Auswahl oder Zahl mit Fehlbildern) und nennt in `belege` die Fachwerte
+  (`gruppe.key`), auf denen er beruht. Die App zeigt nach jedem Schritt Lösung, Begründung und diese Fachwerte mit Quelle.
+  Messwerte und Preise sind als Rechenbeispiel gekennzeichnet. Die Langfälle nutzen nur bereits geprüfte Fachwerte und
+  Thementexte, es gibt keine neuen Fachaussagen.
+- **Tests:** Jeder Beleg löst in FACTS auf, Schritt-IDs kollidieren nicht mit Themenfällen, alle Rechenwerte werden
+  unabhängig aus FACTS bzw. den Modellen nachgerechnet (z. B. Tastgrad über `cpStrom`, Ladeleistung über `acLeistung`).
+  Das Ergebnis je Fall steht im Fortschritt und in der Exportdatei.
+- **Grenze:** Echte Prüfungsaufgaben in Modul 3 sind offen gestellt. Die App gibt Antworten zur Auswahl vor und empfiehlt,
+  vorher die eigene Lösung mit Rechenweg aufzuschreiben.
+
 ## Stand der Arbeitspakete
 
 - [x] **Paket 1** PWA: Manifest, Service Worker (offline), Icons, Fortschritt in localStorage, Export/Import als JSON
@@ -441,6 +474,8 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - [x] **Paket P13** Hochvolt vertiefen (sechs Themen, Labore Vorladung und Ladesignal), E-Gas/Glühanlage,
       elektrische Parkbremse/Sitzheizung, Kupplungs-Rechenfall
 - [x] **Restlücken P10/P12** Luftmassenmesser, Saugrohrdruck- und Klopfsensor; Infotainment, Antennen, Lautsprecher, Innenraumüberwachung
+- [x] **Paket M9** Meisterarbeit-Trainer (Modul 1 Teil B): Lernergebnisse nach §§ 7, 8, Zeitplan, Arbeitskarte, Selbstkontrolle
+- [x] **Paket M10** Lange Prüfungsfälle Modul 3: fünf mehrstufige Kundenaufträge mit belegten Fachwerten
 - [ ] **Weiterer Ausbau**, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
 
 ## Offene Punkte und Grenzen

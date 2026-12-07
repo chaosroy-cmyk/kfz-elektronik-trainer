@@ -1,0 +1,1023 @@
+{
+ "bereich": "service",
+ "quellen": {},
+ "werte": [],
+ "themen": [],
+ "langfaelle": [
+  {
+   "id": "lf-ruhestrom",
+   "titel": "Batterie nach Standzeit leer: Messung, Befund, Kostenvoranschlag, Recht",
+   "gegenstand": "m3ft",
+   "stufe": 3,
+   "themen": [
+    "starterbatterie",
+    "ruhestrom",
+    "sv-kalkulation",
+    "sv-annahme"
+   ],
+   "ausgangslage": "Eine Kundin bringt ihren Pkw mit konventioneller 12-V-Starterbatterie. Nach zwei bis drei Tagen Standzeit springt er nicht mehr an, mit Starthilfe läuft er normal. Der Vorbesitzer hat eine Alarmanlage nachgerüstet. Sie kommt direkt nach 20 Minuten Fahrt in die Werkstatt. Alle Mess- und Preisangaben in diesem Fall sind Rechenbeispiele.",
+   "schritte": [
+    {
+     "id": "lf-ru-1",
+     "phase": "Annahme",
+     "typ": "auswahl",
+     "stufe": 2,
+     "titel": "Ruhespannung messen",
+     "symptom": "Du willst über die Ruhespannung den Ladezustand der Batterie beurteilen. Wann misst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nach einigen Stunden Standzeit, nicht direkt nach der Fahrt"
+      },
+      {
+       "id": "b",
+       "text": "Sofort nach der Ankunft, solange die Batterie noch warm ist",
+       "warum": "Direkt nach der Fahrt ist die Batterie gerade aufgeladen; die Spannung ist dann zu hoch und zeigt nicht den Ladezustand."
+      },
+      {
+       "id": "c",
+       "text": "Bei laufendem Motor, damit das Bordnetz belastet ist",
+       "warum": "Bei laufendem Motor misst du die Ladespannung des Generators, nicht die Ruhespannung der Batterie."
+      },
+      {
+       "id": "d",
+       "text": "Während des Startvorgangs mit angeschlossener Starthilfe",
+       "warum": "Beim Starten bricht die Spannung unter Last ein, und die Starthilfe speist mit; das ist keine Ruhespannung."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "batterie.ruheMessen"
+     ],
+     "erklaerung": "Laut ADAC misst man die Ruhespannung nicht direkt nach einer Fahrt, sondern nach einigen Stunden Standzeit, weil die Batterie direkt nach der Fahrt gerade aufgeladen ist. Erst dann lässt sich der Wert mit der Ladezustandstabelle des Batterieherstellers vergleichen."
+    },
+    {
+     "id": "lf-ru-2",
+     "phase": "Messung",
+     "typ": "zahl",
+     "stufe": 2,
+     "titel": "Entnommene Ladung",
+     "symptom": "Rechenbeispiel: Nach Ablauf der Einschlafzeit misst du mit dem Amperemeter in Reihe einen Ruhestrom von 180 mA. Wie viele Amperestunden entnimmt dieser Strom der Batterie in 3 Tagen Standzeit? Runde auf eine Nachkommastelle.",
+     "wert": 12.96,
+     "einheit": "Ah",
+     "fehlbilder": [
+      {
+       "wert": 12960,
+       "warum": "Milliampere nicht in Ampere umgerechnet: 180 mA = 0,18 A."
+      },
+      {
+       "wert": 0.54,
+       "warum": "Mit 3 Tagen statt 72 Stunden gerechnet; Amperestunden brauchen die Zeit in Stunden."
+      },
+      {
+       "wert": 4.32,
+       "warum": "Nur 24 Stunden gerechnet; 3 Tage sind 72 Stunden."
+      }
+     ],
+     "belege": [
+      "ruhestrom.messung",
+      "ruhestrom.einschlafen"
+     ],
+     "erklaerung": "Q = I · t = 0,18 A · 72 h = 12,96 Ah ≈ 13,0 Ah. Gemessen wird erst, wenn die Steuergeräte eingeschlafen sind, sonst ist der Wert zu hoch. Ob 180 mA zu viel sind, entscheidet die Herstellervorgabe des Fahrzeugs."
+    },
+    {
+     "id": "lf-ru-3",
+     "phase": "Diagnose",
+     "typ": "auswahl",
+     "stufe": 2,
+     "titel": "Verbraucher eingrenzen",
+     "symptom": "Der Ruhestrom ist laut Herstellerunterlage deutlich zu hoch. Wie grenzt du den Verbraucher ein?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sicherungen einzeln ziehen und beobachten, wann der Strom deutlich fällt"
+      },
+      {
+       "id": "b",
+       "text": "Batterie kurz abklemmen, den Fehlerspeicher löschen und dann neu messen",
+       "warum": "Das Unterbrechen der Versorgung weckt Steuergeräte, die Messung beginnt von vorn; Löschen beseitigt keinen Verbraucher."
+      },
+      {
+       "id": "c",
+       "text": "Die Batterie tauschen, weil sie die Ladung nicht mehr hält",
+       "warum": "Die Messung zeigt einen Verbraucher, der die Batterie entlädt; eine neue Batterie würde genauso leer."
+      },
+      {
+       "id": "d",
+       "text": "Ladespannung des Generators bei erhöhter Leerlaufdrehzahl messen",
+       "warum": "Das prüft das Laden während der Fahrt, nicht den Stromverbrauch im Stand."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "ruhestrom.eingrenzen",
+      "ruhestrom.wecken"
+     ],
+     "erklaerung": "Werden die Sicherungen nacheinander gezogen, zeigt der deutliche Stromabfall den Stromkreis mit dem Verbraucher. Achtung: Ziehen einer Sicherung oder Öffnen einer Tür kann Steuergeräte wecken – danach erneut die Einschlafzeit abwarten, bevor du abliest."
+    },
+    {
+     "id": "lf-ru-4",
+     "phase": "Befund",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Befund nach dem Eingrenzen",
+     "symptom": "Rechenbeispiel: Nach dem Ziehen der Sicherung der nachgerüsteten Alarmanlage und erneutem Abwarten der Einschlafzeit fällt der Strom von 180 mA auf 30 mA. Was ist dein Befund?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Alarmanlage verursacht den Mehrverbrauch; die 30 mA prüfst du nach Herstellervorgabe"
+      },
+      {
+       "id": "b",
+       "text": "Die Alarmanlage ist in Ordnung, weil der Strom nicht auf 0 mA gefallen ist",
+       "warum": "Ein Rest-Ruhestrom anderer Steuergeräte ist normal; entscheidend ist der deutliche Abfall in genau diesem Stromkreis."
+      },
+      {
+       "id": "c",
+       "text": "Die Messung ist ungültig, weil das Ziehen jeder Sicherung den Strom senkt",
+       "warum": "Nur der Verbraucher im gezogenen Stromkreis fällt weg; bei Stromkreisen ohne Ruheverbraucher ändert sich kaum etwas."
+      },
+      {
+       "id": "d",
+       "text": "30 mA sind bei jedem Fahrzeug zu viel, also ist zusätzlich ein Steuergerät defekt",
+       "warum": "Einen allgemeinen Grenzwert gibt es nicht; der zulässige Ruhestrom steht in der Herstellerunterlage des Fahrzeugs."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "ruhestrom.ursachen",
+      "ruhestrom.grenze",
+      "ruhestrom.richtwert"
+     ],
+     "erklaerung": "Der deutliche Abfall beim Ziehen genau dieser Sicherung zeigt den Verbraucher; Nachrüstungen wie Alarmanlagen gehören zu den typischen Ursachen. Ob der Rest von 30 mA zulässig ist, entscheidet die Herstellerunterlage; in der Werkstattpraxis werden einige 10 mA genannt."
+    },
+    {
+     "id": "lf-ru-5",
+     "phase": "Kostenvoranschlag",
+     "typ": "zahl",
+     "stufe": 2,
+     "titel": "Gesamtpreis des Kostenvoranschlags",
+     "symptom": "Rechenbeispiel: Die Kundin will die Alarmanlage fachgerecht ausbauen lassen. Kostenvoranschlag: Arbeitszeit 1,5 h zu 110 € netto, Kleinmaterial mit Einstandspreis 40 €, Materialaufschlag 30 %, Umsatzsteuer 20 %. Wie hoch ist der Gesamtpreis inklusive Umsatzsteuer? Runde auf Cent.",
+     "wert": 260.4,
+     "einheit": "€",
+     "toleranz": 0.002,
+     "fehlbilder": [
+      {
+       "wert": 217,
+       "warum": "Umsatzsteuer vergessen: Einem Verbraucher nennst du den Gesamtpreis einschließlich aller Steuern."
+      },
+      {
+       "wert": 246,
+       "warum": "Materialaufschlag vergessen: Verkaufspreis = Einstandspreis × (1 + Aufschlag)."
+      },
+      {
+       "wert": 250,
+       "warum": "Umsatzsteuer nur auf die Arbeit gerechnet; sie gilt für den ganzen Betrag."
+      }
+     ],
+     "belege": [
+      "bereich_service.wkoAufschlag",
+      "bereich_service.ust",
+      "bereich_service.kschg5a"
+     ],
+     "erklaerung": "Arbeit: 1,5 h · 110 € = 165,00 €. Material: 40 € · 1,30 = 52,00 €. Netto 217,00 €, Umsatzsteuer 20 % = 43,40 €, gesamt 260,40 €. Einem Verbraucher nennst du vor Vertragsabschluss den Gesamtpreis einschließlich aller Steuern (§ 5a Abs. 1 Z 3 KSchG)."
+    },
+    {
+     "id": "lf-ru-6",
+     "phase": "Recht",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Kostenvoranschlag wird überschritten",
+     "symptom": "Der Kostenvoranschlag wurde ausdrücklich als unverbindlich (ohne Gewähr) vereinbart. Beim Ausbau zeigt sich: Die Anlage ist an mehreren weiteren Stellen in den Kabelbaum eingebunden, der Aufwand wird unvermeidlich beträchtlich höher. Was musst du tun?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unverzüglich anzeigen; die Kundin darf gegen angemessene Vergütung vom Vertrag zurücktreten"
+      },
+      {
+       "id": "b",
+       "text": "Fertig arbeiten und die Mehrkosten verrechnen, weil der Voranschlag unverbindlich war",
+       "warum": "Ohne unverzügliche Anzeige verliert der Unternehmer jeden Anspruch wegen der Mehrarbeiten (§ 1170a Abs. 2 ABGB)."
+      },
+      {
+       "id": "c",
+       "text": "Bis 15 % Überschreitung ohne Rückfrage weiterarbeiten, erst darüber anrufen",
+       "warum": "Das Gesetz nennt keine Prozentgrenze; maßgeblich ist, ob die Überschreitung beträchtlich ist."
+      },
+      {
+       "id": "d",
+       "text": "Die Mehrarbeit gratis machen, weil ein Voranschlag für Verbraucher immer verbindlich ist",
+       "warum": "Nach § 5 Abs. 2 KSchG gilt die Richtigkeit nur als gewährleistet, wenn nicht ausdrücklich das Gegenteil erklärt ist – hier wurde das Gegenteil vereinbart."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_service.kv1170aAbs2",
+      "bereich_service.kvVerbindlich"
+     ],
+     "erklaerung": "§ 1170a Abs. 2 ABGB: Ist ein Voranschlag ohne Gewährleistung vereinbart und wird eine beträchtliche Überschreitung unvermeidlich, muss der Unternehmer das unverzüglich anzeigen, sonst verliert er jeden Anspruch wegen der Mehrarbeiten. Die Kundin kann unter angemessener Vergütung der geleisteten Arbeit vom Vertrag zurücktreten."
+    }
+   ]
+  },
+  {
+   "id": "lf-bremse",
+   "titel": "Pkw zieht beim Bremsen: Prüfstand, Begutachtung, Diagnose, Recht",
+   "gegenstand": "m3ft",
+   "stufe": 3,
+   "themen": [
+    "fw-bremspruefung",
+    "fw-bremshydraulik",
+    "fw-57a",
+    "sv-annahme"
+   ],
+   "ausgangslage": "Ein Pkw der Klasse M1, Erstzulassung 2018, zulässige Höchstmasse 1 600 kg, kommt zur wiederkehrenden Begutachtung nach § 57a KFG 1967. Der Kunde sagt: „Er zieht beim Bremsen leicht nach rechts.“ Mess- und Preisangaben in diesem Fall sind Rechenbeispiele.",
+   "schritte": [
+    {
+     "id": "lf-br-1",
+     "phase": "Messung",
+     "typ": "zahl",
+     "stufe": 2,
+     "titel": "Seitenvergleich Vorderachse",
+     "symptom": "Rechenbeispiel: Am Rollenprüfstand misst du an der Vorderachse links 2 550 N und rechts 3 400 N Höchstbremskraft. Wie viel Prozent der größeren Bremskraft erreicht das schwächere Rad? Runde auf eine Nachkommastelle.",
+     "wert": 75.0,
+     "einheit": "%",
+     "fehlbilder": [
+      {
+       "wert": 133.3,
+       "warum": "Verhältnis umgedreht: Bezugsgröße ist die größere Bremskraft derselben Achse."
+      },
+      {
+       "wert": 25.0,
+       "warum": "Das ist die Differenz in Prozent; Anlage 6 vergleicht, wie viel Prozent der größten Bremskraft das schwächere Rad erreicht."
+      }
+     ],
+     "belege": [
+      "bereich_fahrwerk.lrLM"
+     ],
+     "erklaerung": "Bezugsgröße ist laut Anlage 6 der PBStV die größte an einem Rad derselben Achse gemessene Höchstbremskraft: 2 550 N / 3 400 N = 0,75 = 75,0 %."
+    },
+    {
+     "id": "lf-br-2",
+     "phase": "Bewertung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "titel": "Einstufen und Seite bestimmen",
+     "symptom": "Das schwächere Vorderrad erreicht 75,0 % der Bremskraft des stärkeren. Wie stuft Anlage 6 der PBStV das ein, und welche Seite ist auffällig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Leichter Mangel; links bremst schwächer, darum zieht er nach rechts"
+      },
+      {
+       "id": "b",
+       "text": "Schwerer Mangel; rechts bremst zu stark und muss nachgestellt werden",
+       "warum": "Ein schwerer Mangel liegt erst unter 70 % vor; außerdem ist die schwächere Seite die auffällige, nicht die stärkere."
+      },
+      {
+       "id": "c",
+       "text": "Kein Mangel, weil nur die Abbremsung des ganzen Fahrzeugs zählt",
+       "warum": "Anlage 6 bewertet den Bremskraftunterschied an einer Achse eigens: unter 85 % ist bereits ein leichter Mangel."
+      },
+      {
+       "id": "d",
+       "text": "Leichter Mangel; rechts bremst schwächer, darum zieht er nach rechts",
+       "warum": "Rechts wurden 3 400 N gemessen; das Fahrzeug zieht zur stärker bremsenden Seite, die schwächere ist links."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_fahrwerk.lrLM",
+      "bereich_fahrwerk.lrSM",
+      "bereich_fahrwerk.lrGV"
+     ],
+     "erklaerung": "Anlage 6 Position 1.2.1: unter 85 % leichter Mangel, unter 70 % schwerer Mangel, unter 50 % Gefahr im Verzug – 75,0 % ist ein leichter Mangel. Das stärker bremsende Rad rechts erzeugt die größere Kraft, das Fahrzeug dreht beim Bremsen nach rechts; die Ursache sucht man an der schwächeren linken Seite."
+    },
+    {
+     "id": "lf-br-3",
+     "phase": "Messung",
+     "typ": "zahl",
+     "stufe": 2,
+     "titel": "Abbremsung der Betriebsbremse",
+     "symptom": "Rechenbeispiel: Hinten misst du links 1 250 N und rechts 1 300 N. Berechne mit den Werten der Vorderachse die Abbremsung der Betriebsbremse in Prozent, bezogen auf die zulässige Höchstmasse von 1 600 kg (g = 9,81 m/s²). Runde auf eine Nachkommastelle.",
+     "wert": 54.15392456676861,
+     "einheit": "%",
+     "fehlbilder": [
+      {
+       "wert": 37.9,
+       "warum": "Nur die Vorderachse gerechnet; die Abbremsung bezieht die Bremskräfte aller Räder ein."
+      },
+      {
+       "wert": 531.3,
+       "warum": "Durch die Masse statt durch die Gewichtskraft geteilt: Gewichtskraft = m · g."
+      }
+     ],
+     "belege": [
+      "bereich_fahrwerk.zDef",
+      "bereich_fahrwerk.g",
+      "bereich_fahrwerk.zGV"
+     ],
+     "erklaerung": "Summe der Bremskräfte: 2 550 + 3 400 + 1 250 + 1 300 = 8 500 N. Gewichtskraft bei zulässiger Höchstmasse: 1 600 kg · 9,81 m/s² = 15 696 N. z = 8 500 N / 15 696 N ≈ 0,542 = 54,2 %."
+    },
+    {
+     "id": "lf-br-4",
+     "phase": "Bewertung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Ergebnis der Begutachtung",
+     "symptom": "Die Abbremsung beträgt 54,2 % (M1, Erstzulassung 2018), dazu der leichte Mangel beim Seitenvergleich. Sonst ist alles in Ordnung. Was gilt nach der Begutachtung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Schwerer Mangel, keine Plakette; längstens zwei Monate nutzbar, nie über die alte Plakettenfrist"
+      },
+      {
+       "id": "b",
+       "text": "Leichter Mangel mit Plakette, weil die 54,2 % über der Grenze von 50 % liegen",
+       "warum": "Die 50 % gelten nur für M1 mit Erstzulassung vor dem 25.07.2010; für dieses Fahrzeug sind 58 % gefordert."
+      },
+      {
+       "id": "c",
+       "text": "Gefahr im Verzug: Das Fahrzeug darf die Prüfstelle ab sofort nicht mehr verlassen",
+       "warum": "Gefahr im Verzug liegt erst unter der Hälfte der geforderten Mindestabbremsung vor, hier also unter 29 %."
+      },
+      {
+       "id": "d",
+       "text": "Schwerer Mangel, aber Plakette, wenn der Kunde die Reparatur binnen vier Wochen nachweist",
+       "warum": "Bei schwerem Mangel gibt es keine Plakette. Die vier Wochen betreffen nur die vereinfachte Nachprüfung bei Wiedervorführung."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_fahrwerk.zM1",
+      "bereich_fahrwerk.zM1alt",
+      "bereich_fahrwerk.zGV",
+      "bereich_fahrwerk.smFrist",
+      "bereich_fahrwerk.nachpruef4w"
+     ],
+     "erklaerung": "PBStV Anlage 6 Position 1.2.2 verlangt für M1 bis 3 500 kg mindestens 58 %; darunter ist ein schwerer Mangel, Gefahr im Verzug erst unter der Hälfte. Maßgeblich ist der schwerste Mangel. Nach § 57a Abs. 5a KFG 1967 darf das Fahrzeug längstens zwei Monate nach der Begutachtung verwendet werden, jedoch nicht über die Frist der bisherigen Plakette hinaus."
+    },
+    {
+     "id": "lf-br-5",
+     "phase": "Diagnose",
+     "typ": "auswahl",
+     "stufe": 2,
+     "titel": "Ursache suchen",
+     "symptom": "Der Kunde lässt gleich reparieren. Wo suchst du die Ursache für den Seitenunterschied an der Vorderachse zuerst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Vorne links: Beläge auf Öl oder Fett, Kolben und Führungen, Bremsschlauch"
+      },
+      {
+       "id": "b",
+       "text": "Vorne rechts, weil dort die Bremskraft am größten ist",
+       "warum": "Die größere Bremskraft rechts ist der erwartete Wert; der Fehler sitzt an der schwächeren Seite."
+      },
+      {
+       "id": "c",
+       "text": "Am Bremskraftverstärker, weil die Abbremsung insgesamt zu gering ist",
+       "warum": "Ein schwacher Verstärker senkt die Bremskraft an allen Rädern gleichmäßig und erklärt keinen Unterschied links zu rechts."
+      },
+      {
+       "id": "d",
+       "text": "An der Spur, weil ein Ziehen beim Bremsen vom Fahrwerk kommt",
+       "warum": "Fahrwerksfehler kommen in Frage, aber der Prüfstand hat einen Bremskraftunterschied gemessen; zuerst die Bremse der schwächeren Seite prüfen."
+      }
+     ],
+     "loesung": "a",
+     "belege": [],
+     "erklaerung": "Bei großem Seitenunterschied wird die Ursache an der schwächeren Seite gesucht: verölte oder falsche Beläge, schwergängige Kolben oder Führungen, ein Schlauch, der unter Druck ausbeult. Rechenbeispiel: Erreicht links nach der Reparatur wieder 3 400 N, steigt die Abbremsung auf 9 350 N / 15 696 N ≈ 59,6 % und liegt über 58 %."
+    },
+    {
+     "id": "lf-br-6",
+     "phase": "Recht",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Abholung ohne Zahlung",
+     "symptom": "Nach der Reparatur will der Kunde das Fahrzeug sofort abholen, die Rechnung aber erst nächsten Monat bezahlen. Was darf die Werkstatt nach dem ABGB?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Fahrzeug zurückbehalten; Herausgabe Zug um Zug gegen Zahlung"
+      },
+      {
+       "id": "b",
+       "text": "Das Fahrzeug verkaufen, wenn er nicht binnen 14 Tagen zahlt",
+       "warum": "§ 471 ABGB gibt ein Zurückbehaltungsrecht, kein Recht, die Sache zu verwerten."
+      },
+      {
+       "id": "c",
+       "text": "Nichts, weil das Entgelt erst 30 Tage nach der Rechnung fällig ist",
+       "warum": "Das Entgelt ist in der Regel nach vollendetem Werk zu entrichten (§ 1170 ABGB)."
+      },
+      {
+       "id": "d",
+       "text": "Nur zurückbehalten, wenn das vorher schriftlich vereinbart wurde",
+       "warum": "Das Zurückbehaltungsrecht ergibt sich aus dem Gesetz (§ 471 ABGB); eine eigene Vereinbarung ist nicht nötig."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_service.zurueckbehaltung",
+      "bereich_service.entgeltFaellig"
+     ],
+     "erklaerung": "Das Entgelt ist in der Regel nach vollendetem Werk fällig (§ 1170 ABGB). Wer zur Herausgabe verpflichtet ist, kann die Sache wegen fälliger Forderungen für den gemachten Aufwand zurückbehalten; herauszugeben ist Zug um Zug gegen Zahlung (§ 471 ABGB). Der Kunde kann das durch Sicherheitsleistung abwenden, nicht aber durch einen Bürgen."
+    }
+   ]
+  },
+  {
+   "id": "lf-totalschaden",
+   "titel": "Unfallschaden: Anspruch, Reparaturkosten, Totalschaden, Ersatz",
+   "gegenstand": "m3sk",
+   "stufe": 3,
+   "themen": [
+    "sv-versicherung",
+    "sv-kalkulation"
+   ],
+   "ausgangslage": "Ein Kunde kommt nach einem Auffahrunfall, den der Unfallgegner allein und leicht fahrlässig verschuldet hat. Sein Pkw ist neun Jahre alt und hat werkseitige Sonderausstattung (Navigationssystem, Anhängerkupplung). Preise und Werte in diesem Fall sind Rechenbeispiele.",
+   "schritte": [
+    {
+     "id": "lf-ts-1",
+     "phase": "Kunde",
+     "typ": "auswahl",
+     "stufe": 2,
+     "titel": "An wen wendet sich der Kunde?",
+     "symptom": "Der Kunde fragt, von wem er den Schaden ersetzt bekommt und ob er sich gleich an eine Versicherung wenden darf. Was stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Er kann den Anspruch direkt beim Haftpflichtversicherer des Gegners geltend machen"
+      },
+      {
+       "id": "b",
+       "text": "Nur beim Unfallgegner selbst; der Versicherer zahlt erst nach einem Urteil",
+       "warum": "§ 26 KHVG 1994 gibt dem geschädigten Dritten einen direkten Anspruch gegen den Versicherer; beide haften als Gesamtschuldner."
+      },
+      {
+       "id": "c",
+       "text": "Bei seiner eigenen Haftpflichtversicherung, weil sie sein Fahrzeug versichert",
+       "warum": "Die Haftpflicht deckt Schäden, die man anderen zufügt; Schäden am versicherten Fahrzeug selbst dürfen ausgeschlossen werden (§ 4 Abs. 1 Z 2 KHVG 1994)."
+      },
+      {
+       "id": "d",
+       "text": "Nur über eine Kaskoversicherung, die er selbst abgeschlossen haben muss",
+       "warum": "Eine Kasko kann einspringen, ist aber nicht nötig: Für den fremdverschuldeten Schaden haften der Gegner und sein Haftpflichtversicherer."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_service.khvgDirekt",
+      "bereich_service.khvgEigen",
+      "bereich_service.khvgUmfang"
+     ],
+     "erklaerung": "Nach § 26 KHVG 1994 kann der geschädigte Dritte seinen Schadenersatzanspruch im Rahmen des Versicherungsvertrags auch direkt gegen den Haftpflichtversicherer des Schädigers geltend machen; Versicherer und Versicherter haften als Gesamtschuldner."
+    },
+    {
+     "id": "lf-ts-2",
+     "phase": "Kalkulation",
+     "typ": "zahl",
+     "stufe": 2,
+     "titel": "Reparaturkosten brutto",
+     "symptom": "Rechenbeispiel: Kalkulation der Reparatur (netto): Ersatzteile 3 200 €, Karosseriearbeit 18 h zu 120 €, Lackierung 1 150 €. Wie hoch sind die Reparaturkosten inklusive 20 % Umsatzsteuer? Runde auf ganze Euro.",
+     "wert": 7812,
+     "einheit": "€",
+     "toleranz": 0.002,
+     "fehlbilder": [
+      {
+       "wert": 6510,
+       "warum": "Umsatzsteuer vergessen."
+      },
+      {
+       "wert": 5220,
+       "warum": "Arbeitszeit vergessen: 18 h · 120 € = 2 160 € gehören dazu."
+      }
+     ],
+     "belege": [
+      "bereich_service.ust"
+     ],
+     "erklaerung": "Netto: 3 200 € + 18 h · 120 € + 1 150 € = 3 200 + 2 160 + 1 150 = 6 510 €. Mit 20 % Umsatzsteuer: 6 510 € · 1,2 = 7 812 €."
+    },
+    {
+     "id": "lf-ts-3",
+     "phase": "Bewertung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Reparatur oder Totalschaden?",
+     "symptom": "Der Sachverständige ermittelt einen Zeitwert vor dem Unfall von 3 000 € (mit Sonderausstattung) und einen Wrackwert von 500 €. Die Reparatur kostet 7 812 €. Was liegt vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Totalschaden, weil der Zeitwert erheblich hinter den Reparaturkosten zurückbleibt"
+      },
+      {
+       "id": "b",
+       "text": "Reparaturschaden, weil der Schädiger immer zuerst den vorigen Stand herstellen muss",
+       "warum": "§ 1323 ABGB verlangt die Wiederherstellung nur, wenn sie tunlich ist; sonst ist der Schätzungswert zu vergüten."
+      },
+      {
+       "id": "c",
+       "text": "Reparaturschaden, weil eine Überschreitung des Zeitwerts nie etwas ausmacht",
+       "warum": "Unschädlich ist nur eine mäßige, wirtschaftlich vertretbare Überschreitung; hier kostet die Reparatur mehr als das Doppelte."
+      },
+      {
+       "id": "d",
+       "text": "Totalschaden nur dann, wenn das Fahrzeug technisch nicht mehr reparierbar ist",
+       "warum": "Der Totalschaden ist wirtschaftlich zu verstehen: Er liegt vor, wenn der Zeitwert erheblich hinter den Reparaturkosten zurückbleibt."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_service.oghTotal",
+      "bereich_service.abgb1323"
+     ],
+     "erklaerung": "Nach der Rechtsprechung (OGH RS0030559) ist ein Totalschaden anzunehmen, wenn der Zeitwert erheblich hinter den veranschlagten Reparaturkosten zurückbleibt; eine mäßige, wirtschaftlich vertretbare Überschreitung ist unschädlich. Eine feste Prozentgrenze nennt der Rechtssatz nicht. Hier: 7 812 € gegen 3 000 €. Grundlage ist § 1323 ABGB: Wiederherstellung nur, wenn tunlich, sonst Schätzungswert."
+    },
+    {
+     "id": "lf-ts-4",
+     "phase": "Bewertung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Zeitwert mit Sonderausstattung",
+     "symptom": "Der Versicherer will als Zeitwert 2 600 € ansetzen, den Wert eines Fahrzeugs gleicher Type in Normalausstattung. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Maßgeblich ist das konkrete Fahrzeug mit seiner Sonderausstattung, also 3 000 €"
+      },
+      {
+       "id": "b",
+       "text": "Normalausstattung ist richtig; Extras ersetzt nur eine Kaskoversicherung",
+       "warum": "Der Zeitwert richtet sich nach dem konkreten Fahrzeug vor der Beschädigung mit Sonderausstattung und Extras (OGH RS0030404)."
+      },
+      {
+       "id": "c",
+       "text": "Der Mittelwert aus beiden Ansätzen, also 2 800 €",
+       "warum": "Für einen Mittelwert gibt es keine Grundlage; abzustellen ist auf das konkrete Fahrzeug."
+      },
+      {
+       "id": "d",
+       "text": "3 000 €, aber beim Wrackwert bleibt die Sonderausstattung unberücksichtigt",
+       "warum": "Auch beim Restwert ist auf die Sonderausstattung Bedacht zu nehmen (OGH RS0030404)."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_service.oghZeitwert"
+     ],
+     "erklaerung": "Nach OGH RS0030404 ist beim Zeitwert nicht auf ein Fahrzeug gleicher Type in Normalausstattung abzustellen, sondern auf das konkrete Fahrzeug vor der Beschädigung mit seiner Sonderausstattung; auch beim Restwert ist die Sonderausstattung zu berücksichtigen."
+    },
+    {
+     "id": "lf-ts-5",
+     "phase": "Kalkulation",
+     "typ": "zahl",
+     "stufe": 2,
+     "titel": "Ersatz beim Totalschaden",
+     "symptom": "Rechenbeispiel mit den Werten von oben (Zeitwert 3 000 €, Wrackwert 500 €). Wie viel Euro sind nach der objektiv-abstrakten Berechnung für das Fahrzeug zu ersetzen (ohne Nebenkosten wie Abschleppen oder Gutachten)?",
+     "wert": 2500,
+     "einheit": "€",
+     "toleranz": 0.002,
+     "fehlbilder": [
+      {
+       "wert": 3000,
+       "warum": "Wrackwert nicht abgezogen: Das Wrack bleibt beim Geschädigten und hat einen Wert."
+      },
+      {
+       "wert": 7812,
+       "warum": "Bei Totalschaden werden nicht die Reparaturkosten ersetzt."
+      },
+      {
+       "wert": 7312,
+       "warum": "Reparaturkosten statt Zeitwert eingesetzt."
+      }
+     ],
+     "belege": [
+      "bereich_service.oghWrack"
+     ],
+     "erklaerung": "Bei Totalschaden ist im Rahmen der objektiv-abstrakten Schadensberechnung die Differenz zwischen dem Zeitwert des unbeschädigten Fahrzeugs und dem Wrackwert zu ersetzen (OGH RS0030329): 3 000 € − 500 € = 2 500 €."
+    },
+    {
+     "id": "lf-ts-6",
+     "phase": "Recht",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Höherer Erlös für das Wrack",
+     "symptom": "Der Kunde verkauft das Wrack um 900 € statt um die angesetzten 500 €. Der Versicherer will die 400 € Mehrerlös abziehen. Zu Recht?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nein: Der Schaden wird objektiv ermittelt, der Mehrerlös wird nicht angerechnet"
+      },
+      {
+       "id": "b",
+       "text": "Ja: Der Geschädigte darf durch den Unfall finanziell nicht besser gestellt werden",
+       "warum": "Die Rechtsprechung ermittelt den Schaden objektiv; den Erlös aus dem Verkauf des Wracks muss sich der Geschädigte nicht anrechnen lassen."
+      },
+      {
+       "id": "c",
+       "text": "Ja, aber nur zur Hälfte, weil beide Seiten den Mehrerlös teilen",
+       "warum": "Für eine Teilung gibt es keine Grundlage; der Mehrerlös wird nach OGH RS0030329 nicht angerechnet."
+      },
+      {
+       "id": "d",
+       "text": "Nein, weil der Wrackwert bei Totalschäden überhaupt nicht abgezogen wird",
+       "warum": "Der Wrackwert wird abgezogen (Zeitwert minus Wrackwert); nur ein höherer Verkaufserlös wird nicht angerechnet."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_service.oghWrack"
+     ],
+     "erklaerung": "Nach OGH RS0030329 hat die Schadensermittlung bei Kraftfahrzeugschäden nach objektiven Gesichtspunkten zu erfolgen; der Geschädigte muss sich den Erlös aus dem Verkauf des Wracks nicht anrechnen lassen. Abgezogen wird der Wrackwert, nicht der tatsächlich erzielte Preis."
+    }
+   ]
+  },
+  {
+   "id": "lf-partikelfilter",
+   "titel": "Partikelfilter verstopft: Ursache, Befund, Kostenvoranschlag, Recht",
+   "gegenstand": "m3ft",
+   "stufe": 3,
+   "themen": [
+    "mt-abgas",
+    "mt-manipulation",
+    "sv-kalkulation",
+    "sv-gewaehrleistung"
+   ],
+   "ausgangslage": "Ein Kunde fährt mit seinem Diesel-Pkw (Euro 6, hoher Kilometerstand) fast nur Kurzstrecken in der Stadt. Die Partikelfilter-Kontrollleuchte geht immer wieder an. Er sagt: „Bau den Filter einfach aus.“ Preise in diesem Fall sind Rechenbeispiele.",
+   "schritte": [
+    {
+     "id": "lf-pf-1",
+     "phase": "Diagnose",
+     "typ": "auswahl",
+     "stufe": 2,
+     "titel": "Warum regeneriert der Filter schlecht?",
+     "symptom": "Warum reinigt sich der Partikelfilter bei diesem Fahrprofil schlecht von selbst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Abgas wird auf Kurzstrecken nicht heiß genug, um den Ruß abzubrennen"
+      },
+      {
+       "id": "b",
+       "text": "Auf Kurzstrecken entsteht mehr Asche, die erst beim Kaltstart verbrennt",
+       "warum": "Asche wird bei der Regeneration gar nicht abgebaut; abgebrannt wird der Ruß."
+      },
+      {
+       "id": "c",
+       "text": "Der Filter braucht AdBlue zum Reinigen, das auf Kurzstrecken nicht wirkt",
+       "warum": "AdBlue dient im SCR-System der Stickoxid-Minderung, nicht dem Rußabbrand im Partikelfilter."
+      },
+      {
+       "id": "d",
+       "text": "Ruß verbrennt nur bei niedrigen Temperaturen, die Stadtfahrt ist zu warm",
+       "warum": "Umgekehrt: Ruß brennt mit Sauerstoff erst ab etwa 600 °C, mit NO2 ab etwa 250 °C."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_motor.agRuss",
+      "bereich_motor.agCrt"
+     ],
+     "erklaerung": "Ruß beginnt mit Sauerstoff ab etwa 600 °C zu brennen, mit NO2 (CRT-Effekt) schon ab etwa 250 °C. Diese Temperaturen erreicht der Abgasstrang auf kurzen Strecken nicht lange genug; der Filter füllt sich schneller, als er sich reinigt."
+    },
+    {
+     "id": "lf-pf-2",
+     "phase": "Messung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "titel": "Ölstand steigt",
+     "symptom": "Beim Peilen fällt auf: Der Motorölstand ist seit dem letzten Service gestiegen. In der Regenerationshistorie stehen viele abgebrochene Regenerationen. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Bei abgebrochenen Regenerationen gelangt nacheingespritzter Kraftstoff ins Öl"
+      },
+      {
+       "id": "b",
+       "text": "Der Partikelfilter drückt Ruß in das Motoröl zurück und erhöht so den Ölstand",
+       "warum": "Ruß bleibt im Filter; der Anstieg kommt von Kraftstoff, der an der Zylinderwand ins Öl gelangt."
+      },
+      {
+       "id": "c",
+       "text": "AdBlue tritt in das Kurbelgehäuse über und verdünnt das Motoröl",
+       "warum": "Das SCR-System hat keine Verbindung zum Kurbelgehäuse; die Ursache ist Kraftstoff aus der Nacheinspritzung."
+      },
+      {
+       "id": "d",
+       "text": "Der Ölstand steigt bei Dieselmotoren durch Kondenswasser immer leicht an",
+       "warum": "Das erklärt keinen Zusammenhang mit den abgebrochenen Regenerationen; typisch ist Ölverdünnung durch Kraftstoff."
+      }
+     ],
+     "loesung": "a",
+     "belege": [],
+     "erklaerung": "Für die aktive Regeneration wird Kraftstoff nacheingespritzt. Wird sie auf kurzen Strecken immer wieder abgebrochen, trifft Kraftstoff auf die Zylinderwand und gelangt ins Öl (Ölverdünnung). Prüfen: Ölstand und Regenerationshistorie, Regeneration nach Herstellervorgabe durchführen."
+    },
+    {
+     "id": "lf-pf-3",
+     "phase": "Befund",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Differenzdruck bleibt hoch",
+     "symptom": "Nach einer erfolgreichen Regeneration nach Herstellervorgabe bleibt der Differenzdruck über dem Partikelfilter hoch. Was folgt daraus?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Asche, die nicht verbrennt; Filter nach Herstellervorgabe reinigen oder tauschen"
+      },
+      {
+       "id": "b",
+       "text": "Noch zu viel Ruß; einfach so lange regenerieren, bis der Druck sinkt",
+       "warum": "Nach einer erfolgreichen Regeneration ist der Ruß verbrannt; was bleibt, ist Asche, die nicht abbrennt."
+      },
+      {
+       "id": "c",
+       "text": "Der Filter ist in Ordnung, ein hoher Differenzdruck ist bei Euro 6 normal",
+       "warum": "Ein nach der Regeneration hoher Differenzdruck zeigt einen zugesetzten Filter und ist nicht normal."
+      },
+      {
+       "id": "d",
+       "text": "Der Filter ist zu entfernen, weil er sich nicht mehr regenerieren lässt",
+       "warum": "Entfernen ist nach § 33 Abs. 6a KFG 1967 unzulässig; richtig ist Reinigen oder Tauschen."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_motor.agAsche"
+     ],
+     "erklaerung": "Asche aus Öl-Additiven wird bei der Regeneration nicht abgebaut. Bleibt der Differenzdruck nach erfolgreicher Regeneration hoch, ist der Filter mit Asche zugesetzt: nach Herstellervorgabe reinigen oder tauschen."
+    },
+    {
+     "id": "lf-pf-4",
+     "phase": "Recht",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Kundenwunsch „Filter raus“",
+     "symptom": "Der Kunde wiederholt: „Bau den Filter aus und schalte die Meldung ab, das machen doch alle.“ Wie antwortest du richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ablehnen: Entfernen und schon das Anbieten sind unzulässig und strafbar"
+      },
+      {
+       "id": "b",
+       "text": "Ausbauen, wenn der Kunde schriftlich die volle Verantwortung dafür übernimmt",
+       "warum": "Eine Unterschrift macht die unzulässige Änderung nicht zulässig; schon das Anbieten der Durchführung ist verboten."
+      },
+      {
+       "id": "c",
+       "text": "Ausbauen ist erlaubt, verboten ist nur das Abschalten der Warnmeldung",
+       "warum": "§ 33 Abs. 6a KFG 1967 verbietet ausdrücklich auch das Entfernen emissionsmindernder Einrichtungen."
+      },
+      {
+       "id": "d",
+       "text": "Ausbauen, wenn das Fahrzeug ohnehin bald ins Ausland verkauft wird",
+       "warum": "Für ein in Österreich zugelassenes Fahrzeug gilt das Verbot unabhängig von späteren Plänen."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_motor.maStrafe"
+     ],
+     "erklaerung": "§ 33 Abs. 6a KFG 1967 verbietet Änderungen an emissionsrelevanten Bauteilen, die das Emissionsverhalten herabsetzen können, insbesondere das Deaktivieren oder Entfernen emissionsmindernder Einrichtungen; auch das Anbieten der Durchführung ist unzulässig. Verstöße sind nach § 134 Abs. 1 KFG 1967 mit Geldstrafe bis zu 10 000 Euro bedroht, auch der Versuch ist strafbar. Fachlich richtig: Ursache beheben und den Kunden über sein Fahrprofil beraten."
+    },
+    {
+     "id": "lf-pf-5",
+     "phase": "Kostenvoranschlag",
+     "typ": "zahl",
+     "stufe": 2,
+     "titel": "Kostenvoranschlag Filtertausch",
+     "symptom": "Rechenbeispiel: Neuer Partikelfilter mit Einstandspreis 900 €, Materialaufschlag 30 %; Arbeitszeit 2,5 h zu 120 € netto; Umsatzsteuer 20 %. Wie hoch ist der Gesamtpreis inklusive Umsatzsteuer? Runde auf ganze Euro.",
+     "wert": 1764,
+     "einheit": "€",
+     "toleranz": 0.002,
+     "fehlbilder": [
+      {
+       "wert": 1470,
+       "warum": "Umsatzsteuer vergessen."
+      },
+      {
+       "wert": 1440,
+       "warum": "Materialaufschlag vergessen: (900 € + 300 €) · 1,2 = 1 440 €."
+      },
+      {
+       "wert": 1530,
+       "warum": "Umsatzsteuer nur auf die Arbeit gerechnet."
+      }
+     ],
+     "belege": [
+      "bereich_service.wkoAufschlag",
+      "bereich_service.ust"
+     ],
+     "erklaerung": "Material: 900 € · 1,30 = 1 170 €. Arbeit: 2,5 h · 120 € = 300 €. Netto 1 470 €, mit 20 % Umsatzsteuer 1 470 € · 1,2 = 1 764 €."
+    },
+    {
+     "id": "lf-pf-6",
+     "phase": "Recht",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Mitgebrachtes Gebrauchtteil",
+     "symptom": "Der Kunde bringt stattdessen einen gebrauchten Partikelfilter unbekannter Herkunft mit, dessen Gehäuse sichtbar eingedrückt ist, und will nur den Einbau bezahlen. Was ist deine Pflicht als Werkunternehmer?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ihn deutlich warnen und das dokumentieren, sonst haftest du, wenn es deshalb misslingt"
+      },
+      {
+       "id": "b",
+       "text": "Ohne Hinweis einbauen, weil der Kunde für sein eigenes Teil allein verantwortlich ist",
+       "warum": "Misslingt das Werk wegen offenbar untauglichen Stoffs des Bestellers, haftet der Unternehmer, wenn er nicht gewarnt hat (§ 1168a ABGB)."
+      },
+      {
+       "id": "c",
+       "text": "Einbauen und die Gewährleistung im Auftrag vorab ganz ausschließen",
+       "warum": "Gegenüber Verbrauchern kann die Gewährleistung vor Kenntnis des Mangels nicht ausgeschlossen werden (§ 9 KSchG)."
+      },
+      {
+       "id": "d",
+       "text": "Ablehnen, weil vom Kunden beigestellte Teile nicht eingebaut werden dürfen",
+       "warum": "Ein solches Verbot gibt es nicht; liefert der Besteller den Stoff, ist der Vertrag im Zweifel ein Werkvertrag (§ 1166 ABGB)."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "bereich_service.warnpflicht",
+      "bereich_service.kschg9",
+      "bereich_service.abgbWerk"
+     ],
+     "erklaerung": "§ 1168a ABGB: Misslingt das Werk infolge offenbarer Untauglichkeit des vom Besteller gegebenen Stoffes, ist der Unternehmer für den Schaden verantwortlich, wenn er den Besteller nicht gewarnt hat. Ein sichtbar beschädigtes Teil unbekannter Herkunft ist ein Anlass zur Warnung; die Warnung schriftlich festhalten. Ob ein Teil eingebaut werden kann, entscheidet die Prüfung nach Herstellervorgabe."
+    }
+   ]
+  },
+  {
+   "id": "lf-laden",
+   "titel": "E-Auto lädt zu Hause zu langsam: Ladesignal, Leistung, Fehlerbilder",
+   "gegenstand": "m3ft",
+   "stufe": 3,
+   "hv": true,
+   "themen": [
+    "hv-laden",
+    "hv-pilotlinie"
+   ],
+   "ausgangslage": "Eine Kundin lädt ihr Elektroauto zu Hause an einer dreiphasigen Ladestation mit abnehmbarem Typ-2-Kabel (Ladebetriebsart 3). Sie erwartet etwa 11 kW, die Anzeige zeigt aber nur etwa 9 kW. Gemessen wird nur mit geeignetem Prüfadapter, mit Qualifikation und nach Herstellervorgabe. Messwerte in diesem Fall sind Rechenbeispiele.",
+   "schritte": [
+    {
+     "id": "lf-ld-1",
+     "phase": "Messung",
+     "typ": "zahl",
+     "stufe": 2,
+     "titel": "Stromvorgabe aus dem Tastgrad",
+     "symptom": "Rechenbeispiel: Am Control Pilot misst du ein PWM-Signal mit 21,7 % Tastgrad. Welchen höchstzulässigen Strom je Phase gibt die Station damit vor? Runde auf eine Nachkommastelle.",
+     "wert": 13.02,
+     "einheit": "A",
+     "fehlbilder": [
+      {
+       "wert": 36.2,
+       "warum": "Durch 0,6 geteilt statt mit 0,6 multipliziert: Im Bereich 10 bis 85 % gilt I = Tastgrad · 0,6 A."
+      },
+      {
+       "wert": 6,
+       "warum": "6 A gelten nur im Bereich 8 bis unter 10 % Tastgrad."
+      }
+     ],
+     "belege": [
+      "hv.cpTastgrad",
+      "hv.cpSignal"
+     ],
+     "erklaerung": "Laut Tastgradtabelle (Herstellerunterlage nach IEC 61851-1) gilt zwischen 10 und 85 %: I = Tastgrad in % · 0,6 A. 21,7 · 0,6 A = 13,02 A ≈ 13,0 A je Phase."
+    },
+    {
+     "id": "lf-ld-2",
+     "phase": "Messung",
+     "typ": "zahl",
+     "stufe": 2,
+     "titel": "Ladeleistung dreiphasig",
+     "symptom": "Rechenbeispiel: Welche Ladeleistung ergibt sich dreiphasig mit 13,0 A je Phase an 400 V Außenleiterspannung (cos φ = 1)? Angabe in kW, runde auf eine Nachkommastelle.",
+     "wert": 9.00666419935816,
+     "einheit": "kW",
+     "fehlbilder": [
+      {
+       "wert": 15.6,
+       "warum": "Mit 3 statt mit √3 multipliziert: Bei Außenleiterspannung gilt P = √3 · U · I."
+      },
+      {
+       "wert": 3.0,
+       "warum": "Einphasig mit 230 V gerechnet; die Station lädt dreiphasig."
+      },
+      {
+       "wert": 5.2,
+       "warum": "√3 vergessen: P = √3 · 400 V · 13 A."
+      }
+     ],
+     "belege": [
+      "hv.netzNenn"
+     ],
+     "erklaerung": "P = √3 · U · I · cos φ = 1,732 · 400 V · 13,0 A · 1 ≈ 9 007 W ≈ 9,0 kW. Das passt zur Anzeige: Die Station gibt nur 13 A frei; für rund 11 kW wären 16 A je Phase nötig."
+    },
+    {
+     "id": "lf-ld-3",
+     "phase": "Diagnose",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Wer begrenzt den Strom?",
+     "symptom": "Das Ladekabel hat zwischen PP und PE 680 Ω. Das Bordladegerät kann laut Fahrzeughersteller 16 A je Phase aufnehmen (Rechenbeispiel). Wodurch ist der Ladestrom auf 13 A begrenzt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Durch die Station: Sie gibt mit dem Tastgrad am Control Pilot 13 A vor"
+      },
+      {
+       "id": "b",
+       "text": "Durch das Kabel, weil 680 Ω die Kodierung für ein 13-A-Kabel ist",
+       "warum": "680 Ω steht für ein 20-A-Kabel; ein 13-A-Kabel hat 1,5 kΩ."
+      },
+      {
+       "id": "c",
+       "text": "Durch das Fahrzeug, weil es im Zustand B nur 13 A aufnehmen darf",
+       "warum": "Im Zustand B fordert das Fahrzeug keine Energie an; geladen wird im Zustand C."
+      },
+      {
+       "id": "d",
+       "text": "Durch das Netz, weil bei 230/400 V höchstens 13 A je Phase möglich sind",
+       "warum": "Die Nennspannung sagt nichts über den zulässigen Strom; die Stromvorgabe steckt im Tastgrad."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "hv.ppKodierung",
+      "hv.cpTastgrad",
+      "hv.cpZustaende"
+     ],
+     "erklaerung": "Der höchstzulässige Strom ist der kleinste Wert aus Tastgradvorgabe der Station (13 A), Kabelkodierung (680 Ω = 20 A) und dem, was das Bordladegerät aufnimmt (16 A). Begrenzend ist die Station; warum sie nur 13 A anbietet, klärt deren Einstellung nach Herstellerunterlage."
+    },
+    {
+     "id": "lf-ld-4",
+     "phase": "Diagnose",
+     "typ": "auswahl",
+     "stufe": 2,
+     "titel": "Fahrzeug lädt gar nicht",
+     "symptom": "Am nächsten Tag lädt das Fahrzeug gar nicht. Am Control Pilot misst du mit Prüfadapter: PWM-Signal vorhanden, oberer Pegel etwa +9 V. Was bedeutet das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zustand B: Fahrzeug erkannt, Station bietet an, Fahrzeug fordert nicht an"
+      },
+      {
+       "id": "b",
+       "text": "Zustand A: Es ist gar kein Fahrzeug an der Station angeschlossen",
+       "warum": "Im Zustand A liegen +12 V an; +9 V zeigen ein angeschlossenes Fahrzeug."
+      },
+      {
+       "id": "c",
+       "text": "Zustand C: Das Fahrzeug lädt gerade, nur die Anzeige im Fahrzeug ist defekt",
+       "warum": "Laden ohne Belüftung ist Zustand C mit oberem Pegel +6 V, nicht +9 V."
+      },
+      {
+       "id": "d",
+       "text": "Zustand E: Kurzschluss zwischen Control Pilot und Schutzleiter PE",
+       "warum": "Zustand E liegt bei 0 V; hier wurden +9 V gemessen."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "hv.cpZustaende"
+     ],
+     "erklaerung": "Oberer Pegel +9 V heißt Zustand B: Fahrzeug verbunden, aber nicht ladebereit. Mit PWM bietet die Station Energie an (B2); das Fahrzeug schaltet nicht auf Zustand C (+6 V) um. Weiter beim Fahrzeug suchen, z. B. Ladeeinstellungen und Fehlerspeicher nach Herstellervorgabe."
+    },
+    {
+     "id": "lf-ld-5",
+     "phase": "Diagnose",
+     "typ": "auswahl",
+     "stufe": 3,
+     "titel": "Unterer Pegel nicht −12 V",
+     "symptom": "Bei einem anderen Fahrzeug bricht die Station sofort ab. Du misst am Control Pilot oben etwa +9 V und unten nur etwa −9 V statt −12 V. Was schließt die Station daraus?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Diode im Fahrzeug fehlt oder ist defekt; die Station gibt nichts frei"
+      },
+      {
+       "id": "b",
+       "text": "Das Fahrzeug fordert Belüftung an, deshalb ist der untere Pegel kleiner",
+       "warum": "Belüftung (Zustand D) zeigt sich am oberen Pegel (+3 V), nicht am unteren."
+      },
+      {
+       "id": "c",
+       "text": "Das Kabel ist für zu wenig Strom kodiert, deshalb sinkt der untere Pegel",
+       "warum": "Die Kabelkodierung wird zwischen PP und PE gemessen und ändert den CP-Pegel nicht."
+      },
+      {
+       "id": "d",
+       "text": "Das ist normal, der untere Pegel folgt immer dem oberen",
+       "warum": "Die Diode im Fahrzeug sperrt die negative Halbwelle; der untere Pegel bleibt normalerweise bei −12 V."
+      }
+     ],
+     "loesung": "a",
+     "belege": [
+      "hv.cpDiode",
+      "hv.cpWiderstaende"
+     ],
+     "erklaerung": "Die Diode im Fahrzeug lässt nur die positive Halbwelle durch; der untere Pegel bleibt deshalb bei −12 V. Fehlt sie, teilt der Widerstand im Fahrzeug auch die negative Halbwelle (Rechenmodell: −12 V · 2,74 kΩ / 3,74 kΩ ≈ −8,8 V). Daran erkennt die Station den Fehler und schaltet ab."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2099 @@
+{
+ "bereich": "sicherheit",
+ "quellen": {
+  "aschg": "ArbeitnehmerInnenschutzgesetz (ASchG), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008910",
+  "amvo": "Arbeitsmittelverordnung (AM-VO), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000727",
+  "astv": "Arbeitsstättenverordnung (AStV), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009098",
+  "gewo": "Gewerbeordnung 1994 (GewO), §§ 74, 81, 82b, RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007517",
+  "awg": "Abfallwirtschaftsgesetz 2002 (AWG 2002), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002086",
+  "asvg": "Allgemeines Sozialversicherungsgesetz (ASVG), § 363, RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008147",
+  "arbig": "Arbeitsinspektionsgesetz 1993 (ArbIG), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008840",
+  "kjbg": "Kinder- und Jugendlichen-Beschäftigungsgesetz 1987 (KJBG), § 23, RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008632",
+  "kjbgvo": "Verordnung über Beschäftigungsverbote und -beschränkungen für Jugendliche (KJBG-VO), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009096",
+  "altfvo": "Altfahrzeugeverordnung (BGBl. II Nr. 407/2002 idgF), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002302",
+  "battv": "Batterienverordnung (BGBl. II Nr. 159/2008 idgF), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005815",
+  "avv": "Abfallverzeichnisverordnung 2020 (AVV 2020), § 4, RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011285",
+  "avvanh1": "Abfallverzeichnisverordnung 2020, Anhang 1 Abfallverzeichnis (BGBl. II Nr. 409/2020), RIS-Dokument : https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40226675/Anhang_1_BGBl_II_409_2020.pdf",
+  "aevfz": "Abwasseremissionsverordnung Fahrzeugtechnik (AEV Fahrzeugtechnik, BGBl. II Nr. 265/2003 idgF), RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002740",
+  "anv": "Abfallnachweisverordnung 2012, RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008021",
+  "fgasg": "Fluorierte Treibhausgase-Gesetz 2009, RIS, Fassung vom 06.12.2026 : https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006451",
+  "fgasvo": "Verordnung (EU) 2024/573 über fluorierte Treibhausgase, EUR-Lex : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32024R0573",
+  "mac": "Richtlinie 2006/40/EG über Emissionen aus Klimaanlagen in Kraftfahrzeugen (MAC-Richtlinie), EUR-Lex, Originalfassung : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32006L0040",
+  "zai2024": "BMAW/Zentral-Arbeitsinspektorat mit AUVA, Leitfaden „Arbeitsschutz in Kfz-Werkstätten“, Oktober 2024 : https://auva.at/media/ygzhnyyh/kfz_leitfaden_arbeitsstoffe_ua.pdf",
+  "m070": "AUVA, Merkblatt M.plus 070 „Unterweisung“, Stand 07/2025 : https://auva.at/media/jyvn53st/mplus_070_unterweisung_0725_bf.pdf",
+  "bmi": "Bundesministerium für Inneres, Brandschutzratgeber (Foliensatz) : https://www.bmi.gv.at/204/Download/files/012_Brandschutzratgeber_Folien.pdf",
+  "bgw": "BGW (deutscher Unfallversicherungsträger), „Ausstattung von Arbeitsstätten mit Feuerlöschern“, 05/2022, Tabelle Brandklassen nach DIN EN 2 und Löscherarten : https://www.bgw-online.de/resource/blob/21320/a34a18eba44ca840bece85825d6a7050/feuerloeschmittel-data.pdf",
+  "uba": "Umweltbundesamt (Deutschland), Autoklimaanlagen mit fluorierten Kältemitteln : https://www.umweltbundesamt.de/themen/klima-energie/fluorierte-treibhausgase-fckw/anwendungsbereiche-emissionsminderung/klimaanlagen-in-auto-bus-bahn/autoklimaanlagen-fluorierten-kaeltemitteln",
+  "bitzer": "BITZER Kühlmaschinenbau, Kältemittelinformation R1234yf (Sekundärquelle zur Sicherheitsgruppe nach ISO 817) : https://www.bitzer.de/shared_media/html/a-500-501/en-GB/681501195.html",
+  "fbhm099": "DGUV Fachbereich AKTUELL FBHM-099 „Gasantriebssysteme in Fahrzeugen“ (Entwurfsfassung) : https://dguv.de/medien/fb-holzundmetall/publikationen/documents/fbhm-099_gasantriebssysteme-in-fahrzeugen_blaudruck.pdf",
+  "en858": "DIN Media, Normtitel DIN EN 858-2 „Abscheideranlagen für Leichtflüssigkeiten (z. B. Öl und Benzin) – Teil 2: Wahl der Nenngröße, Einbau, Betrieb und Wartung“ (nur Titel geprüft) : https://www.dinmedia.de/en/standard/din-en-858-2/41463835"
+ },
+ "werte": [
+  {
+   "key": "svpSchwelle",
+   "t": "Sicherheitsvertrauensperson: Pflicht ab mehr als",
+   "v": 10,
+   "u": "Arbeitnehmer (regelmäßig)",
+   "text": null,
+   "s": "belegt",
+   "q": "aschg",
+   "zitat": "Sicherheitsvertrauenspersonen sind zu bestellen, wenn in einem Betrieb regelmäßig mehr als 10 Arbeitnehmer beschäftigt werden.",
+   "n": "§ 10 Abs. 2 Z 1 ASchG"
+  },
+  {
+   "key": "svpDauer",
+   "t": "Sicherheitsvertrauensperson: Bestelldauer",
+   "v": 4,
+   "u": "Jahre",
+   "text": null,
+   "s": "belegt",
+   "q": "aschg",
+   "zitat": "Die Bestellung von Sicherheitsvertrauenspersonen hat auf die Dauer von vier Jahren zu erfolgen.",
+   "n": "§ 10 Abs. 5 ASchG"
+  },
+  {
+   "key": "unfallAufz",
+   "t": "Aufzeichnungspflicht Arbeitsunfälle: Arbeitsausfall von mehr als",
+   "v": 3,
+   "u": "Kalendertage",
+   "text": null,
+   "s": "belegt",
+   "q": "aschg",
+   "zitat": "über alle Arbeitsunfälle, die eine Verletzung eines Arbeitnehmers mit einem Arbeitsausfall von mehr als drei Kalendertagen zur Folge haben.",
+   "n": "§ 16 Abs. 1 ASchG"
+  },
+  {
+   "key": "unfallAufbew",
+   "t": "Aufbewahrung der Unfallaufzeichnungen",
+   "v": 5,
+   "u": "Jahre (mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "aschg",
+   "zitat": "Die Aufzeichnungen gemäß Abs. 1 sind mindestens fünf Jahre aufzubewahren.",
+   "n": "§ 16 Abs. 2 ASchG"
+  },
+  {
+   "key": "begehungKlein",
+   "t": "Begehung durch Präventivdienste, Arbeitsstätte mit 1 bis 10 Arbeitnehmern",
+   "v": 2,
+   "u": "Kalenderjahre (mindestens einmal in)",
+   "text": null,
+   "s": "belegt",
+   "q": "aschg",
+   "zitat": "in Arbeitsstätten mit 1 bis 10 Arbeitnehmern: mindestens einmal in zwei Kalenderjahren,",
+   "n": "§ 77a Abs. 2 ASchG; Ausnahme reine Büroarbeitsstätten"
+  },
+  {
+   "key": "begehungMittel",
+   "t": "Begehung durch Präventivdienste, Arbeitsstätte mit 11 bis 50 Arbeitnehmern",
+   "v": 1,
+   "u": "Kalenderjahr (mindestens einmal im)",
+   "text": null,
+   "s": "belegt",
+   "q": "aschg",
+   "zitat": "in Arbeitsstätten mit 11 bis 50 Arbeitnehmern: mindestens einmal im Kalenderjahr.",
+   "n": "§ 77a Abs. 2 ASchG"
+  },
+  {
+   "key": "praevZentrum",
+   "t": "Präventionszentrum der AUVA (AUVAsicher) für Arbeitsstätten mit bis zu 50 Arbeitnehmern: Arbeitgeber mit insgesamt nicht mehr als",
+   "v": 250,
+   "u": "Arbeitnehmer",
+   "text": null,
+   "s": "belegt",
+   "q": "aschg",
+   "zitat": "sofern der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt",
+   "n": "§ 78 Abs. 1 ASchG; laut Leitfaden ZAI 2024 kostenlos bei AUVAsicher anzufordern"
+  },
+  {
+   "key": "asvgMeldung",
+   "t": "Unfallmeldung an die AUVA: Frist",
+   "v": 5,
+   "u": "Tage (längstens binnen)",
+   "text": null,
+   "s": "belegt",
+   "q": "asvg",
+   "zitat": "jeden Arbeitsunfall, durch den eine unfallversicherte Person getötet oder mehr als drei Tage völlig oder teilweise arbeitsunfähig geworden ist, längstens binnen fünf Tagen dem zuständigen Träger der Unfallversicherung zu melden.",
+   "n": "§ 363 Abs. 1 ASVG"
+  },
+  {
+   "key": "asvgMeldung3",
+   "t": "Unfallmeldung an die AUVA: Arbeitsunfähigkeit von mehr als",
+   "v": 3,
+   "u": "Tage",
+   "text": null,
+   "s": "belegt",
+   "q": "asvg",
+   "zitat": "getötet oder mehr als drei Tage völlig oder teilweise arbeitsunfähig geworden ist",
+   "n": "§ 363 Abs. 1 ASVG"
+  },
+  {
+   "key": "kjbgSpannung",
+   "t": "Jugendliche: Arbeiten an unter Spannung stehenden Teilen über 25 V Wechsel- oder 60 V Gleichspannung",
+   "v": null,
+   "u": null,
+   "text": "erlaubt nach 18 Monaten Ausbildung, unter Aufsicht",
+   "s": "belegt",
+   "q": "kjbgvo",
+   "zitat": "Arbeiten an unter Spannung stehenden Teilen elektrischer Anlagen, wenn die Nennspannung über 25 V Wechsel- oder 60 V Gleichspannung beträgt, […] erlaubt nach 18 Monaten Ausbildung, unter Aufsicht;",
+   "n": "§ 7 Z 9 KJBG-VO"
+  },
+  {
+   "key": "hvGrenze",
+   "t": "Hochvolt-Gefährdung im Fahrzeug: Spannungen oberhalb von",
+   "v": null,
+   "u": null,
+   "text": "30 V AC (Wechselspannung) und 60 V DC (Gleichspannung)",
+   "s": "belegt",
+   "q": "zai2024",
+   "zitat": "Der zunehmende Einsatz von Spannungen oberhalb von 30 V AC (Wechselspannung) und 60 V DC (Gleichspannung) in der Fahrzeugtechnik"
+  },
+  {
+   "key": "hvRegeln",
+   "t": "Anzahl der Sicherheitsregeln für Arbeiten an HV-Fahrzeugen",
+   "v": 5,
+   "u": "Regeln",
+   "text": null,
+   "s": "belegt",
+   "q": "zai2024",
+   "zitat": "Das geschieht durch Einhaltung von fünf Sicherheitsregeln:"
+  },
+  {
+   "key": "hvPruefer",
+   "t": "Spannungsprüfer zum Feststellen der Spannungsfreiheit",
+   "v": 1000,
+   "u": "V (zweipolig, bis)",
+   "text": null,
+   "s": "belegt",
+   "q": "zai2024",
+   "zitat": "Zur Feststellung der Spannungsfreiheit ist ein geeigneter, zweipoliger Spannungsprüfer bis 1000 V zu verwenden. Vielfachmessgeräte haben an energiereichen Anlagenteilen zu hohem Unfallgeschehen geführt. Deshalb sind sie nicht geeignet."
+  },
+  {
+   "key": "laermGrenz",
+   "t": "Lärm: Expositionsgrenzwert (über den Arbeitstag gemittelter Lärmexpositionspegel, VOLV); Auslösewert 80 dB(A)",
+   "v": 85,
+   "u": "dB(A)",
+   "text": null,
+   "s": "belegt",
+   "q": "zai2024",
+   "zitat": "Bei einer Überschreitung des Expositionsgrenzwertes von 85 dB(A) sind die betroffenen"
+  },
+  {
+   "key": "laermReifen",
+   "t": "Lärmspitze bei Reifenmontage",
+   "v": 137,
+   "u": "dB (über, möglich)",
+   "text": null,
+   "s": "belegt",
+   "q": "zai2024",
+   "zitat": "Reifenmontage: über 137 dB möglich (Achtung Knalltrauma möglich!)"
+  },
+  {
+   "key": "pruefHebebuehne",
+   "t": "Fahrzeughebebühne: wiederkehrende Prüfung mindestens einmal im Kalenderjahr, längstens im Abstand von",
+   "v": 15,
+   "u": "Monaten",
+   "text": null,
+   "s": "belegt",
+   "q": "amvo",
+   "zitat": "Folgende Arbeitsmittel sind mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten, einer wiederkehrenden Prüfung zu unterziehen: […] 5. Fahrzeughebebühnen,",
+   "n": "§ 8 Abs. 1 Z 5 AM-VO"
+  },
+  {
+   "key": "pruefExtern",
+   "t": "Prüfung durch fachkundige Betriebsangehörige: externe Prüfperson mindestens jedes",
+   "v": 4,
+   "u": ". Jahr",
+   "text": null,
+   "s": "belegt",
+   "q": "amvo",
+   "zitat": "Wenn wiederkehrende Prüfungen nach Abs. 1 Z 1, 2, 3, 5, 9, 12 und 19 durch fachkundige Betriebsangehörige durchgeführt werden, ist abweichend von Abs. 3 mindestens jedes vierte Jahr 1. eine Person nach § 7 Abs. 3 oder § 7 Abs. 4 heranzuziehen,",
+   "n": "§ 8 Abs. 4 AM-VO"
+  },
+  {
+   "key": "pruefStillstand",
+   "t": "Arbeitsmittel länger nicht verwendet: Prüfung vor nächster Verwendung, wenn mehr als",
+   "v": 15,
+   "u": "Monate",
+   "text": null,
+   "s": "belegt",
+   "q": "amvo",
+   "zitat": "Werden Arbeitsmittel, die wiederkehrend zu prüfen sind, mehr als 15 Monate nicht verwendet, so ist die wiederkehrende Überprüfung vor der nächsten Verwendung durchzuführen.",
+   "n": "§ 8 Abs. 7 AM-VO"
+  },
+  {
+   "key": "loeschPruef",
+   "t": "Löschgeräte: Überprüfung mindestens jedes zweite Kalenderjahr, längstens in Abständen von",
+   "v": 27,
+   "u": "Monaten",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "Löschgeräte und stationäre Löschanlagen sind mindestens jedes zweite Kalenderjahr, längstens jedoch in Abständen von 27 Monaten auf ihren ordnungsgemäßen Zustand zu überprüfen.",
+   "n": "§ 13 Abs. 2 AStV"
+  },
+  {
+   "key": "pruefAufzAstv",
+   "t": "Aufbewahrung der Prüfaufzeichnungen (Sicherheitseinrichtungen, Löschgeräte)",
+   "v": 3,
+   "u": "Jahre (mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "Über die Prüfungen nach Abs. 1 bis 3 sind Aufzeichnungen zu führen und mindestens drei Jahre in der Arbeitsstätte aufzubewahren.",
+   "n": "§ 13 Abs. 5 AStV; bei Löschgeräten genügt Prüfdatum und Mängelfreiheit am Gerät"
+  },
+  {
+   "key": "flucht10",
+   "t": "Fluchtweg erreichbar nach höchstens",
+   "v": 10,
+   "u": "m",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "nach höchstens 10 m ein Verkehrsweg erreicht wird, der in seinem gesamten Verlauf bis zum Endausgang den Anforderungen der §§ 18 und 19 entspricht (Fluchtweg)",
+   "n": "§ 17 Abs. 1 AStV"
+  },
+  {
+   "key": "flucht40",
+   "t": "Gesicherter Fluchtbereich erreichbar nach höchstens",
+   "v": 40,
+   "u": "m",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "nach höchstens 40 m jene Bereiche, durch die der Fluchtweg führt",
+   "n": "§ 17 Abs. 1 AStV"
+  },
+  {
+   "key": "fwBreite20",
+   "t": "Fluchtweg-Mindestbreite für höchstens 20 Personen",
+   "v": 1.0,
+   "u": "m",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "für höchstens 20 Personen: 1,0 m;",
+   "n": "§ 18 Abs. 1 Z 1 AStV"
+  },
+  {
+   "key": "fwBreite120",
+   "t": "Fluchtweg-Mindestbreite für höchstens 120 Personen",
+   "v": 1.2,
+   "u": "m",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "für höchstens 120 Personen: 1,2 m;",
+   "n": "§ 18 Abs. 1 Z 2 AStV"
+  },
+  {
+   "key": "fwBreitePlus",
+   "t": "Fluchtweg: Zuschlag je weitere zehn Personen über 120",
+   "v": 0.1,
+   "u": "m",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "bei mehr als 120 Personen erhöht sich die Breite nach Z 2 für je weitere zehn Personen um jeweils 0,1 m.",
+   "n": "§ 18 Abs. 1 Z 3 AStV"
+  },
+  {
+   "key": "naBreite40",
+   "t": "Notausgang-Mindestbreite für höchstens 40 Personen",
+   "v": 0.8,
+   "u": "m",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "für höchstens 40 Personen: 0,8 m;",
+   "n": "§ 18 Abs. 2 Z 1 AStV"
+  },
+  {
+   "key": "naTuer15",
+   "t": "Notausgangstür muss in Fluchtrichtung öffnen, wenn angewiesen sind mehr als",
+   "v": 15,
+   "u": "Personen",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "Sind auf einen Notausgang im Gefahrenfall mehr als 15 Personen angewiesen, muß sich die Türe in Fluchtrichtung öffnen lassen.",
+   "n": "§ 20 Abs. 3 AStV"
+  },
+  {
+   "key": "ersthelferZahl",
+   "t": "Anzahl Erst-Helfer (Arbeitsstätten ohne reine Büroarbeit)",
+   "v": null,
+   "u": null,
+   "text": "bis 19 Arbeitnehmer: 1 Person; 20 bis 29: 2 Personen; je 10 weitere: 1 zusätzliche Person",
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "Bei bis zu 19 regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen eine Person; bei 20 bis 29 regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen zwei Personen; bei je 10 weiteren regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen eine zusätzliche Person;",
+   "n": "§ 40 Abs. 1 Z 1 AStV"
+  },
+  {
+   "key": "ehAusbildung",
+   "t": "Erst-Helfer-Ausbildung ab mindestens fünf gleichzeitig Beschäftigten",
+   "v": 16,
+   "u": "Stunden (mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "In Arbeitsstätten mit mindestens fünf regelmäßig gleichzeitig beschäftigten Arbeitnehmer/innen muss es sich bei der Ausbildung nach Abs. 1 um eine mindestens 16-stündige Ausbildung nach den vom Österreichischen Roten Kreuz ausgearbeiteten Lehrplänen […] handeln",
+   "n": "§ 40 Abs. 2 AStV"
+  },
+  {
+   "key": "ehAuffrisch",
+   "t": "Erste-Hilfe-Auffrischung",
+   "v": null,
+   "u": null,
+   "text": "höchstens alle vier Jahre mindestens acht Stunden oder geteilt höchstens alle zwei Jahre mindestens vier Stunden",
+   "s": "belegt",
+   "q": "astv",
+   "zitat": "Es ist dafür zu sorgen, dass Erst-Helfer/innen in Abständen von höchstens vier Jahren eine mindestens achtstündige Erste-Hilfe-Auffrischung absolvieren. Diese kann auch geteilt werden, sodass in Abständen von höchstens zwei Jahren",
+   "n": "§ 40 Abs. 3 AStV"
+  },
+  {
+   "key": "notruf122",
+   "t": "Feuerwehr-Notruf",
+   "v": 122,
+   "u": null,
+   "text": null,
+   "s": "belegt",
+   "q": "bmi",
+   "zitat": "Feuerwehr verständigen über NOTRUF 122"
+  },
+  {
+   "key": "gewoPruef",
+   "t": "Wiederkehrende Eigenprüfung genehmigter Betriebsanlagen",
+   "v": null,
+   "u": null,
+   "text": "sofern im Genehmigungsbescheid nichts anderes bestimmt ist: sechs Jahre für Anlagen nach § 359b GewO, fünf Jahre für sonstige genehmigte Anlagen",
+   "s": "belegt",
+   "q": "gewo",
+   "zitat": "betragen die Fristen für die wiederkehrenden Prüfungen sechs Jahre für die unter § 359b fallenden Anlagen und fünf Jahre für sonstige genehmigte Anlagen.",
+   "n": "§ 82b Abs. 1 GewO"
+  },
+  {
+   "key": "gwp134a",
+   "t": "Treibhauspotenzial (GWP) R134a (HFKW-134a)",
+   "v": 1430,
+   "u": null,
+   "text": null,
+   "s": "belegt",
+   "q": "fgasvo",
+   "zitat": "HFKW-134a 1,1,1,2-Tetrafluorethan CH2FCF3 1 430",
+   "n": "Anhang I Verordnung (EU) 2024/573"
+  },
+  {
+   "key": "gwp1234yf",
+   "t": "Treibhauspotenzial (GWP) R1234yf (HFKW-1234yf)",
+   "v": 0.501,
+   "u": null,
+   "text": null,
+   "s": "belegt",
+   "q": "fgasvo",
+   "zitat": "HFKW-1234yf CF3CF = CH2 0,501",
+   "n": "Anhang II Gruppe 1 Verordnung (EU) 2024/573"
+  },
+  {
+   "key": "macGwp",
+   "t": "Kfz-Klimaanlagen: GWP-Grenze für Neubefüllung",
+   "v": 150,
+   "u": null,
+   "text": null,
+   "s": "belegt",
+   "q": "mac",
+   "zitat": "Mit Wirkung vom 1. Januar 2017 dürfen Klimaanlagen in sämtlichen Fahrzeugen nicht mehr mit fluorierten Treibhausgasen mit einem GWP-Wert von über 150 befüllt werden; hiervon ausgenommen ist das Nachfüllen von diese Gase enthaltenden Klimaanlagen, die vor diesem Zeitpunkt in Fahrzeuge eingebaut worden sind.",
+   "n": "Art. 6 Abs. 2 Richtlinie 2006/40/EG"
+  },
+  {
+   "key": "macDatum",
+   "t": "Befüllverbot GWP über 150 in sämtlichen Fahrzeugen ab",
+   "v": 2017,
+   "u": "(1. Jänner)",
+   "text": null,
+   "s": "belegt",
+   "q": "mac",
+   "zitat": "Mit Wirkung vom 1. Januar 2017 dürfen Klimaanlagen in sämtlichen Fahrzeugen nicht mehr mit fluorierten Treibhausgasen mit einem GWP-Wert von über 150 befüllt werden",
+   "n": "Art. 6 Abs. 2 Richtlinie 2006/40/EG"
+  },
+  {
+   "key": "r1234yfBrennbar",
+   "t": "R1234yf: Brennbarkeit und Zersetzungsprodukte",
+   "v": null,
+   "u": null,
+   "text": "brennbar; bildet im Brandfall und an heißen Oberflächen giftige Stoffe wie Fluorwasserstoff und Carbonylfluorid",
+   "s": "belegt",
+   "q": "uba",
+   "zitat": "R1234yf ist brennbar. […] Im Brandfall und an heißen Oberflächen bildet 1234yf giftige Stoffe wie Fluorwasserstoff und Carbonylfluorid."
+  },
+  {
+   "key": "r1234yfA2L",
+   "t": "R1234yf: Sicherheitsgruppe nach ISO 817",
+   "v": null,
+   "u": null,
+   "text": "A2L (gering brennbar)",
+   "s": "sekundaer",
+   "q": "bitzer",
+   "zitat": "Due to its low burning velocity and the high ignition force, it received a classification of the new safety group „A2L“ according to ISO 817",
+   "n": "Norm ISO 817 selbst nicht eingesehen"
+  },
+  {
+   "key": "lpgDichte",
+   "t": "Autogas (LPG): Dichte im Vergleich zu Luft",
+   "v": null,
+   "u": null,
+   "text": "Propan und Butan haben eine höhere Dichte als Luft; LPG ist schwerer als Luft",
+   "s": "sekundaer",
+   "q": "fbhm099",
+   "zitat": "Propan und Butan besitzen gegenüber Luft eine höhere Dichte. Demzufolge ist LPG schwerer als Luft.",
+   "n": "deutsche DGUV-Entwurfsfassung, physikalische Aussage"
+  },
+  {
+   "key": "hierarchie",
+   "t": "Abfallhierarchie: Anzahl der Stufen",
+   "v": 5,
+   "u": "Stufen",
+   "text": "1. Abfallvermeidung; 2. Vorbereitung zur Wiederverwendung; 3. Recycling; 4. sonstige Verwertung, zB energetische Verwertung; 5. Beseitigung",
+   "s": "belegt",
+   "q": "awg",
+   "zitat": "Diesem Bundesgesetz liegt folgende Hierarchie zugrunde: 1. Abfallvermeidung; 2. Vorbereitung zur Wiederverwendung; 3. Recycling; 4. sonstige Verwertung, zB energetische Verwertung; 5. Beseitigung.",
+   "n": "§ 1 Abs. 2 AWG 2002"
+  },
+  {
+   "key": "awkSchwelle",
+   "t": "Abfallwirtschaftskonzept: Anlagen mit mehr als",
+   "v": 20,
+   "u": "Arbeitnehmer",
+   "text": null,
+   "s": "belegt",
+   "q": "awg",
+   "zitat": "Für Anlagen, bei deren Betrieb Abfälle anfallen und in denen mehr als 20 Arbeitnehmer beschäftigt sind, ist ein Abfallwirtschaftskonzept zu erstellen.",
+   "n": "§ 10 Abs. 1 AWG 2002"
+  },
+  {
+   "key": "awkFrist",
+   "t": "Abfallwirtschaftskonzept: vorzulegen innerhalb von",
+   "v": 12,
+   "u": "Monaten nach Aufnahme des Betriebs oder des 21sten Arbeitnehmers",
+   "text": null,
+   "s": "belegt",
+   "q": "awg",
+   "zitat": "Das Abfallwirtschaftskonzept hat innerhalb von zwölf Monaten nach Aufnahme des Betriebs oder nach Aufnahme des 21sten Arbeitnehmers vorzuliegen.",
+   "n": "§ 10 Abs. 2 AWG 2002"
+  },
+  {
+   "key": "awkFortschreib",
+   "t": "Abfallwirtschaftskonzept fortschreiben mindestens alle",
+   "v": 7,
+   "u": "Jahre",
+   "text": null,
+   "s": "belegt",
+   "q": "awg",
+   "zitat": "bei einer wesentlichen abfallrelevanten Änderung der Anlage, jedoch mindestens alle sieben Jahre fortzuschreiben.",
+   "n": "§ 10 AWG 2002"
+  },
+  {
+   "key": "abfallBeauftragter",
+   "t": "Abfallbeauftragter: Betriebe mit mehr als",
+   "v": 100,
+   "u": "Arbeitnehmern",
+   "text": null,
+   "s": "belegt",
+   "q": "awg",
+   "zitat": "In Betrieben mit mehr als 100 Arbeitnehmern ist ein fachlich qualifizierter Abfallbeauftragter zu bestellen.",
+   "n": "§ 11 Abs. 1 AWG 2002"
+  },
+  {
+   "key": "uebergabe3",
+   "t": "Übergabe von Abfällen an Berechtigte mindestens einmal in",
+   "v": 3,
+   "u": "Jahren",
+   "text": null,
+   "s": "belegt",
+   "q": "awg",
+   "zitat": "Abfälle sind regelmäßig, mindestens einmal in drei Jahren, einem zur Sammlung oder Behandlung Berechtigten zu übergeben.",
+   "n": "§ 15 Abs. 5 AWG 2002"
+  },
+  {
+   "key": "aufz7",
+   "t": "Abfall-Aufzeichnungen (Art, Menge, Herkunft, Verbleib): Aufbewahrung",
+   "v": 7,
+   "u": "Jahre (mindestens)",
+   "text": null,
+   "s": "belegt",
+   "q": "awg",
+   "zitat": "Die Aufzeichnungen sind, vom Tag der letzten Eintragung an gerechnet, mindestens sieben Jahre aufzubewahren.",
+   "n": "§ 17 AWG 2002"
+  },
+  {
+   "key": "altoel200",
+   "t": "Registrierung im elektronischen Register (edm.gv.at): Altöl-Jahresmenge von mindestens",
+   "v": 200,
+   "u": "Liter",
+   "text": null,
+   "s": "belegt",
+   "q": "awg",
+   "zitat": "Ein Abfallersterzeuger, bei dem Altöle in einer Jahresmenge von mindestens 200 Liter oder sonstige gefährliche Abfälle wiederkehrend, mindestens einmal jährlich, anfallen, […] hat sich innerhalb von einem Monat nach Aufnahme der Tätigkeit elektronisch über die Internetseite edm.gv.at im Register […] zu registrieren",
+   "n": "§ 20 Abs. 1 AWG 2002"
+  },
+  {
+   "key": "registrierung1",
+   "t": "Registrierung im Register: innerhalb von",
+   "v": 1,
+   "u": "Monat nach Aufnahme der Tätigkeit",
+   "text": null,
+   "s": "belegt",
+   "q": "awg",
+   "zitat": "hat sich innerhalb von einem Monat nach Aufnahme der Tätigkeit elektronisch über die Internetseite edm.gv.at im Register gemäß § 22 Abs. 1 Z 1 […] zu registrieren",
+   "n": "§ 20 Abs. 1 AWG 2002"
+  },
+  {
+   "key": "snAltoel",
+   "t": "Schlüsselnummer Altöle",
+   "v": 54102,
+   "u": null,
+   "text": "gefährlich (g)",
+   "s": "belegt",
+   "q": "avvanh1",
+   "zitat": "AA 54102 g Altöle"
+  },
+  {
+   "key": "snBremsfl",
+   "t": "Schlüsselnummer Bremsflüssigkeit",
+   "v": 54120,
+   "u": null,
+   "text": "gefährlich (g)",
+   "s": "belegt",
+   "q": "avvanh1",
+   "zitat": "AA 54120 g Bremsflüssigkeit"
+  },
+  {
+   "key": "snOelabsch",
+   "t": "Schlüsselnummer Ölabscheiderinhalte (Benzinabscheiderinhalte)",
+   "v": 54702,
+   "u": null,
+   "text": "gefährlich (g)",
+   "s": "belegt",
+   "q": "avvanh1",
+   "zitat": "AA 54702 g Ölabscheiderinhalte (Benzinabscheiderinhalte)"
+  },
+  {
+   "key": "snBetriebsm",
+   "t": "Schlüsselnummer feste fett- und ölverschmutzte Betriebsmittel (Werkstätten-, Industrie- und Tankstellenabfälle)",
+   "v": 54930,
+   "u": null,
+   "text": "gefährlich (g)",
+   "s": "belegt",
+   "q": "avvanh1",
+   "zitat": "AA 54930 g […] ölverschmutzte Betriebsmittel (Werkstätten-, Industrie- und Tankstellenabfälle)"
+  },
+  {
+   "key": "snOelgebinde",
+   "t": "Schlüsselnummer gebrauchte Ölgebinde",
+   "v": 54929,
+   "u": null,
+   "text": "gefährlich (g)",
+   "s": "belegt",
+   "q": "avvanh1",
+   "zitat": "AA 54929 g gebrauchte Ölgebinde"
+  },
+  {
+   "key": "snBlei",
+   "t": "Schlüsselnummer Bleiakkumulatoren",
+   "v": 35322,
+   "u": null,
+   "text": "gefährlich, nicht ausstufbar (gn)",
+   "s": "belegt",
+   "q": "avvanh1",
+   "zitat": "AA 35322 gn Bleiakkumulatoren"
+  },
+  {
+   "key": "snLithium",
+   "t": "Schlüsselnummer Lithiumbatterien",
+   "v": 35337,
+   "u": null,
+   "text": "gefährlich, nicht ausstufbar (gn)",
+   "s": "belegt",
+   "q": "avvanh1",
+   "zitat": "AA 35337 gn Lithiumbatterien"
+  },
+  {
+   "key": "snReifen",
+   "t": "Schlüsselnummer Altreifen und Altreifenschnitzel",
+   "v": 57502,
+   "u": null,
+   "text": "nicht gefährlich; kontaminiert als gefährliche Spezifizierung 77",
+   "s": "belegt",
+   "q": "avvanh1",
+   "zitat": "AA 57502 Altreifen und Altreifenschnitzel / AA 57502 77 g Altreifen und Altreifenschnitzel gefährlich kontaminiert"
+  },
+  {
+   "key": "snFahrzeug",
+   "t": "Schlüsselnummer Fahrzeuge mit umweltrelevanten Mengen an gefährlichen Anteilen (zB Starterbatterie, Bremsflüssigkeit, Motoröl)",
+   "v": 35203,
+   "u": null,
+   "text": "gefährlich, nicht ausstufbar (gn)",
+   "s": "belegt",
+   "q": "avvanh1",
+   "zitat": "AA 35203 gn […] mit umweltrelevanten Mengen an gefährlichen Anteilen oder Inhaltsstoffen (zB Starterbatterie, Bremsflüssigkeit, Motoröl)"
+  },
+  {
+   "key": "avvKennung",
+   "t": "Bedeutung der Kennzeichnung im Abfallverzeichnis",
+   "v": null,
+   "u": null,
+   "text": "„g“ = gefährlich; „gn“ = gefährlich, nicht ausstufbar",
+   "s": "belegt",
+   "q": "avv",
+   "zitat": "Als gefährliche Abfälle gelten jene Abfallarten, die im Abfallverzeichnis gemäß Anhang 1 mit einem „g“ (gefährlich), sowie jene, die mit einem „gn“ (gefährlich, nicht ausstufbar) versehen sind.",
+   "n": "§ 4 Abs. 1 AVV 2020"
+  },
+  {
+   "key": "altfQuote95",
+   "t": "Altfahrzeuge: Wiederverwendung und Verwertung (ab 1. Jänner 2015) mindestens",
+   "v": 95,
+   "u": "% des durchschnittlichen Fahrzeuggewichts",
+   "text": null,
+   "s": "belegt",
+   "q": "altfvo",
+   "zitat": "Bis spätestens 1. Jänner 2015 sind mindestens 95% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge pro Kalenderjahr wieder zu verwenden oder zu verwerten.",
+   "n": "§ 7 Abs. 2 Z 2 AltfahrzeugeVO"
+  },
+  {
+   "key": "altfQuote85",
+   "t": "Altfahrzeuge: davon Wiederverwendung und stoffliche Verwertung mindestens",
+   "v": 85,
+   "u": "% des durchschnittlichen Fahrzeuggewichts",
+   "text": null,
+   "s": "belegt",
+   "q": "altfvo",
+   "zitat": "Der Anteil der Wiederverwendung und der stofflichen Verwertung muss pro Kalenderjahr mindestens 85% des durchschnittlichen Fahrzeuggewichts aller Altfahrzeuge betragen.",
+   "n": "§ 7 Abs. 2 Z 2 AltfahrzeugeVO"
+  },
+  {
+   "key": "altfNachweis",
+   "t": "Kopie des Verwertungsnachweises aufbewahren",
+   "v": 7,
+   "u": "Jahre (zumindest)",
+   "text": null,
+   "s": "belegt",
+   "q": "altfvo",
+   "zitat": "Eine Kopie des Verwertungsnachweises ist bei der ausstellenden Stelle zumindest sieben Jahre aufzubewahren.",
+   "n": "§ 5 AltfahrzeugeVO"
+  },
+  {
+   "key": "altfMeldung",
+   "t": "Werkstatt: Meldung angefallener Altfahrzeuge binnen",
+   "v": 3,
+   "u": "Monaten nach Ablauf des Kalenderjahres",
+   "text": null,
+   "s": "belegt",
+   "q": "altfvo",
+   "zitat": "Datum des Anfalls der Altfahrzeuge, gesammelt pro Kalenderjahr, binnen drei Monaten nach Ablauf des jeweiligen Kalenderjahres gemäß Anlage 4 zu melden,",
+   "n": "§ 12 Abs. 1 Z 1 AltfahrzeugeVO"
+  },
+  {
+   "key": "kwKanal",
+   "t": "Kohlenwasserstoff-Index, Einleitung in die öffentliche Kanalisation",
+   "v": 10,
+   "u": "mg/l",
+   "text": null,
+   "s": "belegt",
+   "q": "aevfz",
+   "zitat": "22. Kohlenwasserstoff-Index 5,0 mg/l 10 mg/l",
+   "n": "Anlage A AEV Fahrzeugtechnik, Spalte II (Kanalisation)"
+  },
+  {
+   "key": "kwFluss",
+   "t": "Kohlenwasserstoff-Index, Einleitung in ein Fließgewässer",
+   "v": 5.0,
+   "u": "mg/l",
+   "text": null,
+   "s": "belegt",
+   "q": "aevfz",
+   "zitat": "22. Kohlenwasserstoff-Index 5,0 mg/l 10 mg/l",
+   "n": "Anlage A AEV Fahrzeugtechnik, Spalte I (Fließgewässer)"
+  }
+ ],
+ "themen": [
+  {
+   "id": "us-aschg",
+   "titel": "Arbeitnehmerschutz im Betrieb: Pflichten, Evaluierung, Unterweisung",
+   "gebiet": "Sicherheit und Umwelt",
+   "quellen": [
+    "aschg",
+    "m070",
+    "zai2024",
+    "asvg",
+    "arbig",
+    "kjbg",
+    "kjbgvo"
+   ],
+   "funktion": "<p>Das <b>ArbeitnehmerInnenschutzgesetz (ASchG)</b> verpflichtet den Arbeitgeber, für Sicherheit und Gesundheitsschutz der Beschäftigten „in Bezug auf alle Aspekte, die die Arbeit betreffen“ zu sorgen (§ 3 Abs. 1 ASchG). Die Kosten dafür dürfen „auf keinen Fall zu Lasten der Arbeitnehmer gehen“. Für den Werkstattmeister heißt das: Er organisiert den Schutz und kann die Verantwortung nicht auf die Mitarbeiter abwälzen.</p>\n<p>Kern des Systems ist die <b>Evaluierung</b> (Arbeitsplatzevaluierung): Gefahren ermitteln, beurteilen und Maßnahmen festlegen (§ 4 ASchG). Das Ergebnis wird schriftlich in den <b>Sicherheits- und Gesundheitsschutzdokumenten</b> festgehalten (§ 5 ASchG). Die Evaluierung ist kein einmaliges Papier: Die Maßnahmen sind auf ihre Wirksamkeit zu überprüfen (§ 4 Abs. 4 ASchG), insbesondere nach Unfällen, bei Einführung neuer Arbeitsmittel, Arbeitsstoffe oder Arbeitsverfahren und auf begründetes Verlangen des Arbeitsinspektorats (§ 4 Abs. 5 ASchG).</p>\n<p>Für die Auswahl der Maßnahmen gelten die <b>Grundsätze der Gefahrenverhütung</b> (§ 7 ASchG), unter anderem „Vermeidung von Risiken“, „Gefahrenbekämpfung an der Quelle“ und „Vorrang des kollektiven Gefahrenschutzes vor individuellem Gefahrenschutz“. Die AUVA fasst diese Rangfolge als <b>STOP-Prinzip</b> zusammen: <b>S</b>ubstitution (Gefahr beseitigen oder ersetzen), <b>T</b>echnische, <b>O</b>rganisatorische und zuletzt <b>P</b>ersonenbezogene Maßnahmen wie persönliche Schutzausrüstung (PSA) und Unterweisung. Die Logik: Eine Maßnahme an der Quelle wirkt für alle und hängt nicht davon ab, dass jeder Einzelne jeden Tag alles richtig macht.</p>\n<p>Zwei Einrichtungen begleiten den Betrieb von außen: Die <b>Arbeitsinspektion</b> unterstützt und berät Arbeitgeber und Arbeitnehmer und überwacht die Einhaltung der Schutzvorschriften (§ 3 ArbIG); Arbeitsinspektoren dürfen Arbeitsstätten jederzeit betreten (§ 4 ArbIG). Die <b>AUVA</b> (Allgemeine Unfallversicherungsanstalt) ist Träger der Unfallversicherung. Ihr Präventionszentrum <b>AUVAsicher</b> kann in Arbeitsstätten mit bis zu 50 Arbeitnehmern die sicherheitstechnische und arbeitsmedizinische Betreuung übernehmen, sofern der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt (§§ 78, 78a ASchG); laut Leitfaden des Zentral-Arbeitsinspektorats kann sie kostenlos angefordert werden.</p>",
+   "aufbau": "<h3>Rollen im Betrieb</h3>\n<table class='tab'><thead><tr><th>Rolle</th><th>Aufgabe</th><th>Fundstelle</th></tr></thead><tbody>\n<tr><td>Arbeitgeber</td><td>Evaluierung, Maßnahmen, Information, Unterweisung, PSA auf eigene Kosten</td><td>§§ 3–5, 12, 14, 69 ASchG</td></tr>\n<tr><td>Sicherheitsvertrauensperson (SVP)</td><td>Vertritt die Arbeitnehmer in Sicherheitsfragen; zu bestellen bei regelmäßig mehr als 10 Arbeitnehmern, für vier Jahre; die Verantwortung des Arbeitgebers bleibt unberührt</td><td>§ 10 ASchG</td></tr>\n<tr><td>Präventivdienste</td><td>Sicherheitsfachkraft und Arbeitsmediziner; Begehungen bei 1 bis 10 Arbeitnehmern mindestens einmal in zwei Kalenderjahren, bei 11 bis 50 mindestens einmal im Kalenderjahr</td><td>§§ 73, 77a ASchG</td></tr>\n<tr><td>Arbeitnehmer</td><td>Schutzmaßnahmen anwenden, PSA benutzen, Schutzeinrichtungen nicht entfernen, Unfälle, Beinaheunfälle und Defekte unverzüglich melden</td><td>§ 15 ASchG</td></tr>\n</tbody></table>\n<h3>Unterweisung (§ 14 ASchG)</h3>\n<p>Die Unterweisung muss während der Arbeitszeit und nachweislich erfolgen, auf Arbeitsplatz und Aufgabe ausgerichtet sein und in verständlicher Form, nötigenfalls in der Muttersprache, stattfinden. Der Arbeitgeber muss sich vergewissern, dass sie verstanden wurde. Anlässe sind unter anderem: Aufnahme der Tätigkeit, Versetzung, neue Arbeitsmittel, Arbeitsstoffe oder Arbeitsverfahren, Unfälle und Beinaheunfälle. Ein fixes Jahresintervall schreibt das ASchG nicht vor; die AUVA betont, dass der Begriff „die jährliche Unterweisung“ im ASchG nicht verwendet wird. Die Abstände ergeben sich aus der Evaluierung oder aus Verordnungen. Eine bloße Unterschrift „unterwiesen und verstanden“ reicht laut AUVA nicht als Verständnisnachweis.</p>\n<h3>Arbeitsunfälle</h3>\n<p>Aufzuzeichnen sind tödliche Unfälle und Unfälle mit einem Arbeitsausfall von mehr als drei Kalendertagen, Aufbewahrung mindestens fünf Jahre (§ 16 ASchG). Zusätzlich ist jeder Arbeitsunfall mit Tod oder mehr als drei Tagen Arbeitsunfähigkeit längstens binnen fünf Tagen der AUVA zu melden (§ 363 ASVG).</p>\n<h3>Jugendliche</h3>\n<p>Für Jugendliche muss der Arbeitgeber vor Beginn der Beschäftigung die Gefahren gesondert ermitteln und dabei Körperkraft, Alter und Ausbildungsstand berücksichtigen (§ 23 KJBG). Die KJBG-VO regelt einzelne Arbeiten, etwa an unter Spannung stehenden Teilen über 25 V Wechsel- oder 60 V Gleichspannung: erlaubt erst nach 18 Monaten Ausbildung und unter Aufsicht (§ 7 Z 9 KJBG-VO).</p>",
+   "fehler": "<p>Organisatorische Fehler diagnostiziert man wie technische: vom Symptom (Unfall, Beinaheunfall, Beschwerde, Beanstandung) über die Ursache (technisch, organisatorisch, personenbezogen) zur Maßnahme nach STOP und zur Kontrolle der Wirksamkeit.</p>\n<dl>\n<dt>Unfall, obwohl eine Evaluierung vorhanden ist</dt>\n<dd>Häufige Ursache: Das Dokument wurde nach einer Änderung nicht angepasst, etwa nach Anschaffung eines neuen Geräts oder Einführung eines neuen Reinigers. Prüfen: Datum der letzten Überprüfung, Liste der Arbeitsmittel und Arbeitsstoffe mit dem Ist-Zustand vergleichen. § 4 Abs. 5 ASchG verlangt die Überprüfung nach Unfällen und bei Neuerungen.</dd>\n<dt>Mitarbeiter trägt die PSA nicht</dt>\n<dd>Ursachen: PSA passt nicht, behindert die Arbeit oder die Gefahr wird unterschätzt. Prüfen: Passt die PSA dem Träger und erfüllt sie die ergonomischen Anforderungen (§ 70 Abs. 1 Z 4 und 5 ASchG)? Wurden die Benutzer bzw. die Sicherheitsvertrauensperson bei der Auswahl eingebunden (§ 11 Abs. 6 Z 2 ASchG, wenn kein Betriebsrat besteht)? Wurde erklärt, wovor sie schützt? Der Arbeitgeber stellt PSA auf eigene Kosten bereit (§ 69 Abs. 2 ASchG) und darf ein Nichtbenutzen nicht dulden (§ 69 Abs. 3 ASchG). Zuerst aber fragen: Gibt es eine technische Lösung, die PSA überflüssig macht?</dd>\n<dt>„Es wurde doch unterwiesen“, trotzdem kennt niemand die Regel</dt>\n<dd>Ursache meist: Frontalvortrag mit Unterschriftenliste, keine Verständnisprüfung, Sprachprobleme. Prüfen: Wurde nachgefragt, vorgezeigt, geübt? § 14 Abs. 4 ASchG verlangt, dass sich der Arbeitgeber vom Verständnis überzeugt.</dd>\n<dt>Gleiche Beinaheunfälle wiederholen sich</dt>\n<dd>Ursache: Beinaheunfälle werden nicht gemeldet oder nicht ausgewertet. Arbeitnehmer müssen sie unverzüglich melden (§ 15 Abs. 5 ASchG); danach ist zu unterweisen (§ 14 Abs. 2 ASchG). Die Maßnahme gehört an die Quelle, nicht nur in eine Ermahnung.</dd>\n<dt>Arbeitsinspektor beanstandet fehlende Unterlagen</dt>\n<dd>Typisch fehlen aktuelle Sicherheits- und Gesundheitsschutzdokumente, Unfallaufzeichnungen, Unterweisungsnachweise oder Bestellung der SVP. Prüfen mit einer betrieblichen Checkliste nach den genannten Paragraphen.</dd>\n</dl>",
+   "faelle": [
+    {
+     "id": "us-aschg-1",
+     "titel": "Sicherheitsvertrauensperson in der Werkstatt",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Beispielwerte: In einer Kfz-Werkstatt sind regelmäßig 12 Arbeitnehmer beschäftigt. Der Chef fragt, ob er eine Sicherheitsvertrauensperson (SVP) braucht und was diese übernimmt.",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ja, eine SVP ist zu bestellen; die Verantwortung bleibt aber beim Arbeitgeber."
+      },
+      {
+       "id": "b",
+       "text": "Nein, eine SVP ist erst ab regelmäßig mehr als 50 Arbeitnehmern zu bestellen.",
+       "warum": "Die Schwelle für die Bestellung liegt laut § 10 ASchG bei regelmäßig mehr als 10 Arbeitnehmern."
+      },
+      {
+       "id": "c",
+       "text": "Ja, und die SVP übernimmt damit rechtswirksam die Verantwortung für den Arbeitnehmerschutz.",
+       "warum": "§ 10 Abs. 9 ASchG schließt aus, dass der SVP die Verantwortung rechtswirksam übertragen wird."
+      },
+      {
+       "id": "d",
+       "text": "Nein, weil AUVAsicher den Betrieb bereits sicherheitstechnisch betreut.",
+       "warum": "Präventivdienste und SVP sind verschiedene Einrichtungen; die Betreuung durch AUVAsicher ersetzt die SVP nicht."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach § 10 ASchG sind Sicherheitsvertrauenspersonen zu bestellen, wenn regelmäßig mehr als 10 Arbeitnehmer beschäftigt werden; bei 12 ist das der Fall. Die SVP vertritt und berät die Arbeitnehmer, die Verantwortung des Arbeitgebers bleibt aber nach § 10 Abs. 9 ASchG unberührt."
+    },
+    {
+     "id": "us-aschg-2",
+     "titel": "Beschwerden nach Produktwechsel",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Seit drei Wochen wird ein neuer Bremsenreiniger verwendet. Zwei Mechaniker klagen über Kopfschmerzen und gerötete Haut an den Händen. Die Evaluierung wurde vor drei Jahren erstellt und seither nicht geändert. Was ist der erste sinnvolle Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sicherheitsdatenblatt besorgen, Gefahren neu beurteilen und die Evaluierung anpassen."
+      },
+      {
+       "id": "b",
+       "text": "Sofort Atemschutzmasken ausgeben und mit dem neuen Mittel weiterarbeiten lassen.",
+       "warum": "PSA steht im STOP-Prinzip an letzter Stelle; zuerst muss die Ursache ermittelt und an der Quelle bekämpft werden."
+      },
+      {
+       "id": "c",
+       "text": "Bis zur nächsten jährlichen Unterweisung warten und das Thema dann ansprechen.",
+       "warum": "Eine fixe jährliche Unterweisung kennt das ASchG nicht; neue Arbeitsstoffe sind selbst ein Anlass für Überprüfung und Unterweisung."
+      },
+      {
+       "id": "d",
+       "text": "Beim Arbeitsinspektorat eine Genehmigung für das neue Produkt beantragen.",
+       "warum": "Für den Einsatz eines Arbeitsstoffes braucht es keine Genehmigung des Arbeitsinspektorats, sondern eine Beurteilung durch den Arbeitgeber."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Die Einführung neuer Arbeitsstoffe ist nach § 4 Abs. 5 ASchG ein Anlass, die Evaluierung zu überprüfen. Das Sicherheitsdatenblatt liefert die Gefahren und Schutzmaßnahmen; es ist den Arbeitnehmern zur Verfügung zu stellen (§ 12 ASchG). Danach werden Maßnahmen nach dem STOP-Prinzip festgelegt und die Betroffenen unterwiesen (§ 14 Abs. 2 ASchG)."
+    },
+    {
+     "id": "us-aschg-3",
+     "titel": "Schutzbrille wird nicht getragen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Mechaniker schleift trotz Unterweisung ohne Schutzbrille. Er sagt: „Die Brille beschlägt dauernd und drückt.“ Wie reagierst du als Meister richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Mit ihm eine passende Schutzbrille auswählen und das Tragen kontrollieren."
+      },
+      {
+       "id": "b",
+       "text": "Eine bessere Brille bestellen und die Kosten mit seinem nächsten Lohn verrechnen.",
+       "warum": "PSA ist vom Arbeitgeber auf eigene Kosten bereitzustellen (§ 69 Abs. 2 ASchG), Kosten dürfen nicht zu Lasten der Arbeitnehmer gehen."
+      },
+      {
+       "id": "c",
+       "text": "Es akzeptieren, weil das Tragen der PSA in seiner Eigenverantwortung liegt.",
+       "warum": "Der Arbeitgeber darf ein Nichtbenutzen der PSA nicht dulden (§ 69 Abs. 3 ASchG)."
+      },
+      {
+       "id": "d",
+       "text": "Ihn eine Erklärung unterschreiben lassen, dass er auf eigene Gefahr arbeitet.",
+       "warum": "Eine Unterschrift hebt die gesetzliche Pflicht des Arbeitgebers, Verstöße nicht zu dulden, nicht auf."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Die Ursache für das Nichttragen ist hier eine ungeeignete PSA. Nach § 70 ASchG ist PSA so auszuwählen, dass sie passt und die Arbeit nicht unnötig behindert. Gleichzeitig muss der Arbeitgeber das Tragen durchsetzen, denn ein widersprechendes Verhalten darf er nach § 69 Abs. 3 ASchG nicht dulden."
+    },
+    {
+     "id": "us-aschg-4",
+     "titel": "Anforderungen an die Unterweisung",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Welche Aussage zur Unterweisung nach § 14 ASchG ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sie muss während der Arbeitszeit und nachweislich erfolgen."
+      },
+      {
+       "id": "b",
+       "text": "Sie muss einmal jährlich erfolgen und darf auch in der Freizeit stattfinden.",
+       "warum": "Das ASchG schreibt kein fixes Jahresintervall vor, verlangt aber die Unterweisung während der Arbeitszeit."
+      },
+      {
+       "id": "c",
+       "text": "Eine Unterschrift „unterwiesen und verstanden“ beweist das Verständnis.",
+       "warum": "Laut AUVA reicht die bloße Unterschrift nicht; der Arbeitgeber muss sich vom Verständnis überzeugen."
+      },
+      {
+       "id": "d",
+       "text": "Sie ist nur beim Eintritt in den Betrieb nötig, danach nicht mehr.",
+       "warum": "§ 14 Abs. 2 ASchG nennt weitere Anlässe wie neue Arbeitsmittel, neue Arbeitsstoffe oder Unfälle."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "§ 14 Abs. 1 ASchG sagt wörtlich: „Die Unterweisung muß während der Arbeitszeit erfolgen. Die Unterweisung muß nachweislich erfolgen.“ Die Wiederholungsabstände ergeben sich aus der Evaluierung, und nach § 14 Abs. 4 ASchG muss sich der Arbeitgeber vergewissern, dass die Unterweisung verstanden wurde."
+    },
+    {
+     "id": "us-aschg-5",
+     "titel": "Pflichten nach einem Arbeitsunfall",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Ein Mechaniker quetscht sich beim Getriebeausbau die Hand und ist danach fünf Tage arbeitsunfähig. Welche Pflichten treffen den Arbeitgeber?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unfall aufzeichnen, binnen fünf Tagen der AUVA melden und die Evaluierung überprüfen."
+      },
+      {
+       "id": "b",
+       "text": "Unfall nur aufzeichnen; gemeldet wird erst bei einem längeren Krankenstand.",
+       "warum": "Nach § 363 ASVG ist schon bei mehr als drei Tagen Arbeitsunfähigkeit zu melden."
+      },
+      {
+       "id": "c",
+       "text": "Unfall sofort dem Arbeitsinspektorat melden; weitere Pflichten bestehen nicht.",
+       "warum": "Gemeldet wird an den Unfallversicherungsträger; zusätzlich bestehen Aufzeichnungs- und Überprüfungspflichten nach ASchG."
+      },
+      {
+       "id": "d",
+       "text": "Keine Pflicht, weil der Mitarbeiter den Unfall selbst verursacht hat.",
+       "warum": "Melde- und Aufzeichnungspflicht hängen nicht vom Verschulden ab, sondern von den Unfallfolgen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Bei mehr als drei Tagen Arbeitsunfähigkeit ist der Unfall längstens binnen fünf Tagen der AUVA zu melden (§ 363 Abs. 1 ASVG). Nach § 16 ASchG ist er aufzuzeichnen und die Aufzeichnung mindestens fünf Jahre aufzubewahren. Nach § 4 Abs. 5 ASchG ist die Evaluierung nach Unfällen zu überprüfen."
+    },
+    {
+     "id": "us-aschg-6",
+     "titel": "Maßnahmen gegen Gefahren beim Bremsenreinigen",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bei der Evaluierung des Arbeitsplatzes „Bremsenservice“ ergibt sich eine Gefährdung durch Dämpfe und Hautkontakt beim Bremsenreinigen. Ordne die Maßnahmen in der Rangfolge, in der sie nach den Grundsätzen der Gefahrenverhütung zu prüfen sind.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Prüfen, ob ein weniger gefährliches Mittel oder Verfahren den Bremsenreiniger ersetzen kann"
+      },
+      {
+       "id": "s2",
+       "text": "Technische Lösung einsetzen, z. B. geschlossenes Reinigungsgerät oder Absaugung an der Austrittsstelle"
+      },
+      {
+       "id": "s3",
+       "text": "Organisatorisch regeln: Betriebsanweisung, fester Arbeitsplatz und Arbeitsablauf festlegen"
+      },
+      {
+       "id": "s4",
+       "text": "Geeignete Schutzhandschuhe und Schutzbrille bereitstellen und Benutzung unterweisen"
+      }
+     ],
+     "erklaerung": "Das ist das STOP-Prinzip: Substitution, Technik, Organisation, Personenbezogene Maßnahmen. Es folgt aus § 7 ASchG („Gefahrenbekämpfung an der Quelle“, „Vorrang des kollektiven Gefahrenschutzes vor individuellem Gefahrenschutz“); so stellt es auch die AUVA dar (Merkblatt M.plus 070). Für gefährliche Arbeitsstoffe verlangt § 43 Abs. 2 ASchG ebenfalls, dass persönliche Schutzausrüstung erst an letzter Stelle steht (Z 7); Substitution regelt § 42 ASchG. Wirksam ist die Reihenfolge, weil frühere Stufen die Gefahr für alle verringern, während PSA nur schützt, wenn sie jeder richtig verwendet."
+    },
+    {
+     "id": "us-aschg-7",
+     "titel": "Unfallquote berechnen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Eine Werkstatt hat 20 Beschäftigte. Im letzten Jahr gab es 3 aufzeichnungspflichtige Arbeitsunfälle (Arbeitsausfall von mehr als drei Kalendertagen). Der Meister will die Zahl mit Branchenwerten vergleichen, die als Unfälle je 1000 Beschäftigte angegeben sind. Berechne die Unfälle je 1000 Beschäftigte. Runde auf eine ganze Zahl.",
+     "einheit": "Unfälle je 1000 Beschäftigte",
+     "wert": 150,
+     "fehlbilder": [
+      {
+       "wert": 15,
+       "warum": "Mit 100 statt mit 1000 Beschäftigten als Bezugsgröße gerechnet."
+      },
+      {
+       "wert": 7,
+       "warum": "Beschäftigte durch Unfälle geteilt (20 / 3 = 6,67) statt umgekehrt."
+      }
+     ],
+     "erklaerung": "Unfälle je Beschäftigtem: 3 / 20 = 0,15. Hochgerechnet auf 1000 Beschäftigte: 0,15 × 1000 = 150. Solche Kennzahlen machen kleine und große Betriebe vergleichbar; bei kleinen Betrieben schwanken sie aber stark, weil schon ein einzelner Unfall viel ausmacht."
+    },
+    {
+     "id": "us-aschg-8",
+     "titel": "Begehung durch Präventivdienste",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Ein Kfz-Betrieb mit einer einzigen Arbeitsstätte beschäftigt 18 Arbeitnehmer und hat weder eigene Sicherheitsfachkraft noch Arbeitsmediziner. Welche Aussage ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Begehung mindestens einmal im Kalenderjahr; Betreuung über AUVAsicher ist möglich."
+      },
+      {
+       "id": "b",
+       "text": "Begehung mindestens einmal in zwei Kalenderjahren, weil unter 50 Arbeitnehmer.",
+       "warum": "Das Zweijahresintervall gilt laut § 77a ASchG nur für Arbeitsstätten mit 1 bis 10 Arbeitnehmern."
+      },
+      {
+       "id": "c",
+       "text": "Keine Begehung nötig, wenn der Meister einen Erste-Hilfe-Kurs absolviert hat.",
+       "warum": "Erste Hilfe nach AStV ersetzt die Betreuung durch Sicherheitsfachkraft und Arbeitsmediziner nicht."
+      },
+      {
+       "id": "d",
+       "text": "Eine Begehung findet nur statt, wenn das Arbeitsinspektorat sie anordnet.",
+       "warum": "Die Begehungen sind nach § 77a ASchG regelmäßig durchzuführen, unabhängig von einer Anordnung."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Für Arbeitsstätten mit 11 bis 50 Arbeitnehmern verlangt § 77a Abs. 2 ASchG eine Begehung mindestens einmal im Kalenderjahr. Da der Arbeitgeber insgesamt nicht mehr als 250 Arbeitnehmer beschäftigt, kann er das Präventionszentrum der AUVA (AUVAsicher) in Anspruch nehmen (§ 78 ASchG)."
+    },
+    {
+     "id": "us-aschg-9",
+     "titel": "Neuer Lehrling beginnt",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Am Montag beginnt ein 15-jähriger Lehrling. Die Evaluierung der Werkstatt ist aktuell, betrachtet aber nur erwachsene Mitarbeiter. Was ist vor Beschäftigungsbeginn erforderlich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Gefahren für ihn eigens ermitteln (Alter, Ausbildungsstand) und ihn unterweisen."
+      },
+      {
+       "id": "b",
+       "text": "Nichts Zusätzliches, weil die Evaluierung für alle Arbeitnehmer gleichermaßen gilt.",
+       "warum": "§ 23 KJBG verlangt für Jugendliche eine eigene Gefahrenermittlung mit Blick auf Alter, Körperkraft und Ausbildungsstand."
+      },
+      {
+       "id": "c",
+       "text": "Die Gefahrenermittlung reicht nach Ende der Probezeit, vorher genügt Beaufsichtigung.",
+       "warum": "§ 23 KJBG verlangt die Ermittlung vor Beginn der Beschäftigung, nicht erst später."
+      },
+      {
+       "id": "d",
+       "text": "Nur der Arbeitsmediziner muss den Lehrling vor Arbeitsbeginn freigeben.",
+       "warum": "Die Gefahrenermittlung ist Pflicht des Dienstgebers; er muss die Präventivdienste dazu heranziehen, eine „Freigabe“ durch den Arbeitsmediziner sieht das Gesetz aber nicht vor."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach § 23 Abs. 1 KJBG hat der Dienstgeber vor Beginn der Beschäftigung die Gefahren für den Jugendlichen zu ermitteln und dabei unter anderem Körperkraft, Alter und Stand der Ausbildung und Unterweisung zu berücksichtigen. Die Unterweisung ist ohnehin vor Aufnahme der Tätigkeit nötig (§ 14 Abs. 2 ASchG)."
+    }
+   ]
+  },
+  {
+   "id": "us-betriebsmittel",
+   "titel": "Arbeitsmittel und Arbeitsstoffe sicher einsetzen",
+   "gebiet": "Sicherheit und Umwelt",
+   "quellen": [
+    "amvo",
+    "aschg",
+    "zai2024"
+   ],
+   "funktion": "<p><b>Arbeitsmittel</b> sind alle Maschinen, Geräte, Werkzeuge und Anlagen, die bei der Arbeit benutzt werden: Hebebühne, Wagenheber, Kompressor, Reifenmontiergerät, Abgasabsaugung. Viele davon speichern Energie: Eine angehobene Last hat Lageenergie, ein Druckluftbehälter Druckenergie. Versagt ein Bauteil, wird diese Energie schlagartig frei. Darum verlangt die <b>Arbeitsmittelverordnung (AM-VO)</b>, dass Arbeitsmittel nur benutzt werden, wenn die vorgeschriebenen Prüfungen durchgeführt wurden, und dass bei der Prüfung festgestellte Mängel vor der weiteren Benutzung behoben werden (§ 6 AM-VO; Ausnahme bei wiederkehrenden Prüfungen nur, wenn der Prüfer die Weiterbenutzung im Prüfbefund schriftlich zulässt und die Arbeitnehmer informiert sind). Jede Prüfung wird in einem <b>Prüfbefund</b> festgehalten, der bis zum Ausscheiden des Arbeitsmittels aufzubewahren ist (§ 11 AM-VO).</p>\n<p><b>Arbeitsstoffe</b> sind alle Stoffe, mit denen gearbeitet wird oder die bei der Arbeit entstehen. In der Werkstatt sind das etwa Bremsenreiniger, Kraftstoffe, Lacke, aber auch „erzeugte“ Stoffe wie Altöl, Schweißrauch und Dieselabgase. Gefährliche Arbeitsstoffe müssen vom Hersteller mit Gefahrenpiktogrammen, Signalwörtern und Gefahrenhinweisen gekennzeichnet sein. Beim Kauf muss ein aktuelles <b>Sicherheitsdatenblatt (SDB)</b> mitgeliefert werden; es beschreibt Gefahren, Schutzmaßnahmen und Erste Hilfe (Leitfaden ZAI). Der Arbeitgeber muss es den Arbeitnehmern zugänglich machen (§ 12 ASchG).</p>\n<p>Behälter mit gefährlichen Arbeitsstoffen müssen gut sichtbar und dauerhaft mit Gefahren und Schutzmaßnahmen gekennzeichnet sein (§ 44 Abs. 2 ASchG); das gilt auch für umgefüllte Gebinde. Nicht gekennzeichnete gefährliche Arbeitsstoffe dürfen nicht verwendet werden (§ 44 Abs. 5 ASchG).</p>\n<p>Bei Fahrzeugen mit Hochvolt-System (HV) entsteht eine elektrische Gefährdung durch Körperdurchströmung und Lichtbogen, weil Spannungen oberhalb von 30 V AC und 60 V DC eingesetzt werden (Leitfaden ZAI). Arbeiten daran sind <b>nur mit Qualifikation und nach Herstellervorgabe</b> erlaubt.</p>",
+   "aufbau": "<h3>Prüfungen nach AM-VO</h3>\n<table class='tab'><thead><tr><th>Prüfung</th><th>Wann</th><th>Fundstelle</th></tr></thead><tbody>\n<tr><td>Abnahmeprüfung</td><td>Fahrzeughebebühne vor der ersten Inbetriebnahme</td><td>§ 7 AM-VO</td></tr>\n<tr><td>Wiederkehrende Prüfung</td><td>Fahrzeughebebühne mindestens einmal im Kalenderjahr, längstens im Abstand von 15 Monaten</td><td>§ 8 Abs. 1 Z 5 AM-VO</td></tr>\n<tr><td>Externe Prüfperson</td><td>Prüfen fachkundige Betriebsangehörige, muss mindestens jedes vierte Jahr eine Person nach § 7 Abs. 3 oder 4 AM-VO prüfen</td><td>§ 8 Abs. 4 AM-VO</td></tr>\n<tr><td>Nach längerer Nichtbenutzung</td><td>mehr als 15 Monate nicht verwendet: Prüfung vor der nächsten Verwendung</td><td>§ 8 Abs. 7 AM-VO</td></tr>\n<tr><td>Nach außergewöhnlichen Ereignissen</td><td>z. B. Kollision, Überlastung, Brand, größere Instandsetzung</td><td>§ 9 AM-VO</td></tr>\n</tbody></table>\n<h3>Hebebühne und Wagenheber</h3>\n<p>Lasten so aufnehmen, dass sie sich nicht unbeabsichtigt verlagern; nur geeignete Lastaufnahmemittel; während der Bewegung der Fahrzeughebebühne darf sich niemand unter ihr aufhalten (§ 20 AM-VO), laut Leitfaden ZAI auch nicht im Fahrzeug selbst. Arbeitsmittel zum Heben von Lasten, etwa Wagenheber, sind auf tragfähigem Untergrund standsicher aufzustellen (§ 18 Abs. 2 AM-VO). Aufnahmepunkte am Fahrzeug nach Herstellervorgabe.</p>\n<h3>Grube</h3>\n<p>Gruben zählen zu den kleinen, engen oder schlecht belüfteten Räumen (§ 23a AM-VO). Können Gefahren durch gesundheitsgefährdende oder brand- und explosionsgefährliche Arbeitsstoffe oder Sauerstoffmangel nicht ausgeschlossen werden (in der Kfz-Grube typisch: Abgase, Kraftstoffdämpfe, Gase), sind eine schriftliche Betriebsanweisung, ein schriftliches Arbeitsfreigabesystem und eine besondere Unterweisung nötig (§ 23a Abs. 1 bis 4). Nur wenn diese Gefahren ausgeschlossen sind, genügen Maßnahmen zur Überwachung und Rettung und eine Unterweisung vor Beginn (§ 23a Abs. 5). Laut Leitfaden ZAI: mindestens einen Aufgang als Fluchtweg freihalten, explosionsgeschützte Absaugung; wo brennbare Gase oder Dämpfe zu erwarten sind, funkenziehende Geräte erst nach technischer Lüftung einschaltbar (z. B. Zeitrelais).</p>\n<h3>Kompressor, Abgase, Lärm</h3>\n<p>Jede Druckstufe braucht einen Druckmesser mit Höchstdruckmarke und eine Sicherheitseinrichtung gegen unzulässige Drucksteigerung (§ 58 Abs. 1 AM-VO); die Sicherheitseinrichtung am Kompressor entfällt nur, wenn er ohne Absperrvorrichtung mit einem abgesicherten Druckbehälter verbunden ist (§ 58 Abs. 2). Für Dieselabgase sind Absaugungen verpflichtend (Leitfaden ZAI). Bei der Reifenmontage sind Lärmspitzen über 137 dB möglich (Knalltrauma); maßgeblich ist der über den Arbeitstag gemittelte Lärmexpositionspegel (Auslösewert 80 dB(A), Expositionsgrenzwert 85 dB(A)); lässt er sich durch technische und organisatorische Maßnahmen nicht unter 85 dB(A) senken, ist Gehörschutz als letzte Maßnahme notwendig. Ein Spitzenwert von 137 dB(C) darf auch einmalig nicht überschritten werden.</p>\n<h3>HV-Fahrzeuge</h3>\n<p>Qualifikationsstufen nach ÖVE/ÖNORM EN 50110-1: Laie, unterwiesene Person, Elektrofachkraft. Freischalten nach fünf Sicherheitsregeln, <b>nur mit Qualifikation und nach Herstellervorgabe</b>.</p>",
+   "fehler": "<dl>\n<dt>Hebebühne senkt ungleichmäßig oder eine Sicherung rastet nicht ein</dt>\n<dd>Sofort außer Betrieb nehmen und kennzeichnen. Sicherheitsrelevante Mängel vor der weiteren Benutzung beheben lassen (§ 6 Abs. 2 AM-VO regelt das ausdrücklich für bei einer Prüfung festgestellte Mängel). Nach Kollision oder Überlastung ist vor der Wiederinbetriebnahme eine Prüfung nach § 9 AM-VO nötig, auch wenn die wiederkehrende Prüfung erst kurz zurückliegt.</dd>\n<dt>Kein gültiger Prüfbefund auffindbar</dt>\n<dd>Prüfen: Datum der letzten wiederkehrenden Prüfung, Prüfbefund nach § 11 AM-VO. Liegt die Prüfung länger als erlaubt zurück, darf das Arbeitsmittel bis zur Prüfung nicht benutzt werden (§ 6 Abs. 1 AM-VO).</dd>\n<dt>Manometer des Kompressors steht über der Höchstdruckmarke</dt>\n<dd>Die Abschaltung oder die Sicherheitseinrichtung arbeitet nicht. Kompressor abschalten, nicht weiter verwenden, durch eine fachkundige Person prüfen lassen. Sicherheitseinrichtungen dürfen nicht entfernt oder verstellt werden (§ 15 Abs. 3 ASchG).</dd>\n<dt>Schwindel oder Kopfschmerzen bei Arbeiten in der Grube</dt>\n<dd>Verdacht auf Abgase oder Dämpfe. Motor abstellen, Person an die frische Luft bringen, Absaugung prüfen: angeschlossen, eingeschaltet, Schlauch dicht? Bei Dieselabgasen ist die Absaugung Pflicht.</dd>\n<dt>Unbeschriftete Sprühflasche mit Reiniger</dt>\n<dd>Inhalt ist unbekannt, Gefahren und Schutzmaßnahmen sind nicht erkennbar. Nicht verwenden (§ 44 Abs. 5 ASchG). Umgefüllte Gebinde sind wie das Original zu kennzeichnen.</dd>\n<dt>Spannungsfreiheit am HV-System „mit dem Multimeter gemessen“</dt>\n<dd>Laut Leitfaden ZAI sind Vielfachmessgeräte dafür nicht geeignet; zu verwenden ist ein geeigneter zweipoliger Spannungsprüfer bis 1000 V, und das Ergebnis ist zu dokumentieren. Arbeiten <b>nur mit Qualifikation und nach Herstellervorgabe</b>.</dd>\n</dl>",
+   "faelle": [
+    {
+     "id": "us-bm-1",
+     "titel": "Prüfintervall der Fahrzeughebebühne",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Wie oft muss eine Fahrzeughebebühne nach der AM-VO wiederkehrend geprüft werden?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Mindestens einmal im Kalenderjahr, längstens im Abstand von 15 Monaten."
+      },
+      {
+       "id": "b",
+       "text": "Mindestens jedes zweite Kalenderjahr, längstens im Abstand von 27 Monaten.",
+       "warum": "Das ist das Prüfintervall für Löschgeräte nach § 13 Abs. 2 AStV, nicht für Hebebühnen."
+      },
+      {
+       "id": "c",
+       "text": "Nur nach Herstellervorgabe, weil die Verordnung keine eigene Frist nennt.",
+       "warum": "§ 8 Abs. 1 Z 5 AM-VO legt für Fahrzeughebebühnen eine gesetzliche Frist fest."
+      },
+      {
+       "id": "d",
+       "text": "Alle vier Jahre durch einen Externen, dazwischen genügt eine Sichtkontrolle.",
+       "warum": "Jedes vierte Jahr ist nur die externe Prüfperson vorgeschrieben; geprüft werden muss trotzdem jedes Kalenderjahr."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "§ 8 Abs. 1 Z 5 AM-VO: Fahrzeughebebühnen sind „mindestens einmal im Kalenderjahr, jedoch längstens im Abstand von 15 Monaten“ wiederkehrend zu prüfen. Die beiden Bedingungen gelten gleichzeitig; maßgeblich ist die, die zuerst eintritt."
+    },
+    {
+     "id": "us-bm-2",
+     "titel": "Spätester Prüftermin",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Die letzte wiederkehrende Prüfung einer Fahrzeughebebühne fand am 20. Jänner 2025 statt. In welchem Monat des Jahres 2026 muss die nächste Prüfung spätestens erfolgen? Gib die Monatszahl an (1 = Jänner bis 12 = Dezember), als ganze Zahl.",
+     "einheit": "Monat",
+     "wert": 4,
+     "toleranz": 0.05,
+     "fehlbilder": [
+      {
+       "wert": 12,
+       "warum": "Nur „einmal im Kalenderjahr“ beachtet und die Höchstfrist von 15 Monaten übersehen."
+      },
+      {
+       "wert": 1,
+       "warum": "Mit genau 12 Monaten gerechnet; die Verordnung erlaubt bis zu 15 Monate, solange im Kalenderjahr geprüft wird."
+      }
+     ],
+     "erklaerung": "Höchstabstand: 20. Jänner 2025 plus 15 Monate ergibt den 20. April 2026. Kalenderjahr-Bedingung: Im Jahr 2026 muss ohnehin eine Prüfung stattfinden, die Frist bis 20. April 2026 liegt innerhalb dieses Jahres. Die strengere Grenze ist also der April, Monatszahl 4."
+    },
+    {
+     "id": "us-bm-3",
+     "titel": "Hebebühne nach Anfahren",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Ein Kunde fährt beim Rangieren gegen einen Tragarm der Hebebühne. Danach scheint die Hebebühne normal zu funktionieren. Die letzte wiederkehrende Prüfung liegt vier Monate zurück. Was ist zu tun?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Hebebühne stilllegen, bis eine Prüfung wegen des Ereignisses erfolgt ist."
+      },
+      {
+       "id": "b",
+       "text": "Weiterarbeiten, weil die wiederkehrende Prüfung noch aktuell ist.",
+       "warum": "Eine Kollision ist ein außergewöhnliches Ereignis, nach dem § 9 AM-VO eine eigene Prüfung verlangt."
+      },
+      {
+       "id": "c",
+       "text": "Ein Leerhub ohne Fahrzeug durch den Mechaniker reicht als Kontrolle.",
+       "warum": "Ein Funktionstest ersetzt nicht die Prüfung nach § 9 AM-VO, die bei Fahrzeughebebühnen eine Person nach § 7 Abs. 3 AM-VO durchführen muss."
+      },
+      {
+       "id": "d",
+       "text": "Den Vorfall notieren und bei der nächsten Jahresprüfung erwähnen.",
+       "warum": "Verdeckte Schäden am Tragarm könnten bis dahin zum Absturz einer Last führen; geprüft wird vor der Weiterbenutzung."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach § 9 Abs. 1 AM-VO sind wiederkehrend zu prüfende Arbeitsmittel nach außergewöhnlichen Ereignissen zu prüfen; ausdrücklich genannt ist die Kollision mit Teilen der Umgebung. Schäden an Tragarmen oder Verankerung sind von außen oft nicht sichtbar. Bis zur Prüfung darf die Hebebühne nicht benutzt werden. Prüfen darf bei Fahrzeughebebühnen nur eine Person nach § 7 Abs. 3 AM-VO (z. B. Ziviltechniker, zugelassene Prüfstelle, akkreditierte Überwachungsstelle), nicht der eigene fachkundige Mitarbeiter (§ 9 Abs. 2 AM-VO). Diese Prüfung ersetzt die sonst fällige wiederkehrende Prüfung (§ 8 Abs. 6 AM-VO)."
+    },
+    {
+     "id": "us-bm-4",
+     "titel": "Schwindel in der Grube",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Fahrzeug mit laufendem Dieselmotor steht über der Grube. Der Mechaniker in der Grube meldet Schwindel und Kopfschmerzen. Der Absaugschlauch liegt neben dem Auspuff am Boden. Was ist die wahrscheinlichste Ursache und die richtige Reaktion?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Abgase: Motor abstellen, Person an die frische Luft, Absaugung anschließen."
+      },
+      {
+       "id": "b",
+       "text": "Kreislaufproblem: Mechaniker kurz pausieren lassen und dann weiterarbeiten.",
+       "warum": "Die Beobachtung (laufender Diesel, Absaugung nicht angeschlossen) deutet klar auf Abgase als Ursache hin."
+      },
+      {
+       "id": "c",
+       "text": "Abgase: dem Mechaniker eine Staubmaske geben und den Motor weiterlaufen lassen.",
+       "warum": "Die Gefahr ist an der Quelle zu bekämpfen, und eine Staubmaske schützt nicht gegen Abgase."
+      },
+      {
+       "id": "d",
+       "text": "Zugluft in der Grube: Hallentor schließen, damit es wärmer wird.",
+       "warum": "Ein geschlossenes Tor verschlechtert die Lüftung und erhöht die Abgaskonzentration."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Dieselmotoremissionen sind laut Leitfaden ZAI krebserzeugend; Absaugungen sind dafür verpflichtend. In der Grube ist der Luftaustausch schlecht, daher sammeln sich Gase dort. Zuerst die Person in Sicherheit bringen und die Quelle abstellen, dann die Absaugung herstellen (Gefahrenbekämpfung an der Quelle, § 7 ASchG)."
+    },
+    {
+     "id": "us-bm-5",
+     "titel": "Umgefüllter Reiniger",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Lehrling füllt Bremsenreiniger aus einem Kanister in eine leere, unbeschriftete Sprühflasche, weil er so sparsamer arbeiten kann. Wie ist das zu beurteilen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sie ist wie das Original zu kennzeichnen, sonst darf sie nicht verwendet werden."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig, solange der Lehrling selbst genau weiß, was sich in der Flasche befindet.",
+       "warum": "Die Kennzeichnung soll alle Personen informieren, die mit dem Behälter in Kontakt kommen könnten."
+      },
+      {
+       "id": "c",
+       "text": "Eine Kennzeichnung ist nur nötig, wenn die Flasche über Nacht stehen bleibt.",
+       "warum": "§ 44 ASchG knüpft die Kennzeichnungspflicht an den Inhalt, nicht an die Lagerdauer."
+      },
+      {
+       "id": "d",
+       "text": "Nur Originalgebinde des Herstellers müssen gekennzeichnet sein.",
+       "warum": "Laut Leitfaden ZAI muss auch das neue Gebinde nach dem Umfüllen gekennzeichnet werden."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Behälter mit gefährlichen Arbeitsstoffen müssen mit Angaben über die Gefahren und Sicherheitsmaßnahmen gut sichtbar und dauerhaft gekennzeichnet sein (§ 44 Abs. 2 ASchG). Nicht gekennzeichnete gefährliche Arbeitsstoffe dürfen nicht verwendet werden (§ 44 Abs. 5 ASchG). Der Leitfaden ZAI nennt ausdrücklich umgefüllte Gebinde."
+    },
+    {
+     "id": "us-bm-6",
+     "titel": "Ausrüstung eines Kompressors",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Welche Sicherheitsausrüstung schreibt die AM-VO für jede Druckstufe eines Kompressors vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Druckmesser mit Höchstdruckmarke und Sicherung gegen unzulässige Drucksteigerung."
+      },
+      {
+       "id": "b",
+       "text": "Nur einen Druckschalter, eine weitere Sicherheitseinrichtung ist freiwillig.",
+       "warum": "§ 58 AM-VO verlangt zusätzlich eine Sicherheitseinrichtung, die eine unzulässige Drucksteigerung verhindert."
+      },
+      {
+       "id": "c",
+       "text": "Einen Druckmesser; die Sicherheitseinrichtung braucht nur der Druckluftbehälter.",
+       "warum": "Grundsätzlich braucht jede Druckstufe eine eigene Sicherheitseinrichtung; sie entfällt nur in einem Sonderfall (Verbindung ohne Absperrvorrichtung zu einem abgesicherten Druckbehälter, § 58 Abs. 2 AM-VO)."
+      },
+      {
+       "id": "d",
+       "text": "Eine Not-Aus-Taste; Druckmesser sind nur bei Schraubenkompressoren nötig.",
+       "warum": "§ 58 AM-VO unterscheidet nicht nach Bauart, sondern verlangt Druckmesser und Sicherheitseinrichtung je Druckstufe."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "§ 58 Abs. 1 AM-VO: „Jede Druckstufe eines Kompressors muss mit einem Druckmesser mit Höchstdruckmarke und mit einer Sicherheitseinrichtung, die eine unzulässige Drucksteigerung verhindert, ausgerüstet sein.“ Die Höchstdruckmarke zeigt dem Bediener sofort, ob der zulässige Druck überschritten wird."
+    },
+    {
+     "id": "us-bm-7",
+     "titel": "Freischalten eines Elektrofahrzeugs",
+     "typ": "reihenfolge",
+     "stufe": 3,
+     "symptom": "An einem batterieelektrischen Fahrzeug soll eine HV-Komponente getauscht werden. Ordne die Sicherheitsregeln in der richtigen Reihenfolge. Alle Schritte nur mit Qualifikation und nach Herstellervorgabe. Die Regel „Erden und Kurzschließen“ gilt laut Leitfaden ZAI ausschließlich für wasserstoffbetriebene Fahrzeuge und entfällt hier.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Freischalten: Zündung aus, Service-Stecker ziehen, Ladestecker trennen (nur mit Qualifikation und nach Herstellervorgabe)"
+      },
+      {
+       "id": "s2",
+       "text": "Gegen Wiedereinschalten sichern: Schlüssel und Service-Stecker gegen unbefugten Zugriff sichern (nur mit Qualifikation und nach Herstellervorgabe)"
+      },
+      {
+       "id": "s3",
+       "text": "Spannungsfreiheit mit zweipoligem Spannungsprüfer feststellen und dokumentieren (nur mit Qualifikation und nach Herstellervorgabe)"
+      },
+      {
+       "id": "s4",
+       "text": "Benachbarte, unter Spannung stehende Teile abdecken oder abschranken (nur mit Qualifikation und nach Herstellervorgabe)"
+      }
+     ],
+     "erklaerung": "Die Reihenfolge baut aufeinander auf: Erst wird getrennt, dann verhindert, dass jemand wieder zuschaltet, erst danach ist eine Messung der Spannungsfreiheit aussagekräftig, weil noch Restladungen (z. B. Zwischenkreis) vorhanden sein können. Zuletzt werden verbleibende spannungsführende Teile abgedeckt. Erden und Kurzschließen entfällt bei batterieelektrischen Fahrzeugen wegen der Gefahr eines Störlichtbogens (Leitfaden ZAI). Alles nur mit Qualifikation und nach Herstellervorgabe."
+    },
+    {
+     "id": "us-bm-8",
+     "titel": "Messgerät für die Spannungsfreiheit",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Mitarbeiter will die Spannungsfreiheit eines HV-Systems mit seinem Vielfachmessgerät (Multimeter) feststellen, weil dessen Messbereich bis 1000 V reicht. Wie entscheidest du? (Arbeiten nur mit Qualifikation und nach Herstellervorgabe)",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nicht zulässig: geeigneten zweipoligen Spannungsprüfer verwenden und dokumentieren."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig, weil der Messbereich für die Fahrzeugspannung ausreicht.",
+       "warum": "Laut Leitfaden ZAI sind Vielfachmessgeräte unabhängig vom Messbereich wegen des Unfallgeschehens nicht geeignet."
+      },
+      {
+       "id": "c",
+       "text": "Messen ist unnötig, weil nach dem Ziehen des Service-Steckers nichts mehr anliegt.",
+       "warum": "Auch nach dem Abschalten können Restladungen, etwa im Zwischenkreis, vorhanden sein."
+      },
+      {
+       "id": "d",
+       "text": "Statt zu messen, das HV-System erden und kurzschließen.",
+       "warum": "Erden und Kurzschließen gilt nur für Wasserstofffahrzeuge; sonst droht ein Störlichtbogen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Der Leitfaden ZAI schreibt einen geeigneten, zweipoligen Spannungsprüfer bis 1000 V vor, weil Vielfachmessgeräte an energiereichen Anlagenteilen zu hohem Unfallgeschehen geführt haben. Feststellen darf das nur eine Elektrofachkraft oder elektrotechnisch unterwiesene Person, und das Ergebnis muss dokumentiert werden. Alles nur mit Qualifikation und nach Herstellervorgabe."
+    },
+    {
+     "id": "us-bm-9",
+     "titel": "Prüfung durch eigenes Personal",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Betrieb lässt seine Fahrzeughebebühnen jedes Jahr von einem eigenen, fachkundigen Mitarbeiter prüfen. Ist das zulässig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ja, aber jedes vierte Jahr muss eine Person nach § 7 Abs. 3 oder 4 AM-VO prüfen."
+      },
+      {
+       "id": "b",
+       "text": "Nein, wiederkehrende Prüfungen dürfen nur externe Prüfstellen durchführen.",
+       "warum": "§ 8 Abs. 3 AM-VO lässt für Hebebühnen auch sonstige geeignete fachkundige Personen zu."
+      },
+      {
+       "id": "c",
+       "text": "Ja, ohne weitere Auflagen, solange der Mitarbeiter fachkundig ist.",
+       "warum": "§ 8 Abs. 4 AM-VO verlangt bei Prüfung durch Betriebsangehörige zusätzlich jedes vierte Jahr eine Person nach § 7 Abs. 3 oder 4."
+      },
+      {
+       "id": "d",
+       "text": "Ja, aber nur bei Hebebühnen ohne Hydraulik, sonst muss extern geprüft werden.",
+       "warum": "Die AM-VO unterscheidet hier nicht nach Antriebsart der Hebebühne."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach § 8 Abs. 3 AM-VO dürfen für Fahrzeughebebühnen auch sonstige geeignete fachkundige Personen herangezogen werden. Werden die Prüfungen durch fachkundige Betriebsangehörige durchgeführt, ist nach § 8 Abs. 4 AM-VO mindestens jedes vierte Jahr eine Person nach § 7 Abs. 3 oder 4 AM-VO heranzuziehen und der eigene Prüfer einzubinden oder zu informieren."
+    }
+   ],
+   "hv": true
+  },
+  {
+   "id": "us-klima-gas",
+   "titel": "Kältemittel, Klimaservice und Fahrzeuge mit Gas- oder HV-Antrieb",
+   "gebiet": "Sicherheit und Umwelt",
+   "quellen": [
+    "fgasvo",
+    "mac",
+    "fgasg",
+    "uba",
+    "bitzer",
+    "fbhm099",
+    "zai2024"
+   ],
+   "funktion": "<p>In einer Kfz-Klimaanlage nimmt das <b>Kältemittel</b> beim Verdampfen Wärme aus dem Innenraum auf und gibt sie beim Verflüssigen außerhalb wieder ab. Die üblichen Kältemittel sind <b>fluorierte Treibhausgase</b> (F-Gase): Gelangen sie in die Atmosphäre, tragen sie zur Erderwärmung bei. Wie stark, gibt das <b>Treibhauspotenzial (GWP</b>, Global Warming Potential) an: Es vergleicht die Wirkung eines Gases mit der Wirkung derselben Masse CO2. R134a hat laut Anhang I der Verordnung (EU) 2024/573 ein GWP von 1 430, R1234yf laut Anhang II ein GWP von 0,501. Masse mal GWP ergibt das <b>CO2-Äquivalent</b>.</p>\n<p>Daraus folgen die Regeln:</p>\n<ul>\n<li>Die absichtliche Freisetzung von F-Gasen in die Atmosphäre ist verboten, sofern sie nicht technisch notwendig ist (Art. 4 Abs. 1 Verordnung (EU) 2024/573).</li>\n<li>Kältemittel aus Fahrzeugklimaanlagen dürfen nur Personen zurückgewinnen, die mindestens eine <b>Ausbildungsbescheinigung</b> haben (Art. 8 Abs. 4 Verordnung (EU) 2024/573). In Österreich müssen diese Personen nach § 3 Fluorierte Treibhausgase-Gesetz 2009 die Absolvierung des Ausbildungskurses nachweisen. Bescheinigungen nach der alten Verordnung (EU) Nr. 517/2014 bleiben gültig (Art. 10 Abs. 9); ihre Inhaber müssen aber nach Vorgabe der Mitgliedstaaten spätestens am 12. März 2029 erstmals einen Auffrischungskurs oder ein Bewertungsverfahren absolvieren.</li>\n<li>Rückgewonnenes Kältemittel darf nur wieder eingefüllt werden, wenn es recycelt oder aufgearbeitet wurde (Art. 8 Abs. 6).</li>\n<li>Seit 1. Jänner 2017 dürfen Klimaanlagen in sämtlichen Fahrzeugen nicht mehr mit F-Gasen mit einem GWP über 150 befüllt werden; ausgenommen ist das Nachfüllen von Anlagen, die vor diesem Zeitpunkt eingebaut wurden (Art. 6 Abs. 2 Richtlinie 2006/40/EG, „MAC-Richtlinie“).</li>\n<li>Ist eine abnorme Menge Kältemittel entwichen, darf erst nach abgeschlossener Reparatur befüllt werden (Art. 6 Abs. 3 Richtlinie 2006/40/EG).</li>\n</ul>\n<p>Sicherheit: R1234yf ist laut deutschem Umweltbundesamt brennbar und bildet im Brandfall und an heißen Oberflächen giftige Stoffe wie Fluorwasserstoff und Carbonylfluorid. Nach ISO 817 ist es der Sicherheitsgruppe <b>A2L</b> zugeordnet, das heißt gering brennbar (Angabe aus einer Herstellerunterlage, die Norm selbst wurde nicht eingesehen).</p>",
+   "aufbau": "<h3>Kältemittel im Vergleich</h3>\n<table class='tab'><thead><tr><th></th><th>R134a</th><th>R1234yf</th></tr></thead><tbody>\n<tr><td>GWP (VO (EU) 2024/573)</td><td>1 430</td><td>0,501</td></tr>\n<tr><td>Befüllung neu (MAC-Richtlinie)</td><td>seit 2017 nur Nachfüllen von Altanlagen, die vorher eingebaut wurden</td><td>zulässig (GWP unter 150)</td></tr>\n</tbody></table>\n<p>R1234yf ist brennbar (Sicherheitsgruppe A2L); Servicegeräte und Arbeitsplatz müssen dafür nach Herstellervorgabe geeignet sein.</p>\n<h3>Ablauf bei einer undichten Anlage</h3>\n<ol>\n<li>Kältemittelart feststellen (Typschild, Herstellerangabe) und das dafür vorgesehene Servicegerät nach Herstellervorgabe verwenden.</li>\n<li>Kältemittel absaugen und zurückgewinnen, nie ablassen; nur mit Ausbildungsbescheinigung.</li>\n<li>Undichtes Bauteil instandsetzen.</li>\n<li>Dichtheit nach Herstellervorgabe prüfen.</li>\n<li>Füllmenge nach Herstellervorgabe einfüllen, nur recyceltes oder aufgearbeitetes bzw. neues Kältemittel.</li>\n</ol>\n<h3>Gasbetriebene Fahrzeuge</h3>\n<p><b>Autogas (LPG)</b> ist ein Gemisch aus Propan und Butan und wird flüssig im Tank gespeichert. Propan und Butan haben eine höhere Dichte als Luft, LPG ist also schwerer als Luft (DGUV FBHM-099, Entwurf). Austretendes Gas sammelt sich deshalb am Boden, in Gruben und Kanälen. <b>Erdgas (CNG)</b> besteht aus Methan und wird verdichtet gespeichert. Mitarbeiter sind über das Verhalten bei Gasaustritt zu unterweisen; Arbeiten am Gassystem selbst erfordern eine eigene Qualifikation.</p>\n<h3>Abstellen beschädigter HV-Fahrzeuge (allgemein)</h3>\n<p>Beschädigte Lithium-Ionen-Batterien werden laut Leitfaden ZAI ausschließlich im Freien oder in speziellen Behältern des Entsorgungsunternehmens gelagert; das muss eine Person mit ausreichender Qualifikation nach OVE R 19 veranlassen. Der Bereich ist als Lagerplatz für verunfallte Fahrzeuge zu kennzeichnen und gegen unbefugten Zutritt zu sichern. Arbeiten am HV-System <b>nur mit Qualifikation und nach Herstellervorgabe</b>.</p>",
+   "fehler": "<dl>\n<dt>Klimaanlage kühlt nicht, Füllmenge fast null, Kunde will „nur nachfüllen“</dt>\n<dd>Eine fast leere Anlage hat eine abnorme Menge verloren. Nach Art. 6 Abs. 3 der MAC-Richtlinie darf erst nach abgeschlossener Reparatur befüllt werden. Vorgehen: Restmenge zurückgewinnen, Leck suchen (Verfahren nach Herstellervorgabe), Bauteil instandsetzen, Dichtheit prüfen, dann befüllen. Dem Kunden erklären, warum reines Nachfüllen nicht zulässig ist: Das Kältemittel würde wieder entweichen.</dd>\n<dt>Unklar, welches Kältemittel in der Anlage ist</dt>\n<dd>Typschild und Herstellerangaben prüfen, bevor ein Servicegerät angeschlossen wird, und nur das für dieses Kältemittel vorgesehene Gerät nach Herstellervorgabe verwenden. Erst wenn die Kältemittelart feststeht, ist auch klar, welche Befüllregeln gelten.</dd>\n<dt>Brandgeruch oder Brand im Motorraum eines Fahrzeugs mit R1234yf</dt>\n<dd>Im Brandfall und an heißen Oberflächen entstehen giftige Stoffe wie Fluorwasserstoff. Abstand halten, Rauch nicht einatmen, Brandschutzregeln anwenden (Alarmieren, Retten, Löschen), Feuerwehr über das Kältemittel informieren.</dd>\n<dt>Gasgeruch an einem Autogas-Fahrzeug</dt>\n<dd>LPG ist schwerer als Luft und sammelt sich in tiefliegenden Bereichen wie der Grube. Grube nicht betreten bzw. sofort verlassen, Zündquellen vermeiden (kein Motorstart, keine Schalter, kein Funkenflug), Halle lüften, die betrieblich festgelegten verantwortlichen Personen verständigen.</dd>\n<dt>Mitarbeiter ohne Ausbildungsbescheinigung soll Kältemittel absaugen</dt>\n<dd>Nicht zulässig: Nur Personen mit mindestens einer Ausbildungsbescheinigung gelten für die Rückgewinnung aus Fahrzeugklimaanlagen als qualifiziert (Art. 8 Abs. 4 Verordnung (EU) 2024/573). Arbeit umplanen und Ausbildung organisieren.</dd>\n</dl>\n<p>Diagnosestrategie beim Klimaservice: zuerst Kältemittelart und Rechtslage klären, dann technisch prüfen. So wird verhindert, dass ein Kunde mit einer rechtlich unzulässigen „Schnelllösung“ heimgeschickt wird.</p>",
+   "faelle": [
+    {
+     "id": "us-kg-1",
+     "titel": "Absaugen von Kältemittel",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Wer darf in einer Werkstatt Kältemittel aus der Klimaanlage eines Pkw zurückgewinnen (absaugen)?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur Personen mit mindestens einer Ausbildungsbescheinigung nach der F-Gase-Verordnung."
+      },
+      {
+       "id": "b",
+       "text": "Jeder Mechaniker mit Lehrabschluss, weil das Klimaservice zum Lehrberuf gehört.",
+       "warum": "Die F-Gase-Verordnung verlangt unabhängig vom Lehrabschluss eine Ausbildungsbescheinigung."
+      },
+      {
+       "id": "c",
+       "text": "Jeder unterwiesene Mitarbeiter, wenn das Servicegerät automatisch arbeitet.",
+       "warum": "Die Qualifikation hängt an der Person, nicht an der Automatik des Geräts."
+      },
+      {
+       "id": "d",
+       "text": "Nur der Meister, weil die Meisterprüfung die Bescheinigung ersetzt.",
+       "warum": "Die Meisterprüfung ersetzt die vorgeschriebene Ausbildungsbescheinigung nach Art. 10 nicht."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach Art. 8 Abs. 4 Verordnung (EU) 2024/573 gelten für die Rückgewinnung aus Klimaanlagen von Kraftfahrzeugen im Anwendungsbereich der Richtlinie 2006/40/EG nur natürliche Personen als qualifiziert, die mindestens über eine Ausbildungsbescheinigung verfügen. In Österreich ist der Nachweis über den Ausbildungskurs nach § 3 Fluorierte Treibhausgase-Gesetz 2009 zu erbringen."
+    },
+    {
+     "id": "us-kg-2",
+     "titel": "Klimaanlage fast leer",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Kunde meldet, dass die Klimaanlage nicht mehr kühlt. Das Servicegerät zeigt nur noch einen kleinen Rest Kältemittel; die letzte Befüllung war vor einem Jahr. Der Kunde möchte aus Kostengründen „nur nachfüllen“. Was tust du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Leck suchen und instandsetzen lassen, erst danach die Anlage befüllen."
+      },
+      {
+       "id": "b",
+       "text": "Nachfüllen und Lecksuchmittel beigeben, damit der Kunde später wiederkommt.",
+       "warum": "Ist eine abnorme Menge entwichen, darf laut MAC-Richtlinie erst nach abgeschlossener Reparatur befüllt werden."
+      },
+      {
+       "id": "c",
+       "text": "Den Rest in die Luft ablassen, weil sich Absaugen bei der kleinen Menge nicht lohnt.",
+       "warum": "Die absichtliche Freisetzung von F-Gasen ist nach Art. 4 Abs. 1 Verordnung (EU) 2024/573 verboten."
+      },
+      {
+       "id": "d",
+       "text": "Mit einem billigeren Kältemittel mit hohem GWP befüllen, um Kosten zu sparen.",
+       "warum": "Seit 2017 dürfen Fahrzeugklimaanlagen grundsätzlich nicht mehr mit F-Gasen über GWP 150 befüllt werden."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Der Verlust fast der gesamten Füllung binnen eines Jahres zeigt ein Leck. Art. 6 Abs. 3 Richtlinie 2006/40/EG verbietet das Befüllen, wenn eine abnorme Menge entwichen ist, bis die Reparatur abgeschlossen ist. Das Restkältemittel wird zurückgewonnen, nicht abgelassen."
+    },
+    {
+     "id": "us-kg-3",
+     "titel": "CO2-Äquivalent einer Füllung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Eine ältere Klimaanlage enthält 0,55 kg R134a (GWP 1 430). Berechne das CO2-Äquivalent der Füllung in Tonnen. Runde auf zwei Nachkommastellen.",
+     "einheit": "t CO2-Äquivalent",
+     "wert": 0.79,
+     "fehlbilder": [
+      {
+       "wert": 786.5,
+       "warum": "Ergebnis in Kilogramm angegeben statt in Tonnen umgerechnet."
+      },
+      {
+       "wert": 7.87,
+       "warum": "Beim Umrechnen durch 100 statt durch 1000 geteilt."
+      }
+     ],
+     "erklaerung": "CO2-Äquivalent = Masse × GWP = 0,55 kg × 1 430 = 786,5 kg CO2-Äquivalent. Umrechnung: 786,5 kg / 1000 = 0,7865 t, gerundet 0,79 t. Zum Vergleich: dieselbe Masse R1234yf ergibt 0,55 kg × 0,501 = 0,28 kg CO2-Äquivalent, also rund 2 850-mal weniger (1 430 / 0,501)."
+    },
+    {
+     "id": "us-kg-4",
+     "titel": "Nachfüllen einer R134a-Anlage",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Ein Pkw, Baujahr 2015, hat ab Werk eine Klimaanlage für R134a. Nach dem Tausch eines undichten Kondensators soll die Anlage wieder befüllt werden. Was ist zulässig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Befüllen mit R134a, weil die Anlage vor 2017 eingebaut wurde."
+      },
+      {
+       "id": "b",
+       "text": "Nichts davon: R134a ist seit 2017 verboten, die Anlage muss umgerüstet werden.",
+       "warum": "Die MAC-Richtlinie nimmt das Nachfüllen von Anlagen aus, die vor 2017 in Fahrzeuge eingebaut wurden."
+      },
+      {
+       "id": "c",
+       "text": "Befüllen mit R1234yf, weil das Gas ein niedrigeres GWP hat.",
+       "warum": "Die Anlage ist für R134a ausgelegt; ein anderes Kältemittel nur nach Herstellervorgabe, und R1234yf ist brennbar."
+      },
+      {
+       "id": "d",
+       "text": "Befüllen mit R134a nur mit einer Ausnahmegenehmigung der Behörde.",
+       "warum": "Für das Nachfüllen von vor 2017 eingebauten Anlagen sieht die Richtlinie keine Genehmigung vor."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Art. 6 Abs. 2 Richtlinie 2006/40/EG verbietet seit 1. Jänner 2017 das Befüllen mit F-Gasen über GWP 150, nimmt aber das Nachfüllen von Anlagen aus, die vor diesem Zeitpunkt in Fahrzeuge eingebaut wurden. (Für Fahrzeuge mit einer Typgenehmigung ab 1. Jänner 2011 gilt das Befüllverbot schon nach Art. 6 Abs. 2 Satz 1; ein Pkw, der 2015 ab Werk mit R134a ausgeliefert wurde, gehört zu einem älteren Fahrzeugtyp.) Da das Leck repariert ist, ist die Voraussetzung nach Art. 6 Abs. 3 erfüllt. Ein Wechsel auf ein anderes Kältemittel wäre ein technischer Eingriff, der eine Freigabe des Herstellers verlangt."
+    },
+    {
+     "id": "us-kg-5",
+     "titel": "Gasgeruch über der Grube",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Fahrzeug mit Autogas-Anlage (LPG) steht über der Arbeitsgrube. Ein Mechaniker in der Grube bemerkt deutlichen Gasgeruch. Wo ist die Gefahr am größten, und was ist zuerst zu tun?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "In der Grube, weil LPG schwerer als Luft ist: Grube verlassen, Zündquellen vermeiden."
+      },
+      {
+       "id": "b",
+       "text": "An der Hallendecke, weil Gas aufsteigt: Dachfenster öffnen, in der Grube weiterarbeiten.",
+       "warum": "LPG ist schwerer als Luft und sammelt sich unten, also gerade in der Grube."
+      },
+      {
+       "id": "c",
+       "text": "Nirgends, weil Autogas ungiftig ist: Geruch ignorieren und den Auftrag fertigstellen.",
+       "warum": "Die Hauptgefahr ist die Bildung eines explosionsfähigen Gemisches, nicht die Giftigkeit."
+      },
+      {
+       "id": "d",
+       "text": "Am Fahrzeug: Motor starten und das Fahrzeug sofort aus der Halle fahren.",
+       "warum": "Motor und elektrische Anlage sind mögliche Zündquellen im Gas-Luft-Gemisch."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Propan und Butan haben eine höhere Dichte als Luft; LPG ist daher schwerer als Luft und sammelt sich in tiefliegenden Bereichen (DGUV FBHM-099). Die Grube ist der gefährlichste Ort. Zuerst Personen aus dem Gefahrenbereich, Zündquellen vermeiden, lüften und die verantwortlichen Personen verständigen; die Unterweisung über das Verhalten bei Gasaustritt ist Voraussetzung für Arbeiten an Gasfahrzeugen."
+    },
+    {
+     "id": "us-kg-6",
+     "titel": "Reparatur einer undichten Klimaanlage",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bei einer Klimaanlage wurde ein undichter Kondensator festgestellt. Ordne die Arbeitsschritte in der richtigen Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Kältemittelart anhand Typschild bzw. Herstellerangabe feststellen und passendes Servicegerät anschließen"
+      },
+      {
+       "id": "s2",
+       "text": "Restkältemittel mit dem Servicegerät absaugen und zurückgewinnen"
+      },
+      {
+       "id": "s3",
+       "text": "Undichten Kondensator tauschen"
+      },
+      {
+       "id": "s4",
+       "text": "Dichtheit der instandgesetzten Anlage nach Herstellervorgabe prüfen"
+      },
+      {
+       "id": "s5",
+       "text": "Kältemittel in der vom Hersteller vorgegebenen Füllmenge einfüllen und Funktion prüfen"
+      }
+     ],
+     "erklaerung": "Vor dem Öffnen des Kreislaufs muss das Kältemittel zurückgewonnen werden, weil die Freisetzung verboten ist (Art. 4 Abs. 1 Verordnung (EU) 2024/573); dazu muss die Kältemittelart bekannt sein. Befüllt werden darf erst nach abgeschlossener Reparatur (Art. 6 Abs. 3 Richtlinie 2006/40/EG), und die Dichtheitsprüfung vor dem Befüllen verhindert, dass neues Kältemittel gleich wieder entweicht."
+    },
+    {
+     "id": "us-kg-7",
+     "titel": "Eigenschaften von R1234yf",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Mitarbeiter fragt, worauf er bei R1234yf im Unterschied zu älteren Kältemitteln achten muss. Welche Aussage ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Es ist brennbar und bildet im Brandfall giftige Stoffe wie Fluorwasserstoff."
+      },
+      {
+       "id": "b",
+       "text": "Es ist unbrennbar, weil fluorierte Kältemittel grundsätzlich nicht brennen.",
+       "warum": "Das Umweltbundesamt stuft R1234yf ausdrücklich als brennbar ein."
+      },
+      {
+       "id": "c",
+       "text": "Es ist nur in flüssiger Form brennbar, als Gas aber völlig ungefährlich.",
+       "warum": "Die Zersetzung zu giftigen Stoffen tritt gerade im Brandfall und an heißen Oberflächen auf."
+      },
+      {
+       "id": "d",
+       "text": "Es ist wegen seiner Brennbarkeit seit 2017 in Fahrzeugen verboten.",
+       "warum": "Das Verbot ab 2017 betrifft Kältemittel mit GWP über 150; R1234yf hat ein GWP von 0,501."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Umweltbundesamt ist R1234yf brennbar und bildet im Brandfall und an heißen Oberflächen giftige Stoffe wie Fluorwasserstoff und Carbonylfluorid. Es ist der Sicherheitsgruppe A2L zugeordnet (gering brennbar). Mit seinem sehr niedrigen GWP erfüllt es die Vorgaben der MAC-Richtlinie."
+    },
+    {
+     "id": "us-kg-8",
+     "titel": "Alte Ausbildungsbescheinigung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Ein Mitarbeiter hat seine Ausbildungsbescheinigung für Fahrzeugklimaanlagen 2018 erhalten, also nach der damaligen Verordnung (EU) Nr. 517/2014. Inzwischen gilt die Verordnung (EU) 2024/573. Welche Aussage ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Sie bleibt unter den Bedingungen gültig, unter denen sie ausgestellt wurde."
+      },
+      {
+       "id": "b",
+       "text": "Sie ist mit Inkrafttreten der neuen Verordnung automatisch erloschen.",
+       "warum": "Art. 10 Abs. 9 Verordnung (EU) 2024/573 erklärt bestehende Bescheinigungen ausdrücklich weiter für gültig."
+      },
+      {
+       "id": "c",
+       "text": "Sie gilt nur noch für R134a, für R1234yf braucht es eine neue Bescheinigung.",
+       "warum": "Die Weitergeltung nach Art. 10 Abs. 9 ist nicht auf ein bestimmtes Kältemittel beschränkt."
+      },
+      {
+       "id": "d",
+       "text": "Sie gilt weiter, aber nur, wenn der Meister jede Absaugung gegenzeichnet.",
+       "warum": "Eine Gegenzeichnung durch den Meister sieht die Verordnung nicht vor."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Art. 10 Abs. 9 Verordnung (EU) 2024/573: Bestehende Zertifikate und Ausbildungsbescheinigungen, die gemäß Verordnung (EU) Nr. 517/2014 ausgestellt wurden, bleiben unter den Bedingungen, unter denen sie ursprünglich ausgestellt wurden, gültig. Der Mitarbeiter darf also weiter Kältemittel aus Fahrzeugklimaanlagen zurückgewinnen. Er muss aber nach den nationalen Vorgaben spätestens am 12. März 2029 erstmals einen Auffrischungskurs oder ein Bewertungsverfahren absolvieren (Art. 10 Abs. 9)."
+    },
+    {
+     "id": "us-kg-9",
+     "titel": "Unfallfahrzeug mit beschädigter HV-Batterie",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Abschleppdienst bringt ein Elektroauto nach einem Unfall, die HV-Batterie ist sichtbar beschädigt. Wo und wie wird das Fahrzeug abgestellt? (Arbeiten am HV-System nur mit Qualifikation und nach Herstellervorgabe)",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Im Freien auf gekennzeichnetem, gesichertem Platz, von Qualifizierten veranlasst."
+      },
+      {
+       "id": "b",
+       "text": "In der Halle auf dem nächsten freien Arbeitsplatz, damit es vor Regen geschützt ist.",
+       "warum": "Beschädigte Lithium-Ionen-Batterien gehören laut Leitfaden ZAI ins Freie oder in spezielle Behälter, nicht in die Halle."
+      },
+      {
+       "id": "c",
+       "text": "In der Halle über der Grube, damit die Batterie sofort ausgebaut werden kann.",
+       "warum": "Ein beschädigtes HV-Fahrzeug in der Halle gefährdet bei einem Brand den ganzen Betrieb und die Fluchtwege."
+      },
+      {
+       "id": "d",
+       "text": "Auf dem Kundenparkplatz zwischen anderen Fahrzeugen, bis der Gutachter kommt.",
+       "warum": "Der Lagerplatz muss gekennzeichnet und gegen unbefugten Zutritt gesichert sein."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Leitfaden ZAI werden beschädigte Lithium-Ionen-Batterien ausschließlich im Freien oder in speziellen Behältern des Entsorgungsunternehmens gelagert; das muss eine Person mit ausreichender Qualifikation nach OVE R 19 veranlassen. Der Bereich ist als Lagerplatz für verunfallte Fahrzeuge zu kennzeichnen und gegen unbefugten Zutritt zu sichern. Alle weiteren Arbeiten nur mit Qualifikation und nach Herstellervorgabe."
+    }
+   ],
+   "hv": true
+  },
+  {
+   "id": "us-brandschutz",
+   "titel": "Brandschutz, Fluchtwege und Erste Hilfe",
+   "gebiet": "Sicherheit und Umwelt",
+   "quellen": [
+    "astv",
+    "gewo",
+    "bmi",
+    "bgw",
+    "aschg",
+    "zai2024"
+   ],
+   "funktion": "<p>Ein Brand entsteht, wenn brennbarer Stoff und Sauerstoff im richtigen Mengenverhältnis mit ausreichender Zündenergie zusammenkommen. Löschen heißt, zumindest eine dieser Voraussetzungen zu beseitigen: Wasser löscht durch <b>Abkühlung</b>, Schaum durch <b>Abdecken</b> der brennenden Oberfläche (Erstickungs- und Kühleffekt), Kohlendioxid (CO2) <b>verdrängt den Sauerstoff</b> (BGW). Welches Löschmittel passt, hängt vom brennenden Stoff ab; deshalb teilt die Norm EN 2 Brände in <b>Brandklassen</b> ein.</p>\n<p>In der Werkstatt treffen viele Brandursachen zusammen: Kraftstoffe, Öle, Lacke, Reinigungsmittel, Schweiß- und Schleifarbeiten, Batterien. Der rechtliche Rahmen:</p>\n<ul>\n<li><b>Gewerbeordnung</b>: Eine Werkstatt ist eine gewerbliche Betriebsanlage. Sie braucht eine Genehmigung, wenn sie unter anderem Leben oder Gesundheit gefährden oder Nachbarn durch „Geruch, Lärm, Rauch, Staub, Erschütterung“ belästigen kann (§ 74 Abs. 2 GewO). Auch eine Änderung bedarf einer Genehmigung, wenn es zur Wahrung dieser Interessen erforderlich ist (§ 81 Abs. 1 GewO). Die Anlage ist regelmäßig wiederkehrend zu prüfen; sofern der Genehmigungsbescheid nichts anderes bestimmt, alle sechs Jahre bei Anlagen nach § 359b GewO und alle fünf Jahre bei sonstigen genehmigten Anlagen (§ 82b GewO). Brandschutzauflagen stehen oft im Genehmigungsbescheid.</li>\n<li><b>ASchG und Arbeitsstättenverordnung (AStV)</b>: Der Arbeitgeber muss geeignete Personen für Brandbekämpfung und Evakuierung bestimmen (§ 25 ASchG), geeignete Löschhilfen bereitstellen (§ 42 AStV), Fluchtwege und Notausgänge freihalten (§§ 17 bis 20 AStV) und ausreichend Erst-Helfer ausbilden lassen (§ 40 AStV).</li>\n</ul>\n<p>Für das Verhalten im Brandfall empfiehlt das Innenministerium die Reihenfolge <b>Alarmieren – Retten – Löschen</b>; „Menschenrettung geht vor Brandbekämpfung.“ Die Feuerwehr erreicht man über den Notruf 122.</p>\n<p>Für Brände an Fahrzeugen mit Lithium-Ionen-Batterie gelten zunächst dieselben Grundregeln (Alarmieren, Retten, Feuerwehr über den Antrieb informieren); konkrete Maßnahmen am Fahrzeug nur mit Qualifikation und nach Herstellervorgabe. Der Leitfaden ZAI verlangt beim Lagerbereich für unbeschädigte Lithium-Ionen-Batterien einen geeigneten Feuerlöscher der Brandklasse D in der näheren Umgebung; beschädigte Batterien gehören ins Freie oder in spezielle Behälter des Entsorgers.</p>",
+   "aufbau": "<h3>Brandklassen nach EN 2 und Werkstattbeispiele</h3>\n<table class='tab'><thead><tr><th>Klasse</th><th>Brennender Stoff</th><th>Beispiele</th></tr></thead><tbody>\n<tr><td>A</td><td>feste Stoffe, verbrennen meist mit Glut</td><td>Holz, Papier, Textilien, Autoreifen</td></tr>\n<tr><td>B</td><td>flüssige oder flüssig werdende Stoffe</td><td>Benzin, Öle, Schmierfette, Lacke</td></tr>\n<tr><td>C</td><td>Gase</td><td>Methan, Propan, Wasserstoff, Acetylen, Erdgas</td></tr>\n<tr><td>D</td><td>Metalle</td><td>Aluminium, Magnesium, Lithium, Natrium</td></tr>\n<tr><td>F</td><td>Speiseöle und -fette in Frittiergeräten</td><td>Werkstattküche, Aufenthaltsraum</td></tr>\n</tbody></table>\n<h3>Löscher und ihre Grenzen (BGW)</h3>\n<ul>\n<li>Wasserlöscher: für feste, glutbildende Stoffe zugelassen.</li>\n<li>Schaumlöscher: besonders für Flüssigkeitsbrände; Vorsicht bei elektrischen Betriebsstätten. Für Brandklasse F nur spezielle Schaumlöscher.</li>\n<li>Pulverlöscher: breites Einsatzspektrum, je nach Pulver auch Metalle; große Löschmittelwolke und Rückstände.</li>\n<li>Kohlendioxidlöscher: für Flüssigkeitsbrände und elektrische Anlagen, löschen rückstandsfrei. Tragbare CO2-Löscher sind in kleinen, engen oder schlecht lüftbaren Räumen nicht zulässig (§ 42 AStV).</li>\n</ul>\n<p>Löschgeräte sind mindestens jedes zweite Kalenderjahr, längstens in Abständen von 27 Monaten zu überprüfen (§ 13 Abs. 2 AStV). Prüfaufzeichnungen werden mindestens drei Jahre aufbewahrt; bei Löschgeräten genügt der Vermerk am Gerät (§ 13 Abs. 5 AStV).</p>\n<h3>Fluchtwege und Notausgänge (AStV)</h3>\n<ul>\n<li>Von jedem Punkt nach höchstens 10 m ein Fluchtweg, nach höchstens 40 m ein gesicherter Fluchtbereich (§ 17).</li>\n<li>Fluchtwegbreite: bis 20 Personen 1,0 m, bis 120 Personen 1,2 m, darüber je weitere zehn Personen 0,1 m mehr; Notausgang bis 40 Personen 0,8 m (§ 18).</li>\n<li>Fluchtwege nicht verstellen oder einengen (§ 19); Notausgänge jederzeit von innen ohne Hilfsmittel zu öffnen; bei mehr als 15 Personen Tür in Fluchtrichtung (§ 20).</li>\n</ul>\n<h3>Erst-Helfer (§ 40 AStV)</h3>\n<p>Bis 19 Arbeitnehmer eine Person, 20 bis 29 zwei Personen, je 10 weitere eine zusätzliche Person. Ab fünf Arbeitnehmern mindestens 16-stündige Ausbildung; Auffrischung höchstens alle vier Jahre acht Stunden oder alle zwei Jahre vier Stunden.</p>",
+   "fehler": "<dl>\n<dt>Feuer flammt nach dem Löschen wieder auf</dt>\n<dd>Ursache: verdeckte Glutnester, etwa unter Verkleidungen oder in Dämmmaterial. Laut Innenministerium Glutnester immer nachlöschen und die Brandstelle beobachten. Eingesetzte Feuerlöscher nicht zurückhängen, sondern neu füllen lassen.</dd>\n<dt>Ölbrand breitet sich beim Löschen explosionsartig aus</dt>\n<dd>Typischer Fehler: Wasser auf brennendes Fett oder Öl. „Fettbrand nicht mit Wasser löschen!“ (Innenministerium). Für Speiseöle Brandklasse F, für Kraftstoffe und Öle Brandklasse B passende Löscher verwenden.</dd>\n<dt>Mitarbeiter wird nach dem Löschen in der Grube schwindlig</dt>\n<dd>Wurde ein CO2-Löscher eingesetzt, hat das Gas den Sauerstoff verdrängt. Tragbare CO2-Löscher sind in kleinen, engen oder schlecht lüftbaren Räumen nicht zulässig (§ 42 Abs. 2 AStV). Person an die frische Luft bringen, ohne sich selbst zu gefährden (nicht ungeschützt in die mit CO2 gefüllte Grube steigen, Grube lüften oder absaugen), Löscherauswahl in der Evaluierung korrigieren.</dd>\n<dt>Prüfvermerk am Feuerlöscher ist abgelaufen</dt>\n<dd>Prüfen: Datum der letzten Überprüfung. Mehr als 27 Monate oder kein Termin im vorgeschriebenen Kalenderjahr bedeutet: Überprüfung sofort veranlassen (§ 13 Abs. 2 AStV) und bis dahin einen geprüften Ersatzlöscher bereitstellen, weil Löschhilfen jederzeit gebrauchsfähig sein müssen (§ 42 Abs. 4 AStV).</dd>\n<dt>Fluchtweg mit Reifenstapeln oder Altteilen verstellt</dt>\n<dd>Verstoß gegen § 19 AStV. Ursache ist meist fehlender Lagerplatz. Lager organisieren, Verkehrswege markieren, bei der Begehung kontrollieren.</dd>\n<dt>Notausgang während der Arbeitszeit versperrt</dt>\n<dd>Notausgänge müssen jederzeit leicht und ohne fremde Hilfsmittel von innen geöffnet werden können, solange Arbeitnehmer anwesend sind (§ 20 AStV). Schlüssel im Büro reicht nicht.</dd>\n<dt>Nach Personalaufstockung zu wenige Erst-Helfer</dt>\n<dd>Anzahl nach § 40 AStV neu berechnen, Ausbildung rechtzeitig planen.</dd>\n</dl>",
+   "faelle": [
+    {
+     "id": "us-bs-1",
+     "titel": "Brandklasse bei ausgelaufenem Kraftstoff",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Unter einem Fahrzeug brennt eine Lache ausgelaufenes Benzin. Welcher Brandklasse ist der Brand zuzuordnen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Brandklasse B"
+      },
+      {
+       "id": "b",
+       "text": "Brandklasse A",
+       "warum": "Klasse A betrifft feste, glutbildende Stoffe, Benzin ist aber eine Flüssigkeit."
+      },
+      {
+       "id": "c",
+       "text": "Brandklasse C",
+       "warum": "Zwar brennen die Dämpfe, eingeteilt wird aber nach dem Stoff, und Benzin ist eine brennbare Flüssigkeit."
+      },
+      {
+       "id": "d",
+       "text": "Brandklasse D",
+       "warum": "Klasse D betrifft brennende Metalle wie Aluminium oder Magnesium."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach EN 2 umfasst Brandklasse B Brände von flüssigen oder flüssig werdenden Stoffen; Benzin ist das klassische Beispiel. Danach richtet sich die Wahl des Löschers, etwa Schaum, Pulver oder CO2 mit Eignung für Klasse B."
+    },
+    {
+     "id": "us-bs-2",
+     "titel": "Anzahl der Erst-Helfer",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: In einer Werkstatt (keine reine Büroarbeit) sind regelmäßig gleichzeitig 35 Arbeitnehmer beschäftigt. Wie viele Erst-Helfer müssen nach § 40 AStV mindestens zur Verfügung stehen? Gib eine ganze Zahl an.",
+     "einheit": "Personen",
+     "wert": 3,
+     "toleranz": 0.05,
+     "fehlbilder": [
+      {
+       "wert": 2,
+       "warum": "Nur die Stufe 20 bis 29 berücksichtigt und die zusätzliche Person je 10 weitere Arbeitnehmer vergessen."
+      },
+      {
+       "wert": 4,
+       "warum": "Jeweils angebrochene 10 Arbeitnehmer ab null gezählt statt nach der Staffel der AStV."
+      }
+     ],
+     "erklaerung": "Staffel nach § 40 Abs. 1 Z 1 AStV: bis 19 Arbeitnehmer 1 Person, 20 bis 29 Arbeitnehmer 2 Personen, je 10 weitere Arbeitnehmer 1 zusätzliche Person. 35 Arbeitnehmer liegen im Bereich 30 bis 39, also 2 + 1 = 3 Erst-Helfer. Da mehr als fünf Arbeitnehmer beschäftigt sind, brauchen sie die mindestens 16-stündige Ausbildung."
+    },
+    {
+     "id": "us-bs-3",
+     "titel": "Verhalten bei Brandausbruch",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "In der Werkstatt bricht an einem Arbeitsplatz ein Brand aus, ein Kollege steht in der Nähe. Ordne die Schritte nach der Empfehlung des Innenministeriums.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Alarmieren: Feuerwehr über Notruf 122 verständigen (wo, was brennt, wer spricht)"
+      },
+      {
+       "id": "s2",
+       "text": "Retten: gefährdete Personen in Sicherheit bringen, Aufzüge nicht benützen"
+      },
+      {
+       "id": "s3",
+       "text": "Löschen: beauftragte Personen setzen die Löscheinrichtungen ein"
+      },
+      {
+       "id": "s4",
+       "text": "Feuerwehr bei Eintreffen einweisen"
+      }
+     ],
+     "erklaerung": "Das Innenministerium nennt als Reihenfolge: 1 Alarmieren, 2 Retten, 3 Löschen, beim Löschen einschließlich „Feuerwehr einweisen“. Früh alarmieren spart Zeit, weil die Feuerwehr Anfahrtszeit braucht; „Menschenrettung geht vor Brandbekämpfung“. Gelöscht wird nur ohne Eigengefährdung und durch dafür beauftragte Personen (§ 25 ASchG)."
+    },
+    {
+     "id": "us-bs-4",
+     "titel": "Brand flammt wieder auf",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein kleiner Brand an Dämmmaterial im Motorraum wurde mit einem Feuerlöscher gelöscht, die Flammen waren sofort weg. Wenig später steigt wieder Rauch unter der Motorhaube auf. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Glutnester unter Verkleidung oder Dämmung wurden nicht nachgelöscht."
+      },
+      {
+       "id": "b",
+       "text": "Der Feuerlöscher hatte keinen aktuellen Prüfvermerk nach AStV.",
+       "warum": "Der Löscher hat die Flammen gelöscht; ein fehlender Prüfvermerk erklärt das Wiederaufflammen nicht."
+      },
+      {
+       "id": "c",
+       "text": "Der Brand wurde von vorne nach hinten und von unten nach oben gelöscht.",
+       "warum": "Das ist laut Innenministerium gerade die richtige Technik bei Flächenbränden."
+      },
+      {
+       "id": "d",
+       "text": "Es wurden zwei Feuerlöscher gleichzeitig statt nacheinander eingesetzt.",
+       "warum": "Mehrere Löscher gleichzeitig einzusetzen wird ausdrücklich empfohlen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Das Innenministerium warnt: „Vorsicht vor Wiederentzündung – Glutnester immer mit Wasser nachlöschen“. Dämmmaterial und verdeckte Hohlräume halten Glut, die von außen nicht sichtbar ist. Deshalb Brandstelle nach dem Löschen beobachten, Glutnester nachlöschen und den eingesetzten Löscher neu füllen lassen."
+    },
+    {
+     "id": "us-bs-5",
+     "titel": "Schwindel nach dem Löschen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "In einer engen Arbeitsgrube wurde ein kleiner Kabelbrand mit einem tragbaren CO2-Löscher gelöscht. Der Brand war sofort aus, es entstand kaum Rauch. Kurz danach wird dem Mechaniker in der Grube schwindlig. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Kohlendioxid hat in der Grube den Sauerstoff verdrängt."
+      },
+      {
+       "id": "b",
+       "text": "Löschpulver-Rückstände in der Atemluft reizen die Atemwege.",
+       "warum": "Ein CO2-Löscher arbeitet rückstandsfrei und enthält kein Pulver."
+      },
+      {
+       "id": "c",
+       "text": "Ein Kälteschock durch das ausströmende Gas an den Händen.",
+       "warum": "Kälte an den Händen erklärt keinen Schwindel; die Beobachtung passt zu Sauerstoffmangel."
+      },
+      {
+       "id": "d",
+       "text": "Ein elektrischer Schlag über den Löschmittelstrahl.",
+       "warum": "CO2 eignet sich laut Quelle gerade für Brände in elektrischen Anlagen."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Kohlendioxid löscht, indem es den Sauerstoff verdrängt (BGW). In einer engen Grube sammelt sich das Gas, die Atemluft wird sauerstoffarm. Deshalb verbietet § 42 Abs. 2 AStV tragbare Feuerlöscher mit Kohlendioxid in kleinen, engen oder schlecht lüftbaren Räumen."
+    },
+    {
+     "id": "us-bs-6",
+     "titel": "Tür des Notausgangs",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: In einem Werkstattbereich sind im Gefahrenfall 25 Personen auf einen Notausgang angewiesen. Die Tür öffnet nach innen. Wie ist das zu beurteilen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nicht zulässig: Bei mehr als 15 Personen muss die Tür in Fluchtrichtung öffnen."
+      },
+      {
+       "id": "b",
+       "text": "Zulässig, weil die Öffnungsrichtung erst ab 120 Personen vorgeschrieben ist.",
+       "warum": "Die Grenze von 120 Personen betrifft in § 18 AStV die Breite, nicht die Öffnungsrichtung."
+      },
+      {
+       "id": "c",
+       "text": "Zulässig, solange die Tür mindestens 0,8 m breit ist.",
+       "warum": "Die Mindestbreite ist eine eigene Anforderung und ersetzt nicht die Öffnungsrichtung."
+      },
+      {
+       "id": "d",
+       "text": "Zulässig, weil nur Brandschutztüren nach außen öffnen müssen.",
+       "warum": "§ 20 Abs. 3 AStV knüpft an die Zahl der angewiesenen Personen an, nicht an die Türart."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "§ 20 Abs. 3 AStV: „Sind auf einen Notausgang im Gefahrenfall mehr als 15 Personen angewiesen, muß sich die Türe in Fluchtrichtung öffnen lassen.“ Bei einer Panik drücken Menschen gegen die Tür; eine nach innen öffnende Tür lässt sich dann kaum öffnen."
+    },
+    {
+     "id": "us-bs-7",
+     "titel": "Breite eines Fluchtwegs",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Bei einer Kundenveranstaltung im Schauraum mit Werkstatt sind höchstens 140 Personen anwesend, die im Gefahrenfall auf einen Fluchtweg angewiesen sein könnten. Welche nutzbare Mindestbreite muss der Fluchtweg nach § 18 AStV haben? Angabe in Metern, auf eine Nachkommastelle.",
+     "einheit": "m",
+     "wert": 1.4,
+     "fehlbilder": [
+      {
+       "wert": 1.2,
+       "warum": "Nur die Breite für höchstens 120 Personen genommen und den Zuschlag vergessen."
+      },
+      {
+       "wert": 2.6,
+       "warum": "Den Zuschlag von 0,1 m je zehn Personen für alle 140 Personen statt nur für die über 120 gerechnet."
+      }
+     ],
+     "erklaerung": "Bis 120 Personen: 1,2 m. Darüber je weitere zehn Personen 0,1 m. 140 − 120 = 20 Personen, das sind 2 × 10, also 2 × 0,1 m = 0,2 m. Mindestbreite: 1,2 m + 0,2 m = 1,4 m."
+    },
+    {
+     "id": "us-bs-8",
+     "titel": "Neue Lackierkabine",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Betrieb mit genehmigter Kfz-Werkstatt will eine Lackierkabine einbauen, aus der Lösemitteldämpfe ins Freie abgeleitet werden. Welche Aussage ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Änderungsgenehmigung nötig, wenn Gesundheit oder Nachbarn beeinträchtigt werden können."
+      },
+      {
+       "id": "b",
+       "text": "Keine Genehmigung nötig, weil die Werkstatt als Ganzes bereits genehmigt worden ist.",
+       "warum": "Nach § 81 GewO braucht auch die Änderung einer genehmigten Anlage eine Genehmigung, wenn die Interessen des § 74 Abs. 2 berührt sind."
+      },
+      {
+       "id": "c",
+       "text": "Es genügt eine formlose schriftliche Mitteilung an das zuständige Arbeitsinspektorat.",
+       "warum": "Zuständig für die Betriebsanlagengenehmigung ist die Gewerbebehörde, nicht das Arbeitsinspektorat."
+      },
+      {
+       "id": "d",
+       "text": "Eine Genehmigung ist erst ab einer bestimmten Mitarbeiterzahl nötig.",
+       "warum": "Die Genehmigungspflicht hängt an möglichen Gefährdungen und Belästigungen, nicht an der Zahl der Mitarbeiter."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "§ 81 Abs. 1 GewO: Auch die Änderung einer genehmigten Betriebsanlage bedarf einer Genehmigung, wenn es zur Wahrung der in § 74 Abs. 2 umschriebenen Interessen erforderlich ist. Dazu gehören der Schutz von Leben und Gesundheit und der Schutz der Nachbarn vor „Geruch, Lärm, Rauch, Staub, Erschütterung“; Lösemitteldämpfe einer Lackierkabine können beides berühren."
+    },
+    {
+     "id": "us-bs-9",
+     "titel": "Löscher für einen Schaltschrank",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "In der Werkstatt raucht ein elektrischer Schaltschrank, kleine Flammen sind sichtbar. Welcher Feuerlöscher ist laut den Löscherbeschreibungen der BGW am besten geeignet?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kohlendioxidlöscher"
+      },
+      {
+       "id": "b",
+       "text": "Wasserlöscher",
+       "warum": "Wasserlöscher sind laut Quelle für feste, glutbildende Stoffe zugelassen, nicht für elektrische Anlagen."
+      },
+      {
+       "id": "c",
+       "text": "Schaumlöscher",
+       "warum": "Laut Quelle ist bei Bränden in elektrischen Betriebsstätten mit Schaumlöschern Vorsicht geboten."
+      },
+      {
+       "id": "d",
+       "text": "Metallbrandlöscher (Klasse D)",
+       "warum": "Löscher der Klasse D sind für brennende Metalle bestimmt, nicht für Schaltschränke."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut BGW eignen sich Kohlendioxidlöscher für Flüssigkeitsbrände, Räume mit elektrischen Anlagen und empfindliche Geräte, weil sie rückstandsfrei löschen. Der Schaltschrank ist kein enger, schlecht lüftbarer Raum, daher spricht § 42 AStV hier nicht gegen CO2; nach dem Löschen den Raum lüften."
+    }
+   ],
+   "hv": true
+  },
+  {
+   "id": "us-umwelt",
+   "titel": "Abfall und Gewässerschutz in der Kfz-Werkstatt",
+   "gebiet": "Sicherheit und Umwelt",
+   "quellen": [
+    "awg",
+    "avv",
+    "avvanh1",
+    "anv",
+    "altfvo",
+    "battv",
+    "aevfz",
+    "zai2024",
+    "en858"
+   ],
+   "funktion": "<p>Eine Kfz-Werkstatt ist <b>Abfallersterzeuger</b>: Altöl, Bremsflüssigkeit, Kühlmittel, Batterien, Altreifen, ölverschmutzte Putzlappen und ganze Altfahrzeuge fallen bei ihr an. Das <b>Abfallwirtschaftsgesetz 2002 (AWG 2002)</b> will schädliche Einwirkungen auf Mensch und Umwelt vermeiden und Ressourcen schonen (§ 1 Abs. 1). Es legt eine <b>Abfallhierarchie</b> mit fünf Stufen fest (§ 1 Abs. 2): Abfallvermeidung, Vorbereitung zur Wiederverwendung, Recycling, sonstige Verwertung (zB energetische Verwertung), Beseitigung. Je höher die Stufe, desto mehr Material und Energie bleibt erhalten.</p>\n<p>Welche Abfälle <b>gefährlich</b> sind, bestimmt das Abfallverzeichnis der Abfallverzeichnisverordnung 2020: Abfallarten mit „g“ (gefährlich) oder „gn“ (gefährlich, nicht ausstufbar) gelten als gefährlich (§ 4 Abs. 1 AVV 2020). Jede Abfallart hat eine <b>Schlüsselnummer</b> (SN).</p>\n<p>Pflichten des Abfallbesitzers nach AWG 2002:</p>\n<ul>\n<li>Abfälle nicht unzulässig vermischen (§ 15 Abs. 2) und mindestens einmal in drei Jahren einem Berechtigten übergeben (§ 15 Abs. 5).</li>\n<li>Aufzeichnungen über Art, Menge, Herkunft und Verbleib, getrennt je Kalenderjahr, mindestens sieben Jahre aufbewahren (§ 17).</li>\n<li>Gefährliche Abfälle mit <b>Begleitschein</b> übergeben (§ 18 Abs. 1), im Wege des elektronischen Registers (§ 18 Abs. 7).</li>\n<li>Registrierung auf edm.gv.at innerhalb eines Monats nach Aufnahme der Tätigkeit, wenn Altöl ab 200 Liter im Jahr oder sonstige gefährliche Abfälle mindestens einmal jährlich anfallen (§ 20 Abs. 1).</li>\n<li>Abfallwirtschaftskonzept bei mehr als 20 Arbeitnehmern (§ 10), Abfallbeauftragter bei mehr als 100 Arbeitnehmern (§ 11).</li>\n</ul>\n<p><b>Gewässerschutz</b>: Die Abwasseremissionsverordnung Fahrzeugtechnik (AEV Fahrzeugtechnik) nennt als Maßnahmen nach dem Stand der Technik unter anderem flüssigkeitsdichte Wasch- und Wartungsflächen und den Verzicht, gefährliche flüssige Rückstände wie Mineralölerzeugnisse, Inhalte von Batterien, Bremssystemen oder Klimaanlagen sowie Frostschutzmittel in das Abwasser einzubringen (§ 1 Abs. 5); welche davon verpflichtend sind, legt der wasserrechtliche Bescheid fest. Ausdrücklich verboten ist die Einleitung halogenorganischer Verbindungen aus Kaltreinigern (§ 1 Abs. 1). Für den Kohlenwasserstoff-Index (Maß für Mineralöl im Abwasser) gelten 10 mg/l bei Einleitung in die Kanalisation und 5,0 mg/l bei Einleitung in ein Fließgewässer.</p>",
+   "aufbau": "<h3>Typische Werkstattabfälle (Abfallverzeichnis, AVV 2020 Anhang 1)</h3>\n<table class='tab'><thead><tr><th>Abfall</th><th>SN</th><th>Einstufung</th></tr></thead><tbody>\n<tr><td>Altöle</td><td>54102</td><td>g</td></tr>\n<tr><td>Bremsflüssigkeit</td><td>54120</td><td>g</td></tr>\n<tr><td>Ölabscheiderinhalte (Benzinabscheiderinhalte)</td><td>54702</td><td>g</td></tr>\n<tr><td>feste fett- und ölverschmutzte Betriebsmittel (Werkstättenabfälle)</td><td>54930</td><td>g</td></tr>\n<tr><td>gebrauchte Ölgebinde</td><td>54929</td><td>g</td></tr>\n<tr><td>Bleiakkumulatoren</td><td>35322</td><td>gn</td></tr>\n<tr><td>Lithiumbatterien</td><td>35337</td><td>gn</td></tr>\n<tr><td>Fahrzeuge mit gefährlichen Anteilen (zB Starterbatterie, Bremsflüssigkeit, Motoröl)</td><td>35203</td><td>gn</td></tr>\n<tr><td>Altreifen und Altreifenschnitzel</td><td>57502</td><td>nicht gefährlich (kontaminiert: gefährlich)</td></tr>\n</tbody></table>\n<h3>Altöl</h3>\n<p>Altöl ist vorrangig einer Aufbereitung zuzuführen, wenn daraus technisch ein Basisöl erzeugt werden kann und dies für den Abfallbesitzer wirtschaftlich zumutbar ist (§ 16 Abs. 3 Z 1 AWG 2002). Die Beimischung von Halogenen, PCB oder PCT und anderen gefährlichen Abfällen ist unzulässig (§ 16 Abs. 3 AWG 2002). Kaltreiniger, Bremsflüssigkeit oder Kühlmittel gehören daher in eigene Behälter.</p>\n<h3>Altfahrzeuge und Altbauteile (AltfahrzeugeVO)</h3>\n<p>Wer Fahrzeuge gewerblich übernimmt und bei dem Altfahrzeuge oder Altbauteile aus Reparaturen anfallen, muss sie nach Anlage 1 lagern: undurchlässige Oberfläche, Auffangeinrichtungen und Abscheider (§ 12 Abs. 1). Altfahrzeuge sind binnen drei Monaten nach Ablauf des Kalenderjahres zu melden und bis zum Ende des auf den Anfall folgenden Kalenderjahres einem Hersteller, Importeur oder Verpflichteten zu übergeben; Altbauteile sind bis dahin zu verwerten oder zu beseitigen (§ 12 Abs. 2). Ziel der Hersteller oder Importeure, bezogen auf alle im Kalenderjahr geshredderten Altfahrzeuge: mindestens 95 % des durchschnittlichen Fahrzeuggewichts wiederverwenden oder verwerten, davon mindestens 85 % Wiederverwendung und stoffliche Verwertung (§ 7 Abs. 2).</p>\n<h3>Batterien</h3>\n<p>Letztverbraucher können Fahrzeugaltbatterien zumindest unentgeltlich beim Letztvertreiber von Fahrzeugbatterien zurückgeben (§ 12 BatterienVO).</p>\n<h3>Abscheider</h3>\n<p>Die AEV Fahrzeugtechnik nennt als Reinigungsstufen Feststoffabscheidung, Leichtstoffabscheidung und Restleichtstoffabscheidung (Koaleszenzfiltration oder Adsorption). Bau, Betrieb und Wartung von Leichtflüssigkeitsabscheidern behandelt die Norm EN 858-2. Wartungs- und Entleerungsintervalle stehen im Bescheid oder in der Herstellervorgabe.</p>",
+   "fehler": "<dl>\n<dt>Entsorger lehnt das Altölfass ab oder verrechnet einen Zuschlag</dt>\n<dd>Ursache meist: Fremdstoffe im Altöl, etwa chlorhaltige Reiniger, Bremsflüssigkeit oder Kühlmittel. Die Beimischung von Halogenen und anderen gefährlichen Abfällen ist unzulässig (§ 16 Abs. 3 AWG 2002). Prüfen: Wer kippt was in welches Fass? Behälter beschriften, getrennte Sammelbehälter direkt am Arbeitsplatz aufstellen, unterweisen.</dd>\n<dt>Erhöhter Kohlenwasserstoff-Index am Abscheiderablauf</dt>\n<dd>Mögliche Ursachen: Abscheider voll oder überfällig zu entleeren, Koaleszenzeinsatz verschmutzt, oder Öl gelangt fein verteilt (als Emulsion) in das Abwasser und schwimmt im Abscheider nicht mehr auf. Typischer Auslöser ist Kaltreiniger, der mit dem Hochdruckheißwassergerät aufgebracht wird; die AEV Fahrzeugtechnik nennt den Verzicht darauf als Maßnahme nach dem Stand der Technik (§ 1 Abs. 5); verbindlich wird sie über den wasserrechtlichen Bescheid. Prüfen: Wartungsbuch, Füllstand, Reinigungsmittel und Arbeitsweise am Waschplatz.</dd>\n<dt>Abholer verlangt einen Begleitschein, der nicht vorbereitet ist</dt>\n<dd>Für gefährliche Abfälle wie Altöl ist ein Begleitschein Pflicht (§ 18 AWG 2002), die Deklaration erfolgt über das elektronische Register. Abläufe und Zugänge vorab klären.</dd>\n<dt>Altfahrzeug steht seit Jahren im Hof</dt>\n<dd>Frist der AltfahrzeugeVO prüfen: Übergabe bis Ende des auf den Anfall folgenden Kalenderjahres. Lagerfläche prüfen: undurchlässig, mit Auffangeinrichtung und Abscheider.</dd>\n<dt>Altbatterien stehen ungeschützt im Freien</dt>\n<dd>Bleiakkumulatoren und Lithiumbatterien sind gefährliche Abfälle. Lagerung so, dass nichts ausläuft und nichts beschädigt wird, beschädigte Lithium-Ionen-Batterien im Freien oder in Spezialbehältern des Entsorgers; das veranlasst eine Person mit Qualifikation nach OVE R 19 (Arbeiten an HV-Batterien nur mit Qualifikation und nach Herstellervorgabe).</dd>\n</dl>",
+   "faelle": [
+    {
+     "id": "us-uw-1",
+     "titel": "Abfallhierarchie anwenden",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Ordne die Stufen der Abfallhierarchie nach § 1 Abs. 2 AWG 2002 von der besten zur schlechtesten Option. Die Werkstattbeispiele helfen beim Verständnis.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Abfallvermeidung, z. B. Mehrweg-Putztücher statt Einwegtücher"
+      },
+      {
+       "id": "s2",
+       "text": "Vorbereitung zur Wiederverwendung, z. B. ausgebaute funktionsfähige Teile prüfen und wieder einbauen"
+      },
+      {
+       "id": "s3",
+       "text": "Recycling, z. B. Altöl zu Basisöl aufbereiten"
+      },
+      {
+       "id": "s4",
+       "text": "Sonstige Verwertung, z. B. energetische Verwertung"
+      },
+      {
+       "id": "s5",
+       "text": "Beseitigung"
+      }
+     ],
+     "erklaerung": "§ 1 Abs. 2 AWG 2002 legt die Hierarchie in genau dieser Reihenfolge fest: Abfallvermeidung, Vorbereitung zur Wiederverwendung, Recycling, sonstige Verwertung (zB energetische Verwertung), Beseitigung. Je früher in der Kette, desto mehr Material und Energie bleibt erhalten. Für Altöl schreibt § 16 Abs. 3 AWG 2002 entsprechend die Aufbereitung vor, wenn sie technisch möglich und wirtschaftlich zumutbar ist."
+    },
+    {
+     "id": "us-uw-2",
+     "titel": "Gefährlich oder nicht?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Welcher der folgenden Werkstattabfälle ist im Abfallverzeichnis im unverschmutzten Zustand NICHT als gefährlicher Abfall eingestuft?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Altreifen"
+      },
+      {
+       "id": "b",
+       "text": "Bremsflüssigkeit",
+       "warum": "Bremsflüssigkeit (SN 54120) ist mit „g“ als gefährlich eingestuft."
+      },
+      {
+       "id": "c",
+       "text": "Gebrauchte Ölgebinde",
+       "warum": "Gebrauchte Ölgebinde (SN 54929) sind mit „g“ als gefährlich eingestuft, weil Ölreste anhaften."
+      },
+      {
+       "id": "d",
+       "text": "Ölabscheiderinhalte",
+       "warum": "Ölabscheiderinhalte (SN 54702) sind mit „g“ als gefährlich eingestuft."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Altreifen und Altreifenschnitzel (SN 57502) tragen im Abfallverzeichnis keine Kennzeichnung „g“; nur kontaminierte Altreifen sind als gefährlich spezifiziert. Bremsflüssigkeit, gebrauchte Ölgebinde und Ölabscheiderinhalte sind mit „g“ gekennzeichnet und gelten nach § 4 Abs. 1 AVV 2020 als gefährlich."
+    },
+    {
+     "id": "us-uw-3",
+     "titel": "Ölspuren am Abscheiderablauf",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Der Abscheider wurde vor zwei Wochen entleert und gewartet. Trotzdem zeigt eine Probe am Ablauf einen erhöhten Kohlenwasserstoff-Index. Am Waschplatz werden Motoren mit Kaltreiniger eingesprüht und anschließend mit dem Hochdruckheißwassergerät abgespritzt. Welche Ursache ist am wahrscheinlichsten? (Zeitangabe: Beispielwerte)",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kaltreiniger und Heißwasser bringen das Öl als Emulsion durch den Abscheider."
+      },
+      {
+       "id": "b",
+       "text": "Der Abscheider ist zu groß, deshalb fließt das Wasser zu langsam durch.",
+       "warum": "Langsamer Durchfluss verbessert das Aufschwimmen von Öl und erklärt keinen erhöhten Wert."
+      },
+      {
+       "id": "c",
+       "text": "Die Wartung war zu gründlich, deshalb fehlt die schützende Ölschicht im Abscheider.",
+       "warum": "Eine Ölschicht ist kein Schutz, sondern abgeschiedener Abfall, der regelmäßig zu entfernen ist."
+      },
+      {
+       "id": "d",
+       "text": "Der Wert ist normal, weil der Kohlenwasserstoff-Index keine Grenze hat.",
+       "warum": "Die AEV Fahrzeugtechnik legt für den Kohlenwasserstoff-Index Grenzwerte fest, etwa 10 mg/l für die Kanalisation."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Die AEV Fahrzeugtechnik nennt den Verzicht auf das Aufbringen von Kaltreinigern auf Motoren mittels Hochdruckheißwassergeräten als Maßnahme nach dem Stand der Technik (§ 1 Abs. 5) und nennt Kaltreiniger, „die stabile Emulsionen bilden“, als eigenes Problem. Ein Leichtflüssigkeitsabscheider trennt Öl, das aufschwimmt; fein verteiltes, emulgiertes Öl geht durch. Abhilfe: Arbeitsweise und Reinigungsmittel ändern, nicht nur öfter entleeren."
+    },
+    {
+     "id": "us-uw-4",
+     "titel": "Altölfass wird abgelehnt",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Der Altölentsorger lehnt die Übernahme eines Fasses ab: Die Analyse zeigt einen hohen Halogengehalt. Im Betrieb wird neben Motoröl auch ein chlorhaltiger Teilereiniger verwendet. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Reste des chlorhaltigen Teilereinigers wurden in das Altölfass gekippt."
+      },
+      {
+       "id": "b",
+       "text": "Das Altöl stammt teilweise aus Dieselmotoren statt aus Benzinmotoren.",
+       "warum": "Ob das Öl aus Diesel- oder Benzinmotoren stammt, ändert nichts: Halogene gelangen nicht über die Motorart ins Altöl, sondern über beigemischte Fremdstoffe."
+      },
+      {
+       "id": "c",
+       "text": "Das Fass stand zu lange, dadurch bilden sich im Altöl Halogene.",
+       "warum": "Halogene entstehen nicht durch Lagerung, sie werden von außen eingebracht."
+      },
+      {
+       "id": "d",
+       "text": "Das Fass war nicht voll, und Luft im Fass verfälscht die Analyse.",
+       "warum": "Ein Luftpolster im Fass erklärt keinen chemischen Halogengehalt im Öl."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Halogene kommen typischerweise aus chlorhaltigen Lösemitteln. § 16 Abs. 3 Z 5 AWG 2002 verbietet die Beimischung von Halogenen und anderen gefährlichen Abfällen zu Altöl, weil sonst die vorgeschriebene Aufbereitung zu Basisöl nicht mehr möglich ist. Abhilfe: getrennte, beschriftete Sammelbehälter und Unterweisung."
+    },
+    {
+     "id": "us-uw-5",
+     "titel": "Betrieb wächst",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Ein Kfz-Betrieb hatte bisher 20 Arbeitnehmer und stellt jetzt den 21. Arbeitnehmer ein. Welche abfallrechtliche Pflicht wird dadurch ausgelöst?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ein Abfallwirtschaftskonzept muss binnen zwölf Monaten vorliegen."
+      },
+      {
+       "id": "b",
+       "text": "Ein Abfallbeauftragter muss sofort bestellt werden.",
+       "warum": "Ein Abfallbeauftragter ist laut § 11 AWG 2002 erst bei mehr als 100 Arbeitnehmern zu bestellen."
+      },
+      {
+       "id": "c",
+       "text": "Der Betrieb muss sich binnen eines Monats im Register neu anmelden.",
+       "warum": "Die Registrierung nach § 20 AWG 2002 hängt an den anfallenden Abfällen, nicht an der Mitarbeiterzahl."
+      },
+      {
+       "id": "d",
+       "text": "Keine, abfallrechtliche Pflichten entstehen erst ab 50 Arbeitnehmern.",
+       "warum": "§ 10 AWG 2002 knüpft das Abfallwirtschaftskonzept bereits an mehr als 20 Arbeitnehmer."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach § 10 Abs. 1 AWG 2002 ist für Anlagen mit mehr als 20 Arbeitnehmern ein Abfallwirtschaftskonzept zu erstellen. Es muss nach § 10 Abs. 2 innerhalb von zwölf Monaten nach Aufnahme des 21sten Arbeitnehmers vorliegen und mindestens alle sieben Jahre fortgeschrieben werden."
+    },
+    {
+     "id": "us-uw-6",
+     "titel": "Verwertungsquote eines Altfahrzeugs",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Das durchschnittliche Fahrzeuggewicht der Altfahrzeuge beträgt 1 200 kg. Nach § 7 Abs. 2 AltfahrzeugeVO müssen mindestens 95 % davon wiederverwendet oder verwertet werden. Die Quote ist ein Jahresziel der Hersteller oder Importeure für alle in einer Shredderanlage behandelten Altfahrzeuge. Wie viele Kilogramm eines durchschnittlichen Altfahrzeugs dürfen im Schnitt höchstens beseitigt (z. B. deponiert) werden? Runde auf ganze kg.",
+     "einheit": "kg",
+     "wert": 60,
+     "fehlbilder": [
+      {
+       "wert": 180,
+       "warum": "Mit der Quote für Wiederverwendung und stoffliche Verwertung (85 %) statt mit 95 % gerechnet."
+      },
+      {
+       "wert": 1140,
+       "warum": "Die zu verwertende Masse berechnet statt der Masse, die höchstens beseitigt werden darf."
+      }
+     ],
+     "erklaerung": "Mindestens zu verwerten: 1 200 kg × 0,95 = 1 140 kg. Höchstens zu beseitigen: 1 200 kg − 1 140 kg = 60 kg, das sind 5 %. Zusätzlich müssen mindestens 85 % (1 200 kg × 0,85 = 1 020 kg) wiederverwendet oder stofflich verwertet werden; die energetische Verwertung zählt nur für die Differenz bis 95 %."
+    },
+    {
+     "id": "us-uw-7",
+     "titel": "Übergabe von Altöl",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Der Abholer kommt, um das Altöl der Werkstatt zu übernehmen. Welche Aussage zur Dokumentation ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Für das gefährliche Altöl ist ein Begleitschein im elektronischen Register nötig."
+      },
+      {
+       "id": "b",
+       "text": "Ein Begleitschein ist erst ab einer Menge von 200 Litern pro Abholung nötig.",
+       "warum": "Die 200 Liter Jahresmenge betreffen die Registrierung nach § 20, nicht den Begleitschein nach § 18."
+      },
+      {
+       "id": "c",
+       "text": "Der Lieferschein des Abholers reicht als Nachweis für die Werkstatt.",
+       "warum": "§ 18 AWG 2002 verlangt für gefährliche Abfälle die Deklaration in einem Begleitschein."
+      },
+      {
+       "id": "d",
+       "text": "Ein Begleitschein ist nur bei Transporten über die Landesgrenze nötig.",
+       "warum": "Die Begleitscheinpflicht gilt für jede Übergabe gefährlicher Abfälle an eine andere Rechtsperson."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Wer gefährliche Abfälle, ausgenommen Problemstoffe, einer anderen Rechtsperson übergibt, hat Art, Menge, Herkunft und Verbleib in einem Begleitschein zu deklarieren (§ 18 Abs. 1 AWG 2002); das erfolgt im Wege des elektronischen Registers (§ 18 Abs. 7). Altöl (SN 54102) ist ein gefährlicher Abfall. Die Aufzeichnungen sind mindestens sieben Jahre aufzubewahren (§ 17 AWG 2002)."
+    },
+    {
+     "id": "us-uw-8",
+     "titel": "Alte Starterbatterie",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde lässt eine neue Starterbatterie einbauen und fragt, was mit der alten passiert und ob die Rückgabe etwas kostet. Was antwortest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Rückgabe beim Verkäufer von Fahrzeugbatterien ist zumindest unentgeltlich."
+      },
+      {
+       "id": "b",
+       "text": "Die alte Batterie kann zum Restmüll, weil sie leer ist.",
+       "warum": "Bleiakkumulatoren (SN 35322) sind gefährlicher Abfall und gehören nie in den Restmüll."
+      },
+      {
+       "id": "c",
+       "text": "Die Rückgabe kostet eine Entsorgungsgebühr, die der Kunde zahlen muss.",
+       "warum": "§ 12 BatterienVO sieht die Rückgabe von Fahrzeugaltbatterien zumindest unentgeltlich vor."
+      },
+      {
+       "id": "d",
+       "text": "Der Kunde muss die Batterie selbst zu einem Altstoffsammelzentrum bringen.",
+       "warum": "Neben Gemeindesammelstellen ist auch der Letztvertreiber von Fahrzeugbatterien eine Rückgabestelle."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Nach § 12 Abs. 1 BatterienVO können Letztverbraucher Fahrzeugaltbatterien zumindest unentgeltlich beim Letztvertreiber von Fahrzeugbatterien, bei Rückgabemöglichkeiten der Hersteller oder Sammelsysteme oder bei Gemeindesammelstellen zurückgeben. Bleiakkumulatoren sind gefährlicher, nicht ausstufbarer Abfall (SN 35322)."
+    },
+    {
+     "id": "us-uw-9",
+     "titel": "Unfallwagen im Hof",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Ein Kunde überlässt der Werkstatt im März 2025 sein Fahrzeug mit Totalschaden zur Entsorgung (Altfahrzeug). Bis wann muss die Werkstatt das Altfahrzeug nach der AltfahrzeugeVO spätestens übergeben?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Bis 31. Dezember 2026"
+      },
+      {
+       "id": "b",
+       "text": "Bis 30. Juni 2025",
+       "warum": "Drei Monate ist die Frist für die Meldung nach Ablauf des Kalenderjahres, nicht für die Übergabe."
+      },
+      {
+       "id": "c",
+       "text": "Bis 31. Dezember 2025",
+       "warum": "Die Frist endet nicht im Jahr des Anfalls, sondern mit dem darauf folgenden Kalenderjahr."
+      },
+      {
+       "id": "d",
+       "text": "Keine Frist, solange es auf befestigter Fläche steht",
+       "warum": "§ 12 Abs. 2 AltfahrzeugeVO setzt unabhängig von der Lagerfläche eine Frist."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "§ 12 Abs. 2 AltfahrzeugeVO: Bis zum Ende des auf den Zeitpunkt des Anfalls folgenden Kalenderjahres sind sämtliche Altfahrzeuge einem Hersteller, Importeur oder Verpflichteten zu übergeben. Anfall 2025, folgendes Kalenderjahr 2026, also bis 31. Dezember 2026. Bis dahin ist nach Anlage 1 auf undurchlässiger Fläche mit Auffangeinrichtung und Abscheider zu lagern."
+    }
+   ],
+   "hv": true
+  }
+ ]
+}

@@ -27,6 +27,8 @@ durch Verständnis lösbar sein: Ursache → Wirkung erklären, nicht Auswendigl
 5. `node --test tools/test-engine.mjs` und `node tools/smoke.cjs`.
 
 Ein Thema kann mit `"bereich": "<id>"` einem anderen Qualifikationsbereich zugeordnet werden als die Datei.
+Ein Thema, das Hochvolt-Systeme behandelt (Text enthält „HV“ oder „Hochvolt“), trägt `"hv": true`; die App zeigt dann
+den HV-Sicherheitshinweis oben auf der Themen- und jeder Fallseite.
 
 ```json
 {

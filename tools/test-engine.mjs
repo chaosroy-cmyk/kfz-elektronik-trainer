@@ -1310,6 +1310,8 @@ test("Lerninhalte: Form, Quellen, Fachwerte, Fälle und Zuordnung zu den Bereich
       const b = t.bereich || d.bereich;
       assert.ok(K.MEISTER_BEREICHE.find(x => x.id === b).themen.includes(t.id), t.id + ": im Bereich " + b + " eingetragen");
       assert.ok(t.quellen.length && t.quellen.every(q => d.quellen[q]), t.id + ": Quellen");
+      const hvText = /\bHV\b|Hochvolt/.test([t.funktion, t.aufbau, t.fehler, JSON.stringify(t.faelle)].join(" "));
+      assert.ok(!hvText || t.hv === true, t.id + ": behandelt HV, braucht hv: true (Sicherheitshinweis oben)");
       for (const teil of ["funktion", "aufbau", "fehler"]) {
         const h = t[teil];
         assert.ok(h.length > 400, t.id + "." + teil + " zu kurz");

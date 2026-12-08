@@ -1,0 +1,1151 @@
+{
+ "bereich": "elektronik",
+ "quellen": {
+  "ek-msr-tubs": "W. Schumacher, W. Leonhard, Grundlagen der Regelungstechnik, Vorlesungsskript Institut für Regelungstechnik der TU Braunschweig, Stand 20.10.2003, Kapitel 2 (Steuerung – Regelung, Blockschaltbild nach DIN 19226), 5.9 und 9.2 (auf dem Server der HAW Hamburg gehostet): https://www.fzt.haw-hamburg.de/pers/Scholz/materialFM2/Skript_GdR.pdf",
+  "ek-msr-emdr": "W. Schumacher, Erweiterte Methoden der Regelungstechnik, Vorlesungsskript TU Braunschweig, Stand 9. Juli 2019, Kapitel 8 (Zweipunktglied, Zweipunktregler an PT1 mit Laufzeitglied): https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Institute_Fakultaet_5/IFR/Dateien_RT/Erweiterte_Methoden_der_RT/Skript_EMDR.pdf",
+  "ek-msr-uhh": "G. von Wichert (Siemens AG), Grundlagen der Regelungstechnik, Vorlesungsfolien Teil 1, Universität Hamburg, WS 2004/05: https://tams.informatik.uni-hamburg.de/lehre/2004ws/vorlesung/regelungstechnik/folien/Grundlagen%20der%20Regelungstechnik_01.pdf",
+  "ek-msr-rub": "Ruhr-Universität Bochum, Lehrstuhl für Regelungstechnik und Systemtheorie, Forschungsseite „Adaptiver Zweipunktregler“, abgerufen 08.12.2026: https://lrs.ruhr-uni-bochum.de/forschung/adaptiver-zweipunktregler",
+  "ek-msr-ihk": "IHK Region Stuttgart, PAL, Informationen für die Praxis „DIN EN 62424 und DIN IEC 60050-351 – Normanwendung in den regelungstechnischen Prüfungsaufgaben“, Stand November 2011 (aktualisiert Juli 2012): https://www.ihk.de/blueprint/servlet/resource/blob/3320348/563ce4461ddcf5cc234140dac5163bc9/mechatroniker-informationen-fuer-die-praxis-normanwendung-data.pdf",
+  "ek-msr-bosch": "Konrad Reif (Hrsg.), Sensoren im Kraftfahrzeug, Bosch Fachinformation Automobil, 1. Aufl., Vieweg+Teubner 2010, Leseprobe (Grundlagen, Einsatz im Kraftfahrzeug, Sensorklassifikation, Fehlerarten): https://content.e-bookshelf.de/media/reading/L-18364-63df230783.pdf",
+  "ek-msr-rost": "M. Rost, S. Wefel, Elektronik für Informatiker, De Gruyter Oldenbourg 2021, Lösungen zu Kapitel 11 „AD+DA Wandler“ (Universität Halle): https://efi.informatik.uni-halle.de/wp-content/uploads/2021/11/Loesung_11_ADDA_Wandler.pdf",
+  "ek-msr-egas": "Arbeitskreis EGAS (Audi, BMW, Daimler, Porsche, VW), Standardisiertes E-Gas Überwachungskonzept für Benzin und Diesel Motorsteuerungen, Version 5.5 vom 05.07.2013 (Kopie auf autotec.ch gehostet): https://www.autotec.ch/technik/pdf/ms_E-GAS_Ueberwachung.pdf",
+  "ek-msr-krafthand": "Gerald Schneehage, Motormanagement Sensoren – Aufbau, Funktion und Prüfung mit dem Oszilloskop, 6. Aufl., Krafthand Medien, Leseprobe (Kapitel Lastsensoren): https://krafthand-shop.de/wp-content/uploads/2023/04/Leseprobe_Motormanagement_Sensoren_Aufl_6.pdf",
+  "ek-msr-hella-kts": "HELLA TECH WORLD, Checking the coolant temperature sensor (Funktion, Fehlerbilder, Prüfschritte), abgerufen 08.12.2026: https://www.hella.com/techworld/uk/technical/sensors-and-actuators/test-coolant-temperature-sensor/",
+  "ek-msr-hella-lls": "Hella KGaA Hueck & Co., Technische Information „Leerlaufsteller“, 29.08.2000: https://www.hella.com/tibi/ti/de/electronics/ti_d_electronics_leerlaufsteller1.pdf",
+  "ek-msr-bosch-ep": "Europäische Patentschrift EP 0 927 449 B1, Robert Bosch GmbH, Einrichtung zur Spannungsregelung (Generatorregler, Load-Response), erteilt 19.12.2001: https://data.epo.org/publication-server/rest/v1.2/patents/EP0927449NWB1/document.pdf",
+  "ek-msr-hitachi": "Deutsche Offenlegungsschrift DE 28 32 187 A1, Hitachi Ltd., Kraftstoffzufuhr-Regelvorrichtung für Brennkraftmaschinen (Totzeit der Gemischregelung), veröffentlicht 22.02.1979, Google Patents: https://patents.google.com/patent/DE2832187A1/de",
+  "ek-msr-fluke": "Fluke, Blog „Was versteht man unter dem Begriff ‚Tastgrad‘?“, abgerufen 08.12.2026: https://fluke.com/de-de/mehr-erfahren/blog/elektrik/was-versteht-man-unter-dem-begriff-tastgrad",
+  "ek-msr-upb": "J. Böcker, Leistungselektronik, Skript zur Vorlesung, Universität Paderborn, Stand 24.03.2020, Kapitel 3 Gleichstromsteller (Mittelwert der Stellerspannung): https://ei.uni-paderborn.de/fileadmin/elektrotechnik/fg/lea/Lehre/LE/Dokumente/Skript_LE_2020-03-24.pdf"
+ },
+ "werte": [
+  {
+   "key": "ek-msr-steuerung",
+   "t": "Steuerung: vorwärts gerichteter Signalfluss",
+   "v": null,
+   "u": null,
+   "text": "Bei einer Steuerung ist eine Steuereinheit dem System vorgeschaltet (rein vorwärts gerichteter Signalfluss). Sie hat meist keine Kenntnis über die gerade wirkenden Störungen; deshalb kann es leicht zu Abweichungen zwischen gewünschten und tatsächlichen Ausgangsgrößen kommen",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Eine Steuerung hat in den meisten Fällen keine Kenntnis über die gerade wirkenden Störungen … Daher kann es bei einer Steuerung sehr leicht zu Abweichungen zwischen den gewünschten und tatsächlichen Ausgangsgrößen kommen"
+  },
+  {
+   "key": "ek-msr-regelung",
+   "t": "Regelung: Rückführung und Vergleich mit dem Sollwert",
+   "v": null,
+   "u": null,
+   "text": "Bei einer Regelung werden die relevanten Ausgangsgrößen gemessen, zurückgeführt und mit den Sollwerten verglichen; es entsteht ein Kreis (Regelschleife). Vorteil: Weil die tatsächliche Ausgangsgröße gemessen wird, werden Störeinflüsse besser unterdrückt",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Im Gegensatz zur Steuerung entsteht ein Kreis, in dem Signale laufen … Der entscheidende Vorteil einer Regelung besteht darin, dass die tatsächliche Ausgangsgröße gemessen wird"
+  },
+  {
+   "key": "ek-msr-destab",
+   "t": "Risiko der Rückführung",
+   "v": null,
+   "u": null,
+   "text": "Bei falscher Auslegung der Reglerdynamik kann der Anschluss eines Reglers ein ursprünglich stabiles System destabilisieren",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "bei falscher Auslegung der Dynamik des Reglers ursprünglich stabile Systeme durch den Anschluss des Reglers zu destabilisieren"
+  },
+  {
+   "key": "ek-msr-weiss",
+   "t": "Steuerung kennt das Ergebnis nicht",
+   "v": null,
+   "u": null,
+   "text": "Die Steuerung „weiß“ nicht, ob die Regelgröße den gewünschten Wert hat; der Regler dagegen schon, weil die Regelgröße zurückgeführt und mit der Sollgröße verglichen wird",
+   "s": "belegt",
+   "q": "ek-msr-uhh",
+   "zitat": "Nachteil: Die Steuerung „weiß“ nicht, ob die Regelgröße den gewünschten Wert hat! … Rückführung der Regelgröße und Vergleich mit der Sollgröße"
+  },
+  {
+   "key": "ek-msr-din",
+   "t": "Norm für die Begriffe",
+   "v": null,
+   "u": null,
+   "text": "DIN IEC 60050-351 (Internationales Elektrotechnisches Wörterbuch, Teil 351: Leittechnik) gilt seit Juni 2009 und ersetzt unter anderem DIN 19226 Teil 1 bis 6",
+   "s": "sekundaer",
+   "q": "ek-msr-ihk",
+   "zitat": "Die DIN IEC 60050-351 gilt seit Juni 2009 und ersetzt folgende Normen",
+   "n": "In der Liste der ersetzten Normen stehen u. a. DIN 19226-1:1994-02 bis DIN 19226-6:1997-09 und DIN 19226 Beiblatt 1. Den Normtext selbst nicht gelesen (kostenpflichtig)."
+  },
+  {
+   "key": "ek-msr-fuehrung",
+   "t": "Führungsgröße w (DIN 19226)",
+   "v": null,
+   "u": null,
+   "text": "Die Führungsgröße w ist eine von der Steuerung oder Regelung nicht beeinflusste Größe, die von außen zugeführt wird und der die Ausgangsgröße folgen soll",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Die Führungsgröße w einer Steuerung oder Regelung ist eine von … die der Steuerkette oder dem Regelkreis von außen zugeführt wird"
+  },
+  {
+   "key": "ek-msr-regelgroesse",
+   "t": "Regelgröße x (DIN 19226)",
+   "v": null,
+   "u": null,
+   "text": "Die Regelgröße x ist die Größe der Regelstrecke, die zum Zwecke des Regelns erfasst und über die Messeinrichtung der Regeleinrichtung zugeführt wird",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Die Regelgröße x der Strecke ist diejenige Größe der Regelstrecke, die zum Zwecke des Regelns erfasst und über die Messeinrichtung der Regeleinrichtung zugeführt wird"
+  },
+  {
+   "key": "ek-msr-stellgroesse",
+   "t": "Stellgröße y (DIN 19226)",
+   "v": null,
+   "u": null,
+   "text": "Die Stellgröße y ist die Ausgangsgröße der Steuer- oder Regeleinrichtung und zugleich Eingangsgröße der Strecke",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Die Stellgröße y ist die Ausgangsgröße der Steuer- oder Regeleinrichtung und zugleich Eingangsgröße der Strecke"
+  },
+  {
+   "key": "ek-msr-stoergroesse",
+   "t": "Störgröße z (DIN 19226)",
+   "v": null,
+   "u": null,
+   "text": "Die Störgröße z ist eine von außen wirkende Größe, die die beabsichtigte Beeinflussung der Regelgröße beeinträchtigt",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Die Störgröße z in einer Steuerung oder Regelung ist eine von außen wirkende Größe"
+  },
+  {
+   "key": "ek-msr-regeldifferenz",
+   "t": "Regeldifferenz bzw. Regelabweichung e",
+   "v": null,
+   "u": null,
+   "text": "Die Regeldifferenz e ist die Differenz zwischen Führungsgröße w und Rückführgröße r (aus der Messung der Regelgröße); im Skript wird e auch Regelabweichung genannt",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "zwischen der Führungsgröße w und der Rückführgröße r … Der P-Regler führt lediglich eine Verstärkung der Regelabweichung durch"
+  },
+  {
+   "key": "ek-msr-stellglied",
+   "t": "Stellglied (DIN 19226)",
+   "v": null,
+   "u": null,
+   "text": "Das Stellglied ist die am Eingang der Strecke angeordnete Funktionseinheit, die in den Massenstrom oder Energiefluss eingreift; ihre Ausgangsgröße ist die Stellgröße",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Das Stellglied ist die am Eingang der Strecke angeordnete zur Regelstrecke gehörende Funktionseinheit … Ihre Ausgangsgröße ist die Stellgröße"
+  },
+  {
+   "key": "ek-msr-strecke",
+   "t": "Regelstrecke (DIN 19226)",
+   "v": null,
+   "u": null,
+   "text": "Die Strecke ist der aufgabenmäßig zu beeinflussende Teil des Systems",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Die Strecke ist der aufgabenmäßig zu … Teil des Systems oder der entsprechende Teil des Wirkungsplans"
+  },
+  {
+   "key": "ek-msr-pregler",
+   "t": "P-Regler und bleibende Regelabweichung",
+   "v": null,
+   "u": null,
+   "text": "Der P-Regler verstärkt nur die Regelabweichung (u = V · e). An proportional wirkenden Strecken bleibt eine stationäre Regelabweichung, weil die Stellgröße vom Regler erzeugt werden muss und e dafür nicht null sein kann",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Der P-Regler führt lediglich eine Verstärkung der Regelabweichung durch … Die proportional wirkendenden Regler weisen bei proportional wirkenden Regelstrecken stationäre Regelabweichungen auf … Somit bleibt ein Rest an Regelabweichung dauernd bestehen."
+  },
+  {
+   "key": "ek-msr-pEndwert",
+   "t": "Endwert der Regelabweichung (P-Regler, P-Strecke)",
+   "v": null,
+   "u": null,
+   "text": "Bei einem Einheitssprung der Führungsgröße gilt im stabilen Kreis aus P-Regler (Verstärkung V_R) und P-Strecke (V_0): e(∞) = 1 / (1 + V_R · V_0)",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Der Endwert der Regelabweichung bei einem Eingangssprung, w(t) = σ(t), berechnet sich zu",
+   "n": "Formel (9.34) im Skript: lim e(t) = 1 − V_R V_0 / (1 + V_R V_0) = 1 / (1 + V_R V_0); bei einem Sprung der Höhe w0 entsprechend w0 / (1 + V_R V_0)."
+  },
+  {
+   "key": "ek-msr-iregler",
+   "t": "I-Anteil beseitigt die stationäre Abweichung",
+   "v": null,
+   "u": null,
+   "text": "Die stationäre Regelabweichung des P-Reglers lässt sich durch einen integrierenden Regler beheben; der Integralanteil speichert die Signalzeitfläche der Regelabweichung",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Dieser Mangel lässt sich durch die Verwendung eines integrierenden Reglers beheben … Der Integratoranteil des Reglers speichert die Signalzeit"
+  },
+  {
+   "key": "ek-msr-piregler",
+   "t": "PI- und PID-Regler",
+   "v": null,
+   "u": null,
+   "text": "Der PI-Regler besitzt stationäre Genauigkeit auch bei Proportionalstrecken und wird in der Prozesstechnik als Universalregler eingesetzt; die Eigenschaften von PI- und PD-Regler lassen sich im PID-Regler kombinieren",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Er wird in der Prozesstechnik als Universalregler eingesetzt … Der PI-Regler besitzt stationäre Genauigkeit auch bei Proportionalstrecken … Die Eigenschaften beider Regler lassen sich in einem PID-Regler kombinieren"
+  },
+  {
+   "key": "ek-msr-dregler",
+   "t": "D-Anteil (Vorhalt)",
+   "v": null,
+   "u": null,
+   "text": "Beim PD-Regler ist die Stellgröße eine Linearkombination aus Regelabweichung und ihrer zeitlichen Ableitung; das vorausschauende Verhalten erlaubt ein stärkeres Eingreifen bei Abweichungen",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Die Stellgröße ist also eine Linearkombination der Regelabweichung und ihrer zeitlichen Ableitung … Durch dieses vorausschauende Verhalten ist also ein stärkeres Eingreifen bei Abweichungen möglich"
+  },
+  {
+   "key": "ek-msr-uebersteuerung",
+   "t": "Übersteuerung: Stellgröße an der Grenze",
+   "v": null,
+   "u": null,
+   "text": "Übersteuerung entsteht durch große Führungs- oder Störgrößen, die zumindest vorübergehend nicht ausgeregelt werden können; ohne Begrenzung des I-Anteils wird über lange Zeit blind die volle Stellgröße ausgegeben",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "Dieser Zustand kann durch Übersteuerung des Regelkreises mit großen Führungsgrößen oder Störgrößen geschehen, die zumindest vorübergehend nicht ausgeregelt werden können … weil über lange Zeit blind die volle Stellgröße ausgegeben wird"
+  },
+  {
+   "key": "ek-msr-laufzeit",
+   "t": "Totzeit (Laufzeitglied)",
+   "v": null,
+   "u": null,
+   "text": "Ein Laufzeitglied (Totzeit) verschiebt das Eingangssignal zeitlich zu späteren Zeiten; Förderbänder oder Rohrleitungen lassen sich so annähern",
+   "s": "belegt",
+   "q": "ek-msr-tubs",
+   "zitat": "In seiner abstrahierten Form stellt es eine zeitliche Verschiebung des Eingangssignals zu späteren Zeiten dar … Förderbänder oder Rohrleitungen in der Verfahrenstechnik können angenähert durch ein Laufzeitglied dargestellt werden"
+  },
+  {
+   "key": "ek-msr-totzeitLambda",
+   "t": "Totzeit der Gemischregelung (Hitachi)",
+   "v": null,
+   "u": null,
+   "text": "Die Totzeit der Gemischregelung ist die Zeit, bis der zugeführte Kraftstoff verbrannt ist und dessen Abgas den Sauerstofffühler erreicht; die Rückkopplungsverstärkung muss unter dem Grenzwert bleiben, an dem die Anlage zu schwanken beginnt",
+   "s": "belegt",
+   "q": "ek-msr-hitachi",
+   "zitat": "wobei die Totzeit einer Zeit entspricht, die benötigt wird, damit der in das Luftsaugrohr gespeiste Kraftstoff verbrennt und anschließend dessen Abgas den Fühler erreicht … die unter dem Grenzwert Gehalten wird, an dem die Vorrichtung zu schwanken beginnt"
+  },
+  {
+   "key": "ek-msr-totzeitBsp",
+   "t": "Totzeit abhängig vom Betriebszustand (Beispielwerte Hitachi)",
+   "v": null,
+   "u": null,
+   "text": "Beispielwerte aus der Patentschrift: ca. 0,8 s bei 800 1/min und ca. 0,5 s bei 3000 1/min; die Totzeit hängt vom Luftdurchsatz bzw. von der Drehzahl ab",
+   "s": "herstellerabhaengig",
+   "q": "ek-msr-hitachi",
+   "zitat": "Z. B. beträgt die Totzeit L ca. 0,8 s bzw. 0,5 s bzw. 0,3 s für Drehzahlen 800 U/min bzw. 3000 U/min … Die Totzeit wird gewöhnlich abhängig vom Durchsatz des Saugluftstromes bestimmt.",
+   "n": "Beispielwerte eines bestimmten Systems (Patentanmeldung 1978); nur als Größenordnung und Tendenz verwendet."
+  },
+  {
+   "key": "ek-msr-zweipunkt",
+   "t": "Zweipunktregler",
+   "v": null,
+   "u": null,
+   "text": "Zweipunktregler sind so einfach, dass kein Einstellen nötig ist, erreichen aber im Allgemeinen keine hohe Regelgüte: Die Regelgröße pendelt dauernd um die Führungsgröße. Die Amplitude hängt von der Hysterese des Schalters und von der Streckenverzögerung ab; häufiges Schalten (geringe Hysterese, kleine Streckenverzögerung) belastet den Aktor stark",
+   "s": "belegt",
+   "q": "ek-msr-rub",
+   "zitat": "Zweipunktregler sind so einfach, dass kein Tuning notwendig ist … Zweipunktregler erzielen aber i.Allg. keine hohe Regelgüte … anhaltende Oszillationen der Regelgröße um die Führungsgröße … Die Amplitude der Oszillation ist von der Hysterese des verwendeten Schalters sowie der Streckenverzögerung abhängig … stellt außerdem eine hohe Belastung des Aktors dar"
+  },
+  {
+   "key": "ek-msr-zweipunktLaufzeit",
+   "t": "Zweipunktregler und Totzeit",
+   "v": null,
+   "u": null,
+   "text": "Die Laufzeit der Strecke verzögert die Umschaltung des Zweipunktreglers; eine kleine Laufzeit führt zu schnellem Einschwingen, aber höherer Schalthäufigkeit",
+   "s": "belegt",
+   "q": "ek-msr-emdr",
+   "zitat": "Die Laufzeit Tt der Regelstrecke bewirkt hierbei, dass die Umschaltung des Zweipunktreglers um die Laufzeit verzögert erfolgt … Eine kleine Laufzeit Tt führt zu einem schnellen Einschwingen, allerdings steigt die Schalthäufigkeit"
+  },
+  {
+   "key": "ek-msr-messkette",
+   "t": "Messkette im Fahrzeug (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Sensoren und Aktoren sind die Schnittstellen zum meist digitalen Steuergerät; eine Anpassschaltung bringt die Sensorsignale in die für das Steuergerät nötige standardisierte Form (Messkette)",
+   "s": "belegt",
+   "q": "ek-msr-bosch",
+   "zitat": "dem meist digitalen elektronischen Steuergerät als Verarbeitungseinheit … In der Regel bringt eine Anpassschaltung die Sensorsignale in die für das Steuergerät erforderlich, standardisierte Form (Messkette, Messwerterfassungssystem)"
+  },
+  {
+   "key": "ek-msr-kennlinien",
+   "t": "Kennlinienarten (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Stetig lineare Kennlinien für Steuerungsaufgaben über weiten Messbereich; stetig nichtlineare Kennlinien oft für Regelung in sehr engem Bereich (z. B. Abgasregelung auf λ = 1); unstetig zweistufige Kennlinien (evtl. mit Hysterese) zur Überwachung von Grenzwerten",
+   "s": "belegt",
+   "q": "ek-msr-bosch",
+   "zitat": "Stetig lineare Kennlinien (Bild 11a) werden insbesondere für Steuerungsaufgaben über einen weiten Messbereich verwendet … dienen oft der Regelung einer Messgröße in sehr engem Bereich … mit Hysterese, Bild 11d) dienen der Überwachung von Grenzwerten"
+  },
+  {
+   "key": "ek-msr-fehlerarten",
+   "t": "Kennlinienfehler (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Die Abweichung von der gewünschten linearen Kennlinie wird in Nullpunktverschiebung (Offset-Fehler), Steigungsabweichung (Gain-Fehler) und Linearitätsabweichung eingeteilt; Ursachen u. a. Fertigungsstreuung und Temperaturgang",
+   "s": "belegt",
+   "q": "ek-msr-bosch",
+   "zitat": "Nullpunktverschiebung (Offset-Fehler) … Steigungsabweichung (Gain-Fehler) … Linearitätsabweichung … der Fertigungsstreuung der Kennlinie … dem Temperaturgang der Kennlinie"
+  },
+  {
+   "key": "ek-msr-interpolation",
+   "t": "Kennfeld mit Stützstellen (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Bewährt hat sich die Speicherung eines grobmaschigen Kennfeldes mit einfacher linearer Interpolation zwischen den Stützstellen (beschrieben für Sensoren mit eigener Elektronik)",
+   "s": "belegt",
+   "q": "ek-msr-bosch",
+   "zitat": "Sehr bewährt hat sich auch die Abspeicherung eines grobmaschigen Kennfeldes in Verbindung mit einer einfachen linearen Interpolation zwischen den Stützstellen"
+  },
+  {
+   "key": "ek-msr-adc",
+   "t": "Auflösung eines A/D-Wandlers",
+   "v": null,
+   "u": null,
+   "text": "Ein A/D-Wandler mit n Bit teilt den Eingangsbereich U_FS in 2^n Intervalle der Größe U_LSB: U_FS = 2^n · U_LSB. Zwei Eingangswerte müssen sich um U_LSB unterscheiden, um als verschieden erkannt zu werden; auch A/D-Wandler haben Offset- und Verstärkungsfehler",
+   "s": "belegt",
+   "q": "ek-msr-rost",
+   "zitat": "In Abhängigkeit von der Auflösung ist der Wertebereich in Intervalle unterteilt … Für einen ADC der Auflösung n Bit gilt … Die Spannungsdifferenz zwischen zwei unterschiedlichen Eingangswerten muss ULSB betrage, um vom ADC als verschieden erkannt zu werden … bei einem ADC Offsetfehler, Verstärkungsfehler",
+   "n": "Formel im Original: U_FS = 2^n · U_LSB (der Exponent erscheint im extrahierten Text als „2n“)."
+  },
+  {
+   "key": "ek-msr-adcTest",
+   "t": "A/D-Wandlertest im Motorsteuergerät (EGAS)",
+   "v": null,
+   "u": null,
+   "text": "Werden sicherheitsrelevante Signale analog eingelesen, ist ein A/D-Wandlertest erforderlich; er deckt u. a. Steigungs- und Offsetfehler ab",
+   "s": "belegt",
+   "q": "ek-msr-egas",
+   "zitat": "Der A/D-Wandlertest hat zum Ziel, drei verschiedene Fehlerbilder abzudecken. Dieser ist erforderlich wenn sicherheitsrelevante Signale analog eingelesen werden."
+  },
+  {
+   "key": "ek-msr-plaus",
+   "t": "Plausibilisierung (EGAS)",
+   "v": null,
+   "u": null,
+   "text": "Das Motorsteuergerät erkennt Fehler in der Sensorik durch geeignete Plausibilisierung",
+   "s": "belegt",
+   "q": "ek-msr-egas",
+   "zitat": "Das Motorsteuergerät erkennt Fehler in der Sensorik durch geeignete Plausibilisierung"
+  },
+  {
+   "key": "ek-msr-unterbrechung",
+   "t": "Eingangsbeschaltung bei Leitungsunterbrechung (EGAS)",
+   "v": null,
+   "u": null,
+   "text": "Die Sensoreingangsbeschaltungen (analoge Signalgeber) sind so festzulegen, dass bei Leitungsunterbrechung ein Spannungspegel unter der Leerlauferkennungsschwelle entsteht – die Unterbrechung ergibt also einen definierten Pegel",
+   "s": "belegt",
+   "q": "ek-msr-egas",
+   "zitat": "Die Sensoreingangsbeschaltungen sind so festzulegen, dass bei Leitungsunterbrechungen ein Spannungspegel < Leerlauferkennungsschwelle entsteht."
+  },
+  {
+   "key": "ek-msr-src",
+   "t": "Gleichlaufdiagnose und Bereichsprüfung (EGAS)",
+   "v": null,
+   "u": null,
+   "text": "Fehler wie ein Kurzschluss zwischen zwei Sensoren oder ein Potentialversatz der Sensormasse werden durch Gleichlaufdiagnose (Vergleich zweier Sensoren) oder Signal Range Check (Prüfung des gültigen Signalbereichs) erkannt",
+   "s": "belegt",
+   "q": "ek-msr-egas",
+   "zitat": "Kurzschluss Sensor 1 zu Sensor 2 mögliche Fehlererkennung: Gleichlaufdiagnose Sensor 1 zu Sensor 2 oder Signal Range Check"
+  },
+  {
+   "key": "ek-msr-ersatzSoll",
+   "t": "Ersatzbetrieb mit dem Sollwert (EGAS)",
+   "v": null,
+   "u": null,
+   "text": "Bei erkanntem Fehler der Raildruckerfassung wird auf Ersatzbetrieb mit dem Raildruck-Sollwert des Raildruckreglers umgeschaltet",
+   "s": "belegt",
+   "q": "ek-msr-egas",
+   "zitat": "Bei erkanntem Fehler ist auf Ersatzbetrieb mit Raildruck-Sollwert des Raildruckreglers umzuschalten."
+  },
+  {
+   "key": "ek-msr-lageregler",
+   "t": "Soll-Ist-Vergleich am Stellglied (EGAS)",
+   "v": null,
+   "u": null,
+   "text": "Ein Lagereglerfehler (Soll-/Istvergleich), z. B. durch mechanisch klemmende Drosselklappe, führt beim Benziner dazu, dass die Drosselklappe stromlos geschaltet wird",
+   "s": "belegt",
+   "q": "ek-msr-egas",
+   "zitat": "Lagereglerfehler (Soll-/Istvergleich) aufgrund z.B. Fehlerhafte Stellgrößenvorgabe oder mechanisch klemmende DK … DK stromlos"
+  },
+  {
+   "key": "ek-msr-fgr",
+   "t": "Fahrgeschwindigkeitsregelung (EGAS)",
+   "v": null,
+   "u": null,
+   "text": "Die Fahrgeschwindigkeitsregelung (FGR) gibt momentenbeeinflussende Anforderungen an das Motorsteuergerät; sie wird bei Bremseingriff abgeschaltet",
+   "s": "belegt",
+   "q": "ek-msr-egas",
+   "zitat": "Im Motorsteuergerät werden momentenbeeinflussende Anforderungen anderer SGs (z.B. FGR, ESP, AC, Getriebe, … ) im Signalverbund abgesichert … Abschaltung der Fahrgeschwindigkeitsregelung bei Bremseingriff"
+  },
+  {
+   "key": "ek-msr-alphaN",
+   "t": "α/n-Lasterfassung ist eine Steuerung",
+   "v": null,
+   "u": null,
+   "text": "Bei der α/n-Steuerung wird die Last aus Drosselklappenwinkel und Drehzahl ermittelt; das ist eine theoretisch angesaugte Luftmenge, Undichtigkeiten im Ansaugsystem oder Kompressionsverluste werden nicht berücksichtigt",
+   "s": "belegt",
+   "q": "ek-msr-krafthand",
+   "zitat": "Dabei handelt es sich um eine theoretisch angesaugte Luftmenge, da Störeinflüsse wie Undichtigkeiten im Ansaugsystem oder Kompressionsverluste nicht berücksichtigt werden können."
+  },
+  {
+   "key": "ek-msr-ersatzsignal",
+   "t": "Ersatzsignal bei Sensorausfall",
+   "v": null,
+   "u": null,
+   "text": "Die α/n-Steuerung kann vom Motorsteuergerät bei Ausfall des Luftmengenmessers als Ersatzsignal genutzt werden",
+   "s": "belegt",
+   "q": "ek-msr-krafthand",
+   "zitat": "Die α/n-Steuerung kann auch vom Motorsteuergerät bei Ausfall des Luftmengenmessers als Ersatzsignal genutzt werden."
+  },
+  {
+   "key": "ek-msr-ktsThermostat",
+   "t": "Fehlerbild Mindesttemperatur (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Der Fehlerspeichereintrag „Motor erreicht die Mindestkühlmitteltemperatur nicht“ kann auch bei defektem Thermostat auftreten",
+   "s": "belegt",
+   "q": "ek-msr-hella-kts",
+   "zitat": "Engine does not reach the minimum coolant temperature The last fault code can also occur if the coolant thermostat is faulty."
+  },
+  {
+   "key": "ek-msr-ktsNotlauf",
+   "t": "Notlaufstrategie bei defektem Kühlmitteltemperaturfühler (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Ein defekter Kühlmitteltemperaturfühler zeigt sich über die Fehlererkennung des Steuergeräts und die folgende Notlaufstrategie, z. B. erhöhte Leerlaufdrehzahl, höherer Verbrauch, schlechtes Startverhalten, erhöhte CO-Werte oder Aussetzen der Lambdaregelung",
+   "s": "belegt",
+   "q": "ek-msr-hella-kts",
+   "zitat": "A faulty coolant temperature sensor can manifest itself in different ways through fault detection by the control unit and the resulting emergency program strategy … Higher idle speed Increased fuel consumption Poor starting behaviour … increased CO values or intermission of the lambda control"
+  },
+  {
+   "key": "ek-msr-ktsEintraege",
+   "t": "Mögliche Fehlerspeichereinträge Temperaturfühler (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Kurzschluss nach Masse in Leitung oder Sensor, Plusschluss oder Unterbrechung der Leitung, unplausible Signaländerungen (Signalsprung)",
+   "s": "belegt",
+   "q": "ek-msr-hella-kts",
+   "zitat": "Short circuit to frame in the wiring or short circuit in the sensor Positive fault or break in wiring Implausible changes in signal (signal jump)"
+  },
+  {
+   "key": "ek-msr-ntc",
+   "t": "NTC-Kennlinie (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Beim NTC-Kühlmitteltemperaturfühler ergeben niedrige Temperaturen hohe Spannungswerte am Sensor und hohe Temperaturen niedrige",
+   "s": "belegt",
+   "q": "ek-msr-hella-kts",
+   "zitat": "low temperatures result in high voltage values at the sensor, and high temperatures result in low voltage values"
+  },
+  {
+   "key": "ek-msr-ref5v",
+   "t": "Versorgung am abgezogenen Sensorstecker (Hella)",
+   "v": 5,
+   "u": "V",
+   "text": "Versorgungsspannung am abgezogenen Temperatursensorstecker bei gestecktem Steuergerät und Zündung ein: ca. 5 V",
+   "s": "belegt",
+   "q": "ek-msr-hella-kts",
+   "zitat": "Check the supply voltage at the removed sensor plug using the voltmeter … Reference value: approx. 5 V."
+  },
+  {
+   "key": "ek-msr-lls",
+   "t": "Leerlaufsteller in der Leerlaufregelung (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Der Leerlaufsteller (Bypass-Luftventil) regelt die Motordrehzahl im Rahmen der Leerlaufregelung. Bei Lastzunahme im Leerlauf (Klimaanlage, Kriechen im 1. Gang, zusätzliche elektrische Verbraucher) fällt die Drehzahl unter einen im Steuergerät gespeicherten Wert; dann wird das Ventil angesteuert, mehr Luft durchgelassen und die Öffnungszeit der Einspritzventile verlängert",
+   "s": "belegt",
+   "q": "ek-msr-hella-lls",
+   "zitat": "Der Leerlaufsteller ist zuständig für die Regulierung der Motordrehzahl im Rahmen der gesamten Leerlaufregelung … Einschalten der Klimaanlage, Kriechgeschwindigkeit im 1. Gang oder weiteres Zuschalten … Um diesen Drehzahlabfall auszugleichen, wird das Magnetventil aktiviert und somit ein erhöhter Luftdurchsatz erreicht, gleichzeitig wird die Öffnungszeit der Einspritzventile verlängert"
+  },
+  {
+   "key": "ek-msr-llsFehler",
+   "t": "Ausfall des Leerlaufstellers (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Folgen: zu hohe Leerlaufdrehzahl, Absterben im Leerlauf, Absterben beim Zuschalten eines zusätzlichen Verbrauchers, Motorkontrollleuchte; Ursachen u. a. starke Verschmutzung/Verharzung, Festsitzen des Magnetantriebs, fehlende Versorgung",
+   "s": "belegt",
+   "q": "ek-msr-hella-lls",
+   "zitat": "Zu hohe Leerlaufdrehzahl … Absterben des Motors bei Leerlaufdrehzahl und Zuschalten eines zusätzlichen Verbrauchers … Starke Verschmutzung/Verharzung … Festsitzen des elektrischen Magnet Antriebs"
+  },
+  {
+   "key": "ek-msr-generator",
+   "t": "Generatorregler als Regelkreis (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Der Spannungsregler regelt den Strom durch die Erregerwicklung zur Konstanthaltung der Ausgangsspannung des Generators; er enthält eine Leistungsstufe mit Regeltransistor",
+   "s": "belegt",
+   "q": "ek-msr-bosch-ep",
+   "zitat": "Spannungsregler, der den durch die Erregerwicklung fließenden Strom zur Konstanthaltung der Ausgangsspannung des Generators regelt … Der Spannungsregler 22 umfaßt die Leistungsstufe 23 mit dem Regeltransistor"
+  },
+  {
+   "key": "ek-msr-generatorLast",
+   "t": "Generator unter Last (Bosch)",
+   "v": null,
+   "u": null,
+   "text": "Beim Zuschalten starker Verbraucher bricht die Spannung ein; der Regler erhöht den Erregerstrom, dadurch steigt das bremsende Moment des Generators und bei kleinen Drehzahlen kann die Motordrehzahl einbrechen. Eine kleine Generatordrehzahl verhindert größere Leistungsabgaben",
+   "s": "belegt",
+   "q": "ek-msr-bosch-ep",
+   "zitat": "versucht der Spannungsregler durch Erhöhung des Erregerstromes die vom Generator abgegebene Leistung zu erhöhen. Durch diese Vorgehensweise wird das vom Generator verursachte bremsende Moment erhöht, so daß bei kleinen Drehzahlen der Brennkraftmaschine ein Drehzahleinbruch auftreten kann … eine kleine Drehzahl des Generators, die größere Leistungsabgaben verhindert"
+  },
+  {
+   "key": "ek-msr-pwm",
+   "t": "Tastgrad (Fluke)",
+   "v": null,
+   "u": null,
+   "text": "Der Tastgrad ist der eingeschaltete Zeitanteil in Prozent; der Mittelwert der Spannung wird durch die Länge der Einschaltdauer bestimmt",
+   "s": "belegt",
+   "q": "ek-msr-fluke",
+   "zitat": "Ein Tastgrad von 60 % bezeichnet ein Signal, das während 60 % der Zeit eingeschaltet und während 40 % der Zeit ausgeschaltet ist … Der Mittelwert der Spannung bei jedem Einschaltzyklus wird durch die Länge der Einschaltdauer des Impulses bestimmt."
+  },
+  {
+   "key": "ek-msr-pwmMittel",
+   "t": "Mittelwert einer geschalteten Spannung",
+   "v": null,
+   "u": null,
+   "text": "Der Mittelwert der geschalteten Spannung ist Tastverhältnis mal Eingangsspannung: U_m = (T_ein / T) · U = Tastgrad · U",
+   "s": "belegt",
+   "q": "ek-msr-upb",
+   "zitat": "Der Mittelwert der Stellerspannung ist aber … Das Tastverhältnis bestimmt ähnlich wie das Übersetzungsverhältnis beim Transformator das Verhältnis der Spannungen",
+   "n": "Formel (3.14) im Skript: Mittelwert der Stellerspannung = (1/Ts) · Integral = (Te/Ts) · U1 = D · U1."
+  }
+ ],
+ "themen": [
+  {
+   "id": "ek-msr",
+   "titel": "Mess-, Steuer- und Regeltechnik: Messkette, Regelkreis und Reglerarten",
+   "gebiet": "Elektronik",
+   "bereich": "elektronik",
+   "animation": "pwm",
+   "quellen": [
+    "ek-msr-tubs",
+    "ek-msr-emdr",
+    "ek-msr-uhh",
+    "ek-msr-rub",
+    "ek-msr-ihk",
+    "ek-msr-bosch",
+    "ek-msr-rost",
+    "ek-msr-egas",
+    "ek-msr-krafthand",
+    "ek-msr-hella-kts",
+    "ek-msr-hella-lls",
+    "ek-msr-bosch-ep",
+    "ek-msr-hitachi",
+    "ek-msr-fluke",
+    "ek-msr-upb"
+   ],
+   "funktion": "<p>Im Fahrzeug sollen viele Größen einen gewünschten Wert haben: die Bordnetzspannung, die Leerlaufdrehzahl, das Gemisch, die Innenraumtemperatur. Ein Steuergerät erreicht das auf zwei grundsätzlich verschiedene Arten.</p>\n<h3>Steuern: offene Wirkungskette</h3>\n<p>Bei einer <b>Steuerung</b> läuft das Signal nur vorwärts: Eingangsgrößen, Steuergerät, Stellglied, Ergebnis. Ob das Ergebnis stimmt, meldet niemand zurück – die Steuerung „weiß“ es nicht. Sie kennt die gerade wirkenden Störungen meist nicht, deshalb weicht das Ergebnis leicht vom gewünschten Wert ab (TU Braunschweig). Kfz-Beispiel: Die <b>α/n-Lasterfassung</b> berechnet die Luftmenge aus Drosselklappenwinkel α und Drehzahl n. Das ist nur eine theoretisch angesaugte Luftmenge; Undichtigkeiten im Ansaugsystem oder Kompressionsverluste erfasst sie nicht (Krafthand).</p>\n<h3>Regeln: geschlossener Regelkreis</h3>\n<p>Bei einer <b>Regelung</b> wird die zu beeinflussende Größe gemessen, zurückgeführt und mit dem Sollwert verglichen; aus dem Unterschied bildet der Regler die Stellgröße. So entsteht ein Kreis. Vorteil: Störungen werden viel besser ausgeglichen, weil die tatsächliche Größe gemessen wird. Nachteil: Ein falsch ausgelegter Regler kann ein an sich stabiles System instabil machen (TU Braunschweig).</p>\n<h3>Genormte Begriffe</h3>\n<p>Die Begriffe stammen aus DIN 19226, die seit Juni 2009 durch DIN IEC 60050-351 ersetzt ist (IHK). Beispiel Generator: Der Spannungsregler regelt den Strom durch die Erregerwicklung so, dass die Ausgangsspannung konstant bleibt (Bosch-Patentschrift; Generator siehe Thema „Ladesystem“).</p>\n<table class='tab'><thead><tr><th>Begriff</th><th>Bedeutung</th><th>am Generator</th></tr></thead><tbody>\n<tr><td>Führungsgröße w</td><td>von außen vorgegebener Wert, dem die Regelgröße folgen soll (Sollwert)</td><td>Sollspannung</td></tr>\n<tr><td>Regelgröße x</td><td>Größe der Strecke, die erfasst und geregelt wird (Istwert)</td><td>Ausgangsspannung</td></tr>\n<tr><td>Regelabweichung e</td><td>e = w − x; in der Norm „Regeldifferenz“ aus Führungs- und Rückführgröße</td><td>Soll minus Ist</td></tr>\n<tr><td>Stellgröße y</td><td>Ausgang der Regeleinrichtung, Eingang der Strecke</td><td>Erregerstrom</td></tr>\n<tr><td>Stellglied</td><td>greift am Eingang der Strecke in Massen- oder Energiefluss ein</td><td>Regeltransistor</td></tr>\n<tr><td>Störgröße z</td><td>wirkt von außen auf die Regelgröße</td><td>Großverbraucher, kleine Drehzahl</td></tr>\n<tr><td>Regelstrecke</td><td>der Teil der Anlage, der beeinflusst werden soll</td><td>Generator mit Bordnetz</td></tr>\n</tbody></table>\n<h3>Totzeit</h3>\n<p>Manche Strecken antworten erst nach einer Laufzeit: Das Signal kommt unverändert, aber später an, wie in einer Rohrleitung (<b>Totzeit</b>, TU Braunschweig). Bei der Lambdaregelung ist das die Zeit, bis der Kraftstoff verbrannt ist und das Abgas den Sauerstofffühler erreicht; sie hängt von Luftdurchsatz und Drehzahl ab – in einem Beispiel aus einer Hitachi-Patentschrift ca. 0,8 s bei 800 1/min und ca. 0,5 s bei 3000 1/min. Die Verstärkung des Reglers muss deshalb unter der Grenze bleiben, an der der Kreis zu schwanken beginnt. Lambdaregelung im Detail: siehe Thema „Abgasnachbehandlung und Abgasuntersuchung“.</p>\n<h3>Kurz gemerkt</h3><ul><li>Steuern: offene Kette ohne Rückmeldung, Störungen bleiben unerkannt.</li><li>Regeln: Istwert messen, mit dem Sollwert vergleichen, Stellgröße nachführen.</li><li>Regelabweichung e = Führungsgröße w minus Regelgröße x.</li><li>Totzeit verzögert jede Korrektur; zu hohe Verstärkung lässt den Kreis schwingen.</li></ul>",
+   "aufbau": "<h3>Messkette: vom Sensor zum Rechenwert</h3>\n<p>Sensoren sind die Schnittstelle zwischen Fahrzeug und dem meist digitalen Steuergerät. Eine <b>Anpassschaltung</b> (Signalaufbereitung) bringt das Signal in die Form, die das Steuergerät braucht (Bosch: Messkette). Dann wandelt ein <b>A/D-Wandler</b> (Analog-Digital-Wandler) die Spannung in eine Zahl. Ein Wandler mit n Bit teilt seinen Eingangsbereich U_FS in 2^n Stufen; eine Stufe U_LSB ist der kleinste Unterschied, den er erkennt: U_LSB = U_FS / 2^n (Rost/Wefel). Rechenbeispiel: 10 Bit bei 5,0 V ergeben 1024 Stufen zu je etwa 4,9 mV. Auch Wandler haben Offset- und Verstärkungsfehler; bei sicherheitsrelevanten Analogsignalen testet das Motorsteuergerät seinen Wandler (EGAS).</p>\n<p>Über die <b>Kennlinie</b> wird aus der Zahl die physikalische Größe. Kennlinien können als grobmaschige Tabelle gespeichert werden; zwischen den Stützstellen wird linear interpoliert (Bosch). Beim NTC-Temperaturfühler gilt: kalt hohe, warm niedrige Spannung (Hella). Zum Schluss prüft das Steuergerät, ob der Wert plausibel ist (siehe Fehlerbilder). Sensoren selbst: Thema „Sensoren: NTC, Hall, induktiv, Lambdasonde“ und Thema „Luftmassenmesser, Saugrohrdruck- und Klopfsensor“.</p>\n<table class='tab'><thead><tr><th>Kennlinie</th><th>Einsatz (Bosch)</th></tr></thead><tbody>\n<tr><td>stetig linear</td><td>Steuerungsaufgaben über weiten Messbereich</td></tr>\n<tr><td>stetig nichtlinear</td><td>Regelung in sehr engem Bereich, z. B. Abgas auf λ = 1</td></tr>\n<tr><td>zweistufig, evtl. mit Hysterese</td><td>Überwachung von Grenzwerten</td></tr>\n</tbody></table>\n<h3>Reglerarten</h3>\n<table class='tab'><thead><tr><th>Regler</th><th>Verhalten</th><th>Folge</th></tr></thead><tbody>\n<tr><td>P</td><td>verstärkt die Regelabweichung: y = K_P · e</td><td>an einer P-Strecke bleibt eine Restabweichung</td></tr>\n<tr><td>I</td><td>summiert (integriert) die Regelabweichung über die Zeit</td><td>beseitigt die bleibende Abweichung</td></tr>\n<tr><td>PI</td><td>P- und I-Anteil</td><td>stationär genau, „Universalregler“</td></tr>\n<tr><td>PD, PID</td><td>D-Anteil wirkt auf die Änderung der Regelabweichung</td><td>greift vorausschauend stärker ein</td></tr>\n<tr><td>Zweipunkt</td><td>nur Ein oder Aus</td><td>Regelgröße pendelt dauernd</td></tr>\n</tbody></table>\n<p>Warum bleibt beim P-Regler ein Rest? Er erzeugt nur dann eine Stellgröße, wenn eine Regelabweichung da ist (TU Braunschweig). Beim <b>Zweipunktregler</b> hängt die Schwankung von der <b>Hysterese</b> (Abstand zwischen Ein- und Ausschaltpunkt) und von der Verzögerung der Strecke ab; kleine Hysterese heißt häufiges Schalten und hohe Belastung des Stellglieds (Ruhr-Universität Bochum).</p>\n<h3>Stellglied mit PWM</h3>\n<p>Viele Stellglieder werden pulsweitenmoduliert angesteuert. Der <b>Tastgrad</b> ist der eingeschaltete Zeitanteil, der Mittelwert der Spannung ist Tastgrad mal Versorgungsspannung (Fluke, Uni Paderborn; Thema „Aktoren mit PWM-Ansteuerung“). Für die Heizleistung zählt dagegen der Effektivwert (Thema „E-Gas und Glühanlage“).</p>\n<h3>Kurz gemerkt</h3><ul><li>Messkette: Sensor, Signalaufbereitung, A/D-Wandler, Kennlinie, Plausibilisierung.</li><li>U_LSB = U_FS / 2^n: mehr Bit, feinere Auflösung.</li><li>P-Regler lassen einen Rest, ein I-Anteil beseitigt ihn.</li><li>Zweipunktregler pendeln immer; die Hysterese bestimmt Schwankung und Schalthäufigkeit.</li></ul>",
+   "fehler": "<p>Ein Regelkreis gleicht Fehler aus, solange sein Stellbereich reicht. Darum merkt der Kunde vieles spät, und darum ist die <b>Stellgröße</b> (oder ein Korrektur- bzw. Adaptionswert) im Messwertblock ein wertvoller Befund. Steht sie dauerhaft am Anschlag, liegt eine Übersteuerung vor: Eine Führungs- oder Störgröße kann nicht mehr ausgeregelt werden, der Regler gibt die volle Stellgröße aus (TU Braunschweig). Der Regler arbeitet dann – die Ursache liegt woanders.</p>\n<h3>Warum der Fehler oft vor dem Regler liegt</h3>\n<p>Der Regler kennt die Wirklichkeit nur über den Sensor. Meldet dieser einen falschen Istwert, regelt er korrekt auf einen falschen Zustand. Umgekehrt sieht ein Fehler in der Strecke oft wie ein Sensorfehler aus: Den Eintrag „Motor erreicht die Mindestkühlmitteltemperatur nicht“ kann laut Hella auch ein defektes Thermostat auslösen.</p>\n<h3>Plausibilisierung, Ersatzwert, Notlauf</h3>\n<p>Das Steuergerät erkennt Sensorfehler durch <b>Plausibilisierung</b> (EGAS): Bereichsprüfung (Signal Range Check), Vergleich zweier Sensoren, unplausible Signalsprünge (Hella). Eingänge werden so ausgelegt, dass eine Leitungsunterbrechung einen definierten Pegel ergibt. Bei erkanntem Fehler rechnet es mit einem <b>Ersatzwert</b>, etwa mit dem Raildruck-Sollwert statt dem Messwert (EGAS) oder mit der α/n-Rechnung statt des Luftmengenmessers (Krafthand). Der Kreis ist dann offen: Das Auto fährt, aber ungenau. Ein defekter Kühlmitteltemperaturfühler kann über das Notlaufprogramm erhöhte Leerlaufdrehzahl, Mehrverbrauch, erhöhte CO-Werte und ein Aussetzen der Lambdaregelung bewirken (Hella).</p>\n<dl>\n<dt>Leerlauf zu hoch, oder Motor stirbt beim Zuschalten eines Verbrauchers ab</dt><dd>Das Stellglied liefert nicht nach, z. B. verharzter oder festsitzender Leerlaufsteller (Hella). Versorgung, Spule und Mechanik prüfen, Sollwerte nach Herstellervorgabe; E-Gas: siehe Thema „E-Gas und Glühanlage“.</dd>\n<dt>Soll und Ist am Stellglied laufen auseinander</dt><dd>Lagereglerfehler, z. B. mechanisch klemmende Drosselklappe; die Klappe wird stromlos geschaltet (EGAS).</dd>\n<dt>Drehzahl sackt beim Einschalten großer Verbraucher kurz ab</dt><dd>Zwei Regelkreise wirken aufeinander: Der Spannungsregler erhöht den Erregerstrom, das bremsende Moment des Generators steigt, bei kleiner Drehzahl kann die Drehzahl einbrechen (Bosch).</dd>\n<dt>Gemischkorrektur oder Adaptionswert am Anschlag</dt><dd>Ursache in der Strecke suchen, z. B. Falschluft (Themen „Luftmassenmesser, Saugrohrdruck- und Klopfsensor“ und „Gemischbildung und Kraftstoffsysteme“). Nach der Reparatur Adaptionswerte nach Herstellervorgabe anpassen.</dd>\n</dl>\n<p><b>Strategie:</b> Fehlerspeicher lesen, im Messwertblock Soll, Ist und Stellgröße gemeinsam beurteilen, den Istwert plausibilisieren, Stellglied und Strecke prüfen, das Steuergerät zuletzt (Thema „Steuergeräte: Versorgung, Pinbelegung, Codierung und Programmierung“).</p>\n<h3>Kurz gemerkt</h3><ul><li>Stellgröße am Anschlag heißt: Störung größer als Stellbereich, nicht „Regler kaputt“.</li><li>Falscher Istwert ergibt eine korrekt geregelte falsche Größe.</li><li>Ersatzwert bedeutet offener Kreis: Das Fahrzeug fährt, aber ungenau.</li><li>Nach der Reparatur Adaptionswerte nach Herstellervorgabe anpassen und unter gleichen Bedingungen kontrollieren.</li></ul>",
+   "faelle": [
+    {
+     "id": "ek-msr-1",
+     "titel": "Merkmal eines Regelkreises",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling soll bei mehreren Fahrzeugfunktionen entscheiden, ob es sich um eine Steuerung oder eine Regelung handelt. Welches Merkmal ist dafür entscheidend?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die geregelte Größe wird gemessen und mit dem Sollwert verglichen"
+      },
+      {
+       "id": "b",
+       "text": "Ein elektronisches Steuergerät berechnet die Ansteuerung des Stellglieds",
+       "warum": "Auch eine Steuerung kann von einem Steuergerät ausgeführt werden; entscheidend ist die Rückführung."
+      },
+      {
+       "id": "c",
+       "text": "Das Steuergerät liest dafür mindestens einen Sensor ein",
+       "warum": "Auch eine Steuerung nutzt Sensoren als Eingang, etwa die α/n-Lasterfassung; gemessen wird dort aber nicht das Ergebnis."
+      },
+      {
+       "id": "d",
+       "text": "Das Stellglied wird pulsweitenmoduliert statt dauernd angesteuert",
+       "warum": "PWM ist nur eine Art, die Stellgröße auszugeben; sie kommt bei Steuerungen und Regelungen vor."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Skript der TU Braunschweig entsteht eine Regelung, wenn die Ausgangsgrößen gemessen, zurückgeführt und mit den Sollwerten verglichen werden; es entsteht ein Kreis. Eine Steuerung hat nur einen vorwärts gerichteten Signalfluss und weiß nicht, ob die Regelgröße den gewünschten Wert hat. Sensoren am Eingang, ein Steuergerät oder PWM sagen darüber nichts aus."
+    },
+    {
+     "id": "ek-msr-2",
+     "titel": "Begriffe am Generator",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Der Spannungsregler eines Drehstromgenerators regelt den Strom durch die Erregerwicklung so, dass die Ausgangsspannung konstant bleibt. Welche Größe ist in diesem Regelkreis die Stellgröße?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Ausgangsspannung des Generators an B+",
+       "warum": "Sie ist die Regelgröße, also der gemessene Istwert, den der Regler konstant halten soll."
+      },
+      {
+       "id": "b",
+       "text": "Der Strom durch die Erregerwicklung"
+      },
+      {
+       "id": "c",
+       "text": "Der Strom eines zugeschalteten Großverbrauchers",
+       "warum": "Ein zugeschalteter Verbraucher wirkt von außen auf die Spannung und ist eine Störgröße."
+      },
+      {
+       "id": "d",
+       "text": "Die im Regler vorgegebene Sollspannung",
+       "warum": "Der Sollwert ist die Führungsgröße; ihr soll die Regelgröße folgen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Stellgröße ist die Ausgangsgröße der Regeleinrichtung und zugleich Eingangsgröße der Strecke (Begriffe nach DIN 19226, Skript TU Braunschweig). Laut Bosch-Patentschrift regelt der Spannungsregler den Erregerstrom zur Konstanthaltung der Ausgangsspannung. Die Ausgangsspannung ist die Regelgröße, die Sollspannung die Führungsgröße, das Zuschalten starker Verbraucher eine Störgröße."
+    },
+    {
+     "id": "ek-msr-3",
+     "titel": "Temperatur pendelt um den Sollwert",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein einfacher Temperaturregler schaltet eine Heizung nur ein oder aus (Zweipunktregler). Die Temperatur schwankt dauernd ein wenig über und unter den eingestellten Wert. Wie ist das zu beurteilen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Normal beim Zweipunktregler: Die Regelgröße pendelt um den Sollwert"
+      },
+      {
+       "id": "b",
+       "text": "Der Temperaturfühler ist ungenau und muss getauscht werden",
+       "warum": "Das Pendeln entsteht durch die zwei Schaltzustände, nicht durch einen ungenauen Fühler."
+      },
+      {
+       "id": "c",
+       "text": "Der Regler ist defekt, denn ein intakter Regler hält den Wert immer ganz exakt",
+       "warum": "Ein Zweipunktregler kann nur Ein oder Aus; anhaltende Schwankung ist sein normales Verhalten."
+      },
+      {
+       "id": "d",
+       "text": "Die Heizung ist zu schwach und kommt nie auf Temperatur",
+       "warum": "Die Temperatur erreicht den Sollwert und geht sogar darüber; eine zu schwache Heizung bliebe darunter."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Lehrstuhl für Regelungstechnik der Ruhr-Universität Bochum führt die Beschränkung auf die zwei Schaltzustände „An“ und „Aus“ zu anhaltenden Oszillationen der Regelgröße um die Führungsgröße. Die Amplitude hängt von der Hysterese des Schalters und der Streckenverzögerung ab. Eine sehr kleine Hysterese verringert die Schwankung, lässt das Stellglied aber häufiger schalten und belastet es stärker."
+    },
+    {
+     "id": "ek-msr-4",
+     "titel": "Kleinste Spannungsstufe",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Ein Steuergerät wandelt Sensorspannungen mit einem 10-Bit-A/D-Wandler um. Der Eingangsbereich (Endwert U_FS) beträgt 5,0 V. Wie groß ist die kleinste Spannungsstufe U_LSB in Millivolt? Auf zwei Nachkommastellen runden.",
+     "einheit": "mV",
+     "wert": 4.88,
+     "fehlbilder": [
+      {
+       "wert": 500,
+       "warum": "5,0 V durch 10 geteilt. Die Bitzahl ist der Exponent: Der Bereich wird in 2 hoch 10 = 1024 Stufen geteilt."
+      },
+      {
+       "wert": 19.53,
+       "warum": "Das wäre ein 8-Bit-Wandler mit 256 Stufen."
+      },
+      {
+       "wert": 9.77,
+       "warum": "Mit 2 hoch 9 = 512 Stufen gerechnet; 10 Bit ergeben 1024 Stufen."
+      }
+     ],
+     "erklaerung": "Für einen A/D-Wandler mit n Bit gilt U_FS = 2^n · U_LSB (Rost/Wefel). 2^10 = 1024 Stufen. U_LSB = 5,0 V / 1024 = 0,004883 V ≈ 4,88 mV. Spannungsänderungen, die kleiner als eine Stufe sind, kann der Wandler nicht unterscheiden."
+    },
+    {
+     "id": "ek-msr-5",
+     "titel": "Stellgröße eines P-Reglers",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit vereinfachten Beispielwerten (echte Regler und Werte sind herstellerabhängig): Eine Leerlaufdrehzahlregelung arbeitet mit einem reinen P-Regler. Führungsgröße 800 1/min, gemessene Drehzahl 740 1/min, Proportionalbeiwert K_P = 0,25 % Tastgrad je 1/min. Welchen zusätzlichen Tastgrad (Stellgröße) gibt der Regler aus? Auf ganze Prozent runden.",
+     "einheit": "%",
+     "wert": 15,
+     "fehlbilder": [
+      {
+       "wert": -15,
+       "warum": "Vorzeichen vertauscht: e = w − x = 800 − 740 = +60 1/min; die Drehzahl ist zu niedrig, also muss der Regler mehr öffnen."
+      },
+      {
+       "wert": 185,
+       "warum": "Der Istwert wurde mit K_P multipliziert; der P-Regler verstärkt die Regelabweichung, nicht den Istwert."
+      },
+      {
+       "wert": 200,
+       "warum": "Der Sollwert wurde mit K_P multipliziert statt der Regelabweichung."
+      }
+     ],
+     "erklaerung": "Regelabweichung e = w − x = 800 1/min − 740 1/min = 60 1/min. Der P-Regler verstärkt nur die Regelabweichung: y = K_P · e = 0,25 % je 1/min · 60 1/min = 15 %. Weil ein P-Regler nur bei e ungleich null eine Stellgröße erzeugt, bleibt an einer P-Strecke eine Restabweichung bestehen (TU Braunschweig)."
+    },
+    {
+     "id": "ek-msr-6",
+     "titel": "Mittlere Spannung am Stellglied",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Stellglied wird mit 14,0 V Bordnetzspannung pulsweitenmoduliert angesteuert, der Tastgrad beträgt 35 %. Wie groß ist der arithmetische Mittelwert der Spannung an der Last? Auf eine Nachkommastelle runden.",
+     "einheit": "V",
+     "wert": 4.9,
+     "fehlbilder": [
+      {
+       "wert": 9.1,
+       "warum": "Mit dem ausgeschalteten Zeitanteil (65 %) gerechnet; der Tastgrad ist der eingeschaltete Anteil."
+      },
+      {
+       "wert": 8.3,
+       "warum": "Das ist der Effektivwert 14,0 V · Wurzel(0,35); gefragt ist der arithmetische Mittelwert."
+      },
+      {
+       "wert": 40,
+       "warum": "Durch den Tastgrad geteilt statt mit ihm multipliziert."
+      }
+     ],
+     "erklaerung": "Der Tastgrad ist der eingeschaltete Zeitanteil (Fluke). Der Mittelwert der geschalteten Spannung ist Tastgrad mal Versorgungsspannung (Uni Paderborn): U_m = 0,35 · 14,0 V = 4,9 V. Für die Heizleistung einer Last zählt dagegen der Effektivwert, siehe Thema „E-Gas und Glühanlage“."
+    },
+    {
+     "id": "ek-msr-7",
+     "titel": "Zwischen zwei Stützstellen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel mit Beispielwerten (keine echten Sensordaten): Die Kennlinie eines NTC-Temperaturfühlers ist im Steuergerät als Tabelle gespeichert. Stützstellen: 20 °C bei 2,50 V und 40 °C bei 1,50 V. Gemessen werden 1,90 V. Welche Temperatur ergibt die lineare Interpolation zwischen diesen beiden Stützstellen? Auf ganze °C runden.",
+     "einheit": "°C",
+     "wert": 32,
+     "fehlbilder": [
+      {
+       "wert": 28,
+       "warum": "Vom falschen Ende aus gerechnet (40 °C − 12 K). 1,90 V liegt 0,60 V unter 2,50 V, also 60 % des Wegs von 20 °C in Richtung 40 °C."
+      },
+      {
+       "wert": 30,
+       "warum": "Einfach die Mitte der Stützstellen genommen; 1,90 V liegt aber nicht in der Mitte zwischen 2,50 V und 1,50 V."
+      }
+     ],
+     "erklaerung": "Lineare Interpolation: T = T1 + (U − U1) · (T2 − T1) / (U2 − U1) = 20 °C + (1,90 V − 2,50 V) · 20 K / (1,50 V − 2,50 V) = 20 °C + (−0,60 V · 20 K) / (−1,00 V) = 20 °C + 12 K = 32 °C. Bosch beschreibt grobmaschige Kennfelder mit linearer Interpolation zwischen den Stützstellen. Beim NTC gilt: kalt hohe Spannung, warm niedrige Spannung (Hella)."
+    },
+    {
+     "id": "ek-msr-8",
+     "titel": "Was der P-Regler übrig lässt",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel an einem vereinfachten Regelkreis: P-Regler an einer P-Strecke (ohne integrierendes Verhalten), Kreisverstärkung V_R · V_0 = 4. Die Führungsgröße springt um 20 K nach oben. Wie groß ist die bleibende Regelabweichung in K, wenn alles eingeschwungen ist? Für den Sprung gilt e_bleibend = Sprunghöhe / (1 + V_R · V_0). Auf ganze K runden.",
+     "einheit": "K",
+     "wert": 4,
+     "fehlbilder": [
+      {
+       "wert": 0,
+       "warum": "Null erreicht nur ein Kreis mit integrierendem Anteil; der P-Regler braucht eine Regelabweichung, um überhaupt eine Stellgröße zu erzeugen."
+      },
+      {
+       "wert": 5,
+       "warum": "Durch V_R · V_0 statt durch (1 + V_R · V_0) geteilt."
+      },
+      {
+       "wert": 16,
+       "warum": "Das ist die Änderung der Regelgröße (20 K − 4 K), nicht die verbleibende Abweichung."
+      }
+     ],
+     "erklaerung": "e_bleibend = 20 K / (1 + 4) = 4 K. Die Regelgröße steigt also nur um 16 K statt um 20 K. Laut Skript der TU Braunschweig weisen proportional wirkende Regler an proportional wirkenden Strecken stationäre Regelabweichungen auf; der Endwert für einen Einheitssprung ist 1 / (1 + V_R · V_0). Eine höhere Verstärkung verkleinert den Rest, beseitigen kann ihn erst ein I-Anteil."
+    },
+    {
+     "id": "ek-msr-9",
+     "titel": "Kühlmitteltemperatur bleibt zu niedrig",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Motorkontrollleuchte, im Fehlerspeicher: „Motor erreicht Mindestkühlmitteltemperatur nicht“. Bei kaltem Motor zeigt der Messwertblock etwa die Außentemperatur, bei längerer Fahrt steigt der Wert langsam, bleibt aber deutlich unter dem üblichen Betriebswert. Leitungen und Stecker sind in Ordnung. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Den Kühlmitteltemperaturfühler sofort ersetzen, weil er zu wenig misst",
+       "warum": "Der Fühler zeigt kalt plausibel und folgt der Erwärmung; laut Hella kann derselbe Eintrag auch ein defektes Thermostat bedeuten."
+      },
+      {
+       "id": "b",
+       "text": "Das Thermostat, denn der Motor wird vielleicht wirklich nicht warm"
+      },
+      {
+       "id": "c",
+       "text": "Das Motorsteuergerät, weil es den Fühler falsch auswertet",
+       "warum": "Das Steuergerät wird erst verdächtigt, wenn Sensor, Leitungen und Strecke ausgeschlossen sind."
+      },
+      {
+       "id": "d",
+       "text": "Die Lambdasonde, weil die Lambdaregelung den Motor zu mager hält",
+       "warum": "Die Lambdaregelung bestimmt das Gemisch, nicht die Kühlmitteltemperatur."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Hella nennt als möglichen Fehlerspeichereintrag „Engine does not reach the minimum coolant temperature“ und weist darauf hin, dass dieser Code auch bei defektem Thermostat auftreten kann. Ein offen hängendes Thermostat lässt den Motor über den großen Kreislauf auskühlen (siehe Thema „Motorschmierung und Motorkühlung“). Der Fühler misst dann richtig – der Fehler liegt in der Strecke, nicht im Sensor."
+    },
+    {
+     "id": "ek-msr-10",
+     "titel": "Motor geht mit Klimaanlage aus",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Älterer Ottomotor mit Leerlaufsteller (Bypass-Luftventil). Im Leerlauf läuft er knapp, beim Einschalten der Klimaanlage stirbt er ab. Kein Falschluftgeräusch, Fehlerspeicher leer. Der ausgebaute Leerlaufsteller ist stark verharzt. Wie hängt das zusammen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Steller gibt nicht genug Zusatzluft frei, die Regelung kommt an ihre Grenze"
+      },
+      {
+       "id": "b",
+       "text": "Die Klimaanlage verbraucht so viel Strom, dass die Zündung aussetzt",
+       "warum": "Die Klimaanlage erhöht vor allem die Motorlast; laut Hella wird das mit Zusatzluft und längerer Einspritzzeit ausgeglichen."
+      },
+      {
+       "id": "c",
+       "text": "Der verharzte Steller lässt zu viel Luft durch, das Gemisch wird zu mager",
+       "warum": "Zu viel Luft würde die Leerlaufdrehzahl erhöhen; das Absterben unter Zusatzlast zeigt fehlende Luft."
+      },
+      {
+       "id": "d",
+       "text": "Das Steuergerät hat die Leerlaufsolldrehzahl verloren und muss neu codiert werden",
+       "warum": "Ohne Fehlerspeichereintrag und bei sichtbarem Schaden am Steller gibt es keinen Hinweis auf das Steuergerät."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Hella ist der Leerlaufsteller für die Regulierung der Leerlaufdrehzahl zuständig: Steigt die Last (Klimaanlage, Kriechen im 1. Gang, elektrische Verbraucher), öffnet er mehr Bypassluft, zugleich wird die Einspritzzeit verlängert. Als Ausfallursachen nennt Hella starke Verschmutzung bzw. Verharzung und Festsitzen, als Folge u. a. Absterben im Leerlauf beim Zuschalten eines Verbrauchers. Prüfung: Versorgung, Spule, Mechanik, Fehlercode; Sollwerte nach Herstellervorgabe."
+    },
+    {
+     "id": "ek-msr-11",
+     "titel": "Notlauf ohne Luftmengenmesser",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Bei einem älteren Ottomotor mit Stauklappen-Luftmengenmesser ist der Sensor ausgefallen. Der Motor läuft im Notlauf erstaunlich gut. Der Kunde fragt, ob er sich die Reparatur sparen kann. Was erklärst du fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ja, das Ersatzsignal ist gleichwertig, der Sensor dient nur der Diagnose",
+       "warum": "Das Ersatzsignal ist nur eine theoretisch berechnete Luftmenge; der Sensor ist die eigentliche Lasterfassung."
+      },
+      {
+       "id": "b",
+       "text": "Nein: Das Ersatzsignal aus Winkel und Drehzahl erfasst keine Lecks"
+      },
+      {
+       "id": "c",
+       "text": "Nein, weil das Steuergerät im Notlauf gar keinen Kraftstoff einspritzt",
+       "warum": "Der Motor läuft ja; im Notlauf rechnet das Steuergerät mit einem Ersatzsignal weiter."
+      },
+      {
+       "id": "d",
+       "text": "Ja, nach Löschen des Fehlerspeichers lernt das Steuergerät den Sensor neu",
+       "warum": "Löschen behebt den Ausfall nicht; ohne Messsignal bleibt nur der Ersatzwert."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Krafthand kann das Motorsteuergerät bei Ausfall des Luftmengenmessers die α/n-Steuerung als Ersatzsignal nutzen. Diese liefert aber nur eine theoretisch angesaugte Luftmenge, weil Störeinflüsse wie Undichtigkeiten im Ansaugsystem oder Kompressionsverluste nicht berücksichtigt werden können. Aus der Messung wird eine Steuerung: Das Fahrzeug fährt, aber die Kraftstoffmenge passt nicht mehr sicher zur tatsächlichen Luftmenge."
+    },
+    {
+     "id": "ek-msr-12",
+     "titel": "Steuergerät tauschen?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Messwertblock im warmen Leerlauf (Beispielwerte): Solldrehzahl 800 1/min, Istdrehzahl 650 1/min, Ansteuerung des Leerlauf-Stellglieds dauerhaft 100 %. Ein Kollege meint: „Die Regelung regelt nicht, das Steuergerät ist kaputt.“ Wie beurteilst du das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Richtig, denn bei intaktem Regler müsste die Istdrehzahl den Sollwert erreichen",
+       "warum": "Ein Regler kann nur innerhalb seines Stellbereichs ausgleichen; mehr als 100 % Ansteuerung gibt es nicht."
+      },
+      {
+       "id": "b",
+       "text": "Falsch: Der Regler steht am Anschlag; Istwert, Stellglied und Strecke prüfen"
+      },
+      {
+       "id": "c",
+       "text": "Falsch: Der Drehzahlgeber zeigt sicher zu wenig an und muss getauscht werden",
+       "warum": "Das ist eine unbewiesene Vermutung; zuerst wird der Istwert plausibilisiert, ein Tausch auf Verdacht ist keine Diagnose."
+      },
+      {
+       "id": "d",
+       "text": "Richtig, aber vorher Fehlerspeicher löschen und Adaption zurücksetzen",
+       "warum": "Löschen und Zurücksetzen beseitigen keine Ursache; der Messwertblock zeigt schon, dass der Regler am Anschlag steht."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Stellgröße steht am Anschlag. Laut Skript der TU Braunschweig liegt dann eine Übersteuerung vor: Führungs- oder Störgrößen können nicht ausgeregelt werden, der Regler gibt die volle Stellgröße aus. Er arbeitet also. Ursachen sind ein Stellglied, das nicht nachliefert (z. B. verharzter Leerlaufsteller laut Hella), eine Strecke mit zu großer Störung oder ein falscher Istwert. Das Steuergerät wird zuletzt verdächtigt."
+    },
+    {
+     "id": "ek-msr-13",
+     "titel": "Drehzahl sackt beim Einschalten ab",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Eine Kundin beanstandet: Wenn sie im Leerlauf Heckscheibenheizung, Gebläse auf höchster Stufe und Licht gleichzeitig einschaltet, sinkt die Drehzahl kurz ab und fängt sich dann wieder. Der Motor geht nie aus, kein Fehlerspeichereintrag. Wie erklärst du ihr das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Generatorregler erhöht den Erregerstrom, der Generator bremst stärker"
+      },
+      {
+       "id": "b",
+       "text": "Die Batterie ist defekt und entzieht dem Motor beim Einschalten Leistung",
+       "warum": "Die Batterie bremst den Motor nicht; das zusätzliche Moment kommt vom stärker erregten Generator."
+      },
+      {
+       "id": "c",
+       "text": "Der Leerlaufregler ist defekt, ein intakter Regler hält die Drehzahl immer exakt",
+       "warum": "Auch ein intakter Regler braucht eine Abweichung, um zu reagieren; kurzes Absacken mit Erholung ist kein Defekt."
+      },
+      {
+       "id": "d",
+       "text": "Durch die Verbraucher sinkt die Bordspannung und die Einspritzventile öffnen nicht",
+       "warum": "Dann würde der Motor ausgehen oder stark aussetzen; hier sinkt die Drehzahl nur kurz und erholt sich."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Bosch-Patentschrift führt das Zuschalten starker Verbraucher zu einem Spannungseinbruch; der Spannungsregler erhöht den Erregerstrom, dadurch steigt das bremsende Moment des Generators, und bei kleinen Drehzahlen kann ein Drehzahleinbruch auftreten. Die Leerlaufregelung gleicht das danach aus. Ein kurzes Absacken, das sich fängt, ist eine Wechselwirkung zweier Regelkreise; geht der Motor dabei aus, liegt ein Fehler vor, etwa am Stellglied der Leerlaufregelung."
+    },
+    {
+     "id": "ek-msr-14",
+     "titel": "Schneller regeln durch mehr Verstärkung?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kollege meint, man solle bei einer Lambdaregelung einfach die Reglerverstärkung stark erhöhen, „dann regelt sie schneller und genauer“. Was spricht aus Sicht der Regelungstechnik dagegen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts, eine höhere Verstärkung macht jeden Regelkreis schneller und stabiler",
+       "warum": "Eine falsch ausgelegte Rückführung kann ein stabiles System destabilisieren."
+      },
+      {
+       "id": "b",
+       "text": "Wegen der Totzeit bis zur Sonde schwingt der Kreis bei zu hoher Verstärkung"
+      },
+      {
+       "id": "c",
+       "text": "Die Lambdasonde misst bei hoher Reglerverstärkung grundsätzlich falsche Werte",
+       "warum": "Die Sonde misst unabhängig von der Reglereinstellung; das Problem liegt im Zeitverhalten des Kreises."
+      },
+      {
+       "id": "d",
+       "text": "Eine höhere Verstärkung vergrößert die bleibende Regelabweichung des P-Anteils",
+       "warum": "Umgekehrt: Eine höhere Kreisverstärkung verkleinert die bleibende Abweichung; das Risiko ist das Schwingen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Zwischen Einspritzung und Sondensignal liegt eine Totzeit: die Zeit, bis der Kraftstoff verbrannt ist und das Abgas den Fühler erreicht (Hitachi-Patentschrift). Deshalb muss die Rückkopplungsverstärkung unter dem Grenzwert bleiben, an dem die Anlage zu schwanken beginnt. Allgemein kann ein falsch ausgelegter Regler ein stabiles System destabilisieren (TU Braunschweig). Eingriffe in die Motorsoftware berühren zudem emissionsrelevante Funktionen, siehe Thema „Manipulation an emissionsrelevanten Bauteilen: Recht und Folgen“."
+    },
+    {
+     "id": "ek-msr-15",
+     "titel": "Gleich große Abweichung an zwei Punkten",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Du vergleichst einen Temperaturfühler mit einem genauen Referenzthermometer (Beispielwerte): Bei 20 °C zeigt der Messwertblock 25 °C, bei 80 °C zeigt er 85 °C. Welche Fehlerart nach der Einteilung von Bosch liegt vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nullpunktverschiebung (Offset-Fehler)"
+      },
+      {
+       "id": "b",
+       "text": "Steigungsabweichung (Gain-Fehler)",
+       "warum": "Bei einem Steigungsfehler würde die Abweichung mit dem Messwert wachsen oder schrumpfen; hier ist sie an beiden Punkten gleich."
+      },
+      {
+       "id": "c",
+       "text": "Hysterese zwischen Auf- und Abwärtsmessung",
+       "warum": "Hysterese zeigt sich als Unterschied zwischen steigender und fallender Messgröße; hier wurde bei zwei verschiedenen Temperaturen verglichen."
+      },
+      {
+       "id": "d",
+       "text": "Linearitätsabweichung der Kennlinie",
+       "warum": "Eine Linearitätsabweichung ist eine Krümmung der Kennlinie; zwei gleich große Abweichungen zeigen eine parallel verschobene Gerade."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Bosch teilt die Abweichung von der gewünschten linearen Kennlinie in Nullpunktverschiebung (Offset-Fehler), Steigungsabweichung (Gain-Fehler) und Linearitätsabweichung ein. Hier ist die Abweichung an beiden Punkten gleich (+5 K): Die Kennlinie ist parallel verschoben, also ein Offset. Bei einem Steigungsfehler wüchse die Abweichung mit dem Messwert. Als Ursachen nennt Bosch u. a. Fertigungsstreuung und Temperaturgang der Kennlinie."
+    },
+    {
+     "id": "ek-msr-16",
+     "titel": "Systematisch am Regelkreis",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein geregeltes System (z. B. die Leerlaufdrehzahl) zeigt eine Kundenbeanstandung. Bringe die Diagnoseschritte in die fachlich richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Kunden befragen und den Fehler selbst nachvollziehen, z. B. Probefahrt"
+      },
+      {
+       "id": "s2",
+       "text": "Fehlerspeicher lesen"
+      },
+      {
+       "id": "s3",
+       "text": "Im Messwertblock Sollwert, Istwert und Stellgröße gemeinsam beurteilen"
+      },
+      {
+       "id": "s4",
+       "text": "Ursache gezielt bestätigen: Istwert-Sensor, Stellglied und Strecke messen und prüfen"
+      },
+      {
+       "id": "s5",
+       "text": "Bestätigte Ursache beheben, danach Adaptionswerte nach Herstellervorgabe anpassen"
+      },
+      {
+       "id": "s6",
+       "text": "Kontrolle unter den Bedingungen der Beanstandung, Fehlerspeicher erneut lesen"
+      }
+     ],
+     "erklaerung": "Die Reihenfolge folgt der Diagnosestrategie (siehe Thema „Prüfmethoden und Diagnosestrategie“): erst verstehen und den Fehler erleben, dann eingrenzen, die Ursache durch Messung bestätigen, reparieren und kontrollieren. Soll, Ist und Stellgröße zusammen zeigen, ob der Regler am Anschlag steht und wo gesucht werden muss. Adaptionswerte werden erst nach der Reparatur angepasst, weil die alten Lernwerte zum fehlerhaften Zustand gehören (siehe Thema „E-Gas und Glühanlage“)."
+    },
+    {
+     "id": "ek-msr-17",
+     "titel": "Lambdaregelung bleibt offen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ottomotor, nach 20 Minuten Fahrt betriebswarm. Bei der Abgasmessung ist CO erhöht. Im Messwertblock steht die Lambdaregelung auf „offener Regelkreis“, die Kühlmitteltemperatur zeigt dauerhaft −40 °C (Beispielwert), im Fehlerspeicher steht „Kühlmitteltemperaturfühler – Unterbrechung“. Was ist die wahrscheinlichste Erklärung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Lambdasonde ist defekt, deshalb schaltet das Steuergerät die Regelung ab",
+       "warum": "Fehlerspeicher und unplausibler Temperaturwert zeigen auf den Temperaturfühlerkreis, nicht auf die Sonde."
+      },
+      {
+       "id": "b",
+       "text": "Notlauf wegen des falschen Temperatursignals, Lambdaregelung setzt aus"
+      },
+      {
+       "id": "c",
+       "text": "Der Katalysator ist verbraucht, deshalb ist der CO-Wert erhöht",
+       "warum": "Ein verbrauchter Katalysator erklärt weder die offene Regelung noch den Temperaturwert von −40 °C."
+      },
+      {
+       "id": "d",
+       "text": "Bei −40 °C Außentemperatur ist die Lambdaregelung normal abgeschaltet",
+       "warum": "Der Motor ist betriebswarm; −40 °C ist bei einer Unterbrechung ein unplausibler Messwert, keine echte Temperatur."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Hella kann ein defekter Kühlmitteltemperaturfühler über die Fehlererkennung des Steuergeräts und die folgende Notlaufstrategie u. a. erhöhte Leerlaufdrehzahl, höheren Verbrauch, erhöhte CO-Werte und ein Aussetzen der Lambdaregelung verursachen. Eine Unterbrechung im NTC-Kreis wirkt wie ein sehr hoher Widerstand, also wie eine sehr tiefe Temperatur. Prüfen: Leitungen und Stecker, dann den Fühler; Sollwerte nach Herstellervorgabe."
+    }
+   ],
+   "offen": [
+    {
+     "id": "ek-msr-o1",
+     "stufe": 2,
+     "frage": "Erkläre einem Kunden ohne Technikkenntnisse den Unterschied zwischen Steuern und Regeln. Verwende ein Beispiel aus dem Fahrzeug und nenne die wichtigsten Fachbegriffe des Regelkreises.",
+     "erwartung": [
+      "Bei einer Steuerung läuft das Signal nur vorwärts; das Ergebnis wird nicht gemessen und nicht zurückgemeldet.",
+      "Eine Steuerung kennt die gerade wirkenden Störungen meist nicht, deshalb kann das Ergebnis vom gewünschten Wert abweichen.",
+      "Bei einer Regelung wird die Regelgröße gemessen, mit der Führungsgröße verglichen und aus der Regelabweichung die Stellgröße gebildet.",
+      "Ein passendes Kfz-Beispiel ist die Generatorregelung: Regelgröße ist die Generatorspannung, Stellgröße der Erregerstrom, Störgröße ein zugeschalteter Großverbraucher.",
+      "Die α/n-Lasterfassung ist ein Beispiel für eine Steuerung, weil sie Undichtigkeiten im Ansaugsystem nicht erfassen kann."
+     ]
+    },
+    {
+     "id": "ek-msr-o2",
+     "stufe": 3,
+     "frage": "Ein Prüfer fragt: „Warum bleibt beim P-Regler eine Regelabweichung, wie wird man sie los, und wann genügt ein Zweipunktregler?“ Beantworte die Frage begründet.",
+     "erwartung": [
+      "Der P-Regler bildet die Stellgröße proportional zur Regelabweichung (y = K_P · e).",
+      "An einer Strecke ohne integrierendes Verhalten braucht er eine dauernde Regelabweichung, um die nötige Stellgröße zu erzeugen, deshalb bleibt ein Rest.",
+      "Eine höhere Verstärkung verkleinert den Rest, kann den Kreis aber, besonders bei Totzeit, zum Schwingen bringen.",
+      "Ein I-Anteil (PI- oder PID-Regler) beseitigt die bleibende Regelabweichung.",
+      "Ein Zweipunktregler kennt nur Ein und Aus; er ist einfach, erreicht aber keine hohe Regelgüte, weil die Regelgröße dauernd um den Sollwert pendelt.",
+      "Die Schwankungsbreite hängt von Hysterese und Streckenverzögerung ab; eine kleine Hysterese lässt das Stellglied häufig schalten und belastet es."
+     ]
+    },
+    {
+     "id": "ek-msr-o3",
+     "stufe": 2,
+     "frage": "Beschreibe den Weg des Signals vom Kühlmitteltemperaturfühler bis zu dem Wert, mit dem das Motorsteuergerät rechnet. Gehe auch darauf ein, was bei einem fehlerhaften Signal passiert.",
+     "erwartung": [
+      "Der NTC-Fühler ändert seinen Widerstand mit der Temperatur; kalt ergibt eine hohe, warm eine niedrige Spannung am Sensor.",
+      "Eine Anpassschaltung bereitet das Signal auf, ein A/D-Wandler wandelt die Spannung in eine Zahl um.",
+      "Die Auflösung des A/D-Wandlers ist U_LSB = U_FS / 2^n; kleinere Spannungsänderungen kann er nicht unterscheiden.",
+      "Über die gespeicherte Kennlinie, oft mit linearer Interpolation zwischen Stützstellen, wird aus der Zahl eine Temperatur.",
+      "Das Steuergerät plausibilisiert den Wert, z. B. durch Bereichsprüfung bei Kurzschluss oder Unterbrechung und durch Erkennen unplausibler Signalsprünge.",
+      "Bei erkanntem Fehler arbeitet es im Notlauf mit Ersatzwerten; Folgen können erhöhte Leerlaufdrehzahl, Mehrverbrauch oder ein Aussetzen der Lambdaregelung sein."
+     ]
+    },
+    {
+     "id": "ek-msr-o4",
+     "stufe": 3,
+     "frage": "Im Messwertblock steht die Stellgröße eines Regelkreises dauerhaft am Anschlag. Ein Kollege will das Steuergerät tauschen. Begründe dein Vorgehen und erkläre, warum der Fehler oft nicht im Regler liegt.",
+     "erwartung": [
+      "Eine Stellgröße am Anschlag zeigt, dass der Regler arbeitet, aber eine Führungs- oder Störgröße nicht mehr ausregeln kann.",
+      "Der Regler kennt die Wirklichkeit nur über den Sensor; ein falscher Istwert führt zu einer korrekt ausgeführten, aber falschen Regelung.",
+      "Darum werden zuerst der Istwert plausibilisiert und dann Stellglied und Strecke geprüft, etwa auf Klemmen, Verharzung oder Falschluft.",
+      "Ein Fehler in der Strecke kann wie ein Sensorfehler aussehen, z. B. ein defektes Thermostat beim Eintrag „Mindestkühlmitteltemperatur nicht erreicht“.",
+      "Das Steuergerät wird erst verdächtigt, wenn Sensor, Stellglied und Strecke geprüft sind.",
+      "Nach der Reparatur werden Adaptionswerte nach Herstellervorgabe angepasst und das Ergebnis unter den Bedingungen der Beanstandung kontrolliert."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Führungsgröße",
+     "kurz": "Von außen vorgegebener Sollwert, dem die Regelgröße folgen soll."
+    },
+    {
+     "wort": "Regelgröße",
+     "kurz": "Die Größe der Strecke, die gemessen und auf den Sollwert gebracht wird (Istwert)."
+    },
+    {
+     "wort": "Regelabweichung",
+     "kurz": "Unterschied zwischen Führungsgröße und Regelgröße, e = w − x; in der Norm Regeldifferenz genannt."
+    },
+    {
+     "wort": "Stellgröße",
+     "kurz": "Ausgangsgröße des Reglers, mit der er auf die Strecke einwirkt, z. B. der Erregerstrom am Generator."
+    },
+    {
+     "wort": "Störgröße",
+     "kurz": "Eine von außen wirkende Größe, die die Regelgröße verändert, z. B. ein zugeschalteter Großverbraucher."
+    },
+    {
+     "wort": "Regelstrecke",
+     "kurz": "Der Teil der Anlage, der beeinflusst werden soll, z. B. Generator mit Bordnetz."
+    },
+    {
+     "wort": "Stellglied",
+     "kurz": "Bauteil am Eingang der Strecke, das in den Massen- oder Energiefluss eingreift, z. B. Leerlaufsteller oder Regeltransistor."
+    },
+    {
+     "wort": "Totzeit",
+     "kurz": "Zeit, um die eine Wirkung verzögert am Sensor ankommt, z. B. vom Einspritzen bis das Abgas die Lambdasonde erreicht."
+    },
+    {
+     "wort": "Hysterese",
+     "kurz": "Abstand zwischen Ein- und Ausschaltpunkt eines Zweipunktreglers; sie bestimmt Schwankungsbreite und Schalthäufigkeit."
+    },
+    {
+     "wort": "Plausibilisierung",
+     "kurz": "Prüfung durch das Steuergerät, ob ein Messwert möglich ist, z. B. Bereichsprüfung oder Vergleich zweier Sensoren."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Regelabweichung",
+     "formel": "e = w − x",
+     "einheiten": "e, w, x in der Einheit der Regelgröße (z. B. 1/min, V, °C)",
+     "beispiel": "Rechenbeispiel: Solldrehzahl 800 1/min, Istdrehzahl 740 1/min: e = 800 − 740 = 60 1/min."
+    },
+    {
+     "name": "Stellgröße des P-Reglers",
+     "formel": "y = K_P · e",
+     "einheiten": "K_P Proportionalbeiwert in Einheit der Stellgröße je Einheit der Regelabweichung",
+     "beispiel": "Rechenbeispiel: K_P = 0,25 % je 1/min, e = 60 1/min: y = 15 %."
+    },
+    {
+     "name": "Bleibende Regelabweichung (P-Regler an P-Strecke)",
+     "formel": "e_bleibend = Sprunghöhe / (1 + V_R · V_0)",
+     "einheiten": "V_R Reglerverstärkung, V_0 Streckenverstärkung (ohne Einheit); e in der Einheit der Sprunghöhe",
+     "beispiel": "Rechenbeispiel: Sprung 20 K, V_R · V_0 = 4: e_bleibend = 20 K / 5 = 4 K."
+    },
+    {
+     "name": "Auflösung eines A/D-Wandlers",
+     "formel": "U_LSB = U_FS / 2^n",
+     "einheiten": "U_LSB und U_FS in V, n Anzahl der Bit",
+     "beispiel": "Rechenbeispiel: 10 Bit, 5,0 V: U_LSB = 5,0 V / 1024 ≈ 4,88 mV."
+    },
+    {
+     "name": "Mittelwert bei PWM",
+     "formel": "U_m = Tastgrad · U = (t_ein / T) · U",
+     "einheiten": "U_m und U in V, Tastgrad als Dezimalzahl, t_ein und T in s",
+     "beispiel": "Rechenbeispiel: 14,0 V, Tastgrad 0,35: U_m = 4,9 V."
+    },
+    {
+     "name": "Lineare Interpolation einer Kennlinie",
+     "formel": "x = x1 + (U − U1) · (x2 − x1) / (U2 − U1)",
+     "einheiten": "U, U1, U2 in V; x, x1, x2 in der Einheit der Messgröße",
+     "beispiel": "Rechenbeispiel: 20 °C bei 2,50 V, 40 °C bei 1,50 V, gemessen 1,90 V: x = 20 °C + (−0,60 · 20 / −1,00) K = 32 °C."
+    }
+   ]
+  }
+ ]
+}

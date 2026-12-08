@@ -21,6 +21,8 @@ Benötigte Repository-Secrets (*Settings → Secrets and variables → Actions*)
 - `CLOUDFLARE_API_TOKEN`: API-Token mit der Berechtigung *Cloudflare Pages: Edit*
 - `CLOUDFLARE_ACCOUNT_ID`
 
+Fehlt eines der beiden Secrets, läuft der Workflow grün durch und überspringt nur den Deploy-Schritt (Hinweis im Lauf).
+
 Das Pages-Projekt `kfz-elektronik-trainer` einmalig anlegen, entweder im Dashboard oder mit
 `npx wrangler pages project create kfz-elektronik-trainer`.
 

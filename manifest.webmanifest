@@ -1,7 +1,7 @@
 {
   "name": "KFZ-Meister Trainer",
   "short_name": "KFZ-Meister",
-  "description": "Lern-PWA für die Kfz-Meisterprüfung in Österreich: Funktion, Aufbau, Fehler, interaktives Schaltungslabor mit virtuellem Multimeter, Trainingsfälle, Lernkartei und Notenrechner.",
+  "description": "Lern-PWA für die Kfz-Meisterprüfung in Österreich: Prüfungsfälle mit Quellen, Fachgespräch- und Meisterarbeit-Trainer, Probeprüfungen, Schaltungslabor, Lernkartei, Lernplan und Notenrechner. Funktioniert offline.",
   "lang": "de",
   "dir": "ltr",
   "id": "./",

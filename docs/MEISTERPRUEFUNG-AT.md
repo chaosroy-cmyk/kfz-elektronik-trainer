@@ -92,20 +92,20 @@ Themen zugeordnet (`LE_2A`); „Meine Prüfung“ zeigt dafür die Ampel. Legend
 | Arbeitsvorbereitung, Arbeitsablauf, Qualitätskontrolle; Grundsätze des betrieblichen Qualitätsmanagements | Fahrzeugannahme und Übergabe, Wartung und Inspektion, Meisterarbeit-Trainer (Zeitplan, Arbeitskarte) | 🟡 QM ohne eigenes Thema |
 | Werkstoffe (Metalle, Kunststoffe) und Hilfsstoffe | Werkstoffe im Fahrzeugbau, Korrosion, Fügeverfahren | ✅ |
 | Betriebsstoffe und Hilfsstoffe (Schmieröle, Gefrierschutz, Kältemittel, Bremsflüssigkeit) | Wartung und Inspektion, Motorschmierung und -kühlung, Bremshydraulik, Kältemittel | ✅ |
-| Fachzeichnen (Werkstattzeichnungen, elektrische Schaltskizzen, Entwurfsskizzen) | Schaltplan lesen, Planskizze und Schaltplan, Fertigungstechnik (Gewindeangaben) | 🟡 selbst zeichnen nur mit Selbstkontrolle |
+| Fachzeichnen (Werkstattzeichnungen, elektrische Schaltskizzen, Entwurfsskizzen) | Schaltplan lesen, Planskizze und Schaltplan, Fertigungstechnik (Gewindeangaben), Skizzen (Blockschema) in 13 Themen | 🟡 selbst zeichnen nur mit Selbstkontrolle |
 | Personenkraftwagen, Kraftradarten, Nutzfahrzeugarten und Anhänger mit Aufbau | alle Bereiche; Krafträder; Nutzfahrzeuge und Anhänger | ✅ |
-| Lärmmessungen | – | ⬜ |
+| Lärmmessungen | Lärmmessung am Kraftfahrzeug (Standgeräusch, Messgerät, Beurteilung), Skizze Messablauf | ✅ |
 | angewandte Mathematik; Fachrechnen (Längen, Flächen, Volumen, Winkel, Arbeit, Leistung, Wärme, Kraft, Motorkenngrößen, Elektrik) | Technisches Fachrechnen, Rechentraining Elektrik, Rechenfälle in allen Bereichen, Formelsammlung | ✅ |
 | Motortechnik; Aufbau von Motoren und Einzelbaugruppen (Kolben, Lager, Kurbelwelle, Zylinderkopf, Motorsteuerung, Kraftstoff, Einspritzung, Abgas) | Motormechanik, Motorgrundlagen, Schmierung und Kühlung, Aufladung, Gemischbildung, Abgas, Sensoren, E-Gas | ✅ |
 | Kraftübertragung (Antriebe, Kupplung, Getriebe) | Kupplung, Getriebe, Wellen und Differenzial, Hybrid- und E-Antrieb | ✅ |
 | Fahrwerk und Karosserie (Rahmen, Federung, Radführung, Lenkung, Bremsen, Räder, Bereifung) | Bremsen, Lenkung, Geometrie, Federung, Reifen, Räder, Druckluftbremse, Karosserie | ✅ |
-| Kfz-Elektrik und -Elektronik (Starterbatterie, Generator, Zündung, Leuchtmittel, Diebstahlschutz, Cockpit, Zentralelektrik, Startanlage) | Labore Bordnetz, Generator, Start, Beleuchtung; Zündung; Wegfahrsperre und DWA | 🟡 Cockpit und Zentralelektrik ohne eigenes Thema |
+| Kfz-Elektrik und -Elektronik (Starterbatterie, Generator, Zündung, Leuchtmittel, Diebstahlschutz, Cockpit, Zentralelektrik, Startanlage) | Labore Bordnetz, Generator, Start, Beleuchtung; Zündung; Wegfahrsperre und DWA; Cockpit und Zentralelektrik | ✅ |
 | Sicherheits-, Komfort- und Kommunikationselektronik; aktive und passive Sicherheit | ABS/ESP, Airbag und ADAS, Komfort, Infotainment, Bussysteme | ✅ |
 | Diagnose | Prüfmethoden und Diagnosestrategie, OBD, Messfälle in allen Themen, „Wo misst du als Nächstes?“ | ✅ |
 | Grundlagen der Mechanik (Statik, Dynamik, Festigkeitslehre, Hydraulik, Wärmelehre) | Fachrechnen (Kraft, Moment, Druck, Wärme), Werkstoffe (Festigkeit), Bremshydraulik | 🟡 Statik und Dynamik nur als Rechenfälle |
 | Werkzeuge, Maschinen, Vorrichtungen; Fertigungstechnik | Fertigungstechnik und Schraubverbindungen, mechanisches Messen, Arbeitsmittel sicher einsetzen | ✅ |
 | Hydraulik und Pneumatik | Bremshydraulik, Druckluftbremse | ✅ |
-| berufsspezifische Elektrik und Elektronik; Grundkenntnisse der Mess-, Steuer- und Regeltechnik | Grundlagen-Labore, Regelkreis bei Lambda- und Klimaregelung | 🟡 MSR ohne eigenes Thema |
+| berufsspezifische Elektrik und Elektronik; Grundkenntnisse der Mess-, Steuer- und Regeltechnik | Grundlagen-Labore, Mess-, Steuer- und Regeltechnik (Messkette, Regelkreis, Reglerarten) mit Skizzen | ✅ |
 | betriebliche Risiken; Sicherheits-, Umwelt-, Gesundheits- und Hygienevorschriften | Bereich 8 (fünf Themen), HV-Sicherheit | ✅ |
 | Betriebs- und Hilfsmittel anwenden, warten und pflegen; service- und kundenorientiert arbeiten | Wartung und Inspektion, Fahrzeugannahme, Fachgespräch-Trainer | ✅ |
 
@@ -133,7 +133,8 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 | M10 ✅ | Lange Prüfungsfälle: fünf Kundenaufträge über Annahme, Messung, Diagnose, Kostenvoranschlag und Rechtsfrage | Modul 3 |
 | P13 ✅ | Hochvolt vertiefen: HV-Batterie und BMS, Schütze und Vorladung, E-Maschine und Wechselrichter, DC/DC, Laden AC/DC, Hybridarten; Labore Vorladung und Ladesignal | Bereich 5 |
 | P16–P18 ✅ | Offene Aufgaben mit Selbstbewertung, strenge Probeprüfung, Meine Prüfung, Lernplan, Formelsammlung, Glossar, Suche; Modul 1 A im Trainer; zwölf Themen zum LAP-Stoff (Anlage 2) | Module 1 A, 2 A, 3 |
-| offen ⬜ | Lärmmessung, Mess-, Steuer- und Regeltechnik, Cockpit und Zentralelektrik, Qualitätsmanagement, technisches Zeichnen, Klimatechnik, Karosserie-Instandsetzung und Lack, Mitarbeiterführung | Anlage 1 und 2 |
+| P19 ✅ | Skizzen in 13 Themen; Cockpit und Zentralelektrik, Lärmmessung, Mess-, Steuer- und Regeltechnik | Anlage 2, Module 2 und 3 |
+| offen ⬜ | Qualitätsmanagement, technisches Zeichnen, Klimatechnik, Karosserie-Instandsetzung und Lack, Mitarbeiterführung | Anlage 1 und 2 |
 
 Modul 4 (Ausbilderprüfung) und Modul 5 (Unternehmerprüfung) haben eigene Prüfungsordnungen und sind nicht
 fahrzeugspezifisch. Sie kommen erst nach den fachlichen Modulen in Frage.

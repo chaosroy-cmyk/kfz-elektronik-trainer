@@ -297,8 +297,8 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   BGBl. I Nr. 79/2026, Next Generation eCall nach VO (EU) 2024/1180, Euro 7).
 - **HV-Hinweis:** Wissensthemen, die HV-Systeme behandeln, tragen `"hv": true` und zeigen oben auf Themen- und Fallseite den
   Sicherheitshinweis; ein Test erzwingt das.
-- **Umfang (Stand 07.12.2026):** 62 Themen, 739 Fälle, 1837 Fachwerte mit Quelle, 48 offene Prüfungsaufgaben, 120 Fachbegriffe,
-  74 Formeln; dazu 5 lange Prüfungsfälle mit 29 Schritten (Paket M10).
+- **Umfang (Stand 08.12.2026):** 65 Themen, 791 Fälle, 2031 Fachwerte mit Quelle, 60 offene Prüfungsaufgaben, 149 Fachbegriffe,
+  89 Formeln, 17 Skizzen in 13 Themen; dazu 5 lange Prüfungsfälle mit 29 Schritten (Paket M10).
 
 | Bereich | Thema | Fälle | davon Rechnen | davon Reihenfolge | offene Aufgaben |
 |---|---|---|---|---|---|
@@ -320,6 +320,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 2 Karosserie und Fahrzeugrahmen | Planskizze und Schaltplan für Umbau und Typisierung | 9 | 1 | 1 | 0 |
 | 2 Karosserie und Fahrzeugrahmen | Nutzfahrzeuge und Anhänger: Klassen, Gewichte, Kupplungen, Aufbauten | 18 | 5 | 1 | 4 |
 | 2 Karosserie und Fahrzeugrahmen | Werkstoffe im Fahrzeugbau: Stahl, Aluminium, Guss und Kunststoff | 17 | 4 | 1 | 4 |
+| 3 Motortechnik und Kraftstoffsysteme | Lärmmessung am Kraftfahrzeug: Standgeräusch, Messgerät und Beurteilung | 18 | 4 | 1 | 4 |
 | 3 Motortechnik und Kraftstoffsysteme | Aufladung: Abgasturbolader, Ladedruckregelung und Ladeluftkühlung | 18 | 5 | 1 | 4 |
 | 3 Motortechnik und Kraftstoffsysteme | Motorschmierung und Motorkühlung | 19 | 4 | 2 | 4 |
 | 3 Motortechnik und Kraftstoffsysteme | Motorgrundlagen und mechanische Motordiagnose | 9 | 3 | 2 | 0 |
@@ -338,6 +339,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 4 Antriebsstrang und Kraftübertragung | Krafträder: Kettenantrieb, Speichenräder, Reifen und Bremsen | 19 | 4 | 1 | 4 |
 | 4 Antriebsstrang und Kraftübertragung | Räder in der Werkstatt: Felgen, Montage, Auswuchten, Reparatur | 18 | 3 | 1 | 4 |
 | 5 KFZ-Elektrik | Zündanlage, Zündkerze und Zündoszillogramm | 10 | 3 | 2 | 0 |
+| 5 KFZ-Elektrik | Cockpit und Zentralelektrik: Kombiinstrument, Tacho, Sicherungen und Relais | 17 | 3 | 1 | 4 |
 | 5 KFZ-Elektrik | Hochvolt-Batterie und Batteriemanagement (HV-Hinweis oben) | 11 | 2 | 1 | 0 |
 | 5 KFZ-Elektrik | HV-Schütze, Vorladung und Zwischenkreis (HV-Hinweis oben) | 11 | 3 | 1 | 0 |
 | 5 KFZ-Elektrik | E-Maschine, Wechselrichter und Rekuperation (HV-Hinweis oben) | 11 | 3 | 2 | 0 |
@@ -359,6 +361,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 7 KFZ-Elektronik | Komfortsysteme, Wegfahrsperre und eCall | 11 | 1 | 1 | 0 |
 | 7 KFZ-Elektronik | Elektrische Parkbremse und Sitzheizung | 14 | 2 | 1 | 0 |
 | 7 KFZ-Elektronik | Infotainment, Antennen, Lautsprecher und Innenraumüberwachung | 16 | 3 | 1 | 0 |
+| 7 KFZ-Elektronik | Mess-, Steuer- und Regeltechnik: Messkette, Regelkreis und Reglerarten | 17 | 5 | 1 | 4 |
 | 8 Sicherheit, Gesundheit, Umwelt | Arbeitnehmerschutz im Betrieb: Pflichten, Evaluierung, Unterweisung | 9 | 1 | 1 | 0 |
 | 8 Sicherheit, Gesundheit, Umwelt | Arbeitsmittel und Arbeitsstoffe sicher einsetzen (HV-Hinweis oben) | 9 | 1 | 1 | 0 |
 | 8 Sicherheit, Gesundheit, Umwelt | Kältemittel, Klimaservice und Fahrzeuge mit Gas- oder HV-Antrieb (HV-Hinweis oben) | 9 | 1 | 1 | 0 |
@@ -391,6 +394,27 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   Motorschmierung und -kühlung, Aufladung, Motormechanik, Fertigungstechnik und Schraubverbindungen, Werkstoffe,
   technisches Fachrechnen, Nutzfahrzeuge und Anhänger, Druckluftbremse, Krafträder, Räder in der Werkstatt. Abgleich Punkt
   für Punkt: [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md), Abschnitt Anlage 2.
+
+## Paket P19: Skizzen und drei Themen aus Anlage 2
+
+- **Skizzen** (Blockschema über dem Thementext): 17 Skizzen in 13 Themen, z. B. Kraftkette der Zweikreis-Bremse, Weg der
+  Druckluft, Turbolader, Öl- und Kühlkreislauf, Lambdaregelung mit AGR, SCR, Benzin-Direkteinspritzung, ABS/ESP-Signalweg,
+  Kombiinstrument am Datenbus, Schließerrelais, Diagnosestrategie, Standgeräusch messen, Steuerung und Regelkreis. Die App
+  zeichnet sie selbst als SVG aus Daten im Kern (`SKIZZEN`, `skizzeLayout`). Regel: Jede Kastenbeschriftung trägt ein
+  Prüfwort, das wörtlich im belegten Thementext steht; eine Skizze bringt also keine neue Fachaussage. Jede Skizze trägt den
+  Hinweis „vereinfacht“ oder „Reihenfolge wie im Text“. Tests prüfen Prüfwörter, Verbindungen, Kastenränder, Zeilenlängen
+  und Beschriftungen; der Rauchtest zeichnet jede Skizze im Browser.
+- **Cockpit und Zentralelektrik** (17 Fälle): Tachometer nach UN-R 39 (0 ≤ V1 − V2 ≤ 0,1 · V2 + 4 km/h), Kontrollleuchten
+  nach UN-R 121, PBStV-Mängel, Relais und Klemmen, Bordnetzsteuergerät und Lastabwurf, Sicherungen und Spannungsfall an
+  der Sicherung.
+- **Lärmmessung** (18 Fälle): Pegel und Pegeladdition, Schallpegelmesser und Kalibrator, Standgeräusch nach UN-R 51
+  (Mikrofon 0,5 m und 45°, Solldrehzahl, Hintergrundkorrektur, drei gültige Werte), Felder U.1 bis U.3, Beurteilung nach
+  KDV § 8 und PBStV Anlage 6 (mehr als 3 dB(A) über dem zulässigen Wert SM, mehr als 12 dB(A) über dem genehmigten Wert GV).
+- **Mess-, Steuer- und Regeltechnik** (17 Fälle): Steuern und Regeln, Begriffe nach DIN 19226 am Generator, Totzeit,
+  Messkette mit A/D-Wandler und Kennlinie, P-, I-, PI- und Zweipunktregler, Stellgröße am Anschlag, Plausibilisierung,
+  Ersatzwert und Notlauf.
+- Alle drei Themen sind den Lernergebnissen von Modul 2 A (§ 10 Abs. 2 Z 3) und Modul 2 B (§ 11 Abs. 3 Z 12, 23, 24)
+  zugeordnet.
 
 ## Nachbesserung nach dem Rat (Dezember 2026)
 
@@ -437,6 +461,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - [x] **Paket M10** Lange Prüfungsfälle Modul 3: fünf mehrstufige Kundenaufträge mit belegten Fachwerten
 - [x] **Pakete P16–P18** offene Prüfungsaufgaben mit Selbstbewertung, strenge Probeprüfung, Meine Prüfung, Lernplan,
       Formelsammlung, Glossar, Suche, Modul 1 A im Trainer, zwölf Themen zum LAP-Stoff (Anlage 2)
+- [x] **Paket P19** Skizzen in 13 Themen; Themen Cockpit und Zentralelektrik, Lärmmessung, Mess-, Steuer- und Regeltechnik
 - [ ] **Weiterer Ausbau**, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
 
 ## Offene Punkte und Grenzen
@@ -454,8 +479,13 @@ Seit Paket M8 steht in FACTS kein TODO-PRÜFEN mehr (ein Test erzwingt das). Bek
   Kurzbeschreibungen mit Quelle.
 - Anhängersteckdose Pin 12: Belegung in Normausgaben vor 2012 nicht frei zugänglich belegt.
 - Skizzen selbst zeichnen: Die App prüft eine Zeichnung nicht; Zeichenaufgaben haben nur Selbstkontrolle.
-- Noch ohne eigenes Thema (Anlage 2 und Anlage 1): Lärmmessung, Grundlagen der Mess-, Steuer- und Regeltechnik als
-  eigenes Thema, Cockpit und Zentralelektrik, Qualitätsmanagement, technisches Zeichnen (Werkstattzeichnung),
-  Klimatechnik, Karosserie-Instandsetzung und Lack, Mitarbeiterführung.
+- Noch ohne eigenes Thema (Anlage 2 und Anlage 1): Qualitätsmanagement, technisches Zeichnen (Werkstattzeichnung),
+  Klimatechnik, Karosserie-Instandsetzung und Lack, Mitarbeiterführung. Viele Themen haben noch keine Skizze.
+- Cockpit: Die Schrittfolge „Kurzschluss eingrenzen“ ist allgemeine Werkstattpraxis ohne Herstellerquelle; UN-R 121 in der
+  Fassung 2016.
+- Lärmmessung: Die Pflicht, bei der Drehzahl aus U.2 zu messen, ist aus UN-R 51 abgeleitet (Vergleich nur unter derselben
+  Prüfbedingung wie der Bezugswert); eine ausdrückliche Vorschrift dazu für die Werkstatt ist nicht zitiert.
+- Mess-, Steuer- und Regeltechnik: Den Wortlaut von DIN IEC 60050-351 konnte die App nicht einsehen; die Begriffe stammen aus
+  DIN 19226 (Hochschulskript). Die Totzeit der Lambdaregelung ist ein Beispiel aus einer Patentschrift.
 
 Deploy: siehe [DEPLOY.md](DEPLOY.md).

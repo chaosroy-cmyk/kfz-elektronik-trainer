@@ -1,0 +1,1121 @@
+{
+  "bereich": "service",
+  "quellen": {
+    "sv-qm-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, § 10 Abs. 2 Z 4, § 11, Anlage 1 (Dokumentation und Übergabe) und Anlage 2 (Arbeitsvorbereitung, Arbeitsablauf, Qualitätskontrolle; Grundsätze des betrieblichen Qualitätsmanagements), Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+    "sv-qm-pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV), § 4 Abs. 2, §§ 14 und 15, Anlage 2a (Einrichtungen, Kalibrierfristen, Betriebsbuch), RIS, Fassung vom 08.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794",
+    "sv-qm-din9000": "DIN, Inhaltsverzeichnis des Norm-Entwurfs E DIN EN ISO 9000:2025-05 „Qualitätsmanagement – Grundlagen und Begriffe“ (ISO/DIS 9000:2025), Abschnitt 2.2 Grundsätze des Qualitätsmanagements, 2.3.8 Risikobasiertes Denken: https://www.din.de/de/mitwirken/normenausschuesse/nqsz/entwuerfe/wdc-beuth:din21:391048114/toc-3614128/download",
+    "sv-qm-din9001": "DIN, Inhaltsverzeichnis des Norm-Entwurfs E DIN EN ISO 9001:2025-09 „Qualitätsmanagementsysteme – Anforderungen“ (ISO/DIS 9001:2025): https://www.din.de/de/mitwirken/normenausschuesse/nqsz/entwuerfe/wdc-beuth:din21:394334529/toc-3638488/download",
+    "sv-qm-dnv": "DNV, „The new edition of the quality management system standard ISO 9001 is released“, 21.09.2026: https://www.dnv.com/ca/news/2026/ba_new-edition-of-the-quality-management-system-standard-iso-9001-released/",
+    "sv-qm-tuv": "TÜV AUSTRIA, Informationsblatt „ISO 9001:2015 – Die richtige Antwort auf organisatorische Herausforderungen“, 10/2018: https://www.tuv.at/wp-content/uploads/2021/08/ISO-9001.pdf",
+    "sv-qm-qa": "Quality Austria, Produktblatt „ISO 9001 Qualitätsmanagement“: https://www.qualityaustria.com/wp-content/uploads/flyer-iso-9001-de.pdf",
+    "sv-qm-qazert": "Quality Austria, Zertifikat ISO 9001:2015 Registriernummer Q-00193/11 (Beispiel eines Zertifikats, veröffentlicht vom zertifizierten Unternehmen): https://assets.new.siemens.com/siemens/assets/api/uuid:9ddf105d-fe30-4812-b214-aec6049bb1e0/quality-management-iso9001-spdl-wien-de.pdf",
+    "sv-qm-kmu": "Schweizerische Eidgenossenschaft, KMU-Portal des SECO, „Qualitätsmanagementsysteme (QMS) nach ISO 9001“: https://www.kmu.admin.ch/de/qualitaetsmanagementsysteme-qms-nach-iso-9001",
+    "sv-qm-bmwet": "Bundesministerium für Wirtschaft, Energie und Tourismus (BMWET), „Messwesen/Metrologie“ (Rückführbarkeit, Eichung, Kalibrierung): https://www.bmwet.gv.at/Themen/Technik-und-Vermessung/MesswesenMetrologie.html",
+    "sv-qm-tuevak": "TÜV AUSTRIA Akademie, „Erfolgreich als Qualitätsbeauftragter“, Leseprobe (Kapitel 2, Entwicklung des Qualitätsmanagements), 2022: https://www.tuv-akademie.at/fileadmin/dateien/Fachverlag/Leseproben/TUEV_AUSTRIA_Fachverlag_Qualitaetsbeauftragter_2022_Leseprobe.pdf",
+    "sv-qm-bosch": "Keenfinity (vormals Bosch Building Technologies), Booklet No. 16 „Problem-Solving Approach“ CD-QM-116, Version 1.0, 2025-09 (aus der Bosch-Heftreihe Qualitätsmanagement), insbesondere Abschnitte 2, 4.3, 4.4 und Anhang 1 (8D): https://www.keenfinity-group.com/media/pb/media/support_1/information_for_business_partners/booklet-16-problem-solving.pdf",
+    "sv-qm-bsh": "BSH Hausgeräte (Bosch-Gruppe), „Übersicht 8D Problemlösung für Lieferanten“, V1.1, August 2021 (Quelle: Bosch Booklet 16): https://media3.bsh-group.com/Documents/18280562_%C3%9Cbersicht_Problemloesung_mit_8D_DE.pdf",
+    "sv-qm-iatf": "International Automotive Task Force (IATF), „About IATF 16949:2016“: https://www.iatfglobaloversight.org/iatf-169492016/about/"
+  },
+  "werte": [
+    {
+      "key": "sv-qm-mpo-anl2",
+      "t": "Anlage 2 MPO: Kenntnisse zu Ablauf und Kontrolle",
+      "v": null,
+      "u": null,
+      "text": "Arbeitsvorbereitung, Arbeitsablauf, Qualitätskontrolle",
+      "s": "belegt",
+      "q": "sv-qm-mpo",
+      "zitat": "Arbeitsvorbereitung, Arbeitsablauf, Qualitätskontrolle"
+    },
+    {
+      "key": "sv-qm-mpo-grundsaetze",
+      "t": "Anlage 2 MPO: Grundsätze des QM",
+      "v": null,
+      "u": null,
+      "text": "Kenntnisse über die Anwendung der Grundsätze des betrieblichen Qualitätsmanagements",
+      "s": "belegt",
+      "q": "sv-qm-mpo",
+      "zitat": "die Anwendung der Grundsätze des betrieblichen Qualitätsmanagements"
+    },
+    {
+      "key": "sv-qm-mpo-bewerten",
+      "t": "§ 10 Abs. 2 Z 4 MPO: Arbeit bewerten",
+      "v": null,
+      "u": null,
+      "text": "eigene Arbeit und Routinearbeiten anderer bewerten, Vorschläge und Verbesserungen einbringen",
+      "s": "belegt",
+      "q": "sv-qm-mpo",
+      "zitat": "seine/ihre Arbeit, sowie Routinearbeiten von anderen, zu bewerten und Vorschläge und Verbesserungen einzubringen"
+    },
+    {
+      "key": "sv-qm-mpo-teilb",
+      "t": "§ 11 MPO: Modul 2 Teil B",
+      "v": null,
+      "u": null,
+      "text": "Gegenstand Technik, Management, Qualitätsmanagement und Sicherheitsmanagement",
+      "s": "belegt",
+      "q": "sv-qm-mpo",
+      "zitat": "Das Modul 2 Teil B umfasst den Gegenstand Technik, Management, Qualitätsmanagement"
+    },
+    {
+      "key": "sv-qm-mpo-endabnahme",
+      "t": "Anlage 1 MPO: Dokumentation und Endabnahme",
+      "v": null,
+      "u": null,
+      "text": "Herstellerangaben über geeignete und empfohlene Kontrollmethoden zur Endabnahme; ordnungsgemäße Dokumentation der Einzelleistungen",
+      "s": "belegt",
+      "q": "sv-qm-mpo",
+      "zitat": "Herstellerangaben über geeignete und empfohlene … Kontrollmethoden zur Endabnahme des Kraftfahr … eine ordnungsgemäße Dokumentation über"
+    },
+    {
+      "key": "sv-qm-iso2026",
+      "t": "ISO 9001:2026 veröffentlicht",
+      "v": null,
+      "u": null,
+      "text": "ISO hat ISO 9001:2026 am 16. September 2026 veröffentlicht; erste Überarbeitung seit 2015, vertraute Struktur",
+      "s": "belegt",
+      "q": "sv-qm-dnv",
+      "zitat": "The International Organization for Standardization (ISO) published ISO 9001:2026 on 16 September.",
+      "n": "Struktur laut DNV: „maintaining the familiar structure and core principles“"
+    },
+    {
+      "key": "sv-qm-uebergang",
+      "t": "Übergangsfrist für nach ISO 9001:2015 zertifizierte Organisationen",
+      "v": 3,
+      "u": "Jahre",
+      "text": null,
+      "s": "belegt",
+      "q": "sv-qm-dnv",
+      "zitat": "Organizations certified to ISO 9001:2015 will need to transition to the new version within 3 years"
+    },
+    {
+      "key": "sv-qm-grundsaetze",
+      "t": "Sieben Grundsätze des Qualitätsmanagements (ISO 9000)",
+      "v": 7,
+      "u": null,
+      "text": "Kundenorientierung, Führung, Engagement von Personen, Prozessorientierter Ansatz, Verbesserung, Faktengestützte Entscheidungsfindung, Beziehungsmanagement",
+      "s": "belegt",
+      "q": "sv-qm-din9000",
+      "zitat": "Grundsätze des Qualitätsmanagements … Kundenorientierung … Engagement von Personen … Prozessorientierter Ansatz … Verbesserung … Faktengestützte Entscheidungsfindung … Beziehungsmanagement",
+      "n": "Abschnitte 2.2.2 bis 2.2.8 des Entwurfs; Abschnitt 2.2.3 heißt „Führung“"
+    },
+    {
+      "key": "sv-qm-risiko",
+      "t": "Risikobasiertes Denken in ISO 9001",
+      "v": null,
+      "u": null,
+      "text": "Risikobasiertes Planen und Handeln in allen Abläufen, auf Unternehmens- und Prozessebene",
+      "s": "belegt",
+      "q": "sv-qm-tuv",
+      "zitat": "Systematisch risikobasierendes Planen und Agieren wird mit ISO 9001:2015 dezidiert in allen Abläufen gefordert. … Risikobasierendes Denken bezieht sich auf die Gesamtunternehmenssicht sowie auch auf die Prozessebene der Organisation."
+    },
+    {
+      "key": "sv-qm-pdca-kapitel",
+      "t": "Kapitel von ISO 9001 im PDCA-Zyklus",
+      "v": null,
+      "u": null,
+      "text": "PLAN: Kontext der Organisation, Führung, Planung; DO: Unterstützung, Betrieb; CHECK: Bewertung der Leistung; ACT: Verbesserung",
+      "s": "belegt",
+      "q": "sv-qm-tuv",
+      "zitat": "PLAN (Kontext der Organisation, Führung, Planung) … DO (Unterstützung, Betrieb) … CHECK (Bewertung der Leistung) … ACT (Verbesserung)"
+    },
+    {
+      "key": "sv-qm-handbuch",
+      "t": "QM-Handbuch",
+      "v": null,
+      "u": null,
+      "text": "Seit ISO 9001:2015 keine formelle Forderung mehr",
+      "s": "belegt",
+      "q": "sv-qm-tuv",
+      "zitat": "dass das Qualitätsmanagementhandbuch keine formelle Forderung mehr ist"
+    },
+    {
+      "key": "sv-qm-prozessansatz",
+      "t": "Prozessorientierter Ansatz (Quality Austria)",
+      "v": null,
+      "u": null,
+      "text": "konsequente Prozessorientierung, Weiterentwicklung der Prozesse mit dem PDCA-Kreislauf, laufende Betrachtung von Risiken und Chancen",
+      "s": "belegt",
+      "q": "sv-qm-qa",
+      "zitat": "Dieser beinhaltet eine konsequente Prozessorientierung, die Weiterentwicklung der Prozesse durch die Anwendung des Planen-Durchführen-Prüfen-Handeln-Modells (PDCA-Kreislauf) sowie die laufende Betrachtung von Risiken und Chancen."
+    },
+    {
+      "key": "sv-qm-reklamation-nutzen",
+      "t": "Nutzen eines QMS laut Quality Austria",
+      "v": null,
+      "u": null,
+      "text": "u. a. Reduktion von Reklamationen, Steigerung der Kundenzufriedenheit",
+      "s": "belegt",
+      "q": "sv-qm-qa",
+      "zitat": "Die Reduktion von Reklamationen, Kostenersparnis und"
+    },
+    {
+      "key": "sv-qm-pdca-ablauf",
+      "t": "PDCA-Regelkreis: Ablauf",
+      "v": null,
+      "u": null,
+      "text": "Plan legt Was, Wie, Wer und das Soll fest; Do führt aus und zeichnet das Ist auf; Check vergleicht Soll und Ist; Act passt Ausführung, Plan oder Soll an",
+      "s": "belegt",
+      "q": "sv-qm-kmu",
+      "zitat": "In einem ersten Schritt wird ein Plan aufgestellt, der das Was, Wie und Wer für die Ausführung der Tätigkeiten festlegt. … Die Ergebnisse werden als Ist aufgezeichnet. … Beim Checken werden Soll und Ist verglichen. … Muss die Ausführung verändert werden?"
+    },
+    {
+      "key": "sv-qm-kein-recht",
+      "t": "Rechtscharakter der ISO-Norm",
+      "v": null,
+      "u": null,
+      "text": "Die Norm selbst hat keinen Rechtscharakter",
+      "s": "belegt",
+      "q": "sv-qm-kmu",
+      "zitat": "Wichtig zu wissen ist aber, dass die Norm an sich keinen Rechtscharakter hat."
+    },
+    {
+      "key": "sv-qm-shewhart",
+      "t": "Herkunft des PDCA-Zyklus",
+      "v": null,
+      "u": null,
+      "text": "Regelkreis Plan-Do-Check-Act, „Deming-Rad“, entwickelt von Walter Shewhart; verbesserter Standard ist Ausgangspunkt des nächsten Zyklus",
+      "s": "belegt",
+      "q": "sv-qm-tuevak",
+      "zitat": "Dieser Regelkreis wird auch „Deming-Rad“ genannt (obwohl er von Walter Shewhart entwickelt wurde). … Basierend auf diesen, wird ein weiterer PDCA-Zyklus gestartet, um so fortlaufend besser zu werden."
+    },
+    {
+      "key": "sv-qm-fehlerkosten",
+      "t": "Faustregel Fehlerkosten",
+      "v": 10,
+      "u": "-fach je Schritt",
+      "text": "Fehlerkosten verzehnfachen sich etwa mit jedem Produktionsschritt (Faustregel)",
+      "s": "sekundaer",
+      "q": "sv-qm-tuevak",
+      "zitat": "Es gibt die Faustregel, dass sich die Kosten … mit jedem Produktionsschritt etwa verzehnfachen",
+      "n": "Faustregel aus der Industrie; in der Werkstatt sinngemäß angewendet"
+    },
+    {
+      "key": "sv-qm-eisberg",
+      "t": "Anteil unzufriedener Kunden, die sich beschweren",
+      "v": 4,
+      "u": "%",
+      "text": "In vielen Branchen beschweren sich nur 4 % der unzufriedenen Kunden",
+      "s": "sekundaer",
+      "q": "sv-qm-tuevak",
+      "zitat": "In vielen Branchen beschweren sich nur 4 % der unzufriedenen Kunden über mangelnde Qualität.",
+      "n": "Die Lehrunterlage nennt als Quelle „Wirtschaftswoche 2022“; Größenordnung, kein Werkstattmesswert"
+    },
+    {
+      "key": "sv-qm-kalibrierung",
+      "t": "Kalibrierung: Begriff",
+      "v": null,
+      "u": null,
+      "text": "Bestimmen der Zuordnung zwischen angezeigten Werten und bekannten Werten einer Messgröße unter vorgegebenen Bedingungen",
+      "s": "belegt",
+      "q": "sv-qm-bmwet",
+      "zitat": "Kalibrierung ist die Tätigkeit, bei der unter vorgegebenen Bedingungen die gegenseitige Zuordnung zwischen den angezeigten, ausgegebenen oder dargestellten Werten einerseits und den zugehörigen bekannten Werten einer Messgröße andererseits bestimmt wird."
+    },
+    {
+      "key": "sv-qm-kalibrierschein",
+      "t": "Kalibrierschein und Rückführung",
+      "v": null,
+      "u": null,
+      "text": "Kalibrierstelle ermittelt Messabweichung und Messunsicherheit und dokumentiert sie im Kalibrierschein; damit ist die von ISO 9001 geforderte messtechnische Rückführung gegeben",
+      "s": "belegt",
+      "q": "sv-qm-bmwet",
+      "zitat": "Aufgabe der Kalibrierstellen ist es, Messabweichung und Messunsicherheit eines Messgerätes zu ermitteln und in Form eines Kalibrierscheines zu dokumentieren. Damit ist für das betreffende Messgerät die messtechnische Rückführung gegeben, wie sie in internationalen Normen ( z.B. ISO 9001) gefordert wird."
+    },
+    {
+      "key": "sv-qm-rueckfuehrbarkeit",
+      "t": "Rückführbarkeit: Begriff",
+      "v": null,
+      "u": null,
+      "text": "ununterbrochene Kette von Vergleichsmessungen mit angegebenen Messunsicherheiten bis zu nationalen oder internationalen Normalen",
+      "s": "belegt",
+      "q": "sv-qm-bmwet",
+      "zitat": "Rückführbarkeit ist die Eigenschaft eines Messergebnisses oder des Wertes eines Normals, durch eine ununterbrochene Kette von Vergleichsmessungen mit angegebenen Messunsicherheiten auf geeignete Normale, im Allgemeinen internationale oder nationale Normale, bezogen zu sein."
+    },
+    {
+      "key": "sv-qm-eichung",
+      "t": "Eichung und Eichpflicht",
+      "v": null,
+      "u": null,
+      "text": "Eichung = eichtechnische Prüfung und Stempelung durch Eichbehörden oder ermächtigte Eichstellen; wer ein eichpflichtiges Messgerät verwendet, ist für die Eichung verantwortlich",
+      "s": "belegt",
+      "q": "sv-qm-bmwet",
+      "zitat": "Wer ein eichpflichtiges Messgerät verwendet oder bereithält, ist dafür verantwortlich, dass es geeicht ist. … Die Eichung besteht aus der eichtechnischen Prüfung und Stempelung von Messgeräten"
+    },
+    {
+      "key": "sv-qm-pbstv-masse",
+      "t": "PBStV: Kalibrierabstand Masse, Druck, Schallpegel",
+      "v": 24,
+      "u": "Monate",
+      "text": "u. a. Rollenbremsprüfstand, Prüfung von Druckluftbremsanlagen, Achslastwaage, Schallpegelmessgerät",
+      "s": "belegt",
+      "q": "sv-qm-pbstv",
+      "zitat": "24 Monate für die Messung von Masse, Druck und Schallpegel"
+    },
+    {
+      "key": "sv-qm-pbstv-kraft",
+      "t": "PBStV: Kalibrierabstand Kräfte und Bremsverzögerung",
+      "v": 24,
+      "u": "Monate",
+      "text": null,
+      "s": "belegt",
+      "q": "sv-qm-pbstv",
+      "zitat": "24 Monate für die Messung von Kräften sowie für Bremsverzögerungsmessgeräte"
+    },
+    {
+      "key": "sv-qm-pbstv-abgas",
+      "t": "PBStV: Kalibrierabstand Abgasmessgeräte",
+      "v": 12,
+      "u": "Monate",
+      "text": null,
+      "s": "belegt",
+      "q": "sv-qm-pbstv",
+      "zitat": "12 Monate für die Abgasmessungen"
+    },
+    {
+      "key": "sv-qm-pbstv-wer",
+      "t": "PBStV: Wer die Geräte überprüft",
+      "v": null,
+      "u": null,
+      "text": "vom Gerätehersteller anerkannter Fachbetrieb, befugter Ziviltechniker, staatlich akkreditierte Prüf-, Überwachungs- oder Kalibrierstelle oder der physikalisch-technische Prüfdienst des BEV",
+      "s": "belegt",
+      "q": "sv-qm-pbstv",
+      "zitat": "Die genannten Geräte müssen durch einen vom Gerätehersteller anerkannten Fachbetrieb für die Wartung und Kalibrierung von solchen Geräten, durch einen befugten Ziviltechniker oder eine staatlich akkreditierte Prüfstelle"
+    },
+    {
+      "key": "sv-qm-pbstv-betriebsbuch",
+      "t": "PBStV: Betriebsbuch je Gerät",
+      "v": 2,
+      "u": "Jahre",
+      "text": "Betriebsbuch je Gerät mit Ergebnissen der Überprüfungen und Kalibrierungen; Aufbewahrung zwei Jahre ab der letzten Eintragung",
+      "s": "belegt",
+      "q": "sv-qm-pbstv",
+      "zitat": "Für jedes Gerät ist ein Betriebsbuch zu führen, in das die Ergebnisse der Überprüfungen und Kalibrierungen einzutragen sind. Das Betriebsbuch ist zwei Jahre, gerechnet vom Tag der letzten Eintragung an, aufzubewahren"
+    },
+    {
+      "key": "sv-qm-pbstv-fehlergrenze",
+      "t": "PBStV: Fehlergrenze Rollenbremsprüfstand bei der Kalibrierung",
+      "v": 3,
+      "u": "% vom Skalenendwert",
+      "text": "± 3 % bezogen auf den Skalenendwert im gesamten Messbereich",
+      "s": "belegt",
+      "q": "sv-qm-pbstv",
+      "zitat": "Die Fehlergrenze für die Anzeige und Aufzeichnung der Bremskräfte beträgt im gesamten Messbereich +-3 vH bezogen auf den Skalenendwert."
+    },
+    {
+      "key": "sv-qm-pbstv-messschrieb",
+      "t": "PBStV § 4 Abs. 2: Messschrieb",
+      "v": null,
+      "u": null,
+      "text": "Messschrieb dem Prüfgutachten zuordenbar aufbewahren, auch elektronisch",
+      "s": "belegt",
+      "q": "sv-qm-pbstv",
+      "zitat": "ist der Messschrieb mit den Ergebnissen dem Prüfgutachten zuordenbar aufzubewahren"
+    },
+    {
+      "key": "sv-qm-pbstv-14",
+      "t": "PBStV § 14: Qualitätssicherung",
+      "v": null,
+      "u": null,
+      "text": "Prüfung und Begutachtung unter den Kriterien der Objektivität und auf hohem Niveau der Qualität",
+      "s": "belegt",
+      "q": "sv-qm-pbstv",
+      "zitat": "Die Prüfung und Begutachtung von Fahrzeugen hat unter den Kriterien der Objektivität und auf hohem Niveau der Qualität zu erfolgen."
+    },
+    {
+      "key": "sv-qm-pbstv-15",
+      "t": "PBStV § 15: Revision",
+      "v": null,
+      "u": null,
+      "text": "Landeshauptmann unterzieht ermächtigte Stellen unangekündigten Revisionen (Audits)",
+      "s": "belegt",
+      "q": "sv-qm-pbstv",
+      "zitat": "unangekündigt Revisionen (Audits)"
+    },
+    {
+      "key": "sv-qm-iso-abschnitte",
+      "t": "Abschnitte von ISO 9001 (Entwurf 2025)",
+      "v": null,
+      "u": null,
+      "text": "u. a. Ressourcen zur Überwachung und Messung; Kennzeichnung und Rückverfolgbarkeit; Freigabe von Produkten und Dienstleistungen; Kundenzufriedenheit; Internes Audit; Managementbewertung; Nichtkonformität und Korrekturmaßnahmen",
+      "s": "belegt",
+      "q": "sv-qm-din9001",
+      "zitat": "Ressourcen zur Überwachung und Messung … Kennzeichnung und Rückverfolgbarkeit … Freigabe von Produkten und Dienstleistungen … Kundenzufriedenheit … Internes Audit … Managementbewertung … Nichtkonformität und Korrekturmaßnahmen",
+      "n": "Inhaltsverzeichnis des Entwurfs; die Endfassung ISO 9001:2026 behält laut DNV die vertraute Struktur"
+    },
+    {
+      "key": "sv-qm-zert",
+      "t": "Aufrechterhaltung eines Zertifikats",
+      "v": null,
+      "u": null,
+      "text": "jährliche Überwachungsaudits und dreijährliche Verlängerungsaudits; Zertifikat mit Ablaufdatum („Gültig bis“)",
+      "s": "belegt",
+      "q": "sv-qm-qazert",
+      "zitat": "Die Gültigkeit dieses qualityaustria Zertifikates wird durch jährliche Überwachungsaudits und dreijährliche Verlängerungsaudits aufrechterhalten."
+    },
+    {
+      "key": "sv-qm-akkreditiert",
+      "t": "Zertifizierungsstelle akkreditiert",
+      "v": null,
+      "u": null,
+      "text": "Die Zertifizierungsstelle ist nach dem Akkreditierungsgesetz akkreditiert",
+      "s": "belegt",
+      "q": "sv-qm-qazert",
+      "zitat": "gemäß dem österreichischen Akkreditierungsgesetz"
+    },
+    {
+      "key": "sv-qm-8d",
+      "t": "8D-Methode",
+      "v": 8,
+      "u": "Schritte",
+      "text": "D1 Team, D2 Problembeschreibung, D3 Sofortmaßnahmen, D4 Ursachen-Wirkungs-Analyse, D5 Abstellmaßnahmen festlegen und Wirksamkeit nachweisen, D6 einführen und Wirksamkeit verfolgen, D7 vorbeugende Maßnahmen, D8 Abschlussbesprechung; in der Automobilindustrie am weitesten verbreitet",
+      "s": "belegt",
+      "q": "sv-qm-bosch",
+      "zitat": "The 8D method is the most established problem-solving procedure in the area of the automotive industry. … The steps D1 to D3 can be processed in parallel."
+    },
+    {
+      "key": "sv-qm-8d-de",
+      "t": "8D: deutsche Bezeichnungen",
+      "v": null,
+      "u": null,
+      "text": "D3 Sofortmaßnahmen – Schutz des Kunden; D5 Abstellmaßnahmen festlegen und Wirksamkeit nachweisen",
+      "s": "belegt",
+      "q": "sv-qm-bsh",
+      "zitat": "D3: Sofortmaßnahmen - Schutz des Kunden … D5: Abstellmaßnahmen festlegen und Wirksamkeit nachweisen"
+    },
+    {
+      "key": "sv-qm-d3",
+      "t": "Sofortmaßnahme: Begriff",
+      "v": null,
+      "u": null,
+      "text": "vorübergehende Maßnahme, die das Problem vom Kunden fernhält; auch bereits ausgelieferte Produkte betrachten",
+      "s": "belegt",
+      "q": "sv-qm-bosch",
+      "zitat": "Temporary measures, which keep the problem away from the customer / protect the customer from further incorrect products … Furthermore also products which are already on the transport to the customer, in intermediate stores or already at the customer side are to be taken into consideration."
+    },
+    {
+      "key": "sv-qm-d4",
+      "t": "Ursachenanalyse: Auftreten und Nicht-Entdeckung",
+      "v": null,
+      "u": null,
+      "text": "D4 klärt, warum der Fehler auftreten konnte und warum er nicht entdeckt wurde; technische und systemische (Management-)Ursache",
+      "s": "belegt",
+      "q": "sv-qm-bosch",
+      "zitat": "The cause and effect analysis determines why the problem could occur (technical reasons, systemic reasons and reasons related to leadership for the deviation) and why it has not been detected"
+    },
+    {
+      "key": "sv-qm-mrc",
+      "t": "Managerial Root Cause (systemische Ursache)",
+      "v": null,
+      "u": null,
+      "text": "Umstände im Managementsystem, in Geschäftsprozessen oder in der Organisation, die Auftreten oder Nicht-Entdeckung ermöglicht haben",
+      "s": "belegt",
+      "q": "sv-qm-bsh",
+      "zitat": "Umstände im Managementsystem, in den Geschäftsprozessen oder in der Unternehmens-Organisation"
+    },
+    {
+      "key": "sv-qm-d6",
+      "t": "D6: Sofortmaßnahmen aufheben",
+      "v": null,
+      "u": null,
+      "text": "Sofortmaßnahmen werden erst nach Einführung und Wirksamkeitsnachweis der Abstellmaßnahmen aufgehoben",
+      "s": "belegt",
+      "q": "sv-qm-bosch",
+      "zitat": "Removal of the containment actions after introduction and verification of the corrective actions."
+    },
+    {
+      "key": "sv-qm-d7",
+      "t": "D7: Vorbeugende Maßnahmen",
+      "v": null,
+      "u": null,
+      "text": "Dokumentation und Standards aktualisieren, Schulungen, Erfahrungen weitergeben (Lessons Learned)",
+      "s": "belegt",
+      "q": "sv-qm-bosch",
+      "zitat": "Review and update of the documentation"
+    },
+    {
+      "key": "sv-qm-ishikawa",
+      "t": "Ishikawa-Diagramm: 5M und 7M",
+      "v": null,
+      "u": null,
+      "text": "Einflussgrößen Material, Maschine, Methode, Mensch, Mitwelt (5M), ergänzt um Messung und Management (7M)",
+      "s": "belegt",
+      "q": "sv-qm-bosch",
+      "zitat": "This gives rise to the 5M as a collective term for possible influencing factors – subsequently augmented by the terms measurement and management."
+    },
+    {
+      "key": "sv-qm-5why",
+      "t": "5-Why: Zahl der Fragen",
+      "v": null,
+      "u": null,
+      "text": "Die Zahl 5 ist nur ein Erfahrungswert; Kette muss auf Fakten beruhen und rückwärts („deshalb“) prüfbar sein",
+      "s": "belegt",
+      "q": "sv-qm-bosch",
+      "zitat": "The number 5 is merely an empirical value that has given rise to the name of the method. … The logic chain must be based on facts … logic check also in reverse"
+    },
+    {
+      "key": "sv-qm-fuehrung",
+      "t": "Haltung der Führung beim Problemlösen",
+      "v": null,
+      "u": null,
+      "text": "Probleme als eigene Aufgabe annehmen; Problemlösen als Chance zur Verbesserung; Führung kann die Verantwortung nicht delegieren",
+      "s": "belegt",
+      "q": "sv-qm-bosch",
+      "zitat": "solving problem is our opportunity for improvement … as a manager I cannot delegate my responsibility for solving problems"
+    },
+    {
+      "key": "sv-qm-iatf",
+      "t": "IATF 16949: Zweck",
+      "v": null,
+      "u": null,
+      "text": "Harmonisierung der Zertifizierungssysteme in der Lieferkette der Automobilindustrie",
+      "s": "belegt",
+      "q": "sv-qm-iatf",
+      "zitat": "harmonizing the different assessment and certification systems worldwide in the supply chain for the automotive sector"
+    }
+  ],
+  "themen": [
+    {
+      "id": "sv-qm",
+      "titel": "Betriebliches Qualitätsmanagement in der Kfz-Werkstatt",
+      "gebiet": "Service",
+      "bereich": "service",
+      "quellen": [
+        "sv-qm-mpo",
+        "sv-qm-pbstv",
+        "sv-qm-din9000",
+        "sv-qm-din9001",
+        "sv-qm-dnv",
+        "sv-qm-tuv",
+        "sv-qm-qa",
+        "sv-qm-qazert",
+        "sv-qm-kmu",
+        "sv-qm-bmwet",
+        "sv-qm-tuevak",
+        "sv-qm-bosch",
+        "sv-qm-bsh",
+        "sv-qm-iatf"
+      ],
+      "funktion": "<p><b>Qualität</b> heißt im Qualitätsmanagement (QM): Die Leistung erfüllt die Anforderungen des Kunden und die rechtlichen Anforderungen – bei jedem Auftrag, nicht nur zufällig. Die Prüfungsordnung verlangt dafür auf LAP-Niveau Kenntnisse über „Arbeitsvorbereitung, Arbeitsablauf, Qualitätskontrolle“ und „die Anwendung der Grundsätze des betrieblichen Qualitätsmanagements“ (Anlage 2). Im Fachgespräch (§ 10) soll der Kandidat seine Arbeit und Routinearbeiten anderer bewerten und Verbesserungen einbringen; Modul 2 Teil B (§ 11) prüft Qualitätsmanagement aus Sicht des Unternehmers.</p><h3>Warum vorbeugen billiger ist</h3><p>Ein Fehler wird teurer, je später er entdeckt wird. Die TÜV-Austria-Akademie nennt als Faustregel, dass sich Fehlerkosten mit jedem Schritt etwa verzehnfachen. Übertragen auf die Werkstatt: Den vergessenen Ölstand bemerkt der Mechaniker selbst in Sekunden, die Endkontrolle in Minuten – der Kunde erst mit Motorschaden.</p><h3>ISO 9001 und die sieben Grundsätze</h3><p>Die verbreitetste Norm für QM-Systeme ist <b>ISO 9001</b>. Am 16. September 2026 erschien <b>ISO 9001:2026</b>; nach ISO 9001:2015 zertifizierte Betriebe haben 3 Jahre für die Umstellung, die Struktur bleibt vertraut (DNV). Die Norm ist kein Gesetz und hat keinen Rechtscharakter – eine Werkstatt muss nicht zertifiziert sein. Ihre Grundsätze (aus ISO 9000) nützen aber jedem Betrieb: <b>Kundenorientierung, Führung, Engagement von Personen, prozessorientierter Ansatz, Verbesserung, faktengestützte Entscheidungsfindung</b> und <b>Beziehungsmanagement</b> (z. B. zu Lieferanten).</p><ul><li><b>Prozessorientierter Ansatz</b>: Die Arbeit ist eine Kette von Prozessen (Annahme, Ausführung, Kontrolle, Übergabe). Laut Quality Austria gehören dazu konsequente Prozessorientierung, Weiterentwicklung nach dem PDCA-Kreislauf und die laufende Betrachtung von Risiken und Chancen.</li><li><b>Risikobasiertes Denken</b>: vorher fragen, was schiefgehen kann, und vorbeugen – laut TÜV Austria in allen Abläufen, auf Unternehmens- und auf Prozessebene.</li><li><b>Faktengestützt</b> entscheiden: Messwerte, Kennzahlen und Reklamationen statt Bauchgefühl.</li></ul><h3>Der PDCA-Regelkreis</h3><p>Der Kreislauf (nach Walter Shewhart, als „Deming-Rad“ bekannt) hat vier Stationen: <b>Plan</b> (Planen): festlegen, was, wie und von wem gemacht wird, und das <b>Soll</b> vorgeben. <b>Do</b> (Durchführen): nach Plan ausführen und das <b>Ist</b> aufzeichnen. <b>Check</b> (Prüfen): <b>Soll-Ist-Vergleich</b>. <b>Act</b> (Handeln): Ausführung, Plan oder Soll anpassen; was sich bewährt, wird zum neuen <b>Standard</b>. Von diesem Standard aus startet der nächste Zyklus – so entsteht fortlaufende Verbesserung.</p><h3>Kurz gemerkt</h3><ul><li>Qualität heißt: Anforderungen von Kunde und Gesetz bei jedem Auftrag erfüllen.</li><li>Fehler früh finden ist billiger als spät beheben.</li><li>ISO 9001:2026 ist freiwillig; die sieben Grundsätze gelten für jeden Betrieb.</li><li>PDCA: Soll planen, ausführen, Soll und Ist vergleichen, Standard anpassen.</li></ul>",
+      "aufbau": "<h3>Qualitätskreis eines Werkstattauftrags</h3><p>Der Auftrag läuft durch sieben Stationen, die einen geschlossenen Kreis bilden:</p><ol><li><b>Auftragsannahme</b>: Beanstandung, Auftrag, Vorschäden (siehe Thema Fahrzeugannahme).</li><li><b>Arbeitsvorbereitung</b>: Herstellerinformation, Teile, Werkzeug und Prüfmittel bereitlegen; Prüfstatus der Prüfmittel kontrollieren.</li><li><b>Durchführung</b> (Arbeitsablauf): nach Herstellervorgabe; jeder Schritt wird vom Ausführenden selbst geprüft (Selbstprüfung), Messwerte werden notiert.</li><li><b>Endkontrolle</b>: Funktions- und Sichtprüfung, Fehlerspeicher, bei Bedarf Probefahrt – nach den Herstellerangaben zur Endabnahme; danach <b>Freigabe</b>.</li><li><b>Übergabe</b> an den Kunden (siehe Thema Fahrzeugannahme).</li><li><b>Rückmeldung</b>: Reklamationen, Kundenbefragung, Kennzahlen.</li><li><b>Verbesserung</b>: Ursache analysieren, Arbeitsanweisung oder Checkliste ändern – zurück zur Arbeitsvorbereitung.</li></ol><p>Im PDCA-Bild sind Station 2 bis 5 „Do“, Station 6 „Check“, Station 7 „Act“; „Plan“ sind die Festlegungen, nach denen gearbeitet wird. TÜV Austria ordnet die Kapitel von ISO 9001 ebenso zu: Plan = Kontext, Führung, Planung; Do = Unterstützung, Betrieb; Check = Bewertung der Leistung; Act = Verbesserung.</p><h3>Prüfmittelüberwachung</h3><p>Ein Messwert ist nur so gut wie das Messgerät. <b>Kalibrieren</b> heißt: unter festgelegten Bedingungen bestimmen, wie die Anzeige zum bekannten wahren Wert steht. Die Kalibrierstelle dokumentiert Messabweichung und Messunsicherheit im <b>Kalibrierschein</b>; damit ist das Gerät <b>rückführbar</b> – über eine ununterbrochene Kette von Vergleichsmessungen bis zum nationalen Normal (BMWET). <b>Eichen</b> ist dagegen die amtliche Prüfung und Stempelung eichpflichtiger Geräte. Für § 57a-Stellen schreibt Anlage 2a PBStV vor:</p><table class='tab'><thead><tr><th>Gerätegruppe</th><th>längster Abstand zwischen zwei Kalibrierungen</th></tr></thead><tbody><tr><td>Masse, Druck, Schallpegel (z. B. Rollenbremsprüfstand, Achslastwaage)</td><td>24 Monate</td></tr><tr><td>Kräfte, Bremsverzögerungsmessgerät</td><td>24 Monate</td></tr><tr><td>Abgasmessgeräte</td><td>12 Monate</td></tr></tbody></table><p>Prüfen dürfen nur befugte Stellen (z. B. vom Gerätehersteller anerkannter Fachbetrieb, akkreditierte Kalibrierstelle). Je Gerät ist ein <b>Betriebsbuch</b> zu führen, aufzubewahren zwei Jahre ab der letzten Eintragung. Drehmomentschlüssel und Messzeuge: siehe Thema Mechanisches Messen.</p><h3>Dokumentation, Audit, Zertifizierung</h3><p>Die MPO verlangt eine ordnungsgemäße Dokumentation der Einzelleistungen. <b>Rückverfolgbarkeit</b> (eigener Abschnitt in ISO 9001) heißt: Aus dem Auftrag ist erkennbar, welches Teil mit welcher Nummer eingebaut, was gemessen und wer geprüft hat. § 57a-Stellen bewahren Messschriebe dem Gutachten zuordenbar auf (§ 4 Abs. 2 PBStV). Beim <b>internen Audit</b> prüft der Betrieb sich selbst; die <b>Managementbewertung</b> zieht daraus Schlüsse. Ein <b>Zertifikat</b> stellt eine akkreditierte Zertifizierungsstelle aus; es gilt bis zu einem Datum und wird durch jährliche Überwachungsaudits und dreijährliche Verlängerungsaudits aufrechterhalten. § 57a-Stellen werden zusätzlich unangekündigt vom Landeshauptmann revidiert (§ 15 PBStV).</p><h3>Kurz gemerkt</h3><ul><li>Kreis: Annahme, Vorbereitung, Durchführung, Endkontrolle, Übergabe, Rückmeldung, Verbesserung.</li><li>Kalibrieren stellt die Abweichung fest, Eichen ist amtlich.</li><li>PBStV: Abgasmessgeräte 12, die übrigen genannten Gruppen 24 Monate; Betriebsbuch je Gerät.</li><li>Zertifikat: jährlich Überwachung, alle drei Jahre Verlängerung.</li></ul>",
+      "fehler": "<h3>Fehlerkultur: Ursache statt Schuldiger</h3><p>Wer Fehler versteckt, verhindert, dass der Betrieb lernt. Das Bosch-Heft zur Problemlösung fordert, Probleme als eigene Aufgabe anzunehmen, und sieht Problemlösen als Chance zur Verbesserung; eine Führungskraft kann diese Verantwortung nicht delegieren. Meldungen von Beinaheunfällen: siehe Thema Arbeitnehmerschutz. Jede <b>Reklamation</b> ist eine kostenlose Fehlermeldung – laut TÜV-Austria-Akademie beschweren sich in vielen Branchen nur 4 % der unzufriedenen Kunden, die übrigen kommen einfach nicht wieder. Rechtliche Seite einer Reklamation: siehe Thema Gewährleistung.</p><h3>Ursachenanalyse mit 8D, Ishikawa und 5-Why</h3><p>Die <b>8D-Methode</b> ist das in der Automobilindustrie verbreitetste Problemlöseverfahren: D1 Team, D2 Problem mit Fakten beschreiben, D3 <b>Sofortmaßnahmen</b> (Schutz des Kunden, auch bereits ausgelieferte Fahrzeuge bedenken), D4 Ursachen-Wirkungs-Analyse, D5 <b>Abstellmaßnahmen</b> festlegen und Wirksamkeit nachweisen, D6 einführen und Sofortmaßnahmen erst danach aufheben, D7 vorbeugen (Standards, Schulung), D8 Abschluss. D1 bis D3 dürfen parallel laufen. D4 fragt zweimal: Warum ist der Fehler <b>aufgetreten</b>, und warum wurde er <b>nicht entdeckt</b>? Gesucht ist die technische Ursache und die systemische Ursache in Abläufen und Organisation.</p><p>Das <b>Ishikawa-Diagramm</b> (Fischgräte) ordnet mögliche Ursachen nach 5M: Mensch, Maschine, Methode, Material, Mitwelt (Umgebung); mit Messung und Management sind es 7M. Mit <b>5-Why</b> wird von der wahrscheinlichsten Ursache aus „Warum?“ gefragt, bis eine Maßnahme ein Wiederauftreten sicher verhindert; die Zahl 5 ist nur ein Erfahrungswert. Jede Antwort muss auf Fakten beruhen und rückwärts mit „deshalb“ schlüssig sein.</p><h3>Kennzahlen</h3><p>Rechenbeispiel Nacharbeitsquote: 12 Nacharbeiten bei 480 Aufträgen ergeben 12 : 480 · 100 = 2,5 %. Wie eine Kennzahl definiert ist (was zählt als Nacharbeit?), legt der Betrieb fest – und behält es bei, sonst sind Monate nicht vergleichbar.</p><dl><dt>Dieselbe Reklamation kommt wieder</dt><dd>Nur Sofortmaßnahme gesetzt (Fahrzeug nachgebessert), Ursache nicht abgestellt. D4 bis D7 nachholen.</dd><dt>Ursache lautet „Mitarbeiter unaufmerksam“</dt><dd>Analyse endet beim Menschen; eine Ermahnung schließt die Lücke im Ablauf nicht, der Fehler passiert dann anderen. Fragen, warum der Ablauf den Fehler zuließ und die Endkontrolle ihn nicht fand.</dd><dt>Abgasmessgerät 13 Monate nicht kalibriert</dt><dd>Frist nach Anlage 2a PBStV überschritten; Gerät vor weiteren Messungen kalibrieren lassen, Betriebsbuch prüfen.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Reklamationen sind Daten, keine Angriffe.</li><li>Sofortmaßnahme schützt den Kunden, Abstellmaßnahme beseitigt die Ursache.</li><li>Immer zwei Fragen: Warum aufgetreten, warum nicht entdeckt?</li><li>Kennzahl nur mit fester Definition vergleichen.</li></ul>",
+      "faelle": [
+        {
+          "id": "sv-qm-1",
+          "titel": "Entscheidung über eine neue Checkliste",
+          "typ": "auswahl",
+          "stufe": 1,
+          "symptom": "Der Werkstattleiter will wissen, ob die neue Endkontroll-Checkliste wirkt. Er lässt die Nacharbeiten vor und nach der Einführung zählen und entscheidet erst dann. Welcher Grundsatz des Qualitätsmanagements steht dahinter?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Beziehungsmanagement, weil die Checkliste die Lieferanten betrifft",
+              "warum": "Beziehungsmanagement betrifft Partner wie Lieferanten; hier geht es um eine Entscheidung auf Basis von Zahlen."
+            },
+            {
+              "id": "b",
+              "text": "Faktengestützte Entscheidungsfindung: Daten sind die Grundlage"
+            },
+            {
+              "id": "c",
+              "text": "Kundenorientierung, weil der Kunde die Checkliste unterschreibt",
+              "warum": "Kein Kunde ist beteiligt; entscheidend ist, dass Daten statt Bauchgefühl entscheiden."
+            },
+            {
+              "id": "d",
+              "text": "Engagement von Personen, weil die Mitarbeiter zählen müssen",
+              "warum": "Das Zählen ist nur das Mittel; der Grundsatz ist, Entscheidungen auf Fakten zu stützen."
+            }
+          ],
+          "loesung": "b",
+          "erklaerung": "Zu den sieben Grundsätzen aus ISO 9000 gehört die faktengestützte Entscheidungsfindung. Der Werkstattleiter vergleicht gezählte Nacharbeiten vorher und nachher und entscheidet auf dieser Grundlage, nicht nach Gefühl."
+        },
+        {
+          "id": "sv-qm-2",
+          "titel": "Vorher und nachher vergleichen",
+          "typ": "auswahl",
+          "stufe": 1,
+          "symptom": "Ein Betrieb hat festgelegt, dass die Nacharbeitsquote unter einen Zielwert sinken soll, und eine neue Checkliste eingeführt. Nach drei Monaten wird die erreichte Quote mit dem Zielwert verglichen. Zu welcher Station des PDCA-Kreislaufs gehört dieser Vergleich?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Plan, weil dabei das Ziel für die Quote festgelegt wird",
+              "warum": "Das Ziel wurde schon vorher festgelegt; jetzt wird verglichen."
+            },
+            {
+              "id": "b",
+              "text": "Do, weil die Checkliste im Alltag verwendet wird",
+              "warum": "Die Anwendung ist Do; der Vergleich von Soll und Ist ist ein eigener Schritt."
+            },
+            {
+              "id": "c",
+              "text": "Check, weil Soll und Ist miteinander verglichen werden"
+            },
+            {
+              "id": "d",
+              "text": "Act, weil daraus ein neuer Standard entsteht",
+              "warum": "Act folgt erst auf den Vergleich: Dann wird angepasst oder der Standard festgeschrieben."
+            }
+          ],
+          "loesung": "c",
+          "erklaerung": "Im PDCA-Regelkreis legt Plan das Soll fest, Do führt aus und zeichnet das Ist auf, Check vergleicht Soll und Ist, Act passt an oder macht das Bewährte zum Standard. Der Vergleich der erreichten Quote mit dem Ziel ist Check."
+        },
+        {
+          "id": "sv-qm-3",
+          "titel": "Ein Wort aus dem Prüfbericht",
+          "typ": "auswahl",
+          "stufe": 1,
+          "symptom": "Auf dem Prüfbericht eines Drehmomentprüfgeräts steht „kalibriert“. Ein neuer Kollege fragt, was das genau bedeutet. Welche Erklärung ist richtig?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Das Gerät wurde so lange verstellt, bis es wieder genau anzeigt",
+              "warum": "Kalibrieren bestimmt die Abweichung; ein Verstellen gehört nicht zur Begriffsbestimmung."
+            },
+            {
+              "id": "b",
+              "text": "Das Gerät wurde von der Eichbehörde amtlich geprüft und gestempelt",
+              "warum": "Das ist die Eichung, die für eichpflichtige Messgeräte gilt."
+            },
+            {
+              "id": "c",
+              "text": "Die Abweichung der Anzeige vom bekannten Wert wurde bestimmt"
+            },
+            {
+              "id": "d",
+              "text": "Das Gerät wurde eingeschaltet und hat den Selbsttest bestanden",
+              "warum": "Ein Selbsttest vergleicht nicht mit einem bekannten Wert einer Messgröße."
+            }
+          ],
+          "loesung": "c",
+          "erklaerung": "Kalibrierung ist laut BMWET die Tätigkeit, bei der unter vorgegebenen Bedingungen die Zuordnung zwischen angezeigten Werten und bekannten Werten einer Messgröße bestimmt wird. Messabweichung und Messunsicherheit stehen im Kalibrierschein. Eichen ist dagegen die amtliche Prüfung und Stempelung eichpflichtiger Geräte."
+        },
+        {
+          "id": "sv-qm-4",
+          "titel": "Muss die Werkstatt zertifiziert sein?",
+          "typ": "auswahl",
+          "stufe": 1,
+          "symptom": "Eine Kundin fragt: „Ist eine Werkstatt ohne ISO-9001-Zertifikat überhaupt erlaubt?“ Welche Antwort ist fachlich richtig?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Ja, die Zertifizierung ist freiwillig, die Norm ist kein Gesetz"
+            },
+            {
+              "id": "b",
+              "text": "Nein, ab zehn Mitarbeitern schreibt das Gesetz die Zertifizierung vor",
+              "warum": "Eine solche Pflicht gibt es nicht; die Norm hat keinen Rechtscharakter."
+            },
+            {
+              "id": "c",
+              "text": "Nein, jede § 57a-Stelle muss nach ISO 9001 zertifiziert sein",
+              "warum": "Die PBStV verlangt Einrichtungen, Kalibrierung und Qualität, aber kein ISO-9001-Zertifikat."
+            },
+            {
+              "id": "d",
+              "text": "Ja, aber nur, wenn sie keine Bremsen und Lenkungen repariert",
+              "warum": "Die Zertifizierung hängt nicht von bestimmten Arbeiten ab; sie ist allgemein freiwillig."
+            }
+          ],
+          "loesung": "a",
+          "erklaerung": "ISO 9001 ist eine Norm ohne Rechtscharakter; ein Betrieb kann sich freiwillig zertifizieren lassen. Gesetzliche Qualitätsanforderungen gibt es dennoch, etwa für § 57a-Begutachtungsstellen in der PBStV (Objektivität, hohes Niveau der Qualität, Kalibrierfristen)."
+        },
+        {
+          "id": "sv-qm-5",
+          "titel": "Prüfung des Betriebsbuchs",
+          "typ": "auswahl",
+          "stufe": 2,
+          "symptom": "Bei der Vorbereitung auf eine Revision schaust du in die Betriebsbücher der § 57a-Stelle. Das Abgasmessgerät wurde zuletzt vor 13 Monaten kalibriert, der Rollenbremsprüfstand vor 20 Monaten. Was folgt daraus?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Beide Geräte sind in Ordnung, weil für alle Geräte 24 Monate gelten",
+              "warum": "Für Abgasmessgeräte gilt laut Anlage 2a PBStV ein Abstand von höchstens 12 Monaten."
+            },
+            {
+              "id": "b",
+              "text": "Abgasmessgerät vor weiteren Messungen kalibrieren lassen"
+            },
+            {
+              "id": "c",
+              "text": "Beide Geräte sind überfällig, weil jährlich kalibriert werden muss",
+              "warum": "Für den Rollenbremsprüfstand gelten laut Anlage 2a PBStV 24 Monate; 20 Monate sind zulässig."
+            },
+            {
+              "id": "d",
+              "text": "Kein Handlungsbedarf, solange der Selbsttest beim Einschalten klappt",
+              "warum": "Der Selbsttest ersetzt nicht die Kalibrierung durch eine befugte Stelle."
+            }
+          ],
+          "loesung": "b",
+          "erklaerung": "Anlage 2a PBStV: zwischen zwei Kalibrierungen höchstens 12 Monate für Abgasmessgeräte und 24 Monate für Kraft-, Masse- und Druckmessung. Der Rollenbremsprüfstand fällt unter die 24-Monats-Frist. Das Abgasmessgerät ist mit 13 Monaten überfällig, der Bremsprüfstand mit 20 Monaten nicht. Die Kalibrierung macht eine befugte Stelle; das Ergebnis kommt ins Betriebsbuch."
+        },
+        {
+          "id": "sv-qm-6",
+          "titel": "Fehlergrenze am Bremsprüfstand",
+          "typ": "zahl",
+          "stufe": 2,
+          "symptom": "Rechenbeispiel: Ein Rollenbremsprüfstand hat einen Skalenendwert von 8 000 N je Rad. Die PBStV erlaubt bei der Kalibrierung eine Fehlergrenze von ± 3 % bezogen auf den Skalenendwert. Wie groß darf die Abweichung der Anzeige bei einer gemessenen Bremskraft von 2 000 N höchstens sein? Ergebnis in N, ganze Zahl.",
+          "einheit": "N",
+          "wert": 240,
+          "toleranz": 0.01,
+          "fehlbilder": [
+            {
+              "wert": 60,
+              "warum": "Die 3 % wurden auf den Messwert 2 000 N bezogen; die PBStV bezieht sie auf den Skalenendwert 8 000 N."
+            },
+            {
+              "wert": 480,
+              "warum": "Die Spanne von −240 N bis +240 N wurde addiert; gefragt ist die größte Abweichung in eine Richtung."
+            }
+          ],
+          "erklaerung": "Die Fehlergrenze bezieht sich laut Anlage 2a PBStV auf den Skalenendwert: 8 000 N · 0,03 = 240 N. Diese Grenze gilt im gesamten Messbereich, also auch bei 2 000 N. Folge: Im unteren Messbereich ist die mögliche Abweichung bezogen auf den Messwert größer (240 N von 2 000 N sind 12 % des Messwerts)."
+        },
+        {
+          "id": "sv-qm-7",
+          "titel": "Nacharbeitsquote im Quartal",
+          "typ": "zahl",
+          "stufe": 2,
+          "symptom": "Rechenbeispiel: Im Quartal wurden 640 Werkstattaufträge abgeschlossen. 16 Fahrzeuge kamen wegen derselben Beanstandung zurück und mussten nachgearbeitet werden. Der Betrieb definiert die Nacharbeitsquote als Nacharbeiten durch abgeschlossene Aufträge mal 100. Wie hoch ist die Quote? Ergebnis in %, eine Nachkommastelle.",
+          "einheit": "%",
+          "wert": 2.5,
+          "toleranz": 0.02,
+          "fehlbilder": [
+            {
+              "wert": 0.025,
+              "warum": "Das Verhältnis wurde nicht mit 100 multipliziert."
+            },
+            {
+              "wert": 2.6,
+              "warum": "Durch 624 (Aufträge ohne Nacharbeit) geteilt statt durch alle 640 abgeschlossenen Aufträge."
+            }
+          ],
+          "erklaerung": "Nacharbeitsquote = 16 : 640 · 100 = 2,5 %. Die Definition (was als Nacharbeit zählt, Bezugsgröße) legt der Betrieb fest und behält sie bei, damit die Quartale vergleichbar bleiben."
+        },
+        {
+          "id": "sv-qm-8",
+          "titel": "Kalibrierungen über sechs Jahre",
+          "typ": "zahl",
+          "stufe": 2,
+          "symptom": "Rechenbeispiel: Eine § 57a-Stelle nimmt einen neuen Rollenbremsprüfstand und ein neues Abgasmessgerät in Betrieb; beide wurden zu Beginn kalibriert. Es wird jeweils erst am letzten zulässigen Tag nach Anlage 2a PBStV kalibriert. Wie viele Kalibrierungen werden für beide Geräte zusammen in den 6 Jahren nach der Erstkalibrierung fällig (Erstkalibrierung nicht mitgezählt, die am Ende des 6. Jahres fällige mitgezählt)?",
+          "einheit": "Kalibrierungen",
+          "wert": 9,
+          "toleranz": 0.01,
+          "fehlbilder": [
+            {
+              "wert": 6,
+              "warum": "Für beide Geräte 24 Monate angenommen; für Abgasmessgeräte gelten 12 Monate."
+            },
+            {
+              "wert": 12,
+              "warum": "Für beide Geräte 12 Monate angenommen; für den Rollenbremsprüfstand gelten 24 Monate."
+            }
+          ],
+          "erklaerung": "Rollenbremsprüfstand (Anlage 2a PBStV, Gruppe Masse, Druck und Schallpegel): höchstens 24 Monate, also 72 : 24 = 3 Kalibrierungen. Abgasmessgerät: höchstens 12 Monate, also 72 : 12 = 6 Kalibrierungen. Zusammen 3 + 6 = 9. Jedes Ergebnis wird im Betriebsbuch des Geräts eingetragen."
+        },
+        {
+          "id": "sv-qm-9",
+          "titel": "Auswertung der Kundenbefragung",
+          "typ": "zahl",
+          "stufe": 2,
+          "symptom": "Rechenbeispiel: 150 Kunden wurden nach der Abholung befragt, 120 haben geantwortet. 72 antworteten „sehr zufrieden“, 36 „zufrieden“, 12 „unzufrieden“. Wie viel Prozent der Antwortenden waren zufrieden oder sehr zufrieden? Ergebnis in %, ganze Zahl.",
+          "einheit": "%",
+          "wert": 90,
+          "toleranz": 0.01,
+          "fehlbilder": [
+            {
+              "wert": 72,
+              "warum": "Durch alle 150 Befragten geteilt; Bezugsgröße sind die 120 Antwortenden."
+            },
+            {
+              "wert": 60,
+              "warum": "Nur „sehr zufrieden“ gezählt (72 von 120); gefragt war zufrieden oder sehr zufrieden."
+            }
+          ],
+          "erklaerung": "Zufrieden oder sehr zufrieden: 72 + 36 = 108. Bezug sind die 120 Antwortenden: 108 : 120 · 100 = 90 %. Die Rücklaufquote (120 von 150 = 80 %) gehört zur Bewertung dazu, weil die Nichtantwortenden unbekannt sind."
+        },
+        {
+          "id": "sv-qm-10",
+          "titel": "Fischgräte bei Ölverlust",
+          "typ": "auswahl",
+          "stufe": 2,
+          "symptom": "Nach Ölwechseln kommen mehrere Fahrzeuge mit Ölverlust an der Ablassschraube zurück. Im Ishikawa-Diagramm nach 5M sammelt das Team mögliche Ursachen. Eine davon lautet: „Die betriebliche Arbeitsanweisung schreibt keinen Dichtring-Tausch vor.“ Zu welchem Ast gehört sie?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Material, weil der Dichtring ein Werkstoff und Bauteil ist",
+              "warum": "Der Dichtring selbst ist nicht fehlerhaft; die Lücke liegt in der festgelegten Vorgehensweise."
+            },
+            {
+              "id": "b",
+              "text": "Methode, weil die Arbeitsweise lückenhaft ist"
+            },
+            {
+              "id": "c",
+              "text": "Mensch, weil ein Mitarbeiter den Tausch vergessen hat",
+              "warum": "Laut Anweisung gab es nichts zu vergessen; die Ursache liegt in der Vorgabe."
+            },
+            {
+              "id": "d",
+              "text": "Mitwelt, weil die Temperatur in der Halle schwankt",
+              "warum": "Die genannte Ursache hat mit der Umgebung nichts zu tun."
+            }
+          ],
+          "loesung": "b",
+          "erklaerung": "Das Ishikawa-Diagramm ordnet mögliche Ursachen nach Mensch, Maschine, Methode, Material und Mitwelt (5M). Eine fehlende Vorgabe in der Arbeitsanweisung betrifft die Arbeitsmethode. Ob der Dichtring nach Herstellervorgabe zu erneuern ist, klärt die Herstellerinformation."
+        },
+        {
+          "id": "sv-qm-11",
+          "titel": "Lockere Radschrauben nach dem Radwechsel",
+          "typ": "auswahl",
+          "stufe": 2,
+          "symptom": "Ein Kunde kommt nach einem Radwechsel mit lockeren Radschrauben zurück. 5-Why ergibt: Die Schrauben wurden nicht mit dem Drehmomentschlüssel angezogen, weil der Mechaniker zu einem Telefonat gerufen wurde; danach fehlte der Schritt, weil weder Ablauf noch Endkontrolle das Anziehmoment abfragen. Welche Maßnahme beseitigt die Ursache so, dass es auch anderen nicht mehr passiert?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Die Radschrauben dieses Fahrzeugs nach Herstellervorgabe festziehen",
+              "warum": "Das ist die nötige Sofortmaßnahme für diesen Kunden, beseitigt aber nicht die Ursache im Ablauf."
+            },
+            {
+              "id": "b",
+              "text": "Den Mechaniker ermahnen, künftig besser aufzupassen",
+              "warum": "Die Kette zeigt eine Lücke im Ablauf; eine Ermahnung schließt sie nicht für andere Mitarbeiter."
+            },
+            {
+              "id": "c",
+              "text": "Anziehmoment als Pflichtschritt in Ablauf und Endkontrolle"
+            },
+            {
+              "id": "d",
+              "text": "Einen zweiten, neuen Drehmomentschlüssel für die Werkstatt kaufen",
+              "warum": "Der Schlüssel war nicht die Ursache; er wurde gar nicht benutzt."
+            }
+          ],
+          "loesung": "c",
+          "erklaerung": "5-Why fragt so lange weiter, bis eine Maßnahme das Wiederauftreten sicher verhindert. Die Kette endet nicht beim Menschen, sondern beim Ablauf, der den Fehler zuließ und nicht entdeckte. Ein Pflichtschritt mit Abzeichnen in Durchführung und Endkontrolle wirkt für alle. Das Festziehen am Kundenfahrzeug ist zusätzlich als Sofortmaßnahme nötig."
+        },
+        {
+          "id": "sv-qm-12",
+          "titel": "Meldung des Teilelieferanten",
+          "typ": "auswahl",
+          "stufe": 2,
+          "symptom": "Ein Lieferant meldet, dass eine bestimmte Charge Bremsbeläge fehlerhaft sein kann. Die Ursache beim Lieferanten ist noch unbekannt. Welche Sofortmaßnahme passt zur 8D-Logik?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Abwarten, bis der Lieferant die Ursache gefunden hat",
+              "warum": "Sofortmaßnahmen kommen direkt nach Bekanntwerden, nicht erst nach der Ursachenanalyse."
+            },
+            {
+              "id": "b",
+              "text": "Charge sperren, betroffene Kundenfahrzeuge ermitteln"
+            },
+            {
+              "id": "c",
+              "text": "Nur die nächste Lieferung genauer kontrollieren",
+              "warum": "Das übersieht Teile im Lager und bereits eingebaute Teile beim Kunden."
+            },
+            {
+              "id": "d",
+              "text": "Erst reagieren, wenn ein Kunde eine Beanstandung meldet",
+              "warum": "Sofortmaßnahmen sollen den Kunden schützen, bevor ein Schaden auftritt."
+            }
+          ],
+          "loesung": "b",
+          "erklaerung": "Sofortmaßnahmen (D3) halten das Problem vom Kunden fern und berücksichtigen auch Produkte, die schon beim Kunden sind. Dafür braucht die Werkstatt Rückverfolgbarkeit: Aus den Aufträgen muss hervorgehen, in welche Fahrzeuge Beläge dieser Charge eingebaut wurden."
+        },
+        {
+          "id": "sv-qm-13",
+          "titel": "Ein 8D-Bericht zur Prüfung",
+          "typ": "auswahl",
+          "stufe": 3,
+          "symptom": "Ein Kollege legt dir seinen 8D-Bericht zu einer Reklamation vor. D4: „Ursache: Mechaniker war unaufmerksam.“ D5: „Mitarbeiter wurde ermahnt.“ D6 bis D8 sind leer. Was ist der wesentliche Mangel?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Die Reklamation hätte gar nicht mit 8D bearbeitet werden dürfen",
+              "warum": "8D ist für Reklamationen geeignet; das Problem liegt in der Durchführung."
+            },
+            {
+              "id": "b",
+              "text": "Der Bericht ist richtig, weil der Mitarbeiter den Fehler zugegeben hat",
+              "warum": "Ein Eingeständnis klärt nicht, warum der Ablauf den Fehler zuließ und nicht entdeckte."
+            },
+            {
+              "id": "c",
+              "text": "Es fehlt nur die Unterschrift des Kunden unter dem Bericht",
+              "warum": "Eine Unterschrift ändert nichts an der fehlenden Ursachenanalyse."
+            },
+            {
+              "id": "d",
+              "text": "Systemische Ursache, Nicht-Entdeckung und Wirksamkeitsnachweis fehlen"
+            }
+          ],
+          "loesung": "d",
+          "erklaerung": "D4 verlangt die technische und die systemische Ursache sowie die Antwort auf die Frage, warum der Fehler nicht entdeckt wurde. D5 verlangt einen Nachweis, dass die Abstellmaßnahme wirkt; D6 bis D8 führen ein, beugen vor und schließen ab. „Unaufmerksam“ und „ermahnt“ erfüllen das nicht."
+        },
+        {
+          "id": "sv-qm-14",
+          "titel": "Frage des Prüfers zu den Reklamationen",
+          "typ": "auswahl",
+          "stufe": 3,
+          "symptom": "Der Prüfer im Fachgespräch fragt: „Sie hatten im letzten Jahr kaum Reklamationen. Reicht das als Nachweis, dass Ihre Kunden zufrieden sind?“ Welche Antwort ist fachlich am besten begründet?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Ja, wer unzufrieden ist, beschwert sich in aller Regel sofort",
+              "warum": "Laut TÜV-Austria-Akademie beschwert sich nur ein kleiner Teil der Unzufriedenen."
+            },
+            {
+              "id": "b",
+              "text": "Nein, viele Unzufriedene beschweren sich nicht und kommen nicht wieder"
+            },
+            {
+              "id": "c",
+              "text": "Ja, weil ISO 9001 nur die Zahl der Reklamationen bewertet",
+              "warum": "ISO 9001 hat einen eigenen Abschnitt Kundenzufriedenheit; Reklamationen sind nur eine Quelle."
+            },
+            {
+              "id": "d",
+              "text": "Nein, Reklamationen sind für die Qualität überhaupt nicht aussagekräftig",
+              "warum": "Reklamationen sind wertvolle Fehlermeldungen; sie reichen nur allein nicht aus."
+            }
+          ],
+          "loesung": "b",
+          "erklaerung": "Laut TÜV-Austria-Akademie beschweren sich in vielen Branchen nur 4 % der unzufriedenen Kunden. Wenige Reklamationen beweisen also keine Zufriedenheit. Deshalb ergänzt man Reklamationen um aktive Kundenbefragung und Kennzahlen wie die Nacharbeitsquote."
+        },
+        {
+          "id": "sv-qm-15",
+          "titel": "Aufbewahrung der Gerätenachweise",
+          "typ": "auswahl",
+          "stufe": 3,
+          "symptom": "Eine § 57a-Stelle hat ein altes Abgasmessgerät ausgemustert; die letzte Eintragung im Betriebsbuch ist 14 Monate alt. Der Inhaber will das Betriebsbuch jetzt wegwerfen. Was gilt nach Anlage 2a PBStV?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Wegwerfen ist erlaubt, weil das Gerät nicht mehr benützt wird",
+              "warum": "Die Frist läuft ab der letzten Eintragung, unabhängig von der Ausmusterung."
+            },
+            {
+              "id": "b",
+              "text": "Das Betriebsbuch ist zehn Jahre wie eine Buchhaltung aufzubewahren",
+              "warum": "Die PBStV nennt für das Betriebsbuch zwei Jahre ab der letzten Eintragung."
+            },
+            {
+              "id": "c",
+              "text": "Noch zehn Monate aufbewahren und der Behörde auf Verlangen vorlegen"
+            },
+            {
+              "id": "d",
+              "text": "Es genügt, den letzten Kalibrierschein in der Kundenkartei abzulegen",
+              "warum": "Verlangt ist das Betriebsbuch je Gerät mit allen Ergebnissen der Überprüfungen."
+            }
+          ],
+          "loesung": "c",
+          "erklaerung": "Für jedes Gerät ist ein Betriebsbuch mit den Ergebnissen der Überprüfungen und Kalibrierungen zu führen. Es ist zwei Jahre ab der letzten Eintragung aufzubewahren und der Ermächtigungsbehörde auf Verlangen vorzulegen. 24 − 14 = 10 Monate bleiben noch. Die Stellen werden zudem unangekündigt revidiert (§ 15 PBStV)."
+        },
+        {
+          "id": "sv-qm-16",
+          "titel": "Schritte nach einer Serienreklamation",
+          "typ": "reihenfolge",
+          "stufe": 3,
+          "symptom": "Mehrere Kunden reklamieren nach dem Klimaservice dieselbe Undichtheit. Das Problem ist im Team mit Fakten beschrieben. Bringe die weiteren Schritte nach der 8D-Methode in die richtige Reihenfolge.",
+          "schritte": [
+            {
+              "id": "s1",
+              "text": "Sofortmaßnahmen: betroffene Kunden schützen, z. B. Fahrzeuge zurückrufen und nachprüfen"
+            },
+            {
+              "id": "s2",
+              "text": "Ursachen-Wirkungs-Analyse: warum aufgetreten, warum nicht entdeckt"
+            },
+            {
+              "id": "s3",
+              "text": "Abstellmaßnahmen festlegen und ihre Wirksamkeit nachweisen"
+            },
+            {
+              "id": "s4",
+              "text": "Abstellmaßnahmen einführen, danach Sofortmaßnahmen aufheben"
+            },
+            {
+              "id": "s5",
+              "text": "Vorbeugen: Arbeitsanweisungen ändern, Mitarbeiter schulen"
+            },
+            {
+              "id": "s6",
+              "text": "Abschlussbesprechung mit allen Beteiligten"
+            }
+          ],
+          "erklaerung": "Sofortmaßnahmen kommen direkt nach dem Bekanntwerden, um den Kunden zu schützen (D3). Erst die Ursachenanalyse (D4) zeigt, was abzustellen ist; die Maßnahme muss vor der Einführung ihre Wirksamkeit beweisen (D5). Sofortmaßnahmen werden erst nach Einführung und Bestätigung der Abstellmaßnahmen aufgehoben (D6). Dann werden Standards angepasst (D7) und der Fall abgeschlossen (D8)."
+        },
+        {
+          "id": "sv-qm-17",
+          "titel": "Ein Flottenkunde verlangt ein Zertifikat",
+          "typ": "auswahl",
+          "stufe": 3,
+          "symptom": "Ein Flottenbetreiber will nur mit Werkstätten arbeiten, die nach ISO 9001 zertifiziert sind. Dein Chef fragt dich, was ein solches Zertifikat aussagt und wie es gültig bleibt. Welche Aussage stimmt?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Es bestätigt jede einzelne Reparatur als fehlerfrei und gilt unbefristet",
+              "warum": "Ein Zertifikat bestätigt ein angewendetes QM-System, keine Einzelleistung, und hat ein Ablaufdatum."
+            },
+            {
+              "id": "b",
+              "text": "Es wird von ISO in Genf nach einer schriftlichen Selbstauskunft ausgestellt",
+              "warum": "Ausgestellt wird es von einer akkreditierten Zertifizierungsstelle nach einem Audit."
+            },
+            {
+              "id": "c",
+              "text": "Es bestätigt ein wirksames QM-System und braucht laufende Audits"
+            },
+            {
+              "id": "d",
+              "text": "Es ersetzt die Kalibrierung der Prüfgeräte nach der PBStV",
+              "warum": "Das Zertifikat ändert nichts an den gesetzlichen Kalibrierfristen."
+            }
+          ],
+          "loesung": "c",
+          "erklaerung": "Eine akkreditierte Zertifizierungsstelle bestätigt die Anwendung eines wirksamen QM-Systems nach ISO 9001. Die Gültigkeit wird laut Quality-Austria-Zertifikat durch jährliche Überwachungsaudits und dreijährliche Verlängerungsaudits aufrechterhalten. Gesetzliche Pflichten wie die Kalibrierfristen der PBStV bleiben unberührt."
+        },
+        {
+          "id": "sv-qm-18",
+          "titel": "Wo zuerst ansetzen?",
+          "typ": "auswahl",
+          "stufe": 2,
+          "symptom": "Die Nacharbeitsquote ist gestiegen. Die Auswertung der Nacharbeiten zeigt: 22 von 30 betreffen Klimaservice, je 4 Bremsen und Elektrik. Das Team hat Zeit für eine gründliche Ursachenanalyse. Womit beginnt es sinnvollerweise?",
+          "antworten": [
+            {
+              "id": "a",
+              "text": "Mit der Elektrik, weil Elektrikfehler am schwersten zu finden sind",
+              "warum": "Die Daten zeigen den größten Hebel beim Klimaservice; die Schwierigkeit allein ist kein Grund."
+            },
+            {
+              "id": "b",
+              "text": "Mit allen drei Bereichen gleichzeitig und gleich gewichtet",
+              "warum": "Bei begrenzter Zeit verteilt das die Kraft, obwohl ein Bereich die meisten Fälle verursacht."
+            },
+            {
+              "id": "c",
+              "text": "Mit dem Klimaservice, weil dort die meisten Nacharbeiten anfallen"
+            },
+            {
+              "id": "d",
+              "text": "Mit einer neuen Kundenbefragung, bevor überhaupt analysiert wird",
+              "warum": "Die Nacharbeitsdaten liegen schon vor und zeigen den Schwerpunkt."
+            }
+          ],
+          "loesung": "c",
+          "erklaerung": "Faktengestützte Entscheidungsfindung heißt: Die Daten bestimmen den Schwerpunkt. 22 von 30 Nacharbeiten (rund 73 %) betreffen den Klimaservice; dort bringt eine Ursachenanalyse den größten Nutzen. Bremsen bleiben wegen ihrer Sicherheitsrelevanz trotzdem im Blick."
+        }
+      ],
+      "offen": [
+        {
+          "id": "sv-qm-o1",
+          "stufe": 2,
+          "frage": "Beschreibe den Qualitätskreis eines Werkstattauftrags von der Annahme bis zur Verbesserung und ordne die Stationen dem PDCA-Kreislauf zu.",
+          "erwartung": [
+            "Der Auftrag durchläuft Auftragsannahme, Arbeitsvorbereitung, Durchführung, Endkontrolle mit Freigabe, Übergabe, Rückmeldung und Verbesserung.",
+            "In der Arbeitsvorbereitung werden Herstellerinformation, Teile, Werkzeug und Prüfmittel bereitgelegt und der Prüfstatus der Prüfmittel kontrolliert.",
+            "Die Endkontrolle umfasst Funktions- und Sichtprüfung, Fehlerspeicher und bei Bedarf eine Probefahrt nach den Herstellerangaben zur Endabnahme.",
+            "Rückmeldungen wie Reklamationen, Kundenbefragungen und Kennzahlen sind der Check, also der Vergleich von Soll und Ist.",
+            "Die Verbesserung ist das Act: Arbeitsanweisung oder Checkliste werden geändert, und der neue Standard gilt ab der nächsten Arbeitsvorbereitung."
+          ]
+        },
+        {
+          "id": "sv-qm-o2",
+          "stufe": 3,
+          "frage": "Ein Kunde reklamiert zum zweiten Mal denselben Fehler nach einer Reparatur. Beschreibe, wie du nach der 8D-Methode vorgehst, und begründe, warum eine Ermahnung des Mechanikers allein nicht genügt.",
+          "erwartung": [
+            "Zuerst wird das Problem mit Fakten beschrieben und mit einer Sofortmaßnahme der Kunde geschützt, zum Beispiel durch Nachbesserung.",
+            "Die Ursachen-Wirkungs-Analyse klärt, warum der Fehler aufgetreten ist und warum er nicht entdeckt wurde.",
+            "Gesucht wird neben der technischen Ursache die systemische Ursache in Abläufen und Organisation.",
+            "Die Abstellmaßnahme muss ihre Wirksamkeit nachweisen, bevor sie eingeführt und die Sofortmaßnahme aufgehoben wird.",
+            "Eine Ermahnung lässt die Lücke im Ablauf bestehen, sodass derselbe Fehler bei anderen Mitarbeitern wieder auftreten kann."
+          ]
+        },
+        {
+          "id": "sv-qm-o3",
+          "stufe": 3,
+          "frage": "Erkläre einem neuen Mitarbeiter einer § 57a-Begutachtungsstelle, was Kalibrieren bedeutet, wie es sich vom Eichen unterscheidet und welche Fristen und Nachweise die PBStV für die Prüfgeräte verlangt.",
+          "erwartung": [
+            "Kalibrieren bestimmt unter festgelegten Bedingungen die Abweichung der Anzeige vom bekannten Wert der Messgröße und dokumentiert sie im Kalibrierschein.",
+            "Durch die Kalibrierung ist das Gerät über eine ununterbrochene Kette von Vergleichsmessungen auf nationale Normale rückführbar.",
+            "Eichen ist die amtliche Prüfung und Stempelung eichpflichtiger Messgeräte durch Eichbehörden oder ermächtigte Eichstellen.",
+            "Nach Anlage 2a PBStV liegen zwischen zwei Kalibrierungen höchstens 12 Monate bei Abgasmessgeräten und höchstens 24 Monate bei Geräten für Masse, Druck, Schallpegel, Kräfte und Bremsverzögerung.",
+            "Für jedes Gerät ist ein Betriebsbuch mit den Ergebnissen zu führen und zwei Jahre ab der letzten Eintragung aufzubewahren."
+          ]
+        },
+        {
+          "id": "sv-qm-o4",
+          "stufe": 2,
+          "frage": "Nenne die Grundsätze des Qualitätsmanagements nach ISO 9000 und erkläre an Werkstattbeispielen den prozessorientierten Ansatz, das risikobasierte Denken und die faktengestützte Entscheidungsfindung.",
+          "erwartung": [
+            "Die sieben Grundsätze sind Kundenorientierung, Führung, Engagement von Personen, prozessorientierter Ansatz, Verbesserung, faktengestützte Entscheidungsfindung und Beziehungsmanagement.",
+            "Der prozessorientierte Ansatz sieht die Arbeit als Kette von Prozessen wie Annahme, Ausführung, Kontrolle und Übergabe, die nach dem PDCA-Kreislauf weiterentwickelt werden.",
+            "Risikobasiertes Denken fragt vorher, was schiefgehen kann, und plant vorbeugende Maßnahmen auf Unternehmens- und Prozessebene.",
+            "Faktengestützte Entscheidungsfindung stützt Entscheidungen auf Messwerte, Kennzahlen und Reklamationen statt auf Bauchgefühl.",
+            "ISO 9001 ist freiwillig und hat keinen Rechtscharakter; die Grundsätze nützen aber auch Betrieben ohne Zertifikat."
+          ]
+        }
+      ],
+      "begriffe": [
+        {
+          "wort": "Qualitätsmanagement (QM)",
+          "kurz": "Alle geplanten Tätigkeiten, mit denen ein Betrieb sicherstellt, dass seine Leistungen die Anforderungen von Kunden und Gesetz erfüllen und laufend besser werden."
+        },
+        {
+          "wort": "PDCA-Kreislauf",
+          "kurz": "Regelkreis aus Planen, Durchführen, Prüfen (Soll-Ist-Vergleich) und Handeln, nach dem Prozesse fortlaufend verbessert werden."
+        },
+        {
+          "wort": "Risikobasiertes Denken",
+          "kurz": "Vorab ermitteln, was in einem Ablauf schiefgehen kann, und Maßnahmen planen, bevor der Fehler eintritt."
+        },
+        {
+          "wort": "Kalibrierung",
+          "kurz": "Bestimmen der Abweichung eines Messgeräts gegenüber einem bekannten Wert unter festgelegten Bedingungen, dokumentiert im Kalibrierschein."
+        },
+        {
+          "wort": "Rückführbarkeit",
+          "kurz": "Bezug eines Messergebnisses über eine ununterbrochene Kette von Vergleichsmessungen auf nationale oder internationale Normale."
+        },
+        {
+          "wort": "Sofortmaßnahme",
+          "kurz": "Vorübergehende Maßnahme, die den Kunden vor einem bekannten Fehler schützt, bis die Ursache beseitigt ist."
+        },
+        {
+          "wort": "Abstellmaßnahme",
+          "kurz": "Maßnahme, die die Ursache eines Fehlers beseitigt und deren Wirksamkeit nachgewiesen ist."
+        },
+        {
+          "wort": "Ishikawa-Diagramm",
+          "kurz": "Fischgräten-Darstellung, die mögliche Ursachen nach Mensch, Maschine, Methode, Material und Mitwelt ordnet."
+        },
+        {
+          "wort": "Überwachungsaudit",
+          "kurz": "Jährliche Prüfung durch die Zertifizierungsstelle, ob das zertifizierte QM-System weiter wirksam angewendet wird."
+        }
+      ],
+      "formeln": [
+        {
+          "name": "Nacharbeitsquote",
+          "formel": "Nacharbeitsquote = Anzahl Nacharbeiten : Anzahl abgeschlossene Aufträge · 100",
+          "einheiten": "Ergebnis in %; Definition von „Nacharbeit“ legt der Betrieb fest",
+          "beispiel": "Rechenbeispiel: 16 : 640 · 100 = 2,5 %."
+        },
+        {
+          "name": "Zufriedenheitsanteil einer Befragung",
+          "formel": "Anteil = Anzahl zufriedene Antworten : Anzahl Antworten · 100",
+          "einheiten": "Ergebnis in %; Bezug sind die Antwortenden, nicht alle Befragten",
+          "beispiel": "Rechenbeispiel: (72 + 36) : 120 · 100 = 90 %."
+        },
+        {
+          "name": "Fehlergrenze bezogen auf den Skalenendwert",
+          "formel": "zulässige Abweichung = Skalenendwert · Fehlergrenze in % : 100",
+          "einheiten": "Abweichung in der Einheit der Messgröße, z. B. N",
+          "beispiel": "Rechenbeispiel: 8 000 N · 3 : 100 = 240 N, gültig im ganzen Messbereich."
+        }
+      ]
+    }
+  ]
+}

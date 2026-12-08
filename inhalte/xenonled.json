@@ -94,7 +94,7 @@
           "loesung": "hv",
           "erklaerung": "Xenon-Lampen zünden mit einem Hochspannungsimpuls, laut HELLA bis 30 kV (4. Generation). HELLA verlangt deshalb, vor Arbeiten am Scheinwerfer den Stecker zur Spannungsversorgung des Vorschaltgeräts abzuziehen. Schutzbrille und Handschuhe trägt man zusätzlich, weil die Lampe unter sehr hohem Druck steht." },
         { "id": "xl-2", "titel": "Lampenstrom einer D2S", "typ": "zahl", "stufe": 2,
-          "symptom": "Rechne den Strom durch eine D2S-Lampe im Betrieb aus. Datenblatt: Leistung 35 W, Brennspannung 85 V. Ergebnis in Ampere auf zwei Nachkommastellen.",
+          "symptom": "Rechenbeispiel mit den Katalogwerten von OSRAM: Rechne den Strom durch eine D2S-Lampe im Betrieb aus. Katalog: Leistung 35 W, Brennspannung 85 V. Ergebnis in Ampere auf zwei Nachkommastellen.",
           "einheit": "A", "wert": 0.411764705882,
           "fehlbilder": [
             { "wert": 2.428571428571, "warum": "U / P ist falsch umgestellt: 85 V / 35 W ergibt keinen Strom. Richtig ist I = P / U." },

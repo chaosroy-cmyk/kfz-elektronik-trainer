@@ -1765,6 +1765,30 @@
      ],
      "loesung": "b",
      "erklaerung": "Laut HELLA ist glykolbasierte Bremsflüssigkeit hygroskopisch; Feuchtigkeit gelangt vor allem durch Diffusion über Bremsschlauch und Ausgleichsbehälter hinein, und mit steigendem Wasseranteil sinkt der Siedepunkt. Der Füllstand sagt darüber nichts aus. Das Wechselintervall richtet sich nach Herstellervorgabe."
+    },
+    {
+     "id": "sv-pm-10",
+     "titel": "Wie viel Wasser ist das?",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Der Nasssiedepunkt einer Bremsflüssigkeit wird mit einem festgelegten Wasseranteil von 3,5 Gewichtsprozent bestimmt (HELLA). Wie viel Gramm Wasser enthalten 500 g Bremsflüssigkeit mit genau diesem Wasseranteil? Auf eine Nachkommastelle.",
+     "einheit": "g",
+     "wert": 17.5,
+     "fehlbilder": [
+      {
+       "wert": 175,
+       "warum": "Mit 35 % statt 3,5 % gerechnet; 3,5 % sind 0,035."
+      },
+      {
+       "wert": 1.75,
+       "warum": "Mit 0,35 % gerechnet; 3,5 % von 500 g sind 500 g · 0,035."
+      },
+      {
+       "wert": 482.5,
+       "warum": "Das ist der Anteil ohne Wasser (500 g − 17,5 g); gefragt ist das Wasser."
+      }
+     ],
+     "erklaerung": "m_Wasser = 500 g · 3,5 / 100 = 17,5 g. So wenig Wasser senkt den Siedepunkt bereits auf den Nasssiedepunkt; bei DOT 4 liegt er laut der von HELLA wiedergegebenen DOT-Klassifizierung nur noch über 155 °C statt über 230 °C trocken. Sehen kann man das nicht, messen schon: deshalb Siedepunkt oder Wassergehalt prüfen."
     }
    ]
   },

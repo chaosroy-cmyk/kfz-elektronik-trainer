@@ -255,6 +255,18 @@ td:not(:first-child){font-variant-numeric:tabular-nums}
   background:#22303e;border:1px solid var(--akzent);color:var(--text);padding:.6rem 1rem;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,.5)}
 #updateBanner{display:flex;gap:.8rem;align-items:center;justify-content:center;padding:.5rem 1rem;background:#1d2a12;border-bottom:1px solid var(--ok)}
 #updateBanner[hidden],#toast[hidden]{display:none}
+/* Paket P19: Skizzen */
+.skizze{margin:.5rem 0 1rem;padding:.6rem;border:1px solid var(--rand);border-radius:var(--radius);background:var(--flaeche2)}
+.skizze figcaption{margin-bottom:.3rem}.skizze-wrap{overflow-x:auto}.skizze svg{display:block;width:100%;min-width:480px;height:auto}
+.sk-box{fill:var(--flaeche);stroke:var(--text2);stroke-width:1.4}.sk-btext{fill:var(--text);font-size:13px;text-anchor:middle}
+.sk-ktext{fill:var(--text2);font-size:11.5px;paint-order:stroke;stroke:var(--flaeche2);stroke-width:4px;stroke-linejoin:round}
+.sk-linie{fill:none;stroke-width:2.4}
+.sk-mech{stroke:var(--text2);stroke-width:3.4}.sk-hydraulik{stroke:var(--steuer)}.sk-luft{stroke:#2bb3a3;stroke-dasharray:7 4}.sk-abgas{stroke:var(--last)}
+.sk-oel{stroke:var(--akzent)}.sk-kuehl{stroke:var(--ok)}.sk-adblue{stroke:#8f7bff}.sk-kraftstoff{stroke:#e0559a}.sk-signal{stroke:var(--warn);stroke-dasharray:3 3}.sk-ablauf{stroke:var(--text)}
+.sk-mech-f{fill:var(--text2);background:var(--text2)}.sk-hydraulik-f{fill:var(--steuer);background:var(--steuer)}.sk-luft-f{fill:#2bb3a3;background:#2bb3a3}
+.sk-abgas-f{fill:var(--last);background:var(--last)}.sk-oel-f{fill:var(--akzent);background:var(--akzent)}.sk-kuehl-f{fill:var(--ok);background:var(--ok)}
+.sk-adblue-f{fill:#8f7bff;background:#8f7bff}.sk-kraftstoff-f{fill:#e0559a;background:#e0559a}.sk-signal-f{fill:var(--warn);background:var(--warn)}.sk-ablauf-f{fill:var(--text);background:var(--text)}
+.sk-leg{display:inline-flex;align-items:center;gap:.3rem;margin-right:.8rem}.sk-leg i{display:inline-block;width:18px;height:4px;border-radius:2px}
 @media (prefers-color-scheme: light){
   :root{--bg:#f4f6f8;--flaeche:#fff;--flaeche2:#eef2f6;--rand:#cfd8e1;--text:#14202c;--text2:#4a5a6a;--akzent2:#8a5a00}
   header.top{background:#fff}
@@ -5602,6 +5614,72 @@ function inhaltZusatz(feld) {
 var OFFEN = deepFreeze(inhaltZusatz("offen"));
 var BEGRIFFE = deepFreeze(inhaltZusatz("begriffe").sort(function (a, b) { return a.wort.localeCompare(b.wort, "de"); }));
 var FORMELN = deepFreeze(inhaltZusatz("formeln"));
+/* Paket P19: Skizzen (Blockschema) zu Themen ohne Grafik. Jede Beschriftung steht im belegten Thementext (wort; ein Test
+   prüft das), Verbindungen geben nur die im Text beschriebene Reihenfolge wieder. Lage, Anschlüsse und Ausführung je
+   Fahrzeug nach Herstellerunterlage – darum trägt jede Skizze den Hinweis „vereinfacht“.
+   knoten: { id, s: Spalte, z: Zeile, text (\n = Zeilenumbruch), wort }, kanten: { von, nach, art, text?, bogen?, versatz? } */
+/* SKIZZEN-DATEN-ANFANG */
+var SKIZZEN = deepFreeze({
+  "fw-bremshydraulik": [
+    {"titel": "Kraftkette der hydraulischen Zweikreis-Bremse", "teil": "aufbau", "hinweis": "vereinfacht, ohne ABS/ESP-Hydroaggregat; Aufteilung der Bremskreise nach Herstellerunterlage", "knoten": [{"id": "p", "s": 1, "z": 0, "text": "Fußkraft am\nPedalhebel", "wort": "Pedalhebel"}, {"id": "bkv", "s": 1, "z": 1, "text": "Bremskraft-\nverstärker", "wort": "Bremskraftverstärker"}, {"id": "hz", "s": 1, "z": 2, "text": "Tandem-Haupt-\nbremszylinder", "wort": "Tandem-Hauptbremszylinder"}, {"id": "ab", "s": 2, "z": 2, "text": "Ausgleichs-\nbehälter", "wort": "Ausgleichsbehälter"}, {"id": "k1", "s": 0, "z": 3, "text": "Bremskreis 1", "wort": "Bremskreis"}, {"id": "k2", "s": 2, "z": 3, "text": "Bremskreis 2", "wort": "Bremskreis"}, {"id": "r1", "s": 0, "z": 4, "text": "Radbremsen\n(Kolben, Beläge)", "wort": "Radbremsen"}, {"id": "r2", "s": 2, "z": 4, "text": "Radbremsen\n(Kolben, Beläge)", "wort": "Radbremsen"}], "kanten": [{"von": "p", "nach": "bkv", "art": "mech"}, {"von": "bkv", "nach": "hz", "art": "mech", "text": "verstärkte Kraft"}, {"von": "ab", "nach": "hz", "art": "hydraulik"}, {"von": "hz", "nach": "k1", "art": "hydraulik"}, {"von": "hz", "nach": "k2", "art": "hydraulik"}, {"von": "k1", "nach": "r1", "art": "hydraulik"}, {"von": "k2", "nach": "r2", "art": "hydraulik"}]}],
+  "fw-druckluft": [
+    {"titel": "Weg der Druckluft im Zugfahrzeug", "teil": "aufbau", "hinweis": "vereinfacht; Druckregler, Lufttrockner und Mehrkreisschutzventil sind oft eine Luftaufbereitungseinheit (APU)", "knoten": [{"id": "ko", "s": 0, "z": 0, "text": "Kompressor", "wort": "Kompressor"}, {"id": "dr", "s": 1, "z": 0, "text": "Druckregler", "wort": "Druckregler"}, {"id": "lt", "s": 2, "z": 0, "text": "Lufttrockner", "wort": "Lufttrockner"}, {"id": "mk", "s": 2, "z": 1, "text": "Mehrkreis-\nschutzventil", "wort": "Mehrkreisschutzventil"}, {"id": "v1", "s": 0, "z": 2, "text": "Vorratsbehälter\nKreis 1", "wort": "Vorratsbehälter"}, {"id": "v2", "s": 1, "z": 2, "text": "Vorratsbehälter\nKreis 2", "wort": "Vorratsbehälter"}, {"id": "k34", "s": 2, "z": 2, "text": "Kreise 3 und 4\n(nachgeschaltet)", "wort": "nachgeschaltet"}, {"id": "bv", "s": 0, "z": 3, "text": "Betriebsbrems-\nventil (2-kreisig)", "wort": "Betriebsbremsventil"}, {"id": "rv", "s": 1, "z": 3, "text": "Relaisventil", "wort": "Relaisventil"}, {"id": "bz", "s": 2, "z": 3, "text": "Bremszylinder", "wort": "Bremszylinder"}], "kanten": [{"von": "ko", "nach": "dr", "art": "luft"}, {"von": "dr", "nach": "lt", "art": "luft"}, {"von": "lt", "nach": "mk", "art": "luft"}, {"von": "mk", "nach": "v1", "art": "luft"}, {"von": "mk", "nach": "v2", "art": "luft"}, {"von": "mk", "nach": "k34", "art": "luft"}, {"von": "v1", "nach": "bv", "art": "luft"}, {"von": "v2", "nach": "bv", "art": "luft"}, {"von": "bv", "nach": "rv", "art": "luft", "text": "steuert"}, {"von": "rv", "nach": "bz", "art": "luft"}]}],
+  "mt-aufladung": [
+    {"titel": "Luft- und Abgasweg beim Abgasturbolader", "teil": "aufbau", "hinweis": "vereinfacht; Lage von Drosselklappe und Ladeluftkühler je nach Motor; VTG statt Wastegate siehe Text", "knoten": [{"id": "sa", "s": 0, "z": 0, "text": "Saugseite\n(Frischluft)", "wort": "Saugseite"}, {"id": "ve", "s": 1, "z": 0, "text": "Verdichter", "wort": "Verdichter"}, {"id": "llk", "s": 2, "z": 0, "text": "Ladeluft-\nkühler", "wort": "Ladeluftkühler"}, {"id": "suv", "s": 0, "z": 1, "text": "Schubumluft-\nventil (Otto)", "wort": "Schubumluftventil"}, {"id": "mo", "s": 2, "z": 1, "text": "Zylinder\n(Einlass → Auslass)", "wort": "Einlass"}, {"id": "aa", "s": 0, "z": 2, "text": "Abgasanlage", "wort": "Abgasanlage"}, {"id": "tu", "s": 1, "z": 2, "text": "Turbine", "wort": "Turbine"}, {"id": "wg", "s": 2, "z": 2, "text": "Wastegate\n(Bypassklappe)", "wort": "Wastegate"}], "kanten": [{"von": "sa", "nach": "ve", "art": "luft"}, {"von": "ve", "nach": "llk", "art": "luft"}, {"von": "llk", "nach": "mo", "art": "luft"}, {"von": "ve", "nach": "suv", "art": "luft", "text": "im Schub"}, {"von": "suv", "nach": "sa", "art": "luft"}, {"von": "mo", "nach": "tu", "art": "abgas"}, {"von": "mo", "nach": "wg", "art": "abgas"}, {"von": "wg", "nach": "aa", "art": "abgas", "bogen": -0.9}, {"von": "tu", "nach": "aa", "art": "abgas"}, {"von": "tu", "nach": "ve", "art": "mech", "text": "Welle"}]}],
+  "mt-schmierung-kuehlung": [
+    {"titel": "Ölkreislauf der Druckumlaufschmierung", "teil": "aufbau", "hinweis": "vereinfacht, Reihenfolge wie im Text; Ölkühler und Lage des Öldruckschalters je nach Motor", "knoten": [{"id": "ow", "s": 0, "z": 1, "text": "Ölwanne", "wort": "Ölwanne"}, {"id": "op", "s": 0, "z": 0, "text": "Pumpe mit\nDruckregelventil", "wort": "Pumpe mit Druckregelventil"}, {"id": "of", "s": 1, "z": 0, "text": "Filter mit\nUmgehungsventil", "wort": "Filter mit Umgehungsventil"}, {"id": "hk", "s": 2, "z": 0, "text": "Hauptölkanal", "wort": "Hauptölkanal"}, {"id": "ss", "s": 2, "z": 1, "text": "Schmierstellen\n(z. B. Gleitlager)", "wort": "Schmierstellen"}, {"id": "ds", "s": 3, "z": 0, "text": "Öldruckschalter", "wort": "Öldruckschalter"}, {"id": "kl", "s": 3, "z": 1, "text": "Kontrollleuchte", "wort": "Kontrollleuchte"}], "kanten": [{"von": "ow", "nach": "op", "art": "oel"}, {"von": "op", "nach": "of", "art": "oel"}, {"von": "of", "nach": "hk", "art": "oel"}, {"von": "hk", "nach": "ss", "art": "oel"}, {"von": "ss", "nach": "ow", "art": "oel", "text": "Rücklauf"}, {"von": "hk", "nach": "ds", "art": "oel", "text": "Öldruck"}, {"von": "ds", "nach": "kl", "art": "signal"}]},
+    {"titel": "Kühlkreislauf mit Thermostat", "teil": "aufbau", "hinweis": "vereinfacht; Ausgleichsbehälter, Heizung und Anschlüsse je nach Motor", "knoten": [{"id": "pu", "s": 0, "z": 0, "text": "Kühlmittelpumpe", "wort": "Kühlmittelpumpe"}, {"id": "mo", "s": 1, "z": 0, "text": "Motor", "wort": "Motor"}, {"id": "th", "s": 2, "z": 0, "text": "Thermostat\n(Dehnstoff)", "wort": "Thermostat"}, {"id": "ku", "s": 1, "z": 1, "text": "Kühler", "wort": "Kühler"}, {"id": "lu", "s": 2, "z": 1, "text": "Lüfter", "wort": "Lüfter"}], "kanten": [{"von": "pu", "nach": "mo", "art": "kuehl"}, {"von": "mo", "nach": "th", "art": "kuehl"}, {"von": "th", "nach": "ku", "art": "kuehl", "text": "warm: offen"}, {"von": "ku", "nach": "pu", "art": "kuehl"}, {"von": "th", "nach": "pu", "art": "kuehl", "text": "Kurzschlusskreislauf", "bogen": 0.8}, {"von": "lu", "nach": "ku", "art": "luft"}]}],
+  "mt-abgas": [
+    {"titel": "Ottomotor: Lambdaregelung und Abgasrückführung", "teil": "aufbau", "hinweis": "vereinfacht; Anzahl und Lage der Sonden und Katalysatoren je nach Fahrzeug", "knoten": [{"id": "mo", "s": 0, "z": 0, "text": "Motor", "wort": "Motor"}, {"id": "l1", "s": 1, "z": 0, "text": "Lambdasonde vor Kat.\n(Regelsonde)", "wort": "Regelsonde"}, {"id": "tw", "s": 2, "z": 0, "text": "Dreiwege-\nkatalysator", "wort": "Dreiwegekatalysator"}, {"id": "l2", "s": 2, "z": 1, "text": "Lambdasonde nach Kat.\n(Diagnosesonde)", "wort": "Diagnosesonde"}, {"id": "agr", "s": 0, "z": 1, "text": "AGR-Ventil", "wort": "AGR-Ventil"}], "kanten": [{"von": "mo", "nach": "l1", "art": "abgas"}, {"von": "l1", "nach": "tw", "art": "abgas"}, {"von": "tw", "nach": "l2", "art": "abgas"}, {"von": "mo", "nach": "agr", "art": "abgas", "text": "Teil des Abgases", "versatz": 40}, {"von": "agr", "nach": "mo", "art": "abgas", "text": "zurück", "versatz": 40}]},
+    {"titel": "Dieselmotor: SCR-System", "teil": "aufbau", "hinweis": "vereinfacht; Lage von DOC, DPF und SCR-Katalysator je nach Fahrzeug", "knoten": [{"id": "ta", "s": 0, "z": 0, "text": "AdBlue-Tank", "wort": "Tank"}, {"id": "pu", "s": 1, "z": 0, "text": "Pumpe", "wort": "Pumpe"}, {"id": "do", "s": 2, "z": 0, "text": "Dosiermodul", "wort": "Dosiermodul"}, {"id": "mi", "s": 2, "z": 1, "text": "Mischer\n(im Abgas)", "wort": "Mischer"}, {"id": "scr", "s": 1, "z": 1, "text": "SCR-Katalysator\n(NOx → N2 + H2O)", "wort": "SCR-Katalysator"}], "kanten": [{"von": "ta", "nach": "pu", "art": "adblue"}, {"von": "pu", "nach": "do", "art": "adblue"}, {"von": "do", "nach": "mi", "art": "adblue", "text": "eingespritzt"}, {"von": "mi", "nach": "scr", "art": "abgas", "text": "Ammoniak"}]}],
+  "mt-kraftstoff": [
+    {"titel": "Benzin-Direkteinspritzung: Nieder- und Hochdruckkreis", "teil": "aufbau", "hinweis": "vereinfacht; Bauteile und Druckregelung je nach System nach Herstellerunterlage", "knoten": [{"id": "ep", "s": 0, "z": 0, "text": "Elektrische Kraft-\nstoffpumpe im Tank", "wort": "Elektrische Kraftstoffpumpe im Tank"}, {"id": "kf", "s": 1, "z": 0, "text": "Kraftstofffilter", "wort": "Kraftstofffilter"}, {"id": "nd", "s": 2, "z": 0, "text": "Niederdrucksensor\n(Vorlaufleitung)", "wort": "Niederdrucksensor"}, {"id": "hp", "s": 2, "z": 1, "text": "Hochdruckpumpe mit\nMengensteuerventil", "wort": "Mengensteuerventil"}, {"id": "nw", "s": 3, "z": 1, "text": "Nockenwelle", "wort": "Nockenwelle"}, {"id": "ev", "s": 1, "z": 2, "text": "Hochdruck-\nEinspritzventile", "wort": "Hochdruck-Einspritzventile"}, {"id": "ra", "s": 2, "z": 2, "text": "Rail mit\nHochdrucksensor", "wort": "Hochdrucksensor"}, {"id": "sg", "s": 3, "z": 2, "text": "Motorsteuergerät", "wort": "Motorsteuergerät"}], "kanten": [{"von": "ep", "nach": "kf", "art": "kraftstoff"}, {"von": "kf", "nach": "nd", "art": "kraftstoff"}, {"von": "nd", "nach": "hp", "art": "kraftstoff"}, {"von": "nw", "nach": "hp", "art": "mech"}, {"von": "hp", "nach": "ra", "art": "kraftstoff", "text": "Hochdruck"}, {"von": "ra", "nach": "ev", "art": "kraftstoff"}, {"von": "ra", "nach": "sg", "art": "signal", "text": "Istdruck"}, {"von": "sg", "nach": "hp", "art": "signal", "text": "regelt"}]}],
+  "ek-fahrwerkregelsysteme": [
+    {"titel": "ABS und ESP: Signalweg", "teil": "aufbau", "hinweis": "vereinfacht; Sensoren und Aufbau je nach System", "knoten": [{"id": "rd", "s": 0, "z": 0, "text": "Raddrehzahl-\nsensoren (je Rad)", "wort": "Raddrehzahlsensoren"}, {"id": "lw", "s": 1, "z": 0, "text": "Lenkwinkelsensor\n(ESP)", "wort": "Lenkwinkelsensor"}, {"id": "gq", "s": 2, "z": 0, "text": "Gierraten- und Quer-\nbeschleunigungs-\nsensor (ESP)", "wort": "Gierraten- und Querbeschleunigungssensor"}, {"id": "sg", "s": 1, "z": 1, "text": "Steuergerät", "wort": "Steuergerät"}, {"id": "ha", "s": 1, "z": 2, "text": "Hydroaggregat\n(Ventile je Rad,\nRückförderpumpe)", "wort": "Hydroaggregat"}], "kanten": [{"von": "rd", "nach": "sg", "art": "signal"}, {"von": "lw", "nach": "sg", "art": "signal"}, {"von": "gq", "nach": "sg", "art": "signal"}, {"von": "sg", "nach": "ha", "art": "signal", "text": "steuert"}]}],
+  "sv-annahme": [
+    {"titel": "Ablauf von der Annahme bis zur Übergabe", "teil": "aufbau", "hinweis": "Reihenfolge wie im Text", "knoten": [{"id": "a", "s": 0, "z": 0, "text": "Dialogannahme", "wort": "Dialogannahme"}, {"id": "b", "s": 1, "z": 0, "text": "Arbeitsauftrag", "wort": "Arbeitsauftrag"}, {"id": "c", "s": 2, "z": 0, "text": "Durchführung (bei\nMehraufwand Kunden\ninformieren)", "wort": "Durchführung"}, {"id": "d", "s": 2, "z": 1, "text": "Endabnahme\n(intern)", "wort": "Endabnahme"}, {"id": "e", "s": 1, "z": 1, "text": "Übergabe", "wort": "Übergabe"}], "kanten": [{"von": "a", "nach": "b", "art": "ablauf"}, {"von": "b", "nach": "c", "art": "ablauf"}, {"von": "c", "nach": "d", "art": "ablauf"}, {"von": "d", "nach": "e", "art": "ablauf"}]}],
+  "ek-obd": [
+    {"titel": "Diagnosestrategie mit dem Fehlerspeicher", "teil": "fehler", "hinweis": "Reihenfolge wie im Text", "knoten": [{"id": "a", "s": 0, "z": 0, "text": "Beanstandung\ngenau aufnehmen", "wort": "Beanstandung genau aufnehmen"}, {"id": "b", "s": 1, "z": 0, "text": "alle Fehlerspeicher\nmit Freeze Frame\nsichern", "wort": "Freeze Frame sichern"}, {"id": "c", "s": 1, "z": 1, "text": "Istwerte und\nPlausibilität", "wort": "Istwerte und Plausibilität"}, {"id": "d", "s": 0, "z": 1, "text": "gezielt messen\n(Schaltplan, Pin)", "wort": "gezielt messen"}, {"id": "e", "s": 0, "z": 2, "text": "Ursache beheben", "wort": "Ursache beheben"}, {"id": "f", "s": 1, "z": 2, "text": "löschen", "wort": "löschen"}, {"id": "g", "s": 1, "z": 3, "text": "Fahrzyklus", "wort": "Fahrzyklus"}, {"id": "h", "s": 0, "z": 3, "text": "erneut auslesen\nund dokumentieren", "wort": "erneut auslesen und dokumentieren"}], "kanten": [{"von": "a", "nach": "b", "art": "ablauf"}, {"von": "b", "nach": "c", "art": "ablauf"}, {"von": "c", "nach": "d", "art": "ablauf"}, {"von": "d", "nach": "e", "art": "ablauf"}, {"von": "e", "nach": "f", "art": "ablauf"}, {"von": "f", "nach": "g", "art": "ablauf"}, {"von": "g", "nach": "h", "art": "ablauf"}]}],
+  "sv-gewaehrleistung": [
+    {"titel": "Ablauf bei einer Reklamation", "teil": "fehler", "hinweis": "Reihenfolge wie im Text", "knoten": [{"id": "a", "s": 0, "z": 0, "text": "Vertrag und Vertrags-\npartner klären", "wort": "Vertragspartner klären"}, {"id": "b", "s": 1, "z": 0, "text": "Fristen prüfen", "wort": "Fristen prüfen"}, {"id": "c", "s": 1, "z": 1, "text": "Mangel technisch\nuntersuchen", "wort": "Mangel technisch untersuchen"}, {"id": "d", "s": 0, "z": 1, "text": "Abhilfe anbieten\n(Wahlrecht erklären)", "wort": "Abhilfe anbieten"}, {"id": "e", "s": 0, "z": 2, "text": "danach: Preis-\nminderung oder\nAuflösung", "wort": "Preisminderung oder Auflösung"}, {"id": "f", "s": 1, "z": 2, "text": "alles dokumentieren", "wort": "alles dokumentieren"}], "kanten": [{"von": "a", "nach": "b", "art": "ablauf"}, {"von": "b", "nach": "c", "art": "ablauf"}, {"von": "c", "nach": "d", "art": "ablauf"}, {"von": "d", "nach": "e", "art": "ablauf"}, {"von": "e", "nach": "f", "art": "ablauf"}]}]
+});
+/* SKIZZEN-DATEN-ENDE */
+var SKIZZEN_ARTEN = deepFreeze({ mech: "mechanisch", hydraulik: "Hydraulik", luft: "Luft", abgas: "Abgas", oel: "Motoröl",
+  kuehl: "Kühlmittel", adblue: "AdBlue", kraftstoff: "Kraftstoff", signal: "elektrisches Signal", ablauf: "Ablauf" });
+var SKIZZE_MASS = deepFreeze({ zelleB: 210, zelleH: 92, boxB: 160, boxH: 52, rand: 24 });
+/** Geometrie einer Skizze: Kästen im Raster, Verbindungen vom Kastenrand zum Kastenrand (gerade, parallel versetzt oder als Bogen).
+    bogen: Ausbiegung in Zeilenhöhen (Vorzeichen = Seite), versatz: Parallelverschiebung in px. */
+function skizzeLayout(sk) {
+  var M = SKIZZE_MASS, by = {}, sMax = 0, zMax = 0, r = function (x) { return Math.round(x * 10) / 10; };
+  sk.knoten.forEach(function (k) { sMax = Math.max(sMax, k.s); zMax = Math.max(zMax, k.z); });
+  var boxen = sk.knoten.map(function (k) {
+    var b = { id: k.id, x: M.rand + k.s * M.zelleB + (M.zelleB - M.boxB) / 2, y: M.rand + k.z * M.zelleH + (M.zelleH - M.boxH) / 2,
+              w: M.boxB, h: M.boxH, zeilen: k.text.split("\n") };
+    by[k.id] = b; return b;
+  });
+  var mitte = function (b, n, v) { return { x: b.x + b.w / 2 + n.x * v, y: b.y + b.h / 2 + n.y * v }; };
+  /* Schnitt der Strecke c → p mit dem Rand des Kastens b */
+  var randPunkt = function (b, c, p) {
+    var dx = p.x - c.x, dy = p.y - c.y, ox = c.x - (b.x + b.w / 2), oy = c.y - (b.y + b.h / 2);
+    var tx = dx ? ((dx > 0 ? b.w / 2 : -b.w / 2) - ox) / dx : Infinity, ty = dy ? ((dy > 0 ? b.h / 2 : -b.h / 2) - oy) / dy : Infinity;
+    var t = Math.min(tx, ty); return { x: c.x + dx * t, y: c.y + dy * t };
+  };
+  var kanten = sk.kanten.map(function (e) {
+    var a = by[e.von], b = by[e.nach], A = mitte(a, { x: 0, y: 0 }, 0), B = mitte(b, { x: 0, y: 0 }, 0);
+    var dx = B.x - A.x, dy = B.y - A.y, L = Math.sqrt(dx * dx + dy * dy), n = { x: -dy / L, y: dx / L };
+    var ca = mitte(a, n, e.versatz || 0), cb = mitte(b, n, e.versatz || 0);
+    var ctrl = { x: (ca.x + cb.x) / 2 + n.x * (e.bogen || 0) * M.zelleH, y: (ca.y + cb.y) / 2 + n.y * (e.bogen || 0) * M.zelleH };
+    var p0 = randPunkt(a, ca, e.bogen ? ctrl : cb), p1 = randPunkt(b, cb, e.bogen ? ctrl : ca);
+    var lab = e.bogen ? { x: 0.25 * p0.x + 0.5 * ctrl.x + 0.25 * p1.x, y: 0.25 * p0.y + 0.5 * ctrl.y + 0.25 * p1.y } : { x: (p0.x + p1.x) / 2, y: (p0.y + p1.y) / 2 };
+    /* Beschriftung senkrechter Linien neben die Linie: rechts, bei Versatz nach links auf die linke Seite */
+    var anker = "middle";
+    if (!e.bogen && Math.abs(dx) < Math.abs(dy)) { var links = n.x * (e.versatz || 0) < 0; anker = links ? "end" : "start"; lab.x += links ? -7 : 7; lab.y += 8; }
+    return { von: e.von, nach: e.nach, art: e.art, text: e.text || null, p0: { x: r(p0.x), y: r(p0.y) }, p1: { x: r(p1.x), y: r(p1.y) },
+             d: "M" + r(p0.x) + " " + r(p0.y) + (e.bogen ? " Q" + r(ctrl.x) + " " + r(ctrl.y) + " " : " L") + r(p1.x) + " " + r(p1.y),
+             tx: r(lab.x), ty: r(lab.y), anker: anker };
+  });
+  return { b: 2 * M.rand + (sMax + 1) * M.zelleB, h: 2 * M.rand + (zMax + 1) * M.zelleH, boxen: boxen, kanten: kanten };
+}
 /** Maßstab der App für offene Aufgaben (keine Note: die Prüfungsordnung nennt keinen Punkteschlüssel):
     alle Erwartungspunkte = vollständig, mindestens zwei Drittel = überwiegend, sonst lückenhaft. */
 function offenStufe(n, erfuellt) { return erfuellt >= n ? "vollstaendig" : erfuellt * 3 >= n * 2 ? "ueberwiegend" : "lueckenhaft"; }
@@ -5735,7 +5813,7 @@ var KERN = {
   MEISTERARBEIT: MEISTERARBEIT, MA_LEITFRAGEN: MA_LEITFRAGEN, MA_ARBEITSKARTE: MA_ARBEITSKARTE, leAufbauen: leAufbauen, meisterarbeitLEs: meisterarbeitLEs,
   zeitplanPruefen: zeitplanPruefen, selbstAuswerten: selbstAuswerten,
   LANGFAELLE: LANGFAELLE, langfallBelege: langfallBelege, langfallAuswerten: langfallAuswerten,
-  OFFEN: OFFEN, BEGRIFFE: BEGRIFFE, FORMELN: FORMELN, offenStufe: offenStufe, offenBewerten: offenBewerten,
+  OFFEN: OFFEN, BEGRIFFE: BEGRIFFE, FORMELN: FORMELN, SKIZZEN: SKIZZEN, SKIZZEN_ARTEN: SKIZZEN_ARTEN, skizzeLayout: skizzeLayout, offenStufe: offenStufe, offenBewerten: offenBewerten,
   LERNPLAN: LERNPLAN, datumTag: datumTag, lernplan: lernplan, suchNorm: suchNorm, suchTreffer: suchTreffer,
   PROBE_STRENG: PROBE_STRENG, offenZiehen: offenZiehen, strengBewerten: strengBewerten, standVon: standVon, AMPEL: AMPEL, ampel: ampel
 };
@@ -6603,6 +6681,27 @@ function formelnHTML(l) {
     return "<dt>" + esc(x.name) + "</dt><dd><code class='formel'>" + esc(x.formel) + "</code><br><span class='klein'>" + esc(x.einheiten) + "</span><br>" + esc(x.beispiel) + "</dd>";
   }).join("") + "</dl>";
 }
+/* Paket P19: Skizze als SVG (Geometrie aus K.skizzeLayout); Text als echte Textknoten, damit Suche und Vorlesen funktionieren */
+function skizzeSVG(sk, nr) {
+  var g = K.skizzeLayout(sk), arten = {};
+  g.kanten.forEach(function (k) { arten[k.art] = true; });
+  var marker = Object.keys(arten).map(function (a) {
+    return "<marker id='sk" + nr + "-" + a + "' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z' class='sk-" + a + "-f'/></marker>"; }).join("");
+  var kanten = g.kanten.map(function (k) {
+    return "<path d='" + k.d + "' class='sk-linie sk-" + k.art + "' marker-end='url(#sk" + nr + "-" + k.art + ")'/>" +
+      (k.text ? "<text x='" + k.tx + "' y='" + (k.ty - 4) + "' class='sk-ktext' text-anchor='" + k.anker + "'>" + esc(k.text) + "</text>" : ""); }).join("");
+  var boxen = g.boxen.map(function (b) {
+    var y0 = b.y + b.h / 2 - (b.zeilen.length - 1) * 8 + 5;
+    return "<rect x='" + b.x + "' y='" + b.y + "' width='" + b.w + "' height='" + b.h + "' rx='8' class='sk-box'/>" +
+      "<text class='sk-btext' x='" + (b.x + b.w / 2) + "'>" + b.zeilen.map(function (z, i) { return "<tspan x='" + (b.x + b.w / 2) + "' y='" + (y0 + i * 16) + "'>" + esc(z) + "</tspan>"; }).join("") + "</text>"; }).join("");
+  var legende = Object.keys(arten).map(function (a) { return "<span class='sk-leg'><i class='sk-" + a + "-f'></i>" + esc(K.SKIZZEN_ARTEN[a]) + "</span>"; }).join("");
+  return "<figure class='skizze'><figcaption><b>Skizze: " + esc(sk.titel) + "</b></figcaption><div class='skizze-wrap'>" +
+    "<svg viewBox='0 0 " + g.b + " " + g.h + "' style='max-width:" + Math.round(g.b * 1.25) + "px' role='img' aria-label='" + esc("Skizze: " + sk.titel) + "'><defs>" + marker + "</defs>" + kanten + boxen + "</svg></div>" +
+    "<p class='klein'>" + legende + "<br>Schema, " + esc(sk.hinweis) + ". Beschriftungen aus dem Thementext unten.</p></figure>";
+}
+function skizzenHTML(id, teil) {
+  return (K.SKIZZEN[id] || []).filter(function (x) { return x.teil === teil; }).map(function (x, i) { return skizzeSVG(x, id.replace(/[^a-z0-9]/g, "") + teil + i); }).join("");
+}
 K.INHALTE.forEach(function (d) {
   d.themen.forEach(function (t) {
     var q = "<details class='quellen'><summary>Quellen dieses Themas (" + t.quellen.length + ")</summary><ul>" +
@@ -6610,7 +6709,8 @@ K.INHALTE.forEach(function (d) {
     var bg = (t.begriffe || []).length ? "<details class='begriffe'><summary>Fachbegriffe (" + t.begriffe.length + ")</summary><dl>" + t.begriffe.map(function (b) {
       return "<dt>" + esc(b.wort) + "</dt><dd>" + esc(b.kurz) + "</dd>"; }).join("") + "</dl></details>" : "";
     var fm = (t.formeln || []).length ? "<details class='begriffe'><summary>Formeln (" + t.formeln.length + ")</summary>" + formelnHTML(t.formeln) + "</details>" : "";
-    THEMEN.push({ id: t.id, titel: t.titel, gebiet: t.gebiet, hv: !!t.hv, animation: t.animation, funktion: t.funktion + bg + fm + q, aufbau: t.aufbau + q, fehler: t.fehler + q,
+    THEMEN.push({ id: t.id, titel: t.titel, gebiet: t.gebiet, hv: !!t.hv, animation: t.animation, funktion: skizzenHTML(t.id, "funktion") + t.funktion + bg + fm + q,
+                  aufbau: skizzenHTML(t.id, "aufbau") + t.aufbau + q, fehler: skizzenHTML(t.id, "fehler") + t.fehler + q,
                   offen: K.OFFEN.filter(function (o) { return o.thema === t.id; }) });
   });
 });

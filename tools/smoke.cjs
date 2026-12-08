@@ -1004,6 +1004,14 @@ server.listen(0, "127.0.0.1", async () => {
     pruefe(/§ 5 Abs. 2 Z 3/.test(await txt("main")) && !/undefined|NaN/.test(await txt("main")), "Modul 1 A: Prüfauftrag mit drei Lernergebnissen");
     await p.evaluate((alt) => { const k = "kfz-elektronik-trainer.v1", x = JSON.parse(localStorage.getItem(k)); x.meisterarbeit = alt; localStorage.setItem(k, JSON.stringify(x)); }, maAlt);
     await p.evaluate(() => history.replaceState(null, "", "#/")); await p.reload(); await p.waitForSelector("main h2");
+    // P19: Skizzen – jede Skizze erscheint im richtigen Reiter, mit Kästen, ohne leere Werte und ohne Fehler in der Konsole
+    const skListe = await p.evaluate(() => Object.keys(window.KERN.SKIZZEN).flatMap((id) => window.KERN.SKIZZEN[id].map((x) => [id, x.teil, x.knoten.length])));
+    for (const [skId, skTeil, skN] of skListe) {
+      await p.goto(base + "index.html#/thema/" + skId + "/" + skTeil); await p.waitForSelector(".skizze svg");
+      const skOk = await p.evaluate((n) => { const f = [...document.querySelectorAll(".skizze")]; const r = f[0].querySelector("svg").getBoundingClientRect();
+        return f.some((x) => x.querySelectorAll("rect.sk-box").length === n) && r.width > 200 && r.height > 50 && !f.some((x) => /NaN|undefined/.test(x.outerHTML)); }, skN);
+      pruefe(skOk, "Skizze " + skId + " (" + skTeil + ") gezeichnet");
+    }
     // M10: Lange Prüfungsfälle Modul 3
     await p.goto(base + "index.html#/langfall"); await p.waitForSelector(".karten");
     pruefe((await p.$$("a.karte[href^='#/langfall/']")).length === 5, "Lange Prüfungsfälle: 5 Fälle in der Liste");

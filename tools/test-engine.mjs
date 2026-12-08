@@ -1705,3 +1705,44 @@ test("Paket P18: Modul 1 A – Lernergebnisse, Kriterien und Zeiten nach § 5", 
   assert.equal(z.status, "passt"); assert.equal(z.reserve, 0);
   assert.equal(K.zeitplanPruefen("m1a", les, { [les[0].id]: 100, [les[1].id]: 120, [les[2].id]: 30 }).status, "ueberEnde");
 });
+
+test("Paket P19: Skizzen – Beschriftung aus dem Thementext, Verbindungen und Geometrie stimmig", () => {
+  const themen = new Map(); K.INHALTE.forEach((d) => d.themen.forEach((t) => themen.set(t.id, t)));
+  const ids = Object.keys(K.SKIZZEN); assert.ok(ids.length >= 7, "mindestens 7 Themen mit Skizze");
+  const M = K.SKIZZE_MASS || { rand: 0 };
+  for (const id of ids) {
+    const t = themen.get(id); assert.ok(t, id + ": Thema der Skizze fehlt");
+    const text = K.suchNorm(t.funktion + " " + t.aufbau + " " + t.fehler);
+    for (const sk of K.SKIZZEN[id]) {
+      const wo = id + " / " + sk.titel;
+      assert.ok(["funktion", "aufbau", "fehler"].includes(sk.teil), wo + ": teil");
+      assert.match(sk.hinweis, /vereinfacht|Reihenfolge wie im Text/, wo + ": Hinweis „vereinfacht“ fehlt");
+      const knoten = new Map(), zellen = new Set();
+      for (const k of sk.knoten) {
+        assert.ok(!knoten.has(k.id), wo + ": Knoten doppelt " + k.id); knoten.set(k.id, k);
+        assert.ok(!zellen.has(k.s + "/" + k.z), wo + ": zwei Kästen in derselben Zelle"); zellen.add(k.s + "/" + k.z);
+        assert.ok(k.text && k.wort, wo + ": Text und Prüfwort");
+        const zl = k.text.split("\n"); assert.ok(zl.length <= 3 && zl.every((z) => z.length <= 21), wo + ": Text passt nicht in den Kasten: " + k.text);
+        // keine neue Fachaussage: das Prüfwort jedes Kastens steht im belegten Thementext
+        assert.ok(text.includes(K.suchNorm(k.wort)), wo + ": „" + k.wort + "“ steht nicht im Thementext");
+      }
+      for (const e of sk.kanten) {
+        assert.ok(knoten.has(e.von) && knoten.has(e.nach) && e.von !== e.nach, wo + ": Verbindung " + e.von + " → " + e.nach);
+        assert.ok(K.SKIZZEN_ARTEN[e.art], wo + ": Art " + e.art);
+      }
+      const g = K.skizzeLayout(sk), box = new Map(g.boxen.map((b) => [b.id, b]));
+      for (const b of g.boxen) assert.ok(b.x >= 0 && b.y >= 0 && b.x + b.w <= g.b && b.y + b.h <= g.h, wo + ": Kasten außerhalb");
+      const amRand = (b, p) => (Math.abs(p.x - b.x) < 0.6 || Math.abs(p.x - b.x - b.w) < 0.6) && p.y >= b.y - 0.6 && p.y <= b.y + b.h + 0.6 ||
+                               (Math.abs(p.y - b.y) < 0.6 || Math.abs(p.y - b.y - b.h) < 0.6) && p.x >= b.x - 0.6 && p.x <= b.x + b.w + 0.6;
+      for (const k of g.kanten) {
+        assert.ok(amRand(box.get(k.von), k.p0) && amRand(box.get(k.nach), k.p1), wo + ": Linie " + k.von + " → " + k.nach + " beginnt oder endet nicht am Kastenrand");
+        assert.ok(!/NaN|Infinity/.test(k.d), wo + ": Pfad");
+        if (k.text) assert.ok(k.ty - 14 >= 0 && k.ty <= g.h && k.tx >= 0 && k.tx <= g.b, wo + ": Beschriftung „" + k.text + "“ außerhalb");
+      }
+    }
+  }
+  // Geometrie an einem Rechenbeispiel: zwei Kästen nebeneinander, Linie vom rechten Rand des ersten zum linken Rand des zweiten
+  const g = K.skizzeLayout({ knoten: [{ id: "a", s: 0, z: 0, text: "A" }, { id: "b", s: 1, z: 0, text: "B" }], kanten: [{ von: "a", nach: "b", art: "ablauf" }] });
+  const [a, b] = g.boxen;
+  assert.deepEqual([g.kanten[0].p0.x, g.kanten[0].p1.x, g.kanten[0].p0.y], [a.x + a.w, b.x, a.y + a.h / 2]);
+});

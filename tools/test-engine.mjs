@@ -1738,6 +1738,8 @@ test("Paket P19: Skizzen – Beschriftung aus dem Thementext, Verbindungen und G
         assert.ok(amRand(box.get(k.von), k.p0) && amRand(box.get(k.nach), k.p1), wo + ": Linie " + k.von + " → " + k.nach + " beginnt oder endet nicht am Kastenrand");
         assert.ok(!/NaN|Infinity/.test(k.d), wo + ": Pfad");
         if (k.text) assert.ok(k.ty - 14 >= 0 && k.ty <= g.h && k.tx >= 0 && k.tx <= g.b, wo + ": Beschriftung „" + k.text + "“ außerhalb");
+        // waagrechte Linie: Beschriftung (etwa 6,5 px je Zeichen bei 11,5 px Schrift) muss zwischen die Kästen passen
+        if (k.text && k.anker === "middle" && Math.abs(k.p1.y - k.p0.y) < 1) assert.ok(k.text.length * 6.5 <= Math.abs(k.p1.x - k.p0.x) + 8, wo + ": Beschriftung „" + k.text + "“ zu lang für die Linie");
       }
     }
   }

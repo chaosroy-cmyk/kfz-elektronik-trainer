@@ -1,0 +1,1529 @@
+{
+ "bereich": "elektrik",
+ "quellen": {
+  "el-ck-r121": "UN-Regelung Nr. 121 (Anordnung und Kennzeichnung der Handbetätigungseinrichtungen, Kontrollleuchten und Anzeiger), deutsche Fassung ABl. L 5 vom 8.1.2016, S. 9 [2016/18], Stand Änderungsserie 01 (spätere Ergänzungen möglich), abgerufen über das Amt für Veröffentlichungen der EU: https://op.europa.eu/de/publication-detail/-/publication/0ba565c5-b5cd-11e5-8d3c-01aa75ed71a1",
+  "el-ck-r39": "UN-Regelung Nr. 39 (Geschwindigkeitsmess- und Kilometerzähleinrichtung einschließlich ihres Einbaus), deutsche Fassung ABl. L 2025/1902 vom 26.9.2025, Änderungsserie 02 : https://eur-lex.europa.eu/eli/reg/2025/1902/oj",
+  "el-ck-r30": "UN-Regelung Nr. 30 (Luftreifen für Kraftfahrzeuge und Anhänger), deutsche Fassung ABl. L 201 vom 30.7.2008, Absatz 6.1.2 : https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:42008X0730(01)",
+  "el-ck-kfg": "Kraftfahrgesetz 1967 (KFG 1967) § 24, RIS, tagesaktuelle Fassung vom 08.12.2026 : https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384&Paragraf=24",
+  "el-ck-pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV) Anlage 6 (Katalog der Prüfpositionen), Positionen 4.9, 7.8 und 7.11, RIS, Fassung vom 08.12.2026 : https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794&Anlage=6",
+  "el-ck-tcs": "TCS Mobilitätsberatung (Touring Club Schweiz), „Wichtige Kontrollleuchten im Überblick“, Doctech 5293.01.de, 12.07.2016 : https://www.tcs.ch/mam/Digital-Media/PDF/Booklets/Kontrollleuchten.pdf",
+  "el-ck-oeamtc": "ÖAMTC, Presseinformation „Warn- und Kontrollanzeigen im Auto nicht ignorieren“, abgerufen am 08.12.2026 : https://www.oeamtc.at/presse/oeamtc-warn-und-kontrollanzeigen-im-auto-nicht-ignorieren-82950000",
+  "el-ck-herner": "Herner/Riehl, Elektrik und Elektronik am Kraftfahrzeug (Vogel Buchverlag), Leseprobe mit Kapitel 1 (Datenbussysteme) und 2 (Bordnetzmanagement und Bordnetzstrukturen) : https://www.autofachmann.de/media/pdf/d1/0c/df/Seiten-aus-Herner_Riehl_Kfz-Elektrik_150dpi-RGB-2.pdf",
+  "el-ck-varta": "VARTA Automotive (Clarios), „Voltage stabilization during battery exchange“, abgerufen am 08.12.2026 : https://www.varta-automotive.com/knowledge/articles/article-details/voltage-stabilization-during-battery-exchange",
+  "el-ck-hella-klemmen": "Hella KGaA Hueck & Co., Technische Information „Klemmenbezeichnungen DIN 72552“ (27.10.2009) : https://www.hella.com/tibi/ti/de/electrics/ti_d_electrics_Klemmenbezeichnung.pdf",
+  "el-ck-hella-relais": "HELLA, Kurz-Info „Minirelais, Mikrorelais und Hochleistungsrelais“ : https://www.hella.com/resources-soe/assets/documents/260114-Kurz-Info-Minirelais-Mikrorelais-Hochleistungsrelais.pdf",
+  "el-ck-hella-masse": "HELLA Tech World, Datenblatt „Masse (31) – Fehlersuche“ : https://hella.com/techworld/de/ti/pdf/masse-31-fehlersuche/masse__31____fehlersuche.pdf",
+  "el-ck-hella-rueck": "Hella KGaA Hueck & Co., Blitz-Info „Innenleuchten glimmen“, VW Golf, Bora, Passat Modelljahr 1999 (12.10.2005) : https://hella.com/tibi/bi/de/lighting/bi_d_lighting_golf_bora_passat_innenleuchte.pdf",
+  "el-ck-hella-ze": "Hella KGaA Hueck & Co., Blitz-Info „Kontrollleuchte für Beleuchtung leuchtet nach Umrüstung auf“, VW Golf V (25.06.2007) : https://www.hella.com/tibi/bi/de/lighting/bi_d_lighting_golf_v_kontrollleuchte.pdf",
+  "el-ck-hella-oel": "HELLA Tech World, Technische Information „Öldruckschalter“ : https://www.hella.com/techworld/de/ti/pdf/oeldruckschalter/oeldruckschalter.pdf",
+  "el-ck-hella-c4": "HELLA Tech World, Blitz-Info „Citroen C4 Picasso – Heckbeleuchtung außer Funktion“ : https://hella.com/techworld/de/bi/pdf/citroen-c4-picasso-heckbeleuchtung-ausser-funktion/citroen_c4_picasso_heckbeleuchtung_ausser_funktion.pdf",
+  "el-ck-kia": "Kia, Betriebsanleitung (Online-Ausgabe, Modell MQ4 2024, de_DE), Kapitel „Wartung – Sicherungen“ : https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/de_DE/topics/chapter8_16.html",
+  "el-ck-littelfuse": "Littelfuse, Datenblatt „ATOF Blade Fuse Rated 32V“ (Serie 287), Kopie bei datasheets.com : https://static.datasheets.com/doc/23047272-littelfuse-0287001.h-ds.pdf",
+  "el-ck-fluke": "Fluke, Fachbeitrag „Fehlersuche in der Automobilelektrik“ : https://www.fluke.com/de-ch/mehr-erfahren/blog/automobilindustrie/fehlersuche-in-der-automobilelektrik"
+ },
+ "werte": [
+  {
+   "key": "el-ck-r121Geltung",
+   "t": "UN-Regelung Nr. 121: Geltungsbereich",
+   "v": null,
+   "u": null,
+   "text": "gilt für Fahrzeuge der Klassen M und N",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "Diese Regelung gilt für Fahrzeuge der Klassen M und N"
+  },
+  {
+   "key": "el-ck-r121Leuchten",
+   "t": "Wann eine Kontrollleuchte aufleuchten darf (Abs. 5.3.5)",
+   "v": null,
+   "u": null,
+   "text": "nur bei bestimmter Betriebsstörung, bestimmtem Fahrzeugzustand oder bei der Überprüfung der Glühlampen",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "Eine Kontrollleuchte darf nur dann aufleuchten, wenn sie eine bestimmte Betriebsstörung oder einen bestimmten Fahrzeugzustand anzeigt, oder bei einer Überprüfung der Glühlampen."
+  },
+  {
+   "key": "el-ck-r121Fern",
+   "t": "Farbe der Fernlicht-Kontrollleuchte",
+   "v": null,
+   "u": null,
+   "text": "Blau",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "3 Scheinwerfer für Fernlicht ( 3 ) ( 15 ) ( 20 ) Betätigungseinrichtung nein — Kontrollleuchte ja Blau"
+  },
+  {
+   "key": "el-ck-r121Oel",
+   "t": "Farbe der Kontrollleuchte Motoröldruck",
+   "v": null,
+   "u": null,
+   "text": "Rot",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "10. Motoröldruck ( 7 ) ( 20 ) Kontrollleuchte ja Rot"
+  },
+  {
+   "key": "el-ck-r121Kuehl",
+   "t": "Farbe der Kontrollleuchte Kühlmitteltemperatur",
+   "v": null,
+   "u": null,
+   "text": "Rot",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "11. Kühlmitteltemperatur ( 7 ) ( 20 ) Kontrollleuchte ja Rot"
+  },
+  {
+   "key": "el-ck-r121Batt",
+   "t": "Farbe der Kontrollleuchte Batterieladezustand",
+   "v": null,
+   "u": null,
+   "text": "Rot",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "12. Batterieladezustand ( 20 ) Kontrollleuchte ja Rot"
+  },
+  {
+   "key": "el-ck-r121Obd",
+   "t": "Farbe der Kontrollleuchte Störung im OBD-System oder Motorstörung",
+   "v": null,
+   "u": null,
+   "text": "Gelb",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "30. Störung im OBD-System oder Motorstörung Kontrollleuchte ja Gelb"
+  },
+  {
+   "key": "el-ck-r121Abs",
+   "t": "Farbe der Kontrollleuchte Störung der Antiblockiervorrichtung",
+   "v": null,
+   "u": null,
+   "text": "Gelb",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "26. Störung in der Antiblockiervorrichtung ( 11 ) Kontrollleuchte ja Gelb"
+  },
+  {
+   "key": "el-ck-r121Nsl",
+   "t": "Farbe der Kontrollleuchte Nebelschlussleuchte",
+   "v": null,
+   "u": null,
+   "text": "Gelb",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "8. Nebelschlussleuchte ( 3 ) Betätigungseinrichtung nein Kontrollleuchte ja Gelb"
+  },
+  {
+   "key": "el-ck-r121Blink",
+   "t": "Farbe der Kontrollleuchte Fahrtrichtungsanzeiger",
+   "v": null,
+   "u": null,
+   "text": "Grün",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "5. Fahrtrichtungsanzeiger ( 3 ) ( 5 ) Betätigungseinrichtung nein Kontrollleuchte ja Grün"
+  },
+  {
+   "key": "el-ck-r121Feld",
+   "t": "Gemeinsames Feld: getrennt zu haltende Kontrollleuchten (Abs. 5.5.1.3)",
+   "v": null,
+   "u": null,
+   "text": "Bremsstörung, Fernlicht, Fahrtrichtungsanzeiger und Sicherheitsgurt nicht im selben gemeinsamen Feld",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "Die Kontrollleuchten für eine Störung in der Bremsanlage, für das Fernlicht, die Fahrtrichtungsanzeiger und die Sicherheitsgurte dürfen nicht in demselben gemeinsamen Feld angeordnet sein."
+  },
+  {
+   "key": "el-ck-r121Feldvorrang",
+   "t": "Gemeinsames Feld: Vorrang dieser Meldungen (Abs. 5.5.1.4)",
+   "v": null,
+   "u": null,
+   "text": "Bei Aktivierung dieser vier Meldungen verschwinden alle anderen Symbole im gemeinsamen Feld",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "sobald der Zustand für deren Aktivierung eintritt, jedes andere in diesem gemeinsamen Feld vorhandene Symbol verschwinden"
+  },
+  {
+   "key": "el-ck-r121Iso",
+   "t": "Symbole außerhalb der Tabelle (Abs. 5.2.1)",
+   "v": null,
+   "u": null,
+   "text": "empfohlen: Symbol nach ISO 2575:2004",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "dann wird empfohlen, ein für den jeweiligen Zweck in der ISO-Norm 2575:2004 angegebenes Symbol zu verwenden"
+  },
+  {
+   "key": "el-ck-tcsFunktion",
+   "t": "Funktionskontrolle beim Einschalten (TCS)",
+   "v": null,
+   "u": null,
+   "text": "wichtigste Kontrollleuchten leuchten einige Sekunden auf; Leuchte, die nicht reagiert oder dauernd leuchtet, deutet auf eine Störung",
+   "s": "belegt",
+   "q": "el-ck-tcs",
+   "zitat": "Beim Drehen des Zündschlüssels wird eine Funktionskontrolle durchgeführt: Die wichtigsten Kontrolllampen leuchten für ein paar Sekunden auf."
+  },
+  {
+   "key": "el-ck-tcsAusnahme",
+   "t": "Ausnahme Lade- und Öldruckkontrollleuchte (TCS)",
+   "v": null,
+   "u": null,
+   "text": "Lade- und Öldruckkontrollleuchte erlöschen erst nach dem Motorstart",
+   "s": "belegt",
+   "q": "el-ck-tcs",
+   "zitat": "Etwa die Lade- und die Öldruckkontrollleuchte dürfen erst dann ausgehen, wenn der Motor gestartet wird."
+  },
+  {
+   "key": "el-ck-tcsFarben",
+   "t": "Bedeutung der Leuchtfarben (TCS)",
+   "v": null,
+   "u": null,
+   "text": "Grün Einschaltkontrolle; Gelb Ein-/Ausschaltkontrolle oder bald prüfen; Rot Warnung vor Systemausfall; Blau Fernlicht",
+   "s": "belegt",
+   "q": "el-ck-tcs",
+   "zitat": "Grün: Einschaltkontrolle (z.B. der Blinker ist eingeschaltet). • Gelb: Ein- oder Ausschaltkontrolle (z.B. die Nebelschlussleuchte ist noch eingeschaltet). Oder es muss etwas beachtet bzw. baldmöglichst geprüft"
+  },
+  {
+   "key": "el-ck-tcsRot",
+   "t": "Rote Leuchte (TCS)",
+   "v": null,
+   "u": null,
+   "text": "Warnung vor Systemausfall: sicherheitstechnisches Problem oder hoher Sachschaden droht",
+   "s": "belegt",
+   "q": "el-ck-tcs",
+   "zitat": "Rot leuchtend oder blinkend: Warnung vor Systemausfall. Es droht ein sicherheitstechnisches Problem oder ein hoher Sachschaden"
+  },
+  {
+   "key": "el-ck-oeamtcRot",
+   "t": "Rote und gelbe Warnleuchten (ÖAMTC)",
+   "v": null,
+   "u": null,
+   "text": "Rot: meist akute Gefahr, so schnell wie möglich anhalten; Gelb/Orange: in der Regel bald Werkstatt",
+   "s": "belegt",
+   "q": "el-ck-oeamtc",
+   "zitat": "Besonders kritisch sind rote Warnleuchten: Sie weisen meist auf eine akute Gefahr hin, etwa Überhitzung des Motors, zu niedrigen Öldruck oder Probleme mit der Bremsanlage."
+  },
+  {
+   "key": "el-ck-oeamtcGelb",
+   "t": "Gelbe Warnleuchten (ÖAMTC)",
+   "v": null,
+   "u": null,
+   "text": "in der Regel bald Werkstatt aufsuchen",
+   "s": "belegt",
+   "q": "el-ck-oeamtc",
+   "zitat": "Gelbe oder orange Anzeigen hingegen bedeuten in der Regel, dass bald eine Werkstatt aufgesucht werden sollte"
+  },
+  {
+   "key": "el-ck-kfg24",
+   "t": "Pflicht zum Geschwindigkeitsmesser",
+   "v": 40,
+   "u": "km/h",
+   "text": "Kraftfahrzeuge über 40 km/h Bauartgeschwindigkeit und Motorfahrräder",
+   "s": "belegt",
+   "q": "el-ck-kfg",
+   "zitat": "Kraftfahrzeuge mit einer Bauartgeschwindigkeit von mehr als 40 km/h und Motorfahrräder müssen mit einem geeigneten, im Blickfeld des Lenkers liegenden Geschwindigkeitsmesser ausgerüstet sein."
+  },
+  {
+   "key": "el-ck-r39Unter",
+   "t": "Anzeige nie unter der tatsächlichen Geschwindigkeit (Abs. 5.4)",
+   "v": null,
+   "u": null,
+   "text": "V1 ≥ V2",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "Die angezeigte Geschwindigkeit darf nicht unter der tatsächlichen Geschwindigkeit des Fahrzeugs liegen."
+  },
+  {
+   "key": "el-ck-r39Formel",
+   "t": "Zulässige Abweichung bei der Genehmigung (Abs. 5.4)",
+   "v": 4,
+   "u": "km/h",
+   "text": "0 ≤ (V1 − V2) ≤ 0,1 · V2 + 4 km/h; V1 angezeigte, V2 tatsächliche Geschwindigkeit",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "≤ (V 1 - V 2 ) ≤ 0.1 V 2 + 4 km/h",
+   "n": "Im Original: „0 ≤ (V 1 - V 2 ) ≤ 0.1 V 2 + 4 km/h“ (die Null steht in einer eigenen Zeile)."
+  },
+  {
+   "key": "el-ck-r39Cop",
+   "t": "Übereinstimmung der Produktion, Klassen M und N (Anhang 3)",
+   "v": 6,
+   "u": "km/h",
+   "text": "bei der Kontrolle der Serienfertigung (M und N): 0 ≤ (V1 − V2) ≤ 0,1 · V2 + 6 km/h",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "0 ≤ (V 1 – V 2 ) ≤ 0.1 V 2 + 6 km/h"
+  },
+  {
+   "key": "el-ck-r39Pruefv",
+   "t": "Prüfgeschwindigkeiten bei Vmax über 150 km/h (Abs. 5.3.5)",
+   "v": null,
+   "u": null,
+   "text": "40 km/h, 80 km/h und 120 km/h",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "40 km/h, 80 km/h und 120 km/h"
+  },
+  {
+   "key": "el-ck-r39Typ",
+   "t": "Fahrzeugtyp hinsichtlich Tacho: Reifengröße und Übersetzung (Abs. 2.2)",
+   "v": null,
+   "u": null,
+   "text": "Reifengröße und Gesamtübersetzungsverhältnis bestimmen den Fahrzeugtyp hinsichtlich Tacho und Kilometerzähler",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "Größenbezeichnung der Reifen, die aus der Baureihe für die normale Reifenausstattung ausgewählt sind,"
+  },
+  {
+   "key": "el-ck-r39Mech",
+   "t": "Rein mechanischer Kilometerzähler (Abs. 2.6.7)",
+   "v": null,
+   "u": null,
+   "text": "Gerätekonstante mechanisch über das Getriebe bestimmt, ohne elektrische Korrektur",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "Gerätekonstante des Kilometerzählers durch Kombinationen der Eingangs- und Ausgangsdrehzahlen des Getriebes mechanisch und ohne Anwendung einer elektrischen Korrektur bestimmt wird"
+  },
+  {
+   "key": "el-ck-r39Stellen",
+   "t": "Kilometerzähler: Mindeststellenzahl M und N (Abs. 5.5)",
+   "v": 6,
+   "u": "Stellen",
+   "text": null,
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "bei Fahrzeugen der Klassen M und N zumindest eine mindestens 6-stellige ganze Zahl"
+  },
+  {
+   "key": "el-ck-r39Km",
+   "t": "Kilometerzähler: zulässige Abweichung (Abs. 5.8, Änderungsserie 02)",
+   "v": 4.0,
+   "u": "%",
+   "text": "± 4,0 % (gilt nicht für rein mechanische Kilometerzähler)",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "Die angezeigte Gesamtstrecke darf nicht um mehr als ± 4,0 % von der nach Absatz 5.7 tatsächlich zurückgelegten Strecke abweichen."
+  },
+  {
+   "key": "el-ck-r39Manip",
+   "t": "Begriff Manipulation (Abs. 2.7)",
+   "v": null,
+   "u": null,
+   "text": "jede Tätigkeit mit dem Ziel, Laufleistungswerte ungenau aufzuzeichnen oder falsch darzustellen",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "„Manipulation“ bezeichnet jede Tätigkeit mit dem Ziel, gespeicherte und/oder angezeigte Laufleistungswerte ungenau aufzuzeichnen oder falsch darzustellen."
+  },
+  {
+   "key": "el-ck-r39Schutz",
+   "t": "Manipulationsschutz (Abs. 5.12)",
+   "v": null,
+   "u": null,
+   "text": "angezeigte Gesamtstrecke und Gesamtstreckenwerte vor Manipulation geschützt",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "Die angezeigte Gesamtstrecke und die Gesamtstreckenwerte müssen vor Manipulation geschützt sein."
+  },
+  {
+   "key": "el-ck-r39Winter",
+   "t": "Normale Reifenausstattung (Abs. 2.3)",
+   "v": null,
+   "u": null,
+   "text": "vom Hersteller für den Typ vorgesehene Reifen; Winterreifen zählen nicht dazu",
+   "s": "belegt",
+   "q": "el-ck-r39",
+   "zitat": "Winterreifen gelten nicht als normale Reifenausstattung"
+  },
+  {
+   "key": "el-ck-r30D",
+   "t": "Außendurchmesser eines Reifens (R30 Abs. 6.1.2.1)",
+   "v": null,
+   "u": null,
+   "text": "D = d + 2 · H mit H = 0,01 · S1 · Ra",
+   "s": "belegt",
+   "q": "el-ck-r30",
+   "zitat": "Der Außendurchmesser eines Reifens wird mit folgender Formel bestimmt: D = d + 2 H"
+  },
+  {
+   "key": "el-ck-r30Zoll",
+   "t": "Felgendurchmesser-Code in mm (R30)",
+   "v": 25.4,
+   "u": "mm je Codeeinheit",
+   "text": null,
+   "s": "belegt",
+   "q": "el-ck-r30",
+   "zitat": "Wird die Kennzahl als Code angegeben, so erhält man den Wert in mm durch Multiplikation dieser Zahl mit 25,4."
+  },
+  {
+   "key": "el-ck-pbstvKl",
+   "t": "Begutachtung: Kontrollleuchten (PBStV Anl. 6, 4.9.1)",
+   "v": null,
+   "u": null,
+   "text": "Mängelgruppe je nach Fall leichter Mangel, schwerer Mangel oder Vorschriftsmangel",
+   "s": "belegt",
+   "q": "el-ck-pbstv",
+   "zitat": "Vorgeschriebene Kontrollleuchten fehlen oder ohne Funktion LM, SM, VM"
+  },
+  {
+   "key": "el-ck-pbstvTacho",
+   "t": "Begutachtung: Geschwindigkeitsmesser (PBStV Anl. 6, 7.8)",
+   "v": null,
+   "u": null,
+   "text": "funktioniert nicht, offensichtlich erhebliche Abweichungen oder fehlt: schwerer Mangel",
+   "s": "belegt",
+   "q": "el-ck-pbstv",
+   "zitat": "funktioniert nicht, offensichtlich erhebliche Abweichungen SM fehlt SM"
+  },
+  {
+   "key": "el-ck-pbstvKm",
+   "t": "Begutachtung: Kilometerzähler (PBStV Anl. 6, 7.11)",
+   "v": null,
+   "u": null,
+   "text": "offensichtlich manipuliert: schwerer Mangel (SM)",
+   "s": "belegt",
+   "q": "el-ck-pbstv",
+   "zitat": "Offensichtlich manipuliert (Betrug), um den Kilometerstand eines Fahrzeugs zu verringern oder falsch darzustellen SM"
+  },
+  {
+   "key": "el-ck-hrBns",
+   "t": "Zentrales Bordnetzsteuergerät (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "koordiniert Fahrzeugfunktionen und Bussysteme, zentrales Gateway, Verbindung zu Diagnose und Programmierung",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Es ist das zentrale Gateway und die Verbindung zu den Diagnose- und Programmiersystemen."
+  },
+  {
+   "key": "el-ck-hrTacho",
+   "t": "Herkunft des Geschwindigkeitssignals (Beispiel Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "ESP-Steuergerät errechnet die Geschwindigkeit aus den Raddrehzahlen und sendet sie auf den Bus; Anzeige im Kombiinstrument",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Die Raddrehzahlsensoren liefern die Radumdrehungen an das Steuergerät der Fahrstabilitätsregelung (Stabilitätskontrolle), das diese aufbereitet und daraus die Fahrgeschwindigkeit errechnet"
+  },
+  {
+   "key": "el-ck-hrTemp",
+   "t": "Motortemperatur im Kombiinstrument (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "Motortemperatur kommt vom Motorsteuergerät über den Antriebs-CAN und wird im Kombiinstrument angezeigt",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Die Motortemperatur – vom Motorsteuergerät auf den Antriebs-CAN gebracht –"
+  },
+  {
+   "key": "el-ck-hrUeberhitz",
+   "t": "Lastreduzierung bei drohender Motorüberhitzung (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "lastintensive Komfortverbraucher werden reduziert oder abgeschaltet",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "indem lastintensive Verbraucher der Komfortsysteme in ihrer Last reduziert oder auch ganz abgeschaltet werden."
+  },
+  {
+   "key": "el-ck-hrVerteiler",
+   "t": "Dezentrale Stromverteiler (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "Verteilerpunkte mit Sicherungen über das Fahrzeug verteilt, direkt mit der Batterie verbunden",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Die weiteren Verteilerpunkte über Sicherungen sind über das Fahrzeug verteilt."
+  },
+  {
+   "key": "el-ck-hrPlusMasse",
+   "t": "Fehlersuche an der Stromverteilung (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "betroffene Stromverteilung und alle angeschlossenen Systeme betrachten, Plus- und Masseverbindungen",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Dabei muss man immer die Plus- und die Masseverbindungen betrachten."
+  },
+  {
+   "key": "el-ck-hrStart",
+   "t": "Energiemanagement beim Starten (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "Verbraucher beim Start abhängig vom Batteriezustand überwiegend abgeschaltet",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Die Verbraucher werden beim Starten, abhängig von dem Batteriezustand, ebenfalls überwiegend abgeschaltet."
+  },
+  {
+   "key": "el-ck-hrLastabwurf",
+   "t": "Lastabwurf im Leerlauf (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "zuerst Leerlaufdrehzahlanhebung, dann Verbraucher in definierter Reihenfolge abschalten oder reduzieren",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Sollte eine höhere Ladeleistung benötigt werden, erfolgt eine Leerlaufdrehzahlanhebung. Reicht diese ebenfalls nicht, werden in einer definierten Reihenfolge Verbraucher abgeschaltet oder in ihrer Leistung reduziert."
+  },
+  {
+   "key": "el-ck-hrStand",
+   "t": "Abschaltung im Stand (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "im Stand zeitgesteuert nach Ladezustand und Außentemperatur; Motorstart muss möglich bleiben",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Je kälter und je geringer der Ladezustand der Batterie, umso schneller erfolgt die Abschaltung."
+  },
+  {
+   "key": "el-ck-hrLadegeraet",
+   "t": "Ladegerät bei Diagnose (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "bei Diagnose ausreichend großes Ladegerät an den Fremdstartstützpunkten anschließen",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Außerdem könnte eine niedrige Batterieladung zu ungewollten Abschaltungen von verschiedenen Funktionen führen."
+  },
+  {
+   "key": "el-ck-hrNeueBatt",
+   "t": "Neue Batterie dem Energiemanagement mitteilen (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "mit Diagnosetester dem Energiemanagement mitteilen",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Wird die Batterie außerhalb des Fahrzeuges geladen oder eine neue Batterie verbaut, muss dies dem elektrischen Energiemanagement mittels eines Diagnosetesters"
+  },
+  {
+   "key": "el-ck-hrBus",
+   "t": "Mehrere Steuergeräte senden nicht (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "über den Busstrukturplan eingrenzen",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Senden mehrere Steuergeräte nicht mehr, kann man den Fehler eventuell über die dargestellten Verbindungen im Busstrukturplan eingrenzen."
+  },
+  {
+   "key": "el-ck-vartaUnter",
+   "t": "Folgen von Unterspannung (VARTA)",
+   "v": null,
+   "u": null,
+   "text": "Fehlerspeichereinträge; Verlust flüchtiger Daten, z. B. Lenkwinkelsensor, Endlagen der Fensterheber",
+   "s": "belegt",
+   "q": "el-ck-varta",
+   "zitat": "a corresponding entry is made in the fault memory and data is lost in the volatile memory section (e.g. steering angle sensor or end positions of the electric window lifters)"
+  },
+  {
+   "key": "el-ck-vartaStab",
+   "t": "Spannungsstabilisierung beim Batteriewechsel (VARTA)",
+   "v": null,
+   "u": null,
+   "text": "externe Spannungsversorgung hält die Bordspannung beim Abklemmen konstant",
+   "s": "belegt",
+   "q": "el-ck-varta",
+   "zitat": "Voltage stabilization describes the process of connecting an external power supply in order to maintain the voltage in the vehicle at a constant level when the battery is disconnected."
+  },
+  {
+   "key": "el-ck-vartaObd",
+   "t": "Keine Spannungsstützung über OBD (VARTA)",
+   "v": 10,
+   "u": "A",
+   "text": "OBD-Anschlüsse laut VARTA (mit Verweis auf ISO 15031-3) höchstens 10 A; Stützung über Batterieklemmen oder Fremdstartstützpunkte",
+   "s": "belegt",
+   "q": "el-ck-varta",
+   "zitat": "the maximum current carrying capacity of the connections is limited to 10A"
+  },
+  {
+   "key": "el-ck-vartaLader",
+   "t": "Kein Batterieladegerät als Stützung (VARTA)",
+   "v": null,
+   "u": null,
+   "text": "kein Batterieladegerät zur Spannungsstützung beim Batteriewechsel",
+   "s": "belegt",
+   "q": "el-ck-varta",
+   "zitat": "Never use a car battery charger to maintain voltage."
+  },
+  {
+   "key": "el-ck-kl30",
+   "t": "Klemme 30 (Hella, DIN 72552)",
+   "v": 30,
+   "u": "Klemme",
+   "text": null,
+   "s": "belegt",
+   "q": "el-ck-hella-klemmen",
+   "zitat": "30 Eingang von Batterie Plus direkt"
+  },
+  {
+   "key": "el-ck-kl15",
+   "t": "Klemme 15 (Hella, DIN 72552)",
+   "v": 15,
+   "u": "Klemme",
+   "text": null,
+   "s": "belegt",
+   "q": "el-ck-hella-klemmen",
+   "zitat": "15 Batterie Plus über Schalter, Zündschloss, Sicherung"
+  },
+  {
+   "key": "el-ck-kl31",
+   "t": "Klemme 31 (Hella, DIN 72552)",
+   "v": 31,
+   "u": "Klemme",
+   "text": null,
+   "s": "belegt",
+   "q": "el-ck-hella-klemmen",
+   "zitat": "31 Fahrzeugmasse, Batterie Minus"
+  },
+  {
+   "key": "el-ck-kl58",
+   "t": "Klemme 58 und 58d (Hella, DIN 72552)",
+   "v": 58,
+   "u": "Klemme",
+   "text": "58 Begrenzungs-, Kennzeichen-, Instrumenten-, Schlussleuchten; 58d regelbare Instrumentbeleuchtung",
+   "s": "belegt",
+   "q": "el-ck-hella-klemmen",
+   "zitat": "58 Begrenzungs-, Kennzeichen-, Instrumenten-, Schlussleuchten"
+  },
+  {
+   "key": "el-ck-kl85",
+   "t": "Klemme 85 Schaltrelais (Hella, DIN 72552)",
+   "v": 85,
+   "u": "Klemme",
+   "text": null,
+   "s": "belegt",
+   "q": "el-ck-hella-klemmen",
+   "zitat": "85 Ausgang Antrieb (Wicklungsende, Minus)"
+  },
+  {
+   "key": "el-ck-kl86",
+   "t": "Klemme 86 Schaltrelais (Hella, DIN 72552)",
+   "v": 86,
+   "u": "Klemme",
+   "text": null,
+   "s": "belegt",
+   "q": "el-ck-hella-klemmen",
+   "zitat": "86 Eingang Antrieb (Wicklungsanfang)"
+  },
+  {
+   "key": "el-ck-relSchliesser",
+   "t": "Schließerrelais in Ruhe (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Steuerkreis 86/85, Lastkreis 30/87",
+   "s": "belegt",
+   "q": "el-ck-hella-relais",
+   "zitat": "Der Steuerschaltkreis (86 / 85) ist inaktiv und die Rückstellfeder hält den Anker offen. Die Arbeitskontakte sind geöffnet und der Lastschaltkreis (30 / 87) ist unterbrochen."
+  },
+  {
+   "key": "el-ck-relWechsler",
+   "t": "Wechslerrelais (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Ruhekontakt 87a, Schließerkontakt 87",
+   "s": "belegt",
+   "q": "el-ck-hella-relais",
+   "zitat": "Sobald der Steuer­ schaltkreis aktiv ist, zieht der Anker an, öffnet den Ruhe­ kontakt (87a) und wechselt auf den Schließerkontakt (87).",
+   "n": "Im PDF mit weichen Trennzeichen gesetzt; Wortlaut: „Sobald der Steuerschaltkreis aktiv ist, zieht der Anker an, öffnet den Ruhekontakt (87a) und wechselt auf den Schließerkontakt (87).“"
+  },
+  {
+   "key": "el-ck-relTrennung",
+   "t": "Trennung von Steuer- und Lastkreis (Hella)",
+   "v": null,
+   "u": null,
+   "text": "vollständige Trennung von Steuer- und Lastkreis; geringe Steuerströme, kleine Leitungsquerschnitte",
+   "s": "belegt",
+   "q": "el-ck-hella-relais",
+   "zitat": "Elektromechanische Relais zeichnen sich durch eine vollständige Trennung zwischen Steuer- und Lastkreis aus."
+  },
+  {
+   "key": "el-ck-hellaMasse",
+   "t": "Übergangswiderstände an Masse (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Übergangswiderstände: Spannungsabfälle, Kriechströme, Fehlfunktionen, Fehldiagnosen",
+   "s": "belegt",
+   "q": "el-ck-hella-masse",
+   "zitat": "Durch die Bildung von Übergangswiderständen kann es zu Spannungsabfällen und Kriechströmen kommen. Diese führen zu Fehlfunktionen und Fehldiagnosen."
+  },
+  {
+   "key": "el-ck-hellaWasser",
+   "t": "Wasser in Leitungen (Hella)",
+   "v": null,
+   "u": null,
+   "text": "eingedrungenes Wasser: Innenkorrosion",
+   "s": "belegt",
+   "q": "el-ck-hella-masse",
+   "zitat": "In die Kabel eingedrungenes Wasser kann zu einer „Innenkorossion“ und damit verbundenen Störungen führen."
+  },
+  {
+   "key": "el-ck-hellaMessung",
+   "t": "Widerstand und Spannungsabfall messen (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Widerstand prüfen und Spannungsabfall möglichst unter Last messen",
+   "s": "belegt",
+   "q": "el-ck-hella-masse",
+   "zitat": "Eine Widerstandsüberprüfung mit dem Multimeter gehört genauso zum Prüfumfang wie das Messen des Spannungsabfalls (möglichst unter Last)."
+  },
+  {
+   "key": "el-ck-hellaRueck",
+   "t": "Glimmende Leuchten durch Rückströme (Hella, Beispiel VW MJ 1999)",
+   "v": null,
+   "u": null,
+   "text": "Innenleuchten glimmen durch Rückströme; Abhilfe beim Beispielfahrzeug: Adapterleitung mit Diode",
+   "s": "belegt",
+   "q": "el-ck-hella-rueck",
+   "zitat": "Ursache für diesen Fehler sind Rückströme."
+  },
+  {
+   "key": "el-ck-hellaDiode",
+   "t": "Abhilfe mit Diode (Hella, Beispiel VW MJ 1999)",
+   "v": null,
+   "u": null,
+   "text": "Diode verhindert den Rückstrom",
+   "s": "herstellerabhaengig",
+   "q": "el-ck-hella-rueck",
+   "zitat": "eine Adapterleitung mit einer Diode, die den Rückstrom verhindert, eingebaut werden"
+  },
+  {
+   "key": "el-ck-hellaZe",
+   "t": "Ausfallkontrolle und Codierung in der Zentralelektrik (Hella, Beispiel VW Golf V)",
+   "v": null,
+   "u": null,
+   "text": "Ausfallkontrolle meldet fehlende Leuchten; Abhilfe beim Beispiel: Umcodierung im Steuergerät „Elektronische Zentralelektrik“",
+   "s": "herstellerabhaengig",
+   "q": "el-ck-hella-ze",
+   "zitat": "Der Wegfall der Nebelscheinwerfer wird von der Ausfallkontrolle erkannt und durch das Aufleuchten der Kontrollleuchte im Cockpit signalisiert."
+  },
+  {
+   "key": "el-ck-hellaZeSg",
+   "t": "Steuergerät Elektronische Zentralelektrik (Hella, Beispiel VW Golf V)",
+   "v": null,
+   "u": null,
+   "text": "Codierung im Steuergerät „Elektronische Zentralelektrik“, danach Zündung aus und ein, Fehlerspeicher löschen",
+   "s": "herstellerabhaengig",
+   "q": "el-ck-hella-ze",
+   "zitat": "Steuergerät ,,Elektronische Zentralelektrik auswählen.",
+   "n": "Satzzeichen im Original so gesetzt."
+  },
+  {
+   "key": "el-ck-hellaOel",
+   "t": "Öldruckschalter und Kontrollleuchte (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Schalter in Ruhe geschlossen; schaltet die Leuchte gegen Masse; öffnet bei Öldruck",
+   "s": "belegt",
+   "q": "el-ck-hella-oel",
+   "zitat": "Beim Einschalten der Zündung leuchtet die Öldruckkontrollleuchte. Wird Öldruck nach dem Motorstart aufgebaut, öffnet der Schaltkontakt im Schalter und der Massekontakt für die Kontrolllampe wird unterbrochen."
+  },
+  {
+   "key": "el-ck-hellaOelFehler",
+   "t": "Öldruckschalter: Ausfallursachen (Hella)",
+   "v": null,
+   "u": null,
+   "text": "u. a. Kontaktfehler am Stecker, interne Kurzschlüsse; Folge: Leuchte leuchtet ständig oder gar nicht",
+   "s": "belegt",
+   "q": "el-ck-hella-oel",
+   "zitat": "Kontaktfehler am Anschlussstecker"
+  },
+  {
+   "key": "el-ck-hellaFeucht",
+   "t": "Feuchtigkeit an Steckern (Hella)",
+   "v": null,
+   "u": null,
+   "text": "Spritz- und Kondenswasser verursachen Kriechströme, Kurzschlüsse und Korrosion",
+   "s": "belegt",
+   "q": "el-ck-hella-c4",
+   "zitat": "Kriechströmen, Kurzschlüssen und Korrosion die durch Spritz- und Kondenswasser, Überflutung oder hohe Luftfeuchtigkeit verursacht werden"
+  },
+  {
+   "key": "el-ck-kiaGleich",
+   "t": "Sicherung ersetzen (Kia)",
+   "v": null,
+   "u": null,
+   "text": "immer gleicher Nennwert",
+   "s": "belegt",
+   "q": "el-ck-kia",
+   "zitat": "Ersetzen Sie eine durchgebrannte Sicherung immer durch eine Sicherung mit denselben Nennwerten."
+  },
+  {
+   "key": "el-ck-kiaWieder",
+   "t": "Ersatzsicherung brennt wieder durch (Kia)",
+   "v": null,
+   "u": null,
+   "text": "Hinweis auf ein Problem in der Elektrik",
+   "s": "belegt",
+   "q": "el-ck-kia",
+   "zitat": "Wenn auch die Ersatzsicherung durchbrennt, weist dies auf ein Problem in der Elektrik hin."
+  },
+  {
+   "key": "el-ck-kiaBrand",
+   "t": "Stärkere Sicherung, Draht (Kia)",
+   "v": null,
+   "u": null,
+   "text": "höherer Nennwert, Draht oder Folie: Schäden und Brandgefahr",
+   "s": "belegt",
+   "q": "el-ck-kia",
+   "zitat": "Eine Sicherung mit höherer Nennleistung könnte Schäden und möglicherweise einen Brand verursachen."
+  },
+  {
+   "key": "el-ck-kiaSitz",
+   "t": "Fester Sitz von Sicherung und Relais (Kia)",
+   "v": null,
+   "u": null,
+   "text": "locker sitzende Sicherungen oder Relais: Schäden, Brandgefahr",
+   "s": "belegt",
+   "q": "el-ck-kia",
+   "zitat": "Nicht richtig sitzende Sicherungen oder Relais können Schäden an der Verkabelung und der Elektroanlage des Fahrzeugs und möglicherweise einen Brand verursachen."
+  },
+  {
+   "key": "el-ck-lfIso",
+   "t": "Flachsicherung ATOF: Norm (Littelfuse)",
+   "v": null,
+   "u": null,
+   "text": "entspricht ISO 8820-3",
+   "s": "belegt",
+   "q": "el-ck-littelfuse",
+   "zitat": "Complies with: ISO 8820-3"
+  },
+  {
+   "key": "el-ck-lfKalt10",
+   "t": "Kaltwiderstand Flachsicherung 10 A (Beispiel Littelfuse ATOF 0287010)",
+   "v": 7.7,
+   "u": "mΩ",
+   "text": "Datenblattwert dieses Bauteils, kein allgemeiner Wert",
+   "s": "herstellerabhaengig",
+   "q": "el-ck-littelfuse",
+   "zitat": "0287010._ 10 A 109 mV 7.70 mΩ",
+   "n": "Spalten im Datenblatt: Teilenummer, Nennstrom, typischer Spannungsfall, Kaltwiderstand (Cold Resistance)."
+  },
+  {
+   "key": "el-ck-flukeErsatz",
+   "t": "Messgerät als Ersatzmasse (Fluke)",
+   "v": null,
+   "u": null,
+   "text": "ein angeschlossenes Messgerät kann eine fehlende Masse überbrücken, der Fehler verschwindet beim Messen",
+   "s": "belegt",
+   "q": "el-ck-fluke",
+   "zitat": "können die Prüfmessgeräte selbst eine gute Ersatzerdung bieten"
+  },
+  {
+   "key": "el-ck-hrZentral",
+   "t": "Klassisches 12-V-Bordnetz: zentraler Stromverteiler (Herner/Riehl)",
+   "v": null,
+   "u": null,
+   "text": "Stromverteiler zentral im Motorraum; mit mehr Elektronik dezentrale Versorgungsstruktur",
+   "s": "belegt",
+   "q": "el-ck-herner",
+   "zitat": "Der Generator, der Anlasser, die Batterie und der Stromverteiler sind zentral im Motorraum untergebracht"
+  },
+  {
+   "key": "el-ck-kl58d",
+   "t": "Klemme 58d (Hella, DIN 72552)",
+   "v": null,
+   "u": null,
+   "text": "58d",
+   "s": "belegt",
+   "q": "el-ck-hella-klemmen",
+   "zitat": "58d Regelbare Instrumentbeleuchtung"
+  },
+  {
+   "key": "el-ck-oeamtcAnhalten",
+   "t": "Verhalten bei roter Warnleuchte (ÖAMTC)",
+   "v": null,
+   "u": null,
+   "text": "so schnell wie möglich anhalten, Motor abstellen, im Zweifel Pannenhilfe",
+   "s": "belegt",
+   "q": "el-ck-oeamtc",
+   "zitat": "sollte man so schnell wie möglich anhalten, den Motor abstellen"
+  },
+  {
+   "key": "el-ck-r121Loeschen",
+   "t": "Gemeinsames Feld: Löschen von Meldungen (Abs. 5.5.1.5)",
+   "v": null,
+   "u": null,
+   "text": "andere Meldungen dürfen automatisch oder vom Fahrer gelöscht werden",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "Außer bei den Kontrollleuchten für eine Störung in der Bremsanlage, für das Fernlicht, die Fahrtrichtungsanzeiger oder die Sicherheitsgurte darf vorgesehen sein, dass Informationen automatisch oder vom Fahrer gelöscht werden."
+  },
+  {
+   "key": "el-ck-r121Folge",
+   "t": "Gemeinsames Feld: mehrere aktive Meldungen (Abs. 5.5.1.2.1)",
+   "v": null,
+   "u": null,
+   "text": "automatisch nacheinander wiederholen oder vom Fahrer auswählbar anzeigen",
+   "s": "belegt",
+   "q": "el-ck-r121",
+   "zitat": "automatisch nacheinander wiederholt werden oder"
+  },
+  {
+   "key": "el-ck-tcsStoerung",
+   "t": "Leuchte reagiert nicht oder leuchtet dauernd (TCS)",
+   "v": null,
+   "u": null,
+   "text": "Funktionsstörung des betreffenden Systems anzunehmen",
+   "s": "belegt",
+   "q": "el-ck-tcs",
+   "zitat": "Wenn eine dieser Lampen bei der Eigendiagnose nicht mehr reagiert oder wenn sie dauerhaft leuchtet oder blinkt, ist von einer Funktionsstörung beim betreffenden System auszugehen."
+  }
+ ],
+ "themen": [
+  {
+   "id": "el-cockpit",
+   "titel": "Cockpit und Zentralelektrik: Kombiinstrument, Tacho, Sicherungen und Relais",
+   "gebiet": "Elektrik",
+   "bereich": "elektrik",
+   "quellen": [
+    "el-ck-r121",
+    "el-ck-r39",
+    "el-ck-r30",
+    "el-ck-kfg",
+    "el-ck-pbstv",
+    "el-ck-tcs",
+    "el-ck-oeamtc",
+    "el-ck-herner",
+    "el-ck-varta",
+    "el-ck-hella-klemmen",
+    "el-ck-hella-relais",
+    "el-ck-hella-masse",
+    "el-ck-hella-rueck",
+    "el-ck-hella-ze",
+    "el-ck-hella-oel",
+    "el-ck-hella-c4",
+    "el-ck-kia",
+    "el-ck-littelfuse",
+    "el-ck-fluke"
+   ],
+   "funktion": "<p>Das <b>Cockpit</b> ist die Schnittstelle zwischen Fahrzeug und Fahrer. Das <b>Kombiinstrument</b> (Instrumententafel mit Geschwindigkeitsmesser, Drehzahlmesser, Anzeigen und Kontrollleuchten) meldet Zustände und Störungen. Die <b>Zentralelektrik</b> versorgt und schützt die Stromkreise: Sicherungen, Relais und heute meist ein <b>Bordnetzsteuergerät</b>. Anlage 2 der Meisterprüfungsordnung nennt beides ausdrücklich bei den Baugruppen der elektrischen Anlage.</p><h3>Kontrollleuchten nach UN-Regelung Nr. 121</h3><p>Die UN-Regelung Nr. 121 gilt für Fahrzeuge der Klassen M und N und legt Symbol und Farbe vieler Kontrollleuchten fest. Eine Kontrollleuchte darf nur aufleuchten, wenn sie eine bestimmte Betriebsstörung oder einen bestimmten Fahrzeugzustand anzeigt – oder bei der Überprüfung der Glühlampen. Diese <b>Funktionskontrolle</b> sieht man beim Einschalten der Zündung: Die wichtigsten Leuchten gehen für einige Sekunden an. Lade- und Öldruckkontrollleuchte dürfen erst nach dem Motorstart erlöschen (TCS). Eine Leuchte, die dabei nicht reagiert, ist selbst ein Befund.</p><table class='tab'><thead><tr><th>Farbe</th><th>Bedeutung (TCS, ÖAMTC)</th><th>Beispiele mit Farbe nach R121</th></tr></thead><tbody><tr><td>Rot</td><td>Warnung vor Systemausfall, meist akute Gefahr: so schnell wie möglich anhalten</td><td>Motoröldruck, Kühlmitteltemperatur, Batterieladezustand</td></tr><tr><td>Gelb</td><td>Ein- oder Ausschaltkontrolle oder: beachten, bald prüfen lassen</td><td>Motorstörung/OBD, ABS-Störung, Nebelschlussleuchte</td></tr><tr><td>Grün</td><td>Einschaltkontrolle</td><td>Fahrtrichtungsanzeiger</td></tr><tr><td>Blau</td><td>Einschaltkontrolle Fernlicht</td><td>Fernlicht</td></tr></tbody></table><p>Für Symbole, die nicht in der Tabelle der Regelung stehen, empfiehlt R121 Symbole nach ISO 2575:2004. Welche Leuchte was bedeutet, steht in der Betriebsanleitung.</p><h3>Geschwindigkeitsmesser und Kilometerzähler</h3><p>Nach § 24 Abs. 1 KFG 1967 müssen Kraftfahrzeuge mit mehr als 40 km/h Bauartgeschwindigkeit einen geeigneten Geschwindigkeitsmesser im Blickfeld des Lenkers haben. Die UN-Regelung Nr. 39 verlangt: Die angezeigte Geschwindigkeit darf nicht unter der tatsächlichen liegen. Bei der Genehmigungsprüfung gilt <b>0 ≤ (V1 − V2) ≤ 0,1 · V2 + 4 km/h</b> (V1 angezeigt, V2 tatsächlich). Der Tacho darf also vorgehen, aber nie nachgehen – so fährt niemand schneller, als er abliest. Der <b>Kilometerzähler</b> muss bei den Klassen M und N mindestens sechs Stellen zeigen; Gesamtstrecke und gespeicherte Werte müssen vor Manipulation geschützt sein. Bei der Begutachtung (§ 57a KFG) ist ein offensichtlich manipulierter Kilometerzähler ein schwerer Mangel (PBStV Anlage 6, Position 7.11).</p><h3>Kurz gemerkt</h3><ul><li>Kontrollleuchten leuchten nur bei Störung, bei einem Zustand oder bei der Funktionskontrolle.</li><li>Rot heißt Gefahr, Gelb prüfen, Grün und Blau zeigen Eingeschaltetes.</li><li>Der Tacho darf vorgehen, aber nie weniger anzeigen als die tatsächliche Geschwindigkeit.</li><li>Kilometerstand-Manipulation ist bei der Begutachtung ein schwerer Mangel.</li></ul>",
+   "aufbau": "<h3>Kombiinstrument</h3><p>Ein modernes Kombiinstrument ist ein Steuergerät am Datenbus. Beispiel aus Herner/Riehl: Das ESP-Steuergerät errechnet aus den Raddrehzahlsensoren die Fahrgeschwindigkeit und schickt sie auf den Bus; Motordrehzahl und Motortemperatur kommen vom Motorsteuergerät; das Kombiinstrument zeigt nur an. Beim <b>rein mechanischen Kilometerzähler</b> wird dagegen die Gerätekonstante mechanisch über die Getriebedrehzahlen bestimmt (UN R39). Die Instrumentenbeleuchtung hängt an Klemme 58, regelbar an 58d.</p><p>Teilen sich Meldungen ein <b>gemeinsames Feld</b> (Display), gilt nach R121: Bremsstörung, Fernlicht, Fahrtrichtungsanzeiger und Sicherheitsgurt dürfen nicht im selben gemeinsamen Feld liegen, und werden sie aktiv, verschwinden dort alle anderen Symbole.</p><h3>Zentralelektrik</h3><p>Im klassischen 12-V-Bordnetz sitzt der Stromverteiler mit <b>Sicherungs- und Relaisträger</b> zentral im Motorraum. Mit zunehmender Elektronik wurde die Versorgung dezentral: Verteilerpunkte mit Sicherungen sind über das Fahrzeug verteilt (Herner/Riehl). Das <b>zentrale Bordnetzsteuergerät</b> koordiniert Fahrzeugfunktionen und Bussysteme und ist oft das zentrale Gateway zur Diagnose. Beim Beispiel VW Golf V (Hella) meldet die Ausfallkontrolle fehlende Leuchten, und die verbaute Ausstattung wird im Steuergerät „Elektronische Zentralelektrik“ codiert.</p><table class='tab'><thead><tr><th>Klemme</th><th>Bedeutung</th></tr></thead><tbody><tr><td>30</td><td>Eingang von Batterie-Plus direkt (Dauerplus)</td></tr><tr><td>15</td><td>Batterie-Plus über Schalter, Zündschloss, Sicherung</td></tr><tr><td>31</td><td>Fahrzeugmasse, Batterie-Minus</td></tr><tr><td>X</td><td>herstellerspezifisch: Zündungsplus, das beim Starten abgeschaltet wird (siehe Thema „Klemmenbezeichnungen“)</td></tr><tr><td>86 / 85</td><td>Relaisspule: Wicklungsanfang / Wicklungsende (Minus)</td></tr><tr><td>30 / 87 / 87a</td><td>Relaiskontakte: Eingang / Schließer / Öffner (Ruhekontakt)</td></tr></tbody></table><p><b>Relais</b> trennen Steuer- und Lastkreis vollständig; ein kleiner Steuerstrom schaltet einen großen Laststrom. Beim Schließer ist ohne Steuerstrom der Lastkreis 30/87 offen; beim Wechsler liegt der Anker in Ruhe an 87a und wechselt angezogen auf 87 (Hella). Die Belegung im konkreten Fahrzeug steht im Schaltplan.</p><p><b>Flachsicherungen</b> (z. B. Littelfuse ATOF nach ISO 8820-3) sind nach Nennstrom farblich gekennzeichnet; Farbtabelle im Thema „Leitungen und Sicherungen“, im Zweifel gilt der Aufdruck. Datenblätter nennen den <b>Kaltwiderstand</b>, beim Beispiel Littelfuse ATOF 10 A 7,70 mΩ.</p><h3>Lastabwurf</h3><p>Das Energiemanagement schont die Batterie (Herner/Riehl): Beim Starten werden Verbraucher je nach Batteriezustand überwiegend abgeschaltet. Reicht im Leerlauf die Ladeleistung nicht, wird zuerst die Leerlaufdrehzahl angehoben, dann werden Verbraucher in definierter Reihenfolge abgeschaltet oder reduziert. Im Stand schaltet es zeitgesteuert ab – je kälter und je leerer die Batterie, desto früher.</p><h3>Kurz gemerkt</h3><ul><li>Anzeigen kommen heute meist über den Bus von anderen Steuergeräten.</li><li>Die Zentralelektrik ist verteilt; Belegung immer aus dem Schaltplan.</li><li>Relais: 86/85 steuern, 30/87 schalten den Laststrom.</li><li>Lastabwurf ist eine Schutzfunktion, kein Defekt.</li></ul>",
+   "fehler": "<dl><dt>Sicherung brennt wiederholt durch</dt><dd>Eine Ersatzsicherung, die wieder durchbrennt, zeigt ein Problem in der Elektrik (Kia). Nie stärker absichern: Die Sicherung schützt die Leitung (Thema „Leitungen und Sicherungen“), höherer Nennwert oder Draht bedeuten Brandgefahr (Kia). Im Schaltplan klären, was an der Sicherung hängt; bei gezogener Sicherung und abgesteckten Verbrauchern den Widerstand der Leitung gegen Masse messen und die Leitung an Steckverbindungen abschnittsweise trennen, bis der Masseschluss verschwindet. Erst nach der Reparatur wieder eine Sicherung mit gleichem Nennwert einsetzen.</dd><dt>Strom ohne Auftrennen abschätzen</dt><dd>Der Spannungsfall über der Sicherung ergibt mit dem Kaltwiderstand aus dem Datenblatt den Strom: I = U / R. Das ist nur eine Abschätzung; genauer misst die Stromzange. Vorteil: Der Stromkreis wird nicht unterbrochen.</dd><dt>Sporadische Ausfälle, Korrosion im Sicherungsträger</dt><dd>Spritz- und Kondenswasser verursachen Kriechströme, Kurzschlüsse und Korrosion (Hella). In Leitungen eingedrungenes Wasser kann zu Innenkorrosion führen (Hella). Sitz von Sicherungen und Relais prüfen – locker sitzende können Leitungen beschädigen und einen Brand auslösen (Kia). Ursache der Feuchtigkeit beseitigen, Bauteile nach Herstellervorgabe instand setzen.</dd><dt>Mehrere Funktionen gestört, Leuchten flackern</dt><dd>Gemeinsame Masse oder Stromverteilung verdächtig. Plus- und Masseseite betrachten (Herner/Riehl), Spannungsabfall möglichst unter Last messen (Hella). Achtung: Ein angeschlossenes Messgerät kann eine fehlende Masse überbrücken (Fluke).</dd><dt>Leuchte glimmt, obwohl sie aus sein müsste</dt><dd>Rückstrom: Strom fließt über einen fremden Stromkreis. Mit dem Schaltplan den Stromweg suchen. Bei Hellas Beispiel (VW, Modelljahr 1999) verhindert eine Adapterleitung mit Diode den Rückstrom.</dd><dt>Tacho, Drehzahlmesser und Temperaturanzeige fallen gleichzeitig aus</dt><dd>Nicht drei Geber tauschen: Versorgung und Masse des Kombiinstruments, dann Busverbindung und Gateway prüfen; mehrere stumme Steuergeräte über den Busstrukturplan eingrenzen.</dd><dt>Meldungen nach Batterietausch</dt><dd>Unterspannung erzeugt Fehlereinträge und löscht flüchtige Daten wie Lenkwinkel oder Fensterheber-Endlagen (VARTA). Bleibt das Instrument dunkel, zuerst Versorgung, Sicherung und Masse prüfen. Dann Fehlerspeicher lesen, Anlernen nach Herstellervorgabe, neue Batterie per Tester dem Energiemanagement melden. Vorbeugen: Spannungsstützung an Batterieklemmen oder Fremdstartstützpunkten, nicht über OBD, kein Ladegerät.</dd><dt>Kontrollleuchte nach Umbau</dt><dd>Die Ausfallkontrolle vermisst einen Verbraucher; Abhilfe ist eine Codierung nach Herstellervorgabe, kein abgeklebtes Symbol.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Nie stärker absichern: Fehler suchen, gleicher Nennwert.</li><li>Masse und Stromverteilung zuerst, wenn mehrere Funktionen spinnen.</li><li>Viele gleichzeitige Ausfälle deuten auf Versorgung oder Bus, nicht auf viele Bauteile.</li><li>Batterie nur mit Spannungsstützung tauschen und danach melden und anlernen.</li></ul>",
+   "faelle": [
+    {
+     "id": "el-ck-1",
+     "titel": "Leuchten beim Einschalten",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Eine Kundin fragt: „Beim Einschalten der Zündung leuchten kurz fast alle Lampen im Kombiinstrument auf und gehen dann wieder aus. Ist da etwas kaputt?“ Was antwortest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das ist ein Fehler im Kombiinstrument, das neu codiert werden muss",
+       "warum": "Das kurze Aufleuchten ist eine gewollte Funktionskontrolle, kein Codierfehler."
+      },
+      {
+       "id": "b",
+       "text": "Das ist eine Funktionskontrolle der Leuchten und völlig normal"
+      },
+      {
+       "id": "c",
+       "text": "Die Batterie ist schwach, deshalb flackern alle Leuchten kurz",
+       "warum": "Eine schwache Batterie erklärt kein geordnetes Aufleuchten aller Leuchten für einige Sekunden."
+      },
+      {
+       "id": "d",
+       "text": "Das Fahrzeug meldet gespeicherte Fehler, die ausgelesen werden müssen",
+       "warum": "Gespeicherte Fehler zeigen sich durch Leuchten, die anbleiben, nicht durch kurzes Aufleuchten aller Leuchten."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach UN-Regelung Nr. 121 darf eine Kontrollleuchte nur bei einer Störung, einem Fahrzeugzustand oder bei der Überprüfung der Glühlampen aufleuchten. Beim Einschalten wird diese Funktionskontrolle durchgeführt: Die wichtigsten Leuchten gehen einige Sekunden an (TCS). Auffällig wäre eine Leuchte, die dabei dunkel bleibt oder danach anbleibt."
+    },
+    {
+     "id": "el-ck-2",
+     "titel": "Farbe einer Warnung",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Während der Fahrt leuchtet im Kombiinstrument das Symbol für den Motoröldruck auf. Welche Farbe schreibt die UN-Regelung Nr. 121 dafür vor, und was bedeutet das für den Fahrer?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Gelb: bei Gelegenheit in die Werkstatt fahren, Weiterfahrt unbedenklich",
+       "warum": "Für den Öldruck schreibt R121 Rot vor; Gelb steht für Dinge, die bald geprüft werden sollen."
+      },
+      {
+       "id": "b",
+       "text": "Grün: das Öldrucksystem ist eingeschaltet und arbeitet normal",
+       "warum": "Grün ist eine Einschaltkontrolle, etwa beim Blinker; der Öldruck hat eine rote Leuchte."
+      },
+      {
+       "id": "c",
+       "text": "Rot: akute Gefahr, so schnell wie möglich anhalten und Motor abstellen"
+      },
+      {
+       "id": "d",
+       "text": "Blau: Hinweis auf zu kaltes Motoröl, nach dem Warmfahren erlischt sie",
+       "warum": "Blau ist nach R121 die Farbe der Fernlicht-Kontrollleuchte."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "R121 ordnet der Kontrollleuchte Motoröldruck die Farbe Rot zu. Rot warnt vor einem Systemausfall mit drohendem hohem Sachschaden oder Sicherheitsproblem (TCS); der ÖAMTC rät, so schnell wie möglich anzuhalten und den Motor abzustellen. Zur weiteren Diagnose siehe Thema mt-schmierung-kuehlung."
+    },
+    {
+     "id": "el-ck-3",
+     "titel": "Vier Anschlüsse am Relais",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Schließerrelais hat die Anschlüsse 30, 85, 86 und 87. Welche zwei Anschlüsse gehören zum Steuerstromkreis, also zur Spule?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "30 und 87, weil dort der Strom zum Verbraucher fließt",
+       "warum": "30 und 87 sind der Lastkreis, den das Relais schaltet."
+      },
+      {
+       "id": "b",
+       "text": "30 und 85, weil 30 immer das Plus der Spule ist",
+       "warum": "30 ist der Eingang des Arbeitskontakts, nicht der Spule."
+      },
+      {
+       "id": "c",
+       "text": "86 und 85, weil sie die Magnetspule versorgen"
+      },
+      {
+       "id": "d",
+       "text": "86 und 87, weil beide beim Einschalten Plus führen",
+       "warum": "87 ist der Ausgang des Schließers; die Spule liegt zwischen 86 und 85."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Hella ist 86/85 der Steuerschaltkreis (86 Wicklungsanfang, 85 Wicklungsende, Minus) und 30/87 der Lastschaltkreis. Fließt Strom durch die Spule, zieht der Anker an und schließt 30 mit 87. So schaltet ein kleiner Steuerstrom einen großen Laststrom."
+    },
+    {
+     "id": "el-ck-4",
+     "titel": "Ersatz für eine Sicherung",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Die 15-A-Sicherung der Steckdose in der Mittelkonsole ist durchgebrannt. Im Fahrzeug liegt nur noch eine 20-A-Sicherung. Was ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die 20-A-Sicherung einsetzen, weil sie länger hält und robuster ist",
+       "warum": "Ein höherer Nennwert lässt zu viel Strom durch die Leitung und kann einen Brand verursachen."
+      },
+      {
+       "id": "b",
+       "text": "Eine Sicherung mit genau 15 A einsetzen und die Ursache klären"
+      },
+      {
+       "id": "c",
+       "text": "Kurz einen Draht einlegen, bis eine passende Sicherung da ist",
+       "warum": "Draht oder Folie statt Sicherung kann die Anlage beschädigen und einen Brand auslösen."
+      },
+      {
+       "id": "d",
+       "text": "Die 20-A-Sicherung nehmen, weil die Farbe keine Rolle spielt",
+       "warum": "Nicht die Farbe, sondern der Nennwert entscheidet, und der muss gleich sein."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Eine durchgebrannte Sicherung wird immer durch eine mit demselben Nennwert ersetzt; ein höherer Nennwert kann Schäden und einen Brand verursachen (Kia-Betriebsanleitung). Die Sicherung schützt vor allem die Leitung (siehe Thema „Leitungen und Sicherungen“). Brennt auch die Ersatzsicherung durch, liegt ein Fehler in der Elektrik vor."
+    },
+    {
+     "id": "el-ck-5",
+     "titel": "Strom über eine Sicherung",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Über einer 10-A-Flachsicherung (Littelfuse ATOF 0287010, Kaltwiderstand laut Datenblatt 7,70 mΩ) misst du bei eingeschaltetem Verbraucher einen Spannungsfall von 38,5 mV. Welchen Strom schätzt du ab? Ergebnis in A auf eine Nachkommastelle runden.",
+     "einheit": "A",
+     "wert": 5.0,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 0.005,
+       "warum": "Milli wurde nur im Widerstand berücksichtigt: 38,5 mV müssen ebenso wie 7,70 mΩ umgerechnet werden; die Vorsätze kürzen sich."
+      },
+      {
+       "wert": 296.5,
+       "warum": "Spannung und Widerstand wurden multipliziert; nach dem Ohmschen Gesetz gilt I = U / R."
+      },
+      {
+       "wert": 50,
+       "warum": "Kommafehler: 38,5 / 7,70 ergibt 5,0 und nicht 50."
+      }
+     ],
+     "erklaerung": "I = U / R = 0,0385 V / 0,00770 Ω = 5,0 A. Der Kaltwiderstand gilt für die kalte Sicherung und ist ein Datenblattwert dieses Bauteils; die Rechnung ist deshalb nur eine Abschätzung. Vorteil der Methode: Der Stromkreis bleibt geschlossen. Genauer misst eine Stromzange."
+    },
+    {
+     "id": "el-ck-6",
+     "titel": "Grenze der Tachoanzeige",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel zur Genehmigungsprüfung nach UN-Regelung Nr. 39: Ein Pkw fährt mit einer tatsächlichen Geschwindigkeit von 80 km/h. Welche Anzeige in km/h darf der Geschwindigkeitsmesser höchstens zeigen? Auf ganze km/h runden.",
+     "einheit": "km/h",
+     "wert": 92,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 88,
+       "warum": "Die 4 km/h fehlen; die Formel lautet 0,1 · V2 + 4 km/h."
+      },
+      {
+       "wert": 84,
+       "warum": "Die 10 % von V2 fehlen; nur 4 km/h wurden addiert."
+      },
+      {
+       "wert": 12,
+       "warum": "Das ist nur die zulässige Differenz V1 − V2, nicht die Anzeige V1."
+      }
+     ],
+     "erklaerung": "Nach Abs. 5.4 gilt 0 ≤ (V1 − V2) ≤ 0,1 · V2 + 4 km/h. Mit V2 = 80 km/h: 0,1 · 80 + 4 = 12 km/h zulässige Voreilung. V1 höchstens 80 + 12 = 92 km/h, mindestens 80 km/h."
+    },
+    {
+     "id": "el-ck-7",
+     "titel": "Größere Räder, gleiche Anzeige",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Pkw hatte Reifen 205/55 R16. Mit ihnen zeigte der Tacho 100 km/h bei tatsächlich 97 km/h (Messung mit Satellitenortung). Der Kunde fährt jetzt 225/45 R18. Rechne vereinfacht mit dem Außendurchmesser nach UN R30 (D = d + 2H, Code mal 25,4 mm) statt mit dem echten Abrollumfang. Wie schnell fährt er tatsächlich, wenn der Tacho 100 km/h zeigt? Auf eine Nachkommastelle runden.",
+     "einheit": "km/h",
+     "wert": 101.3,
+     "toleranz": 0.003,
+     "fehlbilder": [
+      {
+       "wert": 92.9,
+       "warum": "Durchmesserverhältnis verkehrt herum: Der größere Reifen legt je Umdrehung mehr Weg zurück, die tatsächliche Geschwindigkeit steigt."
+      },
+      {
+       "wert": 104.4,
+       "warum": "Es wurde die Anzeige (100 km/h) statt der bisher tatsächlichen Geschwindigkeit (97 km/h) umgerechnet."
+      },
+      {
+       "wert": 97,
+       "warum": "Bei gleicher Raddrehzahl ändert sich mit dem Durchmesser auch die tatsächliche Geschwindigkeit."
+      }
+     ],
+     "erklaerung": "Alt: d = 16 · 25,4 = 406,4 mm, H = 0,01 · 205 · 55 = 112,75 mm, D = 631,9 mm. Neu: d = 18 · 25,4 = 457,2 mm, H = 0,01 · 225 · 45 = 101,25 mm, D = 659,7 mm. Gleiche Anzeige heißt gleiche Raddrehzahl, also v neu = 97 km/h · 659,7 / 631,9 = 101,3 km/h. Der Tacho zeigt jetzt weniger als die tatsächliche Geschwindigkeit."
+    },
+    {
+     "id": "el-ck-8",
+     "titel": "Eine Leuchte bleibt dunkel",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Älterer Pkw mit Öldruckschalter und Kontrollleuchte. Beim Einschalten der Zündung bleibt die Öldruckkontrollleuchte dunkel, alle anderen Leuchten gehen kurz an. Der Motor läuft normal, der Ölstand ist in Ordnung. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts, denn die Leuchte meldet ja keinen zu geringen Öldruck",
+       "warum": "Die fehlende Funktionskontrolle ist selbst ein Befund: Bei echtem Druckverlust bliebe die Leuchte ebenfalls dunkel."
+      },
+      {
+       "id": "b",
+       "text": "Ölpumpe und Öldruck prüfen, weil der Druck offenbar zu hoch ist",
+       "warum": "Der Schalter ist ohne Druck geschlossen; bei stehendem Motor kann kein Druck die Leuchte löschen."
+      },
+      {
+       "id": "c",
+       "text": "Stecker und Leitung zum Öldruckschalter, dann Leuchte und Ansteuerung"
+      },
+      {
+       "id": "d",
+       "text": "Den Öldruckschalter sofort tauschen, weil er praktisch immer die Ursache ist",
+       "warum": "Hella nennt auch Kontaktfehler am Stecker; erst prüfen, dann tauschen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut Hella ist der Öldruckschalter im Ruhezustand geschlossen und schaltet die Leuchte gegen Masse; beim Einschalten der Zündung muss sie leuchten. Bleibt sie dunkel, ist dieser Stromkreis unterbrochen, etwa durch einen Kontaktfehler am Anschlussstecker, eine Leitung, die Leuchte oder ihre Ansteuerung. Ohne Reparatur würde ein echter Öldruckverlust nicht gemeldet."
+    },
+    {
+     "id": "el-ck-9",
+     "titel": "Licht im abgeschlossenen Auto",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "VW Golf, Modelljahr 1999, mit Diebstahlwarnanlage: Wird kurz nach dem Abschließen der Kofferraum geöffnet, glimmen die Innenleuchten schwach, obwohl sie aus sein sollten. Welche Erklärung passt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Rückströme über einen anderen Stromkreis lassen die Leuchten glimmen"
+      },
+      {
+       "id": "b",
+       "text": "Die Glühlampen haben einen Windungsschluss und müssen getauscht werden",
+       "warum": "Ein Lampendefekt erklärt nicht, warum die Leuchten nur in dieser Situation glimmen."
+      },
+      {
+       "id": "c",
+       "text": "Die Batterie ist tiefentladen und liefert nur noch wenig Spannung",
+       "warum": "Eine schwache Batterie schaltet keine ausgeschalteten Leuchten ein."
+      },
+      {
+       "id": "d",
+       "text": "Die Sicherung der Innenbeleuchtung hat einen zu hohen Nennwert",
+       "warum": "Der Nennwert der Sicherung bestimmt nicht, ob Strom über einen fremden Weg fließt."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Hella nennt für diese Fahrzeuge Rückströme als Ursache. Strom findet über einen fremden Stromkreis einen Weg durch die Leuchte und lässt sie glimmen. Abhilfe ist dort eine Adapterleitung mit Diode, die den Rückstrom verhindert; bei anderen Fahrzeugen den Stromweg mit dem Schaltplan suchen und nach Herstellervorgabe beheben."
+    },
+    {
+     "id": "el-ck-10",
+     "titel": "Heizung schaltet sich selbst ab",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kunde mit Kurzstreckenprofil im Winter: Im Stau mit laufendem Motor schalten sich Sitzheizung und Heckscheibenheizung von selbst ab, der Leerlauf ist kurz vorher hörbar gestiegen. Fehlerspeicher ohne Eintrag zu diesen Verbrauchern. Welche Einschätzung passt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Relais der Sitzheizung defekt, das bei Wärme abfällt",
+       "warum": "Ein Relais erklärt nicht, warum zwei Verbraucher abschalten und vorher die Drehzahl steigt."
+      },
+      {
+       "id": "b",
+       "text": "Energiemanagement schaltet Verbraucher wegen zu wenig Ladung ab"
+      },
+      {
+       "id": "c",
+       "text": "Die Sicherung der Heckscheibe löst bei Kälte zu früh aus",
+       "warum": "Eine ausgelöste Sicherung schaltet nicht von selbst wieder zu und betrifft nicht die Sitzheizung."
+      },
+      {
+       "id": "d",
+       "text": "Ein Softwarefehler im Kombiinstrument, der ein Software-Update braucht",
+       "warum": "Das Kombiinstrument zeigt an; die Abschaltung kommt vom Energiemanagement."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach Herner/Riehl hebt das Energiemanagement zuerst die Leerlaufdrehzahl an, wenn die Ladeleistung nicht reicht; reicht das nicht, werden Verbraucher in definierter Reihenfolge abgeschaltet oder reduziert. Das ist eine Schutzfunktion. Als Nächstes Batteriezustand und Ladung prüfen und das Fahrprofil mit dem Kunden besprechen."
+    },
+    {
+     "id": "el-ck-11",
+     "titel": "Kurzschluss eingrenzen",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Die Sicherung der Nebelscheinwerfer brennt jedes Mal sofort durch, wenn sie eingeschaltet werden. Ordne die Arbeitsschritte.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Im Schaltplan feststellen, welche Leitungen und Verbraucher an dieser Sicherung hängen"
+      },
+      {
+       "id": "s2",
+       "text": "Zündung aus, Sicherung ziehen und die Verbraucher abstecken"
+      },
+      {
+       "id": "s3",
+       "text": "Widerstand der Leitung vom Sicherungsplatz gegen Masse messen"
+      },
+      {
+       "id": "s4",
+       "text": "Leitung an den Steckverbindungen abschnittsweise trennen, bis der Masseschluss verschwindet"
+      },
+      {
+       "id": "s5",
+       "text": "Schadstelle instand setzen und eine Sicherung mit gleichem Nennwert einsetzen"
+      },
+      {
+       "id": "s6",
+       "text": "Funktion aller Verbraucher dieses Stromkreises prüfen"
+      }
+     ],
+     "erklaerung": "Ohne Schaltplan weißt du nicht, was zum Stromkreis gehört (Herner/Riehl: Stromverteilung und angeschlossene Systeme betrachten). Gemessen wird stromlos mit abgesteckten Verbrauchern, sonst misst du den Verbraucher mit. Das Trennen an Steckverbindungen grenzt den Abschnitt ein. Erst nach der Reparatur kommt eine Sicherung mit gleichem Nennwert hinein (Kia), zum Schluss die Funktionsprüfung."
+    },
+    {
+     "id": "el-ck-12",
+     "titel": "Neue Felgen beim Stammkunden",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Nach der Umrüstung aus Fall el-ck-7 (Rechenbeispiel) zeigt der Tacho 100 km/h, tatsächlich fährt der Pkw etwa 101 km/h. Der Kunde meint: „1 km/h, das ist doch egal.“ Wie beurteilst du das fachlich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Unbedenklich, weil 1 km/h unter der Toleranz von 4 km/h liegt",
+       "warum": "Die Toleranz gilt nur nach oben: Die Anzeige darf nie unter der tatsächlichen Geschwindigkeit liegen."
+      },
+      {
+       "id": "b",
+       "text": "Unbedenklich, weil der Tacho bei Satellitenortung immer stimmt",
+       "warum": "Die Satellitenortung misst hier gerade die tatsächliche Geschwindigkeit, die über der Anzeige liegt."
+      },
+      {
+       "id": "c",
+       "text": "Nicht in Ordnung: Die Anzeige liegt unter der echten Geschwindigkeit"
+      },
+      {
+       "id": "d",
+       "text": "Nicht in Ordnung, aber nur, wenn die Abweichung mehr als 10 Prozent beträgt",
+       "warum": "Eine 10-%-Grenze nach unten gibt es nicht; schon jede Anzeige unter V2 widerspricht der Regel."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Für die Typgenehmigung verlangt UN R39, dass die angezeigte Geschwindigkeit nicht unter der tatsächlichen liegt; die Toleranz 0,1 · V2 + 4 km/h gilt nur für das Voreilen der Anzeige. Hier zeigt der Tacho weniger an, der Kunde fährt schneller, als er abliest. Reifengröße gehört nach R39 zum Fahrzeugtyp; nur zulässige Rad-Reifen-Kombinationen verwenden (siehe Thema ak-reifen)."
+    },
+    {
+     "id": "el-ck-13",
+     "titel": "Ein Wunsch beim Instrumententausch",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beim Tausch eines Kombiinstruments sagt der Kunde: „Stellen Sie den Kilometerstand doch gleich 60.000 km niedriger ein, ich will das Auto verkaufen.“ Wie reagierst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Ablehnen: Das ist Manipulation; bei der Begutachtung ein schwerer Mangel"
+      },
+      {
+       "id": "b",
+       "text": "Erlaubt, wenn der Kunde den Auftrag schriftlich unterschreibt",
+       "warum": "Eine Unterschrift macht eine Manipulation der Laufleistung nicht zulässig."
+      },
+      {
+       "id": "c",
+       "text": "Erlaubt, weil beim Instrumententausch jeder Stand eingestellt werden darf",
+       "warum": "Ziel ist hier, die Laufleistung falsch darzustellen; genau das definiert R39 als Manipulation."
+      },
+      {
+       "id": "d",
+       "text": "Ablehnen, aber nur, weil die Software das technisch nicht zulässt",
+       "warum": "Der Grund ist rechtlich und fachlich, nicht nur technisch."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "UN R39 definiert Manipulation als jede Tätigkeit mit dem Ziel, Laufleistungswerte ungenau aufzuzeichnen oder falsch darzustellen; Gesamtstrecke und gespeicherte Werte müssen davor geschützt sein. Bei der Begutachtung nach § 57a KFG ist ein offensichtlich manipulierter Kilometerzähler nach PBStV Anlage 6, Position 7.11, ein schwerer Mangel. Der Meister lehnt ab und erklärt das dem Kunden."
+    },
+    {
+     "id": "el-ck-14",
+     "titel": "Ärger nach dem Batterietausch",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Lehrling hat die Batterie ohne Spannungsstützung getauscht. Danach leuchtet die ESP-Leuchte, die Fensterheber schließen nicht mehr automatisch, im Fehlerspeicher stehen Unterspannungseinträge. Welches Vorgehen und welche Lehre sind richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Fehler löschen, Teile funktionieren nach einigen Kilometern wieder",
+       "warum": "Verlorene Werte wie Lenkwinkel und Fensterendlagen müssen nach Herstellervorgabe neu angelernt werden."
+      },
+      {
+       "id": "b",
+       "text": "Fehler lesen, nach Herstellervorgabe anlernen, Batterie melden; künftig stützen"
+      },
+      {
+       "id": "c",
+       "text": "Lenkwinkelsensor und alle Fensterhebermotoren tauschen, weil sie beschädigt sind",
+       "warum": "Die Bauteile sind nicht defekt, nur ihre flüchtigen Daten gingen verloren."
+      },
+      {
+       "id": "d",
+       "text": "Künftig die Spannung über die OBD-Buchse stützen, dann passiert das nicht",
+       "warum": "VARTA rät davon ab: Die OBD-Anschlüsse sind auf 10 A begrenzt."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut VARTA führt Unterspannung zu Fehlerspeichereinträgen und zum Verlust flüchtiger Daten, etwa Lenkwinkelsensor und Endlagen der Fensterheber. Also Fehlerspeicher lesen, Anlernen nach Herstellervorgabe und die neue Batterie per Tester dem Energiemanagement melden (Herner/Riehl). Künftig mit externer Spannungsversorgung an Batterieklemmen oder Fremdstartstützpunkten stützen, nicht über OBD und nicht mit einem Ladegerät."
+    },
+    {
+     "id": "el-ck-15",
+     "titel": "Die stärkere Sicherung des Kollegen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kollege hat die 15-A-Sicherung des Gebläses durch eine 25-A-Sicherung ersetzt, weil die 15-A-Sicherung zweimal durchgebrannt ist. „Jetzt hält sie“, sagt er. Wie beurteilst du die Arbeit?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "In Ordnung, solange das Gebläse wieder ohne Störung läuft",
+       "warum": "Die Funktion beweist nicht, dass die Leitung den höheren Strom aushält."
+      },
+      {
+       "id": "b",
+       "text": "In Ordnung, wenn die 25-A-Sicherung dieselbe Bauform hat",
+       "warum": "Bauform ist nicht Nennwert; der muss gleich sein wie vorgesehen."
+      },
+      {
+       "id": "c",
+       "text": "Falsch, aber nur weil die Farbe nicht zum Sicherungsplatz passen würde",
+       "warum": "Entscheidend ist nicht die Farbe, sondern der zu hohe Nennwert und die ungeklärte Ursache."
+      },
+      {
+       "id": "d",
+       "text": "Falsch: Brandgefahr für die Leitung, die Ursache bleibt ungeklärt"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Eine Sicherung mit höherem Nennwert kann Schäden und einen Brand verursachen (Kia); die Sicherung schützt die Leitung. Brennt auch die Ersatzsicherung durch, weist das auf ein Problem in der Elektrik hin, das gesucht werden muss. Richtig: 15-A-Sicherung einsetzen und die Ursache suchen."
+    },
+    {
+     "id": "el-ck-16",
+     "titel": "Warum nur nach oben?",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Im Fachgespräch fragt der Prüfer: „Warum erlaubt die UN-Regelung Nr. 39 beim Tacho eine Abweichung nach oben, aber keine nach unten?“ Welche Begründung ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Damit der Fahrer nie schneller fährt, als der Tacho anzeigt"
+      },
+      {
+       "id": "b",
+       "text": "Damit Hersteller billigere Messwerke ohne Abgleich einbauen können",
+       "warum": "Die Regel dient der Sicherheit des Fahrers, nicht der Kostensenkung."
+      },
+      {
+       "id": "c",
+       "text": "Damit der Kilometerzähler immer genau die tatsächliche Strecke zählt",
+       "warum": "Für den Kilometerzähler gilt eine eigene Genauigkeitsanforderung (± 4,0 % nach Änderungsserie 02)."
+      },
+      {
+       "id": "d",
+       "text": "Weil Reifen mit der Zeit größer werden und die Anzeige ausgleichen",
+       "warum": "Abgefahrene Reifen werden kleiner, nicht größer; die Regel hat einen anderen Grund."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "R39 Abs. 5.4: Die angezeigte Geschwindigkeit darf nicht unter der tatsächlichen liegen, nach oben sind 0,1 · V2 + 4 km/h zulässig. Ein vorgehender Tacho führt dazu, dass man eher langsamer fährt als angezeigt; ein nachgehender ließe den Fahrer unbemerkt Geschwindigkeitsgrenzen überschreiten. Der Kilometerzähler hat nach Änderungsserie 02 eine eigene Grenze von ± 4,0 %."
+    },
+    {
+     "id": "el-ck-17",
+     "titel": "Mehrere Meldungen in einem Display",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Hersteller zeigt Meldungen in einem gemeinsamen Feld (Display) des Kombiinstruments an. Welche Anordnung widerspricht der UN-Regelung Nr. 121?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Tankanzeige und Kühlmitteltemperatur wechseln sich im selben Feld ab",
+       "warum": "Für diese Meldungen schreibt R121 keine Trennung vom gemeinsamen Feld vor."
+      },
+      {
+       "id": "b",
+       "text": "Fernlicht- und Blinkerkontrolle liegen im selben gemeinsamen Feld"
+      },
+      {
+       "id": "c",
+       "text": "Der Fahrer kann eine Serviceerinnerung im Display wegdrücken",
+       "warum": "Löschen ist erlaubt, ausgenommen Bremsstörung, Fernlicht, Blinker und Gurt."
+      },
+      {
+       "id": "d",
+       "text": "Das Feld zeigt zwei aktive Meldungen automatisch nacheinander an",
+       "warum": "Automatisches Wiederholen nacheinander ist ausdrücklich zulässig."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach R121 Abs. 5.5.1.3 dürfen die Kontrollleuchten für Bremsstörung, Fernlicht, Fahrtrichtungsanzeiger und Sicherheitsgurt nicht in demselben gemeinsamen Feld angeordnet sein. Sind sie mit anderen Meldungen in einem Feld, müssen die anderen Symbole bei ihrer Aktivierung verschwinden. Mehrere andere Meldungen dürfen sich automatisch nacheinander wiederholen."
+    }
+   ],
+   "offen": [
+    {
+     "id": "el-ck-o1",
+     "stufe": 2,
+     "frage": "Eine Kundin ohne Technikkenntnisse fragt, wie sie die Leuchten im Kombiinstrument verstehen soll. Erkläre ihr Funktionskontrolle und Farben so, dass sie im Ernstfall richtig handelt.",
+     "erwartung": [
+      "Beim Einschalten der Zündung leuchten die wichtigsten Kontrollleuchten für einige Sekunden zur Funktionskontrolle auf.",
+      "Lade- und Öldruckkontrollleuchte erlöschen erst nach dem Motorstart.",
+      "Eine Leuchte, die bei der Funktionskontrolle nicht aufleuchtet oder danach anbleibt, deutet auf eine Störung.",
+      "Rot bedeutet meist akute Gefahr, etwa zu niedriger Öldruck, und man soll so schnell wie möglich anhalten.",
+      "Gelb bedeutet beachten oder bald prüfen lassen, Grün und Blau sind Einschaltkontrollen, Blau für das Fernlicht.",
+      "Die genaue Bedeutung jedes Symbols steht in der Betriebsanleitung."
+     ]
+    },
+    {
+     "id": "el-ck-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde will größere Räder montieren und fragt, ob sein Tacho dann noch stimmt. Erkläre den Zusammenhang, nenne die Anforderung der UN-Regelung Nr. 39 und begründe deine Empfehlung.",
+     "erwartung": [
+      "Die Geschwindigkeitsanzeige beruht auf einer Drehzahl im Antrieb, heute meist den Raddrehzahlen, deshalb ändert ein anderer Reifendurchmesser die tatsächliche Geschwindigkeit bei gleicher Anzeige.",
+      "Der Außendurchmesser lässt sich nach UN R30 mit D = d + 2H berechnen, der Felgencode mal 25,4 ergibt d in mm.",
+      "Bei gleicher Raddrehzahl verhalten sich die Geschwindigkeiten wie die Durchmesser, ein größerer Reifen macht das Fahrzeug bei gleicher Anzeige schneller.",
+      "UN R39 verlangt, dass die angezeigte Geschwindigkeit nicht unter der tatsächlichen liegt; nach oben gilt bei der Genehmigung 0,1 · V2 + 4 km/h.",
+      "Die Reifengröße gehört nach R39 zum Fahrzeugtyp, deshalb nur zulässige Rad-Reifen-Kombinationen nach Hersteller oder Genehmigung verwenden."
+     ]
+    },
+    {
+     "id": "el-ck-o3",
+     "stufe": 3,
+     "frage": "Eine Sicherung brennt bei einem Kundenfahrzeug immer wieder durch. Beschreibe dein Vorgehen bis zur Übergabe und begründe, warum eine stärkere Sicherung keine Lösung ist.",
+     "erwartung": [
+      "Brennt auch die Ersatzsicherung durch, liegt ein Problem in der Elektrik vor.",
+      "Eine Sicherung mit höherem Nennwert, ein Draht oder Folie können Schäden und einen Brand verursachen, weil die Sicherung die Leitung schützt.",
+      "Zuerst wird im Schaltplan geklärt, welche Leitungen und Verbraucher an der Sicherung hängen.",
+      "Bei gezogener Sicherung und abgesteckten Verbrauchern wird der Widerstand der Leitung gegen Masse gemessen und die Leitung abschnittsweise an Steckverbindungen getrennt.",
+      "Nach der Reparatur wird eine Sicherung mit gleichem Nennwert eingesetzt und die Funktion aller Verbraucher des Stromkreises geprüft."
+     ]
+    },
+    {
+     "id": "el-ck-o4",
+     "stufe": 3,
+     "frage": "Du sollst in deiner Werkstatt eine Arbeitsanweisung für den Batterietausch bei modernen Pkw festlegen. Welche Punkte nimmst du auf, und warum?",
+     "erwartung": [
+      "Vor dem Abklemmen wird eine externe Spannungsversorgung angeschlossen, damit die Bordspannung konstant bleibt.",
+      "Die Stützung erfolgt an den Batterieklemmen oder an den Fremdstartstützpunkten, nicht über die OBD-Buchse, deren Anschlüsse auf 10 A begrenzt sind.",
+      "Ein Batterieladegerät wird nicht zur Spannungsstützung verwendet.",
+      "Unterspannung erzeugt Fehlerspeichereinträge und löscht flüchtige Daten wie Lenkwinkel oder Fensterheber-Endlagen.",
+      "Die neue Batterie wird mit dem Diagnosetester dem Energiemanagement gemeldet.",
+      "Danach werden der Fehlerspeicher gelesen und Anlernvorgänge nach Herstellervorgabe durchgeführt."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Kombiinstrument",
+     "kurz": "Instrumententafel mit Geschwindigkeitsmesser, Drehzahlmesser, Anzeigen und Kontrollleuchten, heute meist ein Steuergerät am Datenbus."
+    },
+    {
+     "wort": "Kontrollleuchte",
+     "kurz": "Leuchte im Cockpit, die nur bei einer Störung, einem Fahrzeugzustand oder bei der Funktionskontrolle aufleuchten darf."
+    },
+    {
+     "wort": "Gemeinsames Feld",
+     "kurz": "Anzeigefläche, in der wechselnd verschiedene Meldungen erscheinen; R121 regelt, welche Meldungen dort nicht zusammen stehen dürfen."
+    },
+    {
+     "wort": "Kilometerzähler",
+     "kurz": "Teil der Kilometerzähleinrichtung, der dem Fahrer die insgesamt zurückgelegte Strecke anzeigt."
+    },
+    {
+     "wort": "Manipulation (Kilometerstand)",
+     "kurz": "Jede Tätigkeit mit dem Ziel, gespeicherte oder angezeigte Laufleistungswerte ungenau aufzuzeichnen oder falsch darzustellen."
+    },
+    {
+     "wort": "Bordnetzsteuergerät",
+     "kurz": "Zentrales Steuergerät der Zentralelektrik, das Fahrzeugfunktionen und Bussysteme koordiniert und oft das Gateway zur Diagnose ist."
+    },
+    {
+     "wort": "Lastabwurf",
+     "kurz": "Abschalten oder Reduzieren von Verbrauchern in festgelegter Reihenfolge durch das Energiemanagement, wenn die Ladeleistung nicht reicht."
+    },
+    {
+     "wort": "Kaltwiderstand",
+     "kurz": "Im Datenblatt angegebener Widerstand einer Sicherung im kalten Zustand, mit dem sich aus dem Spannungsfall der Strom abschätzen lässt."
+    },
+    {
+     "wort": "Rückstrom",
+     "kurz": "Strom, der über einen fremden Stromkreis fließt und zum Beispiel ausgeschaltete Leuchten glimmen lässt."
+    },
+    {
+     "wort": "Wechslerrelais",
+     "kurz": "Relais, dessen Anker in Ruhe an 87a liegt und bei Ansteuerung auf 87 umschaltet."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Strom aus dem Spannungsfall an der Sicherung",
+     "formel": "I = U / R",
+     "einheiten": "I in A, U in V, R in Ω (Kaltwiderstand laut Datenblatt)",
+     "beispiel": "Rechenbeispiel: 38,5 mV über einer Sicherung mit 7,70 mΩ ergeben 0,0385 V / 0,00770 Ω = 5,0 A."
+    },
+    {
+     "name": "Zulässige Tachoabweichung bei der Genehmigung (UN R39)",
+     "formel": "0 ≤ (V1 − V2) ≤ 0,1 · V2 + 4 km/h",
+     "einheiten": "V1 angezeigte und V2 tatsächliche Geschwindigkeit in km/h",
+     "beispiel": "Rechenbeispiel: Bei V2 = 80 km/h darf V1 zwischen 80 km/h und 80 + 8 + 4 = 92 km/h liegen."
+    },
+    {
+     "name": "Außendurchmesser eines Reifens (UN R30)",
+     "formel": "D = d + 2 · H mit H = 0,01 · S1 · Ra und d = Felgencode · 25,4 mm",
+     "einheiten": "D, d, H und S1 in mm, Ra als Zahl (Höhen-Breiten-Verhältnis)",
+     "beispiel": "Rechenbeispiel: 205/55 R16 ergibt d = 406,4 mm, H = 112,75 mm, D = 631,9 mm."
+    },
+    {
+     "name": "Tatsächliche Geschwindigkeit nach Reifenwechsel",
+     "formel": "v neu = v alt · D neu / D alt",
+     "einheiten": "v in km/h, D in mm (vereinfacht statt Abrollumfang)",
+     "beispiel": "Rechenbeispiel: 97 km/h · 659,7 mm / 631,9 mm = 101,3 km/h bei gleicher Tachoanzeige."
+    },
+    {
+     "name": "Abweichung des Kilometerzählers",
+     "formel": "Abweichung = (angezeigte Strecke − tatsächliche Strecke) / tatsächliche Strecke · 100 %",
+     "einheiten": "Strecken in km, Ergebnis in %; Grenze nach UN R39 ± 4,0 %",
+     "beispiel": "Rechenbeispiel: 10,0 km angezeigt bei 10,3 km tatsächlich ergibt (10,0 − 10,3) / 10,3 · 100 % = −2,9 %."
+    }
+   ]
+  }
+ ]
+}

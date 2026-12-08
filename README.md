@@ -5,7 +5,8 @@ und wird nach dem Plan in [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.m
 nach den acht Qualifikationsbereichen der Meisterprüfungsordnung (Anlage 1) geordnet.
 Jedes Thema hat **Funktion · Aufbau · Fehler**, eine **interaktive Animation** und **Trainingsfälle mit
 Messwerten**. Die App ist eine einzige Datei mit Vanilla JS, braucht keinen Build-Schritt und wird über
-Cloudflare Pages ausgeliefert. Die Oberfläche ist deutsch.
+GitHub Pages ausgeliefert: **https://chaosroy-cmyk.github.io/kfz-elektronik-trainer/** (am Handy öffnen und
+„Zum Startbildschirm hinzufügen“). Die Oberfläche ist deutsch.
 
 > Die App ersetzt keine Ausbildung, keine Herstellerunterlagen und keine HV-Qualifikation.
 
@@ -54,7 +55,7 @@ Arbeiten nur mit Qualifikation und nach Herstellervorgabe.“
 | `manifest.webmanifest` | PWA-Manifest |
 | `sw.js` | Service Worker: Precache; Navigation network-first, alles andere cache-first; Update erst nach Bestätigung durch den Nutzer |
 | `icons/` | SVG-Quellen sowie PNGs (192, 512, maskable, apple-touch) |
-| `_headers` | Cache- und Sicherheits-Header für Cloudflare Pages |
+| `_headers` | Cache- und Sicherheits-Header für Cloudflare Pages (von GitHub Pages nicht ausgewertet) |
 | `tools/test-engine.mjs` | `node --test tools/test-engine.mjs` prüft FACTS, Netzlisten, Fälle, Engine und alle Rechenmodelle gegen Handrechnung |
 | `inhalte/*.json` | geprüfte Lerninhalte je Qualifikationsbereich (Themen, Fälle, Fachwerte mit Quelle und Zitat); `inhalte/langfaelle.json` enthält die langen Prüfungsfälle Modul 3 |
 | `tools/inhalte-einbauen.py`, `tools/inhalt-pruefen.mjs` | Lerninhalte in `index.html` einbauen bzw. ihre Form prüfen |

@@ -1,6 +1,22 @@
-# Deploy auf Cloudflare Pages
+# Deploy
 
-Die App ist statisch und hat keinen Build-Schritt. Es gibt zwei Wege.
+Die App ist statisch und hat keinen Build-Schritt.
+
+## GitHub Pages (aktueller Weg)
+
+Adresse: https://chaosroy-cmyk.github.io/kfz-elektronik-trainer/
+
+Der Workflow `.github/workflows/pages.yml` veröffentlicht bei jedem Push auf `main` (oder manuell) nur
+`index.html`, `sw.js`, `manifest.webmanifest` und `icons/`. Vorher laufen die Engine-Tests.
+Einmalig nötig: *Settings → Pages → Build and deployment → Source* auf „GitHub Actions“ stellen.
+GitHub Pages wertet `_headers` nicht aus; `index.html` und `sw.js` werden dort etwa zehn Minuten
+zwischengespeichert, ein Update erscheint also mit kurzer Verzögerung (Hinweis „Aktualisieren“ in der App).
+
+Auf dem Handy: Adresse im Browser öffnen, dann „Zum Startbildschirm hinzufügen“ (Android: „App installieren“).
+
+# Alternative: Cloudflare Pages
+
+Es gibt zwei Wege.
 
 ## A) Git-Integration im Cloudflare-Dashboard (empfohlen)
 

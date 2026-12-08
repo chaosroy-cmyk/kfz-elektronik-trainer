@@ -1,0 +1,1430 @@
+{
+ "bereich": "karosserie",
+ "quellen": {
+  "ka-zn-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, § 14 (Gegenstand „Planung und Technisches Zeichnen“) und Anlage 2 (Lernergebnisse auf LAP-Niveau), Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+  "ka-zn-eth": "Meier/Leidich/Schütz, Technisches Zeichnen, Lehrunterlage ETH Zürich (product innovation), Wintersemester 2004/05, Kapitel Skizzieren, Die technische Zeichnung, Ansichten und Schnitte, Bemassung, Toleranzen, Oberflächen, Formelemente (ETH Research Collection, doi 10.3929/ethz-a-005056167): https://www.research-collection.ethz.ch/server/api/core/bitstreams/5d65ce9a-1631-4d54-a697-be00659cfea2/content",
+  "ka-zn-tum": "Technische Universität München, Werkstatt-Unterlage „Grundlagen des Technischen Zeichnens“ (Bemaßung, Projektionsmethode 1, Schnittdarstellung, Gewindedarstellung, Fasen): https://www.epe.ed.tum.de/fileadmin/w00bzo/ewt/Werkstatt/Zeichnungserstellung.pdf",
+  "ka-zn-grollius": "Grollius, Technisches Zeichnen für Maschinenbauer, 3. Auflage, Carl Hanser Verlag 2016, Kapitel 3 Darstellungsmethoden (Leseprobe): https://beckassets.blob.core.windows.net/product/readingsample/18927254/20161125_216112582658-95_978-3-446-44641-0_leseprobe.pdf",
+  "ka-zn-hoischen": "Hoischen/Fritz, Technisches Zeichnen, 38. Auflage, Cornelsen 2022, Kapitel 1 Einführung (Begriffe, Maßstäbe nach DIN ISO 5455) (Leseprobe): https://content.e-bookshelf.de/media/reading/L-19206339-018d09eb0b.pdf",
+  "ka-zn-eu": "Schellmann/Stephan, Technisches Zeichnen Metall – Basiswissen, 1. Auflage 2024, Verlag Europa-Lehrmittel, Europa-Nr. 14340, Blätter 1 bis 12 (Leseprobe des Verlags): https://www.europa-lehrmittel.de/leseprobe/14340-1.pdf",
+  "ka-zn-chr": "Hanse, Technische Kommunikation – Zeichnungslesen, Lernprogramm 5 „Schriftfeld und Stückliste“, 3. Auflage 2003, Christiani (Leseprobe): https://www.christiani.de/out/media/pdf/80523-leseprobe.pdf",
+  "ka-zn-mitu": "Mitutoyo Messgeräte GmbH, Poster „Oberflächenrauheitsmessung“ (Zeichnungseintragungen nach DIN EN ISO 1302:2002, Kenngrößen nach DIN EN ISO 4287:1998), bereitgestellt von der HAW Hamburg: https://www.haw-hamburg.de/fileadmin/TI-MP/PDF/IWS/Vorlesungen_Labore/Oberfl%C3%A4chentechnik_OFT/Rauheitsposter/Rauheitsposter.pdf",
+  "ka-zn-polytec": "Polytec GmbH, Leitfaden „Rauheitsmessung gemäß ISO 21920 – Was es bei der neuen Norm zu beachten gilt“: https://www.polytec.com/_Resources/Persistent/d/0/9/0/d0904958bae5a1ddfbc1566c6804508e7e813280/OM_GL_TOP_Rauheitsmessung-ISO-21920_D_52164.pdf",
+  "ka-zn-gems": "Gems, Kleiner Aufbaukurs Freihandzeichnen (2013), Gegenstandsportal Raumgeometrie, schule.at (Österreich): https://raumgeometrie.schule.at/fileadmin/DAM/Gegenstandsportale/Raumgeometrie/Dateien/wg/FHZ-Gems.pdf"
+ },
+ "werte": [
+  {
+   "key": "ka-zn-mpo-a2",
+   "t": "Anlage 2: Fachzeichnen und Skizzen",
+   "v": null,
+   "u": null,
+   "text": "Anlage 2 verlangt Kenntnisse im Fachzeichnen (Werkstattzeichnungen, elektrische Schaltskizzen, Entwurfsskizzen einzelner Baugruppen) und die Fertigkeit, Skizzen zu erstellen und technische Unterlagen zu lesen.",
+   "s": "belegt",
+   "q": "ka-zn-mpo",
+   "zitat": "Fachzeichnen wie z. B. Werkstattzeichnun- … gen, elektrische Schaltskizzen, Entwurfsskiz- … Skizzen erstellen und technische Unterlagen",
+   "n": "Tabellensatz mit Silbentrennung in der Textfassung"
+  },
+  {
+   "key": "ka-zn-mpo14",
+   "t": "§ 14: Bewertungskriterien Planung und Technisches Zeichnen",
+   "v": null,
+   "u": null,
+   "text": "Bewertet werden fachliche Richtigkeit, Genauigkeit, Ausführung und Sauberkeit, Bemaßung sowie technische Normen und rechtliche Vorschriften.",
+   "s": "belegt",
+   "q": "ka-zn-mpo",
+   "zitat": "Gegenstand „Planung und Technisches Zeichnen“ … 1. Fachliche Richtigkeit, 2. Genauigkeit, 3. Ausführung und Sauberkeit, 4. Bemaßung und 5. technische Normen und rechtliche Vorschriften."
+  },
+  {
+   "key": "ka-zn-skizze",
+   "t": "Skizze: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Eine Skizze ist nicht unbedingt maßstäblich, vorwiegend freihändig und unterliegt keiner Freigabe und keinem Änderungsdienst.",
+   "s": "belegt",
+   "q": "ka-zn-hoischen",
+   "zitat": "Skizze ist eine nicht unbedingt maßstäbliche, vorwiegend freihändig erstellte Zeichnung und unterliegt keiner Freigabe und keinem Änderungsdienst"
+  },
+  {
+   "key": "ka-zn-skizze-eu",
+   "t": "Skizze: Verwendung",
+   "v": null,
+   "u": null,
+   "text": "Skizzen sind meist freihändig und nicht maßstabsgetreu; sie dienen mündlichen Erläuterungen und einfachen Einzel- und Reparaturaufträgen.",
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "Skizzen sind meist freihändig und nicht maßstabsgetreu gefertigte Zeichnungen. Sie werden zur Unterstützung und Veranschaulichung mündlicher Erläuterungen und für einfache Einzel- und Reparaturaufträge benötigt."
+  },
+  {
+   "key": "ka-zn-teilz",
+   "t": "Teilzeichnung: Inhalt",
+   "v": null,
+   "u": null,
+   "text": "Teilzeichnungen sind Grundlage für Arbeitsplan, Kalkulation und Fertigung und enthalten Form, Maße, Toleranzen, Oberflächenangaben, Bearbeitungsvorschriften und Werkstoff.",
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "Teilzeichnungen dienen als Grundlage für die Erstellung von Arbeitsplänen, der Kalkulation und der Fertigung von Werkstücken. Sie beinhalten die Informationen zur Form des Bauteils, Maße, Toleranzen, Oberflächenangaben, Bearbeitungsvorschriften und den Werkstoff."
+  },
+  {
+   "key": "ka-zn-gruppe",
+   "t": "Gruppenzeichnung: Inhalt",
+   "v": null,
+   "u": null,
+   "text": "Die Baugruppenzeichnung zeigt Bauteile und Normteile zusammengebaut; jedes Teil erhält eine Positionsnummer für die Stückliste.",
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "In einer Baugruppenzeichnung werden Bauteile und Normteile in zusammengebautem Zustand abgebildet. … Alle Einzelteile werden mit Positionsnummern versehen … als Vorlage für die Montage, als Informationsmittel für Wartung und Instandsetzung"
+  },
+  {
+   "key": "ka-zn-sf-lage",
+   "t": "Lage des Schriftfelds",
+   "v": null,
+   "u": null,
+   "text": "Das Schriftfeld steht bei A4 im Hochformat unten, bei Querformaten rechts unten; Maßstab, Projektionssinnbild und Toleranzangaben stehen in seiner Nähe.",
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "Das Schriftfeld ist im Hochformat A4 unten, bei Querformaten rechts unten angeordnet. … Zeichnungsspezifische Angaben, wie z. B. Maßstab, Projektionssinnbild und Toleranzangaben werden in der Nähe des Grundschriftfeldes ange"
+  },
+  {
+   "key": "ka-zn-sf-inhalt",
+   "t": "Angaben im Schriftfeld",
+   "v": null,
+   "u": null,
+   "text": "Aus dem Schriftfeld entnimmt man Angaben wie Benennung, Zeichnungsnummer, Maßstab und Werkstoff.",
+   "s": "belegt",
+   "q": "ka-zn-chr",
+   "zitat": "Schriftfeldern Angaben wie Benennung, Zeichnungsnummer, Maßstab, Werkstoff usw. entnehmen",
+   "n": "Lernziel 5 des Lernprogramms"
+  },
+  {
+   "key": "ka-zn-mst",
+   "t": "Maßstab: Begriff",
+   "v": null,
+   "u": null,
+   "text": "Maßstab = Darstellungsgröße : tatsächliche Werkstückgröße; er wird ins Schriftfeld eingetragen.",
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "Der Maßstab ist das Verhältnis von der Darstellungsgröße zur tatsächlichen Werkstückgröße."
+  },
+  {
+   "key": "ka-zn-mst-reihe",
+   "t": "Empfohlene Maßstäbe (Auswahl)",
+   "v": null,
+   "u": null,
+   "text": "Vergrößerung 50:1, 20:1, 10:1, 5:1, 2:1; natürlich 1:1; Verkleinerung 1:2, 1:5, 1:10 (weitere bis 1:10 000).",
+   "s": "belegt",
+   "q": "ka-zn-hoischen",
+   "zitat": "Vergrößerungsmaßstäbe 50 : 1 20 : 1 10 : 1 5:1 2:1 … Verkleinerungsmaßstäbe 1:2 1:5 1 : 10",
+   "n": "Tabelle nach DIN ISO 5455 im Hoischen"
+  },
+  {
+   "key": "ka-zn-mst-sf",
+   "t": "Maßstab im Schriftfeld, Nebenmaßstäbe",
+   "v": null,
+   "u": null,
+   "text": "Der Hauptmaßstab steht im Schriftfeld; andere Maßstäbe stehen nur als Verhältnis bei der Kennung der Einzelheit, z. B. X 10 : 1.",
+   "s": "belegt",
+   "q": "ka-zn-hoischen",
+   "zitat": "Der in der Zeichnung angewendete Maßstab ist im Schriftfeld mit den Begriff Maßstab anzugeben. … z. B. X 10 : 1 oder A–A 5 : 1"
+  },
+  {
+   "key": "ka-zn-masswert",
+   "t": "Maßzahl = wirkliches Maß",
+   "v": null,
+   "u": null,
+   "text": "Die Maßzahl gibt den tatsächlichen Maßwert an, unabhängig vom Maßstab der Darstellung.",
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "tatsächlichen Maßwert des Geometrieelementes, unabhängig vom Maßstab der Darstellung."
+  },
+  {
+   "key": "ka-zn-pm1",
+   "t": "Projektionsmethode 1: Prinzip",
+   "v": null,
+   "u": null,
+   "text": "Bei der Projektionsmethode 1 liegt das Bauteil zwischen Beobachter und Projektionsebene; es gibt bis zu sechs Ansichten.",
+   "s": "belegt",
+   "q": "ka-zn-grollius",
+   "zitat": "Bei der Projektionsmethode 1 liegt das darzustellende Bauteil zwischen dem Beobachter und den Ebenen, auf die das Bauteil projiziert wird. … Insgesamt lassen sich sechs Ansichten des Bauteils zeichnen"
+  },
+  {
+   "key": "ka-zn-pm1-lage",
+   "t": "Projektionsmethode 1: Anordnung",
+   "v": null,
+   "u": null,
+   "text": "Seitenansicht von links rechts neben der Vorderansicht, Draufsicht darunter, Seitenansicht von rechts links, Untersicht darüber, Rückansicht rechts oder links.",
+   "s": "belegt",
+   "q": "ka-zn-grollius",
+   "zitat": "Die Ansicht C (= Seitenansicht von links) liegt rechts von Ansicht A, die Ansicht B (= Draufsicht) liegt unterhalb von Ansicht A"
+  },
+  {
+   "key": "ka-zn-pm3-lage",
+   "t": "Projektionsmethode 3: Anordnung",
+   "v": null,
+   "u": null,
+   "text": "Bei Methode 3 liegt die Seitenansicht von links links neben der Vorderansicht und die Draufsicht darüber.",
+   "s": "belegt",
+   "q": "ka-zn-grollius",
+   "zitat": "(= Seitenansicht von links) liegt links von Ansicht A, die Ansicht B (= Draufsicht) liegt oberhalb von Ansicht A"
+  },
+  {
+   "key": "ka-zn-pm-norm",
+   "t": "Projektionsmethoden nach ISO 5456-2",
+   "v": null,
+   "u": null,
+   "text": "DIN ISO 5456-2 unterscheidet Projektionsmethode 1, Projektionsmethode 3, Pfeilmethode und gespiegelte Darstellung.",
+   "s": "belegt",
+   "q": "ka-zn-grollius",
+   "zitat": "nach DIN ISO 5456-2 mit Projektionsmethode 1, Projektionsmethode 3, Pfeilmethode"
+  },
+  {
+   "key": "ka-zn-pm-symbol",
+   "t": "Symbol der Projektionsmethode",
+   "v": null,
+   "u": null,
+   "text": "Die Projektionsmethode 1 ist nur eindeutig, wenn ihr Symbol eingetragen ist; es zeigt einen Kegelstumpf mit der Seitenansicht von links rechts neben der Vorderansicht.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Die Projektionsmethode 1 ist nur eindeutig, wenn das zugehörige grafische Symbol in die Technische Zeichnung eingetragen wird.",
+   "n": "Form des Symbols laut Grollius: Kegelstumpf, rechts daneben die Seitenansicht von links"
+  },
+  {
+   "key": "ka-zn-pm-symbolform",
+   "t": "Symbol Methode 1: Form",
+   "v": null,
+   "u": null,
+   "text": "Kegelstumpf in der Vorderansicht, rechts davon die Seitenansicht von links.",
+   "s": "belegt",
+   "q": "ka-zn-grollius",
+   "zitat": "Gezeigt ist hier ein Kegelstumpf in der Hauptansicht (Vorderansicht) und rechts davon angeordnet ist die Seitenansicht von links"
+  },
+  {
+   "key": "ka-zn-pm-amerika",
+   "t": "Methode A (amerikanisch)",
+   "v": null,
+   "u": null,
+   "text": "Die ETH-Unterlage nennt die Methoden europäisch und amerikanisch; in Europa wird normalerweise die europäische verwendet.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Projektionsmethode A (amerikanisch) … In Europa wird normalerweise die Projektionsmethode E verwendet."
+  },
+  {
+   "key": "ka-zn-vorder",
+   "t": "Wahl der Vorderansicht, Zahl der Ansichten",
+   "v": null,
+   "u": null,
+   "text": "Vorderansicht = aussagekräftigste Seite; nur so viele Ansichten wie zur eindeutigen Beschreibung nötig.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Als Vorderseite wird die aussagekräftigste Seite des Bauteils gewählt. … Es werden nur so viele Ansichten verwendet, wie zur eindeutigen Beschreibung des Bauteils erforderlich sind."
+  },
+  {
+   "key": "ka-zn-zwei-drei",
+   "t": "Zahl der Ansichten: Richtwert",
+   "v": null,
+   "u": null,
+   "text": "Rotationssymmetrische Teile meist zwei Ansichten, prismatische drei.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Bei rotationssymmetrischen Bauteilen sind meist zwei Ansichten aus … bei prismatischen Bauteilen drei",
+   "n": "Silbentrennung „aus-reichend“ in der Quelle"
+  },
+  {
+   "key": "ka-zn-riss",
+   "t": "Alte Bezeichnungen der Ansichten",
+   "v": null,
+   "u": null,
+   "text": "Ansicht von vorn früher Aufriss, von links Seitenriss, von oben Grundriss.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "(früher: „Aufriss“) … 2. von links (Seitenriss) … 3. von oben (Grundriss)"
+  },
+  {
+   "key": "ka-zn-lgruppe",
+   "t": "Liniengruppe und Linienbreiten",
+   "v": 0.5,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "vgl. DIN EN ISO 128-2 (2022-2) … Eine Liniengruppe umfasst zwei Linienbreiten im Verhältnis 2 : 1 für breite und schmale Linien … In diesem Lehrgang wird die übliche Liniengruppe 0,5 verwendet.",
+   "n": "breit : schmal = 2 : 1"
+  },
+  {
+   "key": "ka-zn-l-breit",
+   "t": "Volllinie breit",
+   "v": null,
+   "u": null,
+   "text": "Sichtbare Körperkanten und Umrisse werden in breiter Volllinie gezeichnet.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Sichtbare Körperkanten und Umrisse eines Werkstücks werden in breiter Volllinie gezeichnet."
+  },
+  {
+   "key": "ka-zn-l-schmal",
+   "t": "Volllinie schmal",
+   "v": null,
+   "u": null,
+   "text": "Maßlinien, Maßhilfslinien, Schraffurlinien und Hinweislinien sind schmale Volllinien.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Masslinien • Masshilfslinien • Schraffurlinien • Hinweislinien",
+   "n": "Tabelle T010tzeZ, Zeile Volllinie schmal"
+  },
+  {
+   "key": "ka-zn-l-strich",
+   "t": "Strichlinie schmal",
+   "v": null,
+   "u": null,
+   "text": "Unsichtbare (verdeckte) Kanten und Umrisse werden als schmale Strichlinien gezeichnet.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "jeweils schmale Strichlinien (unsichtbare Kanten und Umrisse)"
+  },
+  {
+   "key": "ka-zn-l-mittel",
+   "t": "Strich-Punktlinie schmal",
+   "v": null,
+   "u": null,
+   "text": "Mittellinien werden als schmale Strich-Punktlinie gezeichnet.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Die Mittellinie wird als schmale Strich-Punktlinie gezeichnet."
+  },
+  {
+   "key": "ka-zn-l-zweipunkt",
+   "t": "Strich-Zweipunktlinie",
+   "v": null,
+   "u": null,
+   "text": "Die Strich-Zweipunktlinie zeigt angrenzende Bauteile.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "angrenzende Strichzweipunktlinie Bauteile",
+   "n": "Tabellentext, Spalten in der Textfassung zusammengezogen"
+  },
+  {
+   "key": "ka-zn-l-frei",
+   "t": "Freihandlinie",
+   "v": null,
+   "u": null,
+   "text": "Ausbrüche (Teilschnitte) werden durch Bruchlinien als schmale Freihandlinien begrenzt.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Ausbrüche werden durch sogenannte Bruchlinien als schmale Freihandlinien begrenzt."
+  },
+  {
+   "key": "ka-zn-l-schnitt",
+   "t": "Schnittverlauf",
+   "v": null,
+   "u": null,
+   "text": "Ein nicht eindeutiger Schnittverlauf wird durch kurze breite strichpunktierte Linien angedeutet; Schnitte heißen A-A, B-B usw.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "durch kurze breite strichpunktierte Linien"
+  },
+  {
+   "key": "ka-zn-schnitt-wozu",
+   "t": "Wozu Schnitte",
+   "v": null,
+   "u": null,
+   "text": "Hohlkörper, Gehäuse und Teile mit Bohrungen werden geschnitten, um die innere Form zu zeigen; Schnitte sind verdeckten Kanten vorzuziehen.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Im Schnitt dargestellt werden Hohlkörper, z. B. Gehäuse, Werkstücke mit Bohrungen und Durchbrüchen, um die innere Form genau erkennen zu können."
+  },
+  {
+   "key": "ka-zn-schnitt-vorzug",
+   "t": "Schnitt statt verdeckter Kanten",
+   "v": null,
+   "u": null,
+   "text": "Schnitte sind generell der Darstellung unsichtbarer Kanten vorzuziehen; Benennung A-A, B-B.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Generell gegenüber der Darstellung unsichtbarer Kanten und Umrisse zu bevorzugen. … Benennung der Schnitte (Schnittlinie und Schnittansicht) beginnt mit A-A, dann B-B etc."
+  },
+  {
+   "key": "ka-zn-schraffur",
+   "t": "Schraffur",
+   "v": 45,
+   "u": "°",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Die Schnittflächen werden schraffiert, Hohlräume nicht. … Die Schraffurlinien werden durch parallel laufende schmale Volllinien unter 45°zu den Hauptumrissen oder zur Symmetrieachse in gleichmäßigem Abstand gezeichnet."
+  },
+  {
+   "key": "ka-zn-schraffur-nachbar",
+   "t": "Schraffur benachbarter Teile",
+   "v": null,
+   "u": null,
+   "text": "Treffen Schnittflächen mehrerer Teile zusammen, wird die Schraffur entgegengesetzt und mit anderem Abstand gezeichnet.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Treffen Schnittflächen mehrerer Teile zusammen, so sind die Schraffurlinien der verschiedenen Schnittflächen entgegengesetzt und der Abstand außerdem enger oder weiter zu zeichnen."
+  },
+  {
+   "key": "ka-zn-nichtschneiden",
+   "t": "Nicht geschnittene Teile",
+   "v": null,
+   "u": null,
+   "text": "Volle Teile (Wellen, Bolzen, Niete, Stifte, Schrauben, Passfedern, Keile, Wälzkörper, Rippen) werden nicht längs geschnitten; Muttern, Schrauben und Scheiben werden nicht geschnitten gezeichnet.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Volle Werkstücke werden nicht im Längsschnitt gezeichnet, z. B. Wellen, Bolzen, Niete, Stifte, Schrauben, Passfedern, Keile, Wälzlagerkörper sowie Rippen von Gussteilen etc. … Muttern, Schrauben und Scheiben werden in der Schnittdarstellung nicht geschnitten gezeichnet."
+  },
+  {
+   "key": "ka-zn-schnittarten",
+   "t": "Voll-, Halb- und Teilschnitt",
+   "v": null,
+   "u": null,
+   "text": "Vollschnitt: ganz durchgeschnitten; Halbschnitt: eine Hälfte geschnitten, Schnittkante auf der Mittellinie als schmale Strichpunktlinie; Teilschnitt (Ausbruch).",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Beim Vollschnitt wird das Bauteil komplett durchgeschnitten. … Der Halbschnitt zeigt die Hälfte des Bauteils im Schnitt, die andere als normale Ansicht. … Die auf der Mittellinie liegende Schnittkante wird nicht als Volllinie gezeichnet, sondern als strichpunktierte schmale Linie. … Ein Teilschnitt, auch Ausbruch genannt"
+  },
+  {
+   "key": "ka-zn-ml-abst",
+   "t": "Abstände der Maßlinien",
+   "v": 10,
+   "u": "mm",
+   "text": "erste Maßlinie etwa 10 mm von der Körperkante, weitere etwa 7 mm voneinander",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Die ersten Masslinien sollen etwa 10 mm von der Körperkante entfernt angeordnet sein. … Weitere, parallele Masslinien sollen einen Abstand von ungefähr 7 mm zueinander haben."
+  },
+  {
+   "key": "ka-zn-mhl",
+   "t": "Maßhilfslinie: Überstand",
+   "v": 2,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Maßhilfslinien werden ebenfalls als schmale Volllinie gezeichnet und ragen ca. 2 mm über die Maßpfeile hinaus."
+  },
+  {
+   "key": "ka-zn-mz",
+   "t": "Maßzahl: Höhe, Einheit, Leserichtung",
+   "v": 3.5,
+   "u": "mm",
+   "text": "Maßzahlen mindestens 3,5 mm hoch, in Millimeter ohne Einheit, von unten oder von rechts lesbar",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Maßzahlen sind in ISO-Normschrift nach DIN EN ISO 3098-2 in Fertigungszeichnungen nicht kleiner als 3,5 mm hoch, in Millimeter ohne Maßeinheit über die Maßlinie einzutragen. … Alle Maße sind einzutragen, dass sie von unten oder von rechts lesbar sind"
+  },
+  {
+   "key": "ka-zn-mz-einheit",
+   "t": "Einheiten an der Maßzahl",
+   "v": null,
+   "u": null,
+   "text": "mm wird nicht angegeben, die Einheit bei Winkelmaßen schon.",
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "Die lineare Einheit mm wird nicht angegeben. … Die Einheit bei Winkelmaßen wird angegeben."
+  },
+  {
+   "key": "ka-zn-zeichen-d-r",
+   "t": "Durchmesser- und Radiuszeichen",
+   "v": null,
+   "u": null,
+   "text": "Durchmesser erhalten ein vorangestelltes Ø, Radien den Großbuchstaben R.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Durchmesser von kreisrunden Bohrungen, Wellen, Zapfen etc. werden durch ein vorangestelltes ø -Zeichen gekennzeichnet. … Maßzahlen für Radien werden stets durch den vorangestellten Großbuchstaben R gekennzeichnet."
+  },
+  {
+   "key": "ka-zn-zeichen-q-sw",
+   "t": "Quadratzeichen und Schlüsselweite",
+   "v": null,
+   "u": null,
+   "text": "Das Quadratzeichen steht vor der Maßzahl, wenn nur eine Seite des Quadrats bemaßt wird; SW steht vor dem Abstand zweier gegenüberliegender Flächen.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Dem Masswert ist das grafische Symbol … voranzustellen, falls nur eine Seite eines Quadrats bemasst wird. … Die Grossbuchstaben SW werden dabei vor die Masszahl gesetzt.",
+   "n": "Das Quadratsymbol selbst geht in der Textfassung verloren"
+  },
+  {
+   "key": "ka-zn-fase",
+   "t": "Fase 45°",
+   "v": null,
+   "u": null,
+   "text": "45°-Fasen werden als Fasenbreite x Winkel angegeben, z. B. 2 x 45°; bei anderem Winkel Winkel und Breite getrennt.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Fasen mit einem Winkel von 45° werden vereinfacht als Produkt aus Fasenbreite und Winkel angegeben (Beispiel: 2 x 45°)."
+  },
+  {
+   "key": "ka-zn-dicke",
+   "t": "Dickenangabe t und Diagonalkreuz",
+   "v": null,
+   "u": null,
+   "text": "Die Dicke flacher Teile wird mit t angegeben (z. B. t = 4); ebene Flächen kennzeichnet ein Diagonalkreuz in schmaler Volllinie.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Die Werkstückdicke wird mit dem Buchstaben t (z. B. t = 4) angegeben. … Ebene Flächen werden durch ein Diagonalkreuz mit schmaler Volllinie kennzeichnet."
+  },
+  {
+   "key": "ka-zn-hilfsmass",
+   "t": "Hilfsmaß in Klammern",
+   "v": null,
+   "u": null,
+   "text": "Hilfsmaße sind für die Geometrie nicht nötig und werden in Klammern gesetzt, sonst ist das Teil maßlich überbestimmt.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Sie sind in Klammern zu setzen, da das Bauteil sonst masslich überbestimmt ist."
+  },
+  {
+   "key": "ka-zn-ueberbem",
+   "t": "Keine Überbemaßung",
+   "v": null,
+   "u": null,
+   "text": "Ein überbemaßtes Werkstück ist bezüglich der Tolerierung nicht eindeutig.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Das Werkstück darf jedoch nicht überbemaßt sein, da die Bemaßung sonst in Bezug auf die Tolerierung nicht eindeutig ist."
+  },
+  {
+   "key": "ka-zn-hauptmass",
+   "t": "Hauptmaße eintragen",
+   "v": null,
+   "u": null,
+   "text": "Größte Länge, Breite und Höhe (Durchmesser) müssen generell eingetragen werden.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Die Hauptmasse beinhalten die grösste Länge, Breite und Höhe (Durchmesser) des dargestellten Gegenstands; diese müssen generell eingetragen werden."
+  },
+  {
+   "key": "ka-zn-kette",
+   "t": "Kettenbemaßung",
+   "v": null,
+   "u": null,
+   "text": "Bei der Kettenbemaßung werden Fertigungsfehler addiert; sie ist möglichst zu vermeiden.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Kettenbemassung • Fehler bei der Fertigung werden addiert • aus diesem Grund möglichst zu vermeiden"
+  },
+  {
+   "key": "ka-zn-kette-tol",
+   "t": "Maßkette: Toleranzen addieren sich",
+   "v": null,
+   "u": null,
+   "text": "Nach der Maximum-Minimum-Methode addieren sich die Einzeltoleranzen einer Maßkette zur Toleranz des Schlussmaßes (additive Toleranzfortpflanzung).",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "wegen der additiven Toleranzfortpflanzung",
+   "n": "lineares Toleranzfortpflanzungsgesetz T0 = Summe der Ti (Gl. 14 im Skript)"
+  },
+  {
+   "key": "ka-zn-bezug",
+   "t": "Bemaßung von Bezugselementen",
+   "v": null,
+   "u": null,
+   "text": "Bemaßt wird von funktionswichtigen Kanten, Mittelebenen oder Mittelachsen (Maßbezugselementen) aus.",
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "Die Bemaßung erfolgt von funktionswichtigen Kanten oder Mittelebenen oder Mittelachsen (Maßbezugselementen) aus."
+  },
+  {
+   "key": "ka-zn-pruefen",
+   "t": "Bemaßung prüfen durch gedankliches Fertigen",
+   "v": null,
+   "u": null,
+   "text": "Eindeutigkeit und Vollständigkeit prüft man, indem man das Teil gedanklich nur aus den vorhandenen Maßen aufbaut.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Die Eindeutigkeit und Vollständigkeit der Bemassung wird am effizientesten geprüft, indem das Bauteil gedanklich oder auch mit Hilfe von Skizzen nur auf Basis der effektiv vorhandenen Masse aufgebaut („gefertigt“) wird."
+  },
+  {
+   "key": "ka-zn-endzustand",
+   "t": "Maße gelten für das Fertigteil",
+   "v": null,
+   "u": null,
+   "text": "Maßangaben gelten für den Endzustand des fertig bearbeiteten Teils.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Massangaben in technischen Zeichnungen gelten für den Endzustand des fertig bearbeiteten Teils."
+  },
+  {
+   "key": "ka-zn-abmass",
+   "t": "Grenzmaße aus Abmaßen",
+   "v": null,
+   "u": null,
+   "text": "Höchstmaß = Nennmaß + oberes Abmaß, Mindestmaß = Nennmaß + unteres Abmaß; Abmaße haben ein Vorzeichen.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Go = N + es … Gu = N + ei … Zu beachten ist, dass die Abmasse vorzeichenbehaftet sind",
+   "n": "Beispiel im Skript: 40 mit Abmaßen -0,1 und -0,3, Toleranz 0,2"
+  },
+  {
+   "key": "ka-zn-2768",
+   "t": "Allgemeintoleranzen ISO 2768-1",
+   "v": null,
+   "u": null,
+   "text": "Gelten für Längen- und Winkelmaße ohne Toleranzangabe (nicht für Hilfsmaße); Klassen f, m, c, v.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "T1 gilt für alle Längen- und Winkelmasse ohne Toleranzangabe, jedoch nicht für Hilfsmasse und theoretische Masse. Es werden vier Toleranzklassen unterschieden: f (fein), m (mittel), c (grob) und v (sehr grob)."
+  },
+  {
+   "key": "ka-zn-2768m",
+   "t": "ISO 2768-1, Klasse m: Grenzabmaße",
+   "v": 0.3,
+   "u": "mm",
+   "text": "Klasse m: über 6 bis 30 mm ±0,2 mm, über 30 bis 120 mm ±0,3 mm",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "über 6 bis 30 ± 0.1 ± 0.2 ± 0.5 ±1 … über 30 bis 120 ± 0.15 ± 0.3 ± 0.8 ± 1.5",
+   "n": "Tabellenspalten f, m, c, v"
+  },
+  {
+   "key": "ka-zn-ofl-symbol",
+   "t": "Oberflächensymbole",
+   "v": null,
+   "u": null,
+   "text": "Grundsymbol; Zusätze für Materialabtrag gefordert und Materialabtrag nicht zulässig (Zeichnungseintragungen nach DIN EN ISO 1302:2002).",
+   "s": "belegt",
+   "q": "ka-zn-mitu",
+   "zitat": "Zeichnungseintragungen (DIN EN ISO 1302:2002) … Grundsymbol … Materialabtrag durch mechanische Bearbeitung gefordert … Materialabtrag nicht zulässig"
+  },
+  {
+   "key": "ka-zn-ra",
+   "t": "Mittenrauwert Ra",
+   "v": null,
+   "u": null,
+   "text": "Ra ist der arithmetische Mittelwert der Beträge aller Profilwerte; der eingetragene Wert ist ohne Zusatz ein oberer Grenzwert.",
+   "s": "belegt",
+   "q": "ka-zn-mitu",
+   "zitat": "Ra – Arithmetischer Mittenrauwert: Arithmetischer Mittelwert der Beträge aller Profilwerte … arithmetischer Mittenrauwert 1 }m (obere Grenzwerte)",
+   "n": "}m steht in der Textfassung für µm"
+  },
+  {
+   "key": "ka-zn-ra-streu",
+   "t": "Streuung von Rauheitsmesswerten",
+   "v": null,
+   "u": null,
+   "text": "Rauheitsmesswerte streuen etwa von -20 % bis +30 %; ein einzelner Messwert sagt nicht sicher, ob die Vorgabe eingehalten ist.",
+   "s": "belegt",
+   "q": "ka-zn-mitu",
+   "zitat": "streuen etwa im Bereich von -20 % bis +30 %. Ein einzelner Messwert kann deshalb keine vollständige Aussage über die Einhaltung der tolerierten Kenngrößen liefern."
+  },
+  {
+   "key": "ka-zn-ofl-pfeil",
+   "t": "Oberflächensymbol und Grundangabe",
+   "v": null,
+   "u": null,
+   "text": "Das Oberflächensymbol zeigt auf die gemeinte Fläche; üblich ist eine allgemeine Angabe für das ganze Teil und abweichende Flächen werden einzeln gekennzeichnet.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Das Oberflächensymbol zeigt immer auf die zu definierende Oberfläche. … Normalerweise ist einem Bauteil eine allgemein gültige Oberflächengüte zuzuweisen."
+  },
+  {
+   "key": "ka-zn-nklassen",
+   "t": "Rauheitsklassen N (veraltet)",
+   "v": 1.6,
+   "u": "µm",
+   "text": "N7 entspricht Ra 1,6 µm; Rauheitsklassen sind nicht mehr zu verwenden, der Ra-Wert wird direkt eingetragen",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Gemäss aktuellem VSM 2004 sind Rauheitsklassen (z.B. N9) nicht mehr zu verwenden. … Die Rauheit Ra kann in µm (neu) oder in Klassen N1 bis N12 (alt) angegeben werden. … 1.6 N7"
+  },
+  {
+   "key": "ka-zn-21920",
+   "t": "ISO 21920-1 ersetzt ISO 1302",
+   "v": null,
+   "u": null,
+   "text": "ISO 21920-1 ersetzt ISO 1302 und führt ein neues grafisches Symbol ein; nach bisheriger Normung erstellte Zeichnungen verlieren ihre Gültigkeit nicht.",
+   "s": "belegt",
+   "q": "ka-zn-polytec",
+   "zitat": "Weder verlieren die nach der bisherigen Normung erstellten technischen Zeichnungen ihre Gültigkeit … ISO 21920-1: Die Zeichnung als Maß aller Dinge (ersetzt ISO 1302) … führt die ISO 21920 konsequenterweise ein neues grafisches Symbol für die Angabe der Oberflächenbeschaffenheit ein."
+  },
+  {
+   "key": "ka-zn-gew-aussen",
+   "t": "Darstellung Außengewinde",
+   "v": null,
+   "u": null,
+   "text": "Außendurchmesser, Kegelkuppe und Gewindebegrenzung breit, Gewindekernlinie schmal; in der Seitenansicht Kern als Dreiviertelkreis in schmaler Volllinie.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Bei Außengewinden werden der Außendurchmesser, die Kegelkuppe und die Gewindebegrenzung in breiter und die Gewindekernlinie in schmaler Volllinie gezeichnet. … Die Gewindekernlinie wird in der Seitenansicht als ¾-Kreis in schmaler Volllinie dargestellt."
+  },
+  {
+   "key": "ka-zn-gew-innen",
+   "t": "Darstellung Innengewinde",
+   "v": null,
+   "u": null,
+   "text": "Im Schnitt: Kerndurchmesser und Gewindebegrenzung breit, Außendurchmesser schmal (in der Draufsicht Dreiviertelkreis); Kernloch länger als das Gewinde.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Beim geschnitten gezeichneten Innengewinde werden der Gewindekerndurchmesser und die Gewindebegrenzung als breite Volllinie und der Außendurchmesser als schmale Volllinie gezeichnet. … Die Gewindekernlochbohrung ist stets länger als die Gewindebohrung zu zeichnen. … Außendurchmesser wird als schmale Volllinie gezeichnet, 3/4-Kreis"
+  },
+  {
+   "key": "ka-zn-gew-nenn",
+   "t": "Nenndurchmesser bei Gewinden",
+   "v": null,
+   "u": null,
+   "text": "Der Nenndurchmesser bezieht sich beim Außengewinde auf die Gewindespitze, beim Innengewinde auf den Gewindegrund.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Der eingetragene Nenndurchmesser d bezieht sich bei Aussengewinden immer auf die Gewindespitze, bei Innengewinden immer auf den Gewindegrund."
+  },
+  {
+   "key": "ka-zn-gew-regeln",
+   "t": "Merkregeln Gewinde, Linksgewinde",
+   "v": null,
+   "u": null,
+   "text": "Bolzengewinde verdeckt Muttergewinde; Linksgewinde erhalten LH.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Bolzengewinde verdeckt Muttergewinde … LH der Gewindebezeichnung hinzuzufügen"
+  },
+  {
+   "key": "ka-zn-gew-norm",
+   "t": "Vereinfachte Gewindedarstellung",
+   "v": null,
+   "u": null,
+   "text": "Gewinde werden nach DIN ISO 6410 vereinfacht dargestellt.",
+   "s": "belegt",
+   "q": "ka-zn-tum",
+   "zitat": "Sämtliche Gewindearten werden nach DIN ISO 6410 vereinfacht dargestellt"
+  },
+  {
+   "key": "ka-zn-sk-ziel",
+   "t": "Skizze: Vorarbeit",
+   "v": null,
+   "u": null,
+   "text": "Vor dem Skizzieren: kommunikative Zielsetzung, erforderlicher Informationsgehalt, Darstellungsmittel.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Kommunikative Zielsetzung … Definition des erforderlichen Informationsgehaltes"
+  },
+  {
+   "key": "ka-zn-sk-grob",
+   "t": "Grobmaßstäbliche Handskizze",
+   "v": null,
+   "u": null,
+   "text": "Schnell, freihand, reale Proportionen, bemaßt.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Grobmassstäbliche Handskizze … reale Proportionen"
+  },
+  {
+   "key": "ka-zn-sk-aufbau",
+   "t": "Skizze systematisch aufbauen",
+   "v": null,
+   "u": null,
+   "text": "Zuerst Hauptachsen; Objekt von außen nach innen aufbauen; Strecken, Winkel und Proportionen vergleichen zur Kontrolle.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "werden zuerst Hauptachsen in der Hauptebene (schraffiert) gezeichnet und geprüft … Das Objekt durch „Umreissen“ der weiter zu detaillierenden Elemente von aussen nach innen aufbauen … Das Vergleichen (Gewichten) von Strecken, Lage, Winkel und Flächen sind zusätzliche Methoden zur Kontrolle des Ergebnisses"
+  },
+  {
+   "key": "ka-zn-sk-technik",
+   "t": "Freihandzeichnen: Technik und Ablauf",
+   "v": null,
+   "u": null,
+   "text": "Linien ziehen statt schieben; Proportionen erhalten; Ablauf Entwurf, dann Ausfertigung (Sichtbarbeit).",
+   "s": "belegt",
+   "q": "ka-zn-gems",
+   "zitat": "Linien (Richtung Körpermitte) „ziehen“, nicht „schieben“ … Proportionen sollen erhalten bleiben … Entwurf (mit Hilfen) >>> Ausfertigung/Sichtbarbeit >>> Layout (Farben, Muster)"
+  },
+  {
+   "key": "ka-zn-unterstrich",
+   "t": "Nicht maßstäbliche Maße",
+   "v": null,
+   "u": null,
+   "text": "Nicht maßstäbliche Maße werden unterstrichen (nicht bei CAD).",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Nicht massstäbliche Masse werden unterstrichen dargestellt"
+  },
+  {
+   "key": "ka-zn-l-symm",
+   "t": "Mittel- und Symmetrielinie",
+   "v": null,
+   "u": null,
+   "text": "Mittellinien und Symmetrielinien sind schmale Strichpunktlinien; der Schnittverlauf ist eine schmale Strichpunktlinie mit breiten Enden.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "• Mittellinie Strichpunktlinie schmal • Symmetrielinie … Strichpunktlinie schmal, an den Enden Volllinie breit",
+   "n": "Tabellentext T010tzeZ"
+  },
+  {
+   "key": "ka-zn-ml-nicht",
+   "t": "Keine Mittellinie als Maßlinie",
+   "v": null,
+   "u": null,
+   "text": "Mittellinien oder Konturlinien werden nicht als Maßlinie verwendet.",
+   "s": "belegt",
+   "q": "ka-zn-eu",
+   "zitat": "Mittellinien oder Konturlinien nicht als Maßlinie verwenden."
+  },
+  {
+   "key": "ka-zn-gew-merk",
+   "t": "Merkregel Linienbreite Gewinde",
+   "v": null,
+   "u": null,
+   "text": "Breite Volllinie entsprechend dem ersten Fertigungsgang, schmale Volllinie am Gewindegrund.",
+   "s": "belegt",
+   "q": "ka-zn-eth",
+   "zitat": "Breite Volllinie entsprechend erstem Fertigungsgang … Schmale Volllinie am Gewindegrund"
+  }
+ ],
+ "themen": [
+  {
+   "id": "ka-zeichnen",
+   "titel": "Technisches Zeichnen: Werkstattzeichnungen lesen und Skizzen anfertigen",
+   "gebiet": "Karosserie und Fertigung",
+   "bereich": "karosserie",
+   "funktion": "<p>Eine technische Zeichnung ist die gemeinsame Sprache von Planung, Werkstatt und Prüfung: Sie beschreibt ein Teil so, dass ein anderer es ohne Rückfrage fertigen und prüfen kann. Anlage 2 der Prüfungsordnung (LAP-Niveau, Modul 1 Teil A und Modul 2 Teil A) verlangt Kenntnisse im <b>Fachzeichnen</b> – Werkstattzeichnungen, elektrische Schaltskizzen, Entwurfsskizzen einzelner Baugruppen – und die Fertigkeit, Skizzen zu erstellen und technische Unterlagen zu lesen. Im Modul 3 bewertet der Gegenstand „Planung und Technisches Zeichnen“ (§ 14) unter anderem Genauigkeit, Ausführung und Sauberkeit, <b>Bemaßung</b> sowie technische Normen. Schaltpläne und die Planskizze für die Typisierung stehen im Thema „Planskizze und Schaltplan für Umbau und Typisierung“.</p><h3>Zeichnungsarten</h3><table class='tab'><thead><tr><th>Art</th><th>Merkmale</th><th>Verwendung</th></tr></thead><tbody><tr><td>Skizze</td><td>meist freihändig, nicht unbedingt maßstäblich, ohne Freigabe und Änderungsdienst</td><td>Erklären, einfache Einzel- und Reparaturaufträge</td></tr><tr><td>Teilzeichnung</td><td>Form, Maße, Toleranzen, Oberflächenangaben, Bearbeitungsvorschriften, Werkstoff</td><td>Arbeitsplan, Kalkulation, Fertigung</td></tr><tr><td>Gruppenzeichnung</td><td>Bauteile und Normteile zusammengebaut, Positionsnummern, Stückliste</td><td>Montage, Wartung und Instandsetzung</td></tr></tbody></table><h3>Schriftfeld und Maßstab</h3><p>Das <b>Schriftfeld</b> steht bei A4 im Hochformat unten, bei Querformaten rechts unten. Ihm entnimmt man Benennung, Zeichnungsnummer, Maßstab und Werkstoff; Projektionssymbol und Toleranzangaben, etwa die Allgemeintoleranz, stehen im oder neben dem Schriftfeld. Der <b>Maßstab</b> ist das Verhältnis der Darstellungsgröße zur wirklichen Größe: 1 : 1 ist natürliche Größe, 2 : 1 oder 5 : 1 vergrößern, 1 : 2, 1 : 5 oder 1 : 10 verkleinern. Eine vergrößerte Einzelheit trägt ihren eigenen Maßstab neben der Kennung, etwa „X 10 : 1“. Entscheidend: Die <b>Maßzahl</b> nennt immer das wirkliche Maß, unabhängig vom Maßstab.</p><h3>Projektionsmethode 1</h3><p>In Europa wird überwiegend die <b>Projektionsmethode 1</b> verwendet. Das Teil liegt gedanklich zwischen dir und der Projektionsebene; jede Ansicht entsteht durch senkrechten Blick auf eine Seite. Als <b>Vorderansicht</b> (Hauptansicht) wählt man die aussagekräftigste Seite. Damit liegt alles andere fest: Die <b>Seitenansicht von links</b> steht rechts neben der Vorderansicht, die <b>Draufsicht</b> darunter (ältere Namen: Aufriss, Seitenriss, Grundriss). Gezeichnet werden nur so viele Ansichten wie nötig – rotationssymmetrische Teile meist zwei, prismatische meist drei. Eindeutig wird die Zeichnung erst durch das <b>Projektionssymbol</b>: einen Kegelstumpf, rechts daneben seine Seitenansicht von links. Bei der Projektionsmethode 3 (amerikanisch) stehen Seitenansicht von links und Draufsicht genau auf der Gegenseite.</p><h3>Kurz gemerkt</h3><ul><li>Die Skizze erklärt, die Teilzeichnung ist Fertigungsgrundlage.</li><li>Maßstab = Darstellungsgröße : wirkliche Größe; die Maßzahl ist immer das wirkliche Maß.</li><li>Methode 1: Die Ansicht von links steht rechts, die Draufsicht unten.</li><li>Ohne Projektionssymbol ist eine Zeichnung nicht eindeutig.</li></ul>",
+   "aufbau": "<h3>Linienarten</h3><p>Eine Liniengruppe umfasst zwei Breiten im Verhältnis 2 : 1; üblich ist die Liniengruppe 0,5. Bezeichnungen nach DIN EN ISO 128-2 (Ausgabe 2022).</p><table class='tab'><thead><tr><th>Linie</th><th>Verwendung</th></tr></thead><tbody><tr><td>Volllinie breit</td><td>sichtbare Kanten und Umrisse, Gewindebegrenzung</td></tr><tr><td>Volllinie schmal</td><td>Maßlinien, Maßhilfslinien, Schraffur, Hinweislinien, Gewindegrund, Diagonalkreuz für ebene Flächen</td></tr><tr><td>Strichlinie schmal</td><td>verdeckte Kanten und Umrisse</td></tr><tr><td>Strich-Punktlinie schmal</td><td>Mittellinien, Symmetrielinien; mit breiten Enden: Schnittverlauf</td></tr><tr><td>Strich-Zweipunktlinie schmal</td><td>angrenzende Bauteile</td></tr><tr><td>Freihandlinie schmal</td><td>Bruchlinie, Grenze eines Ausbruchs</td></tr></tbody></table><h3>Schnitt und Schraffur</h3><p>Hohlkörper und Teile mit Bohrungen zeichnet man im <b>Schnitt</b>: Das ist klarer als viele verdeckte Kanten. <b>Vollschnitt</b>: ganz durchgeschnitten. <b>Halbschnitt</b>: eine Hälfte geschnitten, die andere als Ansicht; die Trennkante auf der Mittellinie bleibt eine schmale Strich-Punktlinie. <b>Teilschnitt</b> (Ausbruch): begrenzt durch eine Freihandlinie. Schnittflächen werden mit schmalen Volllinien unter 45° <b>schraffiert</b>, Hohlräume nicht; aneinanderstoßende Teile erhalten entgegengesetzte Schraffur oder einen anderen Abstand. Volle Teile wie Wellen, Bolzen, Stifte, Schrauben und Passfedern werden nicht längs geschnitten, Muttern und Scheiben gar nicht.</p><h3>Bemaßung</h3><table class='tab'><thead><tr><th>Element</th><th>Regel</th></tr></thead><tbody><tr><td>Maßlinie</td><td>schmale Volllinie parallel zur Länge; erste etwa 10 mm von der Kante, weitere etwa 7 mm Abstand; nie eine Mittel- oder Konturlinie als Maßlinie</td></tr><tr><td>Maßhilfslinie</td><td>schmale Volllinie, etwa 2 mm über die Maßlinie hinaus</td></tr><tr><td>Maßzahl</td><td>wirkliches Maß in mm ohne Einheit, mindestens 3,5 mm hoch; Winkel mit °</td></tr><tr><td>Zeichen davor</td><td>Ø Durchmesser, R Radius, □ Quadrat (eine Seite bemaßt), SW Schlüsselweite, t Dicke; „2 x 45°“ = Fasenbreite x Winkel</td></tr><tr><td>Hilfsmaß</td><td>in Klammern, nur zur Information; die Allgemeintoleranz gilt dafür nicht</td></tr></tbody></table><p>Bemaßt wird von <b>Bezugskanten</b> oder Mittelachsen aus. Eine <b>Kettenbemaßung</b> addiert die Fertigungsfehler und ist möglichst zu vermeiden. Jedes Maß genau einmal, sonst ist das Teil überbemaßt.</p><h3>Toleranzen, Oberfläche, Gewinde</h3><p><b>Toleranz:</b> Nennmaß mit oberem und unterem Abmaß (Vorzeichen beachten); Maße ohne eigene Angabe fallen unter die <b>Allgemeintoleranz</b> nach ISO 2768-1. Passungen: siehe Thema „Mechanisches Messen und Prüfen“. <b>Oberfläche:</b> Das Grundsymbol zeigt auf die Fläche; ein Zusatz fordert Materialabtrag oder verbietet ihn. <b>Ra</b>, der arithmetische Mittenrauwert in µm, ist ohne Zusatz ein oberer Grenzwert. Klassen wie N7 (= Ra 1,6 µm) sind überholt; ISO 21920-1 ersetzt ISO 1302 mit neuem Symbol, ältere Zeichnungen bleiben gültig. <b>Gewinde</b> wird vereinfacht gezeichnet: breit, was der erste Fertigungsgang erzeugt (Außendurchmesser am Bolzen, Kernloch in der Mutter), schmal der Gewindegrund, in der Stirnansicht als Dreiviertelkreis. Bezeichnung und Kernloch: Thema „Fertigungstechnik, Gewinde und Schraubverbindungen“.</p><h3>Kurz gemerkt</h3><ul><li>Breit = sichtbar, Strichlinie = verdeckt, Strich-Punkt = Mitte.</li><li>Volle Teile nie längs schneiden, benachbarte Teile gegensinnig schraffieren.</li><li>Von Bezugskanten bemaßen, Ketten vermeiden, Hilfsmaß in Klammern.</li><li>Ra ist ein Mittelwert in µm, kein Millimetermaß.</li></ul>",
+   "fehler": "<p><b>Strategie:</b> Eine Zeichnung ist richtig, wenn ein anderer das Teil allein aus ihr bauen und prüfen kann. Prüfe sie deshalb, indem du das Teil <b>gedanklich fertigst</b> – Schritt für Schritt nur mit den eingetragenen Maßen. Jede offene Frage und jedes doppelte Maß ist ein Fehler. Beim Lesen fremder Zeichnungen immer zuerst Schriftfeld, Maßstab und Projektionssymbol ansehen.</p><h3>Freihandskizze Schritt für Schritt</h3><ol><li><b>Zielsetzung</b>: Was muss die Skizze zeigen, wer liest sie (Informationsgehalt)?</li><li><b>Ansichtenwahl</b>: aussagekräftigste Seite als Vorderansicht, weitere Ansichten nach Projektionsmethode 1, Blatt einteilen.</li><li><b>Hauptachsen</b>: Mittel- und Symmetrielinien dünn vorziehen.</li><li><b>Umrisse</b>: von außen nach innen dünn anlegen, Linien ziehen statt schieben, Proportionen vergleichen.</li><li><b>Ausfertigung</b>: Bohrungen, Fasen, Schnitte ergänzen, dann sichtbare Kanten breit nachziehen.</li><li><b>Bemaßung und Beschriftung</b>: von Bezugskanten aus, Werkstoff, Dicke, Benennung.</li><li><b>Kontrolle</b>: gedanklich fertigen.</li></ol><h3>Typische Fehler</h3><dl><dt>Teil spiegelverkehrt gefertigt, Bohrung auf der falschen Seite</dt><dd>Projektionsmethode verwechselt: Eine Zeichnung nach Methode 3 wurde wie Methode 1 gelesen. Das Symbol am Schriftfeld klärt es.</dd><dt>Lochabstände passen nicht zum Gegenstück, obwohl jedes Einzelmaß in der Toleranz liegt</dt><dd>Kettenbemaßung: Die Einzeltoleranzen addieren sich. Funktionsmaße von einer gemeinsamen Bezugskante oder Bezugsbohrung aus bemaßen.</dd><dt>Gesamtmaß und alle Teilmaße eingetragen</dt><dd>Überbemaßt und damit nicht eindeutig toleriert. Ein Maß streichen oder als Hilfsmaß in Klammern setzen.</dd><dt>Maß mit dem Lineal aus der Zeichnung abgenommen</dt><dd>Skizzen sind nicht unbedingt maßstäblich. Es gilt nur die Maßzahl; ein fehlendes Maß klärt man mit dem Ersteller.</dd><dt>Welle, Schraube oder Mutter im Schnitt schraffiert</dt><dd>Volle Teile werden nicht längs geschnitten.</dd><dt>Zwei Teile im Schnitt gleich schraffiert</dt><dd>Die Trennfuge ist nicht erkennbar; gegensinnig oder mit anderem Abstand schraffieren.</dd><dt>„Ra 1,6“ als 1,6 mm Rautiefe gelesen</dt><dd>Ra ist ein Mittelwert in µm, keine Einzelriefe in Millimeter. Rauheitsmesswerte streuen etwa von −20 % bis +30 %; ein einzelner Messwert entscheidet allein nicht über gut oder schlecht.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Zeichnung prüfen heißt: gedanklich fertigen.</li><li>Vor dem ersten Span: Schriftfeld, Maßstab und Projektionssymbol lesen.</li><li>Funktionsmaße von einem Bezug aus bemaßen.</li><li>Nie aus einer Zeichnung abmessen, fehlende Maße klären.</li></ul>",
+   "faelle": [
+    {
+     "id": "ka-zn-1",
+     "titel": "Gestrichelte Linie in der Seitenansicht",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "In der Seitenansicht eines Lagerbocks ist eine Bohrung, die man von dieser Seite aus nicht sehen kann, mit kurzen gleich langen Strichen und Lücken in schmaler Linie gezeichnet. Welche Linienart ist das und was zeigt sie?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Schmale Strichlinie: Sie zeigt eine verdeckte Kante"
+      },
+      {
+       "id": "b",
+       "text": "Schmale Strich-Punktlinie: Sie zeigt die Mittellinie",
+       "warum": "Die Strich-Punktlinie hat lange Striche mit Punkten dazwischen; sie zeigt Mittel- und Symmetrielinien, keine Kanten."
+      },
+      {
+       "id": "c",
+       "text": "Schmale Freihandlinie: Sie zeigt eine Bruchkante",
+       "warum": "Die Freihandlinie ist eine von Hand gezogene Wellenlinie und begrenzt Ausbrüche oder Bruchstellen."
+      },
+      {
+       "id": "d",
+       "text": "Strich-Zweipunktlinie: Sie zeigt ein Nachbarteil",
+       "warum": "Die Strich-Zweipunktlinie hat zwei Punkte zwischen langen Strichen und zeigt angrenzende Bauteile, nicht das Teil selbst."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Unsichtbare (verdeckte) Kanten und Umrisse werden als schmale Strichlinien gezeichnet. Sichtbare Kanten sind breite Volllinien, Mittellinien schmale Strich-Punktlinien. Bei vielen verdeckten Kanten ist ein Schnitt meist übersichtlicher."
+    },
+    {
+     "id": "ka-zn-2",
+     "titel": "Wohin mit den weiteren Ansichten?",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Du hast die Vorderansicht einer Halterung gezeichnet und willst nach Projektionsmethode 1 die Seitenansicht von links und die Draufsicht ergänzen. Wo zeichnest du sie hin?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Seitenansicht von links links daneben, Draufsicht oberhalb davon",
+       "warum": "Das ist die Anordnung der Projektionsmethode 3, nicht der in Europa üblichen Methode 1."
+      },
+      {
+       "id": "b",
+       "text": "Seitenansicht von links rechts daneben, Draufsicht darunter"
+      },
+      {
+       "id": "c",
+       "text": "Seitenansicht von links links daneben, Draufsicht darunter",
+       "warum": "Die Seitenansicht von links liegt bei Methode 1 auf der Gegenseite, also rechts."
+      },
+      {
+       "id": "d",
+       "text": "Seitenansicht von links rechts daneben, Draufsicht darüber",
+       "warum": "Über der Vorderansicht steht bei Methode 1 die Untersicht, nicht die Draufsicht."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Bei der Projektionsmethode 1 liegt das Teil zwischen Betrachter und Projektionsebene. Die Ansicht von links wird deshalb rechts neben der Vorderansicht abgebildet, die Draufsicht unterhalb (Grollius). Bei Methode 3 ist es umgekehrt: Seitenansicht von links links, Draufsicht oben."
+    },
+    {
+     "id": "ka-zn-3",
+     "titel": "Linienlänge im Verkleinerungsmaßstab",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Eine Konsole ist in Wirklichkeit 360 mm lang. Du zeichnest sie im Maßstab 1 : 5. Wie lang wird die Umrisslinie auf dem Blatt? Angabe in mm als ganze Zahl.",
+     "einheit": "mm",
+     "wert": 72,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 1800,
+       "warum": "Multipliziert statt geteilt: 1 : 5 verkleinert, die Linie wird ein Fünftel so lang."
+      },
+      {
+       "wert": 360,
+       "warum": "360 ist die Maßzahl, die an die Linie geschrieben wird; die gezeichnete Länge ist kleiner."
+      },
+      {
+       "wert": 7.2,
+       "warum": "Komma verschoben: 360 : 5 ergibt 72, nicht 7,2."
+      }
+     ],
+     "erklaerung": "Maßstab = Darstellungsgröße : wirkliche Größe = 1 : 5. Darstellungsgröße = 360 mm : 5 = 72 mm. An die Linie wird trotzdem die Maßzahl 360 geschrieben, denn die Maßzahl nennt immer das wirkliche Maß."
+    },
+    {
+     "id": "ka-zn-4",
+     "titel": "Maßzahl in der vergrößerten Einzelheit",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Eine Fase an einer Welle ist in Wirklichkeit 0,5 mm breit (Beispielwert). Damit man sie erkennt, ist sie als Einzelheit „X 5 : 1“ vergrößert gezeichnet. Welche Maßzahl steht für die Fasenbreite in der Einzelheit?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "2,5 – in der Einzelheit gilt das gezeichnete Maß",
+       "warum": "Das wäre die gezeichnete Länge; Maßzahlen nennen aber das wirkliche Maß."
+      },
+      {
+       "id": "b",
+       "text": "0,1 – das wirkliche Maß wird durch 5 geteilt",
+       "warum": "Geteilt wird nur beim Zeichnen einer Verkleinerung, und auch dann nie die Maßzahl."
+      },
+      {
+       "id": "c",
+       "text": "0,5 – die Maßzahl nennt immer das wirkliche Maß"
+      },
+      {
+       "id": "d",
+       "text": "Keine – vergrößerte Einzelheiten werden nicht bemaßt",
+       "warum": "Gerade in der Einzelheit lassen sich kleine Formelemente gut lesbar bemaßen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Der Maßwert ist laut Europa-Lehrmittel der tatsächliche Maßwert des Geometrieelements, unabhängig vom Maßstab der Darstellung. Der Maßstab der Einzelheit steht nur als Verhältnis bei ihrer Kennung (X 5 : 1); er ändert die Zeichnung, nicht die Maßzahl."
+    },
+    {
+     "id": "ka-zn-5",
+     "titel": "Zeichen vor den Maßzahlen",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Auf der Zeichnung eines Wellenendes stehen die Eintragungen „□ 14“, „SW 17“ und „1 x 45°“ (Beispielwerte). Welche Deutung ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Vierkant mit 14 mm Diagonale, Sechskant mit 17 mm Eckenmaß, Fase 1 mm unter 45°",
+       "warum": "□ nennt die Seitenlänge, SW den Abstand zweier gegenüberliegender Flächen, nicht das Eckenmaß."
+      },
+      {
+       "id": "b",
+       "text": "Vierkant mit 14 mm Seitenlänge, Flächenabstand 17 mm, Fase 1 mm breit unter 45°"
+      },
+      {
+       "id": "c",
+       "text": "Fläche von 14 mm², Schlüsselweite 17 als Gewindemaß, Fase 45 mm lang",
+       "warum": "□ ist kein Flächenmaß und SW ist kein Gewinde; bei „1 x 45°“ ist 1 die Breite, 45° der Winkel."
+      },
+      {
+       "id": "d",
+       "text": "Vierkant mit 14 mm Seitenlänge, Gewinde M17 als Schlüsselweite, Fase 1 mm tief unter 45°",
+       "warum": "SW bezeichnet keinen Gewindedurchmesser, sondern den Abstand zweier paralleler Flächen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Das Quadratzeichen steht vor der Maßzahl, wenn nur eine Seite eines Quadrats bemaßt wird. SW (Schlüsselweite) ist der Abstand zweier gegenüberliegender Flächen. 45°-Fasen werden vereinfacht als Fasenbreite x Winkel angegeben, also 1 mm breit unter 45°."
+    },
+    {
+     "id": "ka-zn-6",
+     "titel": "Schnitt durch Welle und Riemenscheibe",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Lehrling zeichnet eine Riemenscheibe auf einer Welle im Vollschnitt längs zur Achse. Er hat Riemenscheibe, Welle, Passfeder und Befestigungsschraube schraffiert. Was korrigierst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nur die Schraube ungeschnitten zeichnen; Wellen werden im Schnitt immer schraffiert",
+       "warum": "Auch Wellen und Passfedern sind volle Teile und werden nicht längs geschnitten."
+      },
+      {
+       "id": "b",
+       "text": "Nichts schraffieren, weil Baugruppen grundsätzlich nur in der Ansicht gezeichnet werden müssen",
+       "warum": "Baugruppen werden oft im Schnitt gezeichnet, gerade um Nabe und Bohrungen zu zeigen."
+      },
+      {
+       "id": "c",
+       "text": "Welle, Passfeder und Schraube ungeschnitten zeichnen, nur die Riemenscheibe schraffieren"
+      },
+      {
+       "id": "d",
+       "text": "Alles schraffiert lassen, nur die Schraffur der Welle auf 30° statt 45° drehen",
+       "warum": "Eine andere Schraffur löst den Fehler nicht: Volle Teile werden in Längsrichtung gar nicht geschnitten."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Volle Werkstücke wie Wellen, Bolzen, Stifte, Schrauben und Passfedern werden nicht im Längsschnitt gezeichnet; Muttern, Schrauben und Scheiben werden in der Schnittdarstellung nicht geschnitten (TUM). Ein Schnitt soll Hohlräume und innere Formen zeigen – eine volle Welle hat keine. Nur die Nabe der Riemenscheibe wird schraffiert."
+    },
+    {
+     "id": "ka-zn-7",
+     "titel": "Oberflächenangabe an der Lagerstelle",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "An der Lagerstelle eines Bolzens zeigt ein Oberflächensymbol auf die Fläche. Am Grundsymbol ist der Zusatz für „Materialabtrag gefordert“ angebracht, daneben steht „Ra 1,6“. Wie liest du die Angabe?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Fläche darf nicht bearbeitet werden; ihre Rautiefe beträgt 1,6 mm",
+       "warum": "Der Zusatz fordert Materialabtrag, und Ra wird in µm angegeben, nicht in mm."
+      },
+      {
+       "id": "b",
+       "text": "Ra 1,6 ist die tiefste einzelne Riefe, die nirgends überschritten werden darf",
+       "warum": "Ra ist ein Mittelwert über das Profil, keine einzelne Riefe."
+      },
+      {
+       "id": "c",
+       "text": "Auf der Fläche ist eine Fase von 1,6 mm anzubringen und danach zu schleifen",
+       "warum": "Ra ist ein Rauheitskennwert, keine Fasenangabe."
+      },
+      {
+       "id": "d",
+       "text": "Die Fläche ist spanend zu bearbeiten; Ra 1,6 µm ist der obere Grenzwert"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Das Grundsymbol mit dem Zusatz „Materialabtrag gefordert“ verlangt eine spanende Bearbeitung. Ra ist der arithmetische Mittenrauwert, also der Mittelwert der Beträge aller Profilwerte, angegeben in µm; ohne weiteren Zusatz gilt der eingetragene Wert als oberer Grenzwert (Mitutoyo)."
+    },
+    {
+     "id": "ka-zn-8",
+     "titel": "Der Dreiviertelkreis an der Gewindebohrung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "In der Draufsicht auf eine Gewindebohrung M8 siehst du einen vollen Kreis in breiter Volllinie und außen herum einen Dreiviertelkreis in schmaler Volllinie. Was stellt der Dreiviertelkreis dar?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Kernlochbohrung, die vor dem Gewindeschneiden gebohrt wird",
+       "warum": "Das Kernloch erzeugt der erste Fertigungsgang; es ist der breite volle Kreis."
+      },
+      {
+       "id": "b",
+       "text": "Den Gewindegrund des Innengewindes, also den Nenndurchmesser 8 mm"
+      },
+      {
+       "id": "c",
+       "text": "Eine Senkung, die bewusst nur zu drei Vierteln am Umfang ausgeführt ist",
+       "warum": "Der offene Kreis ist eine Zeichenvereinfachung für den Gewindegrund, keine Form am Teil."
+      },
+      {
+       "id": "d",
+       "text": "Ein Linksgewinde; Rechtsgewinde zeichnet man als vollen Kreis",
+       "warum": "Die Gangrichtung zeigt das Kurzzeichen LH, nicht die Kreisform."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Beim Innengewinde werden der Kerndurchmesser (Kernloch) breit und der Außendurchmesser schmal gezeichnet, in der Draufsicht als Dreiviertelkreis (TUM). Der Nenndurchmesser bezieht sich beim Innengewinde auf den Gewindegrund (ETH). Merkregel: breit, was der erste Fertigungsgang erzeugt; schmal der Gewindegrund."
+    },
+    {
+     "id": "ka-zn-9",
+     "titel": "Bohrungen auf der falschen Seite",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Zulieferer schickt die Zeichnung eines Halters. Die Werkstatt fertigt danach. Am fertigen Teil sitzen die Anschraubbohrungen auf der falschen Seite, alle Maße stimmen sonst. Am Schriftfeld ist ein Kegelstumpf-Symbol, bei dem die Seitenansicht links neben der Vorderansicht steht. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Maße stehen in Zoll und wurden als Millimeter gelesen",
+       "warum": "Dann wären die Maße falsch; hier stimmen sie, nur die Seite ist vertauscht."
+      },
+      {
+       "id": "b",
+       "text": "Die Zeichnung ist im Maßstab 1 : 2 und wurde wie 1 : 1 abgemessen",
+       "warum": "Ein Maßstabsfehler verändert Größen, nicht die Seite, auf der eine Bohrung sitzt."
+      },
+      {
+       "id": "c",
+       "text": "Die Bohrungen waren nur als verdeckte Kanten gezeichnet und wurden dabei übersehen",
+       "warum": "Übersehene Bohrungen würden fehlen, nicht auf der Gegenseite sitzen."
+      },
+      {
+       "id": "d",
+       "text": "Sie ist nach Projektionsmethode 3 gezeichnet und wurde wie Methode 1 gelesen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Beim Symbol der Projektionsmethode 1 steht die Seitenansicht rechts neben dem Kegelstumpf, bei Methode 3 links. Bei Methode 3 liegen Seitenansicht von links und Draufsicht auf der Gegenseite; wer sie wie Methode 1 liest, verlegt Formelemente spiegelverkehrt. Deshalb vor dem Fertigen immer das Projektionssymbol prüfen."
+    },
+    {
+     "id": "ka-zn-10",
+     "titel": "Höchstmaß aus zwei negativen Abmaßen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: An einer Länge steht das Nennmaß 40 mit dem oberen Abmaß −0,1 und dem unteren Abmaß −0,3. Wie groß ist das Höchstmaß? Angabe in mm auf eine Nachkommastelle.",
+     "einheit": "mm",
+     "wert": 39.9,
+     "toleranz": 0.0005,
+     "fehlbilder": [
+      {
+       "wert": 40.1,
+       "warum": "Vorzeichen übersehen: Das obere Abmaß ist −0,1, das Höchstmaß liegt unter dem Nennmaß."
+      },
+      {
+       "wert": 40,
+       "warum": "Das Nennmaß ist hier gar nicht erlaubt, weil beide Abmaße negativ sind."
+      },
+      {
+       "wert": 39.7,
+       "warum": "Das ist das Mindestmaß (40 − 0,3), nicht das Höchstmaß."
+      }
+     ],
+     "erklaerung": "Höchstmaß = Nennmaß + oberes Abmaß = 40 + (−0,1) = 39,9 mm. Mindestmaß = 40 + (−0,3) = 39,7 mm. Toleranz = 39,9 − 39,7 = 0,2 mm. Abmaße tragen ein Vorzeichen; liegen beide unter null, ist schon das Nennmaß Ausschuss."
+    },
+    {
+     "id": "ka-zn-11",
+     "titel": "Maß ohne Toleranzangabe",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Halteblech hat das Maß 85 ohne eigene Toleranzangabe. Am Schriftfeld steht als Allgemeintoleranz ISO 2768-1, Toleranzklasse m (mittel). Laut Tabelle gilt in dieser Klasse für Nennmaße über 30 bis 120 mm ±0,3 mm. Wie groß ist das Mindestmaß? Angabe in mm auf eine Nachkommastelle.",
+     "einheit": "mm",
+     "wert": 84.7,
+     "toleranz": 0.0005,
+     "fehlbilder": [
+      {
+       "wert": 84.8,
+       "warum": "Falsche Tabellenzeile: ±0,2 mm gilt in Klasse m für Nennmaße über 6 bis 30 mm."
+      },
+      {
+       "wert": 85.3,
+       "warum": "Das ist das Höchstmaß, nicht das Mindestmaß."
+      },
+      {
+       "wert": 84.4,
+       "warum": "Die ganze Spanne von 0,6 mm wurde abgezogen statt nur das untere Abmaß von 0,3 mm."
+      }
+     ],
+     "erklaerung": "Für Längenmaße ohne Toleranzangabe gilt die am Schriftfeld genannte Allgemeintoleranz. Klasse m, Nennmaß 85 liegt im Bereich über 30 bis 120 mm: ±0,3 mm. Mindestmaß = 85 − 0,3 = 84,7 mm, Höchstmaß = 85,3 mm."
+    },
+    {
+     "id": "ka-zn-12",
+     "titel": "Ablauf einer Freihandskizze",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Ein Kunde möchte für seinen Kastenwagen eine einfache Halterung aus Flachstahl. Du fertigst dafür eine bemaßte Freihandskizze für die Werkstatt an. Bringe die Arbeitsschritte in eine sinnvolle Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Klären, was die Skizze zeigen muss und wer sie liest"
+      },
+      {
+       "id": "s2",
+       "text": "Aussagekräftigste Seite als Vorderansicht wählen, weitere Ansichten nach Projektionsmethode 1 auf dem Blatt einteilen"
+      },
+      {
+       "id": "s3",
+       "text": "Mittellinien und Symmetrielinien dünn vorziehen"
+      },
+      {
+       "id": "s4",
+       "text": "Umrisse von außen nach innen dünn anlegen und Proportionen vergleichen"
+      },
+      {
+       "id": "s5",
+       "text": "Bohrungen und Fasen ergänzen, sichtbare Kanten breit nachziehen"
+      },
+      {
+       "id": "s6",
+       "text": "Von Bezugskanten aus bemaßen, Werkstoff, Dicke und Benennung eintragen"
+      },
+      {
+       "id": "s7",
+       "text": "Das Teil gedanklich nur aus den eingetragenen Maßen fertigen und so kontrollieren"
+      }
+     ],
+     "erklaerung": "Zuerst Zielsetzung und Informationsgehalt (ETH), denn davon hängen Ansichten und Detailgrad ab. Die Vorderansicht legt bei Methode 1 die Lage aller anderen Ansichten fest, also kommt sie vor dem Zeichnen. Hauptachsen geben dem Entwurf das Gerüst; Umrisse werden von außen nach innen aufgebaut. Erst wenn der dünne Entwurf stimmt, wird sichtbar ausgefertigt – breite Linien lassen sich schlecht korrigieren (Gems: Entwurf, dann Ausfertigung). Bemaßt wird die fertige Form, kontrolliert zuletzt durch gedankliches Fertigen."
+    },
+    {
+     "id": "ka-zn-13",
+     "titel": "Lochbild für eine Adapterplatte",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Du skizzierst eine Adapterplatte, die mit vier Schrauben in einer Reihe an vorhandene Gewindebohrungen eines Fahrzeugrahmens geschraubt wird; deren Abstände stehen in der Herstellerunterlage. Wie bemaßt du die Bohrungsabstände auf der Platte?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Von Bohrung zu Bohrung als Kette, weil man so am schnellsten anreißt",
+       "warum": "Bei einer Kette addieren sich die Fertigungsfehler; die letzte Bohrung kann deutlich danebenliegen."
+      },
+      {
+       "id": "b",
+       "text": "Alle Bohrungen von einer gemeinsamen Bezugskante oder Bezugsbohrung aus"
+      },
+      {
+       "id": "c",
+       "text": "Als Kette und zusätzlich mit Gesamtmaß, damit jedes Maß doppelt kontrolliert wird",
+       "warum": "Das ist eine Überbemaßung; die Tolerierung wird damit nicht eindeutig."
+      },
+      {
+       "id": "d",
+       "text": "Gar nicht, die Abstände werden mit dem Lineal aus der Skizze genommen",
+       "warum": "Eine Skizze ist nicht unbedingt maßstäblich; maßgebend ist nur die Maßzahl."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die Lochabstände sind Funktionsmaße: Die Platte muss zu den Bohrungen am Rahmen passen. Bei Bemaßung von einem gemeinsamen Bezug hängt jede Bohrungslage nur von ihrem eigenen Maß ab. Eine Kettenbemaßung addiert die Fehler und ist laut ETH möglichst zu vermeiden; ein zusätzliches Gesamtmaß macht das Teil überbemaßt."
+    },
+    {
+     "id": "ka-zn-14",
+     "titel": "Toleranz über drei Kettenmaße",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Auf einer Adapterplatte sind vier Bohrungen in einer Reihe als Kette bemaßt: drei Abstände zu je 40 mm, jeder mit ±0,2 mm. Rechne nach der Maximum-Minimum-Methode (ungünstigster Fall): Wie groß ist die Toleranz, also Höchstmaß minus Mindestmaß, des Abstands von der ersten zur vierten Bohrung? Angabe in mm auf eine Nachkommastelle.",
+     "einheit": "mm",
+     "wert": 1.2,
+     "toleranz": 0.001,
+     "fehlbilder": [
+      {
+       "wert": 0.4,
+       "warum": "Nur die Toleranz eines einzelnen Kettenglieds; in der Kette addieren sich alle drei."
+      },
+      {
+       "wert": 0.6,
+       "warum": "Das ist die größte Abweichung nach einer Seite (±0,6 mm); die Toleranz ist die ganze Spanne."
+      },
+      {
+       "wert": 0.2,
+       "warum": "Das Abmaß eines Glieds ist keine Toleranz, und die Kette wurde nicht berücksichtigt."
+      }
+     ],
+     "erklaerung": "Jedes Glied hat die Toleranz 0,2 − (−0,2) = 0,4 mm. Nach der Maximum-Minimum-Methode addieren sich die Toleranzen: 3 x 0,4 = 1,2 mm. Der Abstand liegt also zwischen 119,4 und 120,6 mm. Würde man jede Bohrung von der ersten aus bemaßen (zum Beispiel 120 ±0,2), bliebe die Toleranz dieses Abstands bei 0,4 mm."
+    },
+    {
+     "id": "ka-zn-15",
+     "titel": "Vier Maße für eine Länge",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Mitarbeiter legt dir die Werkstattskizze einer Distanzplatte vor: Gesamtlänge 120, darunter als Kette 30, 60 und 30 – alle vier Maße ohne Klammern, Allgemeintoleranz am Schriftfeld (Beispielwerte). Wie beurteilst du die Bemaßung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Überbemaßt: Ein Kettenmaß streichen oder als Hilfsmaß in Klammern setzen"
+      },
+      {
+       "id": "b",
+       "text": "Vorbildlich, weil jede Länge doppelt abgesichert und leicht nachprüfbar ist",
+       "warum": "Doppelte Maße widersprechen sich mit ihren Toleranzen; welches gilt, bleibt offen."
+      },
+      {
+       "id": "c",
+       "text": "Falsch, weil hinter jeder Maßzahl die Einheit mm fehlt",
+       "warum": "Längen in Millimeter werden ohne Einheit eingetragen."
+      },
+      {
+       "id": "d",
+       "text": "Falsch, weil ein Gesamtmaß nie neben Teilmaßen stehen darf und weg muss",
+       "warum": "Hauptmaße wie die Gesamtlänge müssen generell eingetragen werden."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Die Gesamtlänge ist durch die drei Kettenmaße schon bestimmt. Mit vier tolerierten Maßen ist das Teil überbemaßt und die Tolerierung nicht eindeutig (TUM). Hauptmaße gehören auf die Zeichnung; deshalb fällt ein Kettenmaß weg oder wird als Hilfsmaß in Klammern gesetzt (ETH). Für Hilfsmaße gilt die Allgemeintoleranz nicht."
+    },
+    {
+     "id": "ka-zn-16",
+     "titel": "Fehlendes Maß in der Kundenskizze",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde bringt eine Freihandskizze für einen Werkzeughalter. Ein Maß fehlt. Dein Mitarbeiter misst die Linie in der Skizze mit dem Lineal und rechnet „ungefähr 1 : 2“ hoch. Wie entscheidest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "In Ordnung, wenn er zweimal misst und den Mittelwert nimmt",
+       "warum": "Wiederholtes Messen ändert nichts daran, dass die Skizze selbst nicht maßhaltig sein muss."
+      },
+      {
+       "id": "b",
+       "text": "In Ordnung, weil jede technische Zeichnung grundsätzlich maßstäblich gezeichnet ist",
+       "warum": "Skizzen sind meist freihändig und nicht maßstabsgetreu."
+      },
+      {
+       "id": "c",
+       "text": "Nicht abmessen: Das Maß beim Kunden klären, Skizzen sind nicht maßhaltig"
+      },
+      {
+       "id": "d",
+       "text": "Das Maß frei wählen und die Allgemeintoleranz grob ansetzen",
+       "warum": "Die Allgemeintoleranz regelt Abweichungen eingetragener Maße, sie ersetzt kein fehlendes Maß."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Eine Skizze ist nicht unbedingt maßstäblich und vorwiegend freihändig (Hoischen). Maßgebend ist nur die Maßzahl, die das wirkliche Maß nennt. Ein fehlendes Maß wird mit dem Ersteller geklärt und in die Skizze eingetragen; sonst haftet die Werkstatt für ein Teil, das nicht passt."
+    },
+    {
+     "id": "ka-zn-17",
+     "titel": "Buchse im Gehäuse geschnitten",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "In einem Schnitt durch eine Buchse, die in ein Gehäuse eingepresst ist, sind beide Schnittflächen mit gleich gerichteter Schraffur im gleichen Abstand gezeichnet. Was ist daran falsch?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nichts; Teile aus gleichem Werkstoff werden immer gleich schraffiert",
+       "warum": "Auch bei gleichem Werkstoff muss die Trennfuge zwischen zwei Teilen erkennbar sein."
+      },
+      {
+       "id": "b",
+       "text": "Die Fuge ist unsichtbar; die Teile gegensinnig oder enger schraffieren"
+      },
+      {
+       "id": "c",
+       "text": "Eine Buchse ist ein Vollteil und darf im Schnitt nicht schraffiert werden",
+       "warum": "Eine Buchse ist hohl; nicht geschnitten werden nur volle Teile wie Wellen oder Stifte."
+      },
+      {
+       "id": "d",
+       "text": "Die Schraffur muss senkrecht statt unter 45° zur Achse verlaufen",
+       "warum": "Üblich ist gerade die 45°-Schraffur; die Richtung allein unterscheidet die Teile nicht."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Treffen Schnittflächen mehrerer Teile zusammen, werden die Schraffurlinien entgegengesetzt und mit engerem oder weiterem Abstand gezeichnet (TUM). Nur so sieht der Leser, wo die Buchse endet und das Gehäuse beginnt."
+    },
+    {
+     "id": "ka-zn-18",
+     "titel": "Rauheitsklasse auf einer alten Zeichnung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Für einen Oldtimer soll ein Achsbolzen nachgefertigt werden. Auf der alten Zeichnung steht an der Lagerstelle die Rauheitsklasse „N7“. Der Dreher fragt, was das heißt und was er auf eine neue Zeichnung schreiben soll.",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "N7 heißt Rautiefe 7 µm, die Fläche darf also grob vorgedreht bleiben",
+       "warum": "N7 ist keine Rautiefe in µm, sondern eine Klasse, die Ra 1,6 µm entspricht."
+      },
+      {
+       "id": "b",
+       "text": "N7 heißt Toleranzgrad IT7 für den Durchmesser; Rauheit ist frei",
+       "warum": "IT-Grade beschreiben Maßtoleranzen; N-Klassen sind Rauheitsklassen."
+      },
+      {
+       "id": "c",
+       "text": "N7 ist eine Werkstoffangabe, die Rauheit muss man selbst wählen",
+       "warum": "N1 bis N12 sind Rauheitsklassen, keine Werkstoffbezeichnungen."
+      },
+      {
+       "id": "d",
+       "text": "N7 entspricht Ra 1,6 µm; neu wird der Ra-Wert direkt eingetragen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Rauheitsklassen N1 bis N12 sind eine alte Angabeform; N7 entspricht Ra 1,6 µm. Sie sind nicht mehr zu verwenden, stattdessen wird der Rauheitswert direkt eingetragen (ETH). Für eine neue Zeichnung gilt heute ISO 21920-1, die ISO 1302 ersetzt; das Symbol dafür ist neu (Polytec)."
+    }
+   ],
+   "offen": [
+    {
+     "id": "ka-zn-o1",
+     "stufe": 2,
+     "frage": "Erkläre, wie bei der Projektionsmethode 1 die Ansichten entstehen und angeordnet werden und woran ein Leser erkennt, nach welcher Methode eine Zeichnung angelegt ist.",
+     "erwartung": [
+      "Bei der Projektionsmethode 1 liegt das Bauteil zwischen dem Betrachter und der Projektionsebene.",
+      "Als Vorderansicht wird die aussagekräftigste Seite des Bauteils gewählt; damit liegt die Lage der übrigen Ansichten fest.",
+      "Die Seitenansicht von links steht rechts neben der Vorderansicht, die Draufsicht unterhalb der Vorderansicht.",
+      "Gezeichnet werden nur so viele Ansichten, wie zur eindeutigen Beschreibung nötig sind, bei rotationssymmetrischen Teilen meist zwei, bei prismatischen meist drei.",
+      "Erst das Projektionssymbol (Kegelstumpf mit Seitenansicht) macht die Zeichnung eindeutig; bei Methode 3 stehen Seitenansicht von links und Draufsicht auf der Gegenseite."
+     ]
+    },
+    {
+     "id": "ka-zn-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde möchte eine Halterung für ein Zusatzgerät angefertigt haben. Beschreibe, wie du dafür eine Freihandskizze aufbaust, nach der die Werkstatt ohne Rückfrage fertigen kann.",
+     "erwartung": [
+      "Zuerst wird geklärt, was die Skizze zeigen muss und für wen sie gedacht ist.",
+      "Die aussagekräftigste Seite wird Vorderansicht; weitere Ansichten werden nach Projektionsmethode 1 angeordnet.",
+      "Mittellinien und Umrisse werden zuerst dünn angelegt, von außen nach innen, und die Proportionen werden verglichen; erst danach werden sichtbare Kanten breit nachgezogen.",
+      "Bemaßt wird von Bezugskanten aus mit den wirklichen Maßen, ohne Überbemaßung und mit Angabe von Werkstoff und Dicke.",
+      "Zum Schluss wird die Skizze kontrolliert, indem das Teil gedanklich nur aus den eingetragenen Maßen gefertigt wird."
+     ]
+    },
+    {
+     "id": "ka-zn-o3",
+     "stufe": 3,
+     "frage": "Ein Kollege bemaßt ein Teil durchgehend als Kette und trägt zur Sicherheit zusätzlich das Gesamtmaß ein. Beurteile das und begründe, wie du stattdessen bemaßen würdest.",
+     "erwartung": [
+      "Bei einer Kettenbemaßung addieren sich die Fertigungsfehler bzw. Toleranzen der einzelnen Glieder.",
+      "Kettenmaße sind deshalb möglichst zu vermeiden, besonders bei Funktionsmaßen wie Lochabständen.",
+      "Ein Gesamtmaß zusätzlich zu allen Kettenmaßen ist eine Überbemaßung; die Tolerierung ist dann nicht eindeutig.",
+      "Ein überzähliges Maß wird gestrichen oder als Hilfsmaß in Klammern gesetzt; die Allgemeintoleranz gilt dafür nicht.",
+      "Besser wird von einer funktionswichtigen Bezugskante oder Mittelachse aus bemaßt."
+     ]
+    },
+    {
+     "id": "ka-zn-o4",
+     "stufe": 2,
+     "frage": "Erkläre, wann man ein Teil im Schnitt zeichnet und welche Regeln für Schnittflächen und Schraffur gelten.",
+     "erwartung": [
+      "Hohlkörper und Teile mit Bohrungen werden geschnitten, um die innere Form zu zeigen; das ist klarer als viele verdeckte Kanten.",
+      "Schnittflächen werden mit schmalen Volllinien unter 45° schraffiert, Hohlräume nicht.",
+      "Aneinanderstoßende Teile erhalten entgegengesetzte Schraffur oder einen anderen Linienabstand.",
+      "Volle Teile wie Wellen, Bolzen, Stifte und Schrauben werden nicht längs geschnitten, Muttern und Scheiben gar nicht.",
+      "Beim Halbschnitt bleibt die Trennkante auf der Mittellinie eine schmale Strich-Punktlinie."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Schriftfeld",
+     "kurz": "Feld rechts unten auf der Zeichnung mit Benennung, Zeichnungsnummer, Maßstab und Werkstoff."
+    },
+    {
+     "wort": "Maßstab",
+     "kurz": "Verhältnis der gezeichneten Größe zur wirklichen Größe, zum Beispiel 1 : 5 für eine Verkleinerung."
+    },
+    {
+     "wort": "Projektionsmethode 1",
+     "kurz": "In Europa übliche Anordnung der Ansichten: Seitenansicht von links rechts neben, Draufsicht unter der Vorderansicht."
+    },
+    {
+     "wort": "Vorderansicht",
+     "kurz": "Die aussagekräftigste Ansicht eines Teils; von ihr hängt die Lage aller anderen Ansichten ab."
+    },
+    {
+     "wort": "Maßhilfslinie",
+     "kurz": "Schmale Volllinie, die ein Formelement zur Maßlinie herausführt und etwa 2 mm darüber hinausragt."
+    },
+    {
+     "wort": "Hilfsmaß",
+     "kurz": "Maß in Klammern, das nur informiert und für die Fertigung nicht gilt, damit das Teil nicht überbemaßt ist."
+    },
+    {
+     "wort": "Kettenbemaßung",
+     "kurz": "Maße werden hintereinander von Element zu Element eingetragen, wodurch sich die Fertigungsfehler addieren."
+    },
+    {
+     "wort": "Schraffur",
+     "kurz": "Schmale parallele Linien unter 45°, die in einem Schnitt die geschnittenen Flächen kennzeichnen."
+    },
+    {
+     "wort": "Halbschnitt",
+     "kurz": "Darstellung, bei der eine Hälfte eines symmetrischen Teils geschnitten und die andere als Ansicht gezeichnet ist."
+    },
+    {
+     "wort": "Mittenrauwert Ra",
+     "kurz": "Arithmetischer Mittelwert der Beträge aller Profilwerte einer Oberfläche, angegeben in µm."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Maßstab",
+     "formel": "Maßstab = Darstellungsgröße : wirkliche Größe",
+     "einheiten": "beide Größen in derselben Längeneinheit, z. B. mm",
+     "beispiel": "Rechenbeispiel: Länge 360 mm im Maßstab 1 : 5 gezeichnet: 360 mm : 5 = 72 mm auf dem Blatt; die Maßzahl bleibt 360."
+    },
+    {
+     "name": "Toleranz einer Maßkette (Maximum-Minimum-Methode)",
+     "formel": "T0 = T1 + T2 + … + Tn",
+     "einheiten": "alle Toleranzen in mm",
+     "beispiel": "Rechenbeispiel: drei Kettenmaße mit je ±0,2 mm, also je T = 0,4 mm: T0 = 3 · 0,4 mm = 1,2 mm."
+    }
+   ],
+   "quellen": [
+    "ka-zn-mpo",
+    "ka-zn-eth",
+    "ka-zn-tum",
+    "ka-zn-grollius",
+    "ka-zn-hoischen",
+    "ka-zn-eu",
+    "ka-zn-chr",
+    "ka-zn-mitu",
+    "ka-zn-polytec",
+    "ka-zn-gems"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1582 @@
+{
+ "bereich": "karosserie",
+ "quellen": {
+  "ka-lk-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, § 11 Abs. 3 Z 7 (Modul 2 Teil B, Lernergebnis 7) und gleichlautend § 7 Abs. 1 Z 2 (Modul 1 Teil B) und Anlage 2 (Fertigkeiten: „beim Korrosionsschutz und der Lackierung“), Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+  "ka-lk-aztgs": "Deutsche Kommission für Lack und Karosserieinstandsetzung, Merkblatt „Gesamtschichtdicke – Grundlagen für die fachgerechte Beurteilung von Lackierungen straßengebundener Fahrzeuge anhand der Schichtdickenmessung“, Stand 2025-03-11 (AZT Automotive): https://www.azt-automotive.com/_Resources/Persistent/d441a1ad80f1e5e6e4ae86ea5d36f1c7000b6f51/2025_DeKoLaKa-Merkblatt_Gesamtlackschichtdicke_final.pdf",
+  "ka-lk-aztlm": "Deutsche Kommission für Lack und Karosserieinstandsetzung, „Lackmerkblatt – Grundlagen für die fachgerechte Reparatur von Uni- und Effektlackierungen bei straßengebundenen Fahrzeugen“, Stand 2021-03-30 (AZT Automotive): https://www.azt-automotive.com/_Resources/Persistent/bb4a758621c16cf7cb44fd8ecefc5233702e5208/DeKoLaKa_Lackmerkblatt_FINAL_2021-03-30.pdf",
+  "ka-lk-azthagel": "Deutsche Kommission für Lack und Karosserieinstandsetzung, Empfehlung „Vorgehensweise bei der Instandsetzung von Hageldellen durch Lackieren oder Vorziehen und Lackieren“ (AZT Automotive): https://www.azt-automotive.com/_Resources/Persistent/e0935d9483f1fc503cc35249a5f2231d3cfbac22/resolutionhagel.pdf",
+  "ka-lk-diss": "R. Nömayr, Einfluss von physikalisch-chemischen Parametern auf das farbliche Erscheinungsbild von Lackierungen, Dissertation Universität Regensburg 2002, Kap. 2.1 Grundlagen der Automobillackierung (Lackaufbau eines Pkw der BMW Group): https://epub.uni-regensburg.de/10070/1/DOKTORARBEIT%20RICHARD%20N%C3%96MAYR.PDF",
+  "ka-lk-basf": "BASF, „Car finish: higher gloss and fewer scratches“ (Science around us, Klarlack und Gesamtschichtdicke der Serienlackierung): https://www.basf.com/gb/en/media/science-around-us/car-finish-higher-gloss-and-fewer-scratches",
+  "ka-lk-physik": "M. Vogel, „Pfusch am Lack aufspüren“, Physik Journal 19 (2020) Nr. 5, S. 48–49 (Wiley-VCH, fachlich unterstützt von Helmut Fischer GmbH): https://pro-physik.de/zeitschriften/download/19821",
+  "ka-lk-axdef": "Axalta Coating Systems, Paint Defects Manual (Lackfehler: Ursachen, Vorbeugung, Abhilfe): https://www.axalta.com/content/dam/NA/HQ/Public/GeneralIndustrial/GeneralIndustrial-Rebrand/Documents/Paint%20Defects%20Manual.pdf",
+  "ka-lk-audurra": "Axalta Audurra, Poster „Wirtschaftlicher Schleifprozess mit Audurra Premium Schleifmittel“ (Österreich): https://www.axalta.com/content/dam/EMEA/audurra/public/documents/at/Poster_Audurra_Schleifprozess.pdf",
+  "ka-lk-akzo": "AkzoNobel Car Refinishes (Lesonal), Technisches Datenblatt „Spraying Filler (Polyester Spritzfüller)“ L2.04.02, Stand 09/12/2020: https://msp.images.akzonobel.com/prd/dh/edelsn/documents/b1/bc/d2/0b/tds_spraying_filler.pdf",
+  "ka-lk-standox": "Standox (Axalta), Kunststoff-System-Merkblatt SX-DE SXPlasticSystem, Version 08 2111 (bereitgestellt über Fachhändler Farben Morscher): https://shop.farbenmorscher.at/pcsartikelobjekte/info/info_Standox_VOC-Xtrem_U7660.pdf",
+  "ka-lk-tcs": "Touring Club Schweiz (TCS) Mobilitätsberatung, „Smart Repair – Gute Arbeit für wenig Geld“, Doctech 5231.01.de, 01.04.2015: https://www.tcs.ch/mam/Digital-Media/PDF/Booklets/Smart-Repair-Gute-Arbeit-fuer-wenig-Geld.pdf",
+  "ka-lk-voc": "Richtlinie 2004/42/EG über die Begrenzung der Emissionen flüchtiger organischer Verbindungen in bestimmten Farben und Lacken und in Produkten der Fahrzeugreparaturlackierung, ABl. L 143 vom 30.4.2004, Art. 2, Art. 3, Anhang I Nr. 2 und Anhang II Teil B (deutsche Fassung, Amt für Veröffentlichungen): https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32004L0042",
+  "ka-lk-lmv": "Lösungsmittelverordnung 2005 (LMV 2005), BGBl. II Nr. 398/2005 idgF, §§ 1, 3 und 6, RIS, abgerufen am 08.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004491",
+  "ka-lk-dguv": "DGUV Information 209-014 „Lackieren und Beschichten“, Ausgabe Juli 2026, Abschnitt 2.3.1 Atemschutz und Gefährdungstabelle: https://publikationen.dguv.de/widgets/pdf/download/article/322",
+  "ka-lk-auva": "AUVA, Merkblatt M.plus 361 Ergänzung „Checkliste zur Evaluierung – Verwendung von Isocyanaten“: https://auva.at/media/ezqpj40y/mplus_361_ergaenzung_checkliste_evaluierung_isocyanaten_202.pdf"
+ },
+ "werte": [
+  {
+   "key": "ka-lk-mpo2",
+   "t": "Anlage 2 MPO: Fertigkeit Lackierung",
+   "v": null,
+   "u": null,
+   "text": "Arbeiten „beim Korrosionsschutz und der Lackierung“ durchführen",
+   "s": "belegt",
+   "q": "ka-lk-mpo",
+   "zitat": "beim Korrosionsschutz und der Lackierung"
+  },
+  {
+   "key": "ka-lk-mpo-le7",
+   "t": "Modul 2 B, Lernergebnis 7 (§ 11 Abs. 3 Z 7); gleichlautend § 7 Abs. 1 Z 2",
+   "v": null,
+   "u": null,
+   "text": "Beschädigungen an Karosserie erkennen und in den Ursprungszustand versetzen",
+   "s": "belegt",
+   "q": "ka-lk-mpo",
+   "zitat": "Beschädigungen und Abweichungen an Karosserie, Fahrzeugrahmen, Fahrwerk und tragenden Teilen zu erkennen und diese Elemente wieder in den Ursprungszustand zu versetzen"
+  },
+  {
+   "key": "ka-lk-3abschnitte",
+   "t": "Drei Beschichtungsabschnitte",
+   "v": null,
+   "u": null,
+   "text": "Grundbeschichtung, Zwischenbeschichtung, Schlussbeschichtung",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Eine Fahrzeuglackierung lässt sich generell in die folgenden drei Beschichtungsabschnitte unterteilen.",
+   "n": "Abschnitte 2.1 Grundbeschichtung, 2.2 Zwischenbeschichtung, 2.3 Schlussbeschichtung"
+  },
+  {
+   "key": "ka-lk-grund",
+   "t": "Aufgabe der Grundbeschichtung",
+   "v": null,
+   "u": null,
+   "text": "Korrosionsschutz und Haftung der Folgeschichten; dazu zählen Phosphatierung, KTL, Grundierungen, Primer",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Darunter zählen alle Vorbehandlungsmethoden und Beschichtungsmaterialien, wie beispielsweise die Phosphatierung und Passivierung durch Bildung von"
+  },
+  {
+   "key": "ka-lk-zwischen",
+   "t": "Aufgabe der Zwischenbeschichtung",
+   "v": null,
+   "u": null,
+   "text": "geschlossene, gleichmäßige und spannungsfreie Oberfläche; in der Reparatur zählt Polyesterspachtel dazu",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Die Zwischenbeschichtung gewährleistet eine geschlossene, gleichmäßige und spannungsfreie Oberfläche für die darauffolgende Schlussbeschichtung"
+  },
+  {
+   "key": "ka-lk-fuellmasse",
+   "t": "Karosseriefüllmassen",
+   "v": null,
+   "u": null,
+   "text": "gehören zum Substrat, nicht zur Gesamtlackschichtdicke; können mehr als 3 mm dick sein",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Allein diese Karosseriefüllmassen und Schwemmzinnersatzmaterialien können eine Schichtstärke von mehr als 3 mm betragen"
+  },
+  {
+   "key": "ka-lk-seriegesamt",
+   "t": "Gesamtschichtdicke Serienlackierung",
+   "v": null,
+   "u": "µm",
+   "text": "in der Regel 80 bis 130 µm bei störungsfreiem Ablauf",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Ohne Berücksichtigung von Prozessstörungen kann bei der industriellen Serienlackierung somit von Gesamtlackschichtdicken im Bereich von etwa 80 µm bis rund 130 µm ausgegangen werden."
+  },
+  {
+   "key": "ka-lk-neu500",
+   "t": "Schichtdicke an Neufahrzeugen",
+   "v": 500,
+   "u": "µm",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "In der Praxis ist zu beobachten, dass auf fabrikneuen Fahrzeugen Gesamtlackschichtdicken von bis zu 500 µm und teilweise auch höhen Werten festgestellt werden.",
+   "n": "laut Merkblatt auch bei als unfallfrei angebotenen Neufahrzeugen nicht zwingend unplausibel"
+  },
+  {
+   "key": "ka-lk-ipp",
+   "t": "Integrated Paint Process (füllerlos)",
+   "v": null,
+   "u": null,
+   "text": "erste Basislackschicht übernimmt die Aufgabe des Füllers",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Die erste Basislackschicht übernimmt die Aufgabe der konventionellen Füllerschicht."
+  },
+  {
+   "key": "ka-lk-rep250",
+   "t": "Schichtdicke Reparaturlackierung",
+   "v": null,
+   "u": "µm",
+   "text": "Grundierung, Füller, Basis- und Klarlack: bis zu 250 µm und mehr; mit Polyester-Spritzspachtel weitere 300 µm und mehr",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Im Regelfall führt die Applikation von Grundierung, Füller, Basis- und Klarlack(en) oder 1-Schicht-Decklack zu Gesamtlackschichtdicken von bis zu 250 µm und mehr. Wird zusätzlich UP-Polyesterspritzspachtel appliziert, kann sich diese um weitere 300 µm und mehr erhöhen."
+  },
+  {
+   "key": "ka-lk-intakt",
+   "t": "Intakte Lackschichten in der Reparatur",
+   "v": null,
+   "u": null,
+   "text": "werden nicht abgeschliffen, sondern überlackiert",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Bei der handwerklichen (Reparatur-)Lackierung werden intakte Lackschichten nicht abgeschliffen oder komplett abgetragen. Sie werden vielmehr in die darauffolgende (Reparatur-)Lackierung mit einbezogen und überlackiert."
+  },
+  {
+   "key": "ka-lk-repaufbau",
+   "t": "Reparaturaufbau laut AZT",
+   "v": null,
+   "u": null,
+   "text": "Grundaufbau (Korrosionsschutz, Haftvermittlung), Polyesterspachtel für die Geometrie, Grundierfüller/Schleiffüller/Nass-in-Nass-Füller, Schlussbeschichtung",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Der Grundaufbau basiert auf Korrosionsschutzlackmaterialien und der Lackhaftvermittlung.",
+   "n": "weiter im Merkblatt: Polyesterspachtelmaterialien für die finale Geometrie; vor der Decklackierung „Grundierfüller“, „Schleiffüller“ und / oder „Nass-in-Nass-Füller“"
+  },
+  {
+   "key": "ka-lk-nichtunterscheiden",
+   "t": "Grenze der zerstörungsfreien Messung",
+   "v": null,
+   "u": null,
+   "text": "magnetinduktiv wird immer die kumulierte Schichtdicke angezeigt; einzelne Materialien sind nicht unterscheidbar",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Hier wird daher immer die gesamte kumulierte Materialschichtdicke als Messwert angezeigt."
+  },
+  {
+   "key": "ka-lk-keinmangel",
+   "t": "Erhöhte Schichtdicke nach Reparatur",
+   "v": null,
+   "u": null,
+   "text": "prozessbedingt, kein Qualitätsverlust, wenn Verarbeitungsrichtlinien eingehalten und Anbauteile montierbar sind",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Die handwerkliche Reparaturlackierung führt prozessbedingt zwangsläufig zu einer erhöhten Gesamtlackschichtdicke und stellt keinen Qualitätsverlust einer Fahrzeuglackierung dar, wenn die zuvor genannten Punkte eingehalten sind."
+  },
+  {
+   "key": "ka-lk-protokoll",
+   "t": "Schichtdickenprotokoll bei Übernahme",
+   "v": null,
+   "u": null,
+   "text": "empfohlen vor Übernahme von Neu-, Gebraucht- und Leasingfahrzeugen",
+   "s": "belegt",
+   "q": "ka-lk-aztgs",
+   "zitat": "Auf Basis der erläuterten Sachverhalte wird vor einer Fahrzeugübernahme von Neu- und Gebrauchtwagen sowie bei Leasingfahrzeugen empfohlen ein Schichtdickenmessprotokoll zu erstellen."
+  },
+  {
+   "key": "ka-lk-phosphat",
+   "t": "Schichtdicke Phosphatierung (Beispiel BMW Group 2002)",
+   "v": null,
+   "u": "µm",
+   "text": "etwa 3–8 µm",
+   "s": "belegt",
+   "q": "ka-lk-diss",
+   "zitat": "Phosphatierung: Schichtdicke: ≈ 3-8 µm"
+  },
+  {
+   "key": "ka-lk-ktl",
+   "t": "Schichtdicke KTL (Beispiel BMW Group 2002)",
+   "v": null,
+   "u": "µm",
+   "text": "etwa 17–19 µm",
+   "s": "belegt",
+   "q": "ka-lk-diss",
+   "zitat": "Kathodischer-Tauchlack (KTL) Schichtdicke: ≈ 17-19 µm"
+  },
+  {
+   "key": "ka-lk-fueller",
+   "t": "Schichtdicke Füller (Beispiel BMW Group 2002)",
+   "v": 35,
+   "u": "µm",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-diss",
+   "zitat": "Füller Schichtdicke: ≈ 35 µm"
+  },
+  {
+   "key": "ka-lk-basis",
+   "t": "Schichtdicke Basislack (Beispiel BMW Group 2002)",
+   "v": null,
+   "u": "µm",
+   "text": "etwa 10–20 µm",
+   "s": "belegt",
+   "q": "ka-lk-diss",
+   "zitat": "Basislack Schichtdicke: ≈10-20 µm"
+  },
+  {
+   "key": "ka-lk-klar",
+   "t": "Schichtdicke Klarlack (Beispiel BMW Group 2002)",
+   "v": null,
+   "u": "µm",
+   "text": "etwa 35 µm 2K-Klarlack oder etwa 65 µm Pulverklarlack",
+   "s": "belegt",
+   "q": "ka-lk-diss",
+   "zitat": "≈ 65 µm Pulverklarlack (PKL) oder ≈ 35 µm 2-KomponentenKlarlack (2KKL)"
+  },
+  {
+   "key": "ka-lk-ktlfunk",
+   "t": "Aufgabe der KTL",
+   "v": null,
+   "u": null,
+   "text": "elektrisch abgeschieden (Karosserie als Kathode), in erster Linie Korrosionsschutz, glatte Oberfläche",
+   "s": "belegt",
+   "q": "ka-lk-diss",
+   "zitat": "Der KTL dient in erster Linie dem Korrosionsschutz, aber auch dazu, eine glatte Oberfläche zu bilden, auf der die nachfolgenden Lacke aufgebaut werden können."
+  },
+  {
+   "key": "ka-lk-fuellerfunk",
+   "t": "Aufgabe des Füllers",
+   "v": null,
+   "u": null,
+   "text": "Sperrschicht zwischen KTL und Basislack, leicht duktil, mindert Steinschlagschäden",
+   "s": "belegt",
+   "q": "ka-lk-diss",
+   "zitat": "Dies bewirkt, dass bei Steinschlag die Lackierung nicht großflächig abplatzt und der Stein nicht zu tief eindringt."
+  },
+  {
+   "key": "ka-lk-ablueft",
+   "t": "Ablüften vor dem Einbrennen",
+   "v": null,
+   "u": null,
+   "text": "Ablüftphase nötig, sonst wirft der Lack beim Einbrennen Blasen",
+   "s": "belegt",
+   "q": "ka-lk-diss",
+   "zitat": "Nach dem Auftragen ist eine Ablüftphase notwendig, um einen Teil des Lösemittels zu entfernen, da der Lack sonst beim anschließen"
+  },
+  {
+   "key": "ka-lk-basf",
+   "t": "Gesamtschichtdicke Serie laut BASF",
+   "v": null,
+   "u": "µm",
+   "text": "insgesamt 100 bis 110 µm",
+   "s": "belegt",
+   "q": "ka-lk-basf",
+   "zitat": "The coating is in total a mere 100 to 110 micrometers thick."
+  },
+  {
+   "key": "ka-lk-1schicht",
+   "t": "1-Schicht-Lackierung",
+   "v": null,
+   "u": null,
+   "text": "Schlusslackierung mit nur einem Decklackmaterial; schwerpunktmäßig bei Nutzfahrzeugen",
+   "s": "belegt",
+   "q": "ka-lk-aztlm",
+   "zitat": "Als 1-Schicht-Lackierung wird demzufolge die mit nur einem Decklackmaterial ausgeführte Schlusslackierung bezeichnet."
+  },
+  {
+   "key": "ka-lk-2schicht",
+   "t": "2-Schicht-Lackierung",
+   "v": null,
+   "u": null,
+   "text": "Basislack mit transparentem Klarlack überlackiert; bei Pkw Standard",
+   "s": "belegt",
+   "q": "ka-lk-aztlm",
+   "zitat": "Wird nur ein Basislack-Farbton mit transparentem Klarlack überlackiert, spricht man von einer 2-Schicht-Lackierung."
+  },
+  {
+   "key": "ka-lk-beilack",
+   "t": "Beilackierung",
+   "v": null,
+   "u": null,
+   "text": "Basislack über die Schadstelle hinaus auslaufend, ganzes Teil mit Klarlack",
+   "s": "belegt",
+   "q": "ka-lk-aztlm",
+   "zitat": "Beim Beilackieren zur Anpassung des Farbtons und Effektes wird der Basislack über die eigentliche und vorbereitete Schadstelle hinaus auslaufend lackiert und das gesamte Teil beziehungsweise die davon betroffenen Teile vollständig mit Klarlack überlackiert."
+  },
+  {
+   "key": "ka-lk-farbmess",
+   "t": "Farbtonermittlung",
+   "v": null,
+   "u": null,
+   "text": "analog mit Farbmusterkarten oder digital mit Spektrophotometer und Farbtondatenbank",
+   "s": "belegt",
+   "q": "ka-lk-aztlm",
+   "zitat": "Die Farbtonermittlung kann analog, beispielsweise unter Verwendung von Farbmusterkarten, oder digital mittels Farbtonmessgerät erfolgen."
+  },
+  {
+   "key": "ka-lk-100",
+   "t": "Farbtonübereinstimmung",
+   "v": null,
+   "u": null,
+   "text": "100 % Übereinstimmung nicht in allen Fällen möglich",
+   "s": "belegt",
+   "q": "ka-lk-aztlm",
+   "zitat": "Zu berücksichtigen ist, dass eine hundertprozentige Farbton- und Effektübereinstimmung bei Reparaturlackierungen nicht in allen Fällen möglich ist."
+  },
+  {
+   "key": "ka-lk-fin",
+   "t": "Farbcode über die FIN",
+   "v": null,
+   "u": null,
+   "text": "FIN liefert Farbcode und Bezeichnung des Werkszustands; spätere Umlackierungen sind nicht erfasst",
+   "s": "belegt",
+   "q": "ka-lk-aztlm",
+   "zitat": "Jegliche Veränderung am Fahrzeug, die nach Vergabe der FIN / VIN vorgenommen wurde / wird (z.B. Nachrüstung, Umlackierung, …) werden dabei nicht nachträglich erfasst"
+  },
+  {
+   "key": "ka-lk-kunststoffwerk",
+   "t": "Kunststoffanbauteile ab Werk",
+   "v": null,
+   "u": null,
+   "text": "können schon ab Werk im Farbton abweichen; Zustand vor dem Schaden feststellen und dokumentieren",
+   "s": "belegt",
+   "q": "ka-lk-aztlm",
+   "zitat": "Liegt hierbei bereits ein Unterschied in der Farbton- und Effektübereinstimmung vor, ist dieser festzustellen, zu dokumentieren und zu beschreiben."
+  },
+  {
+   "key": "ka-lk-4schicht",
+   "t": "4-Schicht-Lackierung",
+   "v": null,
+   "u": null,
+   "text": "kann handwerklich nicht im beschädigten Teil beilackiert werden",
+   "s": "belegt",
+   "q": "ka-lk-aztlm",
+   "zitat": "4-Schicht-Lackierungen mit farbigem Vorlack und eingefärbtem Klarlack können aus technischer Sicht mit handwerklichen Lackierverfahren nicht im beschädigten Teil beilackiert werden."
+  },
+  {
+   "key": "ka-lk-hageltiefe",
+   "t": "Dellentiefe aus dem Durchmesser (Annäherung)",
+   "v": null,
+   "u": "mm",
+   "text": "Tiefe ≈ (Durchmesser in mm − 10 mm) / 50",
+   "s": "belegt",
+   "q": "ka-lk-azthagel",
+   "zitat": "Dellendurchmesser in Millimeter minus 10 mm geteilt durch 50"
+  },
+  {
+   "key": "ka-lk-hagel02",
+   "t": "Hageldellen nur lackieren",
+   "v": 0.2,
+   "u": "mm",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-azthagel",
+   "zitat": "Sofern die Hageldellen eine Tiefe von maximal 0,2 Millimeter oder weniger aufweisen, kann der Hagelschaden durch eine Reparaturlackierung beseitigt werden."
+  },
+  {
+   "key": "ka-lk-hagel50",
+   "t": "Hagel: Ausbeulen ohne Lackieren sinnvoll",
+   "v": 50,
+   "u": "Dellen pro Teil",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-azthagel",
+   "zitat": "Bis ca.50 Hageldellen pro Teil ist es in der Regel sinnvoll das Reparaturverfahren „Drücken“, oder „Kleben und Ziehen“, bzw. „Drücken“ in Kombination mit „Kleben und Ziehen“ ohne Lackierarbeiten anzuwenden",
+   "n": "Ab ca. 50 Dellen pro Teil und höchstens 20 mm Durchmesser kann Reparaturlackieren angewendet werden; wirtschaftlichstes Verfahren wählen"
+  },
+  {
+   "key": "ka-lk-vorziehen",
+   "t": "Vorziehen zum Lackieren",
+   "v": null,
+   "u": null,
+   "text": "Dellen über 20 mm Durchmesser werden durch Kleben und Ziehen auf höchstens 0,2 mm Tiefe vorgearbeitet, dann lackiert",
+   "s": "belegt",
+   "q": "ka-lk-azthagel",
+   "zitat": "ist, wenn die Dellen eine maximale Tiefe von 0,2 mm aufweisen"
+  },
+  {
+   "key": "ka-lk-druecken",
+   "t": "Drücken",
+   "v": null,
+   "u": null,
+   "text": "Dellen mit Spezialwerkzeugen von der Rückseite zurückformen; Rückseite muss zugänglich sein",
+   "s": "belegt",
+   "q": "ka-lk-azthagel",
+   "zitat": "Bei dieser Methode werden die Hageldellen mit Spezialwerkzeugen/Hebeln von der Rückseite des beschädigten Karosserieteils zurückgeformt."
+  },
+  {
+   "key": "ka-lk-pdrlack",
+   "t": "Voraussetzung Ausbeulen ohne Lackieren",
+   "v": null,
+   "u": null,
+   "text": "unbeschädigte Lackoberfläche; sehr spitze Dellen, Falze und Sicken sehr schwierig",
+   "s": "sekundaer",
+   "q": "ka-lk-tcs",
+   "zitat": "Die Voraussetzung der lackschonenden Beulenbeseitigung ist eine unbeschädigte Lackoberfläche der verbeulten Bereiche."
+  },
+  {
+   "key": "ka-lk-spot",
+   "t": "Grenzen der Spot-Repair",
+   "v": null,
+   "u": null,
+   "text": "auf kleinere Flächen außerhalb des direkten Sichtbereichs begrenzt; auf liegenden Flächen schwierig",
+   "s": "sekundaer",
+   "q": "ka-lk-tcs",
+   "zitat": "Besonders bei liegenden Flächen wie Motorhauben, Heckdeckel oder Fahrzeugdächern ist Spot Repair schwierig umzusetzen."
+  },
+  {
+   "key": "ka-lk-magnet",
+   "t": "Magnetinduktives Verfahren",
+   "v": null,
+   "u": null,
+   "text": "für Lack auf Stahl (ferromagnetisch); nicht für Aluminium",
+   "s": "belegt",
+   "q": "ka-lk-physik",
+   "zitat": "Für Aluminiumbleche eignet sich dieses Verfahren nicht, weil Aluminium nicht ferromagnetisch ist. Hier erfolgt die Schichtdickenmessung mittels Wirbelstrom."
+  },
+  {
+   "key": "ka-lk-genau",
+   "t": "Messgenauigkeit magnetinduktiv auf Stahl",
+   "v": 1.5,
+   "u": "µm",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-physik",
+   "zitat": "Bei Stahl als Trägermaterial ergibt sich bei passender Kalibrierung für Schichtdicken bis zu 75 μm eine Messgenauigkeit von ± 1,5 μm."
+  },
+  {
+   "key": "ka-lk-dach",
+   "t": "Lackdicke am Fahrzeugdach",
+   "v": null,
+   "u": "µm",
+   "text": "variiert zwischen 50 und 250 µm, meist 80 bis 150 µm",
+   "s": "belegt",
+   "q": "ka-lk-physik",
+   "zitat": "Die Lackdicke auf dem Fahrzeugdach variiert zwischen 50 und 250 μm und liegt meist zwischen 80 und 150 μm."
+  },
+  {
+   "key": "ka-lk-kruemm",
+   "t": "Einfluss gekrümmter Flächen",
+   "v": null,
+   "u": null,
+   "text": "konkav zu geringe, konvex zu große Messwerte",
+   "s": "belegt",
+   "q": "ka-lk-physik",
+   "zitat": "Für konkave Flächen ergeben sich zu geringe, für konvexe zu große Lackdicken."
+  },
+  {
+   "key": "ka-lk-stichprobe",
+   "t": "Viele Messpunkte",
+   "v": null,
+   "u": null,
+   "text": "neben der verdächtigen Stelle viele repräsentative Flächen prüfen",
+   "s": "belegt",
+   "q": "ka-lk-physik",
+   "zitat": "Daher ist es wichtig, neben der verdächtigen Stelle auch viele repräsentative Flächen des Fahrzeugs zu prüfen."
+  },
+  {
+   "key": "ka-lk-krater",
+   "t": "Krater (Fischaugen)",
+   "v": null,
+   "u": null,
+   "text": "häufigste Ursache Silikon aus Wachsen, Polituren, Sprays; auch Öl oder Wasser in der Druckluft",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Many waxes and polishes contain silicone, the most common cause of fish eyes."
+  },
+  {
+   "key": "ka-lk-kocher",
+   "t": "Kocher (Lösemittelblasen)",
+   "v": null,
+   "u": null,
+   "text": "eingeschlossenes Lösemittel entweicht beim Trocknen; zu dicke Schichten, zu kurze Ablüftzeit, IR zu nah, zu früh oder zu heiß getrocknet",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Solvent or air trapped in film escapes during drying leaving pop marks",
+   "n": "weitere Ursachen laut Quelle: „Infrared facilities too close“, „Baking started too soon after applying, temperature too high“"
+  },
+  {
+   "key": "ka-lk-laeufer",
+   "t": "Läufer",
+   "v": null,
+   "u": null,
+   "text": "falsche Viskosität, Ablüftzeit, Technik oder Schichtdicke; zu kalt; Pistole zu nah oder zu langsam; Uni und Klarlack schleifen und polieren, Basislack neu lackieren",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "For solid colors and clearcoats, sanding and polishing is recommended. In the case of a basecoat, refinishing after sanding is necessary."
+  },
+  {
+   "key": "ka-lk-orange",
+   "t": "Orangenhaut",
+   "v": null,
+   "u": null,
+   "text": "zu wenig Luftdruck, zu großer Spritzabstand, zu hohe Temperatur, zu schnelle Verdünnung",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Too little air pressure, wide fan patterns or spraying at excessive gun distances causes droplets to become dry during their travel time to the substrate"
+  },
+  {
+   "key": "ka-lk-schwimm",
+   "t": "Ausschwimmen, Wolkenbildung",
+   "v": null,
+   "u": null,
+   "text": "vor allem bei Metallic: Effektpigmente schwimmen fleckig oder streifig zusammen; zu nass, zu kurze Ablüftzeit vor dem Klarlack",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Occurs mainly in metallics, when the flakes float together to form a spotty or striped appearance.",
+   "n": "Ursachen laut Quelle u. a. „Spraying too wet“ und „The flash time of the basecoat was too short before the clearcoat was applied“"
+  },
+  {
+   "key": "ka-lk-durch",
+   "t": "Durchschlagen (Ausbluten)",
+   "v": null,
+   "u": null,
+   "text": "Farbe des Altlacks oder Peroxid-Härter aus Polyesterspachtel dringt durch den Decklack",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Original finish color or peroxide hardener from polyester body filler seeping through the topcoat, causing a discoloration of the new finish."
+  },
+  {
+   "key": "ka-lk-zuvielhaerter",
+   "t": "Durchschlagen: zu viel Härter",
+   "v": null,
+   "u": null,
+   "text": "zu viel Härter im Polyesterspachtel oder schlecht gemischt",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Use of too much hardener in the polyester putty or filler"
+  },
+  {
+   "key": "ka-lk-kunsthaft",
+   "t": "Haftungsverlust auf Kunststoff",
+   "v": null,
+   "u": null,
+   "text": "Trennmittel nicht entfernt, falsch getempert oder vorbereitet, Kunststoff falsch bestimmt, kein geeigneter Haftvermittler",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Improper cleaning, drying (tempering) or preparation - failure to remove mold-release agents"
+  },
+  {
+   "key": "ka-lk-riefen",
+   "t": "Schleifriefen zeichnen sich ab",
+   "v": null,
+   "u": null,
+   "text": "zu grobes Schleifpapier oder fehlende Isolierung verstärken das Aufquellen durch Lösemittel",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Use of too coarse sandpaper or omitting a sealer in panel repairs greatly exaggerates swelling caused by thinner penetration"
+  },
+  {
+   "key": "ka-lk-farbabw",
+   "t": "Farbtonabweichung prüfen",
+   "v": null,
+   "u": null,
+   "text": "Musterblech spritzen, Nachbarteile anpolieren, ggf. beilackieren",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Spray a test panel for color verification"
+  },
+  {
+   "key": "ka-lk-vorreinig",
+   "t": "Vor dem Schleifen reinigen",
+   "v": null,
+   "u": null,
+   "text": "zu lackierende Flächen vor dem Schleifen gründlich reinigen",
+   "s": "belegt",
+   "q": "ka-lk-axdef",
+   "zitat": "Thoroughly clean areas to be painted before sanding."
+  },
+  {
+   "key": "ka-lk-schleif",
+   "t": "Kornbereiche im Schleifprozess (Beispiel Audurra)",
+   "v": null,
+   "u": null,
+   "text": "Entlacken/Planschliff Spachtel 100–150; Ausschleifen von Kratzern/Feinschliff Spachtel 180–240; Anschleifen von KTL/Planschliff Füller 280–360; Feinschliff Füller 500–600; Anschleifen von Lacken 800–1000",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-audurra",
+   "zitat": "Anschleifen von KTL … Planschliff Füller … entspricht Kornbereich … 280 – 360",
+   "n": "Zuordnung über die Spalten A bis E des Posters (Layout-Text)"
+  },
+  {
+   "key": "ka-lk-mix",
+   "t": "Mischverhältnis Polyester-Spritzfüller (Beispiel Lesonal)",
+   "v": null,
+   "u": null,
+   "text": "100 Volumenteile Spritzfüller zu 5 Volumenteilen Härter; Topfzeit 30 min bei 20 °C",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-akzo",
+   "zitat": "Mischungsverhältnis 100 Volumenteile - Spraying Filler (nach Volumen) 5 Volumenteile - Polysurfacer/Spraying Filler Hardener."
+  },
+  {
+   "key": "ka-lk-topf",
+   "t": "Topfzeit (Beispiel Lesonal Spritzfüller)",
+   "v": 30,
+   "u": "min",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-akzo",
+   "zitat": "Nach dem Anmischen, innerhalb von 30 Min. bei 20°C verarbeiten."
+  },
+  {
+   "key": "ka-lk-ir",
+   "t": "IR-Trocknung (Beispiel Polyester-Spritzfüller)",
+   "v": null,
+   "u": null,
+   "text": "Trocknungstemperaturen über 70 °C und Infrarot-Trocknungsgeräte vermeiden; 30 min bei 60 °C",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-akzo",
+   "zitat": "Trocknungstemperaturen über 70°C sowie die Verwendung von Infrarot-Trocknungsgeräten sollten vermieden werden."
+  },
+  {
+   "key": "ka-lk-trocken",
+   "t": "Polyester nur trocken schleifen (Beispiel)",
+   "v": null,
+   "u": null,
+   "text": "Spritzfüller nur trocken schleifen",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-akzo",
+   "zitat": "Spraying Filler sollte nur trocken geschliffen werden."
+  },
+  {
+   "key": "ka-lk-tempern",
+   "t": "Tempern von Kunststoff-Neuteilen (Beispiel Standox)",
+   "v": null,
+   "u": null,
+   "text": "60 min bei 60–65 °C",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-standox",
+   "zitat": "Neuteile aus Kunststoff im Außenbereich von Fahrzeugen 60 Min. bei 60 - 65°C tempern"
+  },
+  {
+   "key": "ka-lk-trennmittel",
+   "t": "Trennmittel entfernen",
+   "v": null,
+   "u": null,
+   "text": "alle Spuren von Trennmitteln gründlich entfernen",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-standox",
+   "zitat": "Alle Spuren von Trennmitteln gründlich entfernen."
+  },
+  {
+   "key": "ka-lk-pp",
+   "t": "Reines PP",
+   "v": null,
+   "u": null,
+   "text": "kritischer Untergrund, eventuell Beflammen nötig",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-standox",
+   "zitat": "Reines Polypropylen (PP) ist ein kritischer Untergrund."
+  },
+  {
+   "key": "ka-lk-vortest",
+   "t": "Vortest bei Kunststoff",
+   "v": null,
+   "u": null,
+   "text": "Vortest, ob die Vorbehandlung für einwandfreie Haftung ausreicht",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-standox",
+   "zitat": "Deshalb sollte ein Vortest durchgeführt werden, um sicherzustellen, dass die Vorbehandlung ausreichend ist für eine einwandfreie Haftung."
+  },
+  {
+   "key": "ka-lk-elast",
+   "t": "Kunststoffprimer mit elastifiziertem Füller",
+   "v": null,
+   "u": null,
+   "text": "Kunststoffprimer mit elastifiziertem 2K-Füller überlackieren (Beispiel Standox)",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-standox",
+   "zitat": "Standoflex Plastik-Primer U3060 müss mit einem elastifizierten Standox 2K Füller überlackiert werden."
+  },
+  {
+   "key": "ka-lk-hdr",
+   "t": "Hochdruckreiniger nach Kunststofflackierung (Beispiel Standox)",
+   "v": null,
+   "u": null,
+   "text": "6 Wochen kein Hochdruckreiniger, danach mindestens 30 cm Düsenabstand",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-standox",
+   "zitat": "Reparaturlackierte Kunststoffteile dürfen vor Ablauf einer Frist von 6 Wochen nicht mit einem Hochdruckreiniger gereinigt werden. Danach ist ein Mindestabstand der Düse von 30 cm zum Objekt einzuhalten."
+  },
+  {
+   "key": "ka-lk-sensor",
+   "t": "Stoßfänger mit Sensoren",
+   "v": null,
+   "u": null,
+   "text": "Einschränkungen der Filmstärke und Hinweise zur Sensor-Reparatur beachten",
+   "s": "herstellerabhaengig",
+   "q": "ka-lk-standox",
+   "zitat": "Achten Sie auf Einschränkungen der Filmstärke und Hinweise zur Sensor-Reparatur."
+  },
+  {
+   "key": "ka-lk-vocdef",
+   "t": "VOC-Gehalt",
+   "v": null,
+   "u": "g/l",
+   "text": "Masse flüchtiger organischer Verbindungen in g je Liter gebrauchsfertiges Produkt",
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "„VOC-Gehalt“ die in Gramm pro Liter (g/l) ausgedrückte Masse flüchtiger organischer Verbindungen in der Formulierung des gebrauchsfertigen Produkts."
+  },
+  {
+   "key": "ka-lk-gebrauchsfertig",
+   "t": "Grenzwert gilt gebrauchsfertig",
+   "v": null,
+   "u": null,
+   "text": "werden Lösemittel oder lösemittelhaltige Komponenten zugegeben, gilt der Grenzwert für das gebrauchsfertige Produkt",
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "gelten die in Anhang II festgelegten Grenzwerte für den VOC-Gehalt des gebrauchsfertigen Produkts."
+  },
+  {
+   "key": "ka-lk-voc-vorb",
+   "t": "VOC Vorbereitungsprodukte",
+   "v": 850,
+   "u": "g/l",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "Vorbereitungsprodukte 850",
+   "n": "Anhang II Teil B, Unterkategorie a, ab 1.1.2007; Vorreiniger 200 g/l"
+  },
+  {
+   "key": "ka-lk-voc-vorrein",
+   "t": "VOC Vorreiniger",
+   "v": 200,
+   "u": "g/l",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "Vorreiniger 200"
+  },
+  {
+   "key": "ka-lk-voc-spachtel",
+   "t": "VOC Füller und Spachtelmasse",
+   "v": 250,
+   "u": "g/l",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "Füller und Spachtelmasse Alle Typen 250"
+  },
+  {
+   "key": "ka-lk-voc-grund",
+   "t": "VOC Vorbeschichter und (Metall-)Grundierungen",
+   "v": 540,
+   "u": "g/l",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "Vorbeschichter und (Metall-) 540",
+   "n": "Waschgrundierungen 780 g/l"
+  },
+  {
+   "key": "ka-lk-voc-wasch",
+   "t": "VOC Waschgrundierungen",
+   "v": 780,
+   "u": "g/l",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "Waschgrundierungen 780"
+  },
+  {
+   "key": "ka-lk-voc-deck",
+   "t": "VOC Decklacke",
+   "v": 420,
+   "u": "g/l",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "Decklacke Alle Typen 420"
+  },
+  {
+   "key": "ka-lk-voc-spez",
+   "t": "VOC Speziallacke",
+   "v": 840,
+   "u": "g/l",
+   "text": null,
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "Speziallacke Alle Typen 840"
+  },
+  {
+   "key": "ka-lk-voc-wasser",
+   "t": "Wassergehalt abziehen",
+   "v": null,
+   "u": null,
+   "text": "außer bei Unterkategorie a ist der Wassergehalt des gebrauchsfertigen Produkts abzuziehen",
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "Außer bei der Unterkategorie a sollte der Wassergehalt des gebrauchsfertigen Produkts abgezogen"
+  },
+  {
+   "key": "ka-lk-voc-deckdef",
+   "t": "Decklacke: Grund- und Transparentlacke",
+   "v": null,
+   "u": null,
+   "text": "Grundlacke geben Farbe und Effekt, Transparentlacke Glanz und Widerstandsfähigkeit",
+   "s": "belegt",
+   "q": "ka-lk-voc",
+   "zitat": "„Transparentlacke“ sind transparente Beschichtungsstoffe, die der Gesamtlackierung Glanz und"
+  },
+  {
+   "key": "ka-lk-lmv6",
+   "t": "Umsetzung in Österreich",
+   "v": null,
+   "u": null,
+   "text": "LMV 2005 setzt die Richtlinie 2004/42/EG um (§ 6 Abs. 1)",
+   "s": "belegt",
+   "q": "ka-lk-lmv",
+   "zitat": "Mit dieser Verordnung ist die Richtlinie 2004/42/EG über die Begrenzung der Emissionen flüchtiger organischer Verbindungen aufgrund der Verwendung organischer Lösemittel in bestimmten Farben und Lacken und in Produkten der Fahrzeugreparaturlackierung"
+  },
+  {
+   "key": "ka-lk-lmv3",
+   "t": "Verbot des Inverkehrsetzens",
+   "v": null,
+   "u": null,
+   "text": "Inverkehrsetzen verboten, wenn der VOC-Gehalt den Grenzwert überschreitet (§ 3 Abs. 1 LMV 2005); bei Verdünnung zählt das gebrauchsfertige Produkt",
+   "s": "belegt",
+   "q": "ka-lk-lmv",
+   "zitat": "ist bei der Berechnung des VOC-Gehalts vom bereits verdünnten, gebrauchsfertigen Produkt auszugehen."
+  },
+  {
+   "key": "ka-lk-staubmaske",
+   "t": "Staubmasken beim Lackieren",
+   "v": null,
+   "u": null,
+   "text": "ungeeignet, weil sie Lösemitteldämpfe nicht zurückhalten",
+   "s": "belegt",
+   "q": "ka-lk-dguv",
+   "zitat": "Staubmasken sind für das Verarbeiten von Beschichtungsstoffen ungeeignet, weil sie Lösemitteldämpfe nicht zurückhalten."
+  },
+  {
+   "key": "ka-lk-kat3",
+   "t": "Atemschutz Kategorie III",
+   "v": null,
+   "u": null,
+   "text": "nur Atemschutzgeräte der Kategorie III; Partikelfilter weiß, Gasfilter gegen organische Gase und Dämpfe braun",
+   "s": "belegt",
+   "q": "ka-lk-dguv",
+   "zitat": "Es sind nur Atemschutzgeräte der Kategorie III zu benutzen."
+  },
+  {
+   "key": "ka-lk-isoasthma",
+   "t": "Isocyanat-Asthma",
+   "v": null,
+   "u": null,
+   "text": "lösemittelhaltige Polyurethanharze (Isocyanate) können Isocyanat-Asthma verursachen",
+   "s": "belegt",
+   "q": "ka-lk-dguv",
+   "zitat": "Isocyanat-Asthma"
+  },
+  {
+   "key": "ka-lk-auvaspritz",
+   "t": "Spritzanwendungen und Isocyanate",
+   "v": null,
+   "u": null,
+   "text": "höhere Exposition durch Aerosole; belastete Luft nicht durch den Atembereich zur Absaugung führen",
+   "s": "belegt",
+   "q": "ka-lk-auva",
+   "zitat": "Insbesondere bei Spritzanwendungen ist mit einer höheren Exposition durch Einatmen von Aerosolen (Sprühnebel) und gegebenenfalls Dämpfen oberhalb gültiger Grenzwerte zu rechnen."
+  },
+  {
+   "key": "ka-lk-auvaatem",
+   "t": "Luftführung bei Isocyanaten",
+   "v": null,
+   "u": null,
+   "text": "belastete Luft darf nicht durch den Atembereich zur Absaugung geführt werden",
+   "s": "belegt",
+   "q": "ka-lk-auva",
+   "zitat": "Die mit Aerosol oder Dampf belastete Luft darf nicht durch den Atembereich zur Absaugung geführt werden."
+  }
+ ],
+ "themen": [
+  {
+   "id": "ka-lack",
+   "titel": "Karosserie-Instandsetzung und Lackierung: Lackaufbau, Reparatur, Lackfehler",
+   "gebiet": "Karosserie und Umbau",
+   "quellen": [
+    "ka-lk-mpo",
+    "ka-lk-aztgs",
+    "ka-lk-aztlm",
+    "ka-lk-axdef",
+    "ka-lk-voc",
+    "ka-lk-physik"
+   ],
+   "funktion": "<p>Anlage 2 der Meisterprüfungsordnung verlangt Arbeiten „beim Korrosionsschutz und der Lackierung“, Modul 2 Teil B (Lernergebnis 7, § 11 Abs. 3 Z 7) und gleichlautend die Meisterarbeit (§ 7 Abs. 1 Z 2), Beschädigungen an der Karosserie zu erkennen und „wieder in den Ursprungszustand zu versetzen“. Für den Lack heißt das: Schutz, Aussehen und Funktion wie ab Werk. Du musst den Lackaufbau verstehen, Schäden und Vorschäden beurteilen, Reparaturen vorbereiten und dem Kunden erklären, was möglich ist.</p><h3>Ein Lack ist ein Schichtsystem</h3><p>Die Deutsche Kommission für Lack und Karosserieinstandsetzung (Merkblatt Gesamtschichtdicke 2025) teilt jede Fahrzeuglackierung in drei Abschnitte:</p><ul><li><b>Grundbeschichtung</b> – Phosphatierung, <b>kathodische Tauchlackierung (KTL)</b>, Grundierungen und Primer: Korrosionsschutz und Haftung für alle folgenden Schichten.</li><li><b>Zwischenbeschichtung</b> – <b>Füller</b>, in der Reparatur auch Polyesterspachtel: eine geschlossene, gleichmäßige und spannungsfreie Oberfläche. Der Füller bleibt leicht elastisch; bei Steinschlag platzt der Lack dadurch nicht großflächig ab.</li><li><b>Schlussbeschichtung</b> – der <b>Decklack</b>: Farbe, Effekt, Glanz und Beständigkeit.</li></ul><p>Beim <b>Unilack</b> (1-Schicht-Decklack) liefert ein einziges Material Farbe und Glanz; er ist vor allem bei Nutzfahrzeugen üblich. Bei Pkw ist der <b>2-Schicht-Aufbau</b> Standard: Der <b>Basislack</b> gibt Farbe und Effekt (Metallic, Perlglanz), der <b>Klarlack</b> darüber Glanz und Widerstandsfähigkeit. 3- und 4-Schicht-Lacke haben zusätzliche tönende oder effektgebende Schichten.</p><h3>Recht und Arbeitsschutz</h3><p>Die Richtlinie 2004/42/EG begrenzt die <b>flüchtigen organischen Verbindungen (VOC)</b>, also verdunstende Lösemittel, in Produkten der Fahrzeugreparaturlackierung; in Österreich setzt die Lösungsmittelverordnung 2005 sie um (§ 6 LMV 2005). Der Grenzwert gilt für das <b>gebrauchsfertige</b> Produkt, also mit Härter und Verdünnung; Wasser wird außer bei Reinigungsprodukten abgezogen.</p><table class='tab'><thead><tr><th>Produktkategorie (Anhang II Teil B)</th><th>VOC höchstens in g/l</th></tr></thead><tbody><tr><td>Vorbereitungsprodukte / Vorreiniger</td><td>850 / 200</td></tr><tr><td>Füller und Spachtelmasse (laut Anhang I dickflüssig, für tiefe Unebenheiten vor dem Vorbeschichter, also Spachtel)</td><td>250</td></tr><tr><td>Vorbeschichter (unmittelbar vor dem Decklack, in der Werkstatt meist „Füller“ genannt) und (Metall-)Grundierungen / Waschgrundierungen</td><td>540 / 780</td></tr><tr><td>Decklacke</td><td>420</td></tr><tr><td>Speziallacke</td><td>840</td></tr></tbody></table><p>Die Zuordnung richtet sich nach den Begriffsbestimmungen der Richtlinie, nicht nach dem Produktnamen: Ein Grundierfüller ist dort ein Vorbeschichter.</p><p>Beim Spritzen entstehen Sprühnebel. 2K-Produkte mit Isocyanat-Härter können <b>Isocyanat-Asthma</b> auslösen. Staubmasken sind ungeeignet, weil sie Lösemitteldämpfe nicht zurückhalten; zulässig ist nur Atemschutz der Kategorie III, etwa Kombinationsfilter oder fremdbelüftete Hauben. Mehr dazu im Thema „Arbeitsmittel und Arbeitsstoffe sicher einsetzen“, zum Korrosionsschutz im Thema „Korrosion und Korrosionsschutz an der Karosserie“.</p><h3>Kurz gemerkt</h3><ul><li>Grund-, Zwischen- und Schlussbeschichtung: Schutz und Haftung, Ebenheit, Optik.</li><li>Pkw-Standard: Basislack für Farbe, Klarlack für Glanz und Schutz.</li><li>VOC-Grenzwerte gelten für das gebrauchsfertige Produkt.</li><li>Beim Spritzen nie mit Staubmaske – nur Atemschutz der Kategorie III.</li></ul>",
+   "aufbau": "<h3>Serienlackaufbau als Blockschema</h3><p>Von innen nach außen, Schichtdicken als Beispiel eines Pkw-Herstellers (Mikrotomschnitt, Dissertation Universität Regensburg 2002):</p><table class='tab'><thead><tr><th>Station</th><th>Aufgabe</th><th>Beispiel</th></tr></thead><tbody><tr><td>Karosserieblech</td><td>Träger</td><td>–</td></tr><tr><td>Phosphatierung</td><td>Haftung, Korrosionsschutz</td><td>3–8 µm</td></tr><tr><td>KTL</td><td>elektrisch abgeschieden, Karosserie als Kathode; in erster Linie Korrosionsschutz</td><td>17–19 µm</td></tr><tr><td>Füller</td><td>Sperrschicht, Ausgleich, Steinschlagschutz</td><td>35 µm</td></tr><tr><td>Basislack</td><td>Farbe und Effekt</td><td>10–20 µm</td></tr><tr><td>Klarlack</td><td>Glanz und Schutz</td><td>35 µm (2K) oder 65 µm (Pulver)</td></tr></tbody></table><p>Gesamt liegt die Serienlackierung laut AZT-Merkblatt meist bei 80 bis 130 µm. Beim füllerlosen „Integrated Paint Process“ übernimmt eine erste Basislackschicht die Aufgabe des Füllers.</p><h3>Reparaturaufbau Schritt für Schritt</h3><p>Intakte Lackschichten werden nicht entfernt, sondern angeschliffen und überlackiert. Der Ablauf: <b>Reinigen</b> mit Silikonentferner, und zwar vor dem Schleifen → <b>Ausschleifen</b> der Schadstelle mit flach auslaufenden Rändern → <b>Grundieren</b> blanker Stellen nach Systemvorgabe (Korrosionsschutz, Haftung) → <b>Spachteln</b> mit Polyesterspachtel, Plan- und Feinschliff → <b>Füllern</b> mit Grundierfüller, Schleiffüller oder Nass-in-Nass-Füller → <b>Basislack</b> und Ablüften → <b>Klarlack</b> → <b>Trocknen</b>. Geschliffen wird von grob nach fein. Beispiel eines Schleifmittelherstellers: Planschliff Spachtel Korn 100–150, Feinschliff Spachtel 180–240, Anschleifen von KTL und Planschliff Füller 280–360, Feinschliff Füller 500–600, Anschleifen von Lacken 800–1000. Mischverhältnis, Topfzeit, Ablüft- und Trockenzeit stehen im <b>Technischen Datenblatt</b> des Produkts.</p><h3>Trocknung</h3><p>Vor dem Erwärmen muss der Lack <b>ablüften</b>, sonst bildet er Blasen. Ob Kabinentrocknung oder <b>Infrarot-Strahler (IR)</b> erlaubt sind und mit welcher Temperatur, bestimmt das Datenblatt; ein Polyester-Spritzfüller etwa trocknet 30 min bei 60 °C, IR und über 70 °C sind dort zu vermeiden.</p><h3>Kunststoffteile</h3><p>Kunststoff-Anbauteile werden ab Werk getrennt von der Karosserie lackiert. In der Reparatur (Beispiel Standox): Neuteile 60 min bei 60–65 °C <b>tempern</b>, alle Trennmittel entfernen, mit antistatischem Kunststoffreiniger reinigen, Kunststoffart bestimmen und den passenden <b>Haftvermittler</b> (Kunststoffprimer) mit elastifiziertem Füller einsetzen. Reines PP ist kritisch, dann eventuell Beflammen; im Zweifel ein Vortest. Bei Stoßfängern mit Radar- oder Parksensoren gelten Schichtdickengrenzen des Herstellers (siehe Thema „Airbag, Gurtstraffer und Fahrerassistenzsysteme“).</p><h3>Kurz gemerkt</h3><ul><li>Blech → Phosphatierung → KTL → Füller → Basislack → Klarlack.</li><li>Reinigen vor dem Schleifen, schleifen von grob nach fein.</li><li>Ablüften vor dem Trocknen; IR nur, wenn das Datenblatt es erlaubt.</li><li>Kunststoff: tempern, Trennmittel weg, Haftvermittler.</li></ul>",
+   "fehler": "<p><b>Diagnosestrategie:</b> 1. Fehlerbild genau benennen. 2. Ursache eingrenzen: Untergrund und Reinigung, Material und Mischung, Spritztechnik, Ablüften und Trocknung. 3. Mit dem Datenblatt vergleichen. 4. Leichte Fehler schleifen und polieren; schwere bis zum tragfähigen Untergrund schleifen, isolieren und neu aufbauen.</p><table class='tab'><thead><tr><th>Fehler</th><th>Bild</th><th>Typische Ursachen</th></tr></thead><tbody><tr><td>Krater (Fischaugen)</td><td>kleine, kraterförmige Öffnungen</td><td>Silikon aus Polituren, Wachsen, Cockpitsprays (häufigste Ursache); Öl oder Wasser in der Druckluft</td></tr><tr><td>Kocher</td><td>Bläschen und Löcher aus eingeschlossenem Lösemittel</td><td>zu dick, zu kurz abgelüftet, zu früh oder zu heiß getrocknet, IR-Strahler zu nah</td></tr><tr><td>Läufer</td><td>Material läuft an senkrechten Flächen ab</td><td>zu dick, falsche Viskosität, Pistole zu nah oder zu langsam, Teil zu kalt</td></tr><tr><td>Orangenhaut</td><td>Oberfläche wie Orangenschale</td><td>zu wenig Luftdruck, zu großer Spritzabstand, zu schnelle Verdünnung, zu warm</td></tr><tr><td>Ausschwimmen (Wolken)</td><td>Metallic fleckig oder streifig</td><td>zu nass gespritzt, Basislack vor dem Klarlack zu kurz abgelüftet, schlecht aufgerührt</td></tr><tr><td>Durchschlagen</td><td>Verfärbung im neuen Lack</td><td>Farbstoff des Altlacks oder Peroxid-Härter aus zu reichlich gehärtetem Polyesterspachtel</td></tr></tbody></table><p>Läufer im Uni- oder Klarlack lassen sich schleifen und polieren; im Basislack muss nach dem Schleifen neu lackiert werden. Zeichnen sich Schleifriefen ab, war das Papier zu grob oder die Isolierung fehlte.</p><dl><dt>Kunde: „Am Kotflügel misst mein Gerät 300 µm, sonst 110 µm – Unfallwagen?“</dt><dd>Auf Stahl misst man <b>magnetinduktiv</b>, auf Aluminium mit <b>Wirbelstrom</b>. Das Gerät zeigt immer die Summe aller Schichten; Spachtel, Füller und Lack lassen sich nicht trennen. Viele Punkte messen und Seite mit Seite vergleichen; gekrümmte Flächen verfälschen. Ein erhöhter Wert weist auf eine Nachlackierung hin, beweist aber keinen Strukturschaden: Schon Neufahrzeuge zeigen teils bis 500 µm, eine Reparaturlackierung bis 250 µm und mehr, das ist laut AZT kein Mangel. Strukturverdacht klärt die Vermessung (siehe Thema „Karosserievermessung, Richtbank und Unfalldiagnose“).</dd><dt>Farbton weicht ab</dt><dd>Der Farbcode aus der FIN beschreibt nur den Werkszustand. Farbton mit Spektralphotometer oder Farbmusterkarte bestimmen, Musterblech spritzen, gegebenenfalls in die Nachbarteile beilackieren. Kunststoffteile weichen oft schon ab Werk ab: vorher feststellen und dokumentieren.</dd><dt>Lack löst sich vom Kunststoff-Stoßfänger</dt><dd>Trennmittel nicht entfernt, nicht getempert, Kunststoff falsch bestimmt oder Haftvermittler fehlte. Abhilfe: bis auf den Kunststoff entfernen und nach System neu aufbauen.</dd></dl><h3>Kurz gemerkt</h3><ul><li>Krater: Silikon. Kocher: eingeschlossenes Lösemittel.</li><li>Schichtdicke zeigt Nachlackierung, nicht den Unfallumfang.</li><li>Stahl magnetinduktiv, Aluminium Wirbelstrom.</li></ul>",
+   "faelle": [
+    {
+     "id": "ka-lk-1",
+     "titel": "Die Schicht über der Phosphatierung",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt, welche Schicht des Serienlacks in erster Linie den Korrosionsschutz des Blechs übernimmt. Was antwortest du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Klarlack, weil er als äußerste Schicht alles nach außen abdichtet",
+       "warum": "Der Klarlack gibt Glanz und Widerstandsfähigkeit gegen Witterung; den Korrosionsschutz am Blech leistet die Grundbeschichtung."
+      },
+      {
+       "id": "b",
+       "text": "Die kathodische Tauchlackierung (KTL) direkt über dem Blech"
+      },
+      {
+       "id": "c",
+       "text": "Der Basislack, weil er die meisten Farbpigmente enthält",
+       "warum": "Der Basislack ist die farbgebende Schicht, keine Korrosionsschutzschicht."
+      },
+      {
+       "id": "d",
+       "text": "Der Füller, weil er die dickste Schicht im Aufbau ist",
+       "warum": "Der Füller gleicht aus und schützt vor Steinschlag; Dicke allein macht keinen Korrosionsschutz."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die KTL wird auf die phosphatierte Karosserie elektrisch abgeschieden und dient laut Fachliteratur in erster Linie dem Korrosionsschutz. Das AZT-Merkblatt zählt Phosphatierung, KTL und Grundierungen zur Grundbeschichtung, die Korrosionsschutz und Haftung sichert. Wie die KTL als Sperrschicht wirkt, steht im Thema „Korrosion und Korrosionsschutz an der Karosserie“."
+    },
+    {
+     "id": "ka-lk-2",
+     "titel": "Serienlack von innen nach außen",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Bringe die Schichten einer Pkw-Serienlackierung in die richtige Reihenfolge, beginnend direkt auf dem Karosserieblech.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Phosphatierung"
+      },
+      {
+       "id": "s2",
+       "text": "Kathodische Tauchlackierung (KTL)"
+      },
+      {
+       "id": "s3",
+       "text": "Füller"
+      },
+      {
+       "id": "s4",
+       "text": "Basislack"
+      },
+      {
+       "id": "s5",
+       "text": "Klarlack"
+      }
+     ],
+     "erklaerung": "Zuerst wird das Blech phosphatiert, dann die KTL elektrisch abgeschieden. Der Füller bildet die Zwischenschicht und schützt vor Steinschlag, der Basislack gibt Farbe und Effekt, der Klarlack zuletzt Glanz und Widerstandsfähigkeit (Beispiel Lackaufbau eines Pkw-Herstellers, Dissertation Universität Regensburg 2002). Beim füllerlosen Integrated Paint Process übernimmt eine erste Basislackschicht die Aufgabe des Füllers."
+    },
+    {
+     "id": "ka-lk-3",
+     "titel": "Unilack oder Zweischicht",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Kunde mit einem Transporter fragt, was „Unilack, 1-Schicht“ in der Kalkulation bedeutet und warum sein Pkw „2-Schicht“ hat. Welche Erklärung stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "1-Schicht: ein Decklack für Farbe und Glanz; 2-Schicht: Basis- plus Klarlack"
+      },
+      {
+       "id": "b",
+       "text": "1-Schicht: ohne Füller und Grundierung; 2-Schicht: mit Füller",
+       "warum": "Die Schichtzahl zählt nur die Decklackschichten ab dem Füller, nicht den Untergrund."
+      },
+      {
+       "id": "c",
+       "text": "1-Schicht: Lack nur auf einer Seite des Blechs; 2-Schicht: auf beiden Blechseiten",
+       "warum": "Gemeint ist der Aufbau der Schlussbeschichtung, nicht die Blechseite."
+      },
+      {
+       "id": "d",
+       "text": "1-Schicht: Metallic; 2-Schicht: Unifarbe ohne Effektpigmente",
+       "warum": "Uni- und auch Metallic-Farbtöne gibt es als 1-Schicht-Lack; Metallic ist kein Merkmal der Schichtzahl."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Laut Lackmerkblatt der Deutschen Kommission für Lack und Karosserieinstandsetzung zählen nur die Schichten ab dem Füller. Eine 1-Schicht-Lackierung wird mit nur einem Decklackmaterial ausgeführt und ist vor allem bei Nutzfahrzeugen üblich; wird ein Basislack mit transparentem Klarlack überlackiert, ist es eine 2-Schicht-Lackierung, bei Pkw Standard."
+    },
+    {
+     "id": "ka-lk-4",
+     "titel": "Vier Lackschichten zusammen",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel mit Beispielwerten eines Serienaufbaus: KTL 18 µm, Füller 35 µm, Basislack 15 µm, 2K-Klarlack 35 µm; darunter liegt eine Phosphatierung von 5 µm. Wie dick sind die vier Lackschichten KTL bis Klarlack zusammen? Ganze Zahl in µm.",
+     "einheit": "µm",
+     "wert": 103,
+     "fehlbilder": [
+      {
+       "wert": 108,
+       "warum": "Die Phosphatierung ist keine Lackschicht; gefragt waren nur KTL bis Klarlack."
+      },
+      {
+       "wert": 68,
+       "warum": "Der Klarlack fehlt in der Summe."
+      }
+     ],
+     "erklaerung": "18 + 35 + 15 + 35 = 103 µm. Das liegt im Bereich von etwa 80 bis 130 µm, den das AZT-Merkblatt für eine störungsfreie Serienlackierung nennt. Ein Schichtdickenmessgerät zeigt aber immer die Summe aller Schichten über dem Metall an."
+    },
+    {
+     "id": "ka-lk-5",
+     "titel": "Härter abmessen",
+     "typ": "zahl",
+     "stufe": 1,
+     "symptom": "Rechenbeispiel: Laut Technischem Datenblatt eines Polyester-Spritzfüllers ist das Mischverhältnis 100 Volumenteile Spritzfüller zu 5 Volumenteilen Härter. Du brauchst 400 ml Spritzfüller. Wie viel Milliliter Härter gibst du dazu? Ganze Zahl.",
+     "einheit": "ml",
+     "wert": 20,
+     "fehlbilder": [
+      {
+       "wert": 80,
+       "warum": "400 durch 5 gerechnet; das Verhältnis ist 100 zu 5, also 5 % der Füllermenge."
+      },
+      {
+       "wert": 5,
+       "warum": "Die Verhältniszahl ist keine Menge; sie gilt je 100 Teile Füller."
+      }
+     ],
+     "erklaerung": "400 ml : 100 · 5 = 20 ml Härter. Dieses Mischverhältnis ist ein Beispiel aus einem Datenblatt (AkzoNobel, Lesonal Spraying Filler); jedes Produkt hat seine eigene Vorgabe, nach Volumen oder Gewicht. Die angemischte Menge ist dort innerhalb von 30 Minuten bei 20 °C zu verarbeiten (Topfzeit)."
+    },
+    {
+     "id": "ka-lk-6",
+     "titel": "Löcher im frischen Klarlack",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Direkt beim Spritzen des Klarlacks auf eine Tür ziehen sich an mehreren Stellen kleine, runde Vertiefungen auf, wie wenn der Lack an diesen Stellen abgestoßen wird. Der Kunde hatte das Fahrzeug vor dem Termin innen und außen mit einem Pflegespray behandelt. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kocher, weil der Klarlack zu dick gespritzt wurde",
+       "warum": "Kocher entstehen beim Trocknen durch entweichendes Lösemittel, nicht als Abstoßen schon beim Spritzen."
+      },
+      {
+       "id": "b",
+       "text": "Orangenhaut, weil die Verdünnung zu schnell war",
+       "warum": "Orangenhaut ist eine wellige Oberfläche, keine runden Vertiefungen mit abgestoßenem Rand."
+      },
+      {
+       "id": "c",
+       "text": "Krater durch Silikon aus dem Pflegespray auf der Oberfläche"
+      },
+      {
+       "id": "d",
+       "text": "Durchschlagen von Farbstoffen aus dem Altlack in den Klarlack",
+       "warum": "Durchschlagen zeigt sich als Verfärbung, nicht als Vertiefungen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Kleine kraterförmige Öffnungen sind Krater (Fischaugen). Laut Lackfehler-Handbuch von Axalta enthalten viele Wachse und Polituren Silikon, die häufigste Ursache; auch silikonhaltige Sprays in der Nähe des Spritzbereichs und Öl oder Wasser in der Druckluft kommen in Frage. Vorbeugung: gründlich mit Silikonentferner reinigen, schon vor dem Schleifen."
+    },
+    {
+     "id": "ka-lk-7",
+     "titel": "Bläschen nach dem Strahler",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Mitarbeiter hat einen Füller in einem dicken Spritzgang aufgetragen und den IR-Strahler sofort danach mit kurzem Abstand eingeschaltet, um Zeit zu sparen. Nach dem Trocknen zeigen sich viele kleine Bläschen und Nadelstiche. Welche Erklärung trifft zu?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Eingeschlossenes Lösemittel ist beim schnellen Erwärmen ausgebrochen"
+      },
+      {
+       "id": "b",
+       "text": "Silikon in der Druckluft hat den Füller an diesen Stellen abgestoßen",
+       "warum": "Silikon erzeugt Krater beim Auftragen; hier entstand der Fehler erst beim Trocknen nach zu kurzer Ablüftzeit."
+      },
+      {
+       "id": "c",
+       "text": "Der Strahler war zu schwach, deshalb ist der Füller nicht durchgehärtet",
+       "warum": "Das Fehlerbild spricht für zu viel und zu frühe Wärme, nicht für zu wenig."
+      },
+      {
+       "id": "d",
+       "text": "Der Untergrund war zu fein geschliffen, der Füller hat keine Haftung",
+       "warum": "Haftungsprobleme zeigen sich als Ablösen, nicht als Bläschen im Film."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Das sind Kocher: eingeschlossenes Lösemittel entweicht beim Trocknen und hinterlässt Löcher. Axalta nennt als Ursachen u. a. zu dicke Schichten, zu kurze Ablüftzeit, IR-Strahler zu nah sowie zu frühes oder zu heißes Trocknen. Ob IR überhaupt erlaubt ist, steht im Datenblatt; bei einem Polyester-Spritzfüller (Beispiel Lesonal) sind IR und über 70 °C zu vermeiden."
+    },
+    {
+     "id": "ka-lk-8",
+     "titel": "Fleckiges Silbermetallic",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach dem Klarlack zeigt ein neu lackierter Kotflügel in Silbermetallic hellere und dunklere Flecken und Streifen. Der Lackierer hat den Basislack sehr nass gespritzt und den Klarlack gleich danach aufgetragen. Was liegt vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Läufer, weil zu viel Klarlack auf einmal aufgetragen wurde",
+       "warum": "Läufer sind abgelaufene Materialwülste, keine Hell-Dunkel-Flecken in der Fläche."
+      },
+      {
+       "id": "b",
+       "text": "Durchschlagen von Farbstoffen aus der Altlackierung",
+       "warum": "Durchschlagen ist eine Verfärbung aus dem Untergrund, keine Fleckenbildung der Effektpigmente."
+      },
+      {
+       "id": "c",
+       "text": "Krater, weil der Basislack Silikon enthalten hat",
+       "warum": "Krater sind Vertiefungen, keine Helligkeitsunterschiede."
+      },
+      {
+       "id": "d",
+       "text": "Ausschwimmen der Effektpigmente durch zu nassen Auftrag"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Das ist Ausschwimmen bzw. Wolkenbildung: Vor allem bei Metallic schwimmen die Effektpigmente fleckig oder streifig zusammen. Axalta nennt als Ursachen u. a. zu nasses Spritzen und eine zu kurze Ablüftzeit des Basislacks vor dem Klarlack. Abhilfe: Klarlack durchtrocknen, schleifen, neu lackieren."
+    },
+    {
+     "id": "ka-lk-9",
+     "titel": "Keine Anzeige auf der Motorhaube",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Bei einer Ankaufsbewertung zeigt das Schichtdickenmessgerät im Modus für Stahl auf Kotflügeln und Türen plausible Werte, auf der Motorhaube aber keine sinnvolle Anzeige. Laut Fahrzeugdaten ist die Haube aus Aluminium. Was tust du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Haube als nachlackiert einstufen, weil keine Anzeige kommt",
+       "warum": "Die fehlende Anzeige kommt vom Messverfahren, nicht vom Lack; daraus folgt keine Nachlackierung."
+      },
+      {
+       "id": "b",
+       "text": "Mit dem Wirbelstromverfahren für Nichteisenmetalle messen"
+      },
+      {
+       "id": "c",
+       "text": "Das Gerät auf der Haube mit stärkerem Andruck aufsetzen",
+       "warum": "Der Andruck ändert nichts daran, dass Aluminium nicht ferromagnetisch ist."
+      },
+      {
+       "id": "d",
+       "text": "Die Werte der Kotflügel auf die Haube übertragen",
+       "warum": "Ein geschätzter Wert ist keine Messung; die Haube kann anders lackiert sein."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Das magnetinduktive Verfahren braucht ein ferromagnetisches Grundmaterial wie Stahl. Für Aluminiumbleche eignet es sich nicht, weil Aluminium nicht ferromagnetisch ist; dort misst man mit Wirbelstrom (Physik Journal 2020, mit Helmut Fischer GmbH). Viele Geräte haben beide Verfahren eingebaut."
+    },
+    {
+     "id": "ka-lk-10",
+     "titel": "Wie tief ist die Hageldelle?",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Auf einer Motorhaube misst eine Hageldelle 26 mm im Durchmesser. Schätze ihre Tiefe mit der Annäherungsformel der Deutschen Kommission für Lack und Karosserieinstandsetzung. Ergebnis in mm, auf zwei Dezimalen.",
+     "einheit": "mm",
+     "wert": 0.32,
+     "fehlbilder": [
+      {
+       "wert": 0.52,
+       "warum": "26 durch 50 gerechnet; zuerst müssen 10 mm abgezogen werden."
+      },
+      {
+       "wert": 25.8,
+       "warum": "Klammer vergessen: Es wird (26 − 10) durch 50 geteilt, nicht nur 10."
+      }
+     ],
+     "erklaerung": "Tiefe ≈ (Durchmesser in mm − 10 mm) / 50 = (26 − 10) / 50 = 16 / 50 = 0,32 mm. Laut Kommission lassen sich nur Dellen bis höchstens 0,2 mm Tiefe direkt durch Reparaturlackierung beseitigen; diese Delle müsste vor dem Lackieren durch Kleben und Ziehen auf höchstens 0,2 mm vorgearbeitet werden („Vorziehen zum Lackieren“)."
+    },
+    {
+     "id": "ka-lk-11",
+     "titel": "Kleine Delle mit Spachtel",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Eine kleine, ausgebeulte Delle in einem Stahlkotflügel (2-Schicht-Metallic) wird gespachtelt und lackiert. Bringe die Arbeitsschritte in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Fläche mit Silikonentferner reinigen"
+      },
+      {
+       "id": "s2",
+       "text": "Schadstelle ausschleifen, Ränder flach auslaufen lassen"
+      },
+      {
+       "id": "s3",
+       "text": "Polyesterspachtel auftragen, plan und fein schleifen"
+      },
+      {
+       "id": "s4",
+       "text": "Grundierfüller auftragen, trocknen und schleifen"
+      },
+      {
+       "id": "s5",
+       "text": "Basislack auftragen und ablüften lassen"
+      },
+      {
+       "id": "s6",
+       "text": "Klarlack auftragen und trocknen"
+      }
+     ],
+     "erklaerung": "Gereinigt wird vor dem Schleifen, damit Silikon nicht in den Untergrund geschliffen wird (Axalta). Danach folgt der Aufbau laut AZT-Merkblatt: Spachtel für die Geometrie, dann Füller für eine gleichmäßige, spannungsfreie Oberfläche, zuletzt die Schlussbeschichtung aus Basis- und Klarlack. Der Basislack muss vor dem Klarlack ablüften, sonst drohen Fehler wie Ausschwimmen. Grundierung blanker Stellen und Isolieren nach Vorgabe des Lacksystems."
+    },
+    {
+     "id": "ka-lk-12",
+     "titel": "Neuer Stoßfänger blättert ab",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein neu lackierter Kunststoff-Stoßfänger (PP/EPDM, Neuteil) verliert nach einigen Wochen beim Waschen großflächig den Lack bis auf den Kunststoff. Laut Auftrag wurde das Teil nur angeschliffen, mit Silikonentferner gereinigt und mit 2K-Füller und Decklack lackiert. Was ist die wahrscheinlichste Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Der Klarlack war zu dünn und hat Wasser durchgelassen",
+       "warum": "Wasser im Klarlack erklärt kein großflächiges Ablösen bis auf den Kunststoff."
+      },
+      {
+       "id": "b",
+       "text": "Ein Kunststoff-Neuteil darf grundsätzlich nicht lackiert werden",
+       "warum": "Kunststoffteile werden laut Lackherstellern regelmäßig lackiert, mit passender Vorbehandlung."
+      },
+      {
+       "id": "c",
+       "text": "Tempern, Trennmittel entfernen und Haftvermittler fehlten"
+      },
+      {
+       "id": "d",
+       "text": "Der Füller war zu fein geschliffen, deshalb fehlte die Verzahnung",
+       "warum": "Die Haftung versagte direkt am Kunststoff, nicht zwischen Füller und Decklack."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Axalta nennt als Ursachen für Haftungsverlust auf Kunststoff unter anderem nicht entfernte Trennmittel, fehlendes Tempern und fehlenden geeigneten Haftvermittler. Das Standox-Kunststoffsystem verlangt beispielsweise, Neuteile 60 min bei 60–65 °C zu tempern, alle Trennmittel zu entfernen und einen Kunststoffprimer mit elastifiziertem Füller zu verwenden. Abhilfe: Lack bis auf den Kunststoff entfernen und nach System neu aufbauen."
+    },
+    {
+     "id": "ka-lk-13",
+     "titel": "Gelbbraune Flecken über der Spachtelstelle",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Auf einem weiß lackierten Kotflügel zeigen sich einige Tage nach der Reparatur gelblich-braune Verfärbungen genau über der Spachtelstelle. Der Lehrling hat „zur Sicherheit“ deutlich mehr Härter in den Polyesterspachtel gemischt. Wie heißt der Fehler, und was ist zu tun?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Durchschlagen; Spachtel entfernen und Reparatur neu aufbauen"
+      },
+      {
+       "id": "b",
+       "text": "Ausschwimmen; den Decklack nur nochmals etwas dünner überspritzen",
+       "warum": "Ausschwimmen betrifft Effektpigmente im Basislack; überspritzen beseitigt die Ursache im Spachtel nicht."
+      },
+      {
+       "id": "c",
+       "text": "Kocher; die Stelle polieren, dann ist der Fehler weg",
+       "warum": "Kocher sind Bläschen und Löcher; eine Verfärbung aus dem Untergrund lässt sich nicht wegpolieren."
+      },
+      {
+       "id": "d",
+       "text": "Vergilben durch UV; das Fahrzeug nicht in die Sonne stellen",
+       "warum": "Die Verfärbung sitzt genau über dem Spachtel und folgt aus dem Härter, nicht aus dem Sonnenlicht."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Beim Durchschlagen dringt Farbstoff aus dem Altlack oder Peroxid-Härter aus dem Polyesterspachtel durch den Decklack und verfärbt ihn. Axalta nennt ausdrücklich zu viel Härter im Polyesterspachtel als Ursache und als Abhilfe, den Polyester zu entfernen und die Reparatur neu auszuführen. Härter nach Datenblatt dosieren, möglichst nach Gewicht oder mit Dosiergerät."
+    },
+    {
+     "id": "ka-lk-14",
+     "titel": "Atemschutz beim Klarlack",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Mitarbeiter will einen 2K-Klarlack mit Isocyanat-Härter in der Kabine spritzen und setzt dafür eine FFP2-Staubmaske auf, „weil die Kabine ja absaugt“. Wie reagierst du?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Einverstanden, die Kabinenabsaugung ersetzt hier den Atemschutz",
+       "warum": "Laut DGUV können trotz Lüftung im Atembereich Dämpfe und Sprühnebel in gesundheitsgefährlicher Konzentration auftreten."
+      },
+      {
+       "id": "b",
+       "text": "Einverstanden, FFP2 hält Sprühnebel und Lösemittel zurück",
+       "warum": "Staubmasken halten Lösemitteldämpfe nicht zurück."
+      },
+      {
+       "id": "c",
+       "text": "Stopp: Staubmasken halten Lösemitteldämpfe nicht zurück"
+      },
+      {
+       "id": "d",
+       "text": "Einverstanden, wenn er nur kurz spritzt und danach lüftet",
+       "warum": "Kurze Dauer macht eine ungeeignete Maske nicht geeignet; Isocyanate können Asthma auslösen."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Die DGUV Information 209-014 sagt: Staubmasken sind für das Verarbeiten von Beschichtungsstoffen ungeeignet, weil sie Lösemitteldämpfe nicht zurückhalten; zu benutzen sind nur Atemschutzgeräte der Kategorie III, etwa Masken mit Kombinationsfilter oder fremdbelüftete Hauben. Isocyanate können Isocyanat-Asthma auslösen; laut AUVA ist bei Spritzanwendungen mit höherer Exposition durch Sprühnebel zu rechnen."
+    },
+    {
+     "id": "ka-lk-15",
+     "titel": "Ankauf mit dicker Tür",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beispielwerte: Bei der Ankaufsbewertung eines drei Jahre alten Pkw (Stahlkarosserie) misst du an der linken Hintertür an fünf Punkten 270 bis 300 µm, an allen anderen Teilen 100 bis 130 µm. Spaltmaße und Türlauf sind unauffällig. Der Verkäufer sagt „unfallfrei“. Wie bewertest du den Befund?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Die Tür ist sicher ein Strukturschaden, weil Werte über 130 µm einen Unfall beweisen",
+       "warum": "Schon Neufahrzeuge können bis 500 µm zeigen; die Schichtdicke allein beweist keinen Strukturschaden."
+      },
+      {
+       "id": "b",
+       "text": "Der Befund ist wertlos, weil Schichtdickenmessung am Pkw keine Aussagen erlaubt",
+       "warum": "Ein deutlicher Unterschied zu den übrigen Teilen ist ein brauchbarer Hinweis auf eine Nachlackierung."
+      },
+      {
+       "id": "c",
+       "text": "Die Tür ist wahrscheinlich nachlackiert; Umfang und Grund weiter klären"
+      },
+      {
+       "id": "d",
+       "text": "Die Tür ist mangelhaft lackiert, weil Reparaturlack höchstens 130 µm haben darf",
+       "warum": "130 µm ist der typische Serienbereich, keine Grenze für Reparaturen; diese erreichen 250 µm und mehr."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Ein deutlich erhöhter Wert an nur einem Teil weist auf eine Nachlackierung hin. Das Messgerät zeigt aber nur die Summe aller Schichten und kann Spachtel, Füller und Lack nicht trennen (AZT). Eine Reparaturlackierung erreicht prozessbedingt 250 µm und mehr und ist laut AZT bei fachgerechter Ausführung kein Qualitätsmangel. Ob mehr als ein Lackschaden vorlag, klären Sichtprüfung, Spaltmaße und bei Verdacht die Karosserievermessung; der Befund wird dokumentiert."
+    },
+    {
+     "id": "ka-lk-16",
+     "titel": "Zu viel Verdünnung",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel mit erfundenen Beispielwerten (lösemittelhaltig, kein Wasser): Ein Decklack wird im Volumenverhältnis 2 : 1 mit Härter gemischt; der Lackierer gibt zusätzlich 0,5 Teile Verdünnung dazu. VOC-Gehalte der Komponenten: Lack 380 g/l, Härter 450 g/l, Verdünnung 880 g/l. Die Volumina addieren sich. Wie hoch ist der VOC-Gehalt des gebrauchsfertigen Gemischs? Ganze Zahl in g/l.",
+     "einheit": "g/l",
+     "wert": 471,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 570,
+       "warum": "Die drei VOC-Werte einfach gemittelt; sie müssen mit ihren Volumenanteilen gewichtet werden."
+      },
+      {
+       "wert": 380,
+       "warum": "Nur der Lack betrachtet; der Grenzwert gilt für das gebrauchsfertige Produkt mit Härter und Verdünnung."
+      }
+     ],
+     "erklaerung": "VOC-Masse: 2 · 380 + 1 · 450 + 0,5 · 880 = 760 + 450 + 440 = 1650 g in 3,5 l. 1650 : 3,5 = 471,4 ≈ 471 g/l. Der Grenzwert für Decklacke beträgt laut Richtlinie 2004/42/EG, Anhang II Teil B, 420 g/l und gilt nach Art. 3 Abs. 1 für das gebrauchsfertige Produkt; die LMV 2005 (§ 3 Abs. 1) verbietet das Inverkehrsetzen darüber. In der Werkstatt heißt das: Mischverhältnis und Verdünnung laut Datenblatt einhalten, nicht nach Gefühl verdünnen."
+    },
+    {
+     "id": "ka-lk-17",
+     "titel": "Hagel auf dem Dach",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Fahrzeug hat auf dem Stahldach rund 30 Hageldellen mit 10 bis 25 mm Durchmesser. Der Lack ist überall unbeschädigt, die Dellen sind von innen nach Abnehmen des Dachhimmels zugänglich. Der Kunde will „gleich alles neu lackieren, das ist sicher besser“. Was empfiehlst du und warum?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Dach neu lackieren, weil Lackieren immer das bessere Ergebnis bringt",
+       "warum": "Ein Ausbeulen ohne Lackieren erhält die Originallackierung; laut Kommission ist das wirtschaftlichste geeignete Verfahren zu wählen."
+      },
+      {
+       "id": "b",
+       "text": "Ausbeulen ohne Lackieren durch Drücken bzw. Kleben und Ziehen"
+      },
+      {
+       "id": "c",
+       "text": "Alle Dellen vorziehen und danach das Dach komplett lackieren",
+       "warum": "Vorziehen zum Lackieren ist für Fälle gedacht, in denen lackiert werden muss; bei intaktem Lack und rund 30 Dellen ist das nicht nötig."
+      },
+      {
+       "id": "d",
+       "text": "Dach austauschen, weil Hageldellen über 20 mm nicht reparierbar sind",
+       "warum": "Dellen über 20 mm lassen sich drücken oder ziehen; 20 mm ist nur die Grenze für Lackieren ohne Vorarbeit."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut Empfehlung der Deutschen Kommission für Lack und Karosserieinstandsetzung ist bis ca. 50 Hageldellen pro Teil in der Regel Drücken oder Kleben und Ziehen ohne Lackierarbeiten sinnvoll, wenn Schadenbild und Technik es zulassen; das wirtschaftlichste Verfahren ist zu wählen. Voraussetzung für die lackschonende Beulenbeseitigung ist eine unbeschädigte Lackoberfläche (TCS). Die Originallackierung bleibt so erhalten."
+    },
+    {
+     "id": "ka-lk-18",
+     "titel": "Kratzer mitten auf der Haube",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Eine Kundin hat einen 15 cm langen Kratzer bis in den Füller mitten auf der Motorhaube (Silbermetallic) und möchte eine günstige Spot-Repair „nur an der Stelle“. Wie berätst du sie fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Spot-Repair ist auf der Haube problemlos, weil die Fläche groß und eben ist",
+       "warum": "Gerade liegende Flächen wie Motorhauben sind für Spot-Repair schwierig, weil Übergänge dort gut sichtbar sind."
+      },
+      {
+       "id": "b",
+       "text": "Nur den Kratzer mit Klarlack füllen, dann ist er nicht mehr zu sehen",
+       "warum": "Ein Kratzer bis in den Füller braucht Füller, Basislack und Klarlack; Klarlack allein deckt nicht."
+      },
+      {
+       "id": "c",
+       "text": "Auf der liegenden Haube ist Spot-Repair schwierig; Haube lackieren"
+      },
+      {
+       "id": "d",
+       "text": "Spot-Repair ist auf Metallic verboten, nur Unilacke dürfen so repariert werden",
+       "warum": "Ein solches Verbot gibt es nicht; die Grenze liegt in Lage, Fläche und Sichtbarkeit."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Laut TCS ist Spot-Repair auf kleinere Flächen außerhalb des direkten Sichtbereichs begrenzt; besonders bei liegenden Flächen wie Motorhauben ist sie schwierig umzusetzen. Fachgerecht ist die Lackierung der Haube; ob in angrenzende Teile beilackiert werden muss, entscheidet der Lackierer anhand von Farbmustern (AZT-Lackmerkblatt). Die Kundin sollte den Grund kennen, damit sie den höheren Preis versteht."
+    },
+    {
+     "id": "ka-lk-19",
+     "titel": "Grobes Papier auf dem Neuteil",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Lehrling schleift einen neuen, KTL-beschichteten Stahlkotflügel vor dem Füllern mit Körnung P120 großflächig bis aufs blanke Blech, „damit der Füller besser hält“. Was sagst du ihm?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Richtig so, blankes Blech gibt dem Füller die beste Haftung",
+       "warum": "Blankes Blech hat keinen Korrosionsschutz mehr; die werkseitige KTL wäre umsonst entfernt."
+      },
+      {
+       "id": "b",
+       "text": "Falsch: KTL nur anschleifen, sie ist der Korrosionsschutz"
+      },
+      {
+       "id": "c",
+       "text": "Richtig, wenn er danach nur besonders dick Füller darauf aufträgt",
+       "warum": "Mehr Füller ersetzt die Korrosionsschutzschicht nicht und begünstigt Kocher."
+      },
+      {
+       "id": "d",
+       "text": "Falsch: Neuteile werden nie geschliffen, nur gereinigt",
+       "warum": "Auch Neuteile werden angeschliffen, damit der Füller haftet; nur das Durchschleifen ist falsch."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Die KTL dient in erster Linie dem Korrosionsschutz. Sie wird angeschliffen, nicht entfernt; ein Schleifmittelhersteller nennt dafür beispielsweise den Kornbereich 280 bis 360, während 100 bis 150 zum Entlacken und Planschleifen von Spachtel gehört. Zu grobe Schleifriefen zeichnen sich zudem später im Lack ab (Axalta)."
+    },
+    {
+     "id": "ka-lk-20",
+     "titel": "Stoßfänger und Kotflügel im Vergleich",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Fahrzeug kommt mit einem eingerissenen Kunststoff-Stoßfänger; der Stoßfänger wird als Neuteil lackiert. Schon vor der Reparatur wirkt der alte Stoßfänger etwas heller als der angrenzende Kotflügel. Was ist vor der Lackierung zu tun?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Den Unterschied feststellen, dokumentieren, dem Kunden zeigen"
+      },
+      {
+       "id": "b",
+       "text": "Nichts, Stoßfänger und Kotflügel sind ab Werk immer gleich",
+       "warum": "Laut AZT können Kunststoffanbauteile schon ab Werk im Farbton abweichen, weil sie getrennt lackiert werden."
+      },
+      {
+       "id": "c",
+       "text": "Den Kotflügel auf Kosten der Versicherung gleich mitlackieren",
+       "warum": "Maßstab ist der Zustand vor dem Schaden; ein vorbestehender Unterschied ist kein Schaden."
+      },
+      {
+       "id": "d",
+       "text": "Den Farbcode aus der FIN nehmen, dann passt der Farbton ganz sicher",
+       "warum": "Der Farbcode beschreibt nur den Werkszustand; eine 100-prozentige Übereinstimmung ist nicht immer möglich."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Kunststoffanbauteile werden ab Werk getrennt von der Karosserie lackiert und können schon dadurch abweichen. Laut Lackmerkblatt ist ein vor dem Schaden bestehender Unterschied festzustellen, zu dokumentieren und zu beschreiben; er ist die Basis des Wiederherstellungsaufwands. Den Farbton bestimmt der Lackierer mit Spektralphotometer oder Farbmusterkarte und Farbmuster."
+    }
+   ],
+   "offen": [
+    {
+     "id": "ka-lk-o1",
+     "stufe": 2,
+     "frage": "Beschreibe den Lackaufbau einer Pkw-Serienlackierung vom Blech bis zur Oberfläche und erkläre die Aufgabe jeder Schicht.",
+     "erwartung": [
+      "Direkt auf dem Blech liegt die Phosphatierung, die Haftung und Korrosionsschutz verbessert.",
+      "Darauf folgt die kathodische Tauchlackierung (KTL), die elektrisch abgeschieden wird und in erster Linie dem Korrosionsschutz dient.",
+      "Der Füller bildet eine gleichmäßige Oberfläche und mindert Steinschlagschäden, weil er leicht elastisch bleibt.",
+      "Der Basislack gibt Farbe und Effekt, der Klarlack darüber Glanz und Widerstandsfähigkeit.",
+      "Die Gesamtschichtdicke einer Serienlackierung liegt laut AZT-Merkblatt bei störungsfreiem Ablauf meist bei 80 bis 130 µm."
+     ]
+    },
+    {
+     "id": "ka-lk-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde hat mit einem eigenen Schichtdickenmessgerät an einem Gebrauchtwagen an einem Kotflügel 300 µm gemessen und will den Kauf rückabwickeln, weil das Auto „ein Unfallwagen“ sei. Wie beurteilst du die Messung, und wie gehst du vor?",
+     "erwartung": [
+      "Auf Stahl misst man magnetinduktiv, auf Aluminium mit dem Wirbelstromverfahren; das Verfahren muss zum Blech passen.",
+      "Das Gerät zeigt die Summe aller Schichten an und kann Spachtel, Füller und Lack nicht unterscheiden.",
+      "Gemessen wird an vielen Punkten und im Vergleich mit den übrigen Teilen, weil gekrümmte Flächen den Wert verfälschen.",
+      "Ein erhöhter Wert weist auf eine Nachlackierung hin, beweist aber keinen Unfall- oder Strukturschaden, zumal Neufahrzeuge teils bis 500 µm zeigen.",
+      "Eine fachgerechte Reparaturlackierung erreicht prozessbedingt 250 µm und mehr und ist laut AZT kein Qualitätsmangel.",
+      "Bei Verdacht auf einen Strukturschaden werden Spaltmaße geprüft und die Karosserie vermessen."
+     ]
+    },
+    {
+     "id": "ka-lk-o3",
+     "stufe": 2,
+     "frage": "Ein neuer Kunststoff-Stoßfänger soll lackiert werden. Beschreibe die Vorbehandlung und worauf du achtest.",
+     "erwartung": [
+      "Die Kunststoffart wird bestimmt, weil Vorbehandlung und Haftvermittler davon abhängen.",
+      "Neuteile werden nach Vorgabe des Lackherstellers getempert, beispielsweise 60 min bei 60 bis 65 °C.",
+      "Alle Spuren von Trennmitteln werden entfernt, gereinigt wird mit antistatischem Kunststoffreiniger.",
+      "Ein Haftvermittler beziehungsweise Kunststoffprimer und ein elastifizierter Füller werden nach System eingesetzt.",
+      "Reines PP ist ein kritischer Untergrund; im Zweifel zeigt ein Vortest, ob die Haftung ausreicht.",
+      "Bei Stoßfängern mit Sensoren sind die Schichtdickengrenzen des Herstellers einzuhalten."
+     ]
+    },
+    {
+     "id": "ka-lk-o4",
+     "stufe": 3,
+     "frage": "Nach einem Hagelschauer kommen mehrere Kunden. Erkläre, nach welchen Kriterien du zwischen Ausbeulen ohne Lackieren, Vorziehen zum Lackieren und Reparaturlackierung entscheidest.",
+     "erwartung": [
+      "Ausbeulen ohne Lackieren setzt eine unbeschädigte Lackoberfläche und eine zugängliche Rückseite oder Kleben und Ziehen voraus.",
+      "Bis ca. 50 Hageldellen pro Teil ist Drücken oder Kleben und Ziehen ohne Lackieren in der Regel sinnvoll.",
+      "Dellen bis höchstens 0,2 mm Tiefe lassen sich direkt durch eine Reparaturlackierung beseitigen.",
+      "Die Tiefe lässt sich mit der Annäherung (Durchmesser in mm minus 10 mm) geteilt durch 50 schätzen; 20 mm Durchmesser entsprechen etwa 0,2 mm.",
+      "Tiefere Dellen werden durch Kleben und Ziehen auf höchstens 0,2 mm vorgearbeitet und dann lackiert.",
+      "Grundsätzlich ist das wirtschaftlichste Verfahren zu wählen, das ein technisch und optisch einwandfreies Ergebnis bringt."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "KTL (kathodische Tauchlackierung)",
+     "kurz": "Elektrisch abgeschiedene Grundbeschichtung der Rohkarosserie, die in erster Linie vor Korrosion schützt."
+    },
+    {
+     "wort": "Füller",
+     "kurz": "Zwischenschicht, die Unebenheiten ausgleicht, eine gleichmäßige Oberfläche bildet und Steinschlagschäden mindert."
+    },
+    {
+     "wort": "Basislack",
+     "kurz": "Farb- und effektgebende Schicht einer 2-Schicht-Lackierung, die erst mit Klarlack Glanz und Beständigkeit erhält."
+    },
+    {
+     "wort": "Klarlack",
+     "kurz": "Transparente Deckschicht, die der Lackierung Glanz und Widerstandsfähigkeit gibt."
+    },
+    {
+     "wort": "Unilack (1-Schicht-Decklack)",
+     "kurz": "Decklack, bei dem ein einziges Material Farbe und Glanz liefert, vor allem bei Nutzfahrzeugen."
+    },
+    {
+     "wort": "Beilackieren",
+     "kurz": "Basislack über die Schadstelle hinaus auslaufend spritzen und das ganze Teil mit Klarlack überlackieren, damit Farbtonunterschiede nicht auffallen."
+    },
+    {
+     "wort": "Haftvermittler",
+     "kurz": "Kunststoffprimer, der auf vorbehandeltem Kunststoff die Haftung des folgenden Lackaufbaus sichert."
+    },
+    {
+     "wort": "Magnetinduktives Verfahren",
+     "kurz": "Schichtdickenmessung auf ferromagnetischem Grundmaterial wie Stahl über die Änderung eines Magnetfelds."
+    },
+    {
+     "wort": "Wirbelstromverfahren",
+     "kurz": "Schichtdickenmessung auf nicht ferromagnetischen, leitfähigen Metallen wie Aluminium über induzierte Wirbelströme."
+    },
+    {
+     "wort": "VOC",
+     "kurz": "Flüchtige organische Verbindungen, also verdunstende Lösemittel; ihr Gehalt in g/l ist für Reparaturlacke begrenzt."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Dellentiefe aus dem Durchmesser (Annäherung)",
+     "formel": "t ≈ (d − 10 mm) / 50",
+     "einheiten": "t Dellentiefe in mm, d Dellendurchmesser in mm",
+     "beispiel": "Rechenbeispiel: d = 30 mm: t ≈ (30 − 10) / 50 = 0,4 mm, also tiefer als 0,2 mm; vor dem Lackieren vorziehen."
+    },
+    {
+     "name": "Härtermenge aus dem Mischverhältnis",
+     "formel": "V_Härter = V_Lack · (Härterteile / Lackteile)",
+     "einheiten": "V in ml, Teile laut Datenblatt (nach Volumen oder Gewicht)",
+     "beispiel": "Rechenbeispiel: Mischverhältnis 100 : 5, 400 ml Lack: 400 · 5 / 100 = 20 ml Härter."
+    },
+    {
+     "name": "VOC-Gehalt einer Mischung",
+     "formel": "VOC_Mischung = Σ (V_i · VOC_i) / Σ V_i",
+     "einheiten": "VOC in g/l, V_i Volumenteile der Komponenten (Annahme: Volumina addieren sich, kein Wasser)",
+     "beispiel": "Rechenbeispiel: 2 Teile Lack 380 g/l, 1 Teil Härter 450 g/l: (760 + 450) / 3 = 403,3 g/l."
+    }
+   ]
+  }
+ ]
+}

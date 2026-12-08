@@ -297,17 +297,19 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   BGBl. I Nr. 79/2026, Next Generation eCall nach VO (EU) 2024/1180, Euro 7).
 - **HV-Hinweis:** Wissensthemen, die HV-Systeme behandeln, tragen `"hv": true` und zeigen oben auf Themen- und Fallseite den
   Sicherheitshinweis; ein Test erzwingt das.
-- **Umfang (Stand 08.12.2026):** 65 Themen, 791 Fälle, 2031 Fachwerte mit Quelle, 60 offene Prüfungsaufgaben, 149 Fachbegriffe,
-  89 Formeln, 17 Skizzen in 13 Themen; dazu 5 lange Prüfungsfälle mit 29 Schritten (Paket M10).
+- **Umfang (Stand 08.12.2026):** 70 Themen, 886 Fälle, 2346 Fachwerte mit Quelle, 80 offene Prüfungsaufgaben, 197 Fachbegriffe,
+  103 Formeln, 30 Skizzen in 24 Themen; dazu 5 lange Prüfungsfälle mit 29 Schritten (Paket M10).
 
 | Bereich | Thema | Fälle | davon Rechnen | davon Reihenfolge | offene Aufgaben |
 |---|---|---|---|---|---|
 | 1 Service und Inspektion | Technisches Fachrechnen: Motor, Kraft, Druck, Wärme und Kosten | 26 | 16 | 1 | 4 |
+| 1 Service und Inspektion | Mitarbeiter führen: Arbeit verteilen, anleiten, kontrollieren und Arbeitszeitrecht | 18 | 4 | 1 | 4 |
 | 1 Service und Inspektion | Mechanisches Messen und Prüfen: Messschieber, Messschraube, Messuhr, Toleranzen und Passungen | 20 | 6 | 1 | 4 |
 | 1 Service und Inspektion | Wartung und Inspektion: Serviceumfang, Betriebsstoffe prüfen, Verschleiß beurteilen | 17 | 4 | 1 | 4 |
+| 1 Service und Inspektion | Betriebliches Qualitätsmanagement in der Kfz-Werkstatt | 18 | 4 | 1 | 4 |
 | 1 Service und Inspektion | Fahrzeugannahme, Arbeitsauftrag, Kostenvoranschlag und Übergabe | 10 | 1 | 1 | 0 |
 | 1 Service und Inspektion | Gewährleistung, Garantie, Produkthaftung und Kulanz | 10 | 1 | 1 | 0 |
-| 1 Service und Inspektion | Prüfmethoden und Diagnosestrategie | 9 | 0 | 1 | 0 |
+| 1 Service und Inspektion | Prüfmethoden und Diagnosestrategie | 10 | 1 | 1 | 0 |
 | 1 Service und Inspektion | Ersatzteilarten, Kfz-GVO und Kundenaufklärung | 9 | 1 | 1 | 0 |
 | 1 Service und Inspektion | Kfz-Versicherung und Schadensabwicklung | 9 | 1 | 1 | 0 |
 | 1 Service und Inspektion | Fach- und Schadenskalkulation | 11 | 6 | 1 | 0 |
@@ -318,8 +320,10 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 2 Karosserie und Fahrzeugrahmen | Fahrzeugverglasung: Sicherheitsglas, Einkleben, Sensoren | 10 | 1 | 1 | 0 |
 | 2 Karosserie und Fahrzeugrahmen | Umbauten und Änderungen: Anzeige, Genehmigung, Eintragung | 10 | 1 | 1 | 0 |
 | 2 Karosserie und Fahrzeugrahmen | Planskizze und Schaltplan für Umbau und Typisierung | 9 | 1 | 1 | 0 |
+| 2 Karosserie und Fahrzeugrahmen | Karosserie-Instandsetzung und Lackierung: Lackaufbau, Reparatur, Lackfehler | 20 | 4 | 2 | 4 |
 | 2 Karosserie und Fahrzeugrahmen | Nutzfahrzeuge und Anhänger: Klassen, Gewichte, Kupplungen, Aufbauten | 18 | 5 | 1 | 4 |
 | 2 Karosserie und Fahrzeugrahmen | Werkstoffe im Fahrzeugbau: Stahl, Aluminium, Guss und Kunststoff | 17 | 4 | 1 | 4 |
+| 2 Karosserie und Fahrzeugrahmen | Technisches Zeichnen: Werkstattzeichnungen lesen und Skizzen anfertigen | 18 | 4 | 1 | 4 |
 | 3 Motortechnik und Kraftstoffsysteme | Lärmmessung am Kraftfahrzeug: Standgeräusch, Messgerät und Beurteilung | 18 | 4 | 1 | 4 |
 | 3 Motortechnik und Kraftstoffsysteme | Aufladung: Abgasturbolader, Ladedruckregelung und Ladeluftkühlung | 18 | 5 | 1 | 4 |
 | 3 Motortechnik und Kraftstoffsysteme | Motorschmierung und Motorkühlung | 19 | 4 | 2 | 4 |
@@ -361,6 +365,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 | 7 KFZ-Elektronik | Komfortsysteme, Wegfahrsperre und eCall | 11 | 1 | 1 | 0 |
 | 7 KFZ-Elektronik | Elektrische Parkbremse und Sitzheizung | 14 | 2 | 1 | 0 |
 | 7 KFZ-Elektronik | Infotainment, Antennen, Lautsprecher und Innenraumüberwachung | 16 | 3 | 1 | 0 |
+| 7 KFZ-Elektronik | Fahrzeug-Klimatechnik: Kältekreis und Diagnose (HV-Hinweis oben) | 20 | 4 | 2 | 4 |
 | 7 KFZ-Elektronik | Mess-, Steuer- und Regeltechnik: Messkette, Regelkreis und Reglerarten | 17 | 5 | 1 | 4 |
 | 8 Sicherheit, Gesundheit, Umwelt | Arbeitnehmerschutz im Betrieb: Pflichten, Evaluierung, Unterweisung | 9 | 1 | 1 | 0 |
 | 8 Sicherheit, Gesundheit, Umwelt | Arbeitsmittel und Arbeitsstoffe sicher einsetzen (HV-Hinweis oben) | 9 | 1 | 1 | 0 |
@@ -394,6 +399,22 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
   Motorschmierung und -kühlung, Aufladung, Motormechanik, Fertigungstechnik und Schraubverbindungen, Werkstoffe,
   technisches Fachrechnen, Nutzfahrzeuge und Anhänger, Druckluftbremse, Krafträder, Räder in der Werkstatt. Abgleich Punkt
   für Punkt: [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md), Abschnitt Anlage 2.
+
+## Paket P20: Restthemen aus Anlage 1 und 2
+
+- **Betriebliches Qualitätsmanagement:** PDCA, Qualitätskreis des Werkstattauftrags, Prüfmittelüberwachung (PBStV-Fristen),
+  8D-Bericht, Kennzahlen; Skizzen PDCA-Regelkreis und Qualitätskreis.
+- **Mitarbeiterführung:** Führungskreislauf, Arbeit verteilen, Vier-Stufen-Methode, Arbeitszeit nach AZG, ARG und KJBG,
+  Aufsicht und Verbote nach KJBG-VO, Pflichten nach § 9 BAG, Feedback, Konflikteskalation nach Glasl, Diskriminierungsverbot
+  (GlBG), verantwortlicher Beauftragter (§ 9 VStG, § 23 ArbIG); Skizze Führungskreislauf.
+- **Karosserie-Instandsetzung und Lackierung:** Serien- und Reparaturlackaufbau, VOC-Grenzwerte nach RL 2004/42/EG und
+  LMV 2005, Atemschutz, Lackfehler, Schichtdickenmessung, Hagelreparatur, Kunststoffteile; zwei Skizzen.
+- **Technisches Zeichnen:** Zeichnungsarten, Schriftfeld, Maßstab, Projektionsmethode 1 und 3, Linienarten, Schnitt und
+  Schraffur, Bemaßung, Toleranzen und Allgemeintoleranz, Oberflächenangaben, Gewindedarstellung, Freihandskizze; Skizze.
+- **Klimatechnik:** Kältekreis mit Expansionsventil oder Festdrossel, Dampfdruckkurve und Überdruck, Verdichterbauarten und
+  Regelung, R1234yf und R744, Kälteleistungsprüfung und Druckbild, Lecksuche, Ölbefund; Skizze Kältekreis (Rechtliches und
+  Befüllen weiter im Thema Kältemittel und Klimaservice).
+- Alle neuen Themen sind den Lernergebnissen von Modul 2 A und 2 B zugeordnet.
 
 ## Paket P19: Skizzen und drei Themen aus Anlage 2
 
@@ -462,6 +483,7 @@ Bauteilwerte in `HV_MODELL` sind Rechenbeispiele, keine Herstellerangaben.
 - [x] **Pakete P16–P18** offene Prüfungsaufgaben mit Selbstbewertung, strenge Probeprüfung, Meine Prüfung, Lernplan,
       Formelsammlung, Glossar, Suche, Modul 1 A im Trainer, zwölf Themen zum LAP-Stoff (Anlage 2)
 - [x] **Paket P19** Skizzen in 13 Themen; Themen Cockpit und Zentralelektrik, Lärmmessung, Mess-, Steuer- und Regeltechnik
+- [x] **Paket P20** Qualitätsmanagement, Mitarbeiterführung, Lackierung, technisches Zeichnen, Klimatechnik; 30 Skizzen
 - [ ] **Weiterer Ausbau**, siehe [docs/MEISTERPRUEFUNG-AT.md](docs/MEISTERPRUEFUNG-AT.md) und [docs/LEHRPLAN.md](docs/LEHRPLAN.md)
 
 ## Offene Punkte und Grenzen
@@ -479,8 +501,19 @@ Seit Paket M8 steht in FACTS kein TODO-PRÜFEN mehr (ein Test erzwingt das). Bek
   Kurzbeschreibungen mit Quelle.
 - Anhängersteckdose Pin 12: Belegung in Normausgaben vor 2012 nicht frei zugänglich belegt.
 - Skizzen selbst zeichnen: Die App prüft eine Zeichnung nicht; Zeichenaufgaben haben nur Selbstkontrolle.
-- Noch ohne eigenes Thema (Anlage 2 und Anlage 1): Qualitätsmanagement, technisches Zeichnen (Werkstattzeichnung),
-  Klimatechnik, Karosserie-Instandsetzung und Lack, Mitarbeiterführung. Viele Themen haben noch keine Skizze.
+- Noch offen: Viele Themen haben noch keine Skizze.
+- Qualitätsmanagement: Die Faustregel zur Verzehnfachung der Fehlerkosten und der Anteil sich beschwerender Kunden (4 %)
+  stammen aus einer Lehrbuch-Leseprobe (TÜV AUSTRIA Akademie) und sind als sekundär gekennzeichnet.
+- Klimatechnik: Bei Verstopfung nennen zwei MAHLE-Unterlagen unterschiedliche Druckbilder (abhängig von der Lage des
+  Serviceanschlusses); als sicheres Merkmal gelten Eis oder Temperatursprung an der Engstelle. Der Plausibilitätstest der
+  Temperaturfühler beruht auf einem Hella-Fallbeispiel. Den GWP-Wert von R1234yf nennt weiter nur das Thema Kältemittel.
+- Mitarbeiterführung: Das Vier-Augen-Prinzip ist eine betriebliche Regel, keine Rechtsvorschrift. Die Vier-Stufen-Methode
+  stammt aus einer Hochschulunterlage (TU München), die Feedback-Regeln aus einem Leitfaden des Bundeskanzleramts
+  (öffentlicher Dienst), das Glasl-Modell aus einer Hochschul-Zusammenfassung.
+- Lackierung: Schichtdicken je Schicht sind ein Beispiel aus einer Dissertation von 2002. Grenzen für Spot-Repair und
+  Ausbeulen ohne Lackieren teils vom TCS (Sekundärquelle). Schleifkörnungen aus einer Herstellerübersicht (Audurra).
+- Technisches Zeichnen: Feldliste des Schriftfelds nach ISO 7200 nicht frei zugänglich; Tabellenwerte ISO 2768-1 aus
+  Sekundärquellen (Lehrunterlagen).
 - Cockpit: Die Schrittfolge „Kurzschluss eingrenzen“ ist allgemeine Werkstattpraxis ohne Herstellerquelle; UN-R 121 in der
   Fassung 2016.
 - Lärmmessung: Die Pflicht, bei der Drehzahl aus U.2 zu messen, ist aus UN-R 51 abgeleitet (Vergleich nur unter derselben

@@ -89,10 +89,10 @@ Themen zugeordnet (`LE_2A`); „Meine Prüfung“ zeigt dafür die Ampel. Legend
 
 | Kenntnisse und Fertigkeiten laut Anlage 2 (gekürzt) | App | Stand |
 |---|---|---|
-| Arbeitsvorbereitung, Arbeitsablauf, Qualitätskontrolle; Grundsätze des betrieblichen Qualitätsmanagements | Fahrzeugannahme und Übergabe, Wartung und Inspektion, Meisterarbeit-Trainer (Zeitplan, Arbeitskarte) | 🟡 QM ohne eigenes Thema |
+| Arbeitsvorbereitung, Arbeitsablauf, Qualitätskontrolle; Grundsätze des betrieblichen Qualitätsmanagements | Fahrzeugannahme und Übergabe, Wartung und Inspektion, Meisterarbeit-Trainer (Zeitplan, Arbeitskarte), Betriebliches Qualitätsmanagement | ✅ |
 | Werkstoffe (Metalle, Kunststoffe) und Hilfsstoffe | Werkstoffe im Fahrzeugbau, Korrosion, Fügeverfahren | ✅ |
 | Betriebsstoffe und Hilfsstoffe (Schmieröle, Gefrierschutz, Kältemittel, Bremsflüssigkeit) | Wartung und Inspektion, Motorschmierung und -kühlung, Bremshydraulik, Kältemittel | ✅ |
-| Fachzeichnen (Werkstattzeichnungen, elektrische Schaltskizzen, Entwurfsskizzen) | Schaltplan lesen, Planskizze und Schaltplan, Fertigungstechnik (Gewindeangaben), Skizzen (Blockschema) in 13 Themen | 🟡 selbst zeichnen nur mit Selbstkontrolle |
+| Fachzeichnen (Werkstattzeichnungen, elektrische Schaltskizzen, Entwurfsskizzen) | Technisches Zeichnen (Werkstattzeichnung lesen, Freihandskizze), Schaltplan lesen, Planskizze und Schaltplan, Skizzen (Blockschema) in 24 Themen | 🟡 selbst zeichnen nur mit Selbstkontrolle |
 | Personenkraftwagen, Kraftradarten, Nutzfahrzeugarten und Anhänger mit Aufbau | alle Bereiche; Krafträder; Nutzfahrzeuge und Anhänger | ✅ |
 | Lärmmessungen | Lärmmessung am Kraftfahrzeug (Standgeräusch, Messgerät, Beurteilung), Skizze Messablauf | ✅ |
 | angewandte Mathematik; Fachrechnen (Längen, Flächen, Volumen, Winkel, Arbeit, Leistung, Wärme, Kraft, Motorkenngrößen, Elektrik) | Technisches Fachrechnen, Rechentraining Elektrik, Rechenfälle in allen Bereichen, Formelsammlung | ✅ |
@@ -134,7 +134,7 @@ Herstellerangaben, Rechenbeispiele gekennzeichnet.
 | P13 ✅ | Hochvolt vertiefen: HV-Batterie und BMS, Schütze und Vorladung, E-Maschine und Wechselrichter, DC/DC, Laden AC/DC, Hybridarten; Labore Vorladung und Ladesignal | Bereich 5 |
 | P16–P18 ✅ | Offene Aufgaben mit Selbstbewertung, strenge Probeprüfung, Meine Prüfung, Lernplan, Formelsammlung, Glossar, Suche; Modul 1 A im Trainer; zwölf Themen zum LAP-Stoff (Anlage 2) | Module 1 A, 2 A, 3 |
 | P19 ✅ | Skizzen in 13 Themen; Cockpit und Zentralelektrik, Lärmmessung, Mess-, Steuer- und Regeltechnik | Anlage 2, Module 2 und 3 |
-| offen ⬜ | Qualitätsmanagement, technisches Zeichnen, Klimatechnik, Karosserie-Instandsetzung und Lack, Mitarbeiterführung | Anlage 1 und 2 |
+| P20 ✅ | Qualitätsmanagement, Mitarbeiterführung, Karosserie-Instandsetzung und Lackierung, technisches Zeichnen, Klimatechnik mit Skizzen | Anlage 1 und 2, Module 2 und 3 |
 
 Modul 4 (Ausbilderprüfung) und Modul 5 (Unternehmerprüfung) haben eigene Prüfungsordnungen und sind nicht
 fahrzeugspezifisch. Sie kommen erst nach den fachlichen Modulen in Frage.

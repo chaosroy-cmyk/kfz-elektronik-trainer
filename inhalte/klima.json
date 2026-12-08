@@ -1,0 +1,1373 @@
+{
+ "bereich": "elektronik",
+ "quellen": {
+  "ek-kl-mahle": "MAHLE Aftermarket, Kompaktwissen Fahrzeugklimatisierung (Technik-Broschüre, PDF): https://www.mahle-aftermarket.com/media/homepage/facelift/media-center/klima/kompaktwissen-ac-fahrzeugklimatisierung-de-screen.pdf",
+  "ek-kl-mahle-druck": "MAHLE, Technisches Poster Druckdiagnose Klimaanlage (DE, 2022), bereitgestellt von CARAT: https://www.carat-gruppe.de/wp-content/uploads/2023/06/2-6-technisches-poster-druckdiagnose-klimaanlage-de-221026-screen.pdf",
+  "ek-kl-mahle-schaden": "MAHLE Aftermarket, Schadensbilder Thermomanagement (aus Technical-Support-Paket 2026, ZIP): https://www.mahle-aftermarket.com/media/homepage/facelift/media-center/klima/thermokampagne/2025/technical-support/zip_folders_2026/de.zip",
+  "ek-kl-hella-ac": "HELLA Tech World, Kfz-Klimaanlage: Funktion, Prüfen, Reparieren: https://www.hella.com/techworld/de/technik/klimatisierung/kfz-klimaanlage/",
+  "ek-kl-hella-a3": "HELLA Tech World, Audi A3 – Leistungsmangel der Klimaanlage (Fallbeispiel, PDF): https://www.hella.com/techworld/de/bi/pdf/audi-a3-leistungsmangel-der-klimaanlage/audi_a3_leistungsmangel_der_klimaanlage.pdf",
+  "ek-kl-hella-mazda": "HELLA Tech World, Mazda 3 – Kälteleistung nimmt während der Fahrt ab (Fallbeispiel, PDF): https://hella.com/techworld/de/bi/pdf/mazda-3-kaelteleistung-nimmt-waehrend-der-fahrt-ab/mazda_3_kaelteleistung_nimmt_waehrend_der_fahrt_ab.pdf",
+  "ek-kl-honeywell": "Honeywell, Solstice yf (R1234yf) Properties and Materials Compatibility, Datenblatt mit Sättigungstabellen (Kopie bei Schiessl Kältetechnik): https://www.schiessl-kaelte.com/clients/de/Wissen%20&%20Technik/K%C3%A4ltemittel/Chemische-Kaeltemittel/R1234YF-Solstice-YF/Solstice-yf-Properties-and-Materials-Capatibility-060115.pdf",
+  "ek-kl-chemours": "Chemours, Opteon YF (HFO-1234yf) Boletim Técnico (portugiesisch): https://pages.chemours.com/rs/509-VCL-038/images/opteonYF-pt-BoletimTecnico.pdf",
+  "ek-kl-uba-r1234yf": "Umweltbundesamt, Fachbroschüre Pkw-Klimaanlagen mit R1234yf bzw. CO2 (Publikation 4055): https://www.umweltbundesamt.de/system/files/medien/publikation/long/4055.pdf",
+  "ek-kl-uba-r744": "Umweltbundesamt, Kohlenstoffdioxid (R-744) als Kältemittel: https://www.umweltbundesamt.de/themen/klima-energie/fluorierte-treibhausgase-fckw/natuerliche-kaeltemittel-in-stationaeren-anlagen/kaeltemittel/kohlenstoffdioxid-r-744",
+  "ek-kl-uba-texte64": "Umweltbundesamt, Texte 64/2011, Unterstützung der Markteinführung von Pkw-Klimaanlagen mit R744: https://www.umweltbundesamt.de/system/files/medien/378/publikationen/texte_64_2011_unterstuetzung_der_markteinfuehrung_von_pkw_klimaanlagen.pdf",
+  "ek-kl-bitzer": "BITZER, R744 Anwendungshinweise, Stoffeigenschaften (englisch): https://www.bitzer.de/shared_media/html/at-744/en-GB/444503947444512395.html",
+  "ek-kl-fluke": "Fluke, Unterschied zwischen Manometerdruck und Absolutdruck: https://www.fluke.com/de-de/mehr-erfahren/blog/druckkalibrierung/unterschied-zwischen-manometerdruck-und-absolutdruck",
+  "ek-kl-patent-akku": "Europäisches Patentamt, EP 1 132 696 A1, Akkumulator für Fahrzeugklimaanlagen: https://data.epo.org/publication-server/rest/v1.2/patents/EP1132696NWA1/document.pdf"
+ },
+ "werte": [
+  {
+   "key": "ek-klVerdWaerme",
+   "t": "R1234yf: Verdampfungswärme bei 1 atm",
+   "v": 180.25,
+   "u": "kJ/kg",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-honeywell",
+   "zitat": "Heat of Vaporization at 1 atm [kJ/kg] 180.25"
+  },
+  {
+   "key": "ek-klSiede",
+   "t": "R1234yf: Siedepunkt bei 1,01 bar",
+   "v": -29.5,
+   "u": "°C",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-honeywell",
+   "zitat": "Boiling Point [°C] @ 1.01 bar -29.5"
+  },
+  {
+   "key": "ek-klPTabelle",
+   "t": "R1234yf: Sättigungsdruck (absolut) je Temperatur",
+   "v": null,
+   "u": null,
+   "text": "Sättigungstabelle (SI, Druck in kPa absolut): −6 °C 256,4; −4 °C 275,1; 0 °C 315,8; 2 °C 337,8; 4 °C 360,9; 6 °C 385,2; 20 °C 591,7; 50 °C 1302,3 kPa",
+   "s": "belegt",
+   "q": "ek-kl-honeywell",
+   "zitat": "Temperature Pressure Density Density Enthalpy Enthalpy … -6 256.4 1194.9 14.431 … -4 275.1 1188.7 15.446 … 0 315.8 1176.3 17.647 … 2 337.8 1170.0 18.837 … 4 360.9 1163.6 20.092 … 6 385.2 1157.2 21.413 … 20 591.7 1109.9 32.796 … 50 1302.3 990.4 75.884",
+   "n": "Spalten: Temperatur °C, Druck kPa, Dichte flüssig, Dichte Dampf, Enthalpie flüssig, Enthalpie Dampf. Bei −30 °C stehen 99,1 kPa, also Absolutdruck. 100 kPa = 1 bar."
+  },
+  {
+   "key": "ek-klEnthalpie",
+   "t": "R1234yf: Enthalpie Flüssigkeit 40 °C und Dampf 0 °C",
+   "v": null,
+   "u": "kJ/kg",
+   "text": "Flüssigkeit gesättigt bei 40 °C: 254,9 kJ/kg; Dampf gesättigt bei 0 °C: 363,3 kJ/kg",
+   "s": "belegt",
+   "q": "ek-kl-honeywell",
+   "zitat": "40 1018.4 1033.8 57.753 254.9 387.2 … 0 315.8 1176.3 17.647 200.0 363.3",
+   "n": "Für das Rechenbeispiel Kälteleistung genutzt."
+  },
+  {
+   "key": "ek-klA2L",
+   "t": "R1234yf: Sicherheitsgruppe",
+   "v": null,
+   "u": null,
+   "text": "ASHRAE-Sicherheitsgruppe A2L (gering brennbar)",
+   "s": "belegt",
+   "q": "ek-kl-honeywell",
+   "zitat": "ASHRAE Safety Group … A2L"
+  },
+  {
+   "key": "ek-klYfWieR134a",
+   "t": "R1234yf: Druck-Temperatur-Verhalten ähnlich R134a",
+   "v": null,
+   "u": null,
+   "text": "Betriebsbedingungen und Dampfdruckkurve ähnlich R134a",
+   "s": "belegt",
+   "q": "ek-kl-chemours",
+   "zitat": "condições de funcionamento semelhantes ao HFC-134a (R-134a) … (curva de pressão-temperatura [P-T])",
+   "n": "Portugiesisches Datenblatt: „Betriebsbedingungen ähnlich HFC-134a (Druck-Temperatur-Kurve)“."
+  },
+  {
+   "key": "ek-klPAGyf",
+   "t": "R1234yf: Schmieröl",
+   "v": null,
+   "u": null,
+   "text": "PAG-Öle, die speziell für R1234yf formuliert sind; mit POE verträglich",
+   "s": "belegt",
+   "q": "ek-kl-chemours",
+   "zitat": "PAGs que foram formulados especificamente para uso com HFO-1234yf … Compatível com lubrificantes POE."
+  },
+  {
+   "key": "ek-klYfLuft",
+   "t": "R1234yf: entflammbar, etwa 4-mal schwerer als Luft",
+   "v": 4,
+   "u": "-fach",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-uba-r1234yf",
+   "zitat": "R1234yf ist wie R152a und Kohlenwasserstoffe entflammbar … R1234yf ist etwa 4-mal … schwerer als Luft. Es kann sich am Boden sammeln"
+  },
+  {
+   "key": "ek-klAbsolut",
+   "t": "Absolutdruck = Überdruck + Luftdruck",
+   "v": null,
+   "u": null,
+   "text": "Manometer messen den Überdruck gegenüber dem Luftdruck; Absolutdruck ist die Summe",
+   "s": "belegt",
+   "q": "ek-kl-fluke",
+   "zitat": "Der Absolutdruck ist die Summe aus Atmosphärendruck und einer Druckmessung mit einem Manometer."
+  },
+  {
+   "key": "ek-klRuhe",
+   "t": "Anlage aus, 20 °C: beide Seiten etwa 5 bar",
+   "v": 5,
+   "u": "bar",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-mahle-druck",
+   "zitat": "Bei ausgeschalteter Klimaanlage zeigen Hochdruck und Niederdruck den gleichen Wert an. … sind das etwa 5 bar. Dies bedeutet, dass Kältemittel im System ist. Es kann aber nicht gesagt werden, wie viel Kältemittel im System ist",
+   "n": "MAHLE-Poster, Szenario 1; Manometerwert (Überdruck)."
+  },
+  {
+   "key": "ek-klSoll",
+   "t": "Richtwerte Klimaanlage arbeitet gut (MAHLE, 20 °C, Stufe LO)",
+   "v": null,
+   "u": null,
+   "text": "Hochdruck 12–15 bar, Niederdruck 1,5–2,1 bar, Mitteldüse +2 bis +8 °C; Orientierungswerte, maßgeblich ist die Herstellervorgabe",
+   "s": "herstellerabhaengig",
+   "q": "ek-kl-mahle-druck",
+   "zitat": "Hochdruck 12 bis 15 bar, Niederdruck 1,5 bis 2,1 bar, Temperatur an mittleren Luftaustrittsdüsen +2 bis +8 °C. … Die Temperaturanzeigen Szenario 1 bis 7 beziehen sich auf die Temperatur an der mittleren Luftaustrittsdüse"
+  },
+  {
+   "key": "ek-klUnter",
+   "t": "Zu wenig Kältemittel: Druckbild",
+   "v": null,
+   "u": null,
+   "text": "Hochdruck schwankt 7–12 bar, Niederdruck ca. 0 bar, geringe Kühlleistung",
+   "s": "belegt",
+   "q": "ek-kl-mahle-druck",
+   "zitat": "Geringe Kühlleistung. Hochdruck schwankt zwischen 7 und 12 bar (zu niedrig). Niederdruck ca. 0 bar (zu niedrig)."
+  },
+  {
+   "key": "ek-klLeer",
+   "t": "Kein Kältemittel: beide Seiten 0 bar",
+   "v": 0,
+   "u": "bar",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-mahle-druck",
+   "zitat": "Hochdruck und Niederdruck 0 bar. Keine Kühlleistung, Magnetkupplung Kompressor schaltet sich nicht ein."
+  },
+  {
+   "key": "ek-klKompDef",
+   "t": "Verdichter defekt: beide Seiten etwa 5 bar",
+   "v": 5,
+   "u": "bar",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-mahle-druck",
+   "zitat": "Szenario 5 – Klimakompressor defekt … Hochdruck und Niederdruck 5 bar, keine Kühlleistung. … Kolbenfresser durch zu wenig Kältemittel im System."
+  },
+  {
+   "key": "ek-klSzen7",
+   "t": "Zugesetzter Filter-Trockner",
+   "v": null,
+   "u": null,
+   "text": "beide Drücke deutlich zu niedrig, Leitung zwischen Filter-Trockner und Expansionsventil außen vereist",
+   "s": "belegt",
+   "q": "ek-kl-mahle-druck",
+   "zitat": "Hochdruck und Niederdruck deutlich zu niedrig. Leitung zwischen Filter-Trockner und Expansionsventil von außen vereist. … Es wurde Dichtmittel ins System gegeben, das den Filter-Trockner verstopft hat."
+  },
+  {
+   "key": "ek-klAblauf",
+   "t": "Ablauf Prüfung der Kälteleistung (MAHLE)",
+   "v": null,
+   "u": null,
+   "text": "Gebläse, maximale Kühlung, Verdichter zugeschaltet, mittlere Gebläsestufe mehrere Minuten, Mitteldüse messen, Drücke bei 2000–2500 1/min",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Motor starten. Gebläsestufen durchschalten. Gebläse funktioniert? Temperatur auf maximale Kühlung. Magnetkupplung aktiviert? … Anlage bei maximaler Kühlleistung und mittlerer Gebläsestufe mehrere Minuten betreiben, … Nieder- (ND) und Hochdruck (HD) bei 2.000–2.500 min-1",
+   "n": "MAHLE nennt dort ND 0,5–3,0 bar und HD 6,0–25,0 bar als weite Grenzen; im Text werden die engeren Posterwerte verwendet."
+  },
+  {
+   "key": "ek-klHDND",
+   "t": "Hoch- und Niederdruckseite",
+   "v": null,
+   "u": null,
+   "text": "Hochdruckseite vom Kompressor bis Expansionsventil, Niederdruckseite vom Expansionsventil bis Kompressor",
+   "s": "belegt",
+   "q": "ek-kl-hella-ac",
+   "zitat": "Der Teil zwischen Kompressor und Expansionsventil wird Hochdruckseite (Gelb/Rot) genannt. Zwischen Expansionsventil und Kompressor sprechen wir von der Niederdruckseite (Blau)."
+  },
+  {
+   "key": "ek-klKreis",
+   "t": "Kreislauf: Kompressor, Kondensator, Filter-Trockner",
+   "v": null,
+   "u": null,
+   "text": "Verdichten erhitzt stark; im Kondensator Wärmeabgabe und Verflüssigung; Filter-Trockner entfernt Verunreinigungen und Feuchtigkeit",
+   "s": "belegt",
+   "q": "ek-kl-hella-ac",
+   "zitat": "Der Kompressor verdichtet das gasförmige Kältemittel (wodurch es sich stark erhitzt) und presst es unter Hochdruck durch den Kondensator. Hier wird dem Kältemittel Wärme entzogen – es kondensiert und ändert seinen Zustand von gasförmig in flüssig. Der Filter-Trockner, die nächste Station, scheidet Verunreinigungen und Lufteinschlüsse vom nun flüssigen Kältemittel ab und entzieht ihm Feuchtigkeit."
+  },
+  {
+   "key": "ek-klKondensator",
+   "t": "Kondensator: Eintritt oben gasförmig, Austritt unten flüssig",
+   "v": null,
+   "u": null,
+   "text": "heißes Gas strömt oben ein, verlässt den Kondensator unten flüssig",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Das heiße Kältemittelgas strömt oben in den Klimakondensator … Durch die Abkühlung verlässt das Kältemittel den Klimakondensator am unteren Anschluss im flüssigen Zustand."
+  },
+  {
+   "key": "ek-klFT",
+   "t": "Filter-Trockner: Speicher und begrenzte Aufnahme",
+   "v": null,
+   "u": null,
+   "text": "oberer Teil Kompensationsraum, unterer Teil Kältemittelspeicher; Trockenmittel kann nur begrenzt Feuchtigkeit binden",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "sationsraum, der untere Teil als Kältemit … telspeicher, um Druckschwankungen im System auszugleichen. … Der Filter-Trockner kann bauartbedingt nur eine gewisse Menge an Feuchtigkeit entziehen"
+  },
+  {
+   "key": "ek-klEXV",
+   "t": "Expansionsventil: Trennpunkt und Regelung",
+   "v": null,
+   "u": null,
+   "text": "Übergang Hoch- auf Niederdruck vor dem Verdampfer; temperaturabhängige Regelung, damit nur gasförmiges Kältemittel zum Verdichter gelangt",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Das Expansionsventil ist der Trennpunkt … Verdampfer montiert. … gewährleistet, so dass nur gasförmiges … dehnt es sich im Expansionsventil aus. … spritzmenge) zum Verdampfer erhöht."
+  },
+  {
+   "key": "ek-klEXV2",
+   "t": "Expansionsventil oder Festdrossel als Übergang",
+   "v": null,
+   "u": null,
+   "text": "Expansionsventil oder Orifice Tube sind der Übergang von Hoch- zu Niederdruck",
+   "s": "belegt",
+   "q": "ek-kl-mahle-schaden",
+   "zitat": "Das Expansionsventil oder Orificetube sind der Übergang von Hochdruck zu Niederdruck."
+  },
+  {
+   "key": "ek-klAkku",
+   "t": "Akkumulator nach dem Verdampfer",
+   "v": null,
+   "u": null,
+   "text": "erhält Kältemittel mit flüssiger und gasförmiger Phase vom Verdampfer, trennt die Phasen und trocknet das Gas",
+   "s": "belegt",
+   "q": "ek-kl-patent-akku",
+   "zitat": "Im Betrieb wird vom Verdampfer kommendes … Kältemittel, welches eine flüssige und eine gasförmige … kommt es zu einer Trennung der flüssigen … Phase und der gasförmigen Phase des Kältemittels."
+  },
+  {
+   "key": "ek-klOelUmlauf",
+   "t": "Verdichter: einzige bewegliche Bauteile, Öl läuft mit dem Kältemittel um",
+   "v": null,
+   "u": null,
+   "text": "Öl schmiert und kühlt den Verdichter und wird mit dem Kältemittel transportiert; Mangel führt zu Schäden",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Der Klimakompressor beinhaltet die einzigen beweglichen Bau … Eine weitere Aufgabe des Öls … ist die Kühlung des Klimakompressors … weil das Öl mit dem Kältemittel durch das … Klimasystem transportiert werden muss."
+  },
+  {
+   "key": "ek-klBauart",
+   "t": "Verdichterbauarten",
+   "v": null,
+   "u": null,
+   "text": "elektrisch (ohne Riemenscheibe), Scroll, Flügelzellen, Kolben",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Den elektrischen Klimakompressor erkennt man sofort an der fehlenden Riemenscheibe. Scroll-Klimakompressoren sind relativ kompakt … Flügelzellen-Klimakompressoren … Kolben-Klimakompressoren sind sehr verbreitet"
+  },
+  {
+   "key": "ek-klRegelung",
+   "t": "Verdichterregelung",
+   "v": null,
+   "u": null,
+   "text": "klassisch Magnetkupplung ein/aus plus internes mechanisches Regelventil; modern permanent angetrieben mit extern PWM-angesteuertem Regelventil; elektrisch nur über Drehzahl",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Klassisch ist die Regelung über das Ein- und Ausschalten der Magnetkupplung und eines internen, mechanischen Regelventils. … Die Regelung übernimmt ein elektrisches Regelventil (Bild 1), welches extern, pulsweitenmoduliert ange … Die Regelung elektrisch angetriebener Klimakompressoren findet lediglich über die Kompressordrehzahl statt."
+  },
+  {
+   "key": "ek-klExtern",
+   "t": "Kupplungsloser Verdichter",
+   "v": null,
+   "u": null,
+   "text": "Hubvolumen abhängig von Außen-/Wunschtemperatur, Hoch-/Niederdruck, Drehzahl, Motorlast; ohne Kupplung permanent angetrieben, bei ausgeschalteter Anlage auf wenige Prozent geregelt",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Wunschtemperatur, Hoch-/Niederdruck, Drehzahl und Motor … „Kupplungslos“ bedeutet, dass der Klimakompressor nicht mehr über eine elektromagnetische Kupplung verfügt. … Allerdings wird dabei die Leistung auf wenige Prozent heruntergeregelt."
+  },
+  {
+   "key": "ek-klUeberlast",
+   "t": "Überlastsicherung in der Riemenscheibe",
+   "v": null,
+   "u": null,
+   "text": "bei Blockieren trennt die Überlastsicherung, die Riemenscheibe läuft leer mit",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Sollte der Klimakompressor beispielsweise blockieren … „Überlastsicherung“ unterbrochen. Die Riemenscheibe läuft dann nur noch leer mit."
+  },
+  {
+   "key": "ek-klDruckschalter",
+   "t": "Druckschalter: Abschaltpunkte",
+   "v": null,
+   "u": "bar",
+   "text": "Hochdruckseite; Abschalten bei ca. 26–33 bar, Wiedereinschalten bei ca. 5 bar, Abschalten bei ca. 2 bar (Schmierung); Trinary-Kontakt für Lüfter",
+   "s": "herstellerabhaengig",
+   "q": "ek-kl-mahle",
+   "zitat": "Der Druckschalter (Druckwächter) ist in der Regel auf der Hochdruckseite … (ca. 26–33 bar) … Bei zu niedrigem Druck (ca. 2 bar) wird die Stromzufuhr ebenfalls … durch mangelnde Schmierung … Der dritte Schaltkontakt im Trinary-Schalter steuert das Elektro",
+   "n": "Typische Werte laut MAHLE; Schaltpunkte eines Fahrzeugs nach Herstellervorgabe."
+  },
+  {
+   "key": "ek-klVerd05",
+   "t": "Vereisungsschutz Verdampfer",
+   "v": 0.5,
+   "u": "°C",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-mahle-schaden",
+   "zitat": "Temperaturfühler am Verdampfer und Thermostat im Expansionsventil … dern, dass die Oberflächentemperatur unter +0,5°C fällt."
+  },
+  {
+   "key": "ek-klInnen",
+   "t": "Innenraum-Temperatursensor als Istwertgeber",
+   "v": null,
+   "u": null,
+   "text": "Sensor im Luftstrom eines Miniaturgebläses; Messwert wird mit dem Sollwert verglichen",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Der Innenraum-Temperatursensor befindet sich im Luftstrom ei … Der Messwert dient zum Vergleich mit dem Sollwert."
+  },
+  {
+   "key": "ek-klR744Druck",
+   "t": "R744: Auslegungsdruck",
+   "v": 135,
+   "u": "bar",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-uba-r1234yf",
+   "zitat": "Klimaanlagen mit dem Kältemittel CO2 müssen, im Vergleich zum Kältemittel R134a, für höhere Drücke (von bis zu 135 bar) ausgelegt sein."
+  },
+  {
+   "key": "ek-klR744Krit",
+   "t": "R744: kritischer Punkt",
+   "v": 31,
+   "u": "°C",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-uba-r744",
+   "zitat": "kritischer Punkt bei 31°C (oberhalb dieses Wertes ist keine herkömmliche Verflüssigung möglich)"
+  },
+  {
+   "key": "ek-klR744Krit2",
+   "t": "R744: kritischer Druck, Druck und Temperatur unabhängig",
+   "v": 73.77,
+   "u": "bar",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-bitzer",
+   "zitat": "Critical point 73.77 bar +30.98°C … Because pressure and temperature above the critical point are independent of each other"
+  },
+  {
+   "key": "ek-klGaskuehler",
+   "t": "R744-Pkw-Kreislauf: Gaskühler, Akkumulator, innerer Wärmetauscher",
+   "v": null,
+   "u": null,
+   "text": "Komponenten eines R744-Pkw-Kreislaufs",
+   "s": "belegt",
+   "q": "ek-kl-uba-texte64",
+   "zitat": "R744 Gaskühler … R744 Akkumulator … R744 Interner Wärmetauscher “IHX”"
+  },
+  {
+   "key": "ek-klR744Sicher",
+   "t": "R744: Sicherheit",
+   "v": null,
+   "u": null,
+   "text": "nicht brennbar, geruchlos, ab 4 Vol.% Beeinträchtigungen, ab 8 Vol.% Bewusstlosigkeit, schwerer als Luft",
+   "s": "belegt",
+   "q": "ek-kl-uba-r744",
+   "zitat": "nicht brennbares, geruchloses … ab Konzentrationen von 4 Vol.% zu Beeinträchtigungen und ab 8 Vol.% zur Bewusstlosigkeit … Gas/Dämpfe sind schwerer als Luft"
+  },
+  {
+   "key": "ek-klR744Erstick",
+   "t": "R744: erstickende Wirkung",
+   "v": null,
+   "u": null,
+   "text": "erstickende Wirkung in hohen Konzentrationen, verdrängt Sauerstoff",
+   "s": "belegt",
+   "q": "ek-kl-bitzer",
+   "zitat": "R744 has a suffocating effect in higher concentrations. … R744 displaces atmospheric oxygen in enclosed spaces or near the ground."
+  },
+  {
+   "key": "ek-klPAGhygro",
+   "t": "PAG-Öl ist hygroskopisch",
+   "v": null,
+   "u": null,
+   "text": "PAG-Öle sind vollsynthetisch und hygroskopisch",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "PAG-Öle sind vollsynthetische, hygroskopische Öle auf Basis von Polyalkylenglykol."
+  },
+  {
+   "key": "ek-klPOE",
+   "t": "Elektrischer Verdichter: POE-Öl",
+   "v": null,
+   "u": null,
+   "text": "übliche PAG-Öle isolieren nicht ausreichend; in der Regel POE-Öl",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "die elektrischen Klimakompressoren nicht mit den üblichen PAG-Ölen geschmiert werden. … In der Regel wird daher POE-Öl"
+  },
+  {
+   "key": "ek-klHochHoch",
+   "t": "Beide Drücke hoch",
+   "v": null,
+   "u": null,
+   "text": "Hochdruck sinkt bei Wasserkühlung des Kondensators; Ursachen u. a. zu viel Kältemittel, Kondensator verschmutzt, Lüfterprobleme",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Hochdruck nimmt ab, wenn der Klimakondensator mit Wasser gekühlt wird … Zu viel Kältemittel im System … Klimakondensator verschmutzt/ … Lüfterprobleme"
+  },
+  {
+   "key": "ek-klVerstopf",
+   "t": "Hochdruck hoch, Niederdruck niedrig mit Eis",
+   "v": null,
+   "u": null,
+   "text": "Eisbildung an Flüssigkeitsleitung oder Filter-Trockner: Leitung oder Filter-Trockner blockiert",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Eisbildung an der Flüssigkeitsleitung … Eisbildung am Filter-Trockner … Leitung/Filter-Trockner blockiert"
+  },
+  {
+   "key": "ek-klFeuchtBild",
+   "t": "Druckbild Feuchtigkeit",
+   "v": null,
+   "u": null,
+   "text": "Niederdruck und Hochdruck normal, aber ungleichmäßig: Feuchtigkeit, defektes Expansionsventil",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "aber ungleichmäßig … Höher Feuchtigkeit in der Anlage, defektes Expansionsventil"
+  },
+  {
+   "key": "ek-klMessort",
+   "t": "Messort hinter Verstopfung",
+   "v": null,
+   "u": null,
+   "text": "Hochdruck kann höher sein als angezeigt; Temperaturen am Kondensator messen",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Serviceanschluss hinter einer Verstopfung in der Anlage befindet, kann der Hochdruck tatsächlich höher sein als vom Manometer angezeigt."
+  },
+  {
+   "key": "ek-klStrom",
+   "t": "Steuerstrom Regelventil (Beispiel Audi A3)",
+   "v": null,
+   "u": "A",
+   "text": "max. ca. 0,65 A bei niedrigster Temperatureinstellung, Regelbetrieb ca. 0,3 A; nur Beispiel dieses Fahrzeugs",
+   "s": "herstellerabhaengig",
+   "q": "ek-kl-mahle",
+   "zitat": "Der maximale Strom der vom Steuergerät an das Regelventil geleitet wird, beträgt z. B. beim Audi A3 … ca. 0,65 A … Im Regelbetrieb fließt ein … Strom von 0,3 A."
+  },
+  {
+   "key": "ek-klTast",
+   "t": "PWM-Signal bei Stufe LO (Beispiel)",
+   "v": 75,
+   "u": "%",
+   "text": null,
+   "s": "herstellerabhaengig",
+   "q": "ek-kl-mahle",
+   "zitat": "Rechtecksignal mit einem Tastverhältnis von ca. 75 %",
+   "n": "Beispiel aus MAHLE (Audi A3), Werte nach Herstellervorgabe."
+  },
+  {
+   "key": "ek-klPlausibel",
+   "t": "Signal plausibel, aber keine Wirkung",
+   "v": null,
+   "u": null,
+   "text": "ändert sich das Signal plausibel, aber nicht die Ausblastemperatur, ist wahrscheinlich der Verdichter defekt",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Erfolgt eine plausible … Änderung der Signale, ergibt sich aber keine Änderung der Aus … liegt wahrscheinlich ein Defekt des Klimakompressors vor."
+  },
+  {
+   "key": "ek-klOel",
+   "t": "Ölfarbe als Hinweis",
+   "v": null,
+   "u": null,
+   "text": "rot: Feuchtigkeit; schwarz: defekter Verdichter; silbergrau: Metallabrieb",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "eine rote Farbe angenommen, kann dies auf zu … Schwarzgefärbtes Öl deutet auf einen defekten … Silbergraues Öl sollte auf Metallspäne … Die gräuliche Verfärbung deutet … auf Metallabrieb hin."
+  },
+  {
+   "key": "ek-klFeucht",
+   "t": "Folgen von Feuchtigkeit",
+   "v": null,
+   "u": null,
+   "text": "Expansionsventile und Festdrosseln können vereisen; Säuren machen Schläuche und O-Ringe porös",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Expansionsventile und Orifice Tubes können vereisen. … können sich Säuren bilden, … die Schlauchleitungen und O-Ringe porös werden lassen."
+  },
+  {
+   "key": "ek-klSpuelen",
+   "t": "Spülen nach Verdichterschaden",
+   "v": null,
+   "u": null,
+   "text": "System beim Verdichtertausch spülen; Verdichter, Filter-Trockner/Akkumulator, Expansions- und Drosselventile lassen sich nicht spülen",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Klimakompressoren, Filter-Trockner (Akkumulatoren) und Expansions- bzw. Drosselventile lassen sich nicht … muss das System beim Austausch dieser Komponente unbedingt gespült werden."
+  },
+  {
+   "key": "ek-klGrauOel",
+   "t": "Graues Öl mit Metallpartikeln",
+   "v": null,
+   "u": null,
+   "text": "Kreislauf spülen, Expansionsventil und Filter-Trockner ersetzen, evakuieren, mit Kältemittel und Öl befüllen",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Fremdpartikel ordnungsgemäß gespült, das Expansionsven … und der Filter-Trockner ersetzt sowie der Kältemittelkreislauf"
+  },
+  {
+   "key": "ek-klKunde",
+   "t": "Hinweis an den Kunden auf Verdichter-Vorschaden",
+   "v": null,
+   "u": null,
+   "text": "auf möglichen Verdichtertausch hinweisen; abweichenden Kundenwunsch auf Rechnung vermerken oder schriftlich bestätigen lassen",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "sollte auf einen gegebenenfalls notwendigen Austausch des Klimakompressors hingewiesen werden. … Sollte der Kunde eine andere Vorgehensweise wünschen, ist es für die Werkstatt von Vorteil, dies auf der Rechnung zu vermerken bzw. sich dies vom Kunden in schriftlicher Form bestätigen zu lassen."
+  },
+  {
+   "key": "ek-klVerlust",
+   "t": "Natürlicher Kältemittelverlust",
+   "v": 10,
+   "u": "% pro Jahr",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Selbst bei einer neuen Klimaanlage entweichen pro Jahr bis zu 10 % des Kältemittels."
+  },
+  {
+   "key": "ek-klLeckZuerst",
+   "t": "Vor dem Befüllen klären: natürlicher Verlust oder Undichtigkeit",
+   "v": null,
+   "u": null,
+   "text": "bei Verdacht auf Undichtigkeit erst Lecksuche",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "„natürlichen Verlust“ oder eine Undichtigkeit ent … Bei Verdacht auf Undichtigkeiten darf das System nicht einfach wieder mit Kältemittel befüllt werden."
+  },
+  {
+   "key": "ek-klUV",
+   "t": "Lecksuche mit Kontrastmittel",
+   "v": null,
+   "u": null,
+   "text": "Kontrastmittel kann bei befüllter Anlage eingebracht werden; Einsatz dokumentieren; UV-Lampe macht es sichtbar",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "bei befüllter Anlage eingebracht werden. … UV-Lampe sichtbar gemacht. … Dokumentieren Sie den Einsatz vom Kontrastmittel im Fahrzeug."
+  },
+  {
+   "key": "ek-klElektr",
+   "t": "Elektronische Lecksuche",
+   "v": null,
+   "u": null,
+   "text": "Signalton, erkennt halogene Gase, auch Verdampferundichtigkeit",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Zeigt die Lecks über einen Signalton an. Erkennt halogene Gase … (z. B. Verdampferundichtigkeit)"
+  },
+  {
+   "key": "ek-klFormier",
+   "t": "Formiergas 95 % Stickstoff, 5 % Wasserstoff",
+   "v": null,
+   "u": null,
+   "text": "leere Anlage füllen, Sensor oberhalb langsam vorbeiführen, weil Wasserstoff leichter als Luft ist",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Zum Auffinden von Undichtigkeiten wird das leere Klimasys … Gemisch aus 95 % Stickstoff und … 5 % Wasserstoff, gefüllt. … Da Wasserstoff leichter ist als Luft, muss der Sensor dabei … oberhalb der vermuteten Undichtigkeit"
+  },
+  {
+   "key": "ek-klN2",
+   "t": "Dichtigkeitsprüfung mit Stickstoff",
+   "v": 12,
+   "u": "bar",
+   "text": null,
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "Stickstoff gefüllt (max. 12 bar). … Mithilfe dieser Methode lassen sich nur größere Leckagen … gänglichen Stellen auffinden."
+  },
+  {
+   "key": "ek-klDicht",
+   "t": "Dichtmittel",
+   "v": null,
+   "u": null,
+   "text": "keine gesetzeskonforme und dauerhafte Reparatur; Gefahr für das Klimaservicegerät",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "besteht die Gefahr, dass das Dicht … im Inneren des Klimaservicegeräts reagiert … Letztendlich stellt die Verwendung von Dichtmitteln bei einer undichten Klimaanlage keine gesetzeskonforme und dauerhafte Reparaturmethode dar."
+  },
+  {
+   "key": "ek-klA3",
+   "t": "Verdampferfühler plausibilisieren (Beispiel Audi A3)",
+   "v": null,
+   "u": null,
+   "text": "defekter Verdampferfühler lässt Verdampfer zufrieren; bei ausgeschalteter Anlage Innenraum- und Verdampferfühler vergleichen; Stecker auf Korrosion",
+   "s": "belegt",
+   "q": "ek-kl-hella-a3",
+   "zitat": "Durch den defekten Temperatursensor friert die Verdampferoberfläche zu … bei ausgeschalteter Klimaanlage, miteinander verglichen werden. … (Innenraum 20° und Verdampfer 30° C) … Korrosion der Steckerkontakte"
+  },
+  {
+   "key": "ek-klMazda",
+   "t": "Eis an der Niederdruckleitung (Beispiel Mazda 3)",
+   "v": null,
+   "u": null,
+   "text": "Kälteleistung lässt bei langer Fahrt nach; Verdampfer friert zu; Niederdruckleitung mit Eis",
+   "s": "belegt",
+   "q": "ek-kl-hella-mazda",
+   "zitat": "Ursache hierfür kann das Zufrieren des Klimaverdampfers sein. Ein weiteres Merkmal für diese Problematik kann eine mit Eisschicht bedeckte Niederdruckleitung sein."
+  },
+  {
+   "key": "ek-klGeruch",
+   "t": "Verdampfer verschmutzt: Geruch",
+   "v": null,
+   "u": null,
+   "text": "Geruchsbildung, reduzierte Kühlleistung; Reinigung und Desinfektion des Verdampfers, Innenraumfilter",
+   "s": "belegt",
+   "q": "ek-kl-mahle-schaden",
+   "zitat": "Verdampfer verschmutzt … Geruchsbildung im Innenraum … Deutlich überzogenes Wechselintervall des Innenraumfilters … Reinigung und Desinfektion des Verdampfers mit Alkohol-Reiniger."
+  },
+  {
+   "key": "ek-klKeime",
+   "t": "Keime am Verdampfer",
+   "v": null,
+   "u": null,
+   "text": "im Kondenswasser der Verdampferlamellen siedeln sich Bakterien und Pilze an",
+   "s": "belegt",
+   "q": "ek-kl-mahle",
+   "zitat": "In seinen Lamellen bildet sich Kondenswasser. Mit der Zeit nisten sich hier Bakterien, Pilze und Mikroorganismen ein."
+  },
+  {
+   "key": "ek-klSuess",
+   "t": "Süßlicher Geruch: Heizungswärmetauscher",
+   "v": null,
+   "u": null,
+   "text": "beschlagene Scheiben, süßlicher Geruch, Schmierfilm an der Frontscheibe: Innenraumwärmetauscher undicht",
+   "s": "belegt",
+   "q": "ek-kl-mahle-schaden",
+   "zitat": "Innenraumwärmetauscher … Beschlagene Scheiben, süßlicher Geruch im Fahrzeug … Schmierfilm innen an Frontscheibe … Undichtheit, Korrosion"
+  }
+ ],
+ "themen": [
+  {
+   "id": "ek-klima",
+   "titel": "Fahrzeug-Klimatechnik: Kältekreis und Diagnose",
+   "gebiet": "Elektronik",
+   "bereich": "elektronik",
+   "hv": true,
+   "quellen": [
+    "ek-kl-mahle",
+    "ek-kl-mahle-druck",
+    "ek-kl-mahle-schaden",
+    "ek-kl-hella-ac",
+    "ek-kl-hella-a3",
+    "ek-kl-hella-mazda",
+    "ek-kl-honeywell",
+    "ek-kl-chemours",
+    "ek-kl-uba-r1234yf",
+    "ek-kl-uba-r744",
+    "ek-kl-uba-texte64",
+    "ek-kl-bitzer",
+    "ek-kl-fluke",
+    "ek-kl-patent-akku"
+   ],
+   "funktion": "<p>Eine Klimaanlage erzeugt keine „Kälte“, sie <b>transportiert Wärme</b> aus dem Innenraum nach außen. Träger ist das <b>Kältemittel</b>, das im geschlossenen Kreislauf ständig zwischen flüssig und gasförmig wechselt. Beim <b>Verdampfen</b> (flüssig wird gasförmig) nimmt es viel Wärme auf, die <b>Verdampfungswärme</b>; Honeywell nennt für R1234yf 180,25 kJ/kg bei 1 atm. Beim <b>Kondensieren</b> (Verflüssigen, gasförmig wird flüssig) gibt es Wärme ab. Im <b>Verdampfer</b> entzieht das Kältemittel so der Luft, die das Gebläse in den Innenraum drückt, Wärme; im <b>Kondensator</b> gibt es die Wärme an die Umgebung ab (MAHLE).</p><h3>Druck bestimmt die Siedetemperatur</h3><p>Solange Flüssigkeit und Dampf gemeinsam vorliegen (Sättigung), gehört zu jedem Druck genau eine Siedetemperatur: Je höher der Druck, desto höher liegt sie. Diese Zuordnung heißt <b>Dampfdruckkurve</b>. Werte für R1234yf aus der Sättigungstabelle des Honeywell-Datenblatts (Druck absolut):</p><table class='tab'><thead><tr><th>Siedetemperatur</th><th>Druck absolut</th></tr></thead><tbody><tr><td>−29,5 °C</td><td>1,01 bar (Siedepunkt bei Luftdruck)</td></tr><tr><td>0 °C</td><td>3,16 bar</td></tr><tr><td>20 °C</td><td>5,92 bar</td></tr><tr><td>50 °C</td><td>13,02 bar</td></tr></tbody></table><p>Darum arbeitet der Kreislauf mit zwei Druckniveaus: Auf der <b>Niederdruckseite</b> ist der Druck so niedrig, dass das Kältemittel schon bei niedriger Temperatur siedet und der wärmeren Luft am Verdampfer Wärme entzieht. Auf der <b>Hochdruckseite</b> ist er so hoch, dass es bei einer Temperatur über der Außentemperatur kondensiert und Wärme abgeben kann. R1234yf hat laut Chemours eine ähnliche Dampfdruckkurve wie R134a.</p><h3>Manometer zeigen Überdruck</h3><p>Werkstattmanometer messen gegen den Luftdruck (<b>Überdruck</b>, Manometerdruck). Es gilt: Absolutdruck = Überdruck + Luftdruck (Fluke). Eine leere Anlage zeigt deshalb 0 bar. Bei ausgeschalteter Anlage zeigen Hoch- und Niederdruck denselben Wert, bei 20 °C etwa 5 bar – das beweist nur, dass Kältemittel in der Anlage ist, nicht wie viel (MAHLE).</p><h3>Der Kreislauf als Blockschema</h3><ol><li><b>Verdichter</b> (Klimakompressor): verdichtet das gasförmige Kältemittel, das sich dabei stark erhitzt.</li><li><b>Kondensator</b> (Verflüssiger): Das heiße Gas gibt Wärme ab und wird flüssig.</li><li><b>Filter-Trockner</b>: hält Verunreinigungen zurück und entzieht Feuchtigkeit.</li><li><b>Expansionsventil</b>: Hier wird der Druck abgebaut.</li><li><b>Verdampfer</b>: Das Kältemittel verdampft, kühlt die Luft und strömt gasförmig zurück zum Verdichter.</li></ol><p>Die <b>Hochdruckseite</b> reicht vom Verdichter bis zum Expansionsventil, die <b>Niederdruckseite</b> vom Expansionsventil zurück zum Verdichter (Hella).</p><h3>Kurz gemerkt</h3><ul><li>Verdampfen nimmt Wärme auf, Kondensieren gibt sie ab.</li><li>Im Nassdampf gehört zu jedem Druck eine Siedetemperatur (Dampfdruckkurve).</li><li>Manometer zeigen Überdruck: Absolutdruck = Überdruck + Luftdruck.</li><li>Gleicher Ruhedruck auf beiden Seiten heißt nur: Kältemittel ist drin.</li></ul>",
+   "aufbau": "<h3>Stationen im Detail</h3><table class='tab'><thead><tr><th>Bauteil</th><th>Aufgabe laut MAHLE</th></tr></thead><tbody><tr><td>Verdichter</td><td>saugt Gas vom Verdampfer an und verdichtet es; einzige bewegliche Teile des Kreislaufs, vom umlaufenden Öl geschmiert und gekühlt</td></tr><tr><td>Kondensator</td><td>Gas tritt oben ein, gibt Wärme ab und verlässt ihn unten flüssig; der Lüfter unterstützt</td></tr><tr><td>Filter-Trockner</td><td>hygroskopisches (wasseranziehendes) Trockenmittel bindet Feuchtigkeit, bis es gesättigt ist; der untere Teil speichert Kältemittel gegen Druckschwankungen</td></tr><tr><td>Expansionsventil</td><td>Trennpunkt zwischen Hoch- und Niederdruck; wird das Kältemittel am Verdampferende wärmer, öffnet es weiter, damit nur Gas zum Verdichter gelangt</td></tr><tr><td>Verdampfer</td><td>Wärmetauscher im Luftstrom des Gebläses; an seinen Lamellen bildet sich Kondenswasser</td></tr></tbody></table><p><b>Variante Festdrossel:</b> Manche Anlagen haben statt des Expansionsventils eine <b>Festdrossel</b> (Orifice Tube, fester verengter Querschnitt) und statt des Filter-Trockners einen <b>Akkumulator</b>. Dieser erhält vom Verdampfer kommendes Kältemittel mit flüssigem und gasförmigem Anteil, trennt beide Phasen und trocknet das Gas (Patentschrift EP 1 132 696 A1).</p><h3>Verdichter: Bauarten und Regelung</h3><p>Bauarten sind Kolben- (mit Taumelscheibe), Scroll- und Flügelzellenverdichter; den elektrischen Verdichter erkennt man an der fehlenden Riemenscheibe (MAHLE). Klassisch wird über das Ein- und Ausschalten der <b>Magnetkupplung</b> und ein internes mechanisches Regelventil geregelt. <b>Extern geregelte</b> Verdichter haben keine Magnetkupplung und laufen ständig mit; das Klimasteuergerät bestimmt über ein pulsweitenmoduliert (PWM) angesteuertes Regelventil das Hubvolumen, unter anderem abhängig von Außen- und Wunschtemperatur, Hoch- und Niederdruck, Drehzahl und Motorlast. Bei ausgeschalteter Klimaanlage regelt er auf wenige Prozent herunter; eine <b>Überlastsicherung</b> in der Riemenscheibe trennt bei Blockieren. Elektrische Hochvolt-Verdichter regeln über die Drehzahl; die üblichen PAG-Öle isolieren dort nicht ausreichend, laut MAHLE wird in der Regel POE-Öl verwendet; Arbeiten daran nur mit Qualifikation und nach Herstellervorgabe (siehe Thema „DC/DC-Wandler, 12-V-Bordnetz und HV-Nebenverbraucher“).</p><h3>Sensoren und Klimaautomatik</h3><p>Ein <b>Druckschalter</b> auf der Hochdruckseite schaltet laut MAHLE bei ca. 26–33 bar ab und bei ca. 2 bar ebenfalls (Schmierungsmangel droht); ein Trinary-Schalter schaltet zusätzlich den Lüfter. Der <b>Verdampfertemperaturfühler</b> und das Expansionsventil verhindern, dass die Verdampferoberfläche unter +0,5 °C fällt und vereist. Die <b>Klimaautomatik</b> ist ein Regelkreis: Der Innenraumtemperaturfühler liefert den Istwert, der mit der Wunschtemperatur verglichen wird (Themen „Mess-, Steuer- und Regeltechnik“ und „Komfortsysteme, Wegfahrsperre und eCall“).</p><h3>R1234yf und R744 (CO2)</h3><table class='tab'><thead><tr><th></th><th>R1234yf</th><th>R744</th></tr></thead><tbody><tr><td>Druck</td><td>ähnlich R134a</td><td>Auslegung bis 135 bar (UBA)</td></tr><tr><td>Wärmeabgabe</td><td>Kondensator</td><td>über ca. 31 °C keine Verflüssigung: <b>Gaskühler</b>; dazu Akkumulator und innerer Wärmetauscher</td></tr><tr><td>Öl</td><td>speziell für R1234yf formulierte PAG-Öle; PAG ist hygroskopisch</td><td>nach Herstellervorgabe</td></tr><tr><td>Sicherheit</td><td>gering brennbar (A2L), etwa 4-mal schwerer als Luft</td><td>nicht brennbar, geruchlos, schwerer als Luft, erstickend</td></tr></tbody></table><h3>Kurz gemerkt</h3><ul><li>Expansionsventil oder Festdrossel trennen Hoch- und Niederdruck.</li><li>Filter-Trockner sitzt auf der Hochdruckseite, Akkumulator nach dem Verdampfer.</li><li>Extern geregelte Verdichter: Hubvolumen über PWM-Regelventil, keine Kupplung.</li><li>R744 braucht einen Gaskühler und verträgt sehr hohe Drücke.</li></ul>",
+   "fehler": "<p><b>Strategie:</b> Zuerst Kältemittelart klären (Thema „Kältemittel, Klimaservice und Fahrzeuge mit Gas- oder HV-Antrieb“), dann nach dem MAHLE-Ablauf: Motor starten und Gebläsestufen durchschalten, Temperatur auf maximale Kühlung, prüfen ob der Verdichter zugeschaltet wird, einige Minuten bei mittlerer Gebläsestufe laufen lassen und die Luft an der Mitteldüse messen, Hoch- und Niederdruck bei 2000–2500 1/min messen, das Druckbild bewerten. MAHLE-Richtwerte (Expansionsventil, 20 °C, kälteste Stufe): Hochdruck 12–15 bar, Niederdruck 1,5–2,1 bar, Mitteldüse +2 bis +8 °C. Maßgeblich sind die Herstellervorgaben.</p><table class='tab'><thead><tr><th>Druckbild</th><th>Beobachtung</th><th>naheliegende Ursache</th></tr></thead><tbody><tr><td>beide niedrig</td><td>Luft wärmer, z. B. Niederdruck ca. 0 bar, Hochdruck schwankt 7–12 bar</td><td>Unterfüllung: Leck oder lange kein Service</td></tr><tr><td>beide hoch</td><td>Hochdruck sinkt, wenn der Kondensator mit Wasser gekühlt wird</td><td>Kondensator verschmutzt, Lüfter defekt, Überfüllung</td></tr><tr><td>Hochdruck hoch, Niederdruck niedrig</td><td>Eis an Flüssigkeitsleitung oder Filter-Trockner</td><td>Verstopfung</td></tr><tr><td>beide gleich (etwa 5 bar), Verdichter soll laufen</td><td>keine Kühlleistung</td><td>Verdichter defekt oder nicht angesteuert</td></tr><tr><td>normal, aber ungleichmäßig</td><td>Luft wärmer</td><td>Feuchtigkeit, Expansionsventil</td></tr></tbody></table><p><b>Messort beachten:</b> Liegt der Serviceanschluss hinter einer Verstopfung, ist der Hochdruck höher als angezeigt; dann Temperaturen an Bauteilen messen (MAHLE). Ein zugesetzter Filter-Trockner kann beide Drücke deutlich zu niedrig zeigen, die Leitung zum Expansionsventil ist außen vereist.</p><dl><dt>Verdampfer vereist, Kühlung lässt bei langer Fahrt nach</dt><dd>Niederdruckleitung mit Eis (Hella). Verdampfertemperaturfühler plausibilisieren: Bei ausgeschalteter Anlage müssen Innenraum- und Verdampferfühler ähnliche Werte zeigen; Stecker auf Korrosion prüfen.</dd><dt>Extern geregelter Verdichter regelt nicht</dt><dd>Steuerstrom zum Regelventil (Beispiel Audi A3: bei kältester Einstellung ca. 0,65 A, Regelbetrieb ca. 0,3 A) oder PWM-Signal mit dem Oszilloskop prüfen. Ändert sich die Ansteuerung plausibel, aber nicht Druck und Ausblastemperatur, ist wahrscheinlich der Verdichter defekt.</dd><dt>Feuchtigkeit</dt><dd>Expansionsventil oder Festdrossel können vereisen; mit Kältemittel und Öl bilden sich Säuren, die Schläuche und O-Ringe porös machen. Rotes Öl deutet auf Feuchtigkeit, schwarzes auf defekten Verdichter, silbergraues auf Metallabrieb.</dd><dt>Muffiger Geruch</dt><dd>Bakterien und Pilze in den feuchten Lamellen des Verdampfers: Innenraumfilter tauschen, Verdampfer reinigen und desinfizieren. Süßlicher Geruch mit Schmierfilm an der Scheibe deutet dagegen auf einen undichten Heizungswärmetauscher.</dd></dl><h3>Lecksuche</h3><p>Bis zu 10 % Kältemittel können pro Jahr entweichen; deshalb klären, ob natürlicher Verlust oder ein Leck vorliegt. Verfahren: <b>UV-Kontrastmittel</b> (auch in die befüllte Anlage, Einsatz dokumentieren) und UV-Lampe; <b>elektronischer Lecksucher</b> für halogene Gase, auch am Verdampfer; <b>Formiergas</b> (95 % Stickstoff, 5 % Wasserstoff) in der leeren Anlage, Sensor langsam oberhalb führen; Stickstoff bis 12 bar mit Schaum nur für größere Lecks. Dichtmittel ist keine dauerhafte Reparatur.</p><h3>Kurz gemerkt</h3><ul><li>Erst Kälteleistung und Druckbild, dann Bauteile tauschen.</li><li>Gleiche Drücke bei laufendem Verdichter: Er fördert nicht.</li><li>Manometer messen nur am Serviceanschluss, Temperaturen zeigen Engstellen.</li><li>Kältemittelmangel heißt Leck suchen, nicht nur nachfüllen.</li></ul>",
+   "faelle": [
+    {
+     "id": "ek-kl-1",
+     "titel": "Wo die Wärme aufgenommen wird",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt: „Wo genau nimmt die Klimaanlage die Wärme aus der Luft auf, die in den Innenraum strömt?“",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Im Verdampfer, weil das Kältemittel dort verdampft und dafür Wärme braucht"
+      },
+      {
+       "id": "b",
+       "text": "Im Kondensator, weil das Kältemittel dort flüssig wird und Kälte an die Luft abgibt",
+       "warum": "Im Kondensator gibt das Kältemittel Wärme an die Umgebung ab; „Kälte abgeben“ gibt es physikalisch nicht."
+      },
+      {
+       "id": "c",
+       "text": "Im Verdichter, weil sich das Gas beim Verdichten abkühlt und die Luft vorkühlt",
+       "warum": "Beim Verdichten erhitzt sich das Gas stark, es kühlt dort nichts."
+      },
+      {
+       "id": "d",
+       "text": "Im Filter-Trockner, weil das Trockenmittel der Innenraumluft Wärme entzieht",
+       "warum": "Der Filter-Trockner entzieht dem Kältemittel Feuchtigkeit, er hat keinen Kontakt zur Innenraumluft."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Beim Verdampfen nimmt ein Stoff Verdampfungswärme auf. Das Kältemittel verdampft im Verdampfer bei niedrigem Druck und entzieht dabei der vom Gebläse geförderten Luft Wärme. Im Kondensator wird diese Wärme an die Umgebung abgegeben (MAHLE, Hella)."
+    },
+    {
+     "id": "ek-kl-2",
+     "titel": "Stationen des Kältekreises",
+     "typ": "reihenfolge",
+     "stufe": 1,
+     "symptom": "Bringe die Stationen einer Klimaanlage mit Expansionsventil in Strömungsrichtung des Kältemittels, beginnend beim Verdichter.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Verdichter: verdichtet das gasförmige Kältemittel"
+      },
+      {
+       "id": "s2",
+       "text": "Kondensator: Gas gibt Wärme ab und wird flüssig"
+      },
+      {
+       "id": "s3",
+       "text": "Filter-Trockner: entzieht Feuchtigkeit und hält Schmutz zurück"
+      },
+      {
+       "id": "s4",
+       "text": "Expansionsventil: Druck wird abgebaut"
+      },
+      {
+       "id": "s5",
+       "text": "Verdampfer: Kältemittel verdampft und kühlt die Luft"
+      }
+     ],
+     "erklaerung": "Hella beschreibt den Weg: Kompressor, Kondensator, Filter-Trockner als „nächste Station“, Expansionsventil, Verdampfer und zurück zum Kompressor. Der Filter-Trockner sitzt auf der Hochdruckseite im flüssigen Kältemittel, das Expansionsventil ist vor dem Verdampfer montiert."
+    },
+    {
+     "id": "ek-kl-3",
+     "titel": "Grenze zwischen zwei Druckniveaus",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "An welchem Bauteil wird im Kreislauf mit Expansionsventil der Druck vom Hochdruck auf den Niederdruck abgebaut?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Am Kondensator, weil das Kältemittel dort abkühlt und dadurch an Druck verliert",
+       "warum": "Im Kondensator ändert sich der Zustand, der Druck bleibt aber auf Hochdruckniveau; er gehört zur Hochdruckseite."
+      },
+      {
+       "id": "b",
+       "text": "Am Expansionsventil vor dem Verdampfer, es trennt Hoch- und Niederdruckseite"
+      },
+      {
+       "id": "c",
+       "text": "Am Filter-Trockner, weil das Trockenmittel den Durchfluss bremst und so drosselt",
+       "warum": "Der Filter-Trockner ist kein Drosselorgan; ein Druckabfall dort ist ein Fehler (Verstopfung)."
+      },
+      {
+       "id": "d",
+       "text": "Am Verdampfer, weil der Druck erst beim Verdampfen der Flüssigkeit sinkt",
+       "warum": "Der Verdampfer liegt schon auf der Niederdruckseite; der Druck wurde vorher am Expansionsventil abgebaut."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut MAHLE ist das Expansionsventil der Trennpunkt zwischen Hoch- und Niederdruck und vor dem Verdampfer montiert. Hella ordnet die Strecke vom Kompressor bis zum Expansionsventil der Hochdruckseite zu. Bei Anlagen mit Festdrossel übernimmt die Drossel diese Aufgabe."
+    },
+    {
+     "id": "ek-kl-4",
+     "titel": "Was das Manometer anzeigt",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Was zeigt das Manometer einer Klimaservicestation an, wenn es an einer Anlage 2 bar anzeigt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Den absoluten Druck, also gemessen gegenüber dem luftleeren Raum",
+       "warum": "Werkstattmanometer messen gegen den Luftdruck; der Absolutdruck wäre um den Luftdruck höher."
+      },
+      {
+       "id": "b",
+       "text": "Die Füllmenge, weil mehr Kältemittel immer einen höheren Druck ergibt",
+       "warum": "Solange Flüssigkeit und Dampf vorliegen, hängt der Druck von der Temperatur ab, nicht von der Menge."
+      },
+      {
+       "id": "c",
+       "text": "Den Überdruck, also den Druck über dem gerade herrschenden Luftdruck"
+      },
+      {
+       "id": "d",
+       "text": "Den Unterschied zwischen dem Hochdruck und dem Niederdruck der Anlage",
+       "warum": "Jedes Manometer misst eine Seite für sich; die Differenz müsste man selbst bilden."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Ein Manometer misst den Überdruck gegenüber dem Atmosphärendruck. Der Absolutdruck ist die Summe aus Luftdruck und Manometerwert (Fluke). Deshalb zeigt eine leere Anlage 0 bar."
+    },
+    {
+     "id": "ek-kl-5",
+     "titel": "Ruhedruck aus der Tabelle",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Eine R1234yf-Anlage steht ausgeschaltet über Nacht in der Halle, alle Bauteile haben 20 °C. Laut Sättigungstabelle (Honeywell) beträgt der Druck bei 20 °C 591,7 kPa absolut. Der Luftdruck beträgt 1,01 bar. Welchen Wert in bar zeigen die Manometer? Runde auf eine Nachkommastelle.",
+     "einheit": "bar",
+     "wert": 4.9,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 5.9,
+       "warum": "Absolutdruck abgelesen, aber den Luftdruck nicht abgezogen."
+      },
+      {
+       "wert": 59.2,
+       "warum": "Falsch umgerechnet: 100 kPa sind 1 bar, nicht 10 kPa."
+      },
+      {
+       "wert": 6.9,
+       "warum": "Luftdruck addiert statt abgezogen."
+      }
+     ],
+     "erklaerung": "591,7 kPa = 5,917 bar absolut. Überdruck = Absolutdruck − Luftdruck = 5,917 − 1,01 = 4,907 bar, gerundet 4,9 bar. Das passt zum MAHLE-Richtwert „etwa 5 bar bei 20 °C“. Der Ruhedruck beweist nur, dass Kältemittel in der Anlage ist, nicht wie viel."
+    },
+    {
+     "id": "ek-kl-6",
+     "titel": "Verdampfungstemperatur aus dem Niederdruck",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: An einer laufenden R1234yf-Anlage zeigt das Niederdruckmanometer 2,6 bar, der Luftdruck beträgt 1,01 bar. Auszug aus der Sättigungstabelle (Druck absolut): −6 °C 256,4 kPa; −4 °C 275,1 kPa; 0 °C 315,8 kPa; 2 °C 337,8 kPa; 4 °C 360,9 kPa; 6 °C 385,2 kPa. Bei welcher Temperatur in °C siedet das Kältemittel im Verdampfer ungefähr? Gib den nächstliegenden Tabellenwert an.",
+     "einheit": "°C",
+     "wert": 4,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": -6,
+       "warum": "Den Manometerwert (2,6 bar = 260 kPa) direkt in die Tabelle eingesetzt, ohne den Luftdruck zu addieren."
+      },
+      {
+       "wert": 2,
+       "warum": "Falscher Tabellenwert: 361 kPa liegt bei 360,9 kPa, nicht bei 337,8 kPa."
+      }
+     ],
+     "erklaerung": "Absolutdruck = 2,6 + 1,01 = 3,61 bar = 361 kPa. Der nächstliegende Tabellenwert ist 360,9 kPa bei 4 °C. Das Kältemittel siedet also bei etwa 4 °C. Wer den Überdruck direkt nimmt, landet bei etwa −6 °C und hält eine normale Anlage für vereisungsgefährdet."
+    },
+    {
+     "id": "ek-kl-7",
+     "titel": "Schwache Kühlung im Sommer",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kunde: „Die Klima kühlt kaum noch.“ Beispielwerte bei etwa 20 °C, kälteste Stufe: Hochdruck schwankt zwischen 7 und 12 bar, Niederdruck etwa 0 bar, Luft an der Mitteldüse deutlich wärmer als üblich. Was ist die naheliegende Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zu wenig Kältemittel in der Anlage, vor dem Befüllen ist eine Lecksuche fällig"
+      },
+      {
+       "id": "b",
+       "text": "Kondensator verschmutzt, die Wärme kann an der Front nicht mehr abgegeben werden",
+       "warum": "Schlechte Wärmeabgabe am Kondensator lässt beide Drücke steigen, nicht fallen."
+      },
+      {
+       "id": "c",
+       "text": "Anlage überfüllt, das überschüssige Kältemittel staut sich im Kondensator",
+       "warum": "Überfüllung zeigt zu hohe Drücke auf beiden Seiten."
+      },
+      {
+       "id": "d",
+       "text": "Verdichter defekt, er fördert nicht mehr und beide Seiten zeigen den Ruhedruck",
+       "warum": "Ein Verdichter, der nicht fördert, zeigt auf beiden Seiten etwa gleiche Drücke, keinen Unterschied."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Das MAHLE-Druckdiagnoseposter beschreibt genau dieses Bild (Hochdruck 7–12 bar schwankend, Niederdruck ca. 0 bar) als „zu wenig Kältemittel“. Häufige Ursachen sind lange kein Service oder eine Undichtheit; vor dem Neubefüllen muss geklärt werden, ob ein Leck vorliegt."
+    },
+    {
+     "id": "ek-kl-8",
+     "titel": "Hohe Drücke im Stand",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beide Drücke sind deutlich zu hoch, die Ausblasluft ist zu warm. Wenn du den Kondensator mit Wasser besprühst, sinkt der Hochdruck deutlich. Was prüfst du als Nächstes?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kältemittel nachfüllen, weil zu wenig Kältemittel den Hochdruck steigen lässt",
+       "warum": "Kältemittelmangel lässt beide Drücke fallen; Nachfüllen würde den Druck weiter erhöhen."
+      },
+      {
+       "id": "b",
+       "text": "Verdampfertemperaturfühler tauschen, weil er den Verdichter nicht abschaltet",
+       "warum": "Der Fühler schützt den Verdampfer vor Vereisung; er erklärt nicht, warum Wasserkühlung am Kondensator hilft."
+      },
+      {
+       "id": "c",
+       "text": "Kondensatorlüfter und Kondensatorlamellen auf Funktion und Verschmutzung"
+      },
+      {
+       "id": "d",
+       "text": "Filter-Trockner tauschen, weil eine Verstopfung den Hochdruck steigen lässt",
+       "warum": "Eine Verstopfung zeigt sich durch niedrigen Niederdruck und Eis am Filter-Trockner, nicht durch zwei hohe Drücke."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Sinkt der Hochdruck bei zusätzlicher Wasserkühlung, fehlt Wärmeabgabe am Kondensator. MAHLE nennt dafür verschmutzten Kondensator und Lüfterprobleme, daneben zu viel Kältemittel. Lüfter und Lamellen sind schnell geprüft; erst danach wird die Füllmenge kontrolliert."
+    },
+    {
+     "id": "ek-kl-9",
+     "titel": "Kühlung lässt auf langer Fahrt nach",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach langer Autobahnfahrt mit voller Kühlung lässt die Kälteleistung nach, die Niederdruckleitung ist mit Eis bedeckt. Im Messwertblock nach einer Nacht Standzeit, Anlage aus: Innenraumfühler 20 °C, Verdampferfühler 30 °C. Welche Ursache ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Innenraumfühler verschmutzt, deshalb regelt die Automatik dauernd auf zu kalt",
+       "warum": "Den Frostschutz übernimmt der Verdampferfühler; nach Standzeit ist 30 °C am Verdampfer in einem 20 °C warmen Auto unplausibel."
+      },
+      {
+       "id": "b",
+       "text": "Kondensatorlüfter defekt, dadurch steigt der Druck und der Verdampfer vereist",
+       "warum": "Ein defekter Lüfter lässt die Drücke steigen und die Kühlung schwächer werden, er lässt den Verdampfer nicht zufrieren."
+      },
+      {
+       "id": "c",
+       "text": "Feuchtigkeit im Kreislauf, das Wasser gefriert im Expansionsventil",
+       "warum": "Feuchtigkeit erklärt nicht, warum zwei Fühler im Stillstand 10 K auseinander liegen."
+      },
+      {
+       "id": "d",
+       "text": "Verdampferfühler oder sein Stecker liefert einen zu warmen Wert"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Nach Standzeit müssen beide Fühler etwa gleiche Werte zeigen. Hella beschreibt diesen Plausibilitätstest: Ein deutlicher Unterschied weist auf einen defekten Verdampferfühler hin, dann den Stecker auf Korrosion prüfen. Meldet der Fühler zu warm, schützt die Regelung den Verdampfer nicht mehr und er friert zu."
+    },
+    {
+     "id": "ek-kl-10",
+     "titel": "Verdichter ohne Kupplung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Beispielwerte: Extern geregelter Verdichter ohne Magnetkupplung. Mit dem Oszilloskop am Regelventil: Stufe LO etwa 75 % Tastverhältnis, Stufe HIGH deutlich weniger. Hoch- und Niederdruck bleiben dabei etwa gleich und die Ausblastemperatur ändert sich nicht. Was ist am wahrscheinlichsten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das Klimasteuergerät steuert das Regelventil nicht an",
+       "warum": "Das Signal ändert sich plausibel mit der Einstellung, also steuert das Steuergerät an."
+      },
+      {
+       "id": "b",
+       "text": "Der Verdichter selbst ist defekt, etwa ein klemmendes Regelventil"
+      },
+      {
+       "id": "c",
+       "text": "Die Magnetkupplung ist durchgebrannt und überträgt keine Kraft",
+       "warum": "Ein kupplungsloser Verdichter hat keine Magnetkupplung."
+      },
+      {
+       "id": "d",
+       "text": "Die Bordspannung ist zu niedrig, das PWM-Signal ist deshalb ungültig",
+       "warum": "Ein Rechtecksignal mit veränderlichem Tastverhältnis ist vorhanden; die Spannung allein erklärt keine fehlende Wirkung."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "MAHLE: Erfolgt eine plausible Änderung der Signale, aber keine Änderung der Ausblastemperatur, liegt wahrscheinlich ein Defekt des Klimakompressors vor. Gleiche Drücke auf beiden Seiten zeigen, dass er nicht fördert. Metallabrieb kann das innere Regelventil zusetzen."
+    },
+    {
+     "id": "ek-kl-11",
+     "titel": "Prüfgas am Kreislauf",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Die leere Anlage wurde mit Formiergas (95 % Stickstoff, 5 % Wasserstoff) gefüllt. Wie führst du den elektronischen Lecksucher?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Langsam unterhalb der Verbindungen, weil das Prüfgas schwerer als Luft ist",
+       "warum": "Der nachgewiesene Wasserstoff ist leichter als Luft und steigt auf."
+      },
+      {
+       "id": "b",
+       "text": "Langsam oberhalb der Verbindungen, weil Wasserstoff leichter als Luft ist"
+      },
+      {
+       "id": "c",
+       "text": "Rasch an allen Bauteilen entlang, weil sich das Gas sofort verflüchtigt",
+       "warum": "MAHLE verlangt ausdrücklich langsames Vorbeiführen."
+      },
+      {
+       "id": "d",
+       "text": "Nur an den Serviceanschlüssen, weil das Prüfgas nur dort austreten kann",
+       "warum": "Formiergas tritt an jeder Undichtheit aus; alle Verbindungen und Bauteile werden abgesucht."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut MAHLE muss der Sensor langsam oberhalb der vermuteten Undichtigkeit geführt werden, da Wasserstoff leichter ist als Luft. Nach der Lecksuche darf das Formiergas an die Umgebung abgegeben werden."
+    },
+    {
+     "id": "ek-kl-12",
+     "titel": "Prüfung der Kälteleistung",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte der Kälteleistungsprüfung nach dem MAHLE-Ablauf in die richtige Reihenfolge.",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Motor starten und Gebläsestufen durchschalten"
+      },
+      {
+       "id": "s2",
+       "text": "Temperaturwahl auf maximale Kühlung stellen"
+      },
+      {
+       "id": "s3",
+       "text": "Prüfen, ob der Verdichter zugeschaltet wird"
+      },
+      {
+       "id": "s4",
+       "text": "Mehrere Minuten bei mittlerer Gebläsestufe laufen lassen, Mitteldüse messen"
+      },
+      {
+       "id": "s5",
+       "text": "Hoch- und Niederdruck bei 2000–2500 1/min ablesen"
+      },
+      {
+       "id": "s6",
+       "text": "Druckbild mit der Fehlersuchtabelle bewerten"
+      }
+     ],
+     "erklaerung": "Ohne Gebläse gibt es keinen Luftstrom über den Verdampfer, ohne Kühlanforderung schaltet der Verdichter nicht zu. Erst im eingeschwungenen Zustand sind Ausblastemperatur und Drücke aussagekräftig. Die Bewertung kommt zuletzt, weil sie alle Messwerte braucht (MAHLE-Ablaufdiagramm)."
+    },
+    {
+     "id": "ek-kl-13",
+     "titel": "Abgesaugte Menge bewerten",
+     "typ": "zahl",
+     "stufe": 3,
+     "symptom": "Rechenbeispiel: Laut Herstellervorgabe beträgt die Füllmenge 520 g (Beispielwert). Die Klimaservicestation saugt 380 g ab. Der letzte Klimaservice war vor einem Jahr. Wie viel Prozent der Sollmenge fehlen? Runde auf eine Nachkommastelle.",
+     "einheit": "%",
+     "wert": 26.9,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 36.8,
+       "warum": "Fehlmenge auf die abgesaugte Menge statt auf die Sollmenge bezogen."
+      },
+      {
+       "wert": 73.1,
+       "warum": "Den Anteil der vorhandenen Menge berechnet, nicht den fehlenden."
+      }
+     ],
+     "erklaerung": "Fehlmenge = 520 − 380 = 140 g. Anteil = 140 / 520 × 100 = 26,92 %, gerundet 26,9 %. MAHLE nennt bis zu 10 % natürlichen Verlust pro Jahr; 26,9 % nach einem Jahr ist deutlich mehr. Deshalb vor dem Befüllen eine Lecksuche durchführen und den Kunden auf mögliche Folgeschäden am Verdichter hinweisen."
+    },
+    {
+     "id": "ek-kl-14",
+     "titel": "Leistung am Verdampfer",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel R1234yf: Flüssiges Kältemittel kommt mit 40 °C zum Expansionsventil (Enthalpie 254,9 kJ/kg), am Verdampferaustritt ist es gesättigter Dampf bei 0 °C (363,3 kJ/kg). Der Massenstrom beträgt 0,035 kg/s. Berechne die Kälteleistung Q = m · Δh in kW. Runde auf zwei Nachkommastellen.",
+     "einheit": "kW",
+     "wert": 3.79,
+     "toleranz": 0.02,
+     "fehlbilder": [
+      {
+       "wert": 3794,
+       "warum": "Ergebnis in Watt angegeben; kJ/s sind kW."
+      },
+      {
+       "wert": 6.31,
+       "warum": "Mit der Verdampfungswärme bei Luftdruck (180,25 kJ/kg) gerechnet statt mit der Enthalpiedifferenz."
+      },
+      {
+       "wert": 12.72,
+       "warum": "Mit der Enthalpie des Dampfs allein gerechnet statt mit der Differenz."
+      }
+     ],
+     "erklaerung": "Δh = 363,3 − 254,9 = 108,4 kJ/kg. Q = 0,035 kg/s × 108,4 kJ/kg = 3,794 kJ/s = 3,794 kW, gerundet 3,79 kW. Die Expansion ändert die Enthalpie nicht; nur im Verdampfer wird Wärme aufgenommen."
+    },
+    {
+     "id": "ek-kl-15",
+     "titel": "Kunde will nur nachfüllen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde kommt mit „Klima kühlt nicht mehr“. Die Anlage mit leistungsgeregeltem Verdichter ist stark unterfüllt. Er will nur nachfüllen lassen und nicht mehr zahlen. Wie gehst du vor?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Nachfüllen, da bis zu 10 % Verlust im Jahr normal sind und kein Risiko besteht",
+       "warum": "10 % pro Jahr erklären keine starke Unterfüllung; zudem drohen Verdichterschäden durch Schmierungsmangel."
+      },
+      {
+       "id": "b",
+       "text": "Verdichter ohne Rückfrage tauschen, weil geregelte Verdichter empfindlich sind",
+       "warum": "Tausch ohne Auftrag und ohne Befund ist nicht vertretbar; zuerst informieren und prüfen."
+      },
+      {
+       "id": "c",
+       "text": "Lecksuche verlangen, auf Verdichter-Vorschaden hinweisen, Wunsch festhalten"
+      },
+      {
+       "id": "d",
+       "text": "Dichtmittel einfüllen, damit der Kunde keine teure Lecksuche zahlen muss",
+       "warum": "Dichtmittel ist laut MAHLE keine gesetzeskonforme und dauerhafte Reparatur und gefährdet das Servicegerät."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Bei Verdacht auf Undichtigkeit darf nicht einfach befüllt werden. MAHLE empfiehlt, auf einen möglichen Verdichtertausch durch Vorschäden aus Schmierungsmangel hinzuweisen; leistungsgeregelte Verdichter sind besonders empfindlich. Wünscht der Kunde etwas anderes, wird das auf der Rechnung vermerkt oder schriftlich bestätigt. Zu Recht und Befüllen siehe Thema „Kältemittel, Klimaservice und Fahrzeuge mit Gas- oder HV-Antrieb“."
+    },
+    {
+     "id": "ek-kl-16",
+     "titel": "Altes Öl beim Verdichtertausch",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Beim Ausbau des defekten Verdichters ist das abgelassene Öl silbergrau mit feinen Metallpartikeln. Welcher Arbeitsumfang ist fachgerecht?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Neuen Verdichter einbauen und das abgelassene Öl wieder einfüllen",
+       "warum": "Das Öl enthält Abrieb; die Partikel würden den neuen Verdichter und das Expansionsventil schädigen."
+      },
+      {
+       "id": "b",
+       "text": "Kreislauf spülen, Expansionsventil und Filter-Trockner ersetzen"
+      },
+      {
+       "id": "c",
+       "text": "Verdichter, Filter-Trockner und Expansionsventil eingebaut mitspülen",
+       "warum": "Diese Bauteile lassen sich laut MAHLE nicht spülen und werden ersetzt."
+      },
+      {
+       "id": "d",
+       "text": "Nur den Verdichter tauschen, weil der Filter-Trockner Späne zurückhält",
+       "warum": "Abrieb verstopft Expansionsventile, Drosseln und Multiflow-Bauteile; ein Tausch ohne Spülen lässt ihn im System."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Graues Öl mit Metallpartikeln zeigt Abrieb. MAHLE: Der Kreislauf muss gespült, Expansionsventil und Filter-Trockner ersetzt und die Anlage nach Vorschrift evakuiert und mit Kältemittel und Öl befüllt werden. Verdichter, Filter-Trockner und Expansionsventil lassen sich nicht spülen. Ölmenge und Ölsorte nach Herstellervorgabe."
+    },
+    {
+     "id": "ek-kl-17",
+     "titel": "Druck und Temperatur bei CO2",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Prüfer fragt: „Warum kann man bei einer R744-Anlage an einem heißen Tag aus dem Hochdruck nicht wie bei R1234yf über die Dampfdruckkurve auf die Temperatur schließen?“ Welche Begründung ist richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Weil Manometer für R744 grundsätzlich den Absolutdruck anzeigen und nicht den Überdruck",
+       "warum": "Die Anzeigeart ändert nur den Bezugspunkt, nicht den physikalischen Zusammenhang."
+      },
+      {
+       "id": "b",
+       "text": "Weil CO2 bei keinem Druck flüssig werden kann und im ganzen Kreislauf ausschließlich als Gas umläuft",
+       "warum": "Unter etwa 31 °C ist CO2 als Flüssigkeit möglich; auf der Niederdruckseite verdampft es."
+      },
+      {
+       "id": "c",
+       "text": "Weil CO2 über dem kritischen Punkt nicht kondensiert und Druck und Temperatur unabhängig sind"
+      },
+      {
+       "id": "d",
+       "text": "Weil R744 brennbar ist und der Hochdruck deshalb von einem Druckbegrenzer gedrosselt wird",
+       "warum": "R744 ist nicht brennbar; ein Druckbegrenzer ändert nichts an der Druck-Temperatur-Beziehung."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Der kritische Punkt von CO2 liegt bei etwa 31 °C und 73,77 bar (UBA, Bitzer). Darüber ist keine herkömmliche Verflüssigung möglich; ein Gaskühler gibt die Wärme ab, und Druck und Temperatur sind voneinander unabhängig. Eine Dampfdruckkurve gilt nur, solange Flüssigkeit und Dampf gemeinsam vorliegen."
+    },
+    {
+     "id": "ek-kl-18",
+     "titel": "Günstige Lösung gewünscht",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Eine Kundin möchte für ihre undichte Klimaanlage die billigste Lösung: „Füllen Sie doch einfach ein Dichtmittel ein.“ Wie begründest du deine Antwort fachlich?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Dichtmittel einfüllen und danach mit Formiergas auf Dichtheit prüfen",
+       "warum": "Formiergas wird in die leere Anlage gefüllt; Dichtmittel bleibt trotzdem keine dauerhafte Reparatur."
+      },
+      {
+       "id": "b",
+       "text": "Dichtmittel ist bei R1234yf erlaubt, bei R134a aber nicht",
+       "warum": "Die Aussage von MAHLE gilt unabhängig von der Kältemittelart."
+      },
+      {
+       "id": "c",
+       "text": "Dichtmittel einfüllen, wenn sie schriftlich auf jede Gewährleistung verzichtet",
+       "warum": "Eine Unterschrift macht die Reparatur weder gesetzeskonform noch dauerhaft, und das Servicegerät bleibt gefährdet."
+      },
+      {
+       "id": "d",
+       "text": "Ablehnen: keine dauerhafte Reparatur, Gefahr für die Servicestation"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "MAHLE: Dichtmittel bei einer undichten Klimaanlage ist keine gesetzeskonforme und dauerhafte Reparaturmethode; beim Absaugen kann es im Klimaservicegerät reagieren und Blockaden verursachen, und es kann den Filter-Trockner verstopfen. Fachgerecht ist Lecksuche und Tausch des undichten Bauteils."
+    },
+    {
+     "id": "ek-kl-19",
+     "titel": "Geruch beim Einschalten",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Kundin: „Beim Einschalten der Klima riecht es muffig, und sie kühlt etwas schwächer.“ Der Innenraumfilter ist deutlich über dem Wechselintervall. Welche Ursache ist naheliegend?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Verschmutzter, mit Keimen besiedelter Verdampfer"
+      },
+      {
+       "id": "b",
+       "text": "Undichter Heizungswärmetauscher mit Kühlmittelaustritt",
+       "warum": "Ein undichter Wärmetauscher riecht süßlich und hinterlässt einen Schmierfilm an der Scheibe, nicht muffig."
+      },
+      {
+       "id": "c",
+       "text": "Gesättigter Filter-Trockner im Kältemittelkreis",
+       "warum": "Der Filter-Trockner liegt im geschlossenen Kreislauf und hat keinen Kontakt zur Innenraumluft."
+      },
+      {
+       "id": "d",
+       "text": "Verschmutzter Kondensator vor dem Motorkühler",
+       "warum": "Der Kondensator sitzt außen in der Front; er beeinflusst den Druck, nicht den Geruch im Innenraum."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "Am Verdampfer bildet sich Kondenswasser, darin siedeln sich Bakterien und Pilze an. MAHLE nennt Geruchsbildung und reduzierte Kühlleistung bei verschmutztem Verdampfer, oft mit überzogenem Filterwechsel. Abhilfe: Verdampfer reinigen und desinfizieren, hochwertigen Innenraumfilter einbauen."
+    },
+    {
+     "id": "ek-kl-20",
+     "titel": "Eis an der Flüssigkeitsleitung",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Nach einer Reparatur, bei der der Filter-Trockner nicht erneuert wurde, kühlt die Anlage kaum. Die Leitung zwischen Filter-Trockner und Expansionsventil ist außen vereist. Was ist die naheliegende Ursache?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kondensatorlüfter läuft nicht, der Hochdruck steigt zu stark an",
+       "warum": "Ein Lüfterausfall lässt die Drücke steigen, erzeugt aber kein Eis an der Flüssigkeitsleitung."
+      },
+      {
+       "id": "b",
+       "text": "Zugesetzter Filter-Trockner, an der Engstelle sinkt der Druck"
+      },
+      {
+       "id": "c",
+       "text": "Verdampferfühler meldet zu warm, der Verdampfer friert zu",
+       "warum": "Dann wäre der Verdampfer und die Niederdruckleitung vereist, nicht die Leitung vor dem Expansionsventil."
+      },
+      {
+       "id": "d",
+       "text": "Zu viel Öl im Kreislauf, das Öl erstarrt in der Leitung",
+       "warum": "Zu viel Öl zeigt laut MAHLE normale Drücke bei höherer Ausblastemperatur, kein Eis."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "MAHLE (Szenario 7): Ein zugesetzter Filter-Trockner, etwa weil er nach einer Reparatur nicht erneuert wurde, zeigt eine außen vereiste Leitung zwischen Filter-Trockner und Expansionsventil. Hinter der Engstelle fällt der Druck und damit die Siedetemperatur. Je nach Lage des Serviceanschlusses zeigt das Manometer dabei zu niedrige Werte."
+    }
+   ],
+   "offen": [
+    {
+     "id": "ek-kl-o1",
+     "stufe": 2,
+     "frage": "Beschreibe den Kältekreislauf einer Pkw-Klimaanlage mit Expansionsventil Station für Station und ordne Hoch- und Niederdruckseite zu.",
+     "erwartung": [
+      "Der Verdichter saugt gasförmiges Kältemittel vom Verdampfer an, verdichtet es und erhitzt es dabei stark.",
+      "Im Kondensator gibt das heiße Gas Wärme an die Umgebung ab und wird flüssig.",
+      "Der Filter-Trockner hält Verunreinigungen zurück und entzieht dem Kältemittel Feuchtigkeit.",
+      "Am Expansionsventil wird der Druck abgebaut; es trennt Hoch- und Niederdruckseite.",
+      "Im Verdampfer verdampft das Kältemittel und entzieht dabei der Luft für den Innenraum Wärme.",
+      "Die Hochdruckseite reicht vom Verdichter bis zum Expansionsventil, die Niederdruckseite vom Expansionsventil zurück zum Verdichter."
+     ]
+    },
+    {
+     "id": "ek-kl-o2",
+     "stufe": 3,
+     "frage": "Ein Kunde beanstandet: „Die Klimaanlage kühlt schlecht.“ Beschreibe und begründe deine Diagnosestrategie bis zur Ursache.",
+     "erwartung": [
+      "Zuerst werden Gebläse, Temperaturwahl und das Zuschalten des Verdichters geprüft.",
+      "Bei maximaler Kühlung und mittlerer Gebläsestufe wird nach einigen Minuten die Ausblastemperatur an der Mitteldüse gemessen.",
+      "Hoch- und Niederdruck werden bei 2000 bis 2500 1/min gemessen und mit den Herstellervorgaben verglichen.",
+      "Beide Drücke zu niedrig weisen auf Kältemittelmangel, beide zu hoch auf schlechte Wärmeabgabe am Kondensator oder Überfüllung.",
+      "Bei Kältemittelmangel wird vor dem Befüllen geklärt, ob natürlicher Verlust oder ein Leck vorliegt."
+     ]
+    },
+    {
+     "id": "ek-kl-o3",
+     "stufe": 3,
+     "frage": "Vergleiche die Kältemittel R1234yf und R744 (CO2) hinsichtlich Druck, Wärmeabgabe, Schmieröl und Sicherheit.",
+     "erwartung": [
+      "R1234yf arbeitet mit einer ähnlichen Druck-Temperatur-Kurve wie R134a, R744-Anlagen sind für Drücke bis etwa 135 bar ausgelegt.",
+      "R744 kann oberhalb von etwa 31 °C nicht herkömmlich kondensieren, deshalb gibt ein Gaskühler die Wärme ab.",
+      "Für R1234yf werden speziell dafür formulierte PAG-Öle verwendet, PAG-Öl ist hygroskopisch.",
+      "R1234yf ist gering brennbar (A2L) und etwa 4-mal schwerer als Luft.",
+      "R744 ist nicht brennbar, aber geruchlos, schwerer als Luft und wirkt in hohen Konzentrationen erstickend."
+     ]
+    },
+    {
+     "id": "ek-kl-o4",
+     "stufe": 3,
+     "frage": "Ein Verdichter ist nach längerem Betrieb mit zu wenig Kältemittel ausgefallen. Erkläre die Schadensursache, den fachgerechten Reparaturumfang und wie du den Kunden informierst.",
+     "erwartung": [
+      "Das Öl wird mit dem Kältemittel durch den Kreislauf transportiert, bei Kältemittelmangel fehlen dem Verdichter Schmierung und Kühlung.",
+      "Silbergraues Öl mit Metallpartikeln zeigt Abrieb, deshalb muss der Kreislauf gespült werden.",
+      "Verdichter, Filter-Trockner und Expansionsventil lassen sich nicht spülen und werden ersetzt.",
+      "Der Kunde wird schon bei der Annahme auf einen möglicherweise notwendigen Verdichtertausch hingewiesen.",
+      "Wünscht der Kunde einen anderen Umfang, wird das auf der Rechnung vermerkt oder schriftlich bestätigt."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Verdampfer",
+     "kurz": "Wärmetauscher im Luftstrom des Gebläses, in dem das Kältemittel verdampft und der Luft Wärme entzieht."
+    },
+    {
+     "wort": "Kondensator",
+     "kurz": "Wärmetauscher an der Fahrzeugfront, in dem das heiße Kältemittelgas Wärme abgibt und flüssig wird (Verflüssiger)."
+    },
+    {
+     "wort": "Expansionsventil",
+     "kurz": "Temperaturgeregeltes Ventil vor dem Verdampfer, das den Druck abbaut und Hoch- und Niederdruckseite trennt."
+    },
+    {
+     "wort": "Festdrossel",
+     "kurz": "Englisch Orifice Tube: fester enger Querschnitt, der statt eines Expansionsventils den Druck abbaut."
+    },
+    {
+     "wort": "Filter-Trockner",
+     "kurz": "Behälter auf der Hochdruckseite mit hygroskopischem Trockenmittel, der Feuchtigkeit bindet und Kältemittel speichert."
+    },
+    {
+     "wort": "Akkumulator",
+     "kurz": "Sammler nach dem Verdampfer in Anlagen mit Festdrossel, der flüssiges und gasförmiges Kältemittel trennt und das Gas trocknet."
+    },
+    {
+     "wort": "Dampfdruckkurve",
+     "kurz": "Zuordnung von Siedetemperatur und Druck eines Kältemittels, solange Flüssigkeit und Dampf gemeinsam vorliegen."
+    },
+    {
+     "wort": "Gaskühler",
+     "kurz": "Wärmetauscher einer R744-Anlage, der statt eines Kondensators die Wärme abgibt, weil CO2 über etwa 31 °C nicht kondensiert."
+    },
+    {
+     "wort": "Formiergas",
+     "kurz": "Prüfgas aus 95 % Stickstoff und 5 % Wasserstoff für die Lecksuche an der leeren Anlage."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Absolutdruck aus Manometerwert",
+     "formel": "p_abs = p_ü + p_amb",
+     "einheiten": "p_abs Absolutdruck in bar, p_ü Überdruck (Manometer) in bar, p_amb Luftdruck in bar; 100 kPa = 1 bar",
+     "beispiel": "Rechenbeispiel: Manometer 2,6 bar, Luftdruck 1,01 bar: p_abs = 2,6 + 1,01 = 3,61 bar = 361 kPa."
+    },
+    {
+     "name": "Kälteleistung am Verdampfer",
+     "formel": "Q = m · (h_aus − h_ein)",
+     "einheiten": "Q in kW, m Massenstrom in kg/s, h Enthalpie in kJ/kg",
+     "beispiel": "Rechenbeispiel: m = 0,035 kg/s, h_aus = 363,3 kJ/kg, h_ein = 254,9 kJ/kg: Q = 0,035 · 108,4 = 3,79 kW."
+    },
+    {
+     "name": "Fehlmenge in Prozent",
+     "formel": "Fehlmenge = (m_soll − m_ist) / m_soll · 100 %",
+     "einheiten": "m_soll Füllmenge nach Herstellervorgabe in g, m_ist abgesaugte Menge in g",
+     "beispiel": "Rechenbeispiel: (520 − 380) / 520 · 100 % = 26,9 %."
+    }
+   ]
+  }
+ ]
+}

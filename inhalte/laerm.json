@@ -1,0 +1,1302 @@
+{
+ "bereich": "motor",
+ "quellen": {
+  "mt-lm-mpo": "Kraftfahrzeugtechniker-Meisterprüfungsordnung der Bundesinnung der Kraftfahrzeugtechniker, Anlage 2 (Kenntnisse: „Lärmmessungen“), Veröffentlichung WKO: https://www.wko.at/noe/bildung-lehre/kfz-technik-pruefungsordnung.pdf",
+  "mt-lm-r51": "UN-Regelung Nr. 51 (Geräuschemissionen von Kraftfahrzeugen mit mindestens vier Rädern), Änderungsserie 03 bis Ergänzung 2, deutsche Fassung ABl. L 138 vom 4.6.2018 [2018/798], Abs. 6 und Anhang 3: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:42018X0798",
+  "mt-lm-r5102": "UN-Regelung Nr. 51, Revision 1 (Änderungsserie 02 bis Ergänzung 5), deutsche Fassung ABl. L 137 vom 30.5.2007, Anhang 3 Nr. 3.2 (ältere Typgenehmigungen): https://op.europa.eu/de/publication-detail/-/publication/7a325b8c-8c50-4268-8486-1cfb06523547",
+  "mt-lm-r41": "UN-Regelung Nr. 41 (Geräuschentwicklung von Krafträdern der Klasse L3), Änderungsserie 06, deutsche Fassung ABl. L 2025/2412 vom 12.12.2025, Abs. 6.5 und Anhang 3 Nr. 2: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:42025X2412",
+  "mt-lm-vo540": "Verordnung (EU) Nr. 540/2014 über den Geräuschpegel von Kraftfahrzeugen und von Austauschschalldämpferanlagen, ABl. L 158 vom 27.5.2014, Erwägungsgrund 6, Art. 4 und Anhang IX: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32014R0540",
+  "mt-lm-rl45": "Richtlinie 2014/45/EU über die regelmäßige technische Überwachung, ABl. L 127 vom 29.4.2014, Anhang I Nr. 8.1.1: https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32014L0045",
+  "mt-lm-kfg": "Kraftfahrgesetz 1967 (KFG 1967), §§ 12, 57a, 58 und 134, RIS, Fassung vom 08.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011384",
+  "mt-lm-kdv": "Kraftfahrgesetz-Durchführungsverordnung 1967 (KDV 1967), § 8, § 54a, Anlage 1c, 1d und Anlage 4, RIS, Fassung vom 08.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385",
+  "mt-lm-pbstv": "Prüf- und Begutachtungsstellenverordnung (PBStV), § 10, Anlage 2a Z 18 und Anlage 6 (Pkt. 6.1.2 und 8.1), RIS, Fassung vom 08.12.2026: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794",
+  "mt-lm-dguv": "DGUV Information 209-023 „Lärm am Arbeitsplatz“, Ausgabe 2021-11, Abschnitte 2 und 5.7 (Grundlagen, Schallpegelmesser): https://publikationen.dguv.de/widgets/pdf/download/article/445",
+  "mt-lm-lfu": "Bayerisches Landesamt für Umwelt, UmweltWissen „Lärm – Hören, messen und bewerten“, Stand 2024: https://www.lfu.bayern.de/buerger/doc/uw_34_laerm_messen_bewerten.pdf",
+  "mt-lm-auva069": "AUVA, Merkblatt M.plus 069 „Grundlagen der Lärmminderung“, Abschnitt Mess- und Beurteilungsgrößen und Raumakustik: https://auva.at/media/4xdbt3mm/mplus_069_grundlagen-der-laermminderung-bf_2505.pdf",
+  "mt-lm-auvar83": "AUVA, Report 83 „Lärmbelastung an Arbeitsplätzen in Kfz-Werkstätten“, 2023, Tabelle 37 (Hallenpegel): https://auva.at/media/izghu0fx/r83_laermbelastung_an_arbeitsplaetzen_in_kfz-werkstaetten_20.pdf",
+  "mt-lm-baunetz": "BauNetz Wissen Akustik, Glossar „Pegeladdition“ (Bildquelle Fasold/Veres, Schallschutz und Raumakustik in der Praxis, 2003): https://www.baunetzwissen.de/glossar/p/pegeladdition-44953",
+  "mt-lm-sengpiel": "E. Sengpiel, UdK Berlin, „Pegelabnahme von Schalldruck und Schallintensität mit der Entfernung“: https://www.sengpielaudio.com/PegelabnahmeVonSchalldruckUndIntensitaet.pdf"
+ },
+ "werte": [
+  {
+   "key": "mt-lm-mpo",
+   "t": "Anlage 2 MPO: Kenntnisse",
+   "v": null,
+   "u": null,
+   "text": "Anlage 2 nennt bei den Kenntnissen ausdrücklich „Lärmmessungen“",
+   "s": "belegt",
+   "q": "mt-lm-mpo",
+   "zitat": "Lärmmessungen"
+  },
+  {
+   "key": "mt-lm-hoerbereich",
+   "t": "Hörbereich Schalldruck",
+   "v": null,
+   "u": null,
+   "text": "etwa 20 µPa (0,00002 Pa) bis 20 Pa",
+   "s": "belegt",
+   "q": "mt-lm-dguv",
+   "zitat": "Der menschliche Gehörapparat nimmt Schalldrücke zwischen ca. 0,00002 Pa (20 µPa) und 20 Pa wahr."
+  },
+  {
+   "key": "mt-lm-lp",
+   "t": "Schalldruckpegel",
+   "v": null,
+   "u": null,
+   "text": "Lp = 20 · lg (p / p0) dB, p0 = 20 µPa",
+   "s": "belegt",
+   "q": "mt-lm-dguv",
+   "zitat": "Lp = 10 lg p2 (dB) = 20 lg p (dB) (Gleichung 1)",
+   "n": "Bezugsschalldruck laut gleicher Quelle: „p0 = Bezugsschalldruck 20 µPa“."
+  },
+  {
+   "key": "mt-lm-p0",
+   "t": "Bezugsschalldruck p0",
+   "v": 20,
+   "u": "µPa",
+   "text": null,
+   "s": "belegt",
+   "q": "mt-lm-dguv",
+   "zitat": "p0 = Bezugsschalldruck 20 µPa"
+  },
+  {
+   "key": "mt-lm-plus3",
+   "t": "Zwei gleich laute Quellen",
+   "v": 3,
+   "u": "dB",
+   "text": null,
+   "s": "belegt",
+   "q": "mt-lm-lfu",
+   "zitat": "Zwei gleichlaute Geräuschquellen verursachen einen um 3 dB höheren Schalldruckpegel als nur eine von ihnen."
+  },
+  {
+   "key": "mt-lm-10lgn",
+   "t": "Addition von n gleichen Pegeln",
+   "v": null,
+   "u": null,
+   "text": "Lges = Li + 10 · lg n",
+   "s": "belegt",
+   "q": "mt-lm-baunetz",
+   "zitat": "L ges = L i + 10 lg n [dB]"
+  },
+  {
+   "key": "mt-lm-10db",
+   "t": "Lautstärkeempfinden: +10 dB",
+   "v": 10,
+   "u": "dB",
+   "text": null,
+   "s": "belegt",
+   "q": "mt-lm-lfu",
+   "zitat": "Eine Erhöhung des Schalldruckpegels um 10 dB wird als Verdoppelung der Lautstärke"
+  },
+  {
+   "key": "mt-lm-1db",
+   "t": "Gerade hörbare Pegeländerung",
+   "v": 1,
+   "u": "dB",
+   "text": null,
+   "s": "belegt",
+   "q": "mt-lm-lfu",
+   "zitat": "Eine Pegeländerung von 1 dB ist gerade noch hörbar."
+  },
+  {
+   "key": "mt-lm-abst6",
+   "t": "Abstandsverdoppelung, kleine Punktquelle",
+   "v": 6,
+   "u": "dB",
+   "text": "Pegelabnahme bei doppeltem Abstand",
+   "s": "belegt",
+   "q": "mt-lm-lfu",
+   "zitat": "Wird der Abstand zu einer punktförmigen Schallquelle verdoppelt […] so sinkt der Schalldruckpegel um 6 dB."
+  },
+  {
+   "key": "mt-lm-1r",
+   "t": "Schalldruck nimmt mit 1/r ab",
+   "v": null,
+   "u": null,
+   "text": "p ~ 1/r; doppelte Entfernung: 20 · lg 0,5 = −6 dB",
+   "s": "belegt",
+   "q": "mt-lm-sengpiel",
+   "zitat": "Zum Beispiel nimmt der Schalldruck p auf den halben Wert ab, wenn die Entfernung zur Schallquelle verdoppelt wird. […] Lp = 20 · log 1 / 2 = 20 · log 0,5 = (–) 6 dB"
+  },
+  {
+   "key": "mt-lm-raum",
+   "t": "Pegelabnahme in Räumen",
+   "v": null,
+   "u": null,
+   "text": "im Freien maximal 6 dB je Abstandsverdoppelung, in Räumen durch Reflexionen weniger",
+   "s": "belegt",
+   "q": "mt-lm-auva069",
+   "zitat": "Die Schallpegelabnahme pro Abstandsverdopplung beträgt im Freien maximal 6 dB. In Räumen ist sie durch Reflexionen der Oberflächen niedriger."
+  },
+  {
+   "key": "mt-lm-abew",
+   "t": "Empfindlichster Frequenzbereich des Ohrs",
+   "v": null,
+   "u": null,
+   "text": "ca. 500 Hz bis 5000 Hz; A-Bewertung bildet das nach",
+   "s": "belegt",
+   "q": "mt-lm-dguv",
+   "zitat": "Das Ohr des Menschen ist im mittleren Frequenzbereich von ca. 500 Hz bis 5.000 Hz am empfindlichsten."
+  },
+  {
+   "key": "mt-lm-klassen",
+   "t": "Schallpegelmesser Klasse 1 und 2",
+   "v": null,
+   "u": null,
+   "text": "IEC 61672-1 unterscheidet Klasse 1 und 2; Klasse 2 hat größere Toleranzgrenzen",
+   "s": "belegt",
+   "q": "mt-lm-dguv",
+   "zitat": "In Klasse 2 sind die Toleranzgrenzen größer als in Klasse 1."
+  },
+  {
+   "key": "mt-lm-kalib",
+   "t": "Kalibrator vor und nach der Messreihe",
+   "v": null,
+   "u": null,
+   "text": "Kalibrator gleicher oder besserer Klasse vor und nach jeder Messreihe",
+   "s": "belegt",
+   "q": "mt-lm-dguv",
+   "zitat": "Zum Kalibrieren des Messgeräts vor und nach jeder Messreihe muss ein Kalibrator mit der gleichen oder einer besseren Klasse eingesetzt werden."
+  },
+  {
+   "key": "mt-lm-fast",
+   "t": "Zeitbewertung „fast“ (schnell)",
+   "v": 125,
+   "u": "ms",
+   "text": null,
+   "s": "belegt",
+   "q": "mt-lm-dguv",
+   "zitat": "In der Zeitbewertung „fast“ beträgt die Zeitkonstante für Pegelanstieg und Pegelabfall, mit der das Messgerät dem Schallsignal folgt, 125 Millisekunden."
+  },
+  {
+   "key": "mt-lm-r51kl1",
+   "t": "Typgenehmigung: Messgerät",
+   "v": null,
+   "u": null,
+   "text": "Präzisions-Schallpegelmesser Klasse 1 nach IEC 61672-1:2002, Modus „schnell“, Bewertungskurve A",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Präzisions-Schallpegelmesser oder ein entsprechendes Messsystem handeln, das den Anforderungen für Messgeräte der Klasse 1 […] Der Schallpegelmesser ist im Modus „schnell“ zu betreiben; für die Frequenzbewertung ist die in der IEC-Veröffentlichung 61672-1:2002 wiedergegebene Bewertungskurve A zu verwenden."
+  },
+  {
+   "key": "mt-lm-r51kal",
+   "t": "Kalibrierung der Messreihe",
+   "v": 0.5,
+   "u": "dB(A)",
+   "text": "Kalibrator Klasse 1 (IEC 60942) zu Beginn und Ende; Differenz höchstens 0,5 dB(A), sonst Ergebnisse ungültig",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Zu Beginn und am Ende jeder Messreihe ist das gesamte Messsystem mit einem Kalibriergerät für Schallpegelmessgeräte zu überprüfen, das mindestens den Vorschriften für Kalibriergeräte der Genauigkeitsklasse 1 nach der IEC-Veröffentlichung 60942:2003 entspricht. Die Differenz der Messwerte zweier aufeinanderfolgender Prüfungen muss ohne weiteres Nachstellen kleiner als oder gleich 0,5 dB(A) sein. Wird dieser Wert überschritten, dann sind die nach der letzten zufriedenstellenden Überprüfung erhaltenen Messergebnisse als ungültig zu betrachten."
+  },
+  {
+   "key": "mt-lm-wind",
+   "t": "Wind bei der Messung",
+   "v": 5,
+   "u": "m/s",
+   "text": "über 5 m/s (auch in Böen) keine Prüfung",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Wenn während der Schallmessung die Windgeschwindigkeit, auch in Böen, in Höhe des Mikrofons 5 m/s überschreitet, dürfen keine Prüfungen durchgeführt werden."
+  },
+  {
+   "key": "mt-lm-hg10",
+   "t": "Fremdgeräusch beim Standgeräusch",
+   "v": 10,
+   "u": "dB(A)",
+   "text": "Hintergrund (einschließlich Wind) mindestens 10 dB(A) unter dem Messwert; Windschutz zulässig",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Der Pegel des Hintergrundgeräuschs (einschließlich Windgeräusch) muss mindestens 10 dB(A) unter dem zu messenden Geräuschpegel liegen. Das Mikrofon kann mit einem geeigneten Windschutz versehen werden, sofern dessen Wirkung auf die Empfindlichkeit des Mikrofons berücksichtigt wird"
+  },
+  {
+   "key": "mt-lm-hgdauer",
+   "t": "Messung des Hintergrundgeräuschs",
+   "v": 10,
+   "u": "s",
+   "text": "unmittelbar vor und nach einer Messreihe, gleicher Mikrofonstandort",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Das Hintergrundgeräusch ist unmittelbar vor und nach einer Reihe von Fahrzeugprüfungen 10 Sekunden lang zu messen. Für die Messungen sind dieselben Mikrofone und Mikrofonstandorte zu verwenden wie für die Prüfung."
+  },
+  {
+   "key": "mt-lm-hgkorr",
+   "t": "Korrektur bei 10 bis 15 dB(A) Abstand zum Hintergrund",
+   "v": null,
+   "u": null,
+   "text": "Differenz 10/11/12/13/14/15 dB(A): Abzug 0,5/0,4/0,3/0,2/0,1/0,0 dB(A)",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Beträgt die Differenz zwischen dem Fremdgeräusch und dem gemessenen Geräusch 10 bis 15 dB(A), so ist zur Berechnung der Testergebnisse der entsprechende Korrekturwert gemäß nachstehendem Diagramm von dem vom Schallpegelmessgerät angezeigten Wert abzuziehen. Differenz zwischen Hintergrundgeräusch und zu messendem Geräusch in dB(A) 10 11 12 13 14 15 Wert in dB(A), um den der abgelesene Messwert zu vermindern ist 0,5 0,4 0,3 0,2 0,1 0,0",
+   "n": "Gilt nach Anhang 3 Nr. 3.2.6 auch für die Standgeräuschmessung (Verweis auf Nr. 2.1 ohne die Anforderungen an das Prüfgelände)."
+  },
+  {
+   "key": "mt-lm-hindernis",
+   "t": "Messplatz Standgeräusch",
+   "v": null,
+   "u": null,
+   "text": "kein Hindernis nahe dem Mikrofon, keine Person zwischen Schallquelle und Mikrofon",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "In der Nähe des Mikrofons darf kein Hindernis vorhanden sein, das das Schallfeld beeinflussen kann, und zwischen Schallquelle und Mikrofon darf sich keine Person aufhalten."
+  },
+  {
+   "key": "mt-lm-r41refl",
+   "t": "Reflektierende Flächen (UN-R 41)",
+   "v": 3,
+   "u": "m",
+   "text": "im Umkreis von 3 m keine großen reflektierenden Flächen",
+   "s": "belegt",
+   "q": "mt-lm-r41",
+   "zitat": "auf der innerhalb eines Kreises mit einem Radius von 3 m um den Mikrofonstandort und um jeden Punkt des Kraftfahrzeugs herum keine großen reflektierenden Flächen vorhanden sind, etwa geparkte Fahrzeuge, Gebäude, Reklametafeln, Bäume, Gebüsch, parallele Mauern, Menschen usw."
+  },
+  {
+   "key": "mt-lm-mik",
+   "t": "Mikrofonstellung Standgeräusch",
+   "v": null,
+   "u": null,
+   "text": "0,5 m ± 0,01 m vom Bezugspunkt, 45° ± 5°, Höhe des Bezugspunkts, mindestens 0,2 m über Boden",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Das Mikrofon ist in einem Abstand von 0,5 m ± 0,01 m von dem in Abbildung 2 dargestellten Bezugspunkt des Auspuffrohres und in einem Winkel von 45° (± 5°) zu der senkrechten Ebene aufzustellen, die die Achse des Auspuffendrohrs enthält. Das Mikrofon muss sich in Höhe des Bezugspunkts, mindestens jedoch 0,2 m über dem Boden befinden. Die Bezugsachse des Mikrofons muss parallel zum Boden verlaufen und auf den Bezugspunkt an der Auspuffmündung ausgerichtet sein."
+  },
+  {
+   "key": "mt-lm-mik2",
+   "t": "Zwei mögliche Mikrofonstellungen",
+   "v": null,
+   "u": null,
+   "text": "die mit dem größeren seitlichen Abstand von der Längsmittelebene",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Sind zwei Mikrofonstellungen möglich, so ist diejenige mit dem größeren seitlichen Abstand von der Längsmittelebene des Fahrzeugs zu wählen."
+  },
+  {
+   "key": "mt-lm-mehrmund",
+   "t": "Mehrere Auspuffmündungen",
+   "v": 0.3,
+   "u": "m",
+   "text": "Abstand über 0,3 m: jede Mündung messen, größter Wert",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Bei Auspuffanlagen mit mehreren Mündungen, deren Abstand größer als 0,3 m ist, ist für jede Mündung eine Messung vorzunehmen. Der größte gemessene Wert ist festzuhalten."
+  },
+  {
+   "key": "mt-lm-fzg",
+   "t": "Fahrzeugzustand Standgeräusch",
+   "v": null,
+   "u": null,
+   "text": "Leerlaufstellung, Kupplung eingerückt, Motor auf normale Betriebsbedingungen, Lüfter nicht beeinflussen, Motorhaube geschlossen",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Das Fahrzeug ist in der Mitte des Prüfgeländes aufzustellen, der Gangwahlhebel muss sich in Leerlaufstellung befinden, und die Kupplung muss eingerückt sein. […] Vor jeder Messreihe ist der Motor nach den Angaben des Herstellers auf normale Betriebsbedingungen zu bringen. Ist das Fahrzeug mit automatisch betätigten Lüftern ausgerüstet, so darf während der Schallmessung in diese Vorrichtung nicht eingegriffen werden. Ist eine Motorhaube oder Motorraumabdeckung vorhanden, muss sie geschlossen sein."
+  },
+  {
+   "key": "mt-lm-solld",
+   "t": "Solldrehzahl Standgeräusch (UN-R 51.03)",
+   "v": null,
+   "u": null,
+   "text": "75 % von S bei S ≤ 5000/min; 3750/min bei 5000 < S < 7500/min; 50 % von S bei S ≥ 7500/min; nicht erreichbar: höchste mögliche Drehzahl minus 5 %",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "75 % der Nenndrehzahl S für Fahrzeuge mit einer Nenndrehzahl ≤ 5 000 min – 1 b) 3 750 min – 1 für Fahrzeuge mit einer Nenndrehzahl über 5 000 min – 1 und unter 7 500 min – 1 c) 50 % der Nenndrehzahl S für Fahrzeuge mit einer Nenndrehzahl ≥ 7 500 min – 1 . Lässt sich die erforderliche Drehzahl wie oben angegeben nicht erreichen, so gilt als Solldrehzahl für die Messung des Standgeräuschs die höchste mögliche Motordrehzahl, vermindert um 5 %."
+  },
+  {
+   "key": "mt-lm-nenn",
+   "t": "Nenndrehzahl S",
+   "v": null,
+   "u": null,
+   "text": "Drehzahl, bei der der Motor seine höchste Nennleistung erreicht",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "„Nenndrehzahl des Motors (S)“ die vom Hersteller angegebene Motordrehzahl in min – 1 (U/min), bei der der Motor seine nach der Regelung Nr. 85 ermittelte höchste Nennleistung erreicht"
+  },
+  {
+   "key": "mt-lm-ablauf",
+   "t": "Prüfablauf Standgeräusch",
+   "v": null,
+   "u": null,
+   "text": "allmählich auf Solldrehzahl, ± 3 % halten, Drosseleinrichtung schlagartig in Leerlaufstellung; Messzeitraum 1 s Halten plus Drehzahlabfall; Höchstwert auf eine Dezimale",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Die Motordrehzahl ist allmählich von der Leerlaufdrehzahl bis zum Sollwert zu steigern und mit einer Toleranz von ± 3 % auf dem Sollwert zu halten. Dann ist die Drosseleinrichtung schlagartig in Leerlaufstellung zu bringen und die Motordrehzahl auf Leerlaufdrehzahl zurückfallen zu lassen. Der Schalldruckpegel ist während eines Betriebszeitraums zu messen, der ein Halten auf Solldrehzahl während 1 Sekunde und die gesamte Dauer des Drehzahlabfalls umfasst. Der höchste Anzeigewert des Messgeräts während dieses Betriebszeitraums, mathematisch gerundet auf die erste Dezimalstelle, gilt als Prüfergebnis."
+  },
+  {
+   "key": "mt-lm-3mess",
+   "t": "Anzahl und Auswertung der Messungen",
+   "v": 2,
+   "u": "dB(A)",
+   "text": "mindestens drei Messungen; erste drei aufeinanderfolgende gültige Werte mit höchstens 2 dB(A) Streuung; Endergebnis höchster Wert",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "An jedem Messpunkt sind mindestens drei Messungen vorzunehmen. Der bei jeder der drei Messungen abgelesene höchste A-bewertete Schalldruckpegel ist festzuhalten. Zur Ermittlung des Ergebnisses für den jeweiligen Messpunkt werden die ersten drei aufeinanderfolgenden gültigen Messwerte (siehe Absatz 2.1 mit Ausnahme der Bestimmungen in Bezug auf das Prüfgelände) herangezogen, die sich nach Streichung der ungültigen Werte ergeben und die in einem Bereich von nicht mehr als 2 dB(A) streuen. Als Endergebnis gilt der höchste Geräuschpegel aller Messungen an allen Messpunkten."
+  },
+  {
+   "key": "mt-lm-bezugswert",
+   "t": "Zweck der Standgeräuschmessung",
+   "v": null,
+   "u": null,
+   "text": "Bezugswert für Behörden, die Fahrzeuge in Gebrauch prüfen; kein Grenzwert",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Eine Messung des Geräuschs bei stehendem Fahrzeug ist durchzuführen, um denjenigen Behörden, die dieses Verfahren zur Prüfung von Fahrzeugen in Gebrauch anwenden, einen Bezugswert zu liefern."
+  },
+  {
+   "key": "mt-lm-grenzfahr",
+   "t": "Grenzwerte gelten für das Fahrgeräusch",
+   "v": null,
+   "u": null,
+   "text": "Grenzwerte nach Abs. 6.2.2 beziehen sich auf die Messung nach Anhang 3 Nr. 3.1 (fahrendes Fahrzeug)",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Der gemäß Anhang 3 Absatz 3.1 dieser Regelung gemessene, auf die nächste ganze Zahl mathematisch gerundete Schallpegel darf die folgenden Grenzwerte nicht überschreiten"
+  },
+  {
+   "key": "mt-lm-75m",
+   "t": "Mikrofon bei der Fahrgeräuschmessung",
+   "v": 7.5,
+   "u": "m",
+   "text": "7,5 m ± 0,05 m von CC′, 1,2 m Höhe",
+   "s": "belegt",
+   "q": "mt-lm-r51",
+   "zitat": "Das Mikrofon ist in einem Abstand von 7,5 m ± 0,05 m von der Bezugslinie der Strecke CC′ und in einer Höhe von 1,2 m ± 0,02 m über dem Boden aufzustellen."
+  },
+  {
+   "key": "mt-lm-r5102",
+   "t": "Ältere Typen (UN-R 51.02): Standgeräusch",
+   "v": null,
+   "u": null,
+   "text": "Drehzahl konstant 3/4 S, Winkel 45° ± 10°, Werte auf ganze dB gerundet",
+   "s": "belegt",
+   "q": "mt-lm-r5102",
+   "zitat": "Bei Fremdzündungs- und bei Dieselmotoren ist die Drehzahl konstant auf 3/4 S zu halten. […] von 45° ± 10° zur senkrechten Ebene […] Die Messwerte sind am Messgerät abzulesen und auf den nächstliegenden ganzzahligen Wert in Dezibel zu runden."
+  },
+  {
+   "key": "mt-lm-r41sold",
+   "t": "Krafträder (UN-R 41): Solldrehzahl",
+   "v": null,
+   "u": null,
+   "text": "75 % von S bei S ≤ 5000/min, 50 % von S bei S > 5000/min; Toleranz ± 5 %",
+   "s": "belegt",
+   "q": "mt-lm-r41",
+   "zitat": "75 % von S für Fahrzeuge mit S ≤ 5 000 min –1 und 50 % von S für Fahrzeuge mit S > 5 000 min –1 . […] Die Motordrehzahl wird allmählich von der Leerlaufdrehzahl bis zur Sollmotordrehzahl erhöht und auf dieser innerhalb einer Toleranzspanne von ± 5 % gehalten."
+  },
+  {
+   "key": "mt-lm-r41bez",
+   "t": "Bezugspunkt der Auspuffmündung (UN-R 41)",
+   "v": null,
+   "u": null,
+   "text": "höchster Punkt am Ende des Auspuffrohrs auf der senkrechten Ebene durch Mündungsmittelpunkt und Endrohrachse",
+   "s": "belegt",
+   "q": "mt-lm-r41",
+   "zitat": "Der Bezugspunkt ist der höchste Punkt, der folgende Anforderungen erfüllt: a) Der Bezugspunkt muss sich am Ende des Auspuffrohrs befinden."
+  },
+  {
+   "key": "mt-lm-r41modi",
+   "t": "Krafträder: Anlagen mit mehreren Betriebsarten",
+   "v": null,
+   "u": null,
+   "text": "von Hand einstellbare Betriebsarten werden alle geprüft; Ausbau von Prallwänden muss erschwert sein",
+   "s": "belegt",
+   "q": "mt-lm-r41",
+   "zitat": "Sämtliche Auspuff- bzw. Schalldämpferanlagen sind so zu konstruieren, dass das Entfernen von Prallwänden, Austrittskegeln oder sonstigen Teilen, die primär als Teile der Schalldämpfer oder Expansionskammern eingesetzt werden, erschwert wird. […] Fahrzeuge, die mit einer Auspuffanlage mit mehreren Betriebsarten, die sich von Hand einstellen lassen, ausgestattet sind, werden in allen Betriebsarten geprüft."
+  },
+  {
+   "key": "mt-lm-kfg12",
+   "t": "Auspuffgeräuschdämpfung",
+   "v": null,
+   "u": null,
+   "text": "in ihrer Wirkung gleichbleibend, nicht ausschaltbar (§ 12 Abs. 1 KFG 1967)",
+   "s": "belegt",
+   "q": "mt-lm-kfg",
+   "zitat": "Kraftfahrzeuge mit Verbrennungsmotoren müssen zur Vermeidung von übermäßigem Lärm mit in ihrer Wirkung gleichbleibenden, nicht ausschaltbaren Vorrichtungen zur Dämpfung des Auspuffgeräusches versehen sein."
+  },
+  {
+   "key": "mt-lm-kfg57a",
+   "t": "Nahfeldpegel bei der Begutachtung",
+   "v": null,
+   "u": null,
+   "text": "§ 57a Abs. 1 KFG 1967: Messung nicht erforderlich, wenn keine Bedenken hinsichtlich einer Abänderung der Auspuffanlage bestehen oder das Fahrzeug nicht als lärmarm gekennzeichnet ist",
+   "s": "belegt",
+   "q": "mt-lm-kfg",
+   "zitat": "hiebei braucht jedoch die Messung des Nahfeldpegels nicht zu erfolgen, wenn keine Bedenken hinsichtlich einer Abänderung der Auspuffanlage bestehen oder das Fahrzeug nicht als lärmarmes Fahrzeug gekennzeichnet ist."
+  },
+  {
+   "key": "mt-lm-kfg58",
+   "t": "Gesteuerte Fehlzündungen, Abblasen, Flammen",
+   "v": null,
+   "u": null,
+   "text": "§ 58 Abs. 2 KFG 1967: bei Gefahr im Verzug Abnahme von Zulassungsschein und Kennzeichentafeln",
+   "s": "belegt",
+   "q": "mt-lm-kfg",
+   "zitat": "so sind bei Gefahr im Verzug, unbeschadet der Bestimmungen des § 44 Abs. 1 lit. a über die Aufhebung der Zulassung, der Zulassungsschein und die Kennzeichentafeln unverzüglich abzunehmen. Das gilt insbesondere dann, wenn aus eigener Wahrnehmung festgestellt wird, dass mit dem Fahrzeug gesteuerte Fehlzündungen, Geräusche durch schlagartiges Abblasen von Überdruck im Ansaugsystem oder Flammen aus dem Endschalldämpfer erzeugt werden."
+  },
+  {
+   "key": "mt-lm-kfg134",
+   "t": "Strafe bei ungebührlicher Lärmerregung",
+   "v": null,
+   "u": "Euro",
+   "text": "300 bis 10 000 Euro (§ 134 Abs. 3 KFG 1967)",
+   "s": "belegt",
+   "q": "mt-lm-kfg",
+   "zitat": "im Hinblick auf ungebührliche Lärmerregung durch gesteuerte Fehlzündungen oder Geräusche durch schlagartiges Abblasen von Überdruck im Ansaugsystem begeht, ist mit einer Geldstrafe von 300 bis 10 000 Euro"
+  },
+  {
+   "key": "mt-lm-kdv8",
+   "t": "Zulässiger Nahfeldpegel",
+   "v": 3,
+   "u": "dB(A)",
+   "text": "höchstens 3 dB(A) über dem bei der Genehmigung bestimmten Wert (§ 8 Abs. 1a KDV)",
+   "s": "belegt",
+   "q": "mt-lm-kdv",
+   "zitat": "Der A-bewertete Schallpegel des Betriebsgeräusches eines stehenden Kraftfahrzeuges im Nahfeld (Nahfeldpegel) darf, gemessen nach den in Abs. 1 genannten Prüfbestimmungen, den bei der Genehmigung des Fahrzeuges oder seiner Type hiefür bestimmten Wert um nicht mehr als 3 dB(A) übersteigen."
+  },
+  {
+   "key": "mt-lm-kdv8dicht",
+   "t": "Auspuffschalldämpfer dicht, Faserstoffe lagefest",
+   "v": null,
+   "u": null,
+   "text": "§ 8 Abs. 3 KDV",
+   "s": "belegt",
+   "q": "mt-lm-kdv",
+   "zitat": "Vorrichtungen zur Dämpfung des Auspuffgeräusches (Auspuffschalldämpfer) müssen, abgesehen von den durch ihre Bauart bedingten Aus- und Eintrittsöffnungen für die Auspuffgase, dicht sein. […] Sie müssen im Auspuffschalldämpfer so angebracht sein, daß sich ihre Lage nicht verändern kann."
+  },
+  {
+   "key": "mt-lm-kdv1c",
+   "t": "Messverfahren Nahfeldpegel (KDV Anlage 1c)",
+   "v": null,
+   "u": null,
+   "text": "sinngemäße Anwendung der Richtlinien 70/157/EWG idF 96/20/EG sowie 97/24/EG Kapitel 9",
+   "s": "belegt",
+   "q": "mt-lm-kdv",
+   "zitat": "die Messung des Nahfeldpegels des Betriebsgeräusches haben in sinngemäßer Anwendung der in den Richtlinien 70/157/EWG in der Fassung 96/20/EG sowie 97/24/EG, Kapitel 9, zu erfolgen."
+  },
+  {
+   "key": "mt-lm-u1",
+   "t": "Felder U.1 bis U.3 der Zulassungsbescheinigung",
+   "v": null,
+   "u": null,
+   "text": "U.1 Standgeräusch dB(A) (aufgerundete Ganzzahl), U.2 Drehzahl bei Standgeräusch (kaufmännisch gerundet), U.3 Fahrgeräusch dB(A)",
+   "s": "belegt",
+   "q": "mt-lm-kdv",
+   "zitat": "U1 46 46 46 45 13.1 13.1 x Standgeräusch in dB(A) dB(A) In die Zulassungsbescheinigung wird aufgerundete Ganzzahl übernommen […] Drehzahl bei Standgeräusch in 1/min […] Fahrgeräusch in dB(A)"
+  },
+  {
+   "key": "mt-lm-kdvL",
+   "t": "Fabrikschild Klasse L",
+   "v": null,
+   "u": null,
+   "text": "Klasse L: Fabrikschild mit Standgeräusch (§ 54a Abs. 9 KDV)",
+   "s": "belegt",
+   "q": "mt-lm-kdv",
+   "zitat": "Kraftfahrzeuge der Klasse L müssen an einer leicht zugänglichen Stelle mit einem fest angebrachten Fabrikschild versehen sein. […] Fahrzeug-Identifizierungsnummer 4. Ziffer 4 Standgeräusch."
+  },
+  {
+   "key": "mt-lm-pb-kl2",
+   "t": "Begutachtungsstelle: Schallpegelmessgerät",
+   "v": null,
+   "u": null,
+   "text": "Klasse II, wenn eine Schallpegelmessung vorgenommen wird (PBStV Anlage 2a Z 18)",
+   "s": "belegt",
+   "q": "mt-lm-pbstv",
+   "zitat": "ein Schallpegelmessgerät der Klasse II, wenn eine Schallpegelmessung vorgenommen wird;"
+  },
+  {
+   "key": "mt-lm-pb-kal",
+   "t": "Kalibrierintervall Schallpegelmessgerät",
+   "v": 24,
+   "u": "Monate",
+   "text": null,
+   "s": "belegt",
+   "q": "mt-lm-pbstv",
+   "zitat": "24 Monate für die Messung von Masse, Druck und Schallpegel (Z 3, Z 4, Z 5, Z 7, Z 8, Z 18)"
+  },
+  {
+   "key": "mt-lm-pb-undicht",
+   "t": "PBStV 8.1: undicht, Originalanlage geändert",
+   "v": null,
+   "u": null,
+   "text": "Auspuffanlage undicht, schadhaft: LM, SM; Originalanlage geändert, ersetzt, Genehmigung nicht nachgewiesen: VM",
+   "s": "belegt",
+   "q": "mt-lm-pbstv",
+   "zitat": "vergleiche auch 6.1.2) LM, SM Originalanlage geändert, ersetzt, Genehmigung nicht nachgewiesen VM"
+  },
+  {
+   "key": "mt-lm-pb-sm",
+   "t": "PBStV 8.1: mehr als 3 dB(A)",
+   "v": 3,
+   "u": "dB(A)",
+   "text": "Stand- und/oder Fahrgeräusch um mehr als 3 dB(A) über dem zulässigen Wert: SM, VM",
+   "s": "belegt",
+   "q": "mt-lm-pbstv",
+   "zitat": "Stand- und/oder Fahrgeräusch um mehr als 3 dB(A) über dem zulässigen Wert; Nahfeldpegel (gemessen) SM, VM"
+  },
+  {
+   "key": "mt-lm-pb-gv",
+   "t": "PBStV 8.1: mehr als 12 dB(A)",
+   "v": 12,
+   "u": "dB(A)",
+   "text": "Stand- und/oder Fahrgeräusch um mehr als 12 dB(A) über dem genehmigten Wert: GV, VM",
+   "s": "belegt",
+   "q": "mt-lm-pbstv",
+   "zitat": "Stand- und/oder Fahrgeräusch um mehr als 12 dB(A) über dem genehmigten Wert; Nahfeldpegel (gemessen) GV, VM"
+  },
+  {
+   "key": "mt-lm-pb-bauteil",
+   "t": "PBStV 8.1: Bauteil des Lärmschutzsystems",
+   "v": null,
+   "u": null,
+   "text": "locker, kann abfallen, beschädigt, unsachgemäß montiert, fehlt oder offensichtlich geändert: SM, GV",
+   "s": "belegt",
+   "q": "mt-lm-pbstv",
+   "zitat": "ein Bauteil des Lärmschutzsystems ist locker, kann abfallen, ist beschädigt, unsachgemäß montiert, fehlt oder wurde offensichtlich derart geändert, dass der Lärmpegel beeinträchtigt wird SM, GV"
+  },
+  {
+   "key": "mt-lm-pb-rauch",
+   "t": "PBStV 6.1.2: Abgase im Innenraum, Aufhängung",
+   "v": null,
+   "u": null,
+   "text": "Rauchgase in Fahrer- oder Fahrgastzelle: SM, GV; Aufhängung beschädigt: SM",
+   "s": "belegt",
+   "q": "mt-lm-pbstv",
+   "zitat": "Rauchgase dringen in Fahrer- oder Fahrgastzelle ein SM, GV Aufhängung beschädigt SM"
+  },
+  {
+   "key": "mt-lm-pb-vm",
+   "t": "Vorschriftsmängel nur eingeschränkt",
+   "v": 3500,
+   "u": "kg",
+   "text": "VM nur bei Prüfungen nach § 56 KFG oder über 3 500 kg höchstes zulässiges Gesamtgewicht (§ 10 Abs. 2 PBStV)",
+   "s": "belegt",
+   "q": "mt-lm-pbstv",
+   "zitat": "wobei Vorschriftsmängel nur bei Fahrzeugprüfungen gemäß § 56 KFG 1967 oder bei Fahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg in Betracht zu ziehen sind"
+  },
+  {
+   "key": "mt-lm-rl45",
+   "t": "Prüfmethode bei der technischen Überwachung",
+   "v": null,
+   "u": null,
+   "text": "subjektive Bewertung; im Grenzbereich Standgeräuschprüfung mit Schallpegelmessgerät",
+   "s": "belegt",
+   "q": "mt-lm-rl45",
+   "zitat": "Subjektive Bewertung (es sei denn, der Prüfer befindet, dass der Geräuschpegel im Grenzbereich liegt, dann ist eine Standgeräuschprüfung mit einem Schallpegelmessgerät durchzuführen)"
+  },
+  {
+   "key": "mt-lm-540r59",
+   "t": "Austauschschalldämpfer: Bezug zu UN-R 59",
+   "v": null,
+   "u": null,
+   "text": "Richtlinie 70/157/EWG verwies für Austauschschalldämpferanlagen auf UN-R 59; VO 540/2014 regelt sie heute für M1/N1",
+   "s": "belegt",
+   "q": "mt-lm-vo540",
+   "zitat": "auf die UNECE-Regelung Nr. 59 über einheitliche Bedingungen für die Genehmigung von Austauschschalldämpferanlagen"
+  },
+  {
+   "key": "mt-lm-540inv",
+   "t": "Austauschschalldämpfer: Verkauf und Inbetriebnahme",
+   "v": null,
+   "u": null,
+   "text": "zulässig, wenn der Typ EU-typgenehmigt ist (Art. 4 Abs. 4)",
+   "s": "belegt",
+   "q": "mt-lm-vo540",
+   "zitat": "Die Mitgliedstaaten gestatten aus Gründen, die mit dem zulässigen Geräuschpegel zusammenhängen, den Verkauf und die Inbetriebnahme von Austauschschalldämpferanlagen oder deren Bauteilen als selbständige technische Einheit, wenn sie einem Typ entsprechen, für den eine EU-Typgenehmigung gemäß dieser Verordnung erteilt wurde."
+  },
+  {
+   "key": "mt-lm-540zeichen",
+   "t": "Austauschschalldämpfer: Kennzeichnung",
+   "v": 12,
+   "u": null,
+   "text": "Fabrik- oder Handelsmarke, Handelsbezeichnung, EU-Typgenehmigungszeichen (Rechteck mit „e“, Österreich 12)",
+   "s": "belegt",
+   "q": "mt-lm-vo540",
+   "zitat": "die Fabrik- oder Handelsmarke des Herstellers der Austauschschalldämpferanlage und der Bauteile dieser Anlage tragen; […] Das EU-Typgenehmigungszeichen besteht aus einem den Kleinbuchstaben ”e” umgebenden Rechteck, gefolgt von der jeweiligen Nummer oder Buchstabenfolge des Mitgliedstaats, der die Typgenehmigung erteilt hat: […] ”12” für Österreich,"
+  },
+  {
+   "key": "mt-lm-540pegel",
+   "t": "Austauschschalldämpfer: Geräuschvergleich",
+   "v": null,
+   "u": "dB(A)",
+   "text": "fahrend höchstens 1 dB(A), stehend höchstens 2 dB(A) über dem Vergleichswert",
+   "s": "belegt",
+   "q": "mt-lm-vo540",
+   "zitat": "Der gemessene Wert (auf die nächstliegende Ganzzahl gerundet) darf den im Einklang mit dieser Verordnung ermittelten Typgenehmigungswert des jeweiligen Fahrzeugs nicht um mehr als 1 dB(A) überschreiten. […] Der gemessene Wert (auf die nächstliegende Ganzzahl gerundet) darf den im Einklang mit dieser Verordnung ermittelten Typgenehmigungswert des jeweiligen Fahrzeugs nicht um mehr als 2 dB(A) überschreiten."
+  },
+  {
+   "key": "mt-lm-540modi",
+   "t": "Austauschschalldämpfer: Manipulierbarkeit und Betriebsarten",
+   "v": null,
+   "u": null,
+   "text": "Entfernen von Umlenkblechen erschweren; mehrere manuell anpassbare Betriebsarten müssen in allen Betriebsarten alle Anforderungen erfüllen",
+   "s": "belegt",
+   "q": "mt-lm-vo540",
+   "zitat": "Sämtliche Auspuff- bzw. Schalldämpferanlagen sind so zu konstruieren, dass das Entfernen von Umlenkblechen, Austrittstrichter oder sonstigen Teilen, die primär als Teile der Schalldämpf-/Expansionskammern oder Auspufftöpfe eingesetzt werden, erschwert wird. […] Auspuff- oder Schalldämpferanlagen mit mehreren manuell anpassbaren Betriebsarten müssen in allen Betriebsarten alle Anforderungen erfüllen."
+  },
+  {
+   "key": "mt-lm-halle",
+   "t": "Hallenpegel in Kfz-Werkstätten (AUVA-Erhebung)",
+   "v": 70.9,
+   "u": "dB(A)",
+   "text": "energetischer Mittelwert 70,9 dB(A); 95. Perzentil 77,0 dB(A) (248 Messungen)",
+   "s": "belegt",
+   "q": "mt-lm-auvar83",
+   "zitat": "Tabelle 37: Ergebnisse der Ermittlung des Hallenpegels (Hintergrundlärm) Anzahl der Messungen 248 Energetischer Mittelwert in dB(A) 70,9 […] 75. Perzentil in dB(A) 71,2 95. Perzentil in dB(A) 77,0",
+   "n": "Messwerte einer Erhebung, kein Grenzwert; zeigt die Größenordnung des Fremdgeräuschs in einer laufenden Werkstatt."
+  }
+ ],
+ "themen": [
+  {
+   "id": "mt-laerm",
+   "titel": "Lärmmessung am Kraftfahrzeug: Standgeräusch, Messgerät und Beurteilung",
+   "gebiet": "Motor",
+   "quellen": [
+    "mt-lm-mpo",
+    "mt-lm-r51",
+    "mt-lm-r5102",
+    "mt-lm-r41",
+    "mt-lm-vo540",
+    "mt-lm-rl45",
+    "mt-lm-kfg",
+    "mt-lm-kdv",
+    "mt-lm-pbstv",
+    "mt-lm-dguv",
+    "mt-lm-lfu",
+    "mt-lm-auva069",
+    "mt-lm-auvar83",
+    "mt-lm-baunetz",
+    "mt-lm-sengpiel"
+   ],
+   "funktion": "<p>Anlage 2 der Meisterprüfungsordnung nennt bei den Kenntnissen ausdrücklich <b>Lärmmessungen</b>. In der Werkstatt heißt das vor allem: das <b>Standgeräusch</b> eines stehenden Fahrzeugs nahe der Auspuffmündung normgerecht messen (in der KDV <b>Nahfeldpegel</b> genannt) und mit dem genehmigten Wert vergleichen. Dafür muss man wissen, wie Schall gemessen und gerechnet wird.</p><h3>Schalldruck und Pegel</h3><p>Schall sind kleine, schnelle Druckschwankungen der Luft. Das Gehör nimmt Schalldrücke von etwa 0,00002 Pa (20 µPa) bis 20 Pa wahr (DGUV). Um diesen großen Bereich handlich zu machen, rechnet man mit dem <b>Schalldruckpegel</b> L in Dezibel (dB): L = 20 · lg (p / p0) mit dem Bezugsschalldruck p0 = 20 µPa. Daraus folgen ungewohnte Rechenregeln:</p><ul><li><b>Pegeladdition:</b> Zwei gleich laute Quellen ergeben einen um 3 dB höheren Pegel als eine (LfU Bayern), n gleiche Quellen einen um 10 · lg n höheren.</li><li><b>Empfinden:</b> +10 dB wirken etwa doppelt so laut; 1 dB Änderung ist gerade noch hörbar.</li><li><b>Abstandsgesetz:</b> Bei einer kleinen, punktförmigen Quelle im Freien nimmt der Schalldruck mit 1/r ab (r = Abstand). Doppelter Abstand senkt den Pegel um 6 dB. In Räumen ist die Abnahme wegen der Reflexionen an den Oberflächen geringer (AUVA).</li></ul><h3>A-Bewertung</h3><p>Ein Mikrofon nimmt alle hörbaren Frequenzen fast gleich auf, das Ohr nicht: Es ist zwischen etwa 500 Hz und 5000 Hz am empfindlichsten (DGUV). Der <b>A-Filter</b> im Schallpegelmesser bildet das nach, tiefe und sehr hohe Töne zählen weniger. Der bewertete Pegel wird in <b>dB(A)</b> angegeben; Fahr- und Standgeräusch werden immer A-bewertet gemessen.</p><h3>Rechtsrahmen</h3><p>Fahrzeuge mit Verbrennungsmotor brauchen eine „in ihrer Wirkung gleichbleibende, nicht ausschaltbare“ Dämpfung des Auspuffgeräuschs (§ 12 Abs. 1 KFG 1967). Bei der Typgenehmigung nach UN-Regelung Nr. 51 (Pkw, Busse, Lkw) bzw. Nr. 41 (Krafträder) gelten Grenzwerte für das <b>Fahrgeräusch</b>. Das Standgeräusch hat <b>keinen Grenzwert</b>: Es wird gemessen, damit Behörden bei der Prüfung von Fahrzeugen in Betrieb einen <b>Bezugswert</b> haben. Diesen Wert darf der Nahfeldpegel um höchstens 3 dB(A) übersteigen (§ 8 Abs. 1a KDV). Arbeitnehmerschutz bei Lärm: siehe Thema „Arbeitsmittel und Arbeitsstoffe sicher einsetzen“.</p><h3>Kurz gemerkt</h3><ul><li>Pegel addieren sich logarithmisch: zwei gleiche Quellen ergeben +3 dB, nicht das Doppelte.</li><li>Doppelter Abstand im Freien: −6 dB; in der Halle weniger.</li><li>dB(A) bildet die Frequenzempfindlichkeit des Ohrs nach.</li><li>Das Standgeräusch ist ein Bezugswert; zulässig sind höchstens 3 dB(A) darüber.</li></ul>",
+   "aufbau": "<h3>Schallpegelmesser</h3><p>IEC 61672-1 teilt Schallpegelmesser in <b>Klasse 1</b> und <b>Klasse 2</b> ein; Klasse 2 hat größere Toleranzgrenzen (DGUV). Für die Typgenehmigung verlangt UN-R 51 Klasse 1, Zeitbewertung „schnell“ (Zeitkonstante 125 ms) und A-Bewertung. Das Messsystem wird zu Beginn und am Ende jeder Messreihe mit einem <b>Kalibrator</b> der Klasse 1 geprüft. Weichen beide Prüfungen um mehr als 0,5 dB(A) ab, sind die Ergebnisse seit der letzten zufriedenstellenden Prüfung ungültig. Eine Begutachtungsstelle braucht ein Gerät der Klasse II, wenn sie Schall misst, kalibriert spätestens alle 24 Monate (PBStV Anlage 2a).</p><h3>Messplatz</h3><p>Kein Hindernis nahe dem Mikrofon, keine Person zwischen Fahrzeug und Mikrofon. UN-R 41 verlangt im Umkreis von 3 m keine großen reflektierenden Flächen. Das <b>Fremdgeräusch</b> (Hintergrund samt Wind) muss mindestens 10 dB(A) unter dem Messwert liegen; bei Wind über 5 m/s wird nicht gemessen. Den Hintergrund misst man 10 s lang vor und nach der Messreihe. Bei 10 bis 15 dB(A) Abstand wird korrigiert:</p><table class='tab'><thead><tr><th>Differenz zum Hintergrund in dB(A)</th><th>10</th><th>11</th><th>12</th><th>13</th><th>14</th><th>15</th></tr></thead><tbody><tr><td>Abzug vom Anzeigewert in dB(A)</td><td>0,5</td><td>0,4</td><td>0,3</td><td>0,2</td><td>0,1</td><td>0,0</td></tr></tbody></table><h3>Mikrofon und Motor (UN-R 51, Anhang 3, Nr. 3.2)</h3><table class='tab'><thead><tr><th>Punkt</th><th>Vorgabe</th></tr></thead><tbody><tr><td>Abstand</td><td>0,5 m ± 0,01 m vom Bezugspunkt der Auspuffmündung</td></tr><tr><td>Winkel</td><td>45° ± 5° zur senkrechten Ebene durch die Endrohrachse</td></tr><tr><td>Höhe</td><td>wie der Bezugspunkt, mindestens 0,2 m über dem Boden</td></tr><tr><td>Mehrere Endrohre</td><td>mehr als 0,3 m auseinander: jedes messen, der größte Wert zählt</td></tr><tr><td>Fahrzeug</td><td>Leerlaufstellung, Kupplung eingerückt, Motor betriebswarm, Motorhaube zu, Lüfter nicht beeinflussen</td></tr><tr><td>Solldrehzahl</td><td>75 % der Nenndrehzahl S bei S ≤ 5000/min; 3750/min bei S über 5000 und unter 7500/min; 50 % von S ab 7500/min</td></tr></tbody></table><p>Ablauf: Drehzahl allmählich steigern, mit ± 3 % mindestens 1 s halten, dann die Drosseleinrichtung schlagartig in Leerlaufstellung bringen. Gewertet wird der höchste Anzeigewert über Halten und Drehzahlabfall. Von mindestens drei Messungen dürfen die ersten drei aufeinanderfolgenden gültigen höchstens 2 dB(A) streuen; Ergebnis ist der höchste Wert. Krafträder (UN-R 41): 75 % von S bis 5000/min, darüber 50 %, Toleranz ± 5 %.</p><h3>Eintrag in den Papieren</h3><p>In der Zulassungsbescheinigung stehen das Standgeräusch (Feld U.1, aufgerundete Ganzzahl), die Drehzahl dazu (U.2) und das Fahrgeräusch (U.3) (KDV Anlage 4). Ältere Typen wurden nach UN-R 51.02 bei konstant 3/4 S gemessen. Vergleichbar ist ein Messwert nur unter denselben Bedingungen wie der Bezugswert, also bei der Drehzahl aus U.2.</p><h3>Kurz gemerkt</h3><ul><li>Kalibrator vor und nach jeder Messreihe.</li><li>Mikrofon 0,5 m, 45°, mindestens 0,2 m hoch, nie in den Abgasstrahl.</li><li>Fremdgeräusch mindestens 10 dB(A) leiser, keine Reflexionsflächen in der Nähe.</li><li>Prüfdrehzahl aus U.2, drei gültige Werte, höchster zählt.</li></ul>",
+   "fehler": "<p>Ein zu hoher Messwert hat zwei mögliche Ursachen: das Fahrzeug oder die Messung. Wer sofort Teile tauscht, ohne die Messung zu prüfen, riskiert einen falschen Befund.</p><dl><dt>Messwert über U.1, Fahrzeug klingt unauffällig</dt><dd>Zuerst die Messung prüfen: Kalibrierung, Drehzahl laut U.2 gehalten, Mikrofon 0,5 m und 45°. Fremdgeräusch messen: Die AUVA ermittelte in Kfz-Werkstätten einen Hallenpegel von energetisch gemittelt 70,9 dB(A), der 95-%-Wert lag bei 77,0 dB(A). Die geforderten 10 dB(A) Abstand sind in der laufenden Halle daher oft nicht erreichbar. Wände und Nachbarfahrzeuge reflektieren und erhöhen die Anzeige.</dd><dt>Lautes, raues Auspuffgeräusch, eventuell Abgasgeruch</dt><dd>Undichtheit oder Schaden. Auspuffschalldämpfer müssen außer an ihren Öffnungen dicht sein, Faserstoffe dürfen ihre Lage nicht verändern (§ 8 Abs. 3 KDV). Auf der Hebebühne Rohre, Verbindungen, Schalldämpfer und Aufhängungen besichtigen. Dringen Abgase in den Innenraum, ist das nach PBStV ein SM oder GV.</dd><dt>Klappern oder Scheppern, Pegel kaum erhöht</dt><dd>Mechanisches Geräusch, nicht das Mündungsgeräusch: lockere Teile wie Halter, Aufhängungen oder Hitzeschutzbleche. Befestigungen prüfen; ein lockeres Bauteil des Lärmschutzsystems, das abfallen kann, ist ein SM oder GV.</dd><dt>Nachgerüstete oder veränderte Anlage</dt><dd>Eine Austauschschalldämpferanlage braucht ein EU-Typgenehmigungszeichen (Rechteck mit „e“ und Nummer des Staates, Österreich 12) sowie Fabrik- oder Handelsmarke (VO (EU) Nr. 540/2014). Bei der Genehmigung darf sie das Standgeräusch um höchstens 2 dB(A), das Fahrgeräusch um höchstens 1 dB(A) über den Vergleichswert heben; Umlenkbleche dürfen nicht leicht entfernbar sein, und von Hand umschaltbare Betriebsarten müssen in jeder Stellung alle Anforderungen erfüllen. Bei gesteuerten Fehlzündungen, Abblasen oder Flammen aus dem Endschalldämpfer werden bei Gefahr im Verzug Zulassungsschein und Kennzeichentafeln abgenommen (§ 58 Abs. 2 KFG); ungebührliche Lärmerregung durch Fehlzündungen oder Abblasen kostet 300 bis 10 000 Euro (§ 134 Abs. 3 KFG). Emissionsrelevante Eingriffe: siehe Thema „Manipulation an emissionsrelevanten Bauteilen“.</dd></dl><h3>Begutachtung (PBStV Anlage 6, Nr. 8.1)</h3><table class='tab'><thead><tr><th>Befund</th><th>Mängelgruppe</th></tr></thead><tbody><tr><td>Auspuffanlage undicht, schadhaft</td><td>LM, SM</td></tr><tr><td>Originalanlage geändert oder ersetzt, Genehmigung nicht nachgewiesen</td><td>VM</td></tr><tr><td>Nahfeldpegel mehr als 3 dB(A) über dem zulässigen Wert</td><td>SM, VM</td></tr><tr><td>Nahfeldpegel mehr als 12 dB(A) über dem genehmigten Wert</td><td>GV, VM</td></tr><tr><td>Bauteil des Lärmschutzsystems locker, beschädigt, fehlt oder offensichtlich geändert</td><td>SM, GV</td></tr></tbody></table><p>Vorschriftsmängel (VM) zählen nur bei Prüfungen nach § 56 KFG oder über 3 500 kg (§ 10 Abs. 2 PBStV). Gemessen wird nicht immer: Nach Richtlinie 2014/45/EU wird das Geräusch subjektiv bewertet, im Grenzbereich folgt die Standgeräuschprüfung mit dem Schallpegelmesser.</p><h3>Kurz gemerkt</h3><ul><li>Erst die Messung absichern, dann das Fahrzeug beurteilen.</li><li>Klappern ist meist mechanisch und kein Pegelproblem.</li><li>Austauschanlagen nur mit EU-Typgenehmigungszeichen.</li><li>Mehr als 12 dB(A) über dem genehmigten Wert: Gefahr im Verzug.</li></ul>",
+   "faelle": [
+    {
+     "id": "mt-lm-1",
+     "titel": "Zweiter Ventilator",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Beispielwerte: Ein Absaugventilator erzeugt am Arbeitsplatz 70 dB(A). Ein zweiter, gleich lauter Ventilator wird dazugeschaltet. Welcher Pegel ist am selben Punkt zu erwarten?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "140 dB(A), weil sich die beiden Pegelwerte einfach addieren",
+       "warum": "Pegel sind logarithmische Größen und werden nicht einfach zusammengezählt."
+      },
+      {
+       "id": "b",
+       "text": "73 dB(A), weil zwei gleiche Quellen 3 dB mehr ergeben"
+      },
+      {
+       "id": "c",
+       "text": "76 dB(A), weil eine Verdoppelung 6 dB bringt",
+       "warum": "6 dB gehören zur Abstandsverdoppelung, nicht zur Verdoppelung der Quellen."
+      },
+      {
+       "id": "d",
+       "text": "80 dB(A), weil die doppelte Lautstärke 10 dB sind",
+       "warum": "+10 dB werden als doppelt so laut empfunden, entstehen aber erst durch etwa zehn gleiche Quellen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Laut LfU Bayern verursachen zwei gleich laute Quellen einen um 3 dB höheren Schalldruckpegel als eine. Allgemein gilt für n gleiche Pegel Lges = Li + 10 · lg n, für n = 2 also +3 dB. Als „doppelt so laut“ empfindet man erst +10 dB."
+    },
+    {
+     "id": "mt-lm-2",
+     "titel": "Das A in dB(A)",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "Ein Lehrling fragt, warum Fahrzeuggeräusche in dB(A) und nicht einfach in dB angegeben werden. Welche Erklärung stimmt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Das A steht für Auspuff, der Wert gilt nur für Abgasgeräusche",
+       "warum": "A bezeichnet die Frequenzbewertung A, nicht ein Bauteil."
+      },
+      {
+       "id": "b",
+       "text": "A-bewertete Werte sind immer um genau 3 dB höher als unbewertete",
+       "warum": "Die A-Bewertung schwächt tiefe und sehr hohe Frequenzen ab; ein fester Zuschlag ist sie nicht."
+      },
+      {
+       "id": "c",
+       "text": "Der A-Filter gewichtet die Frequenzen ähnlich, wie das Ohr sie hört"
+      },
+      {
+       "id": "d",
+       "text": "Der A-Filter schneidet alle Töne unter 500 Hz vollständig aus dem Signal",
+       "warum": "Tiefe Töne werden schwächer gewichtet, aber nicht entfernt."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "Das Ohr ist zwischen etwa 500 Hz und 5000 Hz am empfindlichsten, tiefere und sehr hohe Töne hört es schlechter (DGUV). Der A-Filter im Schallpegelmesser bildet das nach. UN-R 51 schreibt für die Messung die Bewertungskurve A vor."
+    },
+    {
+     "id": "mt-lm-3",
+     "titel": "Wert ohne Grenze",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "In der UN-Regelung Nr. 51 gibt es Grenzwerte für das Fahrgeräusch, für das Standgeräusch aber keine. Wozu wird das Standgeräusch bei der Typgenehmigung trotzdem gemessen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Als Bezugswert, um Fahrzeuge in Betrieb später vergleichen zu können"
+      },
+      {
+       "id": "b",
+       "text": "Nur zur Information über den Geräuschkomfort für die Insassen im Innenraum",
+       "warum": "Gemessen wird außen an der Auspuffmündung, nicht im Innenraum."
+      },
+      {
+       "id": "c",
+       "text": "Weil daraus der Grenzwert für das Fahrgeräusch berechnet wird",
+       "warum": "Die Fahrgeräusch-Grenzwerte stehen als feste Tabelle in der Regelung."
+      },
+      {
+       "id": "d",
+       "text": "Damit Fahrzeuge ohne Fahrgeräuschmessung genehmigt werden können",
+       "warum": "Das Fahrgeräusch wird immer gemessen; das Standgeräusch ersetzt es nicht."
+      }
+     ],
+     "loesung": "a",
+     "erklaerung": "UN-R 51 sagt ausdrücklich: Die Messung bei stehendem Fahrzeug soll den Behörden, die dieses Verfahren zur Prüfung von Fahrzeugen in Gebrauch anwenden, einen Bezugswert liefern. In Österreich darf der Nahfeldpegel diesen genehmigten Wert um höchstens 3 dB(A) übersteigen (§ 8 Abs. 1a KDV)."
+    },
+    {
+     "id": "mt-lm-4",
+     "titel": "Zwei Zahlen im Zulassungsschein",
+     "typ": "auswahl",
+     "stufe": 1,
+     "symptom": "In der Zulassungsbescheinigung eines Pkw steht im Feld U.1 „86“ und im Feld U.2 „3000“. Was bedeuten diese Einträge?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Fahrgeräusch 86 dB(A), gemessen auf 3000 m Prüfstrecke",
+       "warum": "Das Fahrgeräusch steht in U.3; U.2 ist eine Drehzahl."
+      },
+      {
+       "id": "b",
+       "text": "Standgeräusch 86 dB(A), gemessen bei 3000 Umdrehungen je Minute"
+      },
+      {
+       "id": "c",
+       "text": "Höchster erlaubter Innenraumpegel 86 dB(A) bei Drehzahlen bis 3000/min",
+       "warum": "Die Felder betreffen das Außengeräusch an der Auspuffmündung."
+      },
+      {
+       "id": "d",
+       "text": "Nahfeldpegel darf 86 dB(A) erst oberhalb von 3000/min erreichen",
+       "warum": "U.1 ist der bei der Genehmigung gemessene Wert, keine Drehzahlgrenze."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "Nach KDV Anlage 4 enthält U.1 das Standgeräusch in dB(A) (als aufgerundete Ganzzahl übernommen), U.2 die Drehzahl bei Standgeräusch in 1/min und U.3 das Fahrgeräusch. Bei einer Nachmessung braucht man beide Werte: den Bezugswert und die Prüfdrehzahl."
+    },
+    {
+     "id": "mt-lm-5",
+     "titel": "Weiter weg vom Mikrofon",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Mikrofon in 7,5 m Abstand von einer kleinen Schallquelle im Freien zeigt 74,0 dB(A). Welcher Pegel ist in 30 m Abstand zu erwarten (Abstandsgesetz, keine Reflexionen)? Auf eine Dezimale runden.",
+     "einheit": "dB(A)",
+     "wert": 62.0,
+     "toleranz": 0.005,
+     "fehlbilder": [
+      {
+       "wert": 68.0,
+       "warum": "Mit 10 · lg 4 = 6 dB gerechnet; beim Schalldruckpegel gilt 20 · lg (r2 / r1) = 12 dB."
+      },
+      {
+       "wert": 18.5,
+       "warum": "Den Pegel durch 4 geteilt; Pegel sind logarithmisch, abgezogen wird 20 · lg 4."
+      }
+     ],
+     "erklaerung": "Der Schalldruck nimmt mit 1/r ab, je Abstandsverdoppelung sinkt der Pegel um 6 dB. 7,5 m auf 30 m sind zwei Verdoppelungen: ΔL = 20 · lg (30 / 7,5) = 20 · lg 4 = 12,04 dB. L2 = 74,0 − 12,04 = 61,96 ≈ 62,0 dB(A). In einer Halle wäre die Abnahme wegen Reflexionen geringer."
+    },
+    {
+     "id": "mt-lm-6",
+     "titel": "Prüfdrehzahl berechnen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Ein Pkw wurde nach UN-R 51 Änderungsserie 03 genehmigt, die Nenndrehzahl S beträgt 6200/min. Bei welcher Solldrehzahl in 1/min wird das Standgeräusch gemessen? Ganze Zahl.",
+     "einheit": "1/min",
+     "wert": 3750,
+     "fehlbilder": [
+      {
+       "wert": 4650,
+       "warum": "75 % von S gilt nur bis S = 5000/min."
+      },
+      {
+       "wert": 3100,
+       "warum": "50 % von S gilt erst ab S = 7500/min."
+      }
+     ],
+     "erklaerung": "Nach UN-R 51.03, Anhang 3 Nr. 3.2.5.3.2.1 beträgt die Solldrehzahl für Nenndrehzahlen über 5000/min und unter 7500/min fest 3750/min. 6200/min liegt in diesem Bereich, also 3750/min. Bei S ≤ 5000/min wären es 75 % von S, ab 7500/min 50 % von S."
+    },
+    {
+     "id": "mt-lm-7",
+     "titel": "Hintergrund berücksichtigen",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Bei der Standgeräuschmessung zeigt das Gerät als Höchstwert 84,6 dB(A). Das Hintergrundgeräusch am selben Mikrofonstandort beträgt 72,6 dB(A). Welcher Wert ist nach UN-R 51 zu verwenden? Auf eine Dezimale.",
+     "einheit": "dB(A)",
+     "wert": 84.3,
+     "toleranz": 0.0005,
+     "fehlbilder": [
+      {
+       "wert": 84.6,
+       "warum": "Bei 10 bis 15 dB(A) Abstand zum Hintergrund muss der Korrekturwert abgezogen werden."
+      },
+      {
+       "wert": 84.1,
+       "warum": "0,5 dB(A) gelten nur bei genau 10 dB(A) Differenz; bei 12 dB(A) sind es 0,3."
+      }
+     ],
+     "erklaerung": "Differenz: 84,6 − 72,6 = 12,0 dB(A). Sie liegt zwischen 10 und 15 dB(A), also wird laut Diagramm in UN-R 51, Anhang 3 Nr. 2.1 der Wert 0,3 dB(A) abgezogen: 84,6 − 0,3 = 84,3 dB(A). Unter 10 dB(A) Differenz wäre die Messung nicht verwertbar."
+    },
+    {
+     "id": "mt-lm-8",
+     "titel": "Vier Messungen, ein Ergebnis",
+     "typ": "zahl",
+     "stufe": 2,
+     "symptom": "Rechenbeispiel: Vier gültige Standgeräuschmessungen ergeben nacheinander 85,2 – 88,1 – 87,0 – 86,6 dB(A). Welches Ergebnis gilt nach UN-R 51 Anhang 3 Nr. 3.2.6? Auf eine Dezimale.",
+     "einheit": "dB(A)",
+     "wert": 88.1,
+     "toleranz": 0.002,
+     "fehlbilder": [
+      {
+       "wert": 87.2,
+       "warum": "Gemittelt; das Ergebnis ist der höchste der drei gewerteten Werte, kein Mittelwert."
+      },
+      {
+       "wert": 86.8,
+       "warum": "Die ersten drei Werte streuen um 2,9 dB(A) und dürfen nicht gemeinsam gewertet werden; außerdem zählt der Höchstwert."
+      }
+     ],
+     "erklaerung": "Gewertet werden die ersten drei aufeinanderfolgenden gültigen Werte, die höchstens 2 dB(A) streuen. 85,2 / 88,1 / 87,0 streuen 2,9 dB(A), das passt nicht. 88,1 / 87,0 / 86,6 streuen 1,5 dB(A). Endergebnis ist der höchste Wert: 88,1 dB(A)."
+    },
+    {
+     "id": "mt-lm-9",
+     "titel": "Messung in der laufenden Halle",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "In der laufenden Werkstatthalle zeigt das Gerät beim Standgeräusch eines Pkw (U.1 = 82 dB(A)) als Höchstwert 86 dB(A). Bei abgestelltem Motor zeigt es am selben Mikrofonstandort 80 dB(A). Wie beurteilst du die Messung?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Vom Messwert 0,5 dB(A) abziehen und das Ergebnis werten",
+       "warum": "Korrigiert wird nur bei 10 bis 15 dB(A) Abstand; hier sind es nur 6 dB(A)."
+      },
+      {
+       "id": "b",
+       "text": "Ungültig, weil der Hintergrund nicht 10 dB(A) unter dem Messwert liegt"
+      },
+      {
+       "id": "c",
+       "text": "Der Nahfeldpegel ist 4 dB(A) zu hoch, das Fahrzeug hat einen Mangel",
+       "warum": "Ein Messwert mit zu hohem Hintergrund sagt über das Fahrzeug noch nichts aus."
+      },
+      {
+       "id": "d",
+       "text": "Hintergrund abziehen: 86 − 80 = 6 dB(A) ist der eigentliche Nahfeldpegel",
+       "warum": "Pegel werden nicht linear subtrahiert; 6 dB(A) wäre physikalisch unsinnig."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "UN-R 51 verlangt beim Standgeräusch ein Hintergrundgeräusch mindestens 10 dB(A) unter dem zu messenden Pegel. Hier sind es 6 dB(A), die Messung ist nicht verwertbar. Die AUVA ermittelte in Kfz-Werkstätten einen energetisch gemittelten Hallenpegel von 70,9 dB(A); in einer ruhigen Umgebung ohne reflektierende Flächen wiederholen."
+    },
+    {
+     "id": "mt-lm-10",
+     "titel": "Kalibrator am Ende",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Vor einer Messreihe zeigt das Messsystem mit dem Kalibrator 94,0 dB(A), nach der Messreihe 94,8 dB(A). Dazwischen wurde nichts nachgestellt. Was gilt nach UN-R 51?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Alle Werte der Messreihe pauschal um 0,8 dB(A) nach unten korrigieren",
+       "warum": "Eine Korrektur ist nicht vorgesehen; die Werte gelten als ungültig."
+      },
+      {
+       "id": "b",
+       "text": "Unbedenklich, weil die Abweichung unter 1 dB(A) liegt",
+       "warum": "Die Grenze liegt bei 0,5 dB(A), nicht bei 1 dB(A)."
+      },
+      {
+       "id": "c",
+       "text": "Die Ergebnisse seit der letzten zufriedenstellenden Prüfung sind ungültig"
+      },
+      {
+       "id": "d",
+       "text": "Nur die zuletzt durchgeführte Einzelmessung der Reihe muss wiederholt werden",
+       "warum": "Unklar ist, wann sich das Gerät verändert hat; deshalb gilt die ganze Reihe als ungültig."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "UN-R 51, Anhang 3 Nr. 1.2: Die Differenz zweier aufeinanderfolgender Kalibrierprüfungen muss ohne Nachstellen höchstens 0,5 dB(A) betragen. Wird sie überschritten, sind die Messergebnisse seit der letzten zufriedenstellenden Überprüfung ungültig. Hier sind es 0,8 dB(A): Gerät prüfen lassen und neu messen."
+    },
+    {
+     "id": "mt-lm-11",
+     "titel": "Mikrofon hinter dem Endrohr",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Kollege stellt das Mikrofon für das Standgeräusch 0,5 m genau hinter das Endrohr in die Verlängerung der Rohrachse, 0,1 m über dem Boden, weil das Endrohr so tief liegt. Wie beurteilst du das?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Richtig, weil im Abgasstrahl der wahre Höchstwert gemessen wird",
+       "warum": "Die Regelung verlangt 45° zur Rohrachse; der Abgasstrahl verfälscht die Messung."
+      },
+      {
+       "id": "b",
+       "text": "Richtig, vorgeschrieben ist nur der Abstand von 0,5 m",
+       "warum": "Auch Winkel und Mindesthöhe sind vorgeschrieben."
+      },
+      {
+       "id": "c",
+       "text": "Falsch: nötig sind 45° zur Rohrachse und mindestens 0,2 m Höhe"
+      },
+      {
+       "id": "d",
+       "text": "Falsch: Das Mikrofon gehört in 7,5 m Abstand und 1,2 m Höhe",
+       "warum": "7,5 m und 1,2 m gelten für das Fahrgeräusch, nicht für das Standgeräusch."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "UN-R 51, Anhang 3 Nr. 3.2.5.3.1.1: 0,5 m ± 0,01 m vom Bezugspunkt, 45° ± 5° zur senkrechten Ebene durch die Endrohrachse, in Höhe des Bezugspunkts, mindestens aber 0,2 m über dem Boden, Mikrofonachse parallel zum Boden auf den Bezugspunkt."
+    },
+    {
+     "id": "mt-lm-12",
+     "titel": "Endrohre links und rechts",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Ein Pkw hat je ein Endrohr links und rechts, die Mündungen liegen 1,2 m auseinander. Wie misst du das Standgeräusch nach UN-R 51?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Mikrofon mittig zwischen beide Endrohre stellen und einmal messen",
+       "warum": "Bei mehr als 0,3 m Abstand wird jede Mündung einzeln gemessen."
+      },
+      {
+       "id": "b",
+       "text": "Jede Mündung einzeln messen und den größten Wert festhalten"
+      },
+      {
+       "id": "c",
+       "text": "Beide Mündungen messen und 3 dB zum Mittelwert addieren",
+       "warum": "Die Regelung verlangt den größten Einzelwert, keine Pegeladdition."
+      },
+      {
+       "id": "d",
+       "text": "Nur die Mündung auf der Fahrerseite messen und eintragen",
+       "warum": "Eine Seite allein könnte den höheren Wert übersehen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "UN-R 51, Anhang 3 Nr. 3.2.5.3.1.2: Bei mehreren Mündungen mit mehr als 0,3 m Abstand ist für jede Mündung eine Messung vorzunehmen, der größte Wert wird festgehalten. Nur bei Mündungen unter 0,3 m Abstand am selben Schalldämpfer genügt eine Messung."
+    },
+    {
+     "id": "mt-lm-13",
+     "titel": "Ablauf einer Messreihe",
+     "typ": "reihenfolge",
+     "stufe": 2,
+     "symptom": "Bringe die Schritte einer Standgeräuschmessung nach UN-R 51 in die richtige Reihenfolge (Fahrzeug, Mikrofon und Hintergrund sind schon vorbereitet).",
+     "schritte": [
+      {
+       "id": "s1",
+       "text": "Messsystem zu Beginn der Messreihe mit dem Kalibrator prüfen"
+      },
+      {
+       "id": "s2",
+       "text": "Motordrehzahl allmählich von Leerlauf auf die Solldrehzahl steigern"
+      },
+      {
+       "id": "s3",
+       "text": "Solldrehzahl mindestens 1 s innerhalb ± 3 % halten"
+      },
+      {
+       "id": "s4",
+       "text": "Drosseleinrichtung schlagartig in Leerlaufstellung bringen und Drehzahl abfallen lassen"
+      },
+      {
+       "id": "s5",
+       "text": "Höchsten Anzeigewert aus Halten und Drehzahlabfall festhalten"
+      },
+      {
+       "id": "s6",
+       "text": "Wiederholen, bis drei aufeinanderfolgende gültige Werte höchstens 2 dB(A) streuen"
+      },
+      {
+       "id": "s7",
+       "text": "Messsystem am Ende der Messreihe erneut mit dem Kalibrator prüfen"
+      }
+     ],
+     "erklaerung": "Die Kalibrierprüfung umrahmt die Messreihe (Beginn und Ende, Differenz höchstens 0,5 dB(A)). Dazwischen läuft jede Einzelmessung gleich: steigern, 1 s halten, schlagartig loslassen; gewertet wird der Höchstwert über Halten und Abfall. Erst wenn drei gültige Werte innerhalb 2 dB(A) vorliegen, ist die Reihe fertig."
+    },
+    {
+     "id": "mt-lm-14",
+     "titel": "Seit dem Winter lauter",
+     "typ": "auswahl",
+     "stufe": 2,
+     "symptom": "Eine Kundin sagt: Der Auspuff ist seit dem Winter deutlich lauter, beim Kaltstart zischt es unter dem Fahrzeug, und manchmal riecht es im Innenraum nach Abgas. Was ist dein nächster Schritt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Endschalldämpfer sofort tauschen, weil er meist die Ursache ist",
+       "warum": "Ein Teiletausch ohne Befund kann die Undichtheit übersehen."
+      },
+      {
+       "id": "b",
+       "text": "Nur das Standgeräusch messen; unter U.1 + 3 dB(A) ist alles in Ordnung",
+       "warum": "Abgas im Innenraum ist ein eigener schwerer Mangel, unabhängig vom Pegel."
+      },
+      {
+       "id": "c",
+       "text": "Fehlerspeicher lesen, weil das Zischen von der Klopfregelung stammt",
+       "warum": "Zischen und Abgasgeruch deuten auf die Abgasanlage, nicht auf die Klopfregelung."
+      },
+      {
+       "id": "d",
+       "text": "Abgasanlage auf der Hebebühne auf Undichtheit und Aufhängung prüfen"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Zischen, mehr Lärm und Abgasgeruch passen zu einer Undichtheit. Auspuffschalldämpfer müssen außer an ihren Öffnungen dicht sein (§ 8 Abs. 3 KDV). Dringen Rauchgase in den Innenraum, bewertet die PBStV das als SM oder GV; eine undichte Anlage als LM oder SM. Deshalb zuerst die ganze Anlage besichtigen."
+    },
+    {
+     "id": "mt-lm-15",
+     "titel": "Nachrüst-Endrohr bei der Begutachtung",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "§ 57a-Begutachtung eines Pkw mit 1 600 kg höchstem zulässigem Gesamtgewicht. U.1 = 84 dB(A) bei 3000/min. Der normgerecht gemessene Nahfeldpegel beträgt 98 dB(A). Welche Mängelgruppe ist nach PBStV Anlage 6 zuzuordnen?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "SM, weil jede Überschreitung um mehr als 3 dB(A) immer als SM gilt",
+       "warum": "Mehr als 12 dB(A) über dem genehmigten Wert ist GV; es zählt der schwerste Mangel."
+      },
+      {
+       "id": "b",
+       "text": "GV: mehr als 12 dB(A) über dem genehmigten Wert"
+      },
+      {
+       "id": "c",
+       "text": "VM, weil die Anlage offensichtlich nicht genehmigt ist",
+       "warum": "VM werden nur bei Prüfungen nach § 56 KFG oder über 3 500 kg berücksichtigt."
+      },
+      {
+       "id": "d",
+       "text": "LM, weil Lärm die Verkehrssicherheit nicht beeinträchtigt",
+       "warum": "Übermäßiger Lärm ist ausdrücklich Prüfgegenstand nach § 57a KFG."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "98 − 84 = 14 dB(A) über dem genehmigten Wert. PBStV Anlage 6, Nr. 8.1 ordnet „um mehr als 12 dB(A) über dem genehmigten Wert“ GV zu (VM nur bei § 56 oder über 3 500 kg, § 10 Abs. 2). Bei mehreren Mängeln entscheidet der schwerste. Mit GV gibt es keine Plakette."
+    },
+    {
+     "id": "mt-lm-16",
+     "titel": "Sportschalldämpfer ohne Zeichen",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "§ 57a-Begutachtung eines Pkw mit 1 400 kg. Der Endschalldämpfer ist ein Nachrüstteil ohne erkennbares Genehmigungszeichen, die Anlage ist dicht und fest. Der normgerecht gemessene Nahfeldpegel liegt 1 dB(A) über U.1. Welche Aussage trifft zu?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Keine Plakette, weil jede nicht genehmigte Anlage automatisch ein SM ist",
+       "warum": "Für eine fehlende Genehmigung sieht die PBStV einen VM vor, keinen SM."
+      },
+      {
+       "id": "b",
+       "text": "In Ordnung, weil ein Wert innerhalb 3 dB(A) die Genehmigung ersetzt",
+       "warum": "Der Pegel ersetzt keinen Genehmigungsnachweis; Verkauf und Inbetriebnahme setzen eine Typgenehmigung voraus."
+      },
+      {
+       "id": "c",
+       "text": "VM wird hier nicht berücksichtigt, Nachweis fehlt trotzdem"
+      },
+      {
+       "id": "d",
+       "text": "Unzulässig, weil schon 1 dB(A) über U.1 nicht erlaubt ist",
+       "warum": "§ 8 Abs. 1a KDV lässt bis zu 3 dB(A) über dem genehmigten Wert zu."
+      }
+     ],
+     "loesung": "c",
+     "erklaerung": "„Originalanlage geändert, ersetzt, Genehmigung nicht nachgewiesen“ ist nach PBStV ein VM, und VM werden nur bei Prüfungen nach § 56 KFG oder über 3 500 kg berücksichtigt. Der Pegel liegt innerhalb von 3 dB(A) (§ 8 Abs. 1a KDV). Rechtlich bleibt die Lücke: Austauschschalldämpfer dürfen nur in Verkehr gebracht und in Betrieb genommen werden, wenn ihr Typ EU-typgenehmigt ist (VO (EU) Nr. 540/2014, Art. 4). Den Kunden darauf hinweisen und den Befund dokumentieren."
+    },
+    {
+     "id": "mt-lm-17",
+     "titel": "Klappe auf Knopfdruck",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Ein Kunde will in seinen Pkw eine nicht genehmigte Auspuffklappe mit Schalter nachrüsten lassen: „Zur Begutachtung schalte ich einfach auf leise.“ Was antwortest du fachlich richtig?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Zulässig, solange die Klappe bei der Begutachtung immer geschlossen ist",
+       "warum": "Die Vorschrift gilt für den Betrieb auf der Straße, nicht nur für den Prüftermin."
+      },
+      {
+       "id": "b",
+       "text": "Nein: Die Dämpfung muss gleichbleibend und nicht ausschaltbar sein"
+      },
+      {
+       "id": "c",
+       "text": "Zulässig, wenn der Schalter im Innenraum verdeckt eingebaut wird",
+       "warum": "Ein verdeckter Schalter ändert nichts daran, dass die Dämpfung ausschaltbar wird."
+      },
+      {
+       "id": "d",
+       "text": "Zulässig, weil bei der Begutachtung nur der leise Modus zählt",
+       "warum": "Auch genehmigte Anlagen mit Betriebsarten müssen in allen Stellungen alle Anforderungen erfüllen."
+      }
+     ],
+     "loesung": "b",
+     "erklaerung": "§ 12 Abs. 1 KFG 1967 verlangt „in ihrer Wirkung gleichbleibende, nicht ausschaltbare“ Vorrichtungen zur Dämpfung des Auspuffgeräuschs. Genehmigte Austauschanlagen mit mehreren manuell anpassbaren Betriebsarten müssen in allen Betriebsarten alle Anforderungen erfüllen (VO (EU) Nr. 540/2014, Anhang IX). Auftrag ablehnen, Beratung dokumentieren, nur genehmigte Lösungen anbieten."
+    },
+    {
+     "id": "mt-lm-18",
+     "titel": "Ein Prüfprotokoll mit Haken",
+     "typ": "auswahl",
+     "stufe": 3,
+     "symptom": "Pkw, Typgenehmigung nach UN-R 51.02, Nenndrehzahl S = 6000/min, U.1 = 85 dB(A), U.2 = 4500/min. Protokoll des Kollegen: Kalibrator vorher und nachher gleich, Hintergrund 68 dB(A), Mikrofon 0,5 m unter 45°, drei Werte innerhalb 1 dB(A), höchster 86,1 dB(A), gemessen bei 3750/min „nach der Tabelle der neuen Regelung“. Welcher Einwand ist berechtigt?",
+     "antworten": [
+      {
+       "id": "a",
+       "text": "Kein Einwand, die Tabelle der neuen Regelung gilt für alle Fahrzeuge",
+       "warum": "Der Bezugswert wurde bei 4500/min ermittelt; nur dort ist der Vergleich gültig."
+      },
+      {
+       "id": "b",
+       "text": "Der Hintergrund von 68 dB(A) ist für diese Messung zu hoch",
+       "warum": "86,1 − 68 = 18,1 dB(A), also deutlich mehr als die geforderten 10 dB(A)."
+      },
+      {
+       "id": "c",
+       "text": "Drei Messwerte reichen nicht aus, es braucht mindestens fünf",
+       "warum": "Die Regelung verlangt mindestens drei Messungen."
+      },
+      {
+       "id": "d",
+       "text": "Die Messung muss bei 4500/min laut U.2 wiederholt werden"
+      }
+     ],
+     "loesung": "d",
+     "erklaerung": "Nach UN-R 51.02 (Anhang 3 Nr. 3.2.5.3.2.1) wurde das Standgeräusch bei konstant 3/4 S gemessen, hier 4500/min; diese Drehzahl steht in U.2. Der Vergleich mit U.1 ist nur sinnvoll, wenn unter derselben Prüfbedingung gemessen wird, unter der U.1 ermittelt wurde. Die Solldrehzahl der Änderungsserie 03 (3750/min für S über 5000 und unter 7500/min) ist eine andere Prüfbedingung. Also bei 4500/min neu messen."
+    }
+   ],
+   "offen": [
+    {
+     "id": "mt-lm-o1",
+     "stufe": 2,
+     "frage": "Beschreibe die Standgeräuschmessung an einem Pkw nach UN-Regelung Nr. 51 vom Messgerät bis zum Ergebnis.",
+     "erwartung": [
+      "Verwendet wird ein Schallpegelmesser mit A-Bewertung und Zeitbewertung „schnell“, für die Typgenehmigung der Klasse 1, und das Messsystem wird zu Beginn und am Ende der Messreihe mit einem Kalibrator geprüft.",
+      "Das Fahrzeug steht in Leerlaufstellung mit eingerückter Kupplung, der Motor ist betriebswarm und die Motorhaube geschlossen.",
+      "Das Mikrofon steht 0,5 m vom Bezugspunkt der Auspuffmündung unter 45° zur senkrechten Ebene durch die Endrohrachse, in Höhe des Bezugspunkts und mindestens 0,2 m über dem Boden.",
+      "Die Drehzahl wird allmählich auf die Solldrehzahl gesteigert, mindestens 1 s mit ± 3 % gehalten und dann durch schlagartiges Loslassen auf Leerlauf abfallen gelassen; gewertet wird der Höchstwert über Halten und Abfall.",
+      "Es werden mindestens drei Messungen gemacht; die ersten drei aufeinanderfolgenden gültigen Werte dürfen höchstens 2 dB(A) streuen, und der höchste Wert ist das Ergebnis.",
+      "Das Fremdgeräusch muss mindestens 10 dB(A) unter dem Messwert liegen, und bei Wind über 5 m/s wird nicht gemessen."
+     ]
+    },
+    {
+     "id": "mt-lm-o2",
+     "stufe": 3,
+     "frage": "Ein Kollege misst in der laufenden Werkstatthalle einen Nahfeldpegel 5 dB(A) über dem Wert in U.1 und will dem Kunden einen neuen Endschalldämpfer verkaufen. Wie gehst du vor, und wie begründest du dein Vorgehen?",
+     "erwartung": [
+      "Vor einem Teiletausch wird geprüft, ob die Messung gültig ist: Kalibrierung vor und nach der Messreihe, Mikrofonstellung und gehaltene Drehzahl.",
+      "Gemessen wird bei der in U.2 eingetragenen Drehzahl, weil der Messwert nur unter denselben Bedingungen mit dem Bezugswert vergleichbar ist.",
+      "Das Fremdgeräusch muss mindestens 10 dB(A) unter dem Messwert liegen; die AUVA ermittelte in Kfz-Werkstätten einen energetisch gemittelten Hallenpegel von 70,9 dB(A), daher ist eine Messung in der laufenden Halle oft nicht verwertbar.",
+      "Reflektierende Flächen wie Wände oder Nachbarfahrzeuge erhöhen die Anzeige; UN-R 41 verlangt im Umkreis von 3 m keine großen reflektierenden Flächen.",
+      "Bestätigt eine gültige Messung den Wert, wird die Abgasanlage auf Undichtheit, Schäden sowie fehlende oder veränderte Teile geprüft.",
+      "Nach § 8 Abs. 1a KDV darf der Nahfeldpegel den genehmigten Wert um höchstens 3 dB(A) übersteigen, 5 dB(A) darüber sind bei gültiger Messung also zu viel."
+     ]
+    },
+    {
+     "id": "mt-lm-o3",
+     "stufe": 3,
+     "frage": "Ein Kunde fragt, ob er eine Sport-Auspuffanlage mit umschaltbarer Klappe nachrüsten darf. Erkläre ihm die Rechtslage und worauf beim Kauf zu achten ist.",
+     "erwartung": [
+      "Nach § 12 Abs. 1 KFG 1967 muss die Dämpfung des Auspuffgeräuschs in ihrer Wirkung gleichbleibend und nicht ausschaltbar sein.",
+      "Eine Austauschschalldämpferanlage muss ein EU-Typgenehmigungszeichen tragen, ein Rechteck mit „e“ und der Nummer des genehmigenden Staates, sowie Fabrik- oder Handelsmarke und Handelsbezeichnung.",
+      "Bei der Genehmigung darf eine Austauschanlage das Standgeräusch um höchstens 2 dB(A) und das Fahrgeräusch um höchstens 1 dB(A) über den Vergleichswert erhöhen.",
+      "Anlagen mit mehreren manuell anpassbaren Betriebsarten müssen in allen Betriebsarten alle Anforderungen erfüllen.",
+      "Bei der Begutachtung gilt ein Nahfeldpegel von mehr als 12 dB(A) über dem genehmigten Wert als Gefahr im Verzug.",
+      "Ungebührliche Lärmerregung durch gesteuerte Fehlzündungen oder schlagartiges Abblasen wird mit 300 bis 10 000 Euro bestraft."
+     ]
+    },
+    {
+     "id": "mt-lm-o4",
+     "stufe": 2,
+     "frage": "Erkläre einem Lehrling, warum man Schallpegel nicht einfach addieren kann, wie sich der Pegel mit dem Abstand ändert und was das für eine Standgeräuschmessung in der Halle bedeutet.",
+     "erwartung": [
+      "Der Schalldruckpegel ist ein logarithmisches Maß: L = 20 · lg (p / p0) mit p0 = 20 µPa.",
+      "Zwei gleich laute Quellen ergeben einen um 3 dB höheren Pegel, n gleiche Quellen einen um 10 · lg n höheren Pegel.",
+      "Eine Erhöhung um 10 dB wird als doppelt so laut empfunden, eine Änderung um 1 dB ist gerade noch hörbar.",
+      "Im Freien sinkt der Pegel einer kleinen Quelle bei doppeltem Abstand um 6 dB, weil der Schalldruck mit 1/r abnimmt.",
+      "In Räumen ist die Abnahme wegen Reflexionen geringer, deshalb verfälschen Hallenwände und das Fremdgeräusch eine Standgeräuschmessung."
+     ]
+    }
+   ],
+   "begriffe": [
+    {
+     "wort": "Schalldruckpegel",
+     "kurz": "Logarithmisches Maß des Schalldrucks in Dezibel, bezogen auf den Bezugsschalldruck 20 µPa."
+    },
+    {
+     "wort": "A-Bewertung",
+     "kurz": "Frequenzfilter im Schallpegelmesser, der tiefe und sehr hohe Töne schwächer gewichtet, ähnlich wie das Ohr; Angabe in dB(A)."
+    },
+    {
+     "wort": "Nahfeldpegel",
+     "kurz": "Österreichische Bezeichnung für das Standgeräusch: A-bewerteter Pegel des stehenden Fahrzeugs nahe der Auspuffmündung."
+    },
+    {
+     "wort": "Fremdgeräusch",
+     "kurz": "Hintergrundgeräusch samt Wind am Mikrofonstandort; es muss mindestens 10 dB(A) unter dem Messwert liegen."
+    },
+    {
+     "wort": "Kalibrator",
+     "kurz": "Schallquelle mit bekanntem Pegel, mit der das Messsystem vor und nach jeder Messreihe geprüft wird."
+    },
+    {
+     "wort": "Genauigkeitsklasse",
+     "kurz": "Einteilung der Schallpegelmesser nach IEC 61672-1 in Klasse 1 und 2; Klasse 2 hat größere Toleranzgrenzen."
+    },
+    {
+     "wort": "Nenndrehzahl S",
+     "kurz": "Drehzahl, bei der der Motor seine höchste Nennleistung erreicht; daraus wird die Solldrehzahl der Standgeräuschmessung bestimmt."
+    },
+    {
+     "wort": "Bezugspunkt der Auspuffmündung",
+     "kurz": "Höchster Punkt am Ende des Auspuffrohrs auf der senkrechten Ebene durch Mündungsmitte und Endrohrachse; von ihm aus werden 0,5 m gemessen."
+    },
+    {
+     "wort": "Austauschschalldämpferanlage",
+     "kurz": "Teil der Schalldämpferanlage, das anstelle des bei der Typgenehmigung vorhandenen Teils eingebaut wird und selbst typgenehmigt sein muss."
+    }
+   ],
+   "formeln": [
+    {
+     "name": "Schalldruckpegel",
+     "formel": "L = 20 · lg (p / p0)",
+     "einheiten": "L in dB, p Schalldruck in Pa, p0 = 20 µPa = 0,00002 Pa",
+     "beispiel": "Rechenbeispiel: p = 2 Pa: L = 20 · lg (2 / 0,00002) = 20 · lg 100 000 = 20 · 5 = 100 dB."
+    },
+    {
+     "name": "Pegel von n gleichen Quellen",
+     "formel": "Lges = Li + 10 · lg n",
+     "einheiten": "Lges und Li in dB oder dB(A), n Anzahl gleicher Quellen",
+     "beispiel": "Rechenbeispiel: vier gleiche Quellen mit je 78 dB(A): 78 + 10 · lg 4 = 78 + 6,0 = 84,0 dB(A)."
+    },
+    {
+     "name": "Abstandsgesetz (kleine Quelle, Freifeld)",
+     "formel": "L2 = L1 − 20 · lg (r2 / r1)",
+     "einheiten": "L in dB(A), r1 und r2 Abstände in derselben Einheit",
+     "beispiel": "Rechenbeispiel: 74,0 dB(A) in 7,5 m, gesucht in 15 m: 74,0 − 20 · lg 2 = 74,0 − 6,0 = 68,0 dB(A)."
+    },
+    {
+     "name": "Solldrehzahl Standgeräusch (UN-R 51.03)",
+     "formel": "nSoll = 0,75 · S (S ≤ 5000/min); nSoll = 3750/min (S über 5000 und unter 7500/min); nSoll = 0,5 · S (S ≥ 7500/min)",
+     "einheiten": "S Nenndrehzahl und nSoll in 1/min",
+     "beispiel": "Rechenbeispiel: S = 4400/min: nSoll = 0,75 · 4400 = 3300/min."
+    }
+   ]
+  }
+ ]
+}
